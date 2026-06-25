@@ -1,5 +1,7 @@
 import { ImageResponse } from "next/og";
 import { OgImageLayout } from "@/components/OgImageLayout";
+import { getServicesOgImageCopy } from "@/lib/i18n/og-image-copy";
+import { isLocale, type Locale } from "@/lib/i18n/locales";
 
 export const size = {
   width: 1200,
@@ -8,17 +10,17 @@ export const size = {
 
 export const contentType = "image/png";
 
-export default function SluzbyOpenGraphImage() {
+type Props = {
+  params: Promise<{ locale: string }>;
+};
+
+export default async function SluzbyOpenGraphImage({ params }: Props) {
+  const { locale: localeParam } = await params;
+  const locale: Locale = isLocale(localeParam) ? localeParam : "cs";
+  const copy = getServicesOgImageCopy(locale);
+
   return new ImageResponse(
-    (
-      <OgImageLayout
-        title="Akreditovaná měření a odborné služby"
-        subtitle="Měření emisí, pracovního prostředí, hluku, studie a povolovací dokumentace"
-        footer="naturchem.cz/sluzby · Akreditovaná laboratoř č. 1599"
-      />
-    ),
-    {
-      ...size
-    }
+    <OgImageLayout title={copy.title} subtitle={copy.subtitle} footer={copy.footer} />,
+    { ...size }
   );
 }

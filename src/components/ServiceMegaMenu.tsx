@@ -1,9 +1,8 @@
 "use client";
 
 import { ServiceIcon } from "@/components/ServiceIcon";
-import type { HeaderLabels, HeaderMegaGroup } from "@/lib/header-nav-data";
+import type { HeaderLabels, ServiceHeaderMegaGroup } from "@/lib/header-nav-data";
 import { LocaleLink } from "@/lib/i18n/locale-link";
-import { contactFormHref } from "@/lib/contact-url";
 import { getServiceCategoryFromHref } from "@/lib/service-categories";
 import { serviceMegaGroupIcons, type ServiceMegaGroupId } from "@/lib/megamenu-types";
 import { notifyAccordionHashSync } from "@/lib/use-accordion-hash-open";
@@ -56,7 +55,7 @@ function MegaMenuColumn({
   group,
   onNavigate
 }: {
-  group: HeaderMegaGroup;
+  group: ServiceHeaderMegaGroup;
   onNavigate?: () => void;
 }) {
   const groupId = group.id;
@@ -92,23 +91,13 @@ function MegaMenuColumn({
 
 type Props = {
   labels: HeaderLabels;
-  serviceMegaGroups: readonly HeaderMegaGroup[];
+  serviceMegaGroups: readonly ServiceHeaderMegaGroup[];
   onNavigate?: () => void;
 };
 
 export function ServiceMegaMenu({ labels, serviceMegaGroups, onNavigate }: Props) {
   return (
     <div id="nav-mega-sluzby" className="nav-dropdown nav-dropdown-wide nav-mega-panel" aria-label={labels.services}>
-      <div className="mega-menu-topbar">
-        <LocaleLink href="/sluzby" className="mega-menu-topbar-title">
-          {labels.servicesOverview}
-        </LocaleLink>
-        <LocaleLink href={contactFormHref} className="mega-menu-topbar-hint">
-          {labels.megaUnsure}
-          <span aria-hidden="true"> →</span>
-        </LocaleLink>
-      </div>
-
       <div className="mega-menu-columns">
         {serviceMegaGroups.map((group) => (
           <MegaMenuColumn key={group.id ?? group.title} group={group} onNavigate={onNavigate} />
@@ -122,7 +111,7 @@ export function MobileServiceMegaGroups({
   groups,
   onNavigate
 }: {
-  groups: readonly HeaderMegaGroup[];
+  groups: readonly ServiceHeaderMegaGroup[];
   onNavigate?: () => void;
 }) {
   return (

@@ -145,7 +145,7 @@ function landingSitemapEntries(): MetadataRoute.Sitemap {
     const route = `/${landing.slug}`;
     return availableLocales.map((locale) => ({
       url: localizedCanonical(route, locale),
-      lastModified: latestRevision(CONTENT_REFRESH),
+      lastModified: latestRevision(staticRouteLastModified(route, locale)),
       changeFrequency: "monthly" as const,
       priority: 0.85,
       alternates: {

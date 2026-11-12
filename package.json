@@ -10,7 +10,7 @@
     "preview": "npm run build && next start",
     "prebuild": "node scripts/verify_public_assets.js && node scripts/verify_immutable_assets.js && node scripts/generate_article_indexes.js && node scripts/generate_responsive_images.js && node scripts/generate_runtime_styles.js",
     "build": "next build",
-    "postbuild": "node scripts/verify_rendered_cache_budget.js && node scripts/verify_rendered_performance.js && node scripts/verify_runtime_styles.js --rendered && node scripts/verify_mobile_performance.js --rendered && node scripts/verify_article_reading.js --rendered && node scripts/verify_article_translations.js --rendered && node scripts/verify_content_images.js --rendered && node scripts/verify_client_message_scope.js --rendered && node scripts/verify_customer_navigation.js --rendered && node scripts/verify_search_conversion.js --rendered",
+    "postbuild": "node scripts/verify_rendered_cache_budget.js && node scripts/verify_rendered_performance.js && node scripts/verify_runtime_styles.js --rendered && node scripts/verify_mobile_performance.js --rendered && node scripts/verify_article_reading.js --rendered && node scripts/verify_article_translations.js --rendered && node scripts/verify_content_images.js --rendered && node scripts/verify_client_message_scope.js --rendered && node scripts/verify_customer_navigation.js --rendered && node scripts/verify_search_conversion.js --rendered && node scripts/verify_sitemap_revisions.js",
     "images:prepare": "node scripts/generate_responsive_images.js",
     "start": "next start",
     "lint": "eslint .",

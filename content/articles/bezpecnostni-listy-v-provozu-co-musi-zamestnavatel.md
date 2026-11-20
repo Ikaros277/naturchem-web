@@ -1,152 +1,59 @@
 ---
+headingAliases: {"kapitola-bezpecnostni-list-neni-jen-povinna-priloha-k-chemikalii":"kapitola-jake-informace-ma-zamestnavatel-zajistit","kapitola-kdy-musi-byt-bezpecnostni-list-k-dispozici":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-v-ceske-republice-potrebujete-ceskou-verzi":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-jak-poznat-ze-bezpecnostni-list-neni-zastaraly":"kapitola-jake-informace-ma-zamestnavatel-zajistit","kapitola-bezpecnostni-list-ma-16-oddilu-ne-vsechny-jsou-pro-provoz-stejne-dulezite":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-oddil-1-opravdu-pouzivame-vyrobek-ke-kteremu-list-patri":"kapitola-jake-informace-ma-zamestnavatel-zajistit","kapitola-oddil-2-co-je-na-vyrobku-nebezpecne":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-oddil-3-co-vyrobek-skutecne-obsahuje":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-oddily-4-5-a-6-co-udelat-kdyz-se-neco-stane":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-oddil-7-jak-latku-pouzivat-a-skladovat":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-oddil-8-jeden-z-nejdulezitejsich-oddilu-pro-zamestnavatele":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-bezpecnostni-list-je-podklad-pro-hodnoceni-zdravotniho-rizika":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-bezpecnostni-list-sam-nerozhodne-co-mate-merit":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-pozor-na-latky-s-ucinkem-pres-kuzi":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-karcinogeny-mutageny-a-latky-toxicke-pro-reprodukci-vyzaduji-zvlastni-pozornost":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-bezpecnostni-list-musi-odpovidat-zpusobu-pouziti":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-co-jsou-scenare-expozice":"kapitola-kdy-se-resi-mereni-ovzdusi","kapitola-zamestnanci-musi-mit-k-informacim-pristup":"kapitola-jake-informace-ma-zamestnavatel-zajistit","kapitola-bezpecnostni-list-a-etiketa-se-musi-navzajem-potkat":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-co-delat-s-chemikaliemi-prelitymi-do-pracovnich-nadob":"kapitola-bezne-zmeny-ktere-vyzaduji-pozornost","kapitola-bezpecnostni-list-a-odpad-nejsou-totez":"kapitola-jake-informace-ma-zamestnavatel-zajistit","kapitola-oddil-14-pomuze-pri-preprave-ale-neresi-cely-sklad":"kapitola-bezne-zmeny-ktere-vyzaduji-pozornost","kapitola-oddil-15-pravni-predpisy-a-omezeni":"kapitola-bezne-zmeny-ktere-vyzaduji-pozornost","kapitola-co-ma-firma-delat-pri-zmene-bezpecnostniho-listu":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-jak-vam-pomuzeme","kapitola-jednoduchy-system-ktery-funguje":"kapitola-jak-vam-pomuzeme","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-jak-vam-pomuzeme","kapitola-kratke-shrnuti":"kapitola-co-z-listu-potrebujete-pro-provoz","kapitola-vecna-opora-clanku":"kapitola-jak-vam-pomuzeme"}
 title: "Bezpečnostní listy: povinnosti zaměstnavatele"
-slug: bezpecnostni-listy-v-provozu-co-musi-zamestnavatel
-excerpt: "Co vyčíst z bezpečnostního listu při zavádění chemického výrobku, jak ověřit jeho verzi a jak údaje použít při hodnocení rizik na pracovišti."
-author: Ing. František Hezina
-status: published
-publishedAt: 2026-10-01
-updatedAt: "2026-11-05"
-topic: Chemická legislativa
-heroImage: /hero/generated-2026-10/bezpecnostni-listy-clanek.webp
-headingIds:
-  "Bezpečnostní list při zavádění výrobku": kapitola-bezpecnostni-list-neni-jen-povinna-priloha-k-chemikalii
-  "Česká verze bezpečnostního listu": kapitola-v-ceske-republice-potrebujete-ceskou-verzi
-  "Ověření aktuální verze": kapitola-jak-poznat-ze-bezpecnostni-list-neni-zastaraly
-  "Oddíly bezpečnostního listu": kapitola-bezpecnostni-list-ma-16-oddilu-ne-vsechny-jsou-pro-provoz-stejne-dulezite
-  "Oddíl 1: Identifikace výrobku a použití": kapitola-oddil-1-opravdu-pouzivame-vyrobek-ke-kteremu-list-patri
-  "Oddíl 3: Údaje o složení": kapitola-oddil-3-co-vyrobek-skutecne-obsahuje
-  "Oddíly 4, 5 a 6: První pomoc, požár a únik": kapitola-oddily-4-5-a-6-co-udelat-kdyz-se-neco-stane
-  "Oddíl 8: Expozice a ochranné prostředky": kapitola-oddil-8-jeden-z-nejdulezitejsich-oddilu-pro-zamestnavatele
-  "Výběr látek k měření": kapitola-bezpecnostni-list-sam-nerozhodne-co-mate-merit
-  "Expozice přes kůži": kapitola-pozor-na-latky-s-ucinkem-pres-kuzi
-  "Karcinogenní, mutagenní a reprodukčně toxické látky": kapitola-karcinogeny-mutageny-a-latky-toxicke-pro-reprodukci-vyzaduji-zvlastni-pozornost
-  "Způsob použití výrobku": kapitola-bezpecnostni-list-musi-odpovidat-zpusobu-pouziti
-  "Porovnání listu a etikety": kapitola-bezpecnostni-list-a-etiketa-se-musi-navzajem-potkat
-  "Oddíl 13: Informace k odstraňování": kapitola-bezpecnostni-list-a-odpad-nejsou-totez
-  "Oddíl 14: Údaje k přepravě": kapitola-oddil-14-pomuze-pri-preprave-ale-neresi-cely-sklad
-  "Pravidelná kontrola dokumentace": kapitola-nejcastejsi-chyby-v-praxi
-  "Evidence chemických výrobků": kapitola-jednoduchy-system-ktery-funguje
-  "Postup při změně provozu": kapitola-kratke-shrnuti
-  "Předpisy a odborné zdroje": kapitola-vecna-opora-clanku
+slug: "bezpecnostni-listy-v-provozu-co-musi-zamestnavatel"
+excerpt: "Jak využít bezpečnostní listy při ochraně zaměstnanců, co řešit při změně výrobku a kdy potřebujete posoudit pracovní ovzduší."
+author: "Ing. František Hezina"
+status: "published"
+publishedAt: "2026-10-01T00:00:00.000Z"
+updatedAt: "2026-11-19"
+topic: "Chemická legislativa"
+heroImage: "/hero/generated-2026-10/bezpecnostni-listy-clanek.webp"
 ---
 
-Když do provozu přijde nové lepidlo, barva nebo čisticí prostředek, bezpečnostní list pomůže nastavit skladování, větrání, ochranné pomůcky a postup při úniku. Začněte identifikací výrobku a jeho skutečným použitím. Jiné podmínky mohou vznikat při ručním nanášení a při rozprašování.
+Barvy, lepidla, oleje a čisticí prostředky mohou ovlivňovat zdraví zaměstnanců i bezpečnost provozu. Bezpečnostní list poskytuje informace o nebezpečnosti výrobku, skladování, ochraně při práci a řešení úniku. Pro zaměstnavatele je důležitým podkladem k hodnocení skutečných pracovních podmínek.
 
-## Bezpečnostní list při zavádění výrobku
+## Jaké informace má zaměstnavatel zajistit
 
-Porovnejte údaje v listu s etiketou a popisem práce. Pokud list například uvádí doporučení pro místní odsávání, ověřte, jak je odsávání řešeno u konkrétní operace. Podmínky práce a údaje o výrobku použijte společně při hodnocení rizik.
+Povinnosti dodavatele při poskytování bezpečnostních listů upravuje článek 31 REACH. U dodávek na český trh se poskytuje česká verze. Zaměstnavatel podle článku 35 zpřístupňuje zaměstnancům a jejich zástupcům informace o látkách a směsích, které používají nebo jimž mohou být vystaveni.
 
-### Kdy musí být bezpečnostní list k dispozici
+Současně musí hodnotit zdravotní rizika práce. Podle nařízení vlády č. 361/2007 Sb. se u chemických látek posuzují jejich nebezpečné vlastnosti, úroveň a trvání expozice i účinnost ochranných opatření. Rozhodující je konkrétní práce: ruční nanášení, nástřik a zahřívání stejného výrobku mohou vytvářet rozdílné podmínky.
 
-Podle [čl. 31 nařízení REACH](https://eur-lex.europa.eu/eli/reg/2006/1907) dodavatel poskytuje bezpečnostní list mimo jiné pro látky a směsi klasifikované jako nebezpečné podle CLP. Na vyžádání ho poskytuje i pro některé směsi bez klasifikace nebezpečnosti, pokud splní podmínky čl. 31 odst. 3. Pokud u výrobku podklady chybí, vyžádejte si od dodavatele informace pro bezpečné používání a ověřte, zda máte nárok na bezpečnostní list.
+## Co z listu potřebujete pro provoz
 
-### Česká verze bezpečnostního listu
+| Řešená situace | Užitečné části listu |
+| --- | --- |
+| Zavedení nového výrobku | Identifikace, nebezpečnost, složení a doporučené použití |
+| Skladování a manipulace | Podmínky zacházení, neslučitelné látky a stabilita |
+| Ochrana zaměstnanců | Omezování expozice a osobní ochranné prostředky |
+| Únik, požár nebo zasažení | První pomoc, hašení a opatření při úniku |
 
-Čl. 31 odst. 5 REACH stanoví jazyk podle státu, ve kterém se látka nebo směs uvádí na trh, pokud tento stát neurčí jinak. Při dodávce na český trh si vyžádejte českou verzi listu. Potřebujete-li list pro vlastní výrobek nebo revizi, máme samostatný přehled [podkladů pro zpracování bezpečnostního listu](/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/).
+Podrobné pracovní instrukce mají odpovídat Vašemu pracovišti. Údaje z bezpečnostního listu se do nich promítají spolu s hodnocením rizik.
 
-### Ověření aktuální verze
+## Kdy se řeší měření ovzduší
 
-Na první straně zkontrolujte datum vydání nebo revize. Pokud od té doby došlo ke změně složení či klasifikace, vyjasněte si s dodavatelem, která verze patří k používanému výrobku. Obsah a strukturu listu stanoví [příloha II REACH ve znění nařízení (EU) 2020/878](https://eur-lex.europa.eu/eli/reg/2020/878/oj).
+Měření pomáhá určit inhalační expozici při práci a posoudit ji vůči příslušným hygienickým limitům. Uplatňuje se například při hodnocení rizik, kategorizaci prací nebo podle požadavku KHS. Výběr látek a rozsah měření vychází ze složení používaných výrobků, technologie a délky jednotlivých činností.
 
-## Oddíly bezpečnostního listu
+**Kontakt s pokožkou se hodnotí samostatně.** Výsledek měření ovzduší nevypovídá o všech cestách expozice. U senzibilizujících, karcinogenních, mutagenních a reprodukčně toxických látek mohou platit další specifická opatření.
 
-Bezpečnostní list má 16 oddílů. Pro výběr ochranných opatření začněte identifikací výrobku, nebezpečností, způsobem použití a omezováním expozice. Další oddíly Vám pomohou podle toho, zda řešíte sklad, havarijní postup, odpad nebo přepravu.
+## Běžné změny, které vyžadují pozornost
 
-### Oddíl 1: Identifikace výrobku a použití
+**Nový dodavatel nebo jiné tvrdidlo.** Výrobek se stejným účelem může mít jiné složení a nebezpečnost. Je vhodné přezkoumat hodnocení rizik, ochranné prostředky a případnou potřebu měření.
 
-Ověřte, že identifikátor v listu odpovídá výrobku na pracovišti. Oddíl uvádí také relevantní použití a kontakty. Doporučené použití v části 1.2 porovnejte s tím, jak se s výrobkem skutečně pracuje.
+**Přechod na nástřik.** Rozprašování může zvýšit expozici aerosolu. Ochranná opatření původně určená pro ruční aplikaci je proto třeba posoudit pro nový způsob práce.
 
-### Oddíl 2: Co je na výrobku nebezpečné
+**Aktualizovaný bezpečnostní list.** Nejdůležitější je zjistit, co se změnilo. Nová klasifikace, expoziční limit nebo doporučená ochrana může ovlivnit provozní podmínky. Samotné datum vydání neurčuje jednotnou dobu použitelnosti všech listů.
 
-Najdete zde klasifikaci, prvky označení a další nebezpečnost. Pokud se údaje na etiketě a v listu rozcházejí, požádejte dodavatele o vysvětlení pro konkrétní výrobek a verzi.
+**Přelévání do pracovních nádob.** Obsah má zůstat bezpečně identifikovatelný. Označování pracovních nádob upravuje také nařízení vlády č. 375/2017 Sb.; konkrétní režim závisí na způsobu používání.
 
-### Oddíl 3: Údaje o složení
+## Jak Vám pomůžeme
 
-U směsi oddíl 3.2 uvádí složky, které se podle přílohy II REACH deklarují. Pro výběr látek k měření je to výchozí podklad společně s pracovními operacemi a podmínkami expozice.
+Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověříme dostupnou dokumentaci a souvislosti s prací zaměstnanců. Pokud je potřeba ověřit expozici, navrhneme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pro první kontakt stačí popis činnosti a bezpečnostní listy používaných výrobků.
 
-### Oddíly 4, 5 a 6: První pomoc, požár a únik
+[Posoudit chemické látky na pracovišti](/kontakt/?service=Chemick%C3%A9%20l%C3%A1tky%20v%20provozu#poptavkovy-formular).
 
-Podle těchto oddílů lze připravit pokyny pro zaměstnance, určit vhodné prostředky pro zvládnutí úniku a domluvit, kde budou dostupné. Pro konkrétní výrobek použijte pokyny z jeho aktuálního listu.
+## Zdroje
 
-### Oddíl 7: Jak látku používat a skladovat
-
-Ověřte zejména požadované podmínky skladování, větrání a případnou neslučitelnost s dalšími látkami. Doporučení porovnejte s prostorem, kde se výrobek skutečně skladuje a používá.
-
-### Oddíl 8: Expozice a ochranné prostředky
-
-Oddíl může uvádět expoziční limity, požadavky na technická opatření a údaje k osobní ochraně. U rukavic například pomůže materiál a doba průniku, pokud je dodavatel uvádí. Vhodnou ochranu vybírejte podle výrobku a konkrétní operace.
-
-## Bezpečnostní list je podklad pro hodnocení zdravotního rizika
-
-Podle [§ 10 nařízení vlády č. 361/2007 Sb.](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627) zahrnuje hodnocení mimo jiné využití bezpečnostních listů, posouzení úrovně, typu a trvání expozice a zohlednění všech cest expozice. K listům proto připojte popis dávkování, aplikace, spotřeby a větrání. U některých činností bude důležité, zda se výrobek zahřívá nebo rozprašuje.
-
-### Výběr látek k měření
-
-Měřené látky volíme podle jejich vlastností a toho, co se při práci může dostávat do ovzduší. Například u stříkaného nátěru posuzujeme složení společně s aplikačním postupem, dobou práce a odsáváním. [Měření pracovního prostředí](/sluzby/pracovni-prostredi/) lze takto zacílit na rozhodující expozice.
-
-### Expozice přes kůži
-
-U látek, které mohou pronikat kůží nebo na ni působit, popište způsob manipulace a možné potřísnění. Měření koncentrace v ovzduší se vztahuje k inhalační expozici. Podmínky kontaktu s pokožkou a vhodnost ochrany se posuzují samostatně.
-
-### Karcinogenní, mutagenní a reprodukčně toxické látky
-
-Pokud se tyto údaje objeví v klasifikaci nebo složení, zahrňte je do hodnocení rizik. Podle klasifikace a míry expozice se mohou uplatnit zvláštní požadavky na ochranu zaměstnanců. Posouzení vychází z příslušných ustanovení nařízení vlády č. 361/2007 Sb. a konkrétní práce.
-
-### Způsob použití výrobku
-
-Pokud například měníte aplikaci štětcem na nástřik, popište změnu dodavateli nebo osobě, která posuzuje rizika. Ověřte, zda nové použití odpovídá údajům v listu a v jeho přílohách.
-
-### Co jsou scénáře expozice
-
-Scénář expozice může být přílohou bezpečnostního listu. Popisuje podmínky použití a opatření k řízení rizik pro pokrytá použití. Pokud máte scénář k dispozici, porovnejte jeho podmínky s provozem; při rozdílu je potřeba ověřit další postup podle REACH.
-
-## Zaměstnanci musí mít k informacím přístup
-
-Podle čl. 35 REACH zaměstnavatel zajišťuje pracovníkům a jejich zástupcům přístup k informacím podle čl. 31 a 32 o látkách a směsích, které používají nebo jimž mohou být při práci vystaveni. Pro směnu je praktické doplnit dostupnou dokumentaci krátkou instrukcí: jak výrobek použít, jaké pomůcky použít a co dělat při úniku nebo zasažení.
-
-### Porovnání listu a etikety
-
-K použitému balení přiřaďte správnou verzi listu. Kromě názvu výrobku porovnejte údaje o dodavateli a prvky označení v oddílu 2. Odlišné údaje si nechte vyjasnit u dodavatele.
-
-### Co dělat s chemikáliemi přelitými do pracovních nádob
-
-Označování pracovních a skladovacích nádob s látkami a směsmi nebezpečnými pro zdraví nebo s fyzikální nebezpečností upravuje [§ 4 nařízení vlády č. 375/2017 Sb.](https://e-sbirka.gov.cz/sb/2017/375?odkazId=112667549). U nádob používaných velmi krátce nebo s často měněným obsahem připouští výjimku za podmínky opatření poskytujících stejnou úroveň ochrany. V běžném provozu volte nádoby a označení tak, aby se obsah dal bezpečně rozpoznat.
-
-### Oddíl 13: Informace k odstraňování
-
-Pokyny v oddílu 13 použijte jako podklad. Při zařazení odpadu se posuzuje, jak a z čeho odpad vznikl, například zda jde o zbytek výrobku, znečištěný obal nebo použitý sorbent. Zařazování upravuje [zákon o odpadech](https://e-sbirka.gov.cz/sb/2020/541?odkazId=41303443) a [Katalog odpadů](https://e-sbirka.gov.cz/sb/2021/8).
-
-### Oddíl 14: Údaje k přepravě
-
-Oddíl 14 pomáhá určit přepravní klasifikaci. Může uvádět například UN číslo, přepravní název nebo obalovou skupinu. Pro pravidla zacházení a skladování použijte příslušné informace v oddílech 7 a 10 a posouzení podmínek provozu.
-
-### Oddíl 15: právní předpisy a omezení
-
-Oddíl upozorňuje na předpisy a omezení vztahující se k látce nebo směsi. Pokud uvádí konkrétní omezení podle REACH, ověřte jeho podmínky pro Vaše použití v aktuálním znění předpisu.
-
-## Co má firma dělat při změně bezpečnostního listu
-
-Zjistěte, kterých částí se revize týká. Změna klasifikace, skladování, ochranných opatření nebo expozičního limitu může vyžadovat úpravu pracovních instrukcí a hodnocení rizik. Změnu promítněte i do evidence používaných verzí.
-
-### Pravidelná kontrola dokumentace
-
-Projděte výrobky, které se v provozu používají, a ověřte, zda je u každého dostupný odpovídající list. Zvlášť se vyplatí projít místa, kde se výrobky přelévají nebo kde se v průběhu roku měnil dodavatel.
-
-### Evidence chemických výrobků
-
-Užitečná je jedna evidence s identifikací výrobku, aktuálním listem, místy použití a skladování. Uveďte i osobu, která přijímá aktualizace od dodavatelů a předává změny lidem odpovědným za provoz.
-
-## Co nám můžete poslat k posouzení
-
-Pro [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) pomůže seznam výrobků, jejich listy, popis práce, doba používání a informace o větrání. [Poslat popis provozu](/kontakt/?service=Chemick%C3%A9%20l%C3%A1tky%20v%20provozu#poptavkovy-formular).
-
-### Postup při změně provozu
-
-Pokud zavádíte nový výrobek nebo měníte způsob aplikace, zkontrolujte dostupné údaje před zahájením práce. Podle změny ověřte vhodnost pracovního postupu, ochranných opatření a případnou potřebu měření.
-
-## Předpisy a odborné zdroje
-
-- [REACH, čl. 31 až 35 a příloha II](https://eur-lex.europa.eu/eli/reg/2006/1907): poskytování listu, informace v dodavatelském řetězci a přístup zaměstnanců.
-- [Nařízení (EU) 2020/878](https://eur-lex.europa.eu/eli/reg/2020/878/oj): struktura a obsah bezpečnostního listu.
-- [Nařízení CLP](https://eur-lex.europa.eu/eli/reg/2008/1272): klasifikace, označování a balení.
-- [Nařízení vlády č. 361/2007 Sb., zejména § 10](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627) a [§ 44a zákona č. 258/2000 Sb.](https://e-sbirka.gov.cz/sb/2000/258?odkazId=37614179): hodnocení zdravotních rizik a nakládání s nebezpečnými chemickými látkami a směsmi.
+- [REACH: články 31 a 35](https://eur-lex.europa.eu/eli/reg/2006/1907).
+- [Nařízení vlády č. 361/2007 Sb.: chemické faktory a hodnocení rizik](https://ppropo.mpsv.cz/narizeni_vlady_361_2007).
+- [Nařízení vlády č. 375/2017 Sb.: bezpečnostní značení](https://e-sbirka.gov.cz/sb/2017/375).

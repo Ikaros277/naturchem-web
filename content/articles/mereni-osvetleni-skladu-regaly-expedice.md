@@ -1,55 +1,55 @@
 ---
-title: "Měření osvětlení skladu a regálů"
-slug: mereni-osvetleni-skladu-regaly-expedice
-excerpt: "Jak připravit měření osvětlení při vychystávání, balení a expedici. Co zakreslit do plánku a kdy má smysl měřit po změně regálů nebo svítidel."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-pozadavky-podle-pracovni-cinnosti":"kapitola-jake-povinnosti-ma-provozovatel","kapitola-merici-zony":"kapitola-jake-povinnosti-ma-provozovatel","kapitola-stav-skladu-pri-mereni":"kapitola-kdy-ma-smysl-mereni","kapitola-denni-a-umele-osvetleni":"kapitola-kde-vznikaji-bezne-problemy","kapitola-rozsah-mereni":"kapitola-kdy-ma-smysl-mereni","kapitola-planovane-zmeny-regalu":"kapitola-kdy-ma-smysl-mereni","kapitola-co-poslat-pro-nabidku":"kapitola-co-muze-pomoci-bez-plosne-vymeny-svetel"}
+title: "Osvětlení skladu: regály a expedice"
+slug: "mereni-osvetleni-skladu-regaly-expedice"
+excerpt: "Co ovlivňuje světelné podmínky ve skladu, kdy je vhodné měření a jak řešit zastínění, špatnou čitelnost nebo změnu regálů."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-11-09"
-topic: Pracovní prostředí
-heroImage: /uploads/poradna-2026/osvetleni-skladu.webp
+topic: "Pracovní prostředí"
+heroImage: "/uploads/poradna-2026/osvetleni-skladu.webp"
+updatedAt: "2026-11-19"
 ---
 
-Při měření osvětlení skladu vycházíme z toho, kde a jak lidé pracují. Na balicím stole čtou průvodku, u regálu štítek a na rampě kontrolují zásilku. Pro první návrh měření stačí plánek s regály, stoly a rampami. K jednotlivým místům doplňte činnost a směnu.
+Ve skladu se střídá pohyb osob a vozíků, čtení štítků, vychystávání a kontrola zásilek. Každá činnost má jiné zrakové nároky. Dobré osvětlení pomáhá bezpečnému pohybu i přesné práci a musí odpovídat skutečnému uspořádání skladu.
 
-## Požadavky podle pracovní činnosti
+## Jaké povinnosti má provozovatel
 
-Požadavky na vnitřní pracoviště stanoví [nařízení vlády č. 361/2007 Sb., § 45 až 45b](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627) a pro elektrické osvětlení navazuje [ČSN EN 12464-1](https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=514798). Při posouzení vybíráme požadavky pro konkrétní zrakový úkol. Štítek na regálu a průvodka na balicím stole mají jinou polohu i výšku pracovní plochy.
+Požadavky na osvětlení pracovišť stanoví nařízení vlády č. 361/2007 Sb. Pro elektrické osvětlení vnitřních pracovišť se uplatňují příslušné požadavky ČSN EN 12464-1. Hodnotí se konkrétní pracovní úkol a prostor.
 
-## Měřicí zóny
+Při realizaci, rekonstrukci nebo změně používání může být potřeba doložit projektové či skutečné podmínky. Záleží na použitelné právní úpravě a podmínkách úřadu. Podrobnosti vysvětluje přehled [osvětlení pro KHS a kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
 
-Pokud se obsluha pohybuje mezi více zónami, zakreslete obvyklou trasu. Jestli se lidem na některém místě špatně čte nebo je světlo oslňuje, připojte popis místa, činnosti a denní doby.
+## Kde vznikají běžné problémy
 
-| Zóna | Co uvést v zadání |
+| Místo | Co může zhoršovat podmínky |
 | --- | --- |
-| Regálové uličky | Výšku regálů, zastínění a způsob práce se štítky |
-| Vychystávání | Místa odběru a četnost práce v jednotlivých zónách |
-| Balení | Polohu stolů, pracovní plochu a místní svítidla |
-| Kontrola zásilek | Druh kontroly a velikost sledovaných detailů |
-| Expedice | Rampy, poloha pracovišť a vliv otevřených vrat |
-| Komunikace | Trasy osob a vozíků, oddělené od vlastních pracovních úkolů |
+| Regálová ulička | Stínění vysokými regály a zbožím |
+| Balicí stůl | Nedostatečné světlo na dokumentech a štítcích |
+| Kontrola zásilek | Náročné rozlišení detailů nebo odlesky |
+| Expedice | Rozdíly mezi vnitřním a venkovním prostředím |
+| Komunikace | Nerovnoměrné osvětlení a špatně viditelné překážky |
 
-Podle činností a uspořádání skladu stanovíme měřicí body.
+Světlo naměřené v otevřené části haly nemusí popisovat čtení štítků mezi plnými regály. Pro posouzení jsou podstatné plochy, na kterých lidé skutečně pracují.
 
-## Stav skladu při měření
+## Kdy má smysl měření
 
-Pokud chcete doložit stav po montáži nebo rekonstrukci, domluvíme termín podle dokončení regálů, pracovišť a osvětlení. Výška regálů i uložené zboží ovlivňují zastínění. Pro plánování pomohou aktuální fotografie, projekt osvětlení a informace o větvích, které jsou mimo provoz.
+Měření pomůže při stížnostech na viditelnost, po přestavbě regálů nebo při ověřování nové osvětlovací soustavy. Podkladem může být také konkrétní požadavek KHS či stavebního úřadu.
 
-## Denní a umělé osvětlení
+Elektrické a denní osvětlení se vymezují podle účelu ověření. Protokol má uvádět, jaké podmínky a zóny byly posouzeny. Potíže s oslněním, blikáním nebo nouzovým osvětlením mohou potřebovat samostatné ověření.
 
-Uveďte směny, polohu oken a světlíků a způsob regulace svítidel. Pro ověření elektrického osvětlení domluvíme podmínky, při nichž lze jeho účinek posoudit odděleně od denního světla. Pokud je součástí zadání denní nebo sdružené osvětlení, stanovíme potřebné podklady a rozsah zvlášť.
+## Co může pomoci bez plošné výměny světel
 
-## Rozsah měření
+V některých místech může být účinné místní svítidlo, úprava regulace nebo odstranění zastínění. Jinde je příčinou nevhodné rozmístění či údržba celé soustavy. Výsledky měření pomohou projektantovi nebo správci zaměřit řešení.
 
-Při měření osvětlenosti zjišťujeme množství světla na určených plochách v luxech. Z hodnot v jednotlivých bodech lze vyhodnotit také rovnoměrnost osvětlení v posuzované zóně. Při potížích s oslněním, blikáním nebo při požadavku na nouzové osvětlení s Vámi předem upřesníme vhodný druh ověření.
+Při plánovaném přemístění regálů je vhodné přezkoumat světelný návrh ještě před přestavbou. Následné ověření má odpovídat účelu pracoviště.
 
-## Plánované změny regálů
+U NATURCHEMu provádíme [měření osvětlení](/sluzby/mereni-osvetleni/). Pro první posouzení využijeme popis práce a současné či plánované uspořádání skladu.
 
-Při přesunu regálů pomohou oba plánky: současný i navrhovaný. Podle účelu lze měřit stávající podmínky jako podklad pro úpravu, nebo ověřit hotové pracoviště po přestavbě.
+[Poptat měření osvětlení skladu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
 
-## Co poslat pro nabídku
+## Zdroje
 
-Pro nabídku nám pošlete adresu, plánek, stručný popis činností, směny a účel protokolu. Pokud máte projekt osvětlení nebo písemný požadavek krajské hygienické stanice (KHS), přiložte ho.
-
-[Poptat měření osvětlení skladu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular). Rozsah navrhneme podle Vašich pracovišť. Na stránce [měření osvětlení](/sluzby/mereni-osvetleni/) najdete přehled služby.
+- [Nařízení vlády č. 361/2007 Sb., § 45 až § 45c](https://ppropo.mpsv.cz/narizeni_vlady_361_2007).
+- [ČSN EN 12464-1: katalog ČAS](https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=514798).
 
 *Úvodní fotografie: ilustrační snímek skladu z fototéky NATURCHEM.*

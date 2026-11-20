@@ -1,54 +1,55 @@
 ---
-title: "Rozšíření BPS a biometan: odborné podklady"
-slug: rozsireni-bioplynove-stanice-biometan-podklady
-excerpt: "Co předat při rozšíření bioplynové stanice o výrobu biometanu: kapacity, technologie, hlukové a emisní podklady a platná povolení."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-stavajici-a-navrhovany-stav":"kapitola-co-rozsireni-o-biometan-meni","kapitola-kapacity-a-materialove-toky":"kapitola-co-rozsireni-o-biometan-meni","kapitola-hlukove-podklady":"kapitola-ktere-oblasti-se-posuzuji","kapitola-emisni-zdroje-a-povoleni":"kapitola-hluk-a-nepretrzity-provoz","kapitola-povolovaci-postup-a-eia":"kapitola-kdy-muze-zmena-souviset-s-eia","kapitola-termin-zpracovani-studii":"kapitola-kdy-muze-zmena-souviset-s-eia","kapitola-podklady-pro-objednavku":"kapitola-priprava-investice"}
+title: "Biometan: rozšíření bioplynové stanice"
+slug: "rozsireni-bioplynove-stanice-biometan-podklady"
+excerpt: "Jak výroba biometanu mění posouzení provozu bioplynové stanice a které oblasti má investor řešit před rozšířením."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-12-28"
-topic: EIA a povolování
-heroImage: /uploads/poradna-2026/bioplyn-biometan.webp
+topic: "EIA a povolování"
+heroImage: "/uploads/poradna-2026/bioplyn-biometan.webp"
 ---
 
-Pokud ke stávající bioplynové stanici přidáváte výrobu biometanu, připravte popis areálu před změnou a po ní. Uveďte, co zůstane v provozu, která zařízení přibudou a které kapacity se změní. Tyto údaje pomohou určit potřebné studie a prověřit návaznost na platná povolení.
+## Co rozšíření o biometan mění
 
-## Stávající a navrhovaný stav
+Výroba biometanu doplňuje bioplynovou stanici o úpravu plynu a související zařízení. Může změnit provoz kogenerace, přidat kompresory či chlazení a upravit materiálové toky.
 
-V situaci označte novou jednotku pro úpravu bioplynu, kompresory, chlazení a další související technologie. Pokud kogenerační jednotka zůstává, popište, kdy a v jakém režimu má běžet. U každé varianty uveďte, které technologie mohou běžet současně.
+Provozovatel potřebuje znát dopad na stávající povolení, emise, hluk a případné posouzení vlivů na životní prostředí. **Rozsah povinností závisí na konkrétní změně, kapacitě a lokalitě.**
 
-## Kapacity a materiálové toky
+## Které oblasti se posuzují
 
-Projektované hodnoty a údaje ze stávajícího provozu uvádějte samostatně. K hodnotám doplňte jednotky a období, ke kterému se vztahují.
+| Oblast | Co může rozšíření ovlivnit |
+|---|---|
+| Ochrana ovzduší | Technologie, místa vypouštění a dosavadní podmínky provozu |
+| Hluk | Kompresory, chlazení a souběh se stávajícími zařízeními |
+| Doprava | Návoz surovin a odvoz výstupů, pokud se mění kapacity |
+| Pachové vlivy | Příjem, skladování a nakládání s materiály |
+| Povolení | Návaznost na stavební a environmentální rozhodnutí |
 
-| Oblast | Co porovnat před změnou a po ní |
-| --- | --- |
-| Vstupní suroviny | Druhy a množství, příjem, skladování a manipulaci |
-| Technologie | Kapacitu stanice a nové jednotky, využití bioplynu a režim kogenerace |
-| Výstupy | Biometan, využití či odvod dalších proudů z technologie a nakládání s digestátem |
-| Provoz a doprava | Provozní dobu, souběhy technologií, vozidla, počet jízd a trasy |
-| Povolení | Dosavadní podmínky a části provozu, kterých se změna týká |
+Požadavky na kvalitu plynu pro dodávku do sítě tvoří samostatnou technickou oblast. Posouzení emisí do okolí má jiný účel.
 
-## Hlukové podklady
+## Hluk a nepřetržitý provoz
 
-Pro [hlukovou studii](/sluzby/hlukove-studie/) pomohou akustické údaje od dodavatelů, poloha zdrojů a doba jejich provozu. U kompresoru nebo chlazení doplňte, zda poběží také v noci a v jakém režimu. Případné zakrytování nebo clonu vyznačte v situaci. U stávajících zdrojů přiložte dostupná měření nebo dřívější studii.
+Nové kompresory a ventilátory mohou být významné zejména při nočním provozu. Hluková studie pomůže vyhodnotit umístění zařízení a případná opatření před objednáním finální technologie.
 
-## Emisní zdroje a povolení
+Důležitý je také režim původní kogenerační jednotky. Pokud zůstává v provozu, posuzuje se předpokládaný souběh s novými zařízeními.
 
-Připravte přehled technologií, míst vypouštění a platných podmínek ochrany ovzduší. Uveďte, kde se mění zařízení, kapacita nebo způsob provozu. Podle [zákona o ochraně ovzduší](https://e-sbirka.gov.cz/sb/2012/201?odkazId=199444893&zalozka=text) a platného povolení se pak posoudí, jaký povolovací postup a odborné podklady jsou potřeba. Podklady k emisím do ovzduší a požadavky na jakost plynu pro jeho dodávku jsou dvě různá zadání.
+## Kdy může změna souviset s EIA
 
-## Povolovací postup a EIA
+Zařazení se hodnotí podle § 4 a přílohy č. 1 zákona č. 100/2001 Sb. Význam mají rozsah změny i dosavadní posouzení stanice. Podle okolností může být potřeba zjišťovací řízení nebo další posouzení vlivů.
 
-Pro posouzení změny je důležité zařazení záměru, jeho rozsah, umístění a dosavadní posouzení. Vychází se z [§ 4 a přílohy č. 1 zákona č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100). Podle konkrétních podmínek může změna podléhat zjišťovacímu řízení nebo posouzení vlivů na životní prostředí (EIA).
+Dřívější závěr či stanovisko pomáhá určit, z jakých kapacit a podmínek dosavadní provoz vycházel. Nový návrh je potřeba posoudit vůči skutečně povolenému stavu.
 
-Dřívější oznámení, závěr nebo stanovisko k Vaší stanici přiložte k zadání. Veřejné dokumenty lze dohledat v [Informačním systému EIA](https://portal.cenia.cz/eiasea/view/eia100_cr).
+## Příprava investice
 
-## Termín zpracování studií
+Je vhodné vyjasnit rozsah odborných podkladů během výběru technologie. Pokud se následně změní umístění, kapacita nebo využití zařízení, prověří se dopad na připravované studie.
 
-Základní vymezení podkladů lze řešit už při výběru technologie. Pro výpočty je důležité domluvit, ze které varianty a verze projektu budou vycházet. Pokud se umístění nebo kapacita později změní, podle rozsahu změny prověříme použitelnost rozpracovaných výstupů.
+V NATURCHEMu zajistíme [měření a studie pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/). [Pošlete nám popis záměru, situaci a dostupná povolení](/kontakt/).
 
-## Podklady pro objednávku
+*Úvodní fotografie je ilustrační snímek kogenerační technologie z fototéky NATURCHEM.*
 
-Pošlete lokalitu, situaci, popis současného a navrhovaného stavu a dostupná povolení. Podle těchto podkladů s Vámi upřesníme rozsah [měření a studií pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/).
+### Právní a úřední zdroje
 
-[Poslat popis změny bioplynové stanice](/kontakt/#poptavkovy-formular).
-
-*Úvodní fotografie: ilustrační snímek kogenerační technologie z fototéky NATURCHEM.*
+- [Zákon č. 201/2012 Sb., o ochraně ovzduší](https://e-sbirka.gov.cz/sb/2012/201).
+- [Zákon č. 100/2001 Sb., o posuzování vlivů na životní prostředí](https://e-sbirka.gov.cz/sb/2001/100).
+- [Informační systém EIA](https://portal.cenia.cz/eiasea/view/eia100_cr).

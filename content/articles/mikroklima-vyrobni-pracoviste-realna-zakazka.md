@@ -1,43 +1,48 @@
 ---
-title: "Měření mikroklimatu ve výrobě"
-slug: mikroklima-vyrobni-pracoviste-realna-zakazka
-excerpt: "Měření mikroklimatu při údržbě forem u lisu a v dílně. Ukázka zakázky NATURCHEM: měřicí místa, sledované veličiny a podklady pro vyhodnocení."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-zadani-zakazky":"kapitola-co-vytvari-tepelnou-zatez","kapitola-merici-mista":"kapitola-co-vytvari-tepelnou-zatez","kapitola-co-jsme-merili":"kapitola-povinnosti-zamestnavatele","kapitola-casovy-snimek-prace":"kapitola-bezne-otazky-pri-udrzbe","kapitola-vystup-zakazky":"kapitola-bezne-otazky-pri-udrzbe","kapitola-podklady-pro-objednavku":"kapitola-jake-opatreni-muze-pomoci"}
+title: "Mikroklima při práci u vyhřívané technologie"
+slug: "mikroklima-vyrobni-pracoviste-realna-zakazka"
+excerpt: "Co řešit, když zaměstnanec střídá práci u horké technologie a v dílně. Jak se posuzuje tepelná zátěž a možnosti ochrany."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2027-01-04"
-topic: Pracovní prostředí
-heroImage: /uploads/poradna-2026/mikroklima-realizace.webp
+topic: "Pracovní prostředí"
+heroImage: "/uploads/poradna-2026/mikroklima-realizace.webp"
 ---
 
-Při údržbě forem pracovník střídal práci v prostoru lisu u nahřáté formy a práci v dílně. V obou místech jsme změřili mikroklimatické podmínky a při vyhodnocení zátěže teplem jsme zohlednili dobu, kterou tam pracovník trávil.
+Při údržbě lisů, pecí nebo forem může pracovník během směny střídat pobyt u horké technologie a práci v běžné dílně. Tepelné podmínky se pak výrazně mění. Pro ochranu zaměstnance je podstatná celá pracovní činnost a doba pobytu v jednotlivých prostředích.
 
-## Zadání zakázky
+## Co vytváří tepelnou zátěž
 
-Zákazník potřeboval podklady k posouzení zátěže teplem při údržbě a opravách forem. Pro přípravu měření jsme použili popis práce, přehled činností během směny a informace o pracovním oděvu.
+Vedle teploty vzduchu působí sálání od horkých povrchů, proudění a vlhkost. Významná je také fyzická náročnost práce a používaný oděv. Zaměstnanec provádějící údržbu může být zatížen jinak než obsluha stroje s odlišnými úkoly.
 
-## Měřicí místa
+Měření mikroklimatu poskytuje údaje o prostředí. Hodnocení tepelné zátěže je spojuje s charakterem práce a dobou expozice.
 
-| Místo | Podmínky při práci |
-| --- | --- |
-| Prostor lisu | Práce u nahřáté formy |
-| Dílna údržby | Práce mimo lis |
+## Povinnosti zaměstnavatele
 
-Sestavu jsme umístili do prostor, kde pracovník vykonával dané činnosti. Úvodní fotografie zachycuje měřicí sestavu u lisu při této zakázce.
+Nařízení vlády č. 361/2007 Sb. upravuje hodnocení zátěže teplem a příslušná ochranná opatření. Podle podmínek mohou zahrnovat technické úpravy, režim práce a bezpečnostních přestávek i ochranné nápoje. Uplatnit se může také kategorizace prací podle vyhlášky č. 432/2003 Sb.
 
-## Co jsme měřili
+Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údržbě, opravám a dalším činnostem skutečně vykonávaným u zařízení.
 
-Zaznamenávali jsme teplotu vzduchu, výslednou teplotu kulového teploměru, relativní vlhkost a rychlost proudění vzduchu.
+## Běžné otázky při údržbě
 
-## Časový snímek práce
+**Práce u technologie trvá jen část směny.** Důležité je její trvání, opakování a podmínky při jednotlivých úkonech. Jediná teplota naměřená v dílně by takovou práci necharakterizovala.
 
-V časovém snímku byly uvedeny jednotlivé činnosti, místa jejich výkonu a doby trvání. Při vyhodnocení jsme zohlednili také charakter práce a pracovní oděv. Hodnocení zátěže teplem při práci upravuje [§ 3 a následující nařízení vlády č. 361/2007 Sb.](https://ppropo.mpsv.cz/narizeni_vlady_361_2007). Rozsah měření se určuje podle konkrétní práce a podmínek.
+**Oděv je nutný kvůli jinému riziku.** Ochranný oděv může ovlivnit odvádění tepla. Jeho účel a používání se proto zohledňují společně s prostředím.
 
-## Výstup zakázky
+**Potíže vznikají jen při určité zakázce.** Může jít o odlišnou teplotu formy, dobu údržby nebo náročnější manipulaci. Pro posouzení je užitečné popsat běžně se opakující varianty práce.
 
-Připravili jsme protokol s popisem činností a měřicích míst, postupem, záznamy měření, vyhodnocením a fotodokumentací. Identitu klienta a výsledky měření nezveřejňujeme.
+## Jaké opatření může pomoci
 
-## Podklady pro objednávku
+Podle příčiny může mít smysl odstínění sálání, tepelná izolace, úprava pracovního místa nebo organizace údržby. Potřeba přestávek a další ochrany vychází z konkrétního hodnocení.
 
-Pokud řešíte zátěž teplem, pošlete nám popis práce a směny, zdrojů tepla, pracovního oděvu a míst, mezi kterými se zaměstnanci pohybují. Máte-li časový snímek, fotografie pracoviště nebo požadavek KHS, přiložte je. Podle těchto údajů navrhneme místa a termín měření.
+U NATURCHEMu zajistíme [měření mikroklimatu](/sluzby/mereni-mikroklimatu/) a související [posouzení tepelné zátěže](/sluzby/mereni-tepelna-chladova-zatez/).
 
-Provádíme [měření mikroklimatu na pracovišti](/sluzby/mereni-mikroklimatu/). [Pošlete nám popis Vašeho pracoviště](/kontakt/#poptavkovy-formular).
+[Posoudit podmínky u Vaší technologie](/kontakt/#poptavkovy-formular).
+
+## Zdroje
+
+- [Nařízení vlády č. 361/2007 Sb., zejména § 3 až § 5 a § 8](https://ppropo.mpsv.cz/narizeni_vlady_361_2007).
+- [Vyhláška č. 432/2003 Sb.](https://e-sbirka.gov.cz/sb/2003/432).
+
+*Ilustrační fotografie.*

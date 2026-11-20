@@ -3,6 +3,35 @@ import type { Locale } from "@/lib/i18n/locales";
 
 export type ArticleHeading = { id: string; title: string; level: number };
 export type ArticleHeadingIds = Readonly<Record<string, string>>;
+export type ArticleHeadingAliases = Readonly<Record<string, string>>;
+
+/** Old chapter fragments point to the corresponding shorter, revised section. */
+export function parseArticleHeadingAliases(value: unknown): ArticleHeadingAliases | undefined {
+  if (value == null) return undefined;
+  if (typeof value !== "object" || Array.isArray(value)) throw new Error("Article headingAliases must be an ID-to-ID mapping.");
+  const valid = (id: unknown): id is string => typeof id === "string" && /^kapitola-[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*$/u.test(id);
+  const entries = Object.entries(value);
+  for (const [alias, target] of entries) {
+    if (!valid(alias) || !valid(target) || alias === target) throw new Error("Article headingAliases contains an invalid alias or target.");
+  }
+  return Object.freeze(Object.fromEntries(entries));
+}
+
+/** Validate against every rendered heading, including nested H3–H6 sections. */
+export function resolveArticleHeadingAliases(tree: Root, aliases?: ArticleHeadingAliases): ReadonlyMap<string, readonly string[]> {
+  const ids = new Set<string>();
+  const byTarget = new Map<string, string[]>();
+  function visit(node: Nodes) {
+    if (node.type === "heading" && typeof node.data?.hProperties?.id === "string") ids.add(node.data.hProperties.id);
+    if ("children" in node) node.children.forEach(visit);
+  }
+  visit(tree);
+  for (const [alias, target] of Object.entries(aliases ?? {})) {
+    if (ids.has(alias) || !ids.has(target)) throw new Error("Article headingAliases collides with a heading or references a missing target.");
+    byTarget.set(target, [...(byTarget.get(target) ?? []), alias]);
+  }
+  return byTarget;
+}
 
 /** Optional stable chapter IDs for a translated or renamed heading. */
 export function parseArticleHeadingIds(value: unknown): ArticleHeadingIds | undefined {
@@ -38,6 +67,17 @@ function headingText(node: Nodes): string {
   if ("children" in node) return node.children.map(headingText).join("");
   if ("value" in node) return node.value;
   return "";
+}
+
+/** Keep a separate summary only when it adds something to the opening paragraph. */
+export function distinctArticleSummary(tree: Root, excerpt = ""): string {
+  const normalize = (text: string) => text.normalize("NFC").replace(/\s+/gu, " ").trim();
+  const summary = normalize(excerpt);
+  if (!summary) return "";
+  const opening = tree.children.find(node => node.type !== "definition");
+  if (opening?.type !== "paragraph") return excerpt;
+  const text = normalize(headingText(opening));
+  return text === summary || text.startsWith(summary + " ") ? "" : excerpt;
 }
 
 /** Runs in the same Markdown parse as rendering: fences, links and Setext work too. */

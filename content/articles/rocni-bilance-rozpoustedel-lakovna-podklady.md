@@ -1,53 +1,57 @@
 ---
-title: "Bilance rozpouštědel v lakovně"
-slug: rocni-bilance-rozpoustedel-lakovna-podklady
-excerpt: "Jak připravit spotřeby, složení přípravků a provozní podklady pro roční bilanci organických rozpouštědel v lakovně."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-co-bilance-sleduje":"kapitola-kdy-muze-byt-bilance-povinna","kapitola-nakup-zasoby-a-spotreba":"kapitola-kdy-muze-byt-bilance-povinna","kapitola-jednotky-a-slozeni-pripravku":"kapitola-co-z-bilance-provozovatel-zjisti","kapitola-technologie-a-vyduchy":"kapitola-bezne-nesrovnalosti","kapitola-prepocet-toc-na-voc":"kapitola-proc-se-rozlisuji-toc-a-voc","kapitola-priprava-vstupnich-dat":"kapitola-proc-se-rozlisuji-toc-a-voc","kapitola-podklady-pro-objednavku":"kapitola-co-resit-pri-zmene-lakovny"}
+title: "Bilance rozpouštědel v lakovně: kdy ji řešit"
+slug: "rocni-bilance-rozpoustedel-lakovna-podklady"
+excerpt: "Co roční bilance vypovídá o lakovně, jak souvisí s emisemi VOC a proč se liší nákup barev od skutečné spotřeby rozpouštědel."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-11-23"
-topic: Emise
-heroImage: /uploads/poradna-2026/bilance-rozpoustedel-cista.webp
+topic: "Emise"
+heroImage: "/uploads/poradna-2026/bilance-rozpoustedel-cista.webp"
 ---
 
-Při přípravě roční bilance si nejprve vymezte zdroj a období, za které budete rozpouštědla evidovat. U lakovny se hodí soupis nátěrových hmot, ředidel, tvrdidel a přípravků k čištění. K jednotlivým položkám přiřaďte množství použité ve zdroji, jednotku a podklad k obsahu organických rozpouštědel.
+V lakovně vstupují organická rozpouštědla do výroby v barvách, ředidlech, tvrdidlech i čisticích přípravcích. Roční bilance zachycuje jejich vstupy a výstupy. Provozovateli pomáhá doložit příslušné emisní požadavky a podklady k evidenci.
 
-## Co bilance sleduje
+## Kdy může být bilance povinná
 
-Bilance zachycuje, kolik organických rozpouštědel vstoupilo do zdroje a jakými cestami jej opustila. Postup stanoví [příloha č. 5 část IV vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415?odkazId=39990969). Použitelnost pro Vaši lakovnu se posuzuje podle zařazení zdroje, příslušných požadavků a povolení provozu. Příloha rozlišuje například rozpouštědla ve výduchu, ve shromážděném odpadu a další toky podle technologie.
+Použitelnost vychází ze zařazení technologie, vyhlášky č. 415/2012 Sb. a podmínek povolení provozu. Pravidla roční hmotnostní bilance organických rozpouštědel stanoví příloha č. 5. Konkrétní rozsah se posuzuje pro daný zdroj.
 
-## Nákup, zásoby a spotřeba
+Bilance může souviset s prokazováním emisních požadavků, fugitivních emisí a roční evidencí. Není totožná s protokolem z měření jednoho výduchu.
 
-Srovnejte nákupní a skladové údaje za stejné období. Pokud jste část barev nakoupili v prosinci a použili až v lednu, pro bilanci je důležité, kdy a kde materiál vstoupil do technologie. Samostatně evidujte interně regenerované a znovu použité rozpouštědlo.
+## Co z bilance provozovatel zjistí
 
-| Podklad | Co dohledat |
+Rozpouštědla mohou odcházet odpadním plynem, v odpadech nebo jinými cestami podle technologie. Část může být regenerována či jinak zachycena. Výpočet vyhodnocuje příslušné toky podle použitelného postupu.
+
+Pro vedení lakovny může být přehled užitečný i při porovnání výrobních režimů, materiálů a účinnosti opatření. Odborné bilanční výpočty zajišťuje zpracovatel.
+
+## Běžné nesrovnalosti
+
+| Situace | Proč ovlivňuje údaje |
 | --- | --- |
-| Přípravky | Názvy, skladové kódy a dokumentaci k používanému výrobku |
-| Množství | Spotřebu podle zdroje a období, včetně jednotek |
-| Zásoby a přesuny | Podklady k rozdílům mezi nákupem a spotřebou |
-| Složení | Údaje o obsahu organických rozpouštědel a případně hustotě |
-| Výstupy | Podklady k emisím ve výduchu, odpadům a dalším tokům podle technologie |
-| Regenerace | Množství interně regenerovaného a znovu použitého rozpouštědla |
+| Nákup na konci roku zůstane ve skladu | Nákup a použití v technologii spadají do jiného období |
+| Střídání nátěrových systémů | Mění se obsah rozpouštědel |
+| Čištění je vedeno odděleně | Čistidla mohou patřit do příslušných vstupů zdroje |
+| Společné zásoby více provozů | Je potřeba správné přiřazení |
+| Změna odsávání nebo odlučování | Mění se relevantní výstupy a provozní podmínky |
 
-## Jednotky a složení přípravků
+## Proč se rozlišují TOC a VOC
 
-Když evidujete spotřebu v litrech a obsah rozpouštědel máte v hmotnostních procentech, pro přepočet pomůže hustota přípravku. Pokud dokumentace uvádí jen rozmezí, předejte i toto rozmezí. Podle účelu výpočtu upřesníme, který údaj použít nebo co vyžádat od dodavatele.
+TOC vyjadřuje celkový organický uhlík. VOC označuje těkavé organické látky. Při použití výsledku měření pro odpovídající bilanci nebo poplatkové údaje je nutné respektovat příslušný způsob vyjádření a pravidla přepočtu.
 
-## Technologie a výduchy
+Zpracovatel posoudí dokumentaci k výrobkům, měření a skutečnému provozu. Provozovatel mu poskytne dostupné evidenční údaje; nemusí sám stanovovat výpočetní metodiku.
 
-Do jednoduchého schématu zakreslete lakování, sušení, čištění, odsávání a výduchy. Označení výduchů porovnejte s povolením a protokoly z měření. Pokud se odsávání nebo technologie během roku měnily, doplňte datum a popis změny.
+## Co řešit při změně lakovny
 
-## Přepočet TOC na VOC
+Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření.
 
-TOC vyjadřuje celkový organický uhlík; VOC jsou těkavé organické látky. Pro bilanci pracujeme s množstvím organických rozpouštědel vyjádřeným jako VOC. Je-li údaj z výduchu uveden jako TOC, postupuje se podle [§ 12 odst. 4 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415?odkazId=39990969) podle toho, zda je známé složení měřených emisí. K výpočtu přiložte celý protokol s jednotkami a referenčními podmínkami.
+U NATURCHEMu připravíme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci pro ISPOP](/sluzby/ispop/) podle Vašeho zdroje.
 
-## Příprava vstupních dat
+[Posoudit bilanci lakovny](/kontakt/?service=ISPOP#poptavkovy-formular).
 
-Jeden pracovní přehled mohou připravit společně sklad, výroba a podnikový ekolog. Doporučujeme uvést, odkud pochází každý údaj. Umožní to dohledat, zda šlo například o nákup, výdej ze skladu, spotřebu v lakovně nebo předání odpadu.
+## Zdroje
 
-## Podklady pro objednávku
-
-Pošlete identifikaci zdroje, období, povolení, poslední bilanci a dostupné údaje o spotřebě a výstupech. Pokud potřebujete také souhrnnou provozní evidenci (SPE), uveďte to v zadání. Pro přípravu hlášení zveřejňuje ČHMÚ [návody k ISPOP a SPE](https://www.chmi.cz/kvalita-ovzdusi/emise-a-zdroje-znecistovani-ovzdusi/souhrnna-provozni-evidence-stacionarnich-zdroju/ispop-hlaseni-navody-pomucky).
-
-Zajišťujeme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci a hlášení ISPOP](/sluzby/ispop/). [Poslat podklady k bilanci lakovny](/kontakt/#poptavkovy-formular).
+- [Vyhláška č. 415/2012 Sb., příloha č. 5 a § 12](https://e-sbirka.gov.cz/sb/2012/415).
+- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201).
+- [MŽP: vztah VOC, TOC a poplatkových období](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf).
 
 *Úvodní fotografie: ilustrační snímek lakovací technologie z fototéky NATURCHEM.*

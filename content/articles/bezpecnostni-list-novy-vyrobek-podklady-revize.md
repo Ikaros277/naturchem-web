@@ -1,62 +1,61 @@
 ---
-title: "Nový bezpečnostní list: podklady a revize"
-slug: bezpecnostni-list-novy-vyrobek-podklady-revize
-excerpt: "Kdy pro novou chemickou směs potřebujete bezpečnostní list, jaké podklady připravit a kdy dodavatel poskytuje odběratelům aktualizovanou verzi."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-novy-bezpecnostni-list-nebo-revize":"kapitola-kdy-se-bezpecnostni-list-poskytuje","kapitola-podklady-pro-zpracovani":"kapitola-kdy-se-bezpecnostni-list-poskytuje","kapitola-posouzeni-vysledne-smesi":"kapitola-vlastni-smes-a-preprodej-vyrobku","kapitola-soulad-s-etiketou":"kapitola-kdy-je-potreba-revize","kapitola-podklady-pro-revizi":"kapitola-kdy-je-potreba-revize","kapitola-co-zadat-do-poptavky":"kapitola-na-co-firmy-pri-zavadeni-vyrobku-narazeji","kapitola-odborne-zdroje":"kapitola-co-zajistujeme"}
+title: "Bezpečnostní list: kdy jej firma potřebuje"
+slug: "bezpecnostni-list-novy-vyrobek-podklady-revize"
+excerpt: "Kdy musí dodavatel poskytnout bezpečnostní list, co řešit u vlastní chemické směsi a při jakých změnách je potřeba aktualizace."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-10-26"
-updatedAt: "2026-11-05"
-topic: Chemická legislativa
-heroImage: /uploads/poradna-2026/bezpecnostni-list.webp
+updatedAt: "2026-11-19"
+topic: "Chemická legislativa"
+heroImage: "/uploads/poradna-2026/bezpecnostni-list.webp"
 ---
 
-Pokud uvádíte vlastní chemickou směs na trh, začněte ověřením, zda k ní máte poskytovat bezpečnostní list. Povinnost se podle [čl. 31 nařízení REACH](https://eur-lex.europa.eu/eli/reg/2006/1907) vztahuje mimo jiné na směsi klasifikované jako nebezpečné podle CLP. U některých směsí, které jako nebezpečné klasifikované nejsou, dodavatel list poskytuje na vyžádání.
+Vyrábíte vlastní čisticí prostředek, lepidlo nebo nátěrovou hmotu? Při dodávání chemických výrobků zákazníkům řešíte jejich klasifikaci, označení i informace pro bezpečné používání. Bezpečnostní list shrnuje nebezpečné vlastnosti výrobku a podmínky, za kterých s ním mohou odběratelé bezpečně pracovat.
 
-## Nový bezpečnostní list nebo revize
+## Kdy se bezpečnostní list poskytuje
 
-Pro novou směs posoudíme její aktuální složení, dostupné údaje a zamýšlená použití. Pokud list už máte, při revizi vycházíme z něj a z přehledu změn od posledního vydání. Může jít například o nového dodavatele suroviny, změnu receptury nebo doplnění způsobu použití. Podle povahy změny upřesníme, které části je třeba přepracovat.
+Povinnost stanoví článek 31 nařízení REACH. Vztahuje se mimo jiné na látky a směsi klasifikované jako nebezpečné podle CLP. U některých směsí bez klasifikace nebezpečnosti vzniká nárok na list na vyžádání, pokud splňují podmínky tohoto článku.
 
-## Podklady pro zpracování
+U dodávek široké veřejnosti má REACH zvláštní pravidlo: jestliže jsou uživatelům poskytnuty dostatečné informace pro bezpečné používání, list se automaticky poskytovat nemusí. Následný uživatel nebo distributor si jej za podmínek článku 31 může vyžádat. Rozhoduje tedy výrobek, jeho nebezpečnost a komu jej dodáváte.
 
-| Podklad | Co připravit |
+Při dodávání na český trh se poskytuje česká verze. Rozsah a strukturu dokumentu stanoví příloha II REACH. List má 16 oddílů.
+
+## Vlastní směs a přeprodej výrobku
+
+| Situace firmy | Co je podstatné |
 | --- | --- |
-| Výrobek | Obchodní název, forma výrobku, údaje o dodavateli a trhy, na kterých bude výrobek dodáván |
-| Použití | Kdo s výrobkem pracuje, k čemu slouží a jak se aplikuje |
-| Složení | Identifikace a zastoupení složek podle aktuální receptury |
-| Údaje o surovinách | Bezpečnostní listy dodavatelů a další dostupné informace |
-| Vlastnosti směsi | Technický list a dostupné výsledky zkoušek |
-| Dosavadní dokumentace | Stávající bezpečnostní list, etiketa a stručný přehled změn |
+| Vyrábíte vlastní směs | Posouzení jejího složení, vlastností, použití a klasifikace |
+| Výrobek dodáváte pod vlastní značkou | Odpovídající identifikace výrobku a dodavatele, správné informace pro odběratele |
+| Dovážíte ze země mimo EU | Vyjasnění role dovozce a navazujících povinností podle REACH a CLP |
+| Distribuujete převzatý výrobek | Předávání odpovídajících informací v dodavatelském řetězci |
 
-Způsob bezpečného předání receptury s Vámi domluvíme předem.
+Bezpečnostní list suroviny poskytuje důležité údaje pro posouzení výsledného výrobku. Pro vlastní směs se však hodnotí její skutečné složení a vlastnosti. Převzetí cizího listu pod novým obchodním názvem může vést k nesouladu s dodávaným výrobkem.
 
-## Posouzení výsledné směsi
+## Kdy je potřeba revize
 
-Klasifikaci výsledné směsi posuzujeme podle CLP. Použitelné podklady závisí na třídě nebezpečnosti. Například při posouzení hořlavosti kapalné směsi mohou být důležité dostupné zkušební údaje o bodu vzplanutí. Listy jednotlivých surovin poskytují údaje o složkách; klasifikaci výrobku stanovujeme pro směs v podobě, v jaké ji dodáváte.
+REACH nestanoví jednotnou pravidelnou „dobu platnosti“ všech bezpečnostních listů. Dodavatel je aktualizuje bez prodlení zejména při získání nových informací o nebezpečnosti nebo řízení rizik, při udělení či zamítnutí povolení a při uložení omezení podle REACH.
 
-## Soulad s etiketou
+V případech podle čl. 31 odst. 9 se datovaná aktualizace bezplatně předává také odběratelům, kterým dodavatel výrobek dodal v předchozích 12 měsících. Důvodem k odbornému přezkoumání může být také změna receptury, suroviny nebo klasifikace.
 
-K návrhu bezpečnostního listu přiložte etiketu. Porovnáme identifikaci výrobku a dodavatele a ověříme, že údaje o nebezpečnosti odpovídají klasifikaci směsi. Pokud směs podléhá povinnosti oznámení toxikologickým střediskům, patří oznámení a práce s jednoznačným identifikátorem složení (UFI) do samostatného kroku podle přílohy VIII CLP.
+## Na co firmy při zavádění výrobku narážejí
 
-## Podklady pro revizi
+**Změna suroviny.** Nový dodavatel může dodávat surovinu s odlišným složením nebo jinými údaji o nebezpečnosti. Je vhodné posoudit dopad na výslednou směs, etiketu a bezpečnostní list ještě před další dodávkou.
 
-Podle čl. 31 odst. 9 REACH dodavatel bezpečnostní list aktualizuje bez prodlení, když:
+**Rozpor mezi etiketou a listem.** Oba dokumenty musí vycházet ze stejné identifikace a klasifikace výrobku. Odlišné názvy, výstrahy nebo údaje o dodavateli komplikují používání i kontrolu.
 
-- získá nové údaje o nebezpečnosti nebo informace, které mohou ovlivnit opatření k řízení rizik;
-- je uděleno nebo zamítnuto povolení podle REACH;
-- je uloženo omezení podle REACH.
+**UFI a oznámení toxikologickým střediskům.** Pro směsi spadající do přílohy VIII CLP je třeba řešit také toto oznámení. Bezpečnostní list a oznámení jsou samostatné povinnosti se vzájemně souvisejícími údaji.
 
-V těchto případech dodavatel datovanou revizi poskytuje bezplatně také odběratelům, kterým látku nebo směs dodal v předchozích 12 měsících. Pro přípravu revize nám pomůže poslední používaná verze listu, nové podklady a datum změny.
+## Co zajišťujeme
 
-## Co zadat do poptávky
+Zpracujeme [nové bezpečnostní listy i jejich revize](/sluzby/bezpecnostni-listy/). Pro posouzení rozsahu potřebujeme znát typ výrobku, způsob použití a země dodání. U revize využijeme stávající list a informace o změnách. Předání receptury a dalších citlivých údajů domluvíme individuálně.
 
-Uveďte počet výrobků, zda jde o látky nebo směsi, země dodání a požadovaný termín. Pokud je k dispozici stávající list, popište stručně důvod revize. U nového výrobku pro první kontakt stačí informace o typu směsi a jejím použití.
+[Poptat bezpečnostní list](/kontakt/?service=Bezpe%C4%8Dnostn%C3%AD%20listy#poptavkovy-formular).
 
-[Poptat nový bezpečnostní list nebo revizi](/kontakt/?service=Bezpe%C4%8Dnostn%C3%AD%20listy#poptavkovy-formular). Rozsah služby najdete na stránce [bezpečnostní listy](/sluzby/bezpecnostni-listy/).
+## Zdroje
 
-## Odborné zdroje
-
-- [Nařízení REACH: čl. 31 a příloha II](https://eur-lex.europa.eu/eli/reg/2006/1907) a [nařízení (EU) 2020/878 k příloze II](https://eur-lex.europa.eu/eli/reg/2020/878/oj).
-- [Nařízení CLP: klasifikace, označování a příloha VIII](https://eur-lex.europa.eu/eli/reg/2008/1272).
-- [ECHA: pokyny k sestavení bezpečnostního listu](https://echa.europa.eu/cs/-/guidance-on-the-compilation-of-safety-data-sheets) a [přezkoumání klasifikace směsi](https://echa.europa.eu/en/support/mixture-classification/review-the-classification).
+- [REACH: článek 31 a příloha II](https://eur-lex.europa.eu/eli/reg/2006/1907).
+- [Nařízení (EU) 2020/878: požadavky na bezpečnostní listy](https://eur-lex.europa.eu/eli/reg/2020/878/oj).
+- [CLP: klasifikace, označování a příloha VIII](https://eur-lex.europa.eu/eli/reg/2008/1272).
 
 *Úvodní fotografie: ilustrační snímek z fototéky NATURCHEM.*

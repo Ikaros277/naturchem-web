@@ -47,7 +47,9 @@ async function main() {
   }
   locale = "cs";
   const article = fs.readFileSync(path.join(root, "content/articles/mereni-vibraci-ridicu-vzv-priprava-smeny.md"), "utf8");
-  const inquiry = article.match(/\[Pošlete nám zadání\]\(([^)]+)\)/)[1];
+  const inquiryMatch = article.match(/\[[^\]]+\]\((\/kontakt\/\?[^)]+#poptavkovy-formular)\)/);
+  assert.ok(inquiryMatch, "Keep the contextual inquiry, independently of its editorial label");
+  const inquiry = inquiryMatch[1];
   const prefill = readContactUrlPrefill(new URL(inquiry, "https://www.naturchem.cz").search);
   assert.deepEqual(prefill.initialServices, ["Měření vibrací"]);
   assert.equal(prefill.initialMessage, "Poptávám měření celkových vibrací řidičů VZV.");

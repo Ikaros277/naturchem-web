@@ -66,7 +66,7 @@ async function main() {
     }
   }
   const article = fs.readFileSync(path.join(root, "content/articles/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu.md"), "utf8");
-  assert.ok(article.includes("[Měření mikroklimatu na pracovišti](/sluzby/mereni-mikroklimatu/)"));
+  assert.match(article, /\[[^\]]+\]\(\/sluzby\/mereni-mikroklimatu\/\)/, "Keep the contextual link to the indexed microclimate service without freezing its editorial label");
   assert.ok(article.includes('publishedAt: "2026-06-16"'), "Do not falsely refresh publication dates");
   console.log("PASS service search intent: Czech-specific answers, matching JSON-LD, indexed URLs, exact inquiry context and localized fallback");
 }

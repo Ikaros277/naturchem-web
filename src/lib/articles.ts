@@ -9,7 +9,7 @@ import type { Locale } from "@/lib/i18n/locales";
 import { defaultLocale, locales } from "@/lib/i18n/locales";
 import type { PoradnaTopic } from "@/lib/poradna-topic";
 import { resolveArticleTopic } from "@/lib/poradna-topic";
-import { parseArticleHeadingIds, type ArticleHeadingIds } from "@/lib/article-reading";
+import { parseArticleHeadingIds, parseArticleHeadingAliases, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
 
 function articlesDirectoryForLocale(locale: Locale): string {
   const subdir =
@@ -29,6 +29,7 @@ export type Article = {
   author?: string;
   heroImage?: string;
   headingIds?: ArticleHeadingIds;
+  headingAliases?: ArticleHeadingAliases;
   /** Explicit frontmatter status; drafts stay private regardless of publishedAt. */
   status: ArticleStatus;
   body: string;
@@ -44,6 +45,7 @@ type ArticleFrontmatter = {
   author?: string;
   heroImage?: string;
   headingIds?: unknown;
+  headingAliases?: unknown;
   status?: unknown;
 };
 
@@ -94,6 +96,7 @@ function toArticle(fileSlug: string, fileContents: string): Article {
     author: data.author || "NATURCHEM",
     heroImage: typeof data.heroImage === "string" ? data.heroImage.trim() || undefined : undefined,
     headingIds: parseArticleHeadingIds(data.headingIds),
+    headingAliases: parseArticleHeadingAliases(data.headingAliases),
     status,
     body: normalizeMarkdownBody(parsed.content)
   };

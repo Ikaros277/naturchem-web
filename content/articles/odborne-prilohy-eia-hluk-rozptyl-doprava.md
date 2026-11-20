@@ -1,50 +1,53 @@
 ---
-title: "Odborné přílohy EIA: hluk, rozptyl a doprava"
-slug: odborne-prilohy-eia-hluk-rozptyl-doprava
-excerpt: "Jak připravit společné podklady pro hlukovou a rozptylovou studii k EIA. Co sjednotit v projektu, dopravě, variantách a navrhovaných opatřeních."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-rozsah-odbornych-priloh":"kapitola-proc-eia-potrebuje-odborne-studie","kapitola-spolecne-zadani-studii":"kapitola-proc-eia-potrebuje-odborne-studie","kapitola-dopravni-udaje":"kapitola-co-jednotlive-podklady-objasni","kapitola-navrhovana-opatreni":"kapitola-co-znamenaji-podminky-vysledku","kapitola-zmeny-projektu":"kapitola-kdy-je-potreba-aktualizace","kapitola-podklady-pro-objednavku":"kapitola-co-jednotlive-podklady-objasni"}
+title: "Studie k EIA: hluk, ovzduší a doprava"
+slug: "odborne-prilohy-eia-hluk-rozptyl-doprava"
+excerpt: "Proč se k průmyslovému záměru zpracovávají odborné studie, co jejich výsledky znamenají a kdy se mají aktualizovat."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-12-07"
-topic: EIA a povolování
-heroImage: /uploads/poradna-2026/prilohy-eia.webp
+topic: "EIA a povolování"
+heroImage: "/uploads/poradna-2026/prilohy-eia.webp"
 ---
 
-Hlukovou a rozptylovou studii pro posuzování vlivů na životní prostředí (EIA) je dobré zadat ze stejné verze projektu. Provozní doba, kapacita a dopravní obsluha se promítají do více příloh. Když se projekt mění, společný přehled pomůže určit, které výpočty mají zpracovatelé aktualizovat.
+**Zařazení záměru od 1. prosince 2026:** [novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) mění vybrané kapacitní prahy v příloze č. 1 zákona EIA. Potřebnost posuzování se určuje podle příslušného znění a přechodných pravidel. Rozsah odborných studií pak vychází z konkrétních vlivů investice.
 
-## Rozsah odborných příloh
+## Proč EIA potřebuje odborné studie
 
-Náležitosti oznámení záměru stanoví [§ 6 a příloha č. 3 zákona č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100). Hluková nebo rozptylová studie dodává podklad pro hodnocení konkrétního vlivu. Rozsah odborných podkladů se odvíjí od povahy záměru, jeho umístění a fáze řízení. U dokumentace EIA, pokud se zpracovává, upravuje náležitosti příloha č. 4.
+Při posuzování investice se hodnotí vlivy na životní prostředí a veřejné zdraví. U průmyslových areálů a odpadových zařízení bývají důležité hluk, kvalita ovzduší a doprava.
 
-Ujasněte si, zda potřebujete samostatné výpočty pro koordinátora, nebo zpracování celého oznámení včetně zapracování výsledků. Rozsah lze upřesnit podle dostupných podkladů a případného požadavku příslušného úřadu.
+Odborné studie vysvětlují konkrétní vlivy a účinek navržených opatření. Rozsah příloh závisí na typu záměru, lokalitě a fázi posuzování.
 
-## Společné zadání studií
+## Co jednotlivé podklady objasní
 
-| Údaj | Co předat zpracovatelům |
-| --- | --- |
-| Situace | Aktuální výkres s budovami, zařízeními a komunikacemi |
-| Kapacita | Stávající a navrhovaný stav, jednotky a fáze projektu |
-| Provozní doba | Směny, provoz v noci a souběh zařízení |
-| Doprava | Počet jízd, rozdělení vozidel, trasy a denní doba |
-| Varianty a opatření | Popis změn mezi variantami a opatření, se kterými se počítá |
+| Podklad | Význam pro investora |
+|---|---|
+| Hluková studie | Posoudí provoz vůči chráněným prostorům a případná protihluková opatření. |
+| Rozptylová studie | Vyhodnotí příspěvek emisí ke kvalitě ovzduší v okolí. |
+| Dopravní podklady | Popíší obsluhu záměru, která ovlivňuje také hluk a emise. |
+| Další odborná hodnocení | Řeší vodu, přírodu a další dotčené oblasti podle lokality. |
 
-Každý odborný výpočet použije ty vstupy, které odpovídají jeho zadání. Společný přehled pomáhá dohledat, že se hodnotí stejná verze projektu.
+**Žádná jednotná sada příloh neplatí pro všechny záměry.** Jiný rozsah může mít sklad, lakovna nebo recyklační středisko.
 
-## Dopravní údaje
+## Co znamenají podmínky výsledku
 
-Uveďte, zda počet vyjadřuje jednotlivé příjezdy, odjezdy, nebo jejich součet. Jeden příjezd a jeden odjezd jsou dva pohyby vozidla. K počtům připojte druh vozidel, trasy a rozložení mezi den a noc. Samostatně popište výstavbu a budoucí provoz, pokud se jejich doprava posuzuje.
+Pokud studie vychází například z denního provozu, navržené clony nebo určitého rozsahu dopravy, tyto předpoklady jsou důležité pro její závěr.
 
-## Navrhovaná opatření
+Investor potřebuje vědět, jaká opatření mají být součástí projektu a provozu. Jejich podoba musí odpovídat posouzené variantě a případným podmínkám navazujících rozhodnutí.
 
-Pokud hluková studie počítá s clonou, zakreslete její polohu a výšku také do projektu. Při změně těchto parametrů může být potřeba přepočítat výsledek. U dalších opatření postupujte obdobně: ve studii, v projektu a v oznámení používejte stejný popis řešení.
+## Kdy je potřeba aktualizace
 
-## Změny projektu
+Přesun hlučného zařízení, jiný výduch, noční provoz nebo vyšší kapacita mohou změnit vliv záměru. Při změně projektu je proto vhodné ověřit použitelnost již připravených studií.
 
-U nové verze situace uveďte datum a stručný soupis změn. Například při přesunu výduchu nebo změně trasy nákladních vozidel může být dotčeno více podkladů. Zpracovatelé pak mohou určit, které závěry zůstávají použitelné a kde je potřeba aktualizovat výpočet.
+U více zpracovatelů pomáhá koordinace: jednotlivé podklady mají popisovat stejný provoz. Tu řeší odborný tým s projektantem a investorem.
 
-## Podklady pro objednávku
+## Co zajistí NATURCHEM
 
-Pošlete situaci, technický popis, provozní režimy, dopravu a přehled již objednaných studií. Pokud máte vyjádření úřadu nebo závěr zjišťovacího řízení, přiložte jeho úplné znění.
+Zpracováváme [odborné přílohy](/sluzby/technicke-prilohy/) i [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/). Pomůžeme určit potřebný rozsah a návaznost na Váš projekt. [Kontaktujte nás s popisem investice](/kontakt/).
 
-Zpracováváme [odborné přílohy](/sluzby/technicke-prilohy/) i [oznámení záměru](/sluzby/zjistovaci-rizeni-eia/). [Poslat společné zadání projektu](/kontakt/?service=EIA%20a%20ozn%C3%A1men%C3%AD%20z%C3%A1m%C4%9Bru#poptavkovy-formular).
+*Úvodní fotografie je ilustrační snímek průmyslového záměru z fototéky NATURCHEM.*
 
-*Úvodní fotografie: ilustrační snímek průmyslového záměru z fototéky NATURCHEM.*
+### Právní podklady
+
+- [Zákon č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100), zejména přílohy č. 3 a 4.
+- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) a [nařízení vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272).

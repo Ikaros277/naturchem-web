@@ -1,54 +1,58 @@
 ---
-title: "Podání ISPOP za firmu: podklady a zmocnění"
-slug: podani-ispop-za-firmu-zmocneni-podklady
-excerpt: "Jak připravit evidenci pro externího zpracovatele, vymezit zmocnění v CRŽP a zkontrolovat výsledek podání v ISPOP."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-rozsah-sluzby":"kapitola-kdy-firme-vznika-povinnost","kapitola-vstupni-podklady":"kapitola-kdy-firme-vznika-povinnost","kapitola-zastoupeni-v-crzp":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-kontrola-udaju":"kapitola-jak-funguje-zastupovani","kapitola-kontrola-doruceni-a-stavu-hlaseni":"kapitola-jak-funguje-zastupovani","kapitola-zmena-zpracovatele":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-podklady-pro-objednavku":"kapitola-jak-vam-pomuzeme"}
+title: "Hlášení ISPOP: povinnosti a externí zpracování"
+slug: "podani-ispop-za-firmu-zmocneni-podklady"
+excerpt: "Kterých firem se ISPOP týká, jak funguje zastupování a co znamená odpovědnost za údaje při externím zpracování hlášení."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-12-21"
-topic: Legislativa
-heroImage: /uploads/poradna-2026/podani-ispop.webp
+topic: "Legislativa"
+heroImage: "/uploads/poradna-2026/podani-ispop.webp"
 ---
 
-Při předání hlášení externímu zpracovateli se domluvte na třech věcech: za koho a za jaké období se hlásí, kdo dodá údaje a kdo podání odešle. Pokud má zpracovatel hlášení podat za Vás, vyřešte zastoupení předem. Po podání si vyžádejte kopii hlášení a informaci o jeho stavu.
+ISPOP slouží k plnění vybraných ohlašovacích povinností v životním prostředí. Firma přes něj může podávat například hlášení související s ovzduším, odpady nebo vodami. To, zda má konkrétní hlášení podat, určuje příslušný předpis a její činnost.
 
-## Rozsah služby
+## Kdy firmě vzniká povinnost
 
-ISPOP je Integrovaný systém plnění ohlašovacích povinností v oblasti životního prostředí. To, který formulář firma podává, vychází z její činnosti a příslušného předpisu. Při objednávce rozlište kontrolu podkladů, vyplnění formuláře a podání za firmu. Pokud typ hlášení neznáte, pomůže popis provozu a kopie posledního podání.
+Existence provozovny sama neurčuje všechny formuláře a termíny. Posuzuje se konkrétní činnost, zdroj, nakládání a případné zákonné podmínky či prahy. Každá agenda má vlastní rozsah a lhůtu.
 
-## Vstupní podklady
+Nový zdroj, změna technologie nebo zahájení jiné činnosti mohou povinnosti změnit. Je vhodné vyhodnotit je současně s provozní změnou, nikoli vycházet pouze z loňského seznamu podání.
 
-Připravte údaje za období, kterého se hlášení týká. Poslední podání poslouží jako přehled provozoven a zdrojů. Pro nové hlášení doplňte aktuální údaje a změny od minulého období.
+## Co lze předat externímu zpracovateli
 
-| Podklad | Co připravit |
+Odborný zpracovatel může posoudit povinnosti, připravit hlášení a v rozsahu zmocnění je také podat. Firma dodává pravdivé údaje o své činnosti. Rozdělení úkolů má zahrnovat i řešení případných dotazů úřadu.
+
+| Oblast | Co má být dohodnuto |
 | --- | --- |
-| Ohlašovatel | IČO a kontakt na osobu odpovědnou za podklady |
-| Předmět hlášení | Identifikaci provozovny, zdroje nebo jiné jednotky podle formuláře |
-| Evidence | Údaje za příslušné období včetně jednotek |
-| Protokoly a výpočty | Dokumenty vztahující se k příslušnému zdroji nebo činnosti |
-| Změny | Nové nebo ukončené činnosti, změny kapacit a povolení |
+| Rozsah | Za které agendy, provozovny a období se služba zajišťuje |
+| Údaje | Kdo potvrdí výrobní a evidenční podklady |
+| Podání | Kdo hlášení odešle a na základě jakého zastoupení |
+| Doklady | Kdo převezme výstup a sleduje případné doplnění |
 
-## Zastoupení v CRŽP
+## Jak funguje zastupování
 
-Externí zmocněnec používá vlastní účet. Pro podání za jiný subjekt se v Centrálním registru životního prostředí (CRŽP) nastavuje zmocnění v rozsahu, který pokrývá daný typ hlášení. [Oficiální pokyny CRŽP](https://crzp.mzp.cz/portal/informace-pro-zmocnence-externisty-zastupujici-ohlasovatele-v-systemu-ispop-novy-vzor-plne-moci/) popisují postup a poskytují vzor plné moci. Přístupové údaje zůstávají u každého uživatele.
+Externí osoba používá vlastní účet a příslušné zmocnění v Centrálním registru životního prostředí. Rozsah musí pokrývat dané podání. Předání hesla firemního účtu není potřebným způsobem zastupování.
 
-Pokud má zmocněnec za povinný subjekt podat oznámení termínu nebo hlášení protokolu z jednorázového měření emisí, prověřte oprávnění pro příslušný formulář. Pokud ho stávající zmocnění v CRŽP nepokrývá, podává se nová žádost. Podle [pokynů provozovatele ISPOP k jednorázovým měřením](https://www.ispop.cz/informace-pro-zmocnence-jednorazove-mereni-emisi/) lze k žádosti přiložit původní plnou moc, pokud její rozsah tento úkon zahrnuje.
+U nových formulářů může být nutné posoudit, zda dosavadní zmocnění pokrývá také novou agendu. Oficiální pokyny CRŽP a ISPOP popisují konkrétní administrativní postupy.
 
-## Kontrola údajů
+## Běžné problémy a jejich řešení
 
-Dohodněte se, kdo potvrzuje výrobní údaje a evidenci, ze kterých hlášení vychází. U odchylek od předchozího roku připojte stručné vysvětlení, například spuštění nové linky nebo delší odstávku. Zpracovatel pak může údaje ověřit proti podkladům.
+**Od loňska se změnil provoz.** Zpracovatel potřebuje vědět o nových či zrušených zdrojích a změnách povolení. Ty mohou ovlivnit rozsah i obsah hlášení.
 
-## Kontrola doručení a stavu hlášení
+**Změnil se externí ekolog.** Je vhodné zajistit návaznost na poslední podání a otevřené požadavky. Oprávnění pro nové podání se vymezí odpovídajícím způsobem.
 
-Po odeslání zkontrolujte výsledek zpracování v ISPOP. Stav „Čeká na ověření“ podle [návodu ISPOP](https://www.ispop.cz/jak-ohlasit/) označuje podané hlášení, které čeká na ověření příslušným úřadem. Sledujte stav a případné požadavky na doplnění podle typu podání. Uložte kopii hlášení, evidenční číslo a dostupné potvrzení.
+**Systém potvrdil příjem.** Význam stavu hlášení závisí na agendě. Je potřeba sledovat případné požadavky na opravu či doplnění; technické přijetí samo nepotvrzuje věcnou správnost všech údajů.
 
-## Změna zpracovatele
+## Jak Vám pomůžeme
 
-Předejte novému zpracovateli poslední podání, jeho evidenční číslo a přehled otevřených požadavků. Určete, kdo bude sledovat stav dřívějších hlášení a kdo bude řešit případné doplnění. Zkontrolujte rozsah zmocnění pro následující podání.
+Zajistíme [zpracování i podání hlášení ISPOP](/sluzby/ispop/) v dohodnutém rozsahu. Pro první posouzení postačí popis činnosti a dostupné předchozí hlášení. Upřesníme potřebné podklady a zastupování.
 
-## Podklady pro objednávku
+[Poptat zpracování ISPOP](/kontakt/?service=ISPOP#poptavkovy-formular).
 
-Uveďte IČO, typ hlášení nebo popis činnosti, období a počet provozoven. Připojte poslední podání a přehled změn, pokud je máte. Zajišťujeme [zpracování i podání hlášení ISPOP](/sluzby/ispop/) v dohodnutém rozsahu.
+## Zdroje
 
-[Poslat zadání k hlášení ISPOP](/kontakt/?service=ISPOP#poptavkovy-formular).
+- [Zákon č. 25/2008 Sb.: ISPOP](https://e-sbirka.gov.cz/sb/2008/25).
+- [ISPOP: informace k ohlašování](https://www.ispop.cz/jak-ohlasit/).
+- [CRŽP: informace pro externí zmocněnce](https://crzp.mzp.cz/portal/informace-pro-zmocnence-externisty-zastupujici-ohlasovatele-v-systemu-ispop-novy-vzor-plne-moci/).
 
-*Úvodní fotografie: ilustrační snímek provozní technologie z fototéky NATURCHEM.*
+*Úvodní fotografie: ilustrační snímek z fototéky NATURCHEM.*

@@ -12,6 +12,9 @@
     "en",
     "de"
   ],
+  "cena-hlukove-studie-podklady-nabidka": [
+    "cs"
+  ],
   "cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu": [
     "cs",
     "en",
@@ -202,6 +205,9 @@
     "en",
     "de"
   ],
+  "mereni-osvetleni-skladu-regaly-expedice": [
+    "cs"
+  ],
   "mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs": [
     "cs",
     "en",
@@ -359,6 +365,9 @@
     "cs",
     "en",
     "de"
+  ],
+  "uhlikova-stopa-firmy-podklady-pro-odberatele": [
+    "cs"
   ],
   "vyjmenovany-stacionarni-zdroj-povoleni-provozu": [
     "cs",

@@ -1,193 +1,53 @@
 ---
-heroImage: /hero/generated-2026-09/odborny-posudek-clanek.webp
+headingAliases: {"kapitola-kdy-se-odborny-posudek-podle-zakona-o-ochrane-ovzdusi-resi":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-kdy-muze-odborny-posudek-pozadovat-krajsky-urad":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-co-odborny-posudek-resi":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-rozdil-mezi-odbornym-posudkem-a-rozptylovou-studii":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-co-musi-dodat-provozovatel-nebo-investor":"kapitola-kdy-se-predklada","kapitola-proc-nestaci-jen-technicky-list-zarizeni":"kapitola-posudek-studie-a-mereni","kapitola-typicke-chyby-v-podkladech":"kapitola-posudek-studie-a-mereni","kapitola-jak-odborny-posudek-pomaha-v-rizeni-s-krajskym-uradem":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-kdy-je-vhodne-resit-odborny-posudek-vcas":"kapitola-k-cemu-odborny-posudek-slouzi","kapitola-prakticky-postup-pro-provozovatele":"kapitola-co-od-vysledku-ocekavat","kapitola-shrnuti":"kapitola-co-od-vysledku-ocekavat"}
+heroImage: "/hero/generated-2026-09/odborny-posudek-clanek.webp"
 title: "Odborný posudek ovzduší: kdy je potřeba"
-slug: odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat
-excerpt: 'Odborný posudek podle zákona o ochraně ovzduší je důležitým podkladem při povolování nových stacionárních zdrojů, změnách provozu a komunikaci s krajským úřadem. Typicky se řeší u zdrojů uvedených v příloze č. 2 zákona o ochraně ovzduší, například u kotelen, lakoven, spalovacích zařízení, technologických linek nebo jiných průmyslových zdrojů emisí.'
-author: NATURCHEM
+slug: "odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat"
+excerpt: "K čemu slouží odborný posudek při povolování technologie, jak se liší od rozptylové studie a co potřebuje investor vědět."
+author: "NATURCHEM"
 publishedAt: "2025-07-11"
-topic: EIA a povolování
+topic: "EIA a povolování"
+updatedAt: "2026-11-19"
 ---
-## Kdy se odborný posudek podle zákona o ochraně ovzduší řeší
 
-Odborný posudek se v praxi řeší zejména tehdy, když provozovatel, investor nebo projektant připravuje nový stacionární zdroj znečišťování ovzduší, změnu stávajícího zdroje nebo žádost o povolení provozu.
+## K čemu odborný posudek slouží
 
-Typicky se může jednat například o:
+Odborný posudek podle zákona o ochraně ovzduší hodnotí technologii z hlediska vzniku emisí a požadavků na její provoz. Pomáhá určit zařazení zdroje, vhodnost navržených opatření a podmínky pro povolení.
 
-- novou kotelnu nebo spalovací zdroj,
-- lakovnu nebo technologii s použitím organických rozpouštědel,
-- sušárnu, tavicí zařízení nebo ohřívací technologii,
-- filtrační zařízení a technologický výduch,
-- zařízení na zpracování odpadů,
-- recyklační provoz,
-- výrobní nebo průmyslovou linku,
-- změnu kapacity, paliva, suroviny nebo technologie,
-- doplnění podkladů požadovaných krajským úřadem.
+Setkáte se s ním například při přípravě kotelny, lakovny, recyklační linky nebo změny výrobní technologie. **Posudek připravuje osoba s odpovídající autorizací Ministerstva životního prostředí.**
 
-Odborný posudek není jen formální příloha. Má krajskému úřadu doložit, jaký zdroj má být provozován, jaké bude mít emise, jaké emisní limity a technické podmínky se na něj mají vztahovat a zda je navržený provoz z hlediska ochrany ovzduší přijatelný.
+## Kdy se předkládá
 
-## Kdy může odborný posudek požadovat krajský úřad
+Základní pravidla a výjimky stanoví § 11 zákona č. 201/2012 Sb. Posudek se uplatňuje v příslušných povolovacích postupech u vyjmenovaných zdrojů. Potřeba závisí také na tom, zda jde o nový zdroj nebo změnu již povoleného provozu.
 
-Krajský úřad může odborný posudek požadovat zejména u zdrojů uvedených v příloze č. 2 zákona o ochraně ovzduší. V praxi jde především o situace, kdy se vydává závazné stanovisko nebo povolení provozu, případně se mění již vydané povolení provozu.
+U některých změn bez navýšení projektovaného výkonu či kapacity a bez zvýšení emisí se uplatní výjimka. Zvláštní posouzení vyžaduje například stanovení technické podmínky nahrazující specifický emisní limit.
 
-Odborný posudek se může řešit zejména v těchto případech:
+Pro investora je důležité zjistit požadovaný rozsah příloh při přípravě záměru, aby podklady odpovídaly řízení, které bude vedeno.
 
-| Situace | Proč se odborný posudek řeší |
+## Posudek, studie a měření
+
+| Podklad | Jakou otázku řeší |
 |---|---|
-| Nový stacionární zdroj | Je nutné zařadit zdroj, popsat technologii, emise, limity a podmínky provozu |
-| Změna technologie | Úřad potřebuje posoudit, zda změna neovlivní emise nebo podmínky provozu |
-| Navýšení kapacity | Může dojít ke změně zařazení zdroje, emisních toků nebo povinných podkladů |
-| Změna paliva nebo suroviny | Může se změnit charakter emisí a požadavky na provoz |
-| Doplnění odlučovače nebo filtru | Posuzuje se účinnost technologie ke snižování emisí a podmínky jejího provozu |
-| Aktualizace povolení provozu | Je nutné sladit povolení se skutečným stavem provozu |
-| Výzva krajského úřadu | Úřad může požadovat doplnění posudku jako chybějící náležitost žádosti |
+| Odborný posudek | Jaká technologie se povoluje a za jakých podmínek může být provozována? |
+| Rozptylová studie | Jak se emise projeví v kvalitě ovzduší v okolí? |
+| Měření emisí | Jaké emise skutečně vypouští provozovaný zdroj v době měření? |
+| Provozní řád | Jaké technické a organizační podmínky má dodržovat obsluha? |
 
-U některých jednodušších změn nemusí být odborný posudek vždy nutný. Rozhodující je však konkrétní charakter zdroje, rozsah změny, zařazení podle zákona, podmínky povolení provozu a stanovisko příslušného úřadu.
+Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků.
 
-## Co odborný posudek řeší
+## Co ovlivňuje přípravu posudku
 
-Odborný posudek má především odborně popsat a vyhodnotit stacionární zdroj znečišťování ovzduší.
+Zpracování se opírá o technický popis, projektovanou kapacitu, používané suroviny a paliva, odsávání a opatření ke snižování emisí. U stávajícího provozu se vychází také z platného povolení a výsledků měření.
 
-Obvykle se v něm řeší zejména:
+Při investici se někdy během přípravy změní dodavatel, filtrace nebo poloha výduchu. Taková změna může zasáhnout podmínky posouzení. Je proto vhodné předat ji zpracovateli včas a sjednotit podklady s aktuálním projektem.
 
-- identifikace provozovatele a záměru,
-- účel zpracování posudku,
-- popis stávajícího a navrhovaného stavu,
-- zařazení zdroje podle zákona o ochraně ovzduší,
-- popis technologie a provozního režimu,
-- projektovaná kapacita, výkon nebo spotřeba,
-- používané suroviny, paliva nebo přípravky,
-- vznikající znečišťující látky,
-- výduchy, vzduchotechnika a zařízení ke snižování emisí,
-- návrh emisních limitů a podmínek provozu,
-- porovnání s požadavky právních předpisů,
-- případně vazba na BAT nebo nejlepší dostupná technická řešení,
-- závěr k přijatelnosti zdroje a doporučeným podmínkám provozu.
+## Co od výsledku očekávat
 
-Dobrý odborný posudek musí být srozumitelný nejen pro zpracovatele, ale hlavně pro úřad. Mělo by z něj být jasné, co se povoluje, jaký je skutečný nebo navržený stav technologie a jaké podmínky mají být v povolení provozu stanoveny.
+Posudek poskytne odborný podklad pro rozhodování úřadu. Vysvětlí použité zařazení a požadavky, které se mají promítnout do podmínek provozu. O vydání povolení rozhoduje příslušný úřad.
 
-## Rozdíl mezi odborným posudkem a rozptylovou studií
+V NATURCHEMu zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby [rozptylovou studii](/sluzby/rozptylove-studie/) či provozní řád. [Probereme s Vámi potřebné přílohy](/kontakt/).
 
-Odborný posudek a rozptylová studie spolu často souvisí, ale nejsou totéž.
+### Právní podklady
 
-Odborný posudek se zaměřuje především na samotný zdroj, technologii, emise, zařazení zdroje, emisní limity a podmínky provozu. Rozptylová studie hodnotí vliv emisí ze zdroje na kvalitu ovzduší v okolí.
-
-| Podklad | Co hlavně řeší | Typický účel |
-|---|---|---|
-| Odborný posudek | Zdroj, technologii, emise, limity, provozní podmínky a zařazení podle zákona | Podklad pro krajský úřad při povolování nebo změně zdroje |
-| Rozptylová studie | Imisní příspěvky zdroje v okolí a dopad na kvalitu ovzduší | Posouzení vlivu zdroje na okolní zástavbu a imisní situaci |
-| Měření emisí | Skutečné emise již provozovaného zdroje | Ověření plnění emisních limitů v provozu |
-| Provozní řád | Pravidla provozu zdroje a opatření k omezování emisí | Praktický dokument pro provoz, kontrolu a plnění podmínek povolení |
-
-U nového zdroje může být potřeba odborný posudek i rozptylová studie současně. Odborný posudek řeší, jaký zdroj má být povolen a za jakých podmínek. Rozptylová studie řeší, jak se jeho emise projeví v okolí.
-
-## Co musí dodat provozovatel nebo investor
-
-Kvalita odborného posudku závisí na kvalitě vstupních podkladů. Pokud jsou podklady neúplné nebo rozporné, může se povolovací proces zbytečně prodloužit.
-
-Pro zpracování odborného posudku je vhodné dodat zejména:
-
-| Podklad | Proč je důležitý |
-|---|---|
-| Projektová dokumentace | Popisuje umístění, stavební řešení, technologii a vazby na okolí |
-| Technický popis technologie | Umožňuje určit, jak zdroj funguje a kde vznikají emise |
-| Technické listy zařízení | Obsahují výkon, příkon, kapacitu, palivo, spotřebu nebo jiné parametry |
-| Popis surovin a přípravků | Důležitý zejména u lakoven, chemických provozů, plastů a technologií s VOC |
-| Bezpečnostní listy | Pomáhají určit složení látek a možné znečišťující látky |
-| Situace areálu | Ukazuje umístění zdrojů, výduchů, objektů a vztah k okolní zástavbě |
-| Popis výduchů a vzduchotechniky | Důležitý pro návrh podmínek provozu, měření emisí i případnou rozptylovou studii |
-| Údaje o odlučovačích nebo filtrech | Umožňují posoudit snižování emisí a provozní podmínky zařízení |
-| Provozní režim | Počet směn, provozní hodiny, šarže, sezónnost a maximální kapacita provozu |
-| Stávající povolení provozu | Nutné zejména u změn stávajících zdrojů |
-
-U stávajících provozů jsou velmi užitečné také fotografie technologie, výduchů, filtrů, měřicích míst a celkového uspořádání provozu.
-
-## Proč nestačí jen technický list zařízení
-
-Technický list zařízení je důležitý podklad, ale sám o sobě obvykle nestačí.
-
-Technický list většinou popisuje samotné zařízení. Neřeší však celý provozní kontext. Úřad obvykle potřebuje vědět nejen to, jaké zařízení se instaluje, ale také jak bude provozováno, s jakými surovinami, při jaké kapacitě, jak budou odváděny emise a jaké podmínky mají být stanoveny v povolení provozu.
-
-Například u lakovny nestačí vědět pouze typ kabiny nebo filtru. Je nutné znát také používané nátěrové hmoty, obsah organických rozpouštědel, projektovanou spotřebu, způsob nanášení, režim provozu, výduchy, filtraci a bilanci těkavých organických látek.
-
-Podobně u kotelny nestačí pouze typ kotle. Důležitý je jmenovitý tepelný příkon, palivo, počet zdrojů, sčítání příkonů, provozní režim, výduch, emisní parametry a vazba na požadavky právních předpisů.
-
-Technický list je tedy pouze jeden z podkladů. Odborný posudek z něj vychází, ale musí posoudit celý zdroj a jeho provozní souvislosti.
-
-## Typické chyby v podkladech
-
-Při přípravě odborných posudků se často opakují podobné chyby. Tyto chyby mohou vést k výzvě k doplnění žádosti, prodloužení řízení nebo k nejasnostem při stanovení podmínek provozu.
-
-Nejčastější problémy jsou:
-
-- není jasné, které konkrétní zdroje jsou předmětem posudku,
-- projektová dokumentace neodpovídá skutečnému nebo zamýšlenému provozu,
-- chybí projektovaná kapacita nebo maximální spotřeba surovin,
-- nejsou uvedeny všechny výduchy,
-- není popsána vzduchotechnika a filtrace,
-- chybí údaje o odlučovačích nebo jejich garantované účinnosti,
-- nejsou doloženy bezpečnostní listy používaných přípravků,
-- není jasný provozní režim,
-- zaměňuje se reálná spotřeba se spotřebou projektovanou,
-- není řešeno zařazení zdroje podle přílohy č. 2 zákona,
-- nejsou zohledněny stávající zdroje v téže provozovně,
-- nejsou sladěny údaje mezi projektem, žádostí, provozním řádem a dalšími přílohami.
-
-U složitějších provozů je důležité, aby všechny podklady tvořily jeden souvislý celek. Pokud jedna část dokumentace uvádí jinou kapacitu, jiný počet výduchů nebo jiný provozní režim než jiná část, může to být pro úřad důvodem k doplnění nebo vysvětlení.
-
-## Jak odborný posudek pomáhá v řízení s krajským úřadem
-
-Dobře zpracovaný odborný posudek pomáhá zejména tím, že krajskému úřadu předkládá přehledný a odborně zdůvodněný návrh.
-
-Měl by úřadu usnadnit odpověď na otázky:
-
-- o jaký zdroj se jedná,
-- zda jde o zdroj uvedený v příloze č. 2 zákona,
-- jaké emise lze očekávat,
-- jaké emisní limity se mají uplatnit,
-- jaké technické podmínky provozu jsou vhodné,
-- zda je nutné měření emisí,
-- zda je potřebná rozptylová studie,
-- zda je navržené technické řešení přijatelné,
-- jaké podmínky je vhodné uvést do povolení provozu.
-
-Cílem odborného posudku není pouze opsat technické listy. Posudek má odborně propojit technologii, právní požadavky, provozní podmínky a vlivy na ovzduší.
-
-## Kdy je vhodné řešit odborný posudek včas
-
-Odborný posudek je vhodné řešit už ve fázi přípravy projektu, ne až ve chvíli, kdy úřad vyzve k doplnění žádosti.
-
-Včasné posouzení může odhalit například:
-
-- nevhodně navržený výduch,
-- chybějící měřicí místo,
-- nedostatečně popsanou filtraci,
-- nejasné zařazení zdroje,
-- riziko nutnosti rozptylové studie,
-- nesoulad mezi projektovou dokumentací a skutečným provozem,
-- potřebu aktualizace provozního řádu,
-- chybějící údaje pro povolení provozu.
-
-Čím dříve se tyto otázky vyjasní, tím menší je riziko zdržení povolovacího procesu.
-
-## Praktický postup pro provozovatele
-
-Pokud řešíte nový zdroj, změnu provozu nebo požadavek krajského úřadu, doporučujeme postupovat následovně:
-
-1. Připravte rozhodnutí, výzvu nebo požadavek úřadu.
-2. Doplňte projektovou dokumentaci nebo technický popis záměru.
-3. Uveďte, zda jde o nový zdroj, změnu stávajícího zdroje nebo aktualizaci povolení.
-4. Připravte technické listy zařízení a popis surovin.
-5. Doplňte bezpečnostní listy používaných přípravků.
-6. Popište provozní režim, kapacity a výduchy.
-7. U stávajícího provozu přiložte dosavadní povolení provozu a případně protokoly z měření emisí.
-8. Nechte předem ověřit, zda bude potřeba odborný posudek, rozptylová studie, provozní řád nebo měření emisí.
-
-Tento postup pomáhá předejít zbytečnému doplňování žádosti a zkracuje dobu přípravy podkladů pro úřad.
-
-## Shrnutí
-
-Odborný posudek podle zákona o ochraně ovzduší je důležitý podklad zejména při povolování nových stacionárních zdrojů, změnách provozu a aktualizaci povolení provozu. Nejde jen o administrativní dokument, ale o odborné vyhodnocení zdroje, technologie, emisí, podmínek provozu a návaznosti na právní požadavky.
-
-Rozptylová studie hodnotí dopad emisí v okolí, zatímco odborný posudek se soustředí hlavně na samotný zdroj, jeho zařazení, provozní podmínky a emisní požadavky. V řadě případů mohou být oba podklady potřeba současně.
-
-**Zpracujeme [odborný posudek pro krajský úřad](/sluzby/odborne-posudky/). Pošlete nám projektovou dokumentaci, požadavek úřadu nebo povolení provozu a ověříme, jaké podklady budou pro váš zdroj potřeba.**
+- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201), zejména § 11 a § 32.
+- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415), příloha č. 13.

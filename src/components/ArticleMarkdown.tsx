@@ -4,7 +4,7 @@ import { Children, isValidElement } from "react";
 import remarkGfm from "remark-gfm";
 import type { Root } from "mdast";
 import type { Locale } from "@/lib/i18n/locales";
-import { addArticleHeadingAnchors, articleReadingCopy, type ArticleHeading, type ArticleHeadingIds } from "@/lib/article-reading";
+import { addArticleHeadingAnchors, articleReadingCopy, distinctArticleSummary, resolveArticleHeadingAliases, type ArticleHeading, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
 
 /** Only actual links to our inquiry form suppress an additional article inquiry. */
 function hasInquiryLink(tree: Root): boolean {
@@ -25,17 +25,21 @@ function hasInquiryLink(tree: Root): boolean {
   return visit(tree);
 }
 
-function articleMarkdownComponents(locale: Locale): Components {
+function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<string, readonly string[]>): Components {
+  const legacyAnchors = (id?: string) => (id ? aliases().get(id) ?? [] : []).map(alias => <span key={alias} id={alias} aria-hidden="true" className="article-legacy-anchor" />);
   return {
     h1({ children, id }) {
-      return <h2 id={id} tabIndex={-1}>{children}</h2>;
+      return <h2 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h2>;
     },
     h2({ children, id }) {
-      return <h2 id={id} tabIndex={-1}>{children}</h2>;
+      return <h2 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h2>;
     },
     h3({ children, id }) {
-      return <h3 id={id} tabIndex={-1}>{children}</h3>;
+      return <h3 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h3>;
     },
+    h4: ({ children, id }) => <h4 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h4>,
+    h5: ({ children, id }) => <h5 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h5>,
+    h6: ({ children, id }) => <h6 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h6>,
     table({ children }) {
       return (
         <div>
@@ -63,20 +67,24 @@ function articleMarkdownComponents(locale: Locale): Components {
 }
 
 /** Synchronous server renderer; collect headings once, without a second parser or client JS. */
-export function renderArticleMarkdown(children: string, locale: Locale = "cs", headingIds?: ArticleHeadingIds) {
+export function renderArticleMarkdown(children: string, locale: Locale = "cs", headingIds?: ArticleHeadingIds, headingAliases?: ArticleHeadingAliases, excerpt = "") {
   let headings: ArticleHeading[] = [];
   let hasInquiry = false;
+  let summary = excerpt;
+  let aliases: ReadonlyMap<string, readonly string[]> = new Map();
   const content = Markdown({
     children,
     remarkPlugins: [remarkGfm, function outlinePlugin() {
       return (tree: Root) => {
         headings = addArticleHeadingAnchors(tree, headingIds);
+        aliases = resolveArticleHeadingAliases(tree, headingAliases);
         hasInquiry = hasInquiryLink(tree);
+        summary = distinctArticleSummary(tree, excerpt);
       };
     }],
-    components: articleMarkdownComponents(locale)
+    components: articleMarkdownComponents(locale, () => aliases)
   });
-  return { content, headings, hasInquiry };
+  return { content, headings, hasInquiry, summary };
 }
 
 type Props = {

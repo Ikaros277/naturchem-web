@@ -1,190 +1,51 @@
 ---
-title: "Měřicí místo na výduchu: nejčastější chyby"
-slug: merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi
-excerpt: Měření emisí může zkomplikovat nevhodně navržený výduch, chybějící
-  měřicí hrdla, krátké rovné úseky potrubí, turbulence, špatný přístup nebo
-  nebezpečné pracovní podmínky. Provozovatel by měl měřicí místo řešit už při
-  návrhu technologie, výměně filtru, úpravě výduchu nebo přípravě autorizovaného
-  měření emisí.
-author: Ing. František Hezina
+headingAliases: {"kapitola-proc-merici-misto-rozhoduje-o-pouzitelnosti-mereni":"kapitola-k-cemu-merici-misto-slouzi","kapitola-koho-se-tema-tyka":"kapitola-k-cemu-merici-misto-slouzi","kapitola-nejcastejsi-chyby-na-mericim-miste":"kapitola-k-cemu-merici-misto-slouzi","kapitola-rovne-useky-potrubi-a-turbulence":"kapitola-co-muze-mereni-zkomplikovat","kapitola-merici-hrdla-a-pristup-k-potrubi":"kapitola-k-cemu-merici-misto-slouzi","kapitola-bezpecnost-prace-pri-mereni":"kapitola-co-muze-mereni-zkomplikovat","kapitola-kdy-resit-merici-misto-predem":"kapitola-k-cemu-merici-misto-slouzi","kapitola-co-pripravit-pred-posouzenim-mericiho-mista":"kapitola-k-cemu-merici-misto-slouzi","kapitola-prakticke-doporuceni-pro-projektanty":"kapitola-jak-resit-nevyhovujici-misto","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-jak-resit-nevyhovujici-misto","kapitola-shrnuti":"kapitola-mereni-emisi-v-naturchemu","kapitola-vecna-opora-clanku":"kapitola-pravni-a-odborne-podklady"}
+title: "Měřicí místo: problémy na výduchu"
+slug: "merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi"
+excerpt: "Kdy může přístup k výduchu nebo úprava potrubí zkomplikovat měření emisí a co má provozovatel řešit před jeho objednáním."
+author: "Ing. František Hezina"
 publishedAt: "2026-06-01"
-topic: Emise
-heroImage: /uploads/chatgpt-image-15.-6.-2026-11_37_51.webp
+topic: "Emise"
+heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_37_51.webp"
+updatedAt: "2026-11-19"
 ---
-## Proč měřicí místo rozhoduje o použitelnosti měření
 
-Autorizované měření emisí není jen otázka přístroje a laboratoře. Aby byl výsledek měření použitelný pro úřad, povolení provozu nebo provozní evidenci, musí být možné odebrat reprezentativní vzorek odpadní vzdušiny.
+## K čemu měřicí místo slouží
 
-To závisí hlavně na tom, kde je měřicí místo umístěno, jak v potrubí proudí vzdušina, zda jsou k dispozici měřicí hrdla, zda je zajištěn bezpečný přístup a zda lze měření provést za odpovídajícího provozního režimu.
+Měřicí místo je část výduchu, ve které měřicí skupina zjišťuje emise odváděné z technologie do venkovního ovzduší. Jeho provedení ovlivňuje, zda lze získat reprezentativní výsledek a bezpečně pracovat s vybavením. Týká se například kotelen, lakoven a odsávání prašných provozů.
 
-> Nevhodné měřicí místo může způsobit, že měření bude technicky obtížné, časově drahé, méně reprezentativní nebo v krajním případě neproveditelné.
+**Povinnost měřit emise vyplývá z režimu konkrétního zdroje a podmínek jeho provozu.** Samotná existence výduchu tuto povinnost neurčuje. U zdroje, na kterém se měření provádí, musí provozovatel zajistit odpovídající podmínky.
 
-Provozovatelé často řeší měřicí místo až ve chvíli, kdy přijede měřicí skupina. To je pozdě. U nových technologií, výměn filtrů, úprav výduchů a projektů VZT je vhodné ověřit měřicí místo už v návrhu.
+## Co může měření zkomplikovat
 
-## Koho se téma týká
-
-Měřicí místo na výduchu by měli řešit zejména provozovatelé a projektanti těchto zařízení:
-
-- lakovny a sušicí technologie,
-- kotelny a spalovací zdroje,
-- technologické výduchy z výroby,
-- filtry tuhých znečišťujících látek,
-- odsávání svařoven, brusek a dřevozpracujících provozů,
-- výduchy z chemických a povrchových úprav,
-- recyklační, drticí a třídicí technologie,
-- odlučovače, pračky plynů a dopalovací jednotky,
-- vzduchotechnické systémy odvádějící znečištěnou vzdušinu do venkovního ovzduší.
-
-Důležité je rozlišit běžný servisní otvor, revizní otvor a skutečné měřicí místo pro emisní měření. To, že se do potrubí dá někudy nahlédnout, ještě neznamená, že je místo vhodné pro odběr vzorku a měření rychlosti proudění.
-
-## Nejčastější chyby na měřicím místě
-
-Nejvíce problémů vzniká u výduchů, které byly navrženy bez ohledu na budoucí měření emisí. Typicky se jedná o potrubí s koleny, klapkami, ventilátory nebo změnami průřezu těsně před místem odběru.
-
-| Chyba | Praktický dopad |
+| Situace v provozu | Možný dopad |
 |---|---|
-| chybějící měřicí hrdlo | měření nelze provést bez zásahu do potrubí |
-| krátký rovný úsek potrubí | proudění nemusí být ustálené a reprezentativní |
-| měřicí místo za kolenem, ventilátorem nebo klapkou | vznikají turbulence a nerovnoměrné proudění |
-| měřicí místo těsně před výstupem do ovzduší | může být problém s odběrem i měřením rychlosti |
-| nevhodný průměr nebo tvar potrubí | obtížnější stanovení měřicího průřezu |
-| špatně umístěná hrdla | sonda nejde zasunout do potřebné polohy |
-| nedostatečný prostor kolem potrubí | měřicí technika nejde bezpečně použít |
-| chybějící plošina nebo bezpečný přístup | měření nelze bezpečně provést |
-| horký, vlhký nebo zanášivý výduch bez přípravy | vyšší riziko technických problémů při měření |
-| nejasné označení výduchu | problém s návazností na povolení a protokol |
+| Výduch nemá vhodné místo pro odběr | Před měřením bude potřeba technická úprava. |
+| Potrubí bylo přestavěno nebo doplněno o ventilátor | Dříve používané místo může vyžadovat nové posouzení. |
+| Přístup vede přes nebezpečnou střechu nebo chybí pracovní prostor | Je potřeba vyřešit bezpečné stanoviště a přístup. |
+| Označení výduchů neodpovídá dokumentaci | Je nutné upřesnit, které technologie a podmínky se měření týkají. |
+| Technologie pracuje v jiném režimu než při předchozím měření | Rozsah a termín měření se musí přizpůsobit aktuálnímu provozu. |
 
-Tyto chyby nejsou jen formální. Mohou ovlivnit, zda bude výsledek měření obhajitelný a zda bude možné protokol použít jako podklad pro splnění povinnosti.
+Vhodnost místa posuzuje měřicí skupina podle měřených látek, proudění a použité metody. O konkrétních úpravách potrubí se proto rozhoduje až po odborném posouzení.
 
-## Rovné úseky potrubí a turbulence
+## Kdy znovu prověřit stávající výduch
 
-Jedním z nejčastějších problémů je nevhodné umístění měřicího místa vůči kolenům, ventilátorům, klapkám, odbočkám, tlumičům, změnám průměru nebo jiným prvkům, které narušují proudění.
+Výměna filtru, přeložení potrubí, napojení dalšího stroje nebo změna odsávání může ovlivnit podmínky měření. Předchozí protokol popisuje stav v době svého vzniku; použitelnost místa po rekonstrukci je potřeba ověřit.
 
-Pro měření emisí je vhodné, aby proudění v měřicím průřezu bylo co nejvíce ustálené. Pokud je měřicí místo umístěno těsně za kolenem nebo ventilátorem, mohou být rychlosti a koncentrace v průřezu nerovnoměrné. Výsledek pak nemusí dobře reprezentovat skutečné emise zdroje.
+S úpravou technologie se mohou změnit také emise, provozní evidence nebo podmínky povolení. Tyto návaznosti je vhodné řešit společně s technickými změnami, zvláště pokud se blíží termín pravidelného měření.
 
-Při návrhu výduchu je proto vhodné:
+## Jak řešit nevyhovující místo
 
-- ponechat dostatečný rovný úsek před měřicím místem,
-- ponechat dostatečný rovný úsek za měřicím místem,
-- vyhnout se umístění hrdla těsně za ventilátor, klapku, koleno nebo redukci,
-- neumisťovat měřicí místo do prostoru s vířením nebo pulzujícím prouděním,
-- řešit měřicí místo ještě před výrobou nebo montáží potrubí.
+U stávajícího zařízení pomohou při předběžném posouzení fotografie výduchu a přístupu, popis technologie a poslední protokol. Z nich lze zpravidla určit, zda je potřeba prohlídka na místě a kdo má připravit technické řešení.
 
-Přesné posouzení závisí na geometrii potrubí, druhu měření, použité metodě a konkrétní technologii. Proto je vhodné zaslat schéma potrubí nebo fotografie předem.
+Pokud se zjistí bezpečnostní nebo technická překážka, domluvíme s Vámi další postup ještě před měřením. Rozsah úprav bývá různý: od zajištění přístupu po změnu měřicího stanoviště. **Termín odstranění závady je potřeba sladit s povinnostmi uvedenými v povolení provozu.**
 
-## Měřicí hrdla a přístup k potrubí
+## Měření emisí v NATURCHEMu
 
-Měřicí hrdlo musí umožnit bezpečné zavedení měřicí sondy do potrubí. Nestačí pouze malý otvor nebo servisní zátka. Podle typu měření může být potřeba více odběrových bodů nebo možnost měřit v různých polohách průřezu.
+Provádíme [měření emisí ze stacionárních zdrojů](/sluzby/mereni-emisi/) a předem s Vámi prověříme podmínky na výduchu. Pro úvodní konzultaci nám můžete [poslat popis situace a fotografie](/kontakt/).
 
-V praxi je vhodné řešit zejména:
+### Právní a odborné podklady
 
-- průměr a délku měřicího hrdla,
-- orientaci hrdla vůči potrubí,
-- počet hrdel podle tvaru a velikosti potrubí,
-- možnost zasunutí sondy do potřebné hloubky,
-- těsnění hrdla po měření,
-- tepelnou odolnost a mechanickou stabilitu,
-- prostor pro obsluhu a měřicí techniku.
-
-U velkých potrubí, hranatých potrubí nebo výduchů s nerovnoměrným prouděním může být nutné řešit více měřicích rovin nebo více odběrových bodů. U malých potrubí bývá problém opačný: není kam bezpečně umístit hrdlo a současně zachovat vhodné proudění.
-
-## Bezpečnost práce při měření
-
-Měřicí skupina musí mít k výduchu bezpečný přístup. Pokud je měřicí místo ve výšce, na střeše, u horkého potrubí nebo v prostoru s omezeným přístupem, je nutné řešit bezpečnost předem.
-
-Problémem bývá zejména:
-
-- měření ze žebříku bez pracovní plošiny,
-- úzký prostor mezi potrubím a konstrukcí,
-- chybějící zábradlí,
-- kluzká nebo neúnosná střecha,
-- horké povrchy,
-- potrubí nad technologickým zařízením,
-- nemožnost bezpečně manipulovat se sondou,
-- nedostupná elektrická energie,
-- riziko pádu předmětů nebo osob.
-
-Bezpečný přístup není administrativní detail. Pokud není možné měření provést bezpečně, nemusí být možné měření provést vůbec. U nových výduchů proto doporučujeme navrhnout měřicí místo včetně pracovní plošiny, přístupu, osvětlení a prostoru pro techniku.
-
-## Kdy řešit měřicí místo předem
-
-Měřicí místo doporučujeme prověřit vždy, když se měření emisí připravuje poprvé nebo když se výduch technicky změnil.
-
-Zpozornět je vhodné zejména při těchto situacích:
-
-- nový zdroj nebo nový výduch,
-- výměna filtru, odlučovače nebo dopalovací jednotky,
-- změna potrubní trasy,
-- přemístění ventilátoru,
-- doplnění klapky, tlumiče nebo směšovací komory,
-- změna průměru nebo tvaru potrubí,
-- rekonstrukce střechy nebo přístupu ke výduchu,
-- starší výduch, na kterém se dosud neměřilo,
-- požadavek úřadu na nové měření emisí,
-- příprava změny povolení provozu.
-
-Pokud se měřicí místo prověří až v den měření, může být pozdě. Zbytečný výjezd, nemožnost měření nebo nutnost dodatečných úprav obvykle stojí více času než předběžné posouzení podle fotografií a schématu.
-
-## Co připravit před posouzením měřicího místa
-
-Pro rychlé posouzení obvykle pomohou jednoduché podklady. Není nutné hned zpracovávat složitou dokumentaci, ale čím lépe je výduch popsán, tím přesnější bude závěr.
-
-Pošlete nám zejména:
-
-- fotografie výduchu z větší vzdálenosti,
-- detailní fotografie potrubí a stávajících otvorů,
-- schéma potrubní trasy,
-- průměr nebo rozměry potrubí,
-- vzdálenost měřicího místa od kolen, ventilátorů, klapek a odboček,
-- výšku měřicího místa nad podlahou nebo střechou,
-- informaci o přístupu k místu,
-- povolení provozu nebo požadavek úřadu,
-- poslední protokol z měření emisí, pokud existuje,
-- popis technologie a filtrace.
-
-U nového výduchu je ideální řešit měřicí místo už v projektové dokumentaci. U stávajícího výduchu často stačí fotografie, základní rozměry a krátký popis, aby bylo možné určit, zda je místo použitelné nebo bude potřeba úprava.
-
-## Praktické doporučení pro projektanty
-
-Projektanti VZT a technologických výduchů by měli měřicí místo řešit jako běžnou součást návrhu. U zdrojů, které budou podléhat měření emisí, je vhodné navrhnout výduch tak, aby byl měřitelný, přístupný a bezpečný.
-
-Při návrhu doporučujeme ověřit:
-
-- zda zdroj bude podléhat jednorázovému nebo kontinuálnímu měření emisí,
-- jaké látky se pravděpodobně budou měřit,
-- kde bude vhodný měřicí úsek,
-- zda budou k dispozici rovné úseky potrubí,
-- zda bude možné osadit měřicí hrdla,
-- zda bude bezpečný přístup k místu,
-- zda bude dostatek prostoru pro manipulaci se sondou,
-- zda měřicí místo odpovídá provoznímu režimu technologie.
-
-Dodatečné doplnění hrdla do hotového potrubí je možné, ale ne vždy vyřeší problém. Pokud je hrdlo umístěno v hydraulicky nevhodném místě, samotný otvor nestačí.
-
-## Co nám můžete poslat k posouzení
-
-Pokud si nejste jistí, zda je výduch vhodný pro měření emisí, pošlete nám fotografie, schéma potrubí, rozměry výduchu, výšku měřicího místa, popis přístupu a informaci, jaká technologie je na výduch napojena.
-
-Prověříme, zda je místo pro měření pravděpodobně použitelné, jaké úpravy mohou být potřeba a zda je vhodné doplnit měřicí hrdla, pracovní plošinu nebo jiný přístup. U nových technologií můžeme posoudit měřicí místo ještě před výrobou nebo montáží výduchu.
-
-## Shrnutí
-
-Měřicí místo na výduchu je klíčové pro použitelnost měření emisí. Nejčastější problémy jsou chybějící hrdla, krátké rovné úseky, turbulence, nevhodné umístění za kolenem nebo ventilátorem, špatný přístup a nevyhovující bezpečnostní podmínky.
-
-Provozovatel by měl měřicí místo řešit předem, zejména u nových výduchů, výměn filtrace, úprav VZT a prvních měření na zdroji. Projektant by měl měřitelnost výduchu zahrnout už do návrhu. Včasné posouzení může zabránit zbytečnému výjezdu, dodatečným úpravám a problémům s uznatelností výsledků měření.
-
-## Věcná opora článku
-
-Článek vychází zejména z požadavků na měření emisí ze stacionárních zdrojů, z obecných požadavků na reprezentativní odběr vzorku a z technických pravidel pro měřicí úseky a měřicí stanoviště.
-
-| Podklad | Praktický význam |
-|---|---|
-| [ČSN EN 15259 – Kvalita ovzduší, měření emisí ze stacionárních zdrojů](https://www.technicke-normy-csn.cz/csn-en-15259-834785-231338.html) | stanoví požadavky na měřicí úseky, měřicí stanoviště, cíl měření, plán měření a protokol o měření |
-| [MŽP – průmysl a energetika v ochraně ovzduší](https://mzp.gov.cz/cz/agenda/ochrana-ovzdusi/zdroje-znecistovani-ovzdusi/prumysl-a-energetika) | obsahuje metodické informace, určené technické normy a ohlašovací povinnosti v oblasti ovzduší |
-| [zákon č. 201/2012 Sb., o ochraně ovzduší](https://www.zakonyprolidi.cz/cs/2012-201) | stanoví základní povinnosti provozovatelů stacionárních zdrojů znečišťování ovzduší |
-| [vyhláška č. 415/2012 Sb.](https://www.zakonyprolidi.cz/cs/2012-415) | upravuje podrobnosti k přípustné úrovni znečišťování a ke zjišťování emisí |
-| [Měření emisí – NATURCHEM](https://www.naturchem.cz/sluzby/mereni-emisi) | služba autorizovaného měření emisí a technického posouzení podmínek měření |
-
-Z praktického hlediska z těchto podkladů vyplývá, že měření emisí má být provedeno tak, aby výsledek co nejlépe odpovídal skutečnému provozu zdroje. K tomu nestačí pouze přístup k výduchu. Je nutné mít vhodný měřicí úsek, vhodné odběrové body, bezpečné měřicí stanoviště, známý provozní režim a podklady, které umožní správně zpracovat plán měření a protokol.
-
-U nových nebo upravovaných výduchů doporučujeme řešit měřicí místo už ve fázi návrhu. U stávajících výduchů je vhodné před objednáním měření prověřit alespoň fotografie, rozměry potrubí, přístup a vzdálenosti od prvků, které mohou narušovat proudění.
+- [Zákon č. 201/2012 Sb., o ochraně ovzduší](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415) – zjišťování úrovně znečišťování.
+- [MŽP: průmysl a energetika](https://mzp.gov.cz/cz/agenda/ochrana-ovzdusi/zdroje-znecistovani-ovzdusi/prumysl-a-energetika) – metodické informace pro provozovatele.

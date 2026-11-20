@@ -1,92 +1,53 @@
 ---
-title: "Změna povolení IPPC: rozsah a ohlášení"
-slug: zmena-integrovaneho-povoleni-ippc-podstatna-zmena
-excerpt: "Kdy ohlásit plánovanou změnu zařízení v režimu IPPC, jak se posuzuje její podstatnost a které podklady připravit pro úřad."
-author: Ing. František Hezina
-heroImage: /hero/authentic-2026-10/prumyslova-hala.webp
-status: published
-publishedAt: 2026-10-10
-updatedAt: "2026-11-06"
-topic: Legislativa
-headingIds:
-  "Porovnání změny s povolením": kapitola-zakladni-pravidlo-zmenu-nejdrive-porovnejte-s-povolenim
-  "Rozlišení podstatné a nepodstatné změny": kapitola-ne-kazda-zmena-je-podstatna-zmena
-  "Kdy lze změnu uskutečnit": kapitola-nedelejte-zmenu-nejdrive-a-administrativu-az-potom
-  "Návaznost na EIA a další podklady": kapitola-pozor-na-navaznost-na-eia-ovzdusi-a-dalsi-predpisy
-  "Nejlepší dostupné techniky (BAT)": kapitola-bat-muze-byt-pri-zmene-zasadni
-  "Změny bez navýšení kapacity": kapitola-nejcastejsi-chyby-provozovatelu
-  "Poptávka posouzení změny": kapitola-kratke-shrnuti
-  "Předpisy a podklady": kapitola-vecna-opora-clanku
+headingAliases: {"kapitola-zakladni-pravidlo-zmenu-nejdrive-porovnejte-s-povolenim":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-ne-kazda-zmena-je-podstatna-zmena":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-kdy-je-zmena-vzdy-povazovana-za-podstatnou":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-jake-zmeny-doporucujeme-vzdy-predem-proverit":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-priklad-nova-vyrobni-linka":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-priklad-vymena-zarizeni-za-obdobne":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-co-se-stane-po-ohlaseni-zmeny":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-nedelejte-zmenu-nejdrive-a-administrativu-az-potom":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-pozor-na-navaznost-na-eia-ovzdusi-a-dalsi-predpisy":"kapitola-dalsi-postup-po-ohlaseni","kapitola-bat-muze-byt-pri-zmene-zasadni":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-co-si-pripravit-pro-posouzeni-zmeny":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-nejcastejsi-chyby-provozovatelu":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-zkontrolujte-aktualni-uplne-zneni-povoleni":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-kratke-shrnuti":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-vecna-opora-clanku":"kapitola-dalsi-postup-po-ohlaseni"}
+title: "Změna povolení IPPC: povinnosti firmy"
+slug: "zmena-integrovaneho-povoleni-ippc-podstatna-zmena"
+excerpt: "Kdy ohlásit plánovanou změnu, kdo posuzuje její podstatnost a kdy ji lze uskutečnit."
+author: "Ing. František Hezina"
+heroImage: "/hero/authentic-2026-10/prumyslova-hala.webp"
+status: "published"
+publishedAt: "2026-10-10T00:00:00.000Z"
+updatedAt: "2026-11-19"
+topic: "Legislativa"
 ---
 
-Přidáváte výrobní linku, měníte palivo nebo upravujete výduch? Připravte krátké porovnání stávajícího a navrhovaného stavu a projděte s ním platné integrované povolení. Podle dopadů změny se určí, co ohlásit úřadu a zda bude nutné povolení změnit.
+## Kdy má provozovatel změnu ohlásit
 
-## Porovnání změny s povolením
+Zákon o integrované prevenci ukládá ohlásit úřadu plánovanou změnu užívání, způsobu provozu nebo rozsahu zařízení, která by mohla mít důsledky pro životní prostředí.
 
-[§ 16 odst. 1 písm. b) zákona č. 76/2002 Sb.](https://e-sbirka.gov.cz/sb/2002/76?odkazId=40252151) ukládá provozovateli ohlásit úřadu plánovanou změnu v užívání, způsobu provozu nebo rozsahu zařízení, která může mít důsledky pro životní prostředí. Pro první posouzení porovnejte zejména povolené kapacity, výduchy, paliva, odpady a podmínky monitoringu.
+Může jít o novou výrobní linku, jiné palivo, změnu vstupů či odpadů nebo úpravu výduchu. Význam může mít také změna provozní doby bez navýšení kapacity.
 
-## Rozlišení podstatné a nepodstatné změny
+## Podstatná a nepodstatná změna
 
-Ohlášení a posouzení podstatnosti jsou dva různé kroky. Podle [§ 2 zákona](https://e-sbirka.gov.cz/sb/2002/76?odkazId=210340227) je podstatná změna taková, která může mít významné nepříznivé účinky na lidské zdraví nebo životní prostředí. O dalším postupu rozhoduje příslušný úřad. U nepodstatné změny se podle jejího dopadu posoudí, zda povolení potřebuje úpravu.
+**O dalším postupu rozhoduje příslušný úřad podle skutečných dopadů změny.** Za podstatnou se považuje změna, která může mít významné nepříznivé účinky na zdraví nebo životní prostředí. Zákon vymezuje také případy, které jsou podstatné vždy.
 
-## Kdy je změna vždy považována za podstatnou
+Nepodstatná změna může rovněž vyžadovat úpravu povolení. Rozlišení tedy neodpovídá jednoduchému dělení na změny s dokumentací a bez dokumentace.
 
-Mezi případy, které zákon výslovně označuje za podstatné, patří změna dosahující sama o sobě prahové hodnoty podle přílohy č. 1. V § 2 jsou vymezeny také zvláštní případy tepelného zpracování odpadu a výjimek z úrovní emisí spojených s nejlepšími dostupnými technikami (BAT). Pro určení správného režimu uveďte jak kapacitu samotné změny, tak kapacitu zařízení po změně.
+## Co může být pro posouzení důležité
 
-## Jaké změny doporučujeme vždy předem prověřit
+| Změna | Příklad dotčených podmínek |
+|---|---|
+| Rozšíření výroby | Kapacity, emise a spotřeby |
+| Změna surovin nebo paliva | Druhy znečištění a příslušné limity |
+| Úprava filtrace či výduchu | Monitoring a způsob vypouštění |
+| Jiný způsob nakládání s odpady | Povolené činnosti a provozní podmínky |
+| Provoz v noci | Hlukové vlivy a případná opatření |
 
-Projděte zejména změny, které ovlivňují výkon nebo kapacitu zařízení, nové druhy vstupů či odpadů, místa vypouštění nebo dobu provozu. K posouzení pomůže i popis účinku na hluk, emise, vody a způsob monitorování.
-
-## Příklad: nová výrobní linka
-
-Když vedle dvou povolených linek přibude třetí, uveďte její projektované parametry i nové součty pro celé zařízení. Popište suroviny, provozní dobu, souběh linek, odsávání, vody, odpady a předpokládaný hluk. Úřad tak může posoudit, které podmínky se mohou změnit.
-
-## Příklad: výměna zařízení za obdobné
-
-U výměny ventilátoru porovnejte průtok, provozní dobu, hlukové údaje a způsob odvodu vzdušiny. Pokud se parametry a vazba na povolení mění, popište tento rozdíl v podkladech. U zařízení se stejnou funkcí a parametry lze posoudit, zda změna podmínky povolení vůbec ovlivní.
-
-## Co se stane po ohlášení změny
-
-[§ 19a zákona o integrované prevenci](https://e-sbirka.gov.cz/sb/2002/76?odkazId=197979011) stanoví postup při změně povolení. Pokud úřad shledá podstatnou změnu a žádost ještě nepodal provozovatel s ohlášením, vyzve ho k jejímu podání. U nepodstatné změny, která přesto vyžaduje úpravu povolení, závisí postup mimo jiné na tom, zda už byla žádost podána.
+U stávajícího zařízení se vychází z aktuálního povolení včetně jeho změn. Starší studie se posoudí podle toho, jaký stav hodnotily.
 
 ## Kdy lze změnu uskutečnit
 
-Podle § 16 odst. 2 lze změnu zařízení, která vyžaduje změnu integrovaného povolení, uskutečnit po pravomocném schválení této změny. Potřebná povolení a jejich návaznosti proto prověřte při přípravě harmonogramu investice.
+Podle **§ 45 zákona č. 76/2002 Sb.** lze změnu zařízení vyžadující změnu integrovaného povolení uskutečnit pouze na základě pravomocně schválené změny povolení.
 
-## Návaznost na EIA a další podklady
+Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se řeší také EIA, stavební povolení a další související podklady.
 
-Podle projektu může být třeba prověřit také [posuzování vlivů na životní prostředí (EIA)](https://e-sbirka.gov.cz/sb/2001/100), podklady k ochraně ovzduší, vodám nebo odpadům. Použitelnost dřívější studie se posuzuje podle toho, jaký stav a jaké provozní podmínky v ní byly hodnoceny.
+## Další postup po ohlášení
 
-## Nejlepší dostupné techniky (BAT)
+Úřad určí potřebný režim podle § 19a. Při přípravě změny se mohou doplnit odborné studie, provozní dokumentace a posouzení vůči použitelným závěrům o BAT.
 
-Při výběru technologie zkontrolujte závěry o BAT použitelné pro dané zařízení a závazné podmínky povolení. Tyto podklady mohou ovlivnit návrh technologie, sledování emisí a rozsah odborných příloh.
+V NATURCHEMu zajistíme [posouzení a změnu integrovaného povolení](/sluzby/ippc-integrovana-povoleni/). [Pošlete nám platné rozhodnutí a popis připravované změny](/kontakt/).
 
-## Co si připravit pro posouzení změny
+### Právní a úřední zdroje
 
-| Podklad | Co má zachytit |
-| --- | --- |
-| Platné povolení | Aktuální výrok včetně souvisejících rozhodnutí a příloh |
-| Popis změny | Situaci, technický list a srovnání kapacit |
-| Provoz | Směny, souběh zařízení, nové vstupy a místa vypouštění |
-| Podklady k vlivům | Dostupná měření, studie a relevantní dokumentaci EIA |
-
-## Změny bez navýšení kapacity
-
-I při stejné kapacitě může být pro povolení významná změna paliva, emisí nebo nakládání s odpady. V porovnání proto uveďte i ty parametry, které s objemem výroby přímo nesouvisejí.
-
-## Zkontrolujte aktuální úplné znění povolení
-
-Po změně povolení úřad vydává úplné znění jeho výrokové části podle § 19a. V [Informačním systému integrované prevence](https://ippc.mzp.cz/) lze dohledat povolení a zveřejněné změny. Pro posouzení použijte aktuální výrok a související dokumenty schválené pro provoz zařízení.
-
-## Co nám můžete poslat k posouzení
-
-Pošlete platné povolení, stručný popis plánované změny a dostupné technické podklady. U [integrovaných povolení](/sluzby/ippc-integrovana-povoleni/) můžeme prověřit, které podmínky jsou dotčené, a připravit potřebné podklady nebo žádost.
-
-## Poptávka posouzení změny
-
-[Poslat podklady ke změně integrovaného povolení](/kontakt/?service=IPPC%20a%20integrovan%C3%A1%20povolen%C3%AD#poptavkovy-formular).
-
-## Předpisy a podklady
-
-- [Zákon č. 76/2002 Sb.](https://e-sbirka.gov.cz/sb/2002/76?odkazId=40252151) — zejména § 2, 16, 19a a příloha č. 1.
-- [Informační systém integrované prevence](https://ippc.mzp.cz/) — zveřejněná povolení a jejich změny.
+- [Zákon č. 76/2002 Sb.](https://e-sbirka.gov.cz/sb/2002/76), zejména § 2, § 16, § 19a a § 45.
+- [Informační systém integrované prevence](https://ippc.mzp.cz/).

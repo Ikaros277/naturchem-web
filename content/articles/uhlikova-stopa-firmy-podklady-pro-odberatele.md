@@ -1,56 +1,63 @@
 ---
-title: "Uhlíková stopa firmy: podklady pro výpočet"
-slug: uhlikova-stopa-firmy-podklady-pro-odberatele
-excerpt: "Jak připravit data pro výpočet uhlíkové stopy firmy nebo výrobku pro odběratele. Co vyjasnit v zadání a jak doložit energie, paliva a další vstupy."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-pozadavek-odberatele":"kapitola-co-uhlikova-stopa-vyjadruje","kapitola-hranice-vypoctu":"kapitola-co-uhlikova-stopa-vyjadruje","kapitola-energie-paliva-a-dalsi-vstupy":"kapitola-kdy-jde-o-povinnost","kapitola-chybejici-udaje-a-odhady":"kapitola-co-znamenaji-scope-1-2-a-3","kapitola-dokumentace-vypoctu":"kapitola-co-znamenaji-scope-1-2-a-3","kapitola-muzete-pouzit-vypocet-z-minuleho-roku":"kapitola-bezne-otazky-vyrobnich-firem","kapitola-co-poptat-u-naturchemu":"kapitola-jak-vysledek-vyuzit"}
+title: "Uhlíková stopa firmy: kdy ji potřebujete"
+slug: "uhlikova-stopa-firmy-podklady-pro-odberatele"
+excerpt: "Co uhlíková stopa vypovídá o firmě, proč ji žádají odběratelé a jak se liší obchodní požadavek od zákonné povinnosti."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-11-16"
-topic: Legislativa
-heroImage: /uploads/poradna-2026/uhlikova-stopa-firmy.webp
+topic: "Legislativa"
+heroImage: "/uploads/poradna-2026/uhlikova-stopa-firmy.webp"
+updatedAt: "2026-11-19"
 ---
 
-Odběratel může pod názvem „uhlíková stopa“ požadovat emise celé firmy, konkrétního závodu nebo výrobku. Než začnete sbírat data, potvrďte si s ním rozsah, období a metodiku. Z těchto údajů vyplyne, které provozovny, činnosti a nákupy do výpočtu zahrnout.
+Odběratel Vás požádal o uhlíkovou stopu firmy nebo výrobku. Pro výrobní podnik to znamená získat přehled o emisích spojených s jeho činností a předat srozumitelný výsledek obchodnímu partnerovi. Výpočet může zároveň ukázat, kde mají smysl úspory energií, materiálů nebo dopravy.
 
-## Požadavek odběratele
+## Co uhlíková stopa vyjadřuje
 
-Pro první posouzení pomůže původní dotazník. Hledejte v něm zejména období, požadované jednotky, úroveň výpočtu a formát odpovědi. Pokud odběratel chce výsledek pro výrobek, uveďte výrobek i jednotku, ke které má být výsledek vztažen. Případné zákonné vykazování se posuzuje podle povinností konkrétní firmy.
+Uhlíková stopa vyjadřuje emise skleníkových plynů přepočtené na ekvivalent oxidu uhličitého, označovaný CO₂e. Podle rozsahu výpočtu zahrnuje například spalovaná paliva, nakupovanou elektřinu, dopravu nebo výrobu používaných materiálů.
 
-## Hranice výpočtu
+**Stopa celé firmy a stopa výrobku odpovídají na různé otázky.** Firemní výpočet se vztahuje k vymezené organizaci a období. U výrobku se hodnotí jeho životní cyklus nebo vymezená část, například výroba do okamžiku opuštění závodu. Zákazník porovnávající dodavatele součástek proto potřebuje jiný výstup než firma sledující emise celého podniku.
 
-U firemní inventury nejprve určete společnosti, provozovny a činnosti, které do ní patří. [GHG Protocol Corporate Standard](https://ghgprotocol.org/corporate-standard) pracuje s organizačními hranicemi a rozlišuje přímé emise (Scope 1) a nepřímé emise z nakoupené energie (Scope 2). Další nepřímé emise v hodnotovém řetězci řeší [Scope 3 Standard](https://ghgprotocol.org/corporate-value-chain-scope-3-standard).
+## Kdy jde o povinnost
 
-Pro výpočet na výrobek se vymezuje jeho životní cyklus a pravidla přiřazení vstupů. Příkladem metodiky je [GHG Protocol Product Standard](https://ghgprotocol.org/product-standard). U více výrobků na jedné lince pomohou údaje o spotřebě materiálu a energií i o tom, jak se společné vstupy mezi výrobky rozdělují.
+Požadavek může vycházet z dodavatelské smlouvy, výběrového řízení, financování nebo vlastní strategie firmy. Samotný dotaz odběratele nezakládá povinnost sestavovat zákonnou zprávu o udržitelnosti. Obchodně však může být poskytnutí údajů důležitou podmínkou spolupráce.
 
-## Energie, paliva a další vstupy
+Zákonné vykazování udržitelnosti má vlastní pravidla pro okruh povinných podniků a termíny. Prošlo také změnami; [Ministerstvo financí informuje o úpravách CSRD v roce 2026](https://mf.gov.cz/cs/ministerstvo/financovani-udrzitelnosti/aktuality/2026/rada-eu-schvalila-zjednoduseni-pozadavku-na-vykazo-63145). Povinnost konkrétní firmy je třeba posoudit podle jejího postavení a aktuálně použitelné právní úpravy.
 
-Pro firemní výpočet se obvykle začíná u energií, paliv a dopravy. Záznamy připravte za stejné období jako výpočet a s uvedením jednotek. U pronajatých prostor a sdílených měřidel připojte způsob rozúčtování.
+Samostatným režimem je EU ETS pro činnosti zahrnuté do obchodování s emisními povolenkami. Firemní uhlíková stopa pro zákazníka a emisní výkaz zařízení v EU ETS mají odlišný účel i pravidla.
 
-| Oblast | Co připravit |
-| --- | --- |
-| Elektřina a nakupované teplo | Spotřebu podle odběrných míst a období, případně způsob rozúčtování |
-| Paliva | Druh, spotřebované množství, jednotku a účel použití |
-| Doprava | Údaje o vlastních vozidlech a podle zadání o objednaných přepravách |
-| Materiály a další vstupy | Množství a původ údajů pro ty položky, které výpočet zahrnuje |
-| Organizační hranice | Seznam společností a provozoven a změny během sledovaného období |
+## Co znamenají Scope 1, 2 a 3
 
-## Chybějící údaje a odhady
+Metodiky [GHG Protocol](https://ghgprotocol.org/corporate-standard) rozlišují tyto oblasti:
 
-U chybějících položek uveďte, co je k dispozici místo spotřeby: například nákupní faktury, údaje o zásobách nebo výrobní evidenci. Podle těchto podkladů lze zvolit přiměřený odhad a zaznamenat, jak vznikl. U sdílených energií uveďte, zda rozúčtování vychází z měřidla, plochy nebo jiného podkladu.
+| Oblast | Co zahrnuje | Příklad |
+| --- | --- | --- |
+| Scope 1 | Přímé emise z vlastněných nebo řízených zdrojů | Spalování paliva ve firemní kotelně |
+| Scope 2 | Nepřímé emise z výroby nakoupené energie | Nakupovaná elektřina nebo teplo |
+| Scope 3 | Další nepřímé emise v hodnotovém řetězci | Nakoupené materiály nebo objednaná přeprava |
 
-## Dokumentace výpočtu
+U pronajatých zařízení a sdílených provozů záleží na vymezení organizace a metodice. Provozovatel potřebuje především vědět, kterou část činnosti objednaný výpočet pokrývá a k čemu bude výsledek použitelný.
 
-U výstupu je důležité uvést období, hranice, použité zdroje dat a odhady. Při srovnání let popište změny ve výrobě, v rozsahu firmy i v metodice. Odběratel pak může rozlišit, zda se změnil provoz, nebo způsob výpočtu.
+## Běžné otázky výrobních firem
 
-## Můžete použít výpočet z minulého roku?
+**Máme pouze faktury za energie.** Ty mohou být důležitým výchozím podkladem pro firemní výpočet. Potřeba doplnit materiály, dopravu nebo další položky vyplyne z požadovaného rozsahu. Dostupnost údajů ovlivňuje přesnost výsledku; případné odhady mají být ve výstupu rozpoznatelné.
 
-Předchozí výpočet poslouží jako základ. Porovnejte jeho hranice, období a metodu s letošním zadáním. Pokud přibyl závod, výrobek nebo požadavek na jiný rozsah, označte tyto změny v podkladech.
+**Každý odběratel posílá jiný dotazník.** Jeden udržovaný přehled emisí může sloužit pro více obchodních požadavků. Při jeho použití je však nutné respektovat odlišná období a rozsahy. Údaj za celý podnik například potřebuje další zpracování, má-li se vztahovat ke konkrétnímu výrobku.
 
-## Co poptat u NATURCHEMu
+**Po modernizaci výroby máme vyšší celkové emise.** Výsledek ovlivňuje i objem výroby, sortiment a změny v rozsahu společnosti. Pro řízení podniku může být užitečné sledovat celkové emise i vhodný ukazatel vztažený k produkci. Meziroční porovnání potřebuje srovnatelné metodické podmínky.
 
-Pošlete požadavek odběratele, termín a stručný přehled dostupných dat. Přiložte předchozí výpočet, pokud ho máte. Při [výpočtu uhlíkové stopy a práci s emisními daty](/sluzby/ghg-overovani/) Vám pomůžeme vymezit zadání a podklady.
+## Jak výsledek využít
 
-Nezávislé akreditované ověření v systému EU ETS je samostatná služba akreditovaného ověřovatele. NATURCHEM toto ověření neposkytuje.
+Přehled zdrojů emisí poskytuje obchodnímu oddělení podklad pro odpovědi zákazníkům. Vedení firmy pomáhá zaměřit úsporná opatření na významné položky. Výstup má srozumitelně uvádět, co zahrnuje, k jakému období se vztahuje a odkud pocházejí údaje.
 
-[Poslat požadavek odběratele](/kontakt/#poptavkovy-formular).
+U NATURCHEMu zpracujeme [výpočet uhlíkové stopy a emisní podklady](/sluzby/ghg-overovani/) podle jejich účelu. Pro první posouzení postačí požadavek odběratele a stručný popis firmy. Nezávislé akreditované ověřování EU ETS neposkytujeme.
+
+[Posoudit požadavek na uhlíkovou stopu](/kontakt/#poptavkovy-formular).
+
+## Zdroje
+
+- [GHG Protocol: firemní emisní inventura](https://ghgprotocol.org/corporate-standard), [hodnotový řetězec](https://ghgprotocol.org/corporate-value-chain-scope-3-standard) a [uhlíková stopa výrobku](https://ghgprotocol.org/product-standard).
+- [Ministerstvo financí: vykazování informací o udržitelnosti](https://mf.gov.cz/cs/ministerstvo/financovani-udrzitelnosti/ramec-eu-pro-financovani-udrzitelnosti/zverejnovani-informaci-o-udrzitelnosti).
 
 *Úvodní fotografie: ilustrační snímek energetické technologie z fototéky NATURCHEM.*

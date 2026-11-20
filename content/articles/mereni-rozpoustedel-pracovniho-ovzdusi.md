@@ -1,153 +1,59 @@
 ---
-heroImage: /hero/generated-2026-09/priprava-mereni-emisi.webp
-title: "Jak připravit zdroj na měření emisí"
-slug: priprava-na-mereni-emisi
-excerpt: >
-  Plánujete autorizované měření emisí? Připravte povolení, poslední protokol
-  a informace o provozu. Před termínem ověřte hlášení v ISPOP a přístup
-  k měřicímu místu.
-author: Ing. František Hezina
-status: published
-publishedAt: 2026-09-02
-topic: Emise
+headingAliases: {"kapitola-nejdrive-overte-co-se-ma-skutecne-merit":"kapitola-z-ceho-povinnost-vychazi","kapitola-termin-mereni-musi-byt-vcas-ohlasen":"kapitola-ohlaseni-terminu-v-ispop","kapitola-zdroj-musi-pracovat-v-reprezentativnim-rezimu":"kapitola-z-ceho-povinnost-vychazi","kapitola-jak-dlouho-musi-zdroj-vydrzet-ve-stabilnim-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-merici-misto-je-vhodne-zkontrolovat-predem":"kapitola-ohlaseni-terminu-v-ispop","kapitola-filtrace-musi-byt-ve-standardnim-provoznim-stavu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-pripravte-udaje-o-skutecnem-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-vice-vyduchu-muze-znamenat-vice-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-prvni-mereni-po-instalaci-nebo-zmene-technologie":"kapitola-bezne-provozni-komplikace","kapitola-nejcastejsi-duvody-proc-vznikne-potreba-dalsiho-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-co-doporucujeme-poslat-laboratori-predem":"kapitola-jak-vam-pomuzeme","kapitola-souvisejici-pravni-predpisy":"kapitola-zdroje"}
+heroImage: "/hero/generated-2026-09/priprava-mereni-emisi.webp"
+title: "Měření emisí: povinnosti provozovatele"
+slug: "priprava-na-mereni-emisi"
+excerpt: "Co musí provozovatel zajistit při autorizovaném měření emisí: termín, ohlášení, běžný provoz a bezpečné měřicí místo."
+author: "Ing. František Hezina"
+status: "published"
+publishedAt: "2026-09-02T00:00:00.000Z"
+topic: "Emise"
+updatedAt: "2026-11-19"
 ---
-## Nejdříve ověřte, co se má skutečně měřit
 
-Rozsah autorizovaného měření musí vycházet především z **platného povolení provozu**, příslušných ustanovení [zákona č. 201/2012 Sb., o ochraně ovzduší](https://e-sbirka.gov.cz/sb/2012/201) a [vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415).
+Autorizované měření emisí ověřuje znečišťování ovzduší ze stacionárního zdroje. Provozovatel potřebuje vědět, kdy má měření provést a jaké součinnosti zajistit. Samotný odborný měřicí postup provádí autorizovaná osoba.
 
-Před objednáním měření doporučujeme zkontrolovat zejména:
+## Z čeho povinnost vychází
 
-- které zdroje a výduchy mají být měřeny, jaké znečišťující látky mají stanovený emisní limit a jaká je požadovaná četnost měření,
-- zda se od posledního měření nezměnila technologie, palivo, surovina, kapacita, filtrace nebo způsob odvádění emisí,
-- zda číslování zdrojů a výduchů odpovídá povolení provozu, provoznímu řádu a evidenci v ISPOP.
+Rozsah, termíny a podmínky se určují podle zákona č. 201/2012 Sb., vyhlášky č. 415/2012 Sb. a platného povolení provozu. Může jít o první ověření nového zdroje, měření po relevantní změně nebo pravidelné opakování.
 
-Starší protokol z měření je velmi užitečný, ale neměl by být jediným podkladem. Povolení provozu mohlo být mezitím změněno a současný rozsah měření může být jiný.
+Důležité je aktuální znění podmínek. Předchozí protokol poskytuje užitečné informace, ale mezitím se mohl změnit zdroj i jeho povolení.
 
-## Termín měření musí být včas ohlášen
+## Ohlášení termínu v ISPOP
 
-Za zákonné jednorázové měření emisí se považuje pouze měření, kterému předchází ohlášení termínu prostřednictvím ISPOP.
+Od roku 2026 se termín zákonného jednorázového měření ohlašuje prostřednictvím ISPOP. Provozovatel jej oznamuje nejméně **5 pracovních dnů před provedením měření**. Změna nebo zrušení termínu mají vlastní pravidla.
 
-Provozovatel musí termín ohlásit nejméně **5 pracovních dní před provedením měření**.
+Termín je proto vhodné domlouvat s dostatečným předstihem. Součinnost s laboratoří a případné zastupování lze vymezit při objednání; zákonnou odpovědnost provozovatele tím nelze zaměnit za odpovědnost měřicí osoby.
 
-Pokud se termín z předem předvídatelného důvodu mění nebo ruší, musí být změna ohlášena nejméně **1 pracovní den před původně plánovaným termínem**.
+## Co je potřeba zajistit v provozu
 
-Při změně termínu nestačí přepsat původní hlášení. V ISPOP zrušte původní termín a podejte nové řádné hlášení. I pro nový termín dodržte předstih nejméně pěti pracovních dnů. Podrobnosti uvádí [FAQ ISPOP, bod 8.5](https://www.ispop.cz/casto-kladene-dotazy-faq/).
+| Oblast | Proč je důležitá |
+| --- | --- |
+| Dostupné povolení a identifikace zdroje | Správný rozsah měření |
+| Reprezentativní provoz | Použitelnost výsledku pro posuzovaný zdroj |
+| Bezpečné měřicí místo | Možnost odborně provést měření |
+| Dostupné provozní údaje | Popsání podmínek v protokolu |
 
-Tuto administrativní část je vhodné řešit s měřicí laboratoří současně s potvrzením termínu. Chybějící nebo opožděné ohlášení může způsobit, že provedené měření nebude možné považovat za jednorázové měření podle zákona.
+Potřebný režim a součinnosti upřesní laboratoř podle technologie. U šaržovité výroby může plánování ovlivňovat její běžný cyklus.
 
-## Zdroj musí pracovat v reprezentativním režimu
+## Běžné provozní komplikace
 
-Měření má charakterizovat skutečné emise při běžném provozu zdroje. Vyhláška požaduje, aby bylo jednorázové měření **reprezentativní a průkazné**.
+**Výroba v domluvený den neprobíhá.** Je potřeba včas domluvit další postup a splnit pravidla změny hlášení. Protokol musí odpovídat relevantnímu provozu.
 
-U spalovacích stacionárních zdrojů s celkovým jmenovitým tepelným příkonem nižším než 50 MW se měření provádí při stabilních provozních podmínkách a při reprezentativní a rovnoměrné zátěži. Do výsledků se nezahrnují hodnoty při najíždění a odstavování zařízení.
+**Výduch je nepřístupný.** Bezpečný přístup a vhodnost místa je účelné řešit předem. Technické řešení se navrhne podle konkrétního výduchu.
 
-U technologických zdrojů musí být před měřením dohodnuto, jaký výrobní režim odpovídá reprezentativnímu provozu. U lakovny to může být běžná aplikace nátěrových hmot, u sušárny standardní výrobní vsázka, u galvanovny provoz příslušných lázní a u filtračního zařízení provoz technologie, která vytváří měřené emise.
+**Změnila se filtrace nebo surovina.** Je vhodné přezkoumat dopad na povolení i měření. Změna může ovlivnit sledované látky a podmínky.
 
-**Měření při minimální výrobě nebo při nestandardně příznivých podmínkách nemusí být použitelné.**
+**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení.
 
-Stejně problematické je plánovat měření na den, kdy není dostatek výrobků, surovin nebo obsluhy k udržení požadovaného režimu po celou dobu odběrů.
+## Jak Vám pomůžeme
 
-## Jak dlouho musí zdroj vydržet ve stabilním provozu
+U NATURCHEMu zajistíme [autorizované měření emisí](/autorizovana-osoba-mereni-emisi/). Pro první vymezení využijeme povolení provozu a popis změn od posledního měření. Předem vysvětlíme potřebnou provozní součinnost.
 
-Jednorázové měření obvykle neznamená jeden krátký odečet.
+[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 
-U manuálních metod vyhláška stanovuje zpravidla nejméně tři jednotlivá měření při neměnných a šest při proměnlivých provozních podmínkách. Pro šaržovitou výrobu, jiné postupy a zvláštní případy platí další pravidla. Počet odběrů i potřebnou dobu provozu proto předem potvrďte s laboratoří.
+## Zdroje
 
-## Měřicí místo je vhodné zkontrolovat předem
-
-Jednou z nejčastějších praktických komplikací je nevhodné nebo nepřístupné měřicí místo.
-
-Měření se podle zákona provádí v místě, za kterým již nedochází ke změnám ve složení odpadních plynů, případně v jiném místě splňujícím zákonné podmínky.
-
-Měřicí technik potřebuje bezpečný přístup k odběrovým otvorům, dostatek prostoru pro sondy a měřicí aparaturu a možnost bezpečně pracovat po celou dobu měření.
-
-| Co před měřením ověřit | Typický problém |
-|---|---|
-| Přístup k výduchu | Chybějící žebřík, lávka nebo pracovní plošina |
-| Odběrové otvory | Chybí, mají nevhodný rozměr nebo jsou zakryté |
-| Prostor kolem potrubí | Sondu není možné zasunout nebo s ní manipulovat |
-| Umístění měřicího profilu | Bezprostředně za kolenem, ventilátorem nebo jinou poruchou proudění |
-| Elektrická energie | Není dostupná v potřebném místě |
-| Osvětlení | Nedostatečné zejména na střeše nebo v technologickém prostoru |
-| Bezpečnost | Horké povrchy, pádová výška, pohyb technologie nebo jiné riziko |
-| Výduch | Neodpovídá výduchu uvedenému v povolení |
-
-U nového zdroje doporučujeme řešit měřicí místo už v projektové dokumentaci. Kontrola před termínem pomáhá odhalit komplikace ještě před výjezdem měřicí skupiny.
-
-## Filtrace musí být ve standardním provozním stavu
-
-Před autorizovaným měřením není vhodné vytvářet mimořádný provozní režim, který se při běžné výrobě nepoužívá.
-
-Filtr, mokrá pračka, adsorpce, dopalovací zařízení nebo jiná technologie ke snižování emisí musí pracovat způsobem odpovídajícím běžnému povolenému provozu.
-
-Současně je rozumné před termínem zkontrolovat technický stav zařízení. Poškozené filtrační elementy, nefunkční dávkování činidla, zanesené trysky nebo porucha ventilátoru mohou způsobit překročení emisního limitu a nutnost nového měření po opravě.
-
-Pokud povolení stanovuje sledování provozního parametru, například tlakové ztráty filtru, teploty dopalovací komory nebo průtoku prací kapaliny, měl by být během měření tento údaj dostupný a zaznamenávaný.
-
-## Připravte údaje o skutečném provozu
-
-Měřicí skupina musí do protokolu popsat stav zdroje během měření. Proto potřebuje údaje, podle kterých lze prokázat, že měření proběhlo za odpovídajících podmínek.
-
-Užitečné jsou například:
-
-| Typ zdroje | Údaj o provozu během měření |
-|---|---|
-| Kotel | Tepelný výkon, příkon, spotřeba a druh paliva |
-| Lakovna | Počet výrobků, spotřeba nátěrových hmot, provoz kabiny |
-| Sušárna | Vsázka, výkon, množství zpracovaného materiálu |
-| Galvanovna | Provoz příslušných lázní a odsávání |
-| Drtič | Množství zpracovaného materiálu za hodinu |
-| Výrobní linka | Kusový nebo hmotnostní výkon |
-| Spalovací nebo dopalovací zařízení | Teploty, výkon a provozní parametry |
-
-Pokud je výrobní kapacita sledována automaticky, je vhodné zajistit přístup k údajům z řídicího systému.
-
-## Více výduchů může znamenat více měření
-
-Pokud zdroj vypouští emise prostřednictvím několika komínů nebo výduchů, zákon obecně požaduje zjišťovat úroveň znečišťování **na každém z nich**, pokud povolení provozu nestanoví jinak.
-
-To je důležité například u lakovacích linek, pecí, sušáren nebo výrobních technologií s několika samostatnými odsávacími větvemi.
-
-Před objednáním měření doporučujeme porovnat technologické schéma s povolením provozu. Dodatečné zjištění druhého povinného výduchu v den měření může znamenat, že laboratoř nemá dostatek času, odběrového materiálu nebo potřebného vybavení.
-
-## První měření po instalaci nebo změně technologie
-
-Vyhláška stanovuje povinnost provést jednorázové měření emisí nejpozději do **4 měsíců** po:
-
-- prvním uvedení stacionárního zdroje do provozu,
-- změně paliva, suroviny nebo tepelně zpracovávaného odpadu uvedené v povolení provozu,
-- zásahu do konstrukce nebo vybavení zdroje, který by mohl vést ke změně emisí.
-
-U zařízení pro tepelné zpracování odpadu je příslušná lhůta **3 měsíce**.
-
-Při rekonstrukci proto doporučujeme měření naplánovat již při přípravě uvedení technologie do provozu. Čtyřměsíční lhůta může být krátká, pokud se následně zjistí, že výduch nemá vhodné měřicí místo.
-
-## Nejčastější důvody, proč vznikne potřeba dalšího měření
-
-Opakování měření může způsobit technická závada, nevhodné provozní podmínky nebo nesoulad mezi skutečnou technologií a povolením.
-
-Typické jsou situace, kdy zdroj během odběru opakovaně vypadává, není možné udržet potřebnou výrobu, měřicí místo neumožňuje správný odběr nebo se až na místě zjistí, že má být měřena další látka či další výduch.
-
-Samostatným případem je **překročení emisního limitu**. Po odstranění příčiny může být nutné nové měření, kterým se doloží splnění podmínek provozu.
-
-Kontrola před termínem pomáhá odhalit komplikace ještě před výjezdem měřicí skupiny.
-
-## Co doporučujeme poslat laboratoři předem
-
-Pro přípravu autorizovaného měření nám můžete zaslat:
-
-- platné povolení provozu a případný provozní řád,
-- poslední protokol z autorizovaného měření emisí,
-- technické údaje o zdroji, výduchu a zařízení ke snižování emisí,
-- fotografie měřicího místa a informace o přístupu,
-- plánovaný výrobní režim v den měření a případné změny technologie od posledního měření.
-
-Podklady s Vámi předem projdeme a upřesníme **zdroje, výduchy, měřené látky a potřebný provozní režim** pro objednávku měření. Fotografie měřicího místa nám pomohou včas upozornit na zjevné technické nebo administrativní komplikace.
-
-Více informací najdete na stránce [Autorizované měření emisí – NATURCHEM](https://www.naturchem.cz/autorizovana-osoba-mereni-emisi/).
-
-## Související právní předpisy
-
-[Zákon č. 201/2012 Sb., o ochraně ovzduší](https://e-sbirka.gov.cz/sb/2012/201)
-
-[Vyhláška č. 415/2012 Sb., o přípustné úrovni znečišťování a jejím zjišťování](https://e-sbirka.gov.cz/sb/2012/415)
+- [Zákon č. 201/2012 Sb., zejména § 6](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415).
+- [MŽP: ohlašování jednorázového měření od 1. 1. 2026](https://mzp.gov.cz/system/files/2025-12/OOO-Sdeleni_ohlasovani_JME-20251223.pdf).

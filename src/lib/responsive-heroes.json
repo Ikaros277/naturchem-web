@@ -1016,6 +1016,33 @@
     "width": 1280,
     "height": 721
   },
+  "/uploads/poradna-2026/hlukova-studie-cena.webp": {
+    "base": "/hero/responsive-2026-10/image-f73556f9d159",
+    "widths": [
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "/uploads/poradna-2026/osvetleni-skladu.webp": {
+    "base": "/hero/responsive-2026-10/image-d1f1c778310f",
+    "widths": [
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "/uploads/poradna-2026/uhlikova-stopa-firmy.webp": {
+    "base": "/hero/responsive-2026-10/image-56e0e8edee31",
+    "widths": [
+      640,
+      1151
+    ],
+    "width": 1151,
+    "height": 863
+  },
   "/uploads/poradna-2026/vibrace-vzv.webp": {
     "base": "/hero/responsive-2026-10/image-a5aad11a4350",
     "widths": [

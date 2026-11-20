@@ -1,110 +1,58 @@
 ---
-title: "Souhrnná provozní evidence 2026"
-slug: souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim
-excerpt: "Kterého roku se týká SPE podávaná v roce 2026, kdo ji ohlašuje a jak připravit zdroje, spotřeby a emisní bilanci pro ISPOP."
-author: Ing. František Hezina
+headingAliases: {"kapitola-proc-spe-nepodcenovat":"kapitola-koho-se-povinnost-tyka","kapitola-co-zkontrolovat-pred-odeslanim":"kapitola-koho-se-povinnost-tyka","kapitola-identifikace-provozovny-a-zdroje":"kapitola-bezne-otazky-provozovatelu","kapitola-povoleni-provozu-a-skutecny-stav":"kapitola-bezne-otazky-provozovatelu","kapitola-provozni-hodiny-a-provozni-rezim":"kapitola-bezne-otazky-provozovatelu","kapitola-spotreby-paliv-surovin-a-rozpoustedel":"kapitola-co-firma-potrebuje-evidovat","kapitola-mereni-emisi-a-vypocty":"kapitola-co-firma-potrebuje-evidovat","kapitola-navaznost-na-poplatkove-priznani":"kapitola-co-firma-potrebuje-evidovat","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-bezne-otazky-provozovatelu","kapitola-prakticky-postup-pred-odeslanim":"kapitola-bezne-otazky-provozovatelu","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-provozovatelu","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
+title: "Souhrnná provozní evidence: povinnosti firmy"
+slug: "souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim"
+excerpt: "Koho se týká SPE, kdy se hlásí údaje za rok 2026 a jak souvisí průběžná evidence, měření a poplatkové přiznání."
+author: "Ing. František Hezina"
 publishedAt: "2026-01-23"
-updatedAt: "2026-11-07"
-topic: Legislativa
-heroImage: /uploads/chatgpt-image-15.-6.-2026-11_12_13.webp
-headingIds:
-  "Rok podání a vykazovaný rok": kapitola-proc-spe-nepodcenovat
-  "Kontrolní body pro provozovatele": kapitola-nejcastejsi-chyby-v-praxi
-  "Doklady k podání": kapitola-shrnuti
-  "Právní předpisy a návody": kapitola-vecna-opora-clanku
+updatedAt: "2026-11-19"
+topic: "Legislativa"
+heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_12_13.webp"
 ---
-## Rok podání a vykazovaný rok
 
-**SPE podávaná v roce 2026 obsahuje údaje za rok 2025.** Pravidelný termín byl 31. března 2026. Údaje za provoz v roce 2026 se podle současné právní úpravy ohlásí do 31. března 2027.
-
-Pokud připravujete opravu staršího hlášení, zvolte jeho vykazovaný rok. U nového ročního hlášení si předem připravte aktuální přehled zdrojů, provozních údajů a změn během roku.
+Souhrnná provozní evidence, zkráceně SPE, shrnuje roční údaje o vybraných stacionárních zdrojích znečišťování ovzduší. Vychází z jejich skutečného provozu a průběžné evidence. Provozovatel odpovídá za plnění ohlašovací povinnosti i tehdy, když zpracování zadá externímu odborníkovi.
 
 ## Koho se povinnost týká
 
-§ 17 odst. 3 písm. c) zákona č. 201/2012 Sb. ukládá provozovatelům vyjmenovaných stacionárních zdrojů vést provozní evidenci a ohlašovat SPE prostřednictvím ISPOP. Zákon obsahuje výjimky: ohlašování se nevztahuje na uvedené vojenské objekty a § 17 odst. 4 upravuje odlišný režim chovů hospodářských zvířat.
+§ 17 zákona č. 201/2012 Sb. ukládá příslušné povinnosti provozovatelům vyjmenovaných zdrojů. Zákon stanoví také výjimky, například zvláštní režim chovů hospodářských zvířat. Obsah a rozsah SPE upravuje příloha č. 11 vyhlášky č. 415/2012 Sb.
 
-**Rozsah hlášení ověřte podle zařazení zdrojů v konkrétní provozovně.** Pro vybrané provozovny přichází v úvahu zjednodušené ohlášení. Podmínky vycházejí z úvodu přílohy č. 11 vyhlášky č. 415/2012 Sb. a popisují je [pokyny ISPOP](https://www.ispop.cz/casto-kladene-dotazy-faq/).
+U konkrétní provozovny se posoudí, zda vzniká povinnost a zda lze využít zjednodušené ohlášení. Rozhoduje její skutečné složení a použitelné podmínky.
 
-Provozní evidenci je u zdrojů podléhajících uvedené povinnosti potřeba uchovávat alespoň šest let v místě provozu zdroje, dostupnou pro kontrolu.
+## Kdy se údaje ohlašují
 
-## Co zkontrolovat před odesláním
+Řádný termín je 31. března za předchozí kalendářní rok.
 
-Rozsah kontroly přizpůsobte zdrojům, které ve vykazovaném roce skutečně pracovaly, jejich povolení a způsobu stanovení emisí.
+| Vykazovaný provoz | Termín řádného hlášení |
+| --- | --- |
+| Rok 2025 | 31. března 2026 |
+| Rok 2026 | 31. března 2027 podle současné právní úpravy |
 
-### Identifikace provozovny a zdroje
+Při opravě staršího hlášení se pracuje s jeho původním vykazovaným obdobím. Rok podání a rok, který údaje popisují, je proto potřeba odlišovat.
 
-Přiřaďte ke každému zdroji jeho číslo, zařazení a související výduchy. Stejnou technologii by mělo být možné dohledat v povolení, evidenci i protokolech. Pomůže jedna převodní tabulka, pokud dokumenty používají různá označení.
+## Co firma potřebuje evidovat
 
-### Povolení provozu a skutečný stav
+Rozsah průběžné evidence stanoví příloha č. 10 vyhlášky a příslušné podmínky zdroje. Mohou být významné provozní hodiny, spotřeby paliv a surovin, výroba, provoz odlučovačů a změny během roku.
 
-Zaznamenejte datum instalace, rekonstrukce nebo odstavení zařízení. Zdroj provozovaný část roku patří do evidence příslušného období. Zachyťte i změny paliva, filtrace a odtahu.
+Měření a výpočty se propojují s těmito údaji při stanovení ročních emisí. Odborný postup se volí podle předpisů, zdroje a povolení. Samostatnou agendou jsou ohlášení termínů a údajů jednorázového měření.
 
-Zjištěný rozdíl mezi skutečností a povolením řešte samostatně s příslušným úřadem. Podání SPE slouží k ohlášení údajů; změna povolení má vlastní postup.
+## Běžné otázky provozovatelů
 
-### Provozní hodiny a provozní režim
+**Zdroj pracoval jen část roku.** Hlášení musí vystihovat skutečné podmínky vykazovaného období. Podstatná jsou data zahájení, odstavení a změn.
 
-Použijte dobu provozu konkrétního zařízení. Vhodným podkladem je provozní deník, počitadlo nebo záznam řídicího systému. U více režimů označte, jaké období a výkon jednotlivé údaje pokrývají.
+**Technologie se změnila.** Je potřeba posoudit návaznost na povolení a správný způsob vykázání. SPE sama nezajišťuje změnu povolení.
 
-Oddělte například výrobu, servisní zkoušky a odstávku. Způsob zahrnutí těchto stavů do výpočtu ověřte pro příslušný zdroj a použité podmínky.
+**Podáváme i poplatkové přiznání.** Jde o jinou povinnost s vlastními podmínkami. Odpovídající údaje mají navazovat na společnou roční emisní bilanci.
 
-### Spotřeby paliv, surovin a rozpouštědel
+**Zpracování řeší externí ekolog.** Firma dodává správné provozní podklady; rozsah služby a zmocnění pro podání je vhodné vyjasnit předem.
 
-| Podklad | Kontrola |
-|---|---|
-| Paliva | Skutečná spotřeba, jednotka a parametry pro použitý výpočet |
-| Suroviny a výroba | Přiřazení ke zdroji a vykazovanému období |
-| Nátěrové hmoty a čistidla | Spotřeba směsí a obsah rozpouštědel |
-| Skladové údaje | Počáteční a konečný stav zásob, převody mezi provozy |
-| Odpady a další výstupy | Zahrnutí do relevantní látkové bilance |
+## Jak Vám pomůžeme
 
-## Měření emisí a výpočty
+V rámci [ISPOP a provozní evidence](/sluzby/ispop/) posoudíme rozsah povinností, zpracujeme hlášení a s odpovídajícím zmocněním zajistíme podání. Při nejasnostech porovnáme dostupné podklady a změny provozu.
 
-Roční emise stanovte postupem odpovídajícím předpisům a povolení. K výpočtu uložte vstupy, jednotky a použitý faktor nebo naměřený údaj. Při měrné výrobní emisi doložte i příslušné množství výroby.
+[Poptat zpracování SPE](/kontakt/?service=ISPOP#poptavkovy-formular).
 
-U protokolu z [měření emisí](/sluzby/mereni-emisi/) ověřte zdroj, výduch a režim. Výsledek při jednom provozním stavu propojte s reprezentativními ročními údaji. Podrobnosti vedení evidence stanoví příloha č. 10 vyhlášky č. 415/2012 Sb.; hlášené údaje SPE upravuje příloha č. 11.
+## Zdroje
 
-## Návaznost na poplatkové přiznání
-
-Ověřte, zda vzniká také povinnost podat F_OVZ_POPL. SPE a poplatkové přiznání mají odlišný účel a rozsah údajů. Použitá množství stejných emisí mají navazovat na společnou roční bilanci.
-
-Při výpočtu poplatku za rok 2025 se použijí předchozí sazby; zvýšené sazby zavedené novelou č. 42/2025 Sb. se uplatní poprvé za rok 2026. Rozlišení období a podmínky přiznání najdete v [přehledu poplatků za ovzduší](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).
-
-## Kontrolní body pro provozovatele
-
-- **Úplnost:** seznam zahrnuje zdroje a výduchy relevantní pro vykazovaný rok.
-- **Návaznost:** měření, spotřeby a emise jsou přiřazeny ke správnému zdroji.
-- **Jednotky:** množství směsi, koncentrace a roční emise mají uvedený přepočet.
-- **Změny:** odstávky a rekonstrukce jsou zaznamenány s datem.
-- **Verze:** podání a případná oprava mají uložené odpovídající výpočty.
-
-U složitější provozovny využijte také [technický kontrolní seznam SPE](/poradna/chyby-souhrnna-provozni-evidence/).
-
-## Praktický postup před odesláním
-
-1. Určete vykazovaný rok a rozsah úplného nebo zjednodušeného ohlášení.
-2. Sestavte přehled zdrojů, výduchů a změn.
-3. Připravte provozní údaje a roční emisní bilanci.
-4. Porovnejte hlášení s podklady a předchozím obdobím.
-5. Proveďte kontroly formuláře a dokončete podání.
-6. Ověřte stav hlášení v ISPOP a uložte doklady.
-
-Datová kontrola formuláře a odborné posouzení bilance jsou dva různé úkony. Přijaté hlášení proto uchovejte společně s výpočtovými podklady.
-
-## Co nám můžete poslat k posouzení
-
-Pošlete povolení provozu, provozní řád, poslední SPE, měřicí protokoly a roční spotřeby. Přiložte provozní hodiny, údaje o výrobě a seznam změn v daném roce.
-
-V rámci služby [ISPOP a provozní evidence](/sluzby/ispop/) zkontrolujeme podklady, dohodneme rozsah zpracování a se zmocněním zajistíme podání za Vás.
-
-[Poslat podklady k souhrnné provozní evidenci](/kontakt/?service=ISPOP#poptavkovy-formular)
-
-## Doklady k podání
-
-Uložte vyplněné hlášení, jeho stav v ISPOP, roční bilanci a zdrojové podklady. Další rok tak navážete na jednoznačně označenou verzi a přehled změn.
-
-## Právní předpisy a návody
-
-- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) — § 6, § 15 a § 17 odst. 3 písm. c) a odst. 4.
-- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415) — přílohy č. 10 a 11.
-- [ISPOP — agenda Ovzduší](https://www.ispop.cz/prehled-ohlasovacich-povinnosti/agenda-ovzdusi/) — formuláře a pravidelné termíny.
-- [ČHMÚ — návody a příklady hlášení](https://www.chmi.cz/kvalita-ovzdusi/emise-a-zdroje-znecistovani-ovzdusi/souhrnna-provozni-evidence-stacionarnich-zdroju/ispop-hlaseni-navody-pomucky).
+- [Zákon č. 201/2012 Sb., § 17](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 415/2012 Sb., přílohy č. 10 a 11](https://e-sbirka.gov.cz/sb/2012/415).
+- [ISPOP: agenda Ovzduší](https://www.ispop.cz/prehled-ohlasovacich-povinnosti/agenda-ovzdusi/).

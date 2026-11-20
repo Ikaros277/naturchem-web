@@ -96,4 +96,12 @@ collections:
           required: false,
           hint: "Foto v hero pruhu a náhledu karty. Bez vyplnění se použije stock fotka podle tématu."
         }
-      - { label: "Obsah", name: "body", widget: "markdown" }
+      # Technical chapter mappings must survive an ordinary CMS edit.
+      - { name: "headingIds", widget: "hidden", required: false, default: {} }
+      - { name: "headingAliases", widget: "hidden", required: false, default: {} }
+      - {
+          label: "Obsah",
+          name: "body",
+          widget: "markdown",
+          hint: "Pište pro provozovatele: význam problému, povinnosti, běžné situace a možnosti řešení. Přibližně do 1 000 slov. Bez návodu k provádění měření; právní a technická tvrzení ověřte v aktuálním primárním zdroji."
+        }

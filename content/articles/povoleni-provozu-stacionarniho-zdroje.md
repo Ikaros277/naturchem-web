@@ -1,135 +1,55 @@
 ---
-title: "Cena posudku, studie a provozního řádu"
-slug: cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu
-excerpt: Cena podkladů pro povolení zdroje znečišťování ovzduší závisí na typu
-  technologie, počtu zdrojů a výduchů, rozsahu emisí a kvalitě dostupné
-  dokumentace. Jednoduchý plynový kotel nebo menší lakovna vyžadují jiný rozsah
-  práce než výrobní areál s více technologiemi, filtry a desítkami emisních
-  výstupů. Přinášíme orientační přehled nákladů a vysvětlení, co má být součástí
-  nabídky.
-author: Ing. František Hezina
-status: published
-publishedAt: 2026-08-06
-topic: EIA a povolování
-heroImage: /uploads/chatgpt-image-7.-8.-2026-13_58_55-2-.webp
+headingAliases: {"kapitola-orientacni-ceny-podkladu-pro-ochranu-ovzdusi":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-co-ovlivnuje-konecnou-cenu":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-odborny-posudek":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-kolik-stoji-rozptylova-studie":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-provozni-rad":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-zpracovani-zadosti-o-povoleni-provozu":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-spravni-poplatek-za-povoleni-provozu":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-je-vyhodnejsi-objednat-podklady-spolecne":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-jak-predejit-dodatecnym-nakladum":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-co-nam-muzete-poslat-pro-presnou-cenovou-nabidku":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-souvisejici-pravni-predpisy-a-zdroje":"kapitola-zdroje"}
+title: "Cena posudku a rozptylové studie"
+slug: "cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu"
+excerpt: "Jak se stanovuje cena podkladů pro povolení zdroje, co může nabídka zahrnovat a které služby potřebuje konkrétní provoz."
+author: "Ing. František Hezina"
+status: "published"
+publishedAt: "2026-08-06T00:00:00.000Z"
+topic: "EIA a povolování"
+heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-2-.webp"
+updatedAt: "2026-11-19"
 ---
-## Orientační ceny podkladů pro ochranu ovzduší
 
-Následující ceny představují **obvyklé orientační rozpětí pro běžné průmyslové a energetické zdroje**. Uváděné částky jsou bez DPH a nezahrnují případná měření emisí, laboratorní rozbory, správní poplatky ani rozsáhlé doplňování projektové dokumentace.
+Při povolování technologie může firma potřebovat odborný posudek, rozptylovou studii, provozní řád nebo zpracování žádosti. Cena závisí na skutečně potřebném rozsahu. U NATURCHEMu ji stanovujeme individuální nabídkou po posouzení záměru.
 
-| Podklad nebo služba | Orientační cena bez DPH | Typický rozsah |
-|---|---:|---|
-| Odborný posudek | 14 000–30 000 Kč | Jeden nebo několik souvisejících zdrojů s dostupnými technickými podklady |
-| Rozptylová studie | 18 000–40 000 Kč | Bodové zdroje, několik znečišťujících látek a standardní modelové území |
-| Provozní řád | 9 000–20 000 Kč | Jedna technologie nebo ucelený soubor souvisejících zdrojů |
-| Žádost o povolení provozu | 6 000–15 000 Kč | Zpracování žádosti, přehledu zdrojů a kompletace příloh |
-| Komplet odborný posudek, rozptylová studie, provozní řád a žádost | přibližně 40 000–75 000 Kč | Běžný nový nebo měněný technologický zdroj |
-| Aktualizace existujícího dokumentu | individuálně, obvykle od 5 000 Kč | Změna kapacity, zařízení, výduchu, surovin nebo legislativních požadavků |
+## Které podklady můžete potřebovat
 
-U složitého areálu s více provozy, významnými fugitivními emisemi, pachovými látkami, dopravou nebo nestandardními technologiemi může být cena vyšší. Rozsah zakázky je vhodné stanovit až po kontrole platného povolení a technických podkladů.
+| Podklad | Jeho účel |
+| --- | --- |
+| Odborný posudek | Posouzení technologie a podmínek ochrany ovzduší |
+| Rozptylová studie | Vyhodnocení dopadu emisí na okolní ovzduší |
+| Provozní řád | Podmínky provozu a opatření, pokud je dokument vyžadován |
+| Žádost | Údaje a přílohy pro příslušné povolovací řízení |
 
-## Co ovlivňuje konečnou cenu
+Povinnost jednotlivých příloh vychází ze zákona č. 201/2012 Sb., vyhlášky č. 415/2012 Sb. a konkrétního řízení. Některý záměr potřebuje jen část uvedených služeb. Vymezení rozsahu proto předchází cenové nabídce.
 
-Největší vliv má množství podkladů, které musí zpracovatel ověřit, dopočítat nebo získat od dodavatele technologie.
+## Co cenu ovlivňuje
 
-Rozhodující bývá zejména:
+Význam má počet technologií a zdrojů, sledované látky, výduchy, provozní režimy a vztah k okolí. Rozsáhlejší areál může vyžadovat posouzení více současných činností, dopravy nebo variant.
 
-- počet zdrojů, technologických uzlů, výduchů a znečišťujících látek,
-- dostupnost projektových kapacit, emisních údajů, materiálových bilancí, technických listů a dřívějších rozhodnutí,
-- potřeba místního šetření, výpočtu emisí, dopravního modelu, variantního posouzení nebo koordinace s projektantem a úřadem.
+Důležitá je také dostupnost aktuálních podkladů. Pokud se dokumenty rozcházejí v kapacitě, označení nebo skutečném provedení, je potřeba nesoulad odborně vyjasnit. Potřebná prohlídka či měření se zahrnou do nabídky podle situace.
 
-Pokud provozovatel předá úplné a vzájemně shodné podklady, lze nabídku připravit přesněji a zpracování bývá rychlejší. Rozdílné kapacity v projektu, odborném posudku a žádosti obvykle vedou k doplňování dokumentace.
+## Co má být v nabídce srozumitelné
 
-## Kolik stojí odborný posudek
+Firma by měla vědět, které dokumenty dostane, pro jaký stav a účel budou zpracované a jaká součinnost je potřebná. Vhodné je vymezit také případné varianty, měření, komunikaci s úřadem a podmínky aktualizace při změně projektu.
 
-Odborný posudek hodnotí stacionární zdroj z technologického a emisního hlediska. Obsahuje jeho zařazení podle přílohy č. 2 [zákona č. 201/2012 Sb., o ochraně ovzduší](https://www.zakonyprolidi.cz/cs/2012-201), popis technologie, vstupní materiály, emise, zařízení ke snižování emisí a návrh podmínek provozu.
+Společné zpracování navazujících podkladů umožňuje používat jednotné údaje. Pokud některý platný dokument zůstává použitelný, lze rozsah zakázky přizpůsobit.
 
-Odborný posudek může podle zákona zpracovat pouze osoba s autorizací Ministerstva životního prostředí.
+## Cena zpracování a správní poplatky
 
-U jednoduššího zdroje s jednou technologií, jedním výduchem a kvalitní dokumentací lze obvykle počítat s cenou přibližně **14 000 až 20 000 Kč bez DPH**. Cena složitějšího posudku pro výrobní areál s více zdroji, technologickými operacemi a emisními výpočty se může pohybovat přibližně mezi **20 000 a 30 000 Kč bez DPH**, případně výše.
+Cena odborné služby je oddělená od případných správních poplatků. Jejich výše a podmínky se řídí příslušnou právní úpravou a úkonem. Aktuální informace k žádosti zveřejňuje Portál veřejné správy.
 
-Cenu zvyšuje zejména nutnost sestavit chybějící materiálovou bilanci, vypočítat emise z více surovin, posoudit několik variant filtrace nebo sjednotit nesourodé technické podklady.
+## Kdy připravit nabídku
 
-Podrobnosti o službě najdete na stránce [Odborné posudky – NATURCHEM](https://www.naturchem.cz/sluzby/odborne-posudky/).
+Předběžné vymezení lze často udělat již při výběru technologie. Pomůže dostupný technický list, místo realizace a stručný popis provozu. Konkrétní cenu Vám připravíme podle dohodnutého rozsahu.
 
-## Kolik stojí rozptylová studie
+Zajišťujeme [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/), [provozní řády](/sluzby/provozni-rady/) i [povolení provozu](/sluzby/povoleni-provozu/).
 
-Rozptylová studie modeluje příspěvek zdroje ke koncentracím znečišťujících látek v okolním ovzduší. Do výpočtu vstupují emise, poloha a parametry výduchů, provozní doba, okolní terén, stávající imisní zatížení a případně doprava nebo plošné zdroje.
+[Poptat cenu podkladů pro Váš zdroj](/kontakt/?service=Povolen%C3%AD%20provozu#poptavkovy-formular).
 
-Rozptylovou studii může pro účely podle zákona o ochraně ovzduší zpracovat pouze autorizovaná osoba.
+## Zdroje
 
-U jednoho nebo několika standardních bodových zdrojů se cena zpravidla pohybuje přibližně mezi **18 000 a 30 000 Kč bez DPH**. Rozsáhlejší studie pro průmyslový areál, větší množství zdrojů, více variant záměru, prašné plochy nebo významnou dopravu může stát přibližně **30 000 až 50 000 Kč bez DPH**.
-
-Významný vliv má počet modelovaných látek a zdrojů. Vyhodnocení jednoho plynového kotle je podstatně jednodušší než modelování výrobního areálu s komíny, nízkými technologickými výduchy, plošnou prašností a nákladní dopravou.
-
-## Kolik stojí provozní řád
-
-Provozní řád stanovuje technické a organizační podmínky provozu zdroje. Popisuje obsluhu technologie, kontrolu filtrů, provozní parametry, údržbu, poruchové stavy, způsob omezování emisí a odpovědnosti pracovníků.
-
-Povinnost zpracovat provozní řád se vztahuje na zdroje označené ve sloupci C přílohy č. 2 zákona o ochraně ovzduší. Dokument schvaluje krajský úřad jako součást povolení provozu. Pro jeho zpracování zákon nevyžaduje zvláštní autorizaci.
-
-Cena provozního řádu pro jednoduchou a dobře popsanou technologii obvykle začíná přibližně na **9 000 až 12 000 Kč bez DPH**. U lakovny, slévárny, odpadového provozu nebo technologie s několika odlučovacími zařízeními a poruchovými režimy se může pohybovat přibližně mezi **12 000 a 20 000 Kč bez DPH**.
-
-Velmi stručný univerzální dokument může být při správním řízení obtížně použitelný. Provozní řád musí odpovídat skutečnému zařízení, platnému povolení, číslování výduchů a způsobu vedení provozní evidence.
-
-Více informací uvádíme na stránce [Provozní řády – NATURCHEM](https://www.naturchem.cz/sluzby/provozni-rady/).
-
-## Kolik stojí zpracování žádosti o povolení provozu
-
-Žádost o povolení provozu obsahuje identifikaci provozovatele a provozovny, přehled zdrojů, návrh jejich zařazení, projektované kapacity, technický popis, materiálové vstupy, emise, výduchy a navržený způsob zjišťování emisí.
-
-Cena za sestavení žádosti a kompletaci podkladů se u běžného zdroje pohybuje přibližně mezi **6 000 a 15 000 Kč bez DPH**. Vyšší cena může odpovídat provozovně s větším počtem zdrojů, složitou historií rozhodnutí nebo nutností sjednotit číslování technologií a výduchů.
-
-Samotná žádost nenahrazuje odborný posudek, rozptylovou studii ani provozní řád, pokud je zákon nebo krajský úřad pro daný zdroj vyžaduje.
-
-Podrobnosti najdete na stránce [Povolení provozu – NATURCHEM](https://www.naturchem.cz/sluzby/povoleni-provozu/).
-
-## Správní poplatek za povolení provozu
-
-Vedle ceny odborného zpracování je potřeba počítat se správním poplatkem hrazeným příslušnému krajskému úřadu.
-
-| Správní úkon | Poplatek |
-|---|---:|
-| Vydání povolení provozu zdroje uvedeného v příloze č. 2 zákona | 5 000 Kč |
-| Vydání rozhodnutí o změně povolení provozu | 3 000 Kč |
-| Vydání povolení provozu zdroje neuvedeného v příloze č. 2, pokud se povolení vydává | 3 000 Kč |
-
-Správní poplatek je oddělený od ceny odborného posudku, studie, provozního řádu a zpracování žádosti. Aktuální údaje uvádí také [Portál veřejné správy](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-povoleni-provozu-S8830).
-
-Pokud se v jednom řízení vydává společné povolení pro více zdrojů v rámci stejné provozovny, poplatek za vydání povolení se podle výkladu Ministerstva životního prostředí hradí pouze jednou.
-
-## Je výhodnější objednat podklady společně
-
-Společné zpracování odborného posudku, rozptylové studie, provozního řádu a žádosti snižuje riziko rozdílných údajů. Všechny dokumenty mohou pracovat se stejnou kapacitou, spotřebou surovin, emisemi, provozní dobou a označením výduchů.
-
-Samostatné objednávání jednotlivých podkladů může být vhodné, pokud jsou některé dokumenty již platné a změna se jich nedotýká. Před objednáním je proto účelné nejprve prověřit, které přílohy jsou skutečně povinné.
-
-U běžného technologického zdroje lze za celý soubor podkladů orientačně počítat s částkou přibližně **40 000 až 75 000 Kč bez DPH**. Rozsáhlé průmyslové provozy, variantní studie nebo chybějící technická dokumentace mohou výslednou cenu zvýšit.
-
-## Jak předejít dodatečným nákladům
-
-Největší úsporu obvykle přinese včasné prověření technologie před jejím objednáním. Dodavatel by měl poskytnout kapacitu, garantované emise, spotřeby surovin, parametry odsávání, filtraci a údaje o výduchu.
-
-Dodatečné náklady mohou vzniknout při chybějícím měřicím místě, nevhodně navrženém výduchu, nedostatečné filtraci nebo při zjištění, že technologie vyžaduje rozsáhlejší rozptylovou studii.
-
-Včasná kontrola také pomůže odlišit povinné podklady od dokumentů, které konkrétní zdroj nepotřebuje.
-
-## Co nám můžete poslat pro přesnou cenovou nabídku
-
-Pro stanovení rozsahu a ceny nám můžete zaslat:
-
-- projektovou dokumentaci, technické listy, situační výkres a stručný popis stávajícího a navrhovaného provozu,
-- projektovanou kapacitu, provozní dobu, spotřebu paliv, surovin a rozpouštědel, parametry výduchů a zařízení ke snižování emisí,
-- platné povolení provozu, starší odborný posudek, rozptylovou studii, provozní řád, protokoly z měření emisí nebo výzvu úřadu.
-
-Ověříme zařazení zdroje, určíme skutečně potřebné podklady a připravíme položkovou cenovou nabídku. Upozorníme také na chybějící technické údaje, které mohou ovlivnit povolení nebo cenu zpracování.
-
-Více informací najdete na stránce [Odborné posudky – NATURCHEM](https://www.naturchem.cz/sluzby/odborne-posudky/).
-
-## Související právní předpisy a zdroje
-
-[Zákon č. 201/2012 Sb., o ochraně ovzduší](https://www.zakonyprolidi.cz/cs/2012-201)
-
-[Vyhláška č. 415/2012 Sb., o přípustné úrovni znečišťování a jejím zjišťování](https://www.zakonyprolidi.cz/cs/2012-415)
-
-[Portál veřejné správy – žádost o vydání povolení provozu](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-povoleni-provozu-S8830)
+- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415).
+- [Portál veřejné správy: povolení provozu](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-povoleni-provozu-S8830).

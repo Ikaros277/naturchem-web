@@ -1,107 +1,56 @@
 ---
-title: "Poplatky za ovzduší: měření a evidence"
-slug: poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence
-excerpt: "Jak připravit emisní bilanci pro poplatkové přiznání. Rozlišení období 2025 a 2026, návaznost na SPE a podklady pro výpočet poplatku."
-author: Ing. František Hezina
+headingAliases: {"kapitola-proc-poplatky-resit-spolecne-s-evidenci-a-merenim":"kapitola-koho-se-poplatek-tyka","kapitola-koho-se-poplatkova-povinnost-tyka":"kapitola-koho-se-poplatek-tyka","kapitola-jak-spolu-souviseji-jednotlive-podklady":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-mereni-emisi-jako-vstup-do-poplatku":"kapitola-koho-se-poplatek-tyka","kapitola-vypocet-emisi-a-emisni-bilance":"kapitola-pro-ktery-rok-plati-pravidla","kapitola-nejcastejsi-chyby-v-poplatkovem-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-prakticky-postup-pred-podanim-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky","kapitola-shrnuti":"kapitola-bezne-otazky","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-jak-vam-pomuzeme"}
+title: "Poplatky za ovzduší: povinnosti provozovatele"
+slug: "poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence"
+excerpt: "Koho se týká poplatkové přiznání, jak souvisí s ročními emisemi a co se mění mezi poplatkovými obdobími 2025 a 2026."
+author: "Ing. František Hezina"
 publishedAt: "2026-06-15"
-updatedAt: "2026-11-07"
-topic: Legislativa
-heroImage: /uploads/chatgpt-image-15.-6.-2026-11_57_05.webp
-headingIds:
-  "Za které období poplatek počítáte": kapitola-proc-poplatky-resit-spolecne-s-evidenci-a-merenim
-  "Kontrola emisních údajů": kapitola-nejcastejsi-chyby-v-poplatkovem-priznani
-  "Co uchovat k přiznání": kapitola-shrnuti
-  "Právní předpisy": kapitola-vecna-opora-clanku
+updatedAt: "2026-11-19"
+topic: "Legislativa"
+heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_57_05.webp"
 ---
-## Za které období poplatek počítáte
 
-Při přípravě poplatkového přiznání vycházejte z ročních emisí konkrétní provozovny. Určete nejprve poplatkové období, tedy kalendářní rok, za který se poplatek počítá. Od něj se odvíjí právní úprava i použité sazby.
+Poplatek za znečišťování ovzduší závisí na ročním množství příslušných emisí a pravidlech pro dané období. Provozovatel potřebuje odlišit povinnost podat přiznání, výslednou výši poplatku a případné úlevy. Podkladem je odpovídající emisní bilance.
 
-Přechod mezi roky 2025 a 2026 vysvětluje [stanovisko MŽP aktualizované k 1. lednu 2026](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf):
+## Koho se poplatek týká
 
-| Poplatkové období | Kdy se podává řádné přiznání | Sazby |
-|---|---|---|
-| Rok 2025 | Do 31. března 2026 | Předchozí sazby podle znění zákona účinného do 28. února 2025 |
-| Rok 2026 | Do 31. března 2027 | Zvýšené sazby zavedené novelou č. 42/2025 Sb. |
+Pravidla stanoví § 15 zákona č. 201/2012 Sb. pro příslušné provozovatele zdrojů uvedených v příloze č. 2. Posuzují se zpoplatněné látky a zákonné podmínky. Výše emisí pro tento účel musí vycházet ze správně zvoleného způsobu zjišťování.
 
-Zvýšení podle inflační doložky se může podle stanoviska MŽP uplatnit nejdříve pro poplatkové období 2027, při splnění zákonných podmínek. Při přípravě přiznání proto vždy pracujte se sazbou pro vykazovaný rok.
+Hranice 50 000 Kč má význam i pro podání přiznání. Podle § 15 odst. 8 se řádné přiznání nepodává, pokud je částka za provozovnu pod touto hranicí již před uplatněním vymezených snižujících postupů. Pokles pod hranici až po těchto úpravách má jiný režim. Opravy a dodatečná podání se posuzují samostatně.
 
-## Koho se poplatková povinnost týká
+## Pro který rok platí pravidla
 
-Poplatníkem je provozovatel stacionárního zdroje uvedeného v příloze č. 2 zákona o ochraně ovzduší. Pro výpočet se posuzují zpoplatněné látky a povinnost zjišťovat jejich emise. Základem poplatku je množství emisí v tunách.
+| Poplatkové období | Řádný termín | Podstatná souvislost |
+| --- | --- | --- |
+| Rok 2025 | 31. března 2026 | Předchozí režim sazeb |
+| Rok 2026 | 31. března 2027 | Zvýšené sazby podle novely č. 42/2025 Sb. |
 
-**U hranice 50 000 Kč rozlišujte osvobození a povinnost podat přiznání.** Podle § 15 odst. 8 se řádné přiznání nepodává, pokud je poplatek za provozovnu pod touto hranicí již před uplatněním snižujících koeficientů a postupu podle odstavce 6. Při poklesu pod hranici teprve díky těmto úlevám se přiznání podává.
+Přechodná pravidla vysvětluje aktualizované stanovisko MŽP. Při přípravě je důležité vycházet z poplatkového období, nikoli pouze z data podání.
 
-Opravné nebo dodatečné podání se posuzuje samostatně. MŽP uvádí jeho podání prostřednictvím ISPOP také při částce pod 50 000 Kč. U opravy dřívějšího období ověřte právní úpravu platnou pro dané období.
+## Jak souvisejí měření a roční emise
 
-## Jak spolu souvisejí jednotlivé podklady
+Měření charakterizuje emise při konkrétních podmínkách. Pro roční bilanci jsou potřebné také údaje o provozu, palivech, surovinách či výrobě a přípustný způsob stanovení.
 
-Provozní evidence slouží k sestavení roční emisní bilance. Z té vycházejí údaje souhrnné provozní evidence (SPE) a odpovídající údaje poplatkového přiznání.
+Souhrnná provozní evidence a poplatkové přiznání mají odlišný účel. Odpovídající emisní údaje v nich ale musí mít věcnou návaznost. Rozdíl může upozornit na jiné období, jednotky nebo nesprávné přiřazení ke zdroji.
 
-| Podklad | Co z něj potřebujete |
-|---|---|
-| Povolení provozu a jeho změny | Identifikaci zdrojů, podmínky a způsob zjišťování emisí |
-| Průběžná provozní evidence | Skutečný provoz, spotřeby a změny během roku |
-| Protokoly z měření | Výsledky a provozní podmínky příslušného zdroje a výduchu |
-| Výpočet ročních emisí | Vstupy, jednotky, použitý postup a výsledek pro každou látku |
-| SPE a minulé přiznání | Návaznost údajů a vysvětlení meziročních změn |
+## Běžné otázky
 
-## Měření emisí jako vstup do poplatků
+**Máme příznivé měření, vzniká automaticky úleva?** Jednotlivé snižující postupy mají vlastní podmínky a podklady. Nelze je odvodit z obecného závěru o splnění emisního limitu.
 
-U protokolu z [autorizovaného měření emisí](/sluzby/mereni-emisi/) zkontrolujte zdroj, výduch, látku a provozní režim. Pro roční bilanci potřebujete propojit naměřené údaje s provozem ve vykazovaném roce.
+**Výroba se během roku změnila.** Bilance má zohlednit odpovídající období a provozní údaje. Změnu posoudí zpracovatel podle konkrétního zdroje.
 
-**Koncentrace, hmotnostní tok a roční množství emisí jsou různé veličiny.** Pro přepočet potřebujete příslušné provozní údaje a reprezentativní postup. Po změně paliva, technologie nebo filtrace může být vhodné rozdělit roční bilanci do odpovídajících částí.
+**Opravujeme starší SPE.** Je vhodné ověřit i dopad na přiznání a případný opravný či dodatečný postup.
 
-Koeficient pro snížení poplatku podle § 15 odst. 5 vychází z kontinuálního měření za celé období. Pro tuto úlevu se jednorázové měření nepoužije. U nepředepsání poplatku podle odstavce 6 se podmínky liší podle uplatněného důvodu; každý nárok potřebuje vlastní podklady.
+**V protokolu je TOC, v podkladech VOC.** Jde o rozdílné vyjádření. Příslušný přepočet a jeho časová použitelnost se řeší podle vyhlášky a stanoviska MŽP.
 
-## Výpočet emisí a emisní bilance
+## Jak Vám pomůžeme
 
-Postup zvolte podle zdroje, platných předpisů a povolení. § 12 vyhlášky č. 415/2012 Sb. rozlišuje například hmotnostní bilanci, emisní faktor, měrnou výrobní emisi a použití hmotnostního toku s provozní dobou za stanovených podmínek.
+Zkontrolujeme návaznost evidence a emisní bilance. V rámci služby [ISPOP](/sluzby/ispop/) zpracujeme příslušné podklady a s odpovídajícím zmocněním také podání.
 
-U spalovacího zdroje si připravte spotřebu a parametry paliva. U lakovny oddělte nátěrové hmoty, ředidla a čistidla a doložte obsah rozpouštědel. Pro bilanci využijte skutečnou spotřebu v daném roce včetně pohybu zásob a příslušných výstupů.
+[Posoudit poplatkovou povinnost](/kontakt/?service=ISPOP#poptavkovy-formular).
 
-V protokolech a výpočtech rozlišujte VOC a TOC. MŽP upozorňuje na časovou použitelnost nové úpravy jejich přepočtu pro poplatkové období 2026. Postup použitý pro rok 2025 proto ověřujte odděleně.
+## Zdroje
 
-## Kontrola emisních údajů
-
-Před vyplněním formuláře projděte čtyři vazby:
-
-- **Období:** všechny roční spotřeby a provozní hodiny se vztahují ke stejnému roku.
-- **Identifikace:** zdroje a výduchy lze přiřadit k povolení, protokolu a bilanci.
-- **Jednotky:** podklady rozlišují spotřebu směsi, obsah rozpouštědel, hmotnostní tok a tuny emisí.
-- **Rozdělení emisí:** společný výduch nebo více výduchů má popsané přiřazení k jednotlivým zdrojům.
-
-U meziroční změny doplňte stručný důvod, například odstávku, změnu výroby nebo výměnu paliva. Usnadní to pozdější kontrolu výpočtu.
-
-## Praktický postup před podáním přiznání
-
-1. Určete poplatkové období a příslušné sazby.
-2. Připravte roční emise po zdrojích a látkách.
-3. Porovnejte bilanci s údaji SPE.
-4. Posuďte jednotlivé podmínky případné úlevy a povinnost podat přiznání.
-5. Použijte formulář F_OVZ_POPL pro odpovídající období.
-6. Uložte podanou verzi, doklad o podání a výpočtové podklady.
-
-Nová struktura přiznání podle přílohy č. 22 vyhlášky č. 415/2012 Sb. se podle přechodných ustanovení poprvé použije za rok 2026.
-
-## Co nám můžete poslat k posouzení
-
-Pošlete povolení provozu, poslední SPE a poplatkové přiznání, protokoly z měření a výpočet ročních emisí. Přiložte spotřeby, provozní hodiny a přehled změn ve vykazovaném roce.
-
-Zkontrolujeme emisní bilanci a návaznost podkladů. V rámci služby [ISPOP a provozní evidence](/sluzby/ispop/) dohodneme zpracování a se zmocněním také podání za Vás.
-
-[Poslat podklady k poplatkovému přiznání](/kontakt/?service=ISPOP#poptavkovy-formular)
-
-## Co uchovat k přiznání
-
-K podání připojte do firemní evidence použitou bilanci, zdrojové údaje a zdůvodnění případných úlev. U dalších oprav pak budete pracovat se stejnými podklady a jasně označenou verzí.
-
-## Právní předpisy
-
-- [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) — § 6 a § 15, včetně přechodných ustanovení novely č. 42/2025 Sb.
-- [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415) — § 12 a příloha č. 22.
-
-## Užitečné odkazy
-
-- [ISPOP — agenda Ovzduší a termíny](https://www.ispop.cz/prehled-ohlasovacich-povinnosti/agenda-ovzdusi/)
-- [ČHMÚ — souhrnná provozní evidence](https://www.chmi.cz/kvalita-ovzdusi/emise-a-zdroje-znecistovani-ovzdusi/souhrnna-provozni-evidence-stacionarnich-zdroju)
+- [Zákon č. 201/2012 Sb., § 15](https://e-sbirka.gov.cz/sb/2012/201).
+- [MŽP: stanovisko k poplatkům, aktualizace pro rok 2026](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf).
+- [ISPOP: agenda Ovzduší](https://www.ispop.cz/prehled-ohlasovacich-povinnosti/agenda-ovzdusi/).

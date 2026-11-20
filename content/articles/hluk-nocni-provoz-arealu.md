@@ -1,165 +1,60 @@
 ---
-title: "Noční provoz areálu: zdroje hluku a limity"
-slug: hluk-nocni-provoz-arealu
-excerpt: Noční provoz bývá z hlediska hluku podstatně náročnější než provoz ve
-  dne. U běžných stacionárních zdrojů se v chráněném venkovním prostoru staveb
-  zpravidla posuzuje limit 40 dB, při prokázané tónové složce 35 dB. Rozhodující
-  přitom nemusí být hlavní výrobní linka. Často jde o střešní ventilátor,
-  chlazení, kompresor, výduch, otevřená vrata nebo manipulaci ve venkovním
-  prostoru.
-author: Ing. František Hezina
-status: published
-publishedAt: 2026-08-13
-topic: Hluk
-heroImage: /uploads/chatgpt-image-7.-8.-2026-13_58_55-4-.webp
+headingAliases: {"kapitola-proc-je-nocni-provoz-z-hlediska-hluku-kriticky":"kapitola-jake-povinnosti-plati","kapitola-ktere-zdroje-byvaji-v-noci-rozhodujici":"kapitola-ktere-zdroje-zahrnout-do-posouzeni","kapitola-nekolik-podlimitnich-zdroju-muze-spolecne-limit-prekrocit":"kapitola-ktere-zdroje-zahrnout-do-posouzeni","kapitola-tonovy-hluk-muze-snizit-limit-na-35-db":"kapitola-co-muze-pomoci","kapitola-vzduchotechnika-a-chlazeni-casto-bezi-i-bez-vyroby":"kapitola-ktere-zdroje-zahrnout-do-posouzeni","kapitola-pozor-na-vrata-svetliky-a-vetraci-otvory":"kapitola-ktere-zdroje-zahrnout-do-posouzeni","kapitola-vnitroarealova-doprava-se-zahrnuje-do-hluku-provozovny":"kapitola-ktere-zdroje-zahrnout-do-posouzeni","kapitola-nakladka-a-kratke-hlucne-operace-nelze-pri-studii-prehlednout":"kapitola-studie-pred-zmenou-mereni-skutecneho-stavu","kapitola-hlukova-studie-musi-vychazet-z-nejmene-prizniveho-realneho-provozu":"kapitola-studie-pred-zmenou-mereni-skutecneho-stavu","kapitola-hlukova-studie-pred-zahajenim-nocniho-provozu":"kapitola-studie-pred-zmenou-mereni-skutecneho-stavu","kapitola-kdy-je-potreba-mereni-hluku":"kapitola-studie-pred-zmenou-mereni-skutecneho-stavu","kapitola-stiznost-na-nocni-hluk-z-provozovny":"kapitola-co-muze-pomoci","kapitola-co-nam-muzete-poslat-a-co-overime":"kapitola-co-muze-pomoci","kapitola-souvisejici-pravni-predpisy-a-zdroje":"kapitola-zdroje"}
+title: "Noční provoz areálu: hluk a možnosti řešení"
+slug: "hluk-nocni-provoz-arealu"
+excerpt: "Co řešit před zavedením nočního provozu, proč záleží na chlazení a manipulaci a kdy potřebujete studii nebo měření."
+author: "Ing. František Hezina"
+status: "published"
+publishedAt: "2026-08-13T00:00:00.000Z"
+topic: "Hluk"
+heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-4-.webp"
+updatedAt: "2026-11-19"
 ---
-## Proč je noční provoz z hlediska hluku kritický
 
-Pro účely ochrany před hlukem je podle [zákona č. 258/2000 Sb., o ochraně veřejného zdraví](https://www.zakonyprolidi.cz/cs/2000-258) noční dobou období **od 22:00 do 6:00 hodin**.
+Při zavedení noční výroby nebo expedice se může změnit hluková situace v okolí areálu. Vedle hlavní technologie mohou být důležité ventilátory, chlazení, nakládka a přejezdy vozidel. Včasné posouzení pomůže zvolit provozní režim a případná opatření před zahájením nové směny.
 
-Pro běžné stacionární zdroje se podle [nařízení vlády č. 272/2011 Sb.](https://www.zakonyprolidi.cz/cs/2011-272) vychází ze základní hladiny 50 dB. V chráněném venkovním prostoru staveb se pro noční dobu uplatňuje korekce −10 dB.
+## Jaké povinnosti platí
 
-| Posuzovaný hluk stacionárního zdroje | Denní doba | Noční doba |
-|---|---:|---:|
-| Běžný hluk | 50 dB | **40 dB** |
-| Hluk s tónovými složkami | 45 dB | **35 dB** |
+Pro účely ochrany před hlukem je noční dobou období od 22:00 do 6:00. Provozovatel musí zajistit dodržení příslušných hygienických limitů podle zákona č. 258/2000 Sb. a nařízení vlády č. 272/2011 Sb.
 
-U vysoce impulsního hluku se používá další korekce −12 dB a jeho hodnocení vyžaduje samostatné posouzení podle nařízení vlády.
+Limit se určuje podle druhu zdroje, chráněného prostoru a charakteru hluku. Noční posouzení stacionárního provozu pracuje s nejhlučnější hodinou. Hluk s tónovými složkami může podléhat přísnějšímu hodnocení. Konkrétní požadavek je proto vhodné určit pro danou situaci.
 
-Pro výrobní provozy je důležitý také způsob časového hodnocení. **V noci se posuzuje nejhlučnější jedna hodina**, tedy *L*<sub>Aeq,1h</sub>. Přes den se u stacionárních zdrojů hodnotí osm souvislých nejhlučnějších hodin.
+## Které zdroje zahrnout do posouzení
 
-Provozovna proto nemůže nepříznivou hlučnou hodinu „zprůměrovat“ s několika hodinami klidného provozu během zbytku noci.
+| Zdroj | Na co se zaměřit |
+| --- | --- |
+| Ventilátory a výduchy | Nepřetržitý provoz a směr šíření |
+| Chladicí jednotky | Automatické spouštění mimo pracovní dobu |
+| Nakládka | Opakované rázy a manipulace |
+| Vrata a větrací otvory | Šíření hluku z haly |
+| Doprava uvnitř areálu | Přejezdy, rampy a související činnosti |
 
-## Které zdroje bývají v noci rozhodující
+Hodnotí se relevantní souběh zdrojů. Splnění požadavku jednotlivým zařízením v jiných podmínkách nemusí popisovat výsledek celého provozu.
 
-Při přípravě hlukové studie se často ukáže, že hlavní výrobní technologie není u nejbližšího domu dominantním zdrojem. Hala může její hluk poměrně dobře odstínit, zatímco venkovní zařízení pracuje bez jakékoli stavební ochrany.
+## Studie před změnou, měření skutečného stavu
 
-| Zdroj | Proč může být v noci problematický |
-|---|---|
-| Střešní ventilátory a VZT | Vysoká poloha, přímé šíření do okolí, často nepřetržitý provoz |
-| Výduchy odsávání | Hluk ventilátoru i proudění vzduchu, možnost tónové složky |
-| Chladicí jednotky | Automatický provoz i po odstavení výroby, ventilátory a kompresory |
-| Kompresorovna | Nízkofrekvenční a tónový hluk, přenos přes žaluzie nebo konstrukce |
-| Transformátory | Charakteristický tónový hluk, který se v noci dobře identifikuje |
-| Otevřená vrata a světlíky | Přímé vyzařování hluku z výrobní haly |
-| Nakládka a manipulace | Nárazy, pohyb palet, kontejnerů a vozíků |
-| Vnitroareálová doprava | Pohyb nákladních vozidel a manipulační techniky v areálu |
+Před zavedením noční směny umožní hluková studie prověřit zamýšlený režim a porovnat varianty umístění či opatření. Výpočet potřebuje odpovídat činnostem, které budou skutečně povoleny a provozovány.
 
-Při nočním hodnocení je proto potřeba projít **celý areál**, včetně pomocných technologií. Zařízení s relativně malým elektrickým výkonem může mít pro výsledný hluk větší význam než několikanásobně výkonnější výrobní stroj uvnitř uzavřené haly.
+U existujícího areálu slouží měření k ověření reálného stavu. Podmínky měření musí odpovídat posuzovanému nočnímu provozu. Odborný postup a potřebné provozní součinnosti stanoví laboratoř.
 
-## Několik podlimitních zdrojů může společně limit překročit
+## Co může pomoci
 
-Hladiny hluku se nesčítají aritmeticky. Sčítají se energeticky. Praktickým důsledkem je, že dva stejně hlučné zdroje zvýší výslednou hladinu přibližně o **3 dB**.
+**Chlazení běží po celou noc.** Je vhodné prověřit jeho nutný výkon a dostupný noční režim v souladu s technologií.
 
-| Počet stejně hlučných zdrojů | Zvýšení výsledné hladiny |
-|---:|---:|
-| 1 | 0 dB |
-| 2 | přibližně +3 dB |
-| 4 | přibližně +6 dB |
-| 10 | přibližně +10 dB |
+**Hluk vychází z otevřených vrat.** Možností je úprava větrání a organizace provozu, která dovolí jejich uzavření bez vzniku jiného rizika.
 
-Pokud například jeden ventilátor způsobuje u chráněné stavby hladinu 37 dB a druhý obdobný ventilátor rovněž 37 dB, jejich společný příspěvek bude přibližně **40 dB**.
+**Ruší hlavně manipulace.** Pomoci může změna místa, povrchu nebo doby nakládky.
 
-Při návrhu nového zařízení proto není vhodné pracovat s úvahou, že každý jednotlivý zdroj může dosáhnout hygienického limitu. **Nová technologie musí mít ponechánu dostatečnou akustickou rezervu pro ostatní zdroje v areálu.**
+**Zařízení má tónový projev.** Posouzení může ukázat potřebu údržby, jiného uložení nebo konkrétní akustické úpravy.
 
-## Tónový hluk může snížit limit na 35 dB
+Volba opatření vychází z příspěvku zdrojů u dotčených chráněných prostor. Po realizaci může být potřebné ověřit výsledek.
 
-Tónová složka patří mezi nejvýznamnější rizika nočního průmyslového hluku. Typicky se může objevit u ventilátorů, elektromotorů, transformátorů, frekvenčních měničů, kompresorů nebo některých čerpadel.
+Zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a zajistíme [měření hluku](/sluzby/mereni-hluku/) podle situace Vašeho areálu.
 
-Pokud je tónová složka prokázána postupem podle příslušných předpisů a metodiky, přičítá se k hygienickému limitu korekce **−5 dB**.
+[Posoudit noční provoz](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
 
-U stacionárního zdroje v noční době tak může být rozhodující limit **35 dB místo 40 dB**.
+## Zdroje
 
-Tónovou složku nelze spolehlivě určit pouze subjektivním poslechem. Pro její objektivizaci se používá frekvenční analýza. Při výběru ventilátoru nebo jiného zařízení je proto výhodné požadovat od dodavatele také akustické údaje v oktávových nebo třetinooktávových pásmech.
-
-## Vzduchotechnika a chlazení často běží i bez výroby
-
-Výrobní linka může být ve 22:00 zastavena, zatímco odsávání, chlazení, klimatizace, kompresor nebo technologické větrání pokračují celou noc.
-
-Při hlukové studii proto potřebujeme znát skutečný provozní režim každého významného zařízení.
-
-Významný rozdíl může vzniknout například mezi provozem čtyř ventilátorů současně a režimem, kdy se po skončení výroby ponechá v provozu pouze jeden. U zařízení řízených frekvenčním měničem může být účinným opatřením také snížení nočních otáček, pokud to technologický proces umožňuje.
-
-**Provozní režim může být stejně důležitým protihlukovým opatřením jako stavební úprava.**
-
-## Pozor na vrata, světlíky a větrací otvory
-
-U hlučné výroby uvnitř haly závisí hluk v okolí na neprůzvučnosti obvodového pláště. Rozhodující bývá jeho nejslabší část.
-
-Masivní sendvičová stěna může mít dobrou neprůzvučnost, ale otevřená vrata nebo velká větrací žaluzie vytvoří přímou cestu pro šíření hluku. Podobně mohou být významné lehké střešní světlíky nebo netěsné prostupy technologického potrubí.
-
-Noční režim proto často vyžaduje uzavření vrat, omezení manipulace před halou nebo instalaci akustických žaluzií a tlumičů na větrací otvory.
-
-U nových staveb je vhodné tyto cesty posoudit již v hlukové studii. Dodatečná protihluková úprava hotové haly bývá výrazně dražší.
-
-## Vnitroareálová doprava se zahrnuje do hluku provozovny
-
-Nařízení vlády zahrnuje mezi stacionární zdroje hluku také **dopravu uvnitř průmyslových a jiných areálů**.
-
-Do hlukové studie výrobního závodu se proto podle konkrétní situace započítává pohyb nákladních automobilů, manipulační techniky a další provoz na vnitroareálových komunikacích.
-
-Jiný režim hodnocení má doprava vozidel po veřejné pozemní komunikaci mimo areál. Ta se posuzuje podle pravidel pro hluk z dopravy.
-
-U logisticky intenzivního provozu může být právě noční příjezd nákladních vozidel, couvání k rampě, manipulace a odjezd rozhodující částí nejhlučnější hodiny.
-
-## Nakládka a krátké hlučné operace nelze při studii přehlédnout
-
-Ekvivalentní hladina za jednu hodinu zahrnuje také přerušované zdroje. Nakládka nemusí probíhat nepřetržitě celých 60 minut, aby ovlivnila výsledné hodnocení.
-
-Významné mohou být pády materiálu do kontejneru, manipulace s kovovými díly, přesuny palet, rázy při zavírání návěsů nebo krátkodobý provoz hlučné venkovní technologie.
-
-U provozů s výraznými rázy je vhodné předem prověřit také možný charakter impulsního hluku. Nařízení vlády stanovuje pro vysoce impulsní hluk přísnější korekci.
-
-## Hluková studie musí vycházet z nejméně příznivého reálného provozu
-
-Pro posouzení plánovaného nočního provozu je potřeba sestavit model provozní situace, která může během běžného povoleného provozu skutečně nastat.
-
-Pokud mohou současně pracovat tři ventilátory, chladicí jednotka, kompresor a probíhat expedice, musí být tato kombinace v hodnocení zohledněna. Studie založená na provozu jednoho zařízení může výsledné zatížení výrazně podhodnotit.
-
-Pro každý významný zdroj je vhodné znát především hladinu akustického výkonu *L*<sub>WA</sub>, umístění, výšku, směrovost, dobu provozu a případně frekvenční spektrum.
-
-U stávající technologie lze vstupní údaje doplnit měřením přímo v areálu.
-
-## Hluková studie před zahájením nočního provozu
-
-Hlukovou studii doporučujeme připravit ještě před zavedením třetí směny, instalací nové technologie nebo změnou režimu expedice.
-
-Výpočet umožní určit příspěvek jednotlivých zdrojů u nejbližších chráněných staveb a zjistit, který z nich vytváří největší část výsledné hladiny. Díky tomu lze protihluková opatření zaměřit na zařízení, kde mají největší efekt.
-
-Účinným řešením může být například tlumič na výduchu, akustický kryt, snížení nočních otáček ventilátoru, přemístění zařízení, protihluková stěna nebo změna organizace expedice.
-
-Podrobnosti najdete na stránce [Hlukové studie – NATURCHEM](https://www.naturchem.cz/sluzby/hlukove-studie/).
-
-## Kdy je potřeba měření hluku
-
-U již provozovaného areálu lze skutečné působení zdrojů ověřit měřením. Pro posouzení nočního provozu musí měření zachytit reprezentativní provozní stav a nejhlučnější hodinu mezi 22:00 a 6:00.
-
-Při složitějším souběhu zdrojů je užitečné během měření jednotlivá zařízení podle možností postupně vypínat nebo měnit jejich provozní režim. Lze tak určit jejich samostatné příspěvky a navrhnout opatření tam, kde přinesou největší snížení hluku.
-
-Měření hluku v životním prostředí podle zákona č. 258/2000 Sb. může provádět pouze **držitel osvědčení o akreditaci nebo držitel příslušné autorizace**.
-
-## Stížnost na noční hluk z provozovny
-
-Provozovatel zdroje je podle § 30 zákona o ochraně veřejného zdraví povinen technickými, organizačními a dalšími opatřeními zajistit, aby hluk nepřekračoval stanovené hygienické limity.
-
-Při opakované stížnosti je vhodné nejprve přesně určit dobu a provozní stav, při kterém k rušení dochází. Informace, že se hluk objevuje například mezi 3:00 a 4:00 při spuštění chlazení, je pro diagnostiku výrazně cennější než obecný údaj o hlučném závodu.
-
-Krajské hygienické stanice se podněty na hluk z průmyslových areálů zabývají a při jejich šetření mohou provádět nebo požadovat objektivizaci hluku.
-
-## Co nám můžete poslat a co ověříme
-
-Pro úvodní posouzení nočního provozu nám můžete zaslat:
-
-- situační výkres areálu, polohu nejbližší obytné zástavby, fotografie a seznam venkovních i vnitřních zdrojů hluku,
-- technické listy zařízení s hodnotami *L*WA, provozní dobu, počet současně pracujících zařízení a popis noční dopravy a manipulace,
-- existující hlukovou studii, protokol z měření, projektovou dokumentaci nebo případný podnět či požadavek krajské hygienické stanice.
-
-Prověříme, které zdroje mohou být pro noční hygienický limit rozhodující, navrhneme rozsah hlukové studie nebo měření a určíme vhodný provozní stav pro posouzení. Pokud studie ukáže riziko překročení limitu, lze předem vyhodnotit také účinnost konkrétních protihlukových opatření.
-
-Více informací najdete na stránce [Hlukové studie – NATURCHEM](https://www.naturchem.cz/sluzby/hlukove-studie/).
-
-## Související právní předpisy a zdroje
-
-[Zákon č. 258/2000 Sb., o ochraně veřejného zdraví](https://www.zakonyprolidi.cz/cs/2000-258)
-
-[Nařízení vlády č. 272/2011 Sb., o ochraně zdraví před nepříznivými účinky hluku a vibrací](https://www.zakonyprolidi.cz/cs/2011-272)
+- [Zákon č. 258/2000 Sb., § 30 a § 34](https://e-sbirka.gov.cz/sb/2000/258).
+- [Nařízení vlády č. 272/2011 Sb., zejména § 12 a příloha č. 3](https://e-sbirka.gov.cz/sb/2011/272).
+- [MZ: metodický návod pro měření a hodnocení hluku](https://mzd.gov.cz/vestnik/vestnik-14-2023/).

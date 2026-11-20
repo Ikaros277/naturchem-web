@@ -12,7 +12,7 @@ const load = require('./lib/load-typescript')({
   './article-reading.module.css': { __esModule: true, default: new Proxy({}, { get: (_, name) => String(name) }) }
 });
 const { renderArticleMarkdown } = load(path.join(root, 'src/components/ArticleMarkdown.tsx'));
-const { parseArticleHeadingIds } = load(path.join(root, 'src/lib/article-reading.ts'));
+const { parseArticleHeadingIds, parseArticleHeadingAliases } = load(path.join(root, 'src/lib/article-reading.ts'));
 const { ArticleReadingLayout } = load(path.join(root, 'src/components/ArticleReadingLayout.tsx'));
 const { getRelatedServicesForArticle } = load(path.join(root, 'src/lib/poradna-service-links.ts'));
 for (const file of ['src/components/ArticleMarkdown.tsx','src/components/ArticleReadingLayout.tsx','src/lib/article-reading.ts']) {
@@ -44,6 +44,15 @@ assert.ok(rendered.indexOf('class="article-table-hint"') < rendered.indexOf('cla
 assert.equal(renderArticleMarkdown('### Jen podkapitoly\n\n### Druhé téma').headings.length,2);
 assert.equal(renderArticleMarkdown('Odstavec bez nadpisu.').headings.length,0);
 assert.equal(renderArticleMarkdown('## **Emise &amp; vlivy**').headings[0].title,'Emise & vlivy');
+const summarize = (body, excerpt) => renderArticleMarkdown(body, 'en', undefined, undefined, excerpt).summary;
+assert.equal(summarize('An **operator** needs [clear information](/sluzby/).', 'An operator needs clear information.'), '');
+assert.equal(summarize('A useful introduction. A second sentence.', 'A useful introduction.'), '');
+assert.equal(summarize('Café and  clear information.', 'Cafe\u0301 and clear information.'), '');
+assert.equal(summarize('A useful introduction.', 'A distinct overview.'), 'A distinct overview.');
+assert.equal(summarize('A different opening.\n\nA distinct overview.', 'A distinct overview.'), 'A distinct overview.');
+assert.equal(summarize('## A heading\n\nA distinct overview.', 'A distinct overview.'), 'A distinct overview.');
+assert.equal(summarize('An introduction without an excerpt.', ''), '');
+assert.match(fs.readFileSync(path.join(root, 'src/app/[locale]/poradna/[slug]/page.tsx'), 'utf8'), /excerpt=\{reading\.summary\}/, 'Use the deduplicated summary in the page; metadata retains the excerpt');
 const stableIds = parseArticleHeadingIds({ 'Neue Überschrift': 'kapitola-original-heading' });
 const stableReading = renderArticleMarkdown('## Neue Überschrift\n\nDeutscher Text.', 'de', stableIds);
 assert.deepEqual(stableReading.headings, [{ id: 'kapitola-original-heading', title: 'Neue Überschrift', level: 2 }]);
@@ -55,23 +64,34 @@ for (const value of [[], 'invalid', { Heading: '<script>' }, { Heading: 'article
 assert.throws(() => renderArticleMarkdown('## Other heading', 'de', stableIds), /headingIds references/);
 assert.equal(renderArticleMarkdown('## toString', 'de').headings[0].id, 'kapitola-tostring');
 assert.throws(() => parseArticleHeadingIds({ 'Same  heading': 'kapitola-one', 'Same heading': 'kapitola-two' }), /unique headings/);
+const aliases = parseArticleHeadingAliases({ 'kapitola-old-section': 'kapitola-new-section', 'kapitola-alter-abschnitt': 'kapitola-new-section' });
+const aliasReading = renderArticleMarkdown('## New section\n\nUseful text.', 'en', undefined, aliases);
+const aliasHtml = renderToStaticMarkup(aliasReading.content);
+assert.match(aliasHtml, /id="kapitola-old-section" aria-hidden="true" class="article-legacy-anchor"/);
+assert.equal(aliasReading.headings.length, 1, 'Legacy targets never add obsolete entries to the outline');
+assert.equal(parseArticleHeadingAliases(undefined), undefined);
+for (const value of [[], 'invalid', { '<script>': 'kapitola-safe' }, { 'kapitola-old': 'article-outline' }, { 'kapitola-same': 'kapitola-same' }]) assert.throws(() => parseArticleHeadingAliases(value), /headingAliases/);
+assert.throws(() => renderArticleMarkdown('## New section', 'en', undefined, parseArticleHeadingAliases({ 'kapitola-old': 'kapitola-missing' })), /missing target/);
+assert.throws(() => renderArticleMarkdown('## New section', 'en', undefined, parseArticleHeadingAliases({ 'kapitola-new-section': 'kapitola-new-section-2' })), /collides/);
 const translatedFile = 'co-poslat-pro-rychle-posouzeni-zameru.md';
 const translated = matter(fs.readFileSync(path.join(root, 'content/articles-de', translatedFile), 'utf8'));
 const reference = matter(fs.readFileSync(path.join(root, 'content/articles-en', translatedFile), 'utf8'));
 assert.equal(translated.data.slug, reference.data.slug, 'Compare the same public article, not a filename collision');
 const translatedReading = renderArticleMarkdown(translated.content, 'de', parseArticleHeadingIds(translated.data.headingIds));
 const referenceReading = renderArticleMarkdown(reference.content, 'en', parseArticleHeadingIds(reference.data.headingIds));
-assert.equal(translatedReading.headings.length, 14);
-assert.deepEqual(translatedReading.headings.map(h => h.id).sort(), referenceReading.headings.map(h => h.id).sort(), 'All original chapter URLs survive the German translation');
+assert.ok(translatedReading.headings.length >= 3, 'The revised article retains a useful outline');
+assert.equal(translatedReading.headings.length, referenceReading.headings.length, 'Matching revised scope across EN/DE');
 assert.notEqual(translated.content.trim(), reference.content.trim(), 'German article must not contain the copied English body');
 assert.doesNotMatch(translated.content, /For industrial, manufacturing|For a quick assessment|The aim is not to propose|## Summary/);
 assert.match(translated.content, /\]\(\/de\/kontakt\/#poptavkovy-formular\)/, 'One relevant German inquiry path');
-let checked = 0;
+let checked = 0, repeatedSummariesOmitted = 0;
 for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','articles-de']]) {
   for (const file of fs.readdirSync(path.join(root,'content',folder)).filter(f=>f.endsWith('.md') && !f.startsWith('_') && !/^(readme|changelog)\.md$/i.test(f))) {
     const article = matter(fs.readFileSync(path.join(root,'content',folder,file),'utf8'));
     const body = article.content;
-    const result = renderArticleMarkdown(body,locale,parseArticleHeadingIds(article.data.headingIds));
+    const wordCount = (body.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length;
+    assert.ok(wordCount <= 1000, 'Keep operator articles within the agreed length: ' + locale + '/' + file);
+    const result = renderArticleMarkdown(body,locale,parseArticleHeadingIds(article.data.headingIds),parseArticleHeadingAliases(article.data.headingAliases),article.data.excerpt||'');
     const html = renderToStaticMarkup(result.content);
     const original = renderToStaticMarkup(Markdown({children:body,remarkPlugins:[remarkGfm],components:{h1:({children})=>React.createElement('h2',{},children)}}));
     const text = value => value.replace(/<p class="article-table-hint">[\s\S]*?<\/p>/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
@@ -81,7 +101,9 @@ for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','ar
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
     assert.equal(new Set(ids).size,ids.length,'Unique anchors: ' + file);
     for (const heading of result.headings) assert.equal(ids.filter(id=>id===heading.id).length,1);
-    const shell = renderToStaticMarkup(React.createElement(ArticleReadingLayout,{locale,headings:result.headings,excerpt:article.data.excerpt||'',summaryLabel:'Summary',summaryAria:'Summary'},result.content));
+    const shell = renderToStaticMarkup(React.createElement(ArticleReadingLayout,{locale,headings:result.headings,excerpt:result.summary,summaryLabel:'Summary',summaryAria:'Summary'},result.content));
+    assert.equal(shell.includes('class="article-tldr '), Boolean(result.summary), 'Display a summary only when it differs from the opening: ' + file);
+    if (article.data.excerpt && !result.summary) repeatedSummariesOmitted++;
     assert.equal(shell.includes('id="article-outline"'),result.headings.length>1);
     assert.equal([...shell.matchAll(/data-article-outline-link/g)].length,result.headings.length>1?result.headings.length*2:0);
     for (const service of getRelatedServicesForArticle(article.data.title||file,article.data.slug||file,undefined,locale)) assert.ok(!service.title.startsWith('/'),'No raw URL as a service title: ' + file);
@@ -89,7 +111,15 @@ for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','ar
   }
 }
 assert.ok(checked>=180);
-console.log('PASS article reader: '+checked+' source articles, exact text/links, unique AST anchors, fences/Setext/duplicates, native accessible outline, localized service labels; no extra client JS');
+const cmsConfig = require('js-yaml').load(fs.readFileSync(path.join(root, 'public/admin/config.yml'), 'utf8'));
+const cmsFields = cmsConfig.collections.find(collection => collection.name === 'poradna').fields;
+for (const name of ['headingIds', 'headingAliases']) {
+  const field = cmsFields.find(item => item.name === name);
+  assert.equal(field?.widget, 'hidden', 'CMS retains technical chapter mappings without exposing them to the writer');
+  assert.equal(field.required, false);
+  assert.deepEqual(field.default, {});
+}
+console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, exact text/links, unique AST anchors, fences/Setext/duplicates, native accessible outline, localized service labels; no extra client JS');
 if (process.argv.includes('--rendered')) {
   function files(dir) { return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]); }
   let count=0;

@@ -1,52 +1,57 @@
 ---
-title: "Měření vibrací řidičů VZV: příprava a podklady"
-slug: mereni-vibraci-ridicu-vzv-priprava-smeny
-excerpt: "Jak připravit měření celkových vibrací řidičů vysokozdvižných vozíků. Rozhoduje doba řízení, trasy, stav vozíků a práce s nákladem."
-author: NATURCHEM
-status: published
+headingAliases: {"kapitola-co-se-hodnoti-u-ridice-vzv":"kapitola-co-ma-zamestnavatel-vyhodnotit","kapitola-cinnosti-a-delka-expozice":"kapitola-co-ma-zamestnavatel-vyhodnotit","kapitola-trasy-a-provozni-podminky":"kapitola-bezne-provozni-situace","kapitola-priprava-voziku-a-provozu":"kapitola-proc-se-mohou-stejne-voziky-lisit","kapitola-protokol-a-kategorizace-praci":"kapitola-bezne-provozni-situace","kapitola-ma-se-merit-kazdy-vozik-samostatne":"kapitola-proc-se-mohou-stejne-voziky-lisit","kapitola-co-poslat-pro-nabidku-mereni":"kapitola-jaky-vystup-dostanete"}
+title: "Vibrace řidičů VZV: kdy je potřeba měření"
+slug: "mereni-vibraci-ridicu-vzv-priprava-smeny"
+excerpt: "Co ovlivňuje expozici řidičů vysokozdvižných vozíků, jaké povinnosti má zaměstnavatel a kdy pomůže oprava trasy, sedadla nebo měření."
+author: "NATURCHEM"
+status: "published"
 publishedAt: "2026-10-19"
-updatedAt: "2026-11-05"
-topic: Pracovní prostředí
-heroImage: /uploads/poradna-2026/vibrace-vzv.webp
+updatedAt: "2026-11-19"
+topic: "Pracovní prostředí"
+heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
 ---
 
-Řidič vysokozdvižného vozíku (VZV) během směny střídá jízdu, manipulaci s nákladem a práci mimo vozík. Při hodnocení vibrací nás zajímá, kolik času v každém režimu stráví a po jakém povrchu jezdí. Z přehledu činností vybereme situace, které má měření zachytit.
+U řidičů vysokozdvižných vozíků se zpravidla řeší celkové vibrace přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Posouzení je důležité pro ochranu zdraví a správné zařazení práce do kategorie.
 
-## Co se hodnotí u řidiče VZV
+## Co má zaměstnavatel vyhodnotit
 
-U sedícího řidiče obvykle hodnotíme **celkové vibrace přenášené přes sedadlo**. Jejich velikost ovlivňuje povrch trasy, režim jízdy, náklad i stav vozíku a sedadla. Údaje výrobce pomáhají při hodnocení rizika. [§ 17 nařízení vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272?odkazId=40492401) odlišuje toto hodnocení od měření při práci.
+Nařízení vlády č. 272/2011 Sb. upravuje hodnocení rizika vibrací, limity a opatření. Uplatní se skutečné podmínky používání vozíku, nikoli pouze označení modelu. Podle potřeby na hodnocení naváže měření při práci.
 
-## Činnosti a délka expozice
+Pro kategorizaci se používají také kritéria vyhlášky č. 432/2003 Sb. a postup podle zákona č. 258/2000 Sb. Protokol poskytuje podklad pro faktor vibrací; celkové zařazení práce zohledňuje i další relevantní faktory.
 
-U každé činnosti uveďte vozík, trasu a přibližnou dobu. Čas na vozíku rozdělte na přejezdy, manipulaci a čekání. Samostatně zachyťte práci mimo vozík a přestávky. Pokud se zásobování výroby a expedice v průběhu týdne liší, pomůže stručný rozpis pro oba režimy.
+## Proč se mohou stejné vozíky lišit
 
-| Podklad | Co se hodí uvést |
+| Podmínka | Možný význam pro expozici |
 | --- | --- |
-| Vozíky | Typy, označení a způsob střídání |
-| Trasy | Hala, venkovní plocha, rampy a přejezdy mezi povrchy |
-| Manipulace | Obvyklý náklad a způsob manipulace |
-| Časový snímek | Doby činností, přestávek a práce mimo vozík |
+| Hladká podlaha oproti nerovné ploše | Rozdílné vibrace a rázy |
+| Stav a nastavení sedadla | Změna přenosu na řidiče |
+| Doba řízení ve směně | Rozdílná celková expozice |
+| Rampa a přechody povrchů | Opakující se zatěžující úseky |
 
-## Trasy a provozní podmínky
+Pro skupinu vozíků se srovnatelným použitím lze odborně posoudit reprezentativní situace. Odlišná trasa nebo pracovní režim mohou vyžadovat vlastní vyhodnocení. Rozsah určí laboratoř podle provozu.
 
-Do plánku zakreslete trasu mezi místem odběru a vykládky. Pokud vozík několikrát za směnu přejíždí rampu nebo spáry v podlaze, popište úsek i četnost průjezdů. Podle toho můžeme měřit jednotlivé režimy a vztáhnout výsledky k celé směně.
+## Běžné provozní situace
 
-## Příprava vozíku a provozu
+**Zvýšila se expedice.** Řidič může trávit na vozíku delší část směny. Je vhodné přezkoumat, zda dosavadní hodnocení odpovídá nové době řízení.
 
-Předem domluvíme dostupnost vozíku, obsluhy a bezpečný pohyb měřicího týmu. Při přípravě pomůže informace o stavu pojezdových ploch, údržbě vozíku a nastavení sedadla. Pokud se chystá oprava povrchu nebo výměna sedadla, domluvíme se, zda posoudit současný stav, nebo stav po úpravě.
+**Trasa nově vede přes venkovní plochu.** Posouzení má zohlednit nerovnosti a četnost přejezdů. Oprava nejvíce zatěžujících úseků může být účelným opatřením.
 
-## Protokol a kategorizace prací
+**Vyměnilo se sedadlo.** Výsledek závisí také na jeho vhodnosti, stavu a správném nastavení. Účinek změny lze podle potřeby ověřit.
 
-Protokol spojuje výsledky měření s pracovními režimy a dobami expozice. Pro přípustné expoziční limity a vyhodnocení je výchozí [nařízení vlády č. 272/2011 Sb., § 13 až 17](https://e-sbirka.gov.cz/sb/2011/272?odkazId=40492401). Pro zařazení práce se používají samostatná kritéria [vyhlášky č. 432/2003 Sb., příloha č. 1, bod 4](https://e-sbirka.gov.cz/sb/2003/432/2026-01-01?zalozka=text). Protokol je podkladem pro posouzení faktoru vibrací v rámci kategorizace podle [§ 37 a 38 zákona č. 258/2000 Sb.](https://e-sbirka.gov.cz/sb/2000/258?odkazId=37614179)
+**Máte údaj výrobce.** Je užitečným podkladem k hodnocení rizika. Jeho použitelnost pro konkrétní práci se posuzuje spolu s provozními podmínkami.
 
-## Má se měřit každý vozík samostatně?
+## Jaký výstup dostanete
 
-Záleží na tom, jak jsou vozíky používány. U skupiny vozíků se srovnatelným provozem nejprve ověříme, které situace ji mohou zastoupit. Vozík jezdící mezi halou a venkovní rampou může vyžadovat vlastní měření, i když jde o stejný model jako u vozíku v hale.
+Měření spojuje zjištěné vibrace s popisem práce a dobami expozice. Výsledek pomůže rozhodnout o technických opatřeních, organizaci jízd a návaznosti na kategorizaci. Zdravotní obtíže zaměstnance se řeší také s pracovnělékařskými službami.
 
-## Co poslat pro nabídku měření
+U NATURCHEMu provádíme [měření vibrací na pracovišti](/sluzby/mereni-vibraci/). Pro první posouzení využijeme přehled vozíků a stručný popis jejich běžného používání.
 
-Pošlete adresu pracoviště, přehled vozíků a směn, plánek tras a účel měření. Pokud máte dřívější protokol nebo požadavek krajské hygienické stanice (KHS), přiložte ho.
+[Poptat měření vibrací VZV](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20celkov%C3%BDch%20vibrac%C3%AD%20%C5%99idi%C4%8D%C5%AF%20VZV.#poptavkovy-formular).
 
-[Pošlete nám zadání](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20celkov%C3%BDch%20vibrac%C3%AD%20%C5%99idi%C4%8D%C5%AF%20VZV.%20#poptavkovy-formular). Přehled služby najdete na stránce [měření vibrací na pracovišti](/sluzby/mereni-vibraci/).
+## Zdroje
 
-*Úvodní fotografie: ilustrační snímek VZV při manipulaci s paletami z fototéky NATURCHEM.*
+- [Nařízení vlády č. 272/2011 Sb., § 13 až § 17](https://e-sbirka.gov.cz/sb/2011/272).
+- [Vyhláška č. 432/2003 Sb.](https://e-sbirka.gov.cz/sb/2003/432).
+- [SZÚ: vibrace](https://szu.gov.cz/temata-zdravi-a-bezpecnosti/pracovni-prostredi-a-zdravi/faktory-pracovniho-prostredi/fyzikalni/vibrace/).
+
+*Úvodní fotografie: ilustrační snímek VZV z fototéky NATURCHEM.*

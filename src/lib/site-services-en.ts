@@ -20,7 +20,7 @@ export const services = [
     title: "Noise measurement and acoustics",
     short: "Field noise measurements, transport and technology noise, noise studies.",
     cta: "Learn more about noise and acoustics",
-    contactCta: "Request noise measurement / noise study",
+    contactCta: "Request a noise measurement",
     contactService: "Měření hluku a akustika"
   },
   {

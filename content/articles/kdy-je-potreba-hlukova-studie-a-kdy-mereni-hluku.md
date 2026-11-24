@@ -48,7 +48,7 @@ Při kolaudaci rozhoduje také konkrétní podmínka nebo požadavek příslušn
 
 U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a zajistíme [měření hluku](/sluzby/mereni-hluku/) podle účelu, pro který podklad potřebujete.
 
-[Vybrat podklad pro Vaši situaci](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
+[Poradit se o vhodném podkladu](/kontakt/#poptavkovy-formular).
 
 ## Zdroje
 

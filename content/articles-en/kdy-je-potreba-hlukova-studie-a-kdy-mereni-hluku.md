@@ -41,7 +41,7 @@ Different equipment, more units or night operation can affect the validity of an
 
 We prepare noise studies, conduct measurements and explain which output addresses your situation.
 
-[Noise studies: request an assessment](/en/kontakt/#poptavkovy-formular) · [Noise studies](/en/sluzby/hlukove-studie/).
+[Discuss the right assessment](/en/kontakt/#poptavkovy-formular) · [Noise studies](/en/sluzby/hlukove-studie/).
 
 ### Sources
 

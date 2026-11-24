@@ -101,7 +101,7 @@ export const services = [
     title: "Měření hluku a akustika",
     short: "Terénní měření hluku, hluk z dopravy a technologií, hlukové studie.",
     cta: "Zjistit více o hluku a akustice",
-    contactCta: "Poptat měření hluku / hlukovou studii",
+    contactCta: "Poptat měření hluku",
     contactService: "Měření hluku a akustika"
   },
   {

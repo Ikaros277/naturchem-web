@@ -70,6 +70,7 @@ const RELATED_SERVICE_MAP: Record<string, ContactServiceOption> = {
   "Měření emisí": "Měření emisí",
   "Měření pracovního prostředí": "Měření pracovního prostředí",
   "Měření hluku a akustika": "Měření hluku a akustika",
+  "Měření hluku ke kolaudaci": "Měření hluku a akustika",
   "Hlukové studie": "Hlukové studie",
   "Rozptylové studie": "Rozptylové studie",
   "EIA, posudky a IPPC": "EIA a oznámení záměru",

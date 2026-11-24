@@ -20,7 +20,7 @@ export const services = [
     title: "Lärmmessung und Akustik",
     short: "Feldlärmmessungen, Verkehrs- und Techniklärm, Lärmstudien.",
     cta: "Erfahren Sie mehr über Lärm und Akustik",
-    contactCta: "Fordern Sie Lärmmessung/Lärmstudie an",
+    contactCta: "Lärmmessung anfragen",
     contactService: "Měření hluku a akustika"
   },
   {

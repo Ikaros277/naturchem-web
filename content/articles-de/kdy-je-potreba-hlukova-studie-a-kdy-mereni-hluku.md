@@ -41,7 +41,7 @@ Andere Geräte, zusätzliche Einheiten oder Nachtbetrieb können frühere Ergebn
 
 Wir erstellen Lärmstudien, führen Messungen durch und erläutern den passenden Leistungsumfang.
 
-[Lärmstudien anfragen](/de/kontakt/#poptavkovy-formular) · [Lärmstudien](/de/sluzby/hlukove-studie/).
+[Zum passenden Nachweis beraten lassen](/de/kontakt/#poptavkovy-formular) · [Lärmstudien](/de/sluzby/hlukove-studie/).
 
 ### Quellen
 

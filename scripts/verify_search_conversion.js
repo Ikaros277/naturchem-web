@@ -26,10 +26,54 @@ const { seoLandings, getSeoLanding } = load(path.join(root, "src/lib/seo-landing
 const { DemandLandingLayout } = load(path.join(root, "src/components/DemandLandingLayout.tsx"));
 const { contactUrl } = load(path.join(root, "src/lib/contact-url.ts"));
 const { readContactUrlPrefill } = load(path.join(root, "src/lib/contact-url-prefill.ts"));
+const { getSeoLanding: getLocalizedLanding } = load(path.join(root, "src/lib/i18n/content.ts"));
+const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
 const { getRelatedServicesForArticle } = load(path.join(root, "src/lib/poradna-service-links.ts"));
 const escape = value => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
 
+const noiseComparisonSlug = "kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku";
+const occupancyNoiseSlug = "mereni-hluku-ke-kolaudaci";
+const noiseMeasurementLabels = {
+  cs: "Poptat měření hluku",
+  en: "Request a noise measurement",
+  de: "Lärmmessung anfragen"
+};
+
+function assertNoiseInquiry(href, locale, expectedServices, expectedCategory) {
+  const url = new URL(href, "https://www.naturchem.cz");
+  assert.equal(url.pathname, localizeHref("/kontakt", locale));
+  assert.equal(url.hash, "#poptavkovy-formular");
+  const prefill = readContactUrlPrefill(url.search);
+  assert.deepEqual(prefill.initialServices, expectedServices, href);
+  assert.equal(prefill.initialCategory ?? "nevim", expectedCategory, href);
+  assert.equal(prefill.initialMessage, "", "Keep the required request description empty for the visitor");
+}
+
+function formLinks(markup) {
+  return [...markup.matchAll(/href="([^"]*\/kontakt\/[^"]*#poptavkovy-formular)"/g)].map(match => match[1].replaceAll("&amp;", "&"));
+}
+
 async function main() {
+  for (const locale of ["cs", "en", "de"]) {
+    const occupancy = await getLocalizedLanding(occupancyNoiseSlug, locale);
+    const contactHref = localizeHref(contactUrl(occupancy.contactService), locale);
+    const body = renderToStaticMarkup(await DemandLandingLayout({ landing: occupancy, locale, schemas: null, contactHref, faq: occupancy.faq }));
+    assert.equal(formLinks(body).length, 2);
+    for (const href of formLinks(body)) assertNoiseInquiry(href, locale, ["Měření hluku a akustika"], "mereni");
+    assert.ok(body.includes("<span>" + noiseMeasurementLabels[locale] + "<small>"), "Measurement button must describe its prefilled service");
+    assert.ok(body.includes('href="' + localizeHref("/sluzby/hlukove-studie", locale) + '"'), "Keep the separate path for noise studies");
+
+    const directory = locale === "cs" ? "articles" : "articles-" + locale;
+    const comparison = fs.readFileSync(path.join(root, "content", directory, noiseComparisonSlug + ".md"), "utf8");
+    const links = [...comparison.matchAll(/\]\((\/(?:(?:en|de)\/)?kontakt\/[^()\s]*#poptavkovy-formular)\)/g)];
+    assert.equal(links.length, 1, "Preserve one direct inquiry from the comparison article");
+    assert.equal(links[0][1], localizeHref("/kontakt#poptavkovy-formular", locale));
+    assertNoiseInquiry(links[0][1], locale, [], "nevim");
+  }
+  const explicitStudy = readContactUrlPrefill(new URL(contactUrl("Hlukové studie"), "https://www.naturchem.cz").search);
+  assert.deepEqual(explicitStudy.initialServices, ["Hlukové studie"], "A dedicated study inquiry retains its exact prefill");
+  assert.equal(explicitStudy.initialCategory, "studie");
+
   const approvalArticle = "kolaudace-vyrobni-haly-provozovny-khs-mereni";
   for (const locale of ["cs", "en", "de"]) {
     const approvalLinks = getRelatedServicesForArticle("Kolaudace haly: měření pro KHS a podklady", approvalArticle, "Pracovní prostředí", locale);
@@ -142,6 +186,12 @@ async function main() {
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/page-content-revisions.ts"), "utf8").includes("Date.now"));
   if (process.argv.includes("--rendered")) {
     for (const locale of ["cs", "en", "de"]) {
+      const comparison = fs.readFileSync(path.join(root, ".next/server/app", locale, "poradna", noiseComparisonSlug + ".html"), "utf8");
+      const article = comparison.match(/<article\b[^>]*>[\s\S]*?<\/article>/)?.[0];
+      assert.ok(article, "Read the rendered article, not the shared site header");
+      assert.deepEqual(formLinks(article), [localizeHref("/kontakt#poptavkovy-formular", locale)]);
+    }
+    for (const locale of ["cs", "en", "de"]) {
       const home = fs.readFileSync(path.join(root, ".next/server/app", locale + ".html"), "utf8");
       const localLab = home.match(/<aside\b[^>]*id="laborator-ceske-budejovice"[\s\S]*?<\/aside>/)?.[0];
       if (locale === "cs") {
@@ -169,6 +219,6 @@ async function main() {
     }
     console.log("PASS rendered inquiry-only catalog:", renderedProducts, "localized product pages, WebPage and breadcrumbs without invalid Product data");
   }
-  console.log("PASS search conversion: truthful inquiry-only catalog, exact photo/case pairs, two prefilled service paths and scoped stable sitemap dates");
+  console.log("PASS search conversion: exact noise inquiry routing, truthful inquiry-only catalog, photo/case pairs and stable sitemap dates");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

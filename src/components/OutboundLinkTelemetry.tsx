@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 import { useCookieConsentState } from "@/components/CookieConsentBanner";
 import { sendGtagEvent } from "@/lib/gtag";
-import { getInquiryCtaParams } from "@/lib/inquiry-cta-analytics";
+import { getContactLinkAnalytics } from "@/lib/inquiry-cta-analytics";
 import { getServiceSelectionParams } from "@/lib/service-selection-analytics";
 
 const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
@@ -31,12 +31,12 @@ export function OutboundLinkTelemetry() {
       if (!(a instanceof HTMLAnchorElement)) return;
       const href = a.getAttribute("href");
       if (!href) return;
+      const { linkUrl, inquiryParams } = getContactLinkAnalytics(href, window.location.href);
       const params = {
-        link_url: href,
+        link_url: linkUrl,
         link_text: linkText(a),
         page_path: window.location.pathname
       };
-      const inquiryParams = getInquiryCtaParams(href, window.location.href);
       const servicePlacement = a.closest<HTMLElement>("[data-service-placement]")?.dataset.servicePlacement;
       const placement = servicePlacement === "home_service_index" ? "home_service_index"
         : servicePlacement === "home_situation_paths" ? "home_situation_paths"

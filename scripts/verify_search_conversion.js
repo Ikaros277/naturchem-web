@@ -196,6 +196,8 @@ async function main() {
       const localLab = home.match(/<aside\b[^>]*id="laborator-ceske-budejovice"[\s\S]*?<\/aside>/)?.[0];
       if (locale === "cs") {
         assert.ok(localLab, "Czech homepage must show the verified regional lab");
+        assert.match(localLab, /<h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji<\/h3>/);
+        assert.match(localLab, /Měření a studie v celém kraji · Rudolfovská 119\/57, České Budějovice/);
         assert.match(localLab, /href="\/mereni-hluku-ceske-budejovice\/"/);
       } else {
         assert.equal(localLab, undefined, "Czech regional pilot must not leak into translations");

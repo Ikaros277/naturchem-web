@@ -20,6 +20,8 @@ The Czech EIA Act lists project categories and capacity criteria. Category I pro
 
 Certain changes to existing projects are also covered. The requirement depends on the actual activity, scope and statutory conditions.
 
+**Did screening start before the threshold changed?** Article XLVI(4) of Act No. 215/2026 provides for the competent authority to close affected pending proceedings where the new rules no longer require them. Check the latest design capacity and case reference with the authority before changing the project timetable. Other permitting requirements may still apply.
+
 ## Notification and full documentation
 
 The notification follows the requirements of Annex 3. Full EIA documentation has a different scope under Annex 4. A screening conclusion and a final EIA opinion are distinct outputs.

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Zpracování a podání provozní evidence":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-proc-spe-nepodcenovat":"kapitola-koho-se-povinnost-tyka","kapitola-co-zkontrolovat-pred-odeslanim":"kapitola-koho-se-povinnost-tyka","kapitola-identifikace-provozovny-a-zdroje":"kapitola-bezne-otazky-provozovatelu","kapitola-povoleni-provozu-a-skutecny-stav":"kapitola-bezne-otazky-provozovatelu","kapitola-provozni-hodiny-a-provozni-rezim":"kapitola-bezne-otazky-provozovatelu","kapitola-spotreby-paliv-surovin-a-rozpoustedel":"kapitola-co-firma-potrebuje-evidovat","kapitola-mereni-emisi-a-vypocty":"kapitola-co-firma-potrebuje-evidovat","kapitola-navaznost-na-poplatkove-priznani":"kapitola-co-firma-potrebuje-evidovat","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-bezne-otazky-provozovatelu","kapitola-prakticky-postup-pred-odeslanim":"kapitola-bezne-otazky-provozovatelu","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-provozovatelu","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Souhrnná provozní evidence: povinnosti firmy"
 slug: "souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim"
@@ -17,6 +18,8 @@ Souhrnná provozní evidence, zkráceně SPE, shrnuje roční údaje o vybranýc
 § 17 zákona č. 201/2012 Sb. ukládá příslušné povinnosti provozovatelům vyjmenovaných zdrojů. Zákon stanoví také výjimky, například zvláštní režim chovů hospodářských zvířat. Obsah a rozsah SPE upravuje příloha č. 11 vyhlášky č. 415/2012 Sb.
 
 U konkrétní provozovny se posoudí, zda vzniká povinnost a zda lze využít zjednodušené ohlášení. Rozhoduje její skutečné složení a použitelné podmínky.
+
+**Zjednodušené ohlášení stále znamená podat SPE.** Pro vykazovaný rok 2026 je jednou z uvedených možností provozovna s příslušnými kotli kódu 1.1 na plynná nebo kapalná paliva do **5 MW včetně**, pokud její složení splňuje podmínky pro tento rozsah. Další způsobilé zdroje uvádí [datový standard F_OVZ_SPE pro rok 2026](https://www.ispop.cz/wp-content/uploads/Popis_F_OVZ_SPE_2026_1.pdf) a příloha č. 11 vyhlášky. Pokud v provozovně přibude jiný vyjmenovaný zdroj, znovu ověřte, zda lze zjednodušené ohlášení použít.
 
 ## Kdy se údaje ohlašují
 
@@ -45,7 +48,9 @@ Měření a výpočty se propojují s těmito údaji při stanovení ročních e
 
 **Zpracování řeší externí ekolog.** Firma dodává správné provozní podklady; rozsah služby a zmocnění pro podání je vhodné vyjasnit předem.
 
-## Jak Vám pomůžeme
+Po podání si uschovejte odeslané hlášení, potvrzení a podklady k použitým ročním údajům. Při opravě změňte podkladové údaje i dotčené hlášení, ať příští rok navážete na platnou evidenci.
+
+## Zpracování a podání provozní evidence
 
 V rámci [ISPOP a provozní evidence](/sluzby/ispop/) posoudíme rozsah povinností, zpracujeme hlášení a s odpovídajícím zmocněním zajistíme podání. Při nejasnostech porovnáme dostupné podklady a změny provozu.
 

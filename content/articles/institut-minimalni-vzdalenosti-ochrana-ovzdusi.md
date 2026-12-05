@@ -34,6 +34,10 @@ Pravidla se uplatňují při umisťování vybraných nových zdrojů a při vym
 
 Při změně již vydaného povolení provozu se minimální vzdálenosti podle zákona neuplatňují. **I nadále však platí ostatní požadavky ochrany ovzduší a závazné podmínky provozu.** U rozšíření areálu je proto potřeba rozlišit změnu existujícího zdroje a umístění zdroje nového.
 
+**Máte už stanovisko nebo běžící řízení?** Podle [sdělení MŽP z listopadu 2026](https://mzp.gov.cz/cz/system/files?file=2026-11%2FOOO-sdeleni_minimalni_vzdalenosti_final_podepsane-20261103.pdf) je pro přechod podle novely č. 42/2025 Sb. důležité, zda byl příslušný postup zahájen **2. července 2026 nebo později**. U nového povolení provozu mohou rozhodnout i dříve podaná žádost a souhlasné stanovisko k témuž záměru. Předložte oba dokumenty s údajem o doručení. Termín změny existujícího povolení má jinou úlohu než termín povolování nového zdroje.
+
+V situaci areálu vyznačte skutečné umístění zařízení a sousední plochy z územního plánu. Výchozí bod měření vzdálenosti není pro všechny kódy stejný. Podle § 27d může jít o hranu stavby, geometrický střed zdroje nebo u vybraných činností o hranici provozovny či dotčené pozemky.
+
 ## Jak se připravit na posouzení
 
 Pro úvodní konzultaci je užitečná situace záměru, popis technologie, projektovaná kapacita a dostupná rozhodnutí. Způsob určení vzdálenosti závisí na typu zdroje; zákres odborně posoudíme podle příslušných pravidel.

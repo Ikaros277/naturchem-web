@@ -41,6 +41,8 @@ Wir erstellen Luftreinhaltegutachten und Ausbreitungsstudien für Ihr Vorhaben.
 
 [Luftreinhaltegutachten anfragen](/de/kontakt/#poptavkovy-formular) · [Luftreinhaltegutachten](/de/sluzby/odborne-posudky/).
 
+Halten Sie bei einem laufenden Genehmigungsverfahren den datierten Antrag und eine bereits erteilte zustimmende Stellungnahme zur Luftreinhaltung bereit. Nach dem [MŽP-Hinweis vom November 2026](https://mzp.gov.cz/cz/system/files?file=2026-11%2FOOO-sdeleni_minimalni_vzdalenosti_final_podepsane-20261103.pdf) sind für den Übergang einschlägige Verfahren ab **2. Juli 2026** zu beachten. Eine frühere zustimmende Stellungnahme zum selben Vorhaben kann für die spätere Betriebsgenehmigung relevant bleiben. Der Bezugspunkt der Entfernung kann nach § 27d je nach Quelle Gebäudegrenze, Quellenmittelpunkt oder Betriebsgrenze sein.
+
 ### Quellen
 
 - [Tschechisches Luftreinhaltegesetz](https://e-sbirka.gov.cz/sb/2012/201).

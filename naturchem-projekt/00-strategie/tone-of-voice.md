@@ -115,7 +115,12 @@ Představ si hlas jako:
 - Vynechte šablonové kontrasty („nejde jen o…“, „nestačí jen…“), dramatické titulky a domněnky o chybách čtenáře. Věcné rozlišení popište přímo: co každý postup zjišťuje a kdy se použije.
 - Zákonnou povinnost oddělte od odborného doporučení. U limitu, lhůty či výjimky uvádějte také rozsah platnosti a primární zdroj. Technické normy citujte jen v ověřeném vydání; čísla z placené normy bez kontroly jejího znění nepřebírejte.
 - Každý článek zakončit konkrétní CTA: „Nejste si jisti, jestli váš provoz EIA potřebuje? Napište nám."
-- Délka: 600–1200 slov (úplné téma, ne zkratka, ne výplň)
+- Délka: přibližně 1 000 slov je doporučení, nikoli limit nebo minimum. Krátký článek ponechte krátký. Delší rozsah využijte, pokud čtenář potřebuje rozlišit více režimů, výjimky nebo podmínky, které mění další postup.
+- V úvodu odpovězte na hlavní otázku. Kapitoly pojmenujte podle konkrétního obsahu: „Podklady pro posouzení expozice“, „Změna termínu měření“ nebo „Úpravy osvětlení při nevyhovujícím výsledku“. Vynechte neurčité a hovorové štítky jako „Co teď dělat“, „Co s tím“ a „Jak na to“. Čtenář má z nadpisu poznat, zda najde postup, podklady, termín nebo výklad výsledku.
+- Skladbu volte podle tématu. U změny předpisu uveďte použitelnost a účinnost; tabulka pomůže při srovnání pravidel. Projekt popište po etapách, pokud na sebe skutečně navazují. Nezávislé provozní situace dejte do nečíslovaného seznamu a každou označte tučně. Běžný text ponechte v krátkých odstavcích. Typografii a grafy používejte tam, kde zpřehlední ověřená data.
+- Při změně názvu kapitoly zachovejte její původní odkaz. Analogicky upravte případné překlady, aniž se ztratí podmínka, výjimka nebo odkaz na zdroj.
+- Pište přímo. Souvětí ve stylu „není to jen X, ale také Y“ nahraďte jasným pojmenováním toho, co má čtenář vědět. Vysvětlete český právní kontext i v angličtině a němčině; nevynechávejte rozhodující podmínky jen proto, aby překlad byl kratší.
+- Při revizi vyhledejte k otázce nezávislý odborný výklad. Srovnejte, jak dobře pomáhá provozovateli rozhodnout. Odborná a právní tvrzení ověřte samostatně v aktuálních primárních zdrojích; formulace jiného webu nepřebírejte.
 
 **Příklady:**
 

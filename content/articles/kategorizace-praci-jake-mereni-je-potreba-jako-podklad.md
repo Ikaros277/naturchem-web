@@ -1,4 +1,5 @@
 ---
+headingIds: {"Měření a podklady ke kategorizaci":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-co-je-kategorizace-praci":"kapitola-kdo-praci-zarazuje","kapitola-kategorie-praci-1-az-4":"kapitola-kdo-praci-zarazuje","kapitola-kdy-se-doklada-mereni":"kapitola-kdy-se-pouziva-mereni","kapitola-kategorie-2-proc-byva-mereni-casto-potreba":"kapitola-kdy-se-pouziva-mereni","kapitola-chemicke-latky":"kapitola-co-se-hodnoti","kapitola-prach":"kapitola-co-se-hodnoti","kapitola-hluk":"kapitola-kdy-se-pouziva-mereni","kapitola-vibrace":"kapitola-kdy-se-pouziva-mereni","kapitola-jak-se-vybiraji-reprezentativni-pracovni-cinnosti":"kapitola-kdy-se-pouziva-mereni","kapitola-priklad-svarovna":"kapitola-kdy-je-vhodne-podklady-prezkoumat","kapitola-priklad-lakovna":"kapitola-kdy-je-vhodne-podklady-prezkoumat","kapitola-co-pripravit-pred-merenim":"kapitola-kdy-se-pouziva-mereni","kapitola-nejcastejsi-chyby-pri-kategorizaci-praci":"kapitola-kdo-praci-zarazuje","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/kategorizace-praci-clanek.webp"
 title: "Kategorizace prací: povinnosti a měření"
@@ -16,14 +17,18 @@ Kategorizace prací vyjadřuje zdravotní rizika při konkrétní práci. Pro za
 
 Základní postup upravuje § 37 zákona č. 258/2000 Sb. Kritéria pro jednotlivé faktory stanoví vyhláška č. 432/2003 Sb.
 
-| Zařazení | Základní postup |
+| Situace | Kdo jedná a kdy |
 | --- | --- |
-| Kategorie první | Práce nespadající do vyšších kategorií podle příslušných kritérií |
-| Kategorie druhá | Zařazuje zaměstnavatel a oznamuje příslušnému orgánu ochrany veřejného zdraví |
-| Kategorie třetí a čtvrtá | Rozhoduje příslušný orgán ochrany veřejného zdraví na základě návrhu |
-| Druhá riziková | Riziková práce ve druhé kategorii za podmínek zákona |
+| Nová práce s předpokladem 2. kategorie | Zaměstnavatel ji zařadí do **30 kalendářních dnů od zahájení** a zařazení neprodleně oznámí příslušné krajské hygienické stanici (KHS). |
+| Nová práce s předpokladem 3. nebo 4. kategorie | Zaměstnavatel podá žádost o zařazení do **30 kalendářních dnů od zahájení**. O kategorii rozhodne příslušný orgán ochrany veřejného zdraví. |
+| Změna podmínek ovlivní 2. rizikovou, 3. nebo 4. kategorii | Zaměstnavatel podá žádost bezodkladně. U rizikových prací rozhoduje o změně orgán ochrany veřejného zdraví. |
+| Práce nesplňuje kritéria vyšší kategorie | V obecném režimu jde o první kategorii. Zůstává povinnost hodnotit rizika a chránit zdraví při práci. |
 
-Druhá kategorie se proto automaticky neztotožňuje s nerizikovou prací. Zákon vymezuje také druhou rizikovou kategorii. Výsledné zařazení práce vychází z nejméně příznivě hodnoceného faktoru.
+U změny podmínek, která odůvodňuje běžné zařazení do 2. kategorie, se lhůta 30 kalendářních dnů počítá od změny. Jestliže zařazení navazuje na vykonatelné rozhodnutí podle § 37 odst. 5, zákon stanoví 10 dnů od jeho vykonatelnosti. Oznámení zařazené práce je samostatný krok a následuje neprodleně. Režim druhé rizikové kategorie se řídí § 39. Celková kategorie vychází z nejméně příznivého hodnocení relevantních faktorů.
+
+**Podklady pro hygienickou stanici.** Připravte označení práce a pracoviště, délku a režim směn, počet pracovníků včetně počtu žen, údaje o expozici v charakteristické směně a přijatá opatření. Podle druhu posouzení přiložte měřicí protokoly nebo protokol odborného hodnocení. V žádosti o zařazení uveďte i navrhovanou kategorii. Přípravu podkladů domluvte včas, aby potřebné měření bylo možné provést při odpovídající práci.
+
+**Zkušební provoz stavby.** Podle § 37 odst. 1 se nezařazují práce na pracovištích staveb prozatímně užívaných ke zkušebnímu provozu, který nepřekročí jeden rok. Jde o výjimku z kategorizace v takto vymezené situaci. Povinnost zaměstnavatele vyhodnotit rizika a chránit zaměstnance při skutečné práci tím nezaniká.
 
 ## Co se hodnotí
 
@@ -47,7 +52,7 @@ Rozsah se volí podle práce. U svařování mohou být důležité složky aero
 
 **KHS žádá doplnění.** Z jejího požadavku vyplyne, které skutečnosti je potřeba doložit. Odborné posouzení může rozlišit použitelné starší podklady a chybějící údaje.
 
-## Jak Vám pomůžeme
+## Měření a podklady ke kategorizaci
 
 Provádíme [měření faktorů pracovního prostředí](/sluzby/pracovni-prostredi/) a připravíme podklady podle účelu kategorizace. Využijeme popis prací, dosavadní protokoly a případný požadavek KHS. Výsledek vysvětlíme v souvislosti s posouzenými podmínkami.
 

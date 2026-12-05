@@ -29,6 +29,8 @@ Betriebsdaten können auch dann meldepflichtig sein, wenn eine Abgabenbefreiung 
 
 Eine Einzelkonzentration ist keine Jahresemissionsmenge. Zusätzlich werden Betriebsdaten und eine passende Ermittlungsmethode benötigt.
 
+Für die reguläre Erklärung ist die Schwelle von **50.000 CZK je Betriebsstätte vor** der vorgesehenen Minderung oder Befreiung maßgeblich. Ergibt eine Modellrechnung zunächst 60.000 CZK und danach 40.000 CZK, ist die Erklärung weiterhin einzureichen. Für Berichtigungen gelten gesonderte Regeln. Für Emissionen aus 2026 sind die dafür geltenden Sätze und als regulärer Termin der **31. März 2027** zu beachten. Siehe [MŽP-Hinweis](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf).
+
 ## Jahreswechsel beachten
 
 Für Emissionen 2026 gelten gegebenenfalls andere Sätze als für 2025. Eine im laufenden Jahr eingereichte Erklärung kann das vorherige Jahr betreffen.

@@ -31,6 +31,8 @@ Der Arbeitgeber beurteilt Risiken und gewährleistet Einstufung sowie Schutzmaß
 
 Für Einstufungsmessungen gelten gesetzliche Anforderungen an Akkreditierung oder Autorisierung.
 
+Prüfen Sie im Schreiben der KHS Zweck, Tätigkeiten, Faktoren und Frist. Die Einstufung von Arbeiten, eine Betriebskontrolle und die Nutzungsfreigabe können unterschiedliche Nachweise verlangen. Sind repräsentative Bedingungen jahreszeitlich gebunden oder vor der Frist nicht verfügbar, informieren Sie die KHS frühzeitig über vorhandene Unterlagen und den möglichen Prüfzeitraum. Über die Anerkennung entscheidet die Behörde.
+
 ## Passenden Umfang bestimmen
 
 Originalanforderung, Tätigkeitsbeschreibungen und vorhandene Berichte zeigen den Ergänzungsbedarf. Das Labor bestimmt Methoden und repräsentative Bedingungen.

@@ -29,6 +29,8 @@ Physical workload classification describes energy expenditure. Statutory job cat
 
 For technologically maintained indoor temperatures below 4°C and outdoor corrected temperatures below 4°C, Section 8 requires a warm protective drink of at least half a litre per eight-hour shift.
 
+**A break and a warming drink have different thresholds.** Under Section 8, the drink is required below **4°C** at an indoor workplace maintained at that temperature for technological reasons (operative or resultant temperature), or below **4°C corrected air temperature** outdoors. For the work specified in Section 7(2), a warming-room safety break of at least **10 minutes** applies at **4°C or lower** when the work lasts more than two hours in a shift. Check the duration and type of work, rather than relying on a single temperature reading.
+
 ## Common operational problems
 
 Draughts at loading doors may call for altered loading arrangements, separation or a suitable door system. Longer freezer visits can change the required protective regime. Measurements from summer may not describe winter problems in an unheated hall.

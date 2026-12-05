@@ -32,6 +32,8 @@ Eine Lärmstudie bewertet Technik und Betriebsszenario. Messungen können nach I
 
 Die UVP beurteilt Umweltauswirkungen nach Gesetz Nr. 100/2001. Die einheitliche Umweltstellungnahme JES bündelt bestimmte Umweltakte. Eine integrierte Genehmigung betrifft Anlagen im IPPC-Regime. Diese Instrumente haben unterschiedliche Funktionen.
 
+**Planen Sie Nachweise nach Projektphase.** Vor der Standort- oder Technikwahl klären Sie anhand der Auslegungskapazität, ob UVP, Genehmigung einer gelisteten Quelle oder integrierte Genehmigung infrage kommen. Verwenden Sie in den Fachstudien dieselben Betriebszeiten, Verkehrsdaten und Abluftführungen. Vor der Nutzungsfreigabe vergleichen Sie Ausführung und Auflagen. Für die Beurteilung der Beschäftigtenexposition kann repräsentative Produktion erforderlich sein.
+
 ## Neue oder geänderte Betriebe vorbereiten
 
 Kapazität, Betriebszeit, Verkehr und Materialien sollten in allen Unterlagen dasselbe Vorhaben beschreiben. Bei Erweiterungen bilden bestehende Bescheide den Ausgangspunkt.

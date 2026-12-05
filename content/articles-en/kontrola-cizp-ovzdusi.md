@@ -38,6 +38,8 @@ We assess the air protection documents, prepare necessary updates and arrange au
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 
+**After receiving the inspection report.** Read the findings, supporting material and notice of rights. Under [Section 13 of the Czech Inspection Code](https://mze.gov.cz/public/portal/mze/legislativa/vap77903-1303), file reasoned written objections identifying the disputed finding within **15 days of delivery**, unless the report grants a longer period. Check any separate deadlines for required remedial measures.
+
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).

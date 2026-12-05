@@ -1,4 +1,5 @@
 ---
+headingIds: {"Výběr podkladů pro emisní výpočty a studie":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-co-je-projekt-aramis":"kapitola-co-aramis-resi","kapitola-proc-je-aramis-dulezity-pro-praxi":"kapitola-co-aramis-resi","kapitola-emisni-faktory-a-vypocet-emisi":"kapitola-co-aramis-resi","kapitola-emise-ze-staveb-a-stavebni-prasnost":"kapitola-kdy-to-muze-byt-pro-firmu-uzitecne","kapitola-recyklacni-linky-deponie-a-sypke-materialy":"kapitola-kdy-to-muze-byt-pro-firmu-uzitecne","kapitola-rozptylove-studie-a-kvalita-vstupnich-dat":"kapitola-kdy-to-muze-byt-pro-firmu-uzitecne","kapitola-sklenikove-plyny-a-emisni-bilance":"kapitola-jak-souviseji-metodiky-a-zakonne-povinnosti","kapitola-co-z-toho-plyne-pro-provozovatele-a-projektanty":"kapitola-bezne-otazky-provozovatelu","kapitola-vystupy-posouzeni":"kapitola-bezne-otazky-provozovatelu","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-provozovatelu","kapitola-shrnuti":"kapitola-bezne-otazky-provozovatelu","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-kdy-to-muze-byt-pro-firmu-uzitecne"}
 title: "ARAMIS: co přinášejí nové podklady o emisích"
 slug: "projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi"
@@ -43,7 +44,7 @@ Pokud zdroj musí provádět autorizované měření, nový výzkumný faktor tu
 
 **Chceme snížit prašnost.** Podklady mohou pomoci porovnat varianty, například organizaci manipulace a protiprašná opatření. Účinek musí odpovídat skutečným podmínkám.
 
-## Jak Vám pomůžeme
+## Výběr podkladů pro emisní výpočty a studie
 
 Při [rozptylové studii](/sluzby/rozptylove-studie/) nebo [výpočtu emisí](/sluzby/modelove-vypocty/) vybereme použitelné odborné podklady a vysvětlíme jejich význam pro Váš provoz.
 

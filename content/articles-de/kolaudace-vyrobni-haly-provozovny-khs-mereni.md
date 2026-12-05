@@ -32,6 +32,13 @@ Beleuchtung lässt sich meist nach Fertigstellung der Anlage und Arbeitsplätze 
 
 Expositionsmessungen benötigen repräsentativen Betrieb. Für einen Probebetrieb gelten die erforderliche Zulassung und die darin festgelegten Bedingungen.
 
+1. **Vor Fertigstellung.** Genehmigung und KHS-Stellungnahme prüfen. Änderungen gegenüber der Planung und die Nachweise für die Nutzungsfreigabe klären.
+2. **Nach dem Einbau.** Die fertig installierte Beleuchtung prüfen und den Betriebszustand von Außenanlagen wie Lüftung festlegen.
+3. **Bei repräsentativer Produktion.** Lärm, Staub oder chemische Belastung bei den betreffenden Tätigkeiten beurteilen. Im Probebetrieb gelten die Bedingungen der jeweiligen Entscheidung.
+4. **Übergabe an den Arbeitgeber.** Verwendbare Prüfberichte und noch offene Expositionsfragen für die Einstufung der Tätigkeiten übergeben.
+
+*In einer Schweißhalle kann die Beleuchtung schon vor Produktionsbeginn prüfbar sein.* Die Schweißrauchexposition lässt sich erst bei repräsentativer Tätigkeit beurteilen. Planen Sie beide Prüfungen nach ihrem jeweiligen Zweck.
+
 ## Änderungen während des Baus
 
 Andere Leuchten, Lüftung, Maschinenpositionen oder Schichten können frühere Bewertungen verändern. Der Vergleich mit der Ausführung klärt den Prüfbedarf.

@@ -36,6 +36,8 @@ Měření může být potřebné pro hodnocení rizik, kategorizaci, stanovení 
 
 Termín musí odpovídat posuzovanému problému. Letní přehřívání a celoroční práci u pece mohou ovlivňovat různé podmínky. Rozsah stanoví laboratoř; provozovatel poskytne informace o činnostech a běžném provozu.
 
+*U pece se potíže opakují i v zimě, v expedici jen v horkých dnech.* Pro pracoviště u pece má posouzení zachytit běžný výkon technologie a práci v její blízkosti. Pro expedici zvolte dobu, kdy se projevuje letní problém. K zadání přidejte délku pobytu a skutečnou fyzickou práci. Na základě posouzení se stanoví použitelný režim ochrany; teplota venkovního vzduchu sama neříká, kdy je nutná bezpečnostní přestávka nebo ochranný nápoj.
+
 ## Běžné provozní situace
 
 **Zavedli jste delší směny.** Je vhodné přezkoumat dosavadní posouzení, dobu expozice a potřebu přestávek.

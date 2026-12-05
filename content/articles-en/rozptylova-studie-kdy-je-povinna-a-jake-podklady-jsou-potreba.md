@@ -18,6 +18,8 @@ The Czech Air Protection Act identifies relevant source categories and permittin
 
 It is not automatically required for every outlet. Source classification, pollutants, proposed change and the particular procedure determine the scope.
 
+For a listed source, check its Annex 2 code and **column A** under [Section 11(8) of the Czech Air Protection Act](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164). Check which pollutants have the relevant ambient limits and whether a permit amendment increases design output, capacity or releases. The law has specific exemptions. For instance, codes 1.1–1.4 firing exclusively natural gas qualify up to and including **5 MW total rated thermal input**. If capacity rises without any increase in the source contribution, the regional authority can still request a study because of local conditions. Check EIA needs separately. From 1 January 2027, the development procedure terminology and applicable transition are set by [Act No. 215/2026, Articles LXVIII and LXIX](https://e-sbirka.gov.cz/sb/2026/215).
+
 ## What the result describes
 
 | Input | Why it matters |

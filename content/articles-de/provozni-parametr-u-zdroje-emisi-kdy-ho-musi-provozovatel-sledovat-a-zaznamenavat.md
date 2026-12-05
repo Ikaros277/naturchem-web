@@ -14,9 +14,9 @@ Ein Betriebsparameter kann zwischen Emissionsmessungen Hinweise auf den ordnungs
 
 ## Wann die Pflicht gilt
 
-Tschechische Regeln bestimmen relevante Quellen und Schadstoffkombinationen, unter anderem in Anhang 19 der Verordnung Nr. 415/2012. Der Bescheid legt die einschlägigen Bedingungen fest.
+Vergleichen Sie **Quellencode, Emissionsminderungstechnik und den regelmäßig durch Einzelmessung zu prüfenden Schadstoff** mit Anhang 19 der tschechischen Verordnung Nr. 415/2012. Ein Staubfilter begründet die Pflicht nicht, wenn die vorgeschriebene Messung einen anderen Schadstoff betrifft und die in Anhang 19 festgelegte Kombination nicht vorliegt.
 
-**Nicht jeder Filter hat dieselbe Überwachungspflicht.** Maßgeblich sind konkrete Anlage und regulierter Schadstoff.
+Der Genehmigungsbescheid legt fest, was kontinuierlich zu überwachen und aufzuzeichnen ist. Prüfen Sie bei einem älteren Bescheid, ob er angepasst werden muss. Ist kein geeigneter Parameter bestimmbar, kann die Kreisbehörde nach § 6 Abs. 4 eine technische Betriebsbedingung festlegen.
 
 ## Was Betreiber kennen müssen
 
@@ -28,6 +28,8 @@ Tschechische Regeln bestimmen relevante Quellen und Schadstoffkombinationen, unt
 | Auffälliger Wert | Vorgesehene Reaktion |
 
 Technische Auswahl und Zusammenhang mit Emissionen gehören zur Fachbeurteilung. Der Betreiber benötigt ein klares, umsetzbares Regime.
+
+**Aufzeichnungen vorhalten.** Schreibt der Bescheid die kontinuierliche Überwachung und Aufzeichnung vor, bewahren Sie die Daten **mindestens sechs Jahre am Betriebsstandort** für Kontrollen auf (§ 17 Abs. 3 Buchst. k des tschechischen Luftreinhaltegesetzes). Dokumentieren Sie Ausfälle eines Sensors und beachten Sie die Vorgaben des Bescheids und der Betriebsvorschrift.
 
 ## Änderungen und Wartung
 

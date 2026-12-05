@@ -18,6 +18,8 @@ Schallleistung beschreibt die akustische Abgabe einer Quelle. Schalldruck beschr
 
 Zu Schalldruckangaben gehören deshalb Entfernung und Bedingungen. Keine der Größen beschreibt allein den späteren Pegel am Wohnhaus.
 
+Fragen Sie beim Einkauf nach dem A-bewerteten **Schallleistungspegel (LWA)** für die vorgesehenen Betriebsarten. Bei einem **A-bewerteten Schalldruckpegel (LpA)** benötigen Sie auch Abstand, Position und Messbedingungen. Dieselbe Zahl in dB(A) kann in zwei Datenblättern eine andere Größe oder Betriebsart bezeichnen.
+
 ## Einfluss auf das Standortergebnis
 
 | Merkmal | Bedeutung |

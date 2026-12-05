@@ -30,6 +30,8 @@ Technische Methode und Beurteilungsbedingungen bestimmt die autorisierte Messorg
 
 Der Betreiber muss weder Probenahme noch Laborberechnung selbst entwickeln. Benötigte Angaben und Einrichtungen werden mit der Messorganisation abgestimmt.
 
+*Bei Chargenfertigung stimmen Sie ab, welche Charge den üblichen Betrieb abbildet.* Nennen Sie dem Labor die Laufzeiten, emissionsrelevante Prozessphasen und den Einsatz der Abgasreinigung. Verschiebt sich die Charge, klären Sie die Terminmeldung und die neue Vorlaufzeit vor dem Messeinsatz.
+
 ## Meldung und Verwendung
 
 In Tschechien meldet der Betreiber den Termin mit gesetzlichem Vorlauf über ISPOP. Die autorisierte Person hat eine gesonderte Pflicht zur Ergebnisübermittlung. Administrative Vertretung ist ausdrücklich zu vereinbaren.

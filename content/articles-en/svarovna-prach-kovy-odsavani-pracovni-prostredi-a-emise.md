@@ -24,6 +24,8 @@ Welding operations can fall within a listed-source category according to the app
 
 Workplace monitoring assesses employees' exposure. Emission testing at an outlet assesses releases outdoors. These have separate requirements.
 
+If work moves from uncoated stock to coated parts or into a fabricated enclosure, identify the material, filler, coating, time on task and extraction. Those changes can affect exposure and the usefulness of older evidence. Check the work group and conditions described in the report before applying its conclusions to the new tasks.
+
 ## Changes and common problems
 
 | Situation | Possible significance |

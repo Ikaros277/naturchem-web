@@ -31,6 +31,8 @@ The employer assesses risks and maintains the relevant categorisation and protec
 
 For categorisation measurements, the statutory accreditation or authorisation requirements apply.
 
+Read the KHS request for the purpose, work groups, factors and deadline. Evidence for job categorisation, workplace inspection and a building's occupation can have different scopes. If the required conditions are seasonal or unavailable before the deadline, tell KHS early which evidence already exists and when representative assessment is possible. The authority determines what it will accept.
+
 ## Defining suitable work
 
 The original authority request, job descriptions and existing reports help identify the missing evidence. The laboratory then defines the relevant methods and representative operating conditions.

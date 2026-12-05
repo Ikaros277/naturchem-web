@@ -29,6 +29,8 @@ U druhého režimu musí být splněny také další podmínky, včetně omezen�
 
 Přesná hodnota na hranici i způsob průměrování mají význam. Při posouzení je potřeba rozlišit, kterou konkrétní povinnost řešíte.
 
+*Příklad: evidence uvádí 200, 350 a 500 hodin ve třech kalendářních letech.* Průměr je **350 hodin za rok**. Hodinová podmínka pro výpočet je tak splněná, pokud současně jde o záložní zdroj pod kódem 1.1, 1.2 nebo 1.3, s příkonem **pod 50 MW**, a platí další podmínky § 6 odst. 8. Rok s 350 hodinami současně nezakládá výjimku určenou pro méně než 300 hodin. U posudku a rozptylové studie se navíc za podmínek § 11 pracuje s hranicí **nejvýše 300 hodin v kalendářním roce**. Výjimky neposuzujte jako jediný společný režim.
+
 ## Měření, výpočet a povolení
 
 U některých záložních motorů nevzniká povinnost zjišťovat úroveň znečišťování, pokud se neuplatní emisní limit ani jiný zákonný důvod. Pokud povinnost vznikne, zákon určí, zda lze použít výpočet.

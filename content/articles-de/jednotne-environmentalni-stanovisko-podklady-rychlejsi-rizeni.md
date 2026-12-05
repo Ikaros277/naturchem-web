@@ -37,7 +37,9 @@ In besonders geschützten Gebieten können gesonderte naturschutzrechtliche Ents
 
 Aktuelle Angaben klären den fachlichen Bedarf. Bei komplexen Fällen kann eine Vorabberatung mit der zuständigen Behörde helfen.
 
-Nach den in Tschechien im Jahr 2026 geltenden Regeln lassen sich JES und UVP unter den gesetzlichen Voraussetzungen koordinieren oder verbinden. Der gewählte Weg sollte zum Planungsstand und den verfügbaren Unterlagen passen.
+Nach den Regeln von 2026 kann eine gemeinsame JES- und UVP-Stellungnahme unter den gesetzlichen Voraussetzungen beantragt werden. Haben Sie den Antrag **vor dem 1. Januar 2027** gestellt, gelten die in Art. XLVI Nr. 3 des Gesetzes Nr. 215/2026 genannten bisherigen Bestimmungen fort. Halten Sie den Eingangsbeleg und vorhandene Stellungnahmen bereit.
+
+Klären Sie bei einem neuen Verfahren 2027 die Zuständigkeit und die erforderlichen Umweltakte. Beispielsweise ändert Art. LXVIII den Rechtscharakter der luftschutzrechtlichen Stellungnahme zu Vorhaben mit gelisteter Emissionsquelle. Unterscheiden Sie die Vorhabengenehmigung von der Betriebsgenehmigung für die Quelle.
 
 Wir erstellen einschlägige Fachstudien und Umweltunterlagen.
 

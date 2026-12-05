@@ -29,6 +29,8 @@ Arbeitsschwereklassen beschreiben den Energieumsatz. Sie sind von gesundheitlich
 
 Ein Raumthermometer erfasst nur einen Teil dieser Bedingungen. Der Fachbearbeiter bestimmt den erforderlichen Messumfang.
 
+*In derselben Halle kann es am Tor ziehen und am Ofen stark strahlen.* Beschreiben Sie Arbeitsorte, Aufenthaltszeiten, Toröffnungen und den Normalbetrieb. Die Maßnahmen können sich je Bereich unterscheiden. Die energetische Arbeitsklasse dient der thermischen Beurteilung; die gesetzliche Einstufung nach Gesundheitsrisiken hat einen anderen Zweck. Bei Hitze- oder Kältebelastung prüfen Sie die Voraussetzungen für Pausen und Schutzgetränke nach tschechischem Recht.
+
 ## Typische Betriebsprobleme
 
 Arbeitsplätze an Toren können andere Bedingungen haben als die Hallenmitte. Maschinenwärme beeinflusst einzelne Tätigkeiten. Eine neue Kühlung kann an anderer Stelle Zugluft erzeugen.

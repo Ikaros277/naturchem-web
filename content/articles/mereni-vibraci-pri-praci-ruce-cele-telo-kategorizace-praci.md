@@ -39,6 +39,8 @@ Výsledky mohou být podkladem pro kategorizaci prací. Ta vychází ze zákona 
 
 **Potíže zaměstnanců.** Vedle pracovních podmínek je potřeba řešit zdravotní stránku s poskytovatelem pracovnělékařských služeb.
 
+*Údržbář část směny brousí ruční bruskou a později řídí vozík.* Pro první práci se posuzuje přenos do rukou, pro jízdu vibrace působící na celé tělo. U brusky je důležitá doba skutečné práce s nástrojem. U vozíku záleží také na povrchu tras a stavu stroje. Nepřenášejte výsledek z jedné z těchto činností na druhou; laboratoři popište obě.
+
 ## Jak lze expozici omezit
 
 U nářadí může pomoci vhodnější technologie, správný nástroj, údržba a úprava organizace práce. U vozidel jsou důležité pojezdové plochy, technický stav a vhodně nastavené sedadlo. Potřebný pracovní režim se odvíjí od vyhodnocení expozice.

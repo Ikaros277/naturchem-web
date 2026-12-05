@@ -18,6 +18,8 @@ Energieerzeugung, Metallverarbeitung, chemische Produktion, Abfallbehandlung und
 
 Eine geringe aktuelle Produktion schließt die Pflicht nicht automatisch aus, wenn die maßgebliche Anlagenkapazität die Schwelle überschreitet.
 
+Zwei Beispiele aus [Anhang 1 des tschechischen Gesetzes Nr. 76/2002](https://e-sbirka.gov.cz/sb/2002/76?odkazId=197979011): Verbrennungsanlagen mit **mindestens 50 MW** Gesamtfeuerungswärmeleistung (Nr. 1.1) und elektrolytische oder chemische Oberflächenbehandlung von Metallen oder Kunststoffen mit einem Badvolumen **über 30 m³** (Nr. 2.6). Halten Sie Anlagenplan und Kapazitäten zusammenhängender Tätigkeiten bereit. Andere Kategorien haben eigene Voraussetzungen.
+
 ## Bedeutung für Betreiber
 
 Der Bescheid enthält verbindliche Bedingungen etwa zu Emissionen, Ressourcennutzung, Überwachung und Vermeidung von Umweltbelastungen. Die einschlägigen besten verfügbaren Techniken fließen in die Beurteilung ein.

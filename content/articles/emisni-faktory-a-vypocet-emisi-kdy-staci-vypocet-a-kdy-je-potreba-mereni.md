@@ -1,4 +1,5 @@
 ---
+headingIds: {"Výpočty, emisní bilance a měření":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-proc-je-dulezite-rozlisit-vypocet-a-mereni":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-nejprve-si-ujasnete-ucel-podkladu":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-kdy-muze-vypocet-emisi-stacit":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-kdy-je-potreba-autorizovane-mereni-emisi":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-jak-se-emise-pocitaji-pomoci-emisniho-faktoru":"kapitola-co-je-emisni-faktor","kapitola-vypocet-voc-a-bilance-rozpoustedel":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-vypocet-pro-spe-a-poplatky":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-prakticky-postup-pro-podnikoveho-ekologa":"kapitola-jaky-vystup-potrebujete","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-bezne-otazky-firem","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-firem","kapitola-shrnuti":"kapitola-bezne-otazky-firem","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-jak-vam-pomuzeme"}
 title: "Výpočet emisí: kdy se používá a co dokládá"
 slug: "emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni"
@@ -24,6 +25,8 @@ Emisní faktor vyjadřuje množství látky spojené s určitou aktivitou, např
 
 Provozovatel potřebuje vědět, z jakých skutečných údajů bilance vychází. Volbu faktoru, potřebné přepočty a odůvodnění provádí odborný zpracovatel.
 
+**Příklad dvou různých zadání.** U plynové kotelny spadající do režimu výpočtu podle § 3 odst. 6 vyhlášky č. 415/2012 Sb. se emise mohou určit z doložené spotřeby paliva a použitelných faktorů. Naproti tomu roční údaj pro evidenci většího zdroje může navazovat na výsledky měření a provozní údaje. V obou případech potřebujete znát rozhodný zdroj, látku a účel. Roční vypočtená hmotnost sama nepotvrzuje splnění koncentrace při měření. Aktuální faktory popisuje [sdělení MŽP](https://mzp.gov.cz/system/files/2025-12/OOO-Sdeleni_emisni_faktory-20251217.pdf).
+
 ## Jaký výstup potřebujete
 
 | Účel | Co se odborně posuzuje |
@@ -45,7 +48,7 @@ Výpočet pro roční bilanci automaticky nenahrazuje měření předepsané k j
 
 **Chceme ověřit účinek nového filtru.** Výběr podkladu závisí na otázce a zákonném režimu. Pro skutečné emise může být potřebné příslušné měření.
 
-## Jak Vám pomůžeme
+## Výpočty, emisní bilance a měření
 
 Připravíme [výpočtové podklady](/sluzby/modelove-vypocty/), roční bilance a podklady pro [ISPOP](/sluzby/ispop/). Pokud je vyžadováno [autorizované měření emisí](/sluzby/mereni-emisi/), vymezíme jej samostatně.
 

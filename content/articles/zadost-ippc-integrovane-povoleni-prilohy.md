@@ -34,6 +34,14 @@ Při nejasném rozsahu lze využít předběžnou informaci příslušného úř
 
 Obsah žádosti stanoví § 4 zákona. Odborné přílohy se připravují podle skutečného zařízení a jeho vlivů.
 
+### Co připravit k žádosti
+
+- **Investor a projektant:** vymezení zařízení, aktuální situaci areálu, popis hlavních a souvisejících činností, jejich kapacity a navrhovaný provoz.
+- **Provozní tým:** dosavadní povolení a použitelné provozní údaje, seznam vstupů a výstupů, dosavadní monitoring a obvyklé nestandardní stavy.
+- **Zpracovatelé:** posouzení použitelných závěrů o BAT, návrhy ochranných opatření a odborné přílohy podle dotčených oblastí.
+
+Podle [§ 4 zákona č. 76/2002 Sb.](https://e-sbirka.gov.cz/sb/2002/76) a aktuálního formuláře ověřte, které náležitosti se vztahují k Vašemu zařízení. Připravte také obecně srozumitelné shrnutí. Úřad podle § 8 zveřejňuje zákonem určené informace; případný požadavek na ochranu konkrétního údaje je třeba věcně doložit. Kompletní technologický soubor kvůli úvodní konzultaci nemusíte posílat veřejným formulářem.
+
 ## Co může ovlivnit termín přípravy
 
 Změna kapacity nebo umístění technologie může zasáhnout více hodnocení současně. Například noční směna může změnit podmínky hlukového posouzení.

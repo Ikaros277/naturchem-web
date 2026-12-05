@@ -34,6 +34,8 @@ The EIA Act also covers specified changes to existing projects. For IPPC install
 
 A change requiring an amended integrated permit can be implemented only after the relevant decision becomes final. Construction-related permissions and JES have their own scope.
 
+*If a new production line also introduces a night shift,* compare design capacity, materials and outlets with the air or integrated permit before procurement. Assess night cooling and loading noise during design. Once the installation can operate under the applicable conditions, plan any required tests during representative production. The employer separately reviews the exposure and categorisation of the new jobs.
+
 ## Planning the work
 
 Current permits and a description of the intended change allow the specialist work to be targeted. Equipment data should describe the same capacity and operating scenario across the documents.

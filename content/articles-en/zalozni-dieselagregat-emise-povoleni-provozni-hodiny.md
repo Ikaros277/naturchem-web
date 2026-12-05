@@ -20,6 +20,8 @@ For specified engines or turbines, an exception from certain emission limits use
 
 These conditions must not be combined into one general exemption for every generator.
 
+*An installation records 200, 350 and 500 hours over three calendar years.* The average is **350 hours/year**. That meets the hours condition for calculation under Section 6(8), provided the source is a backup under codes 1.1, 1.2 or 1.3, with total rated thermal input **below 50 MW** and other conditions met. It does not meet the **fewer than 300 hours** condition in the 350-hour year. The application-document exceptions in Section 11 have a separate **no more than 300 hours per calendar year** criterion and other conditions.
+
 ## Actual use matters
 
 The source must satisfy the relevant backup function. MŽP's current interpretation allows certain reserved balancing-service cases under additional conditions; it does not create unlimited permission for regular electricity production.

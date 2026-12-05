@@ -31,6 +31,10 @@ Provoz vyjmenovaného zdroje vyžaduje příslušné povolení. U zařízení v 
 
 Projektovaný parametr a skutečná roční výroba mají odlišný význam. Je potřeba použít veličinu požadovanou příslušným ustanovením. Také tepelný příkon a výkon jsou rozdílné údaje.
 
+V [příloze č. 2 zákona](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-79847) nejdřív porovnejte činnost a projektovanou kapacitu s kódem. Poté zkontrolujte sloupce: **A** – rozptylová studie; **B** – kompenzační opatření; **C** – provozní řád. Konkrétní povinnost se vždy posuzuje podle příslušného ustanovení a jeho výjimek.
+
+*Příklad: k nové lakovně počítáte jen spotřebu z minulého roku.* Pro určení kódu použijte projektovanou spotřebu rozpouštědel podle technologie a prověřte sčítání souvisejících činností. Pokud je provoz již v chodu a zařazení zůstává sporné, lze postupovat podle [§ 19 zákona](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-18668). Rozhoduje krajský úřad. U již provozovaného zdroje, který úřad pravomocně určí jako vyjmenovaný tímto postupem, zákon stanoví **90 dnů od právní moci** na žádost o povolení.
+
 ## Jaké povinnosti navazují
 
 Podmínky mohou zahrnovat emisní limity, měření, provozní evidenci, technická opatření nebo provozní řád. Potřeba odborného posudku a rozptylové studie se určuje podle konkrétního řízení a příslušných podmínek.

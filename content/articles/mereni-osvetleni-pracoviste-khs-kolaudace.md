@@ -1,4 +1,5 @@
 ---
+headingIds: {"Úpravy osvětlení při nevyhovujícím výsledku":"kapitola-co-delat-pri-nevyhovujicim-vysledku"}
 headingAliases: {"kapitola-koho-se-mereni-osvetleni-tyka":"kapitola-kdy-se-provadi-mereni","kapitola-kdy-protokol-z-mereni-osvetleni-obvykle-pozaduje-khs":"kapitola-kdy-se-provadi-mereni","kapitola-kdy-je-mereni-potreba-pro-kolaudaci":"kapitola-kdy-se-provadi-mereni","kapitola-co-je-vhodne-zkontrolovat-pred-objednanim-mereni":"kapitola-kdy-se-provadi-mereni","kapitola-nejcastejsi-chyby-z-praxe":"kapitola-kdy-se-provadi-mereni","kapitola-jaky-vystup-dostane-klient":"kapitola-co-muze-zmenit-vysledek","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-co-muze-zmenit-vysledek","kapitola-kratke-shrnuti":"kapitola-co-delat-pri-nevyhovujicim-vysledku","kapitola-vecna-opora-clanku":"kapitola-co-delat-pri-nevyhovujicim-vysledku"}
 title: "Osvětlení pracoviště: KHS a kolaudace"
 slug: "mereni-osvetleni-pracoviste-khs-kolaudace"
@@ -38,7 +39,9 @@ Jde o vymezenou možnost ověření elektrického osvětlení, nikoli o obecnou 
 
 Při posouzení je podstatný dokončený stav a skutečné pracovní úkoly. Projektant může před realizací ověřit navrhované úpravy; měření následně poskytne údaje o příslušném provedení.
 
-## Co dělat při nevyhovujícím výsledku
+*Příklad: dodavatel při montáži osadil jiná svítidla.* Vyžádejte si jejich přesné označení, skutečné rozmístění a aktuální výpočet. Původní návrh s odlišnými svítidly shodu nedokládá. Ujasněte si s projektantem, zda aktualizovat návrh a které pracovní plochy bude potřeba po dokončení ověřit.
+
+## Úpravy osvětlení při nevyhovujícím výsledku
 
 Podle příčiny může pomoci doplnění místního světla, jiná regulace, údržba svítidel nebo změna rozmístění. Rozsáhlejší nesoulad může vyžadovat úpravu světelnětechnického návrhu. Vhodné je zaměřit zásah na konkrétní nevyhovující plochy a úkoly.
 

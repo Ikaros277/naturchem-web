@@ -1,4 +1,5 @@
 ---
+headingIds: {"Odborné podklady pro povolení zařízení":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-proc-u-odpadoveho-zarizeni-nestaci-jen-seznam-odpadu":"kapitola-co-upravuje-povoleni-zarizeni","kapitola-kapacita-a-okamzita-kapacita":"kapitola-zmena-kapacity-nebo-druhu-odpadu","kapitola-druhy-odpadu-a-zpusob-nakladani":"kapitola-zmena-kapacity-nebo-druhu-odpadu","kapitola-provozni-rad":"kapitola-ktere-dalsi-oblasti-se-posuzuji","kapitola-hluk":"kapitola-ktere-dalsi-oblasti-se-posuzuji","kapitola-ovzdusi-prach-pach-a-skladkovy-plyn":"kapitola-zapach-prach-a-stiznosti-okoli","kapitola-voda-a-vodni-hospodarstvi":"kapitola-zapach-prach-a-stiznosti-okoli","kapitola-eia-a-zjistovaci-rizeni":"kapitola-zapach-prach-a-stiznosti-okoli","kapitola-ippc-a-integrovane-povoleni":"kapitola-co-upravuje-povoleni-zarizeni","kapitola-jake-podklady-se-obvykle-pripravuji":"kapitola-zmena-kapacity-nebo-druhu-odpadu","kapitola-nejcastejsi-chyby":"kapitola-zmena-kapacity-nebo-druhu-odpadu","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/skladka-clanek.webp"
 title: "Odpadové zařízení: povinnosti provozu"
@@ -42,7 +43,7 @@ Rozšíření sortimentu odpadů, změna způsobu zpracování či prodloužení
 
 Před investicí je vhodné posoudit návaznost jednotlivých řízení. Údaje o kapacitě, technologii a dopravě by měly odpovídat skutečnému záměru ve všech dokumentech.
 
-## Jak Vám pomůžeme
+## Odborné podklady pro povolení zařízení
 
 Připravíme odborné podklady pro [ochranu ovzduší](/sluzby/odborne-posudky/), [hlukové posouzení](/sluzby/hlukove-studie/), [EIA](/sluzby/eia-oznameni-zameru/) a [integrované povolení](/sluzby/ippc-integrovana-povoleni/). K úvodnímu posouzení využijeme současná rozhodnutí a stručný popis plánované změny.
 

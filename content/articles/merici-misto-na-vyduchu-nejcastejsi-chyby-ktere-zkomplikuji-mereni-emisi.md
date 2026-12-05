@@ -34,6 +34,8 @@ Výměna filtru, přeložení potrubí, napojení dalšího stroje nebo změna o
 
 S úpravou technologie se mohou změnit také emise, provozní evidence nebo podmínky povolení. Tyto návaznosti je vhodné řešit společně s technickými změnami, zvláště pokud se blíží termín pravidelného měření.
 
+*Po výměně ventilátoru nebo přepojení potrubí nemusí staré měřicí místo odpovídat novému proudění.* Laboratoři pošlete aktuální schéma, fotografie přístupu a poslední protokol. Vyjasníme, jestli lze stávající místo použít a co má případně prověřit projektant. Zásah do výduchu naplánujte před ohlášeným termínem, abyste měli prostor prověřit nové podmínky.
+
 ## Jak řešit nevyhovující místo
 
 U stávajícího zařízení pomohou při předběžném posouzení fotografie výduchu a přístupu, popis technologie a poslední protokol. Z nich lze zpravidla určit, zda je potřeba prohlídka na místě a kdo má připravit technické řešení.

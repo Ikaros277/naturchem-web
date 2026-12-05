@@ -42,6 +42,14 @@ U zařízení s integrovaným povolením musí provozovatel krajskému úřadu o
 
 Stavební úpravy mají vlastní povolovací režim. Podle dotčených zájmů se může uplatnit také JES.
 
+| Fáze nové linky | Úkol v modelovém příkladu se zavedením noční směny |
+| --- | --- |
+| Před objednáním dodávky | Porovnat kapacitu, suroviny a výduchy s povolením. Určit, zda je potřeba změna povolení zdroje, integrovaného povolení nebo posouzení záměru. |
+| V projektu | Vyjasnit hluk chlazení, nakládky a dopravy v noci. Podle výsledku upravit umístění a provozní předpoklady. |
+| Při zahájení provozu | Ověřit podmínky skutečné instalace a naplánovat vyžadovaná měření za odpovídajícího provozu. Zaměstnavatel samostatně posoudí expozici nových pracovníků. |
+
+Tento postup umožní spojit sběr technických údajů, i když pro jednotlivé agendy vzniknou různé doklady.
+
 ## Jak si ujasnit rozsah před investicí
 
 Pro úvodní posouzení je užitečný popis současného a budoucího provozu spolu s platnými rozhodnutími. Díky tomu lze vymezit potřebné odborné práce a jejich návaznost na dodávku zařízení.

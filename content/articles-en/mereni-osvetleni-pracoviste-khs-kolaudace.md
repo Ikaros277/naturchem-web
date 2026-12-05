@@ -20,7 +20,12 @@ Different tasks can require different conditions. A hall-wide average does not b
 
 ## When verification matters
 
-Czech workplace regulations address verification of lighting and include a conditional exception for artificial lighting where the specified design and installation requirements are met. The exception must be assessed for the actual case.
+Section 45a(4) of Czech Government Regulation No. 361/2007 normally requires measurement after installation to verify electric lighting. It allows that measurement to be omitted if **both** conditions are met:
+
+- The installed luminaire types and positions demonstrably match the design.
+- The calculation shows maintained illuminance of at least **1.2 times** the Czech standard's value for the specific visual task.
+
+*If different luminaires were installed,* obtain their product details and actual positions. The original, mismatched design cannot establish that the conditions are met. Check the revised design and agree how the affected tasks should be verified. This exception is limited to electric lighting verification.
 
 A KHS opinion or approval requirement can identify the evidence needed for the project.
 

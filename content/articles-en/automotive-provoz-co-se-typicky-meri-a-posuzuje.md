@@ -33,6 +33,8 @@ Stack emission testing assesses releases outdoors. Workplace air monitoring asse
 
 Noise affecting nearby homes can arise from ventilation, cooling, loading and site traffic. A change to night operation can alter the assessment even without new construction.
 
+*A new assembly programme can change the adhesive, ventilation and shift pattern.* Provide the safety data sheet and application conditions for workplace assessment. For the air permit, check design solvent consumption and exhaust changes. If night production is introduced, review outdoor cooling and loading as separate noise sources.
+
 ## When to review existing evidence
 
 A different adhesive, metal, shift pattern or extraction system can affect exposure. Increased solvent capacity may also affect the air permit. Comparing the proposed changes with existing permits and measurement reports helps define the work required.

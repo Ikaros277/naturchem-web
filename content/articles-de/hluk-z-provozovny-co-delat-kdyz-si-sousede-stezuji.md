@@ -18,6 +18,8 @@ Zeit, Ort und Geräuschcharakter lassen sich mit Betriebsaufzeichnungen vergleic
 
 Tschechische Gesundheitsschutzanforderungen beziehen sich auf bestimmte geschützte Bereiche und Beurteilungsbedingungen. Der Grundstückszaun ist kein allgemeingültiger Messpunkt.
 
+Notieren Sie Zeitpunkt, Häufigkeit und Anlagenbetrieb bei den beschriebenen Störungen. Prüfen Sie, ob eine technische Störung oder Betriebsänderung vorliegt. Bei einer förmlichen Aufforderung der regionalen Gesundheitsbehörde (KHS) klären Sie Frist, Ort und geforderten Nachweis. Übermitteln Sie diese Angaben an die für die Messung befugte Stelle.
+
 ## Messung oder Studie
 
 Eine Lärmmessung beschreibt reale Bedingungen. Eine Studie kann erwartete Auswirkungen oder geplante Maßnahmen vergleichen. Die Auswahl richtet sich nach dem Problem und einer möglichen Behördenanforderung.

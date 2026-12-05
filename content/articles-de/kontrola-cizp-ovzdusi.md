@@ -38,6 +38,8 @@ Wir prüfen Luftreinhalteunterlagen, erstellen erforderliche Aktualisierungen un
 
 [Betriebsgenehmigungen anfragen](/de/kontakt/#poptavkovy-formular) · [Betriebsgenehmigungen](/de/sluzby/povoleni-provozu/).
 
+**Nach Zustellung des Kontrollprotokolls.** Prüfen Sie Feststellungen, Unterlagen und die Rechtsbelehrung. Nach [§ 13 der tschechischen Kontrollordnung](https://mze.gov.cz/public/portal/mze/legislativa/vap77903-1303) können Sie innerhalb von **15 Tagen ab Zustellung** schriftlich und begründet Einwände gegen die bezeichnete Feststellung erheben, sofern das Protokoll keine längere Frist vorsieht. Beachten Sie daneben Fristen für angeordnete Abhilfemaßnahmen.
+
 ### Quellen
 
 - [Tschechisches Luftreinhaltegesetz](https://e-sbirka.gov.cz/sb/2012/201).

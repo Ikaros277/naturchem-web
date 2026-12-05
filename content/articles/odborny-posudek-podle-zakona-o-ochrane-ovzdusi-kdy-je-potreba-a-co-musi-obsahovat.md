@@ -18,9 +18,15 @@ Setkáte se s ním například při přípravě kotelny, lakovny, recyklační l
 
 ## Kdy se předkládá
 
-Základní pravidla a výjimky stanoví § 11 zákona č. 201/2012 Sb. Posudek se uplatňuje v příslušných povolovacích postupech u vyjmenovaných zdrojů. Potřeba závisí také na tom, zda jde o nový zdroj nebo změnu již povoleného provozu.
+Podle [§ 11 odst. 7 zákona č. 201/2012 Sb.](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se posudek předkládá k podkladu ochrany ovzduší pro povolení záměru s vyjmenovaným zdrojem. Pokud se řízení podle jiného předpisu nevede, řeší se k vydání nebo změně povolení provozu. Od 1. ledna 2027 novela č. 215/2026 Sb. označuje podklad podle § 11 odst. 2 písm. b) jako **vyjádření**; pro probíhající řízení má přechodná pravidla v čl. LXIX.
 
-U některých změn bez navýšení projektovaného výkonu či kapacity a bez zvýšení emisí se uplatní výjimka. Zvláštní posouzení vyžaduje například stanovení technické podmínky nahrazující specifický emisní limit.
+| Situace | Kterou výjimku prověřit |
+| --- | --- |
+| Spalovací zdroj kódu 1.1 až 1.4 výlučně na zemní plyn | Výjimka platí při celkovém jmenovitém tepelném příkonu **do 5 MW včetně**. |
+| Záložní zdroj kódu 1.2 nebo 1.3 | Výjimka předpokládá plynné nebo kapalné palivo, celkový jmenovitý tepelný příkon **do 5 MW včetně** a nejvýše **300 provozních hodin za kalendářní rok**. |
+| Změna povolení bez navýšení výkonu, kapacity ani emisí | Ověřte výjimku. Neplatí pro řízení o technické podmínce, která nahrazuje specifický emisní limit. |
+
+Při posouzení spalovacího zdroje zjistěte **tepelný příkon**, nikoli elektrický výkon zařízení, a uplatněte příslušná pravidla sčítání. Výjimka z posudku sama nemění povinnost mít povolení nebo zjišťovat emise.
 
 Pro investora je důležité zjistit požadovaný rozsah příloh při přípravě záměru, aby podklady odpovídaly řízení, které bude vedeno.
 

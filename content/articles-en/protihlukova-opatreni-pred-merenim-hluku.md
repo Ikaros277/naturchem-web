@@ -10,7 +10,7 @@ updatedAt: "2026-11-19"
 topic: "Noise"
 ---
 
-A useful noise-control measure addresses the source and transmission path responsible for the problem. The most expensive option is not automatically the most appropriate for a particular installation.
+Choose noise control by identifying the source and its path to people. For example, enclosing a machine may reduce airborne noise while vibration through its supports remains. Identify which path matters at the assessment point before choosing between an enclosure and changes to the mounting. Compare results under similar operating conditions after the work.
 
 ## Common options
 

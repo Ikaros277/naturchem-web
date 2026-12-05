@@ -29,6 +29,8 @@ Guidance written for a specific source type should not be applied automatically 
 
 The 1 March 2026 transitional application deadline for newly listed existing sources has passed. The separate 1 March 2027 deadline concerns certain permit-content amendments.
 
+Under [MŽP's interpretation of code 12.1](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf), an existing yard newly listed and now needing its first operating permit requires an air protection expert report. The guidance distinguishes the dispersion study: it is not required for that unchanged existing source under the conditions described. A new or expanded yard needs a separate assessment. Check what any existing permit already covers.
+
 ## Studies and ongoing records
 
 An expert report and dispersion study have different requirements. A study is not automatically needed in every retrospective permitting case.
@@ -42,6 +44,6 @@ We review the current classification and documents for your installation, using 
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).
-- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).
 - [MŽP operating-parameter FAQ, March 2026](https://mzp.gov.cz/system/files/2026-03/OOO-FAQ_provozni_parametr-20260319.pdf).
 - [MŽP interpretation of backup sources, February 2026](https://mzp.gov.cz/system/files/2026-03/OOO-Stanovisko_Zalozni_zdroje_energie-20260226.pdf).

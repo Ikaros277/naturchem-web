@@ -1,4 +1,5 @@
 ---
+headingIds: {"Podklady a podmínky pro měření":"kapitola-co-je-potreba-zajistit-v-provozu"}
 headingAliases: {"kapitola-nejdrive-overte-co-se-ma-skutecne-merit":"kapitola-z-ceho-povinnost-vychazi","kapitola-termin-mereni-musi-byt-vcas-ohlasen":"kapitola-ohlaseni-terminu-v-ispop","kapitola-zdroj-musi-pracovat-v-reprezentativnim-rezimu":"kapitola-z-ceho-povinnost-vychazi","kapitola-jak-dlouho-musi-zdroj-vydrzet-ve-stabilnim-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-merici-misto-je-vhodne-zkontrolovat-predem":"kapitola-ohlaseni-terminu-v-ispop","kapitola-filtrace-musi-byt-ve-standardnim-provoznim-stavu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-pripravte-udaje-o-skutecnem-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-vice-vyduchu-muze-znamenat-vice-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-prvni-mereni-po-instalaci-nebo-zmene-technologie":"kapitola-bezne-provozni-komplikace","kapitola-nejcastejsi-duvody-proc-vznikne-potreba-dalsiho-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-co-doporucujeme-poslat-laboratori-predem":"kapitola-jak-vam-pomuzeme","kapitola-souvisejici-pravni-predpisy":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/priprava-mereni-emisi.webp"
 title: "Měření emisí: povinnosti provozovatele"
@@ -25,7 +26,7 @@ Od roku 2026 se termín zákonného jednorázového měření ohlašuje prostře
 
 Termín je proto vhodné domlouvat s dostatečným předstihem. Součinnost s laboratoří a případné zastupování lze vymezit při objednání; zákonnou odpovědnost provozovatele tím nelze zaměnit za odpovědnost měřicí osoby.
 
-## Co je potřeba zajistit v provozu
+## Podklady a podmínky pro měření
 
 | Oblast | Proč je důležitá |
 | --- | --- |
@@ -45,6 +46,8 @@ Potřebný režim a součinnosti upřesní laboratoř podle technologie. U šar�
 **Změnila se filtrace nebo surovina.** Je vhodné přezkoumat dopad na povolení i měření. Změna může ovlivnit sledované látky a podmínky.
 
 **Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení.
+
+*Příklad: lakovna vyrábí některé druhy dílů pouze ve středu.* Laboratoři předem popište běžnou velikost šarže, dobu nástřiku a sušení a okamžik, kdy pracuje odlučování. Společně vyberte reprezentativní režim a termín tak, abyste stihli ohlášení. Pokud se výroba posune, ověřte [pravidla změny termínu a rozsahu](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
 ## Jak Vám pomůžeme
 

@@ -18,6 +18,8 @@ In Czechia, the requirement follows the applicable source category and air prote
 
 Operating rules become part of the relevant permitting arrangements. They are not automatically required for every piece of industrial equipment.
 
+The Czech source list identifies a mandatory operating rule in **column C of Annex 2** to the Air Protection Act. The content follows Annex 12 to Decree No. 415/2012. A new filter may affect alarms, maintenance or failure procedures. Compare the proposed change against the approved rules and permit; revising a shift handout does not amend the permit.
+
 ## What matters in daily operation
 
 | Area | Operational relevance |

@@ -29,6 +29,8 @@ A tone should be established under the professional method. A subjective descrip
 
 The source and operating conditions need to be identified before selecting a measure.
 
+*A roof fan may produce a distinct whistle at a neighbouring home at night.* Note the hours and fan settings. The professional assessment identifies whether the statutory tonality criterion is met at the protected location during the relevant period, and whether a limit correction applies. Workplace noise exposure is assessed under separate rules.
+
 ## Practical response
 
 Maintenance, altered operating settings, attenuation or equipment changes may help, depending on the cause. Technical compatibility and safety remain relevant.

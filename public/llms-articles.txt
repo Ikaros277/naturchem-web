@@ -1,6 +1,6 @@
 # NATURCHEM — odborné články (poradna)
 
-> 83 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
+> 87 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
 
 ## Index
 
@@ -13,6 +13,7 @@
 - Automobilová výroba: hygiena práce a emise: https://www.naturchem.cz/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/
 - Bezpečnostní list: kdy jej firma potřebuje: https://www.naturchem.cz/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/
 - Bezpečnostní listy: povinnosti zaměstnavatele: https://www.naturchem.cz/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/
+- Emise z broušení kovů a plastů od roku 2028: https://www.naturchem.cz/poradna/brouseni-kovu-plastu-emisni-limit-2028/
 - Cena hlukové studie: orientační rozpětí: https://www.naturchem.cz/poradna/cena-hlukove-studie-podklady-nabidka/
 - Cena posudku a rozptylové studie: https://www.naturchem.cz/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/
 - Posouzení provozu: co potřebujeme vědět: https://www.naturchem.cz/poradna/co-poslat-pro-rychle-posouzeni-zameru/
@@ -77,9 +78,11 @@
 - Provozní parametr: sledování a evidence: https://www.naturchem.cz/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/
 - Provozní řád zdroje: povinnost a aktualizace: https://www.naturchem.cz/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/
 - Recyklační středisko: hluk, prašnost a povolení: https://www.naturchem.cz/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/
+- Bilance rozpouštědel v lakovně: kdy ji řešit: https://www.naturchem.cz/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/
 - Rozptylová studie: kdy ji potřebujete: https://www.naturchem.cz/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/
 - Sčítání zdrojů emisí: dopad na Vaše povinnosti: https://www.naturchem.cz/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/
 - Odpadové zařízení: povinnosti provozu: https://www.naturchem.cz/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/
+- Skládky: podmínky provozu od roku 2027: https://www.naturchem.cz/poradna/skladky-ovzdusi-povinnosti-2027/
 - Skladování chemikálií: povinnosti firmy: https://www.naturchem.cz/poradna/skladovani-chemickych-latek-smesi-kontrola/
 - Souhrnná provozní evidence: povinnosti firmy: https://www.naturchem.cz/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/
 - Svařovna: svářečské dýmy a povinnosti firmy: https://www.naturchem.cz/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/
@@ -88,6 +91,7 @@
 - Uhlíková stopa firmy: kdy ji potřebujete: https://www.naturchem.cz/poradna/uhlikova-stopa-firmy-podklady-pro-odberatele/
 - Vyjmenovaný zdroj: kdy potřebujete povolení: https://www.naturchem.cz/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/
 - Výzva KHS k měření: co to pro firmu znamená: https://www.naturchem.cz/poradna/vyzva-khs-mereni-pracovniho-prostredi/
+- Žádost IPPC: co potřebuje vědět provozovatel: https://www.naturchem.cz/poradna/zadost-ippc-integrovane-povoleni-prilohy/
 - Dieselagregát: emise, hluk a umístění: https://www.naturchem.cz/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/
 - Dieselagregát: záložní režim a provozní hodiny: https://www.naturchem.cz/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/
 - Zápach z provozovny: povinnosti a řešení: https://www.naturchem.cz/poradna/zapach-z-provozovny-stiznost-pachove-latky/

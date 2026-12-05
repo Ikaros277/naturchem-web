@@ -1,4 +1,5 @@
 ---
+headingIds: {"Kontrola bilance a poplatkové podklady":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-proc-poplatky-resit-spolecne-s-evidenci-a-merenim":"kapitola-koho-se-poplatek-tyka","kapitola-koho-se-poplatkova-povinnost-tyka":"kapitola-koho-se-poplatek-tyka","kapitola-jak-spolu-souviseji-jednotlive-podklady":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-mereni-emisi-jako-vstup-do-poplatku":"kapitola-koho-se-poplatek-tyka","kapitola-vypocet-emisi-a-emisni-bilance":"kapitola-pro-ktery-rok-plati-pravidla","kapitola-nejcastejsi-chyby-v-poplatkovem-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-prakticky-postup-pred-podanim-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky","kapitola-shrnuti":"kapitola-bezne-otazky","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-jak-vam-pomuzeme"}
 title: "Poplatky za ovzduší: povinnosti provozovatele"
 slug: "poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence"
@@ -17,6 +18,8 @@ Poplatek za znečišťování ovzduší závisí na ročním množství příslu
 Pravidla stanoví § 15 zákona č. 201/2012 Sb. pro příslušné provozovatele zdrojů uvedených v příloze č. 2. Posuzují se zpoplatněné látky a zákonné podmínky. Výše emisí pro tento účel musí vycházet ze správně zvoleného způsobu zjišťování.
 
 Hranice 50 000 Kč má význam i pro podání přiznání. Podle § 15 odst. 8 se řádné přiznání nepodává, pokud je částka za provozovnu pod touto hranicí již před uplatněním vymezených snižujících postupů. Pokles pod hranici až po těchto úpravách má jiný režim. Opravy a dodatečná podání se posuzují samostatně.
+
+*Příklad: výpočet před úlevou vychází na 60 000 Kč, po uplatnění nároku na snížení na 40 000 Kč.* Přiznání se podává, pokud částka před snížením dosáhla alespoň 50 000 Kč. Naopak u částky **40 000 Kč už před snížením** se řádné přiznání za provozovnu za této podmínky nepodává. U opravného nebo dodatečného přiznání se hranice pro nepodání neuplatní stejným způsobem; vycházejte ze [stanoviska MŽP k roku 2026](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf).
 
 ## Pro který rok platí pravidla
 
@@ -43,7 +46,7 @@ Souhrnná provozní evidence a poplatkové přiznání mají odlišný účel. O
 
 **V protokolu je TOC, v podkladech VOC.** Jde o rozdílné vyjádření. Příslušný přepočet a jeho časová použitelnost se řeší podle vyhlášky a stanoviska MŽP.
 
-## Jak Vám pomůžeme
+## Kontrola bilance a poplatkové podklady
 
 Zkontrolujeme návaznost evidence a emisní bilance. V rámci služby [ISPOP](/sluzby/ispop/) zpracujeme příslušné podklady a s odpovídajícím zmocněním také podání.
 

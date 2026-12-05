@@ -33,6 +33,8 @@ Pro každodenní provoz jsou důležité především povolené suroviny a kapac
 
 U vybraných zdrojů dokument obsahuje podrobnosti sledování provozního parametru. Konkrétní požadavky se odvíjejí od technologie a povolení.
 
+Pro obsluhu je užitečné mít po ruce provozní podmínky, které skutečně řídí směnu: povolený režim, sledované parametry, reakci při poruše a způsob zápisu. Tyto pokyny musejí odpovídat schválenému provoznímu řádu. Při výměně odlučovače prověřte, jestli se mění sledovaný parametr, údržba nebo podmínky poruchového provozu. Pokud změna zasahuje do závazného řádu, řešte ji v návaznosti na povolení s příslušným úřadem.
+
 ## Kdy je potřeba aktualizace
 
 Změnu dokumentace je vhodné řešit při výměně nebo rozšíření technologie, změně surovin či paliv, úpravě filtrace a přemístění výduchu. Návaznost může ovlivnit také změna kapacity nebo provozního režimu.

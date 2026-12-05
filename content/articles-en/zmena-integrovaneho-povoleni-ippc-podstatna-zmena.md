@@ -29,6 +29,8 @@ Under Section 45 of the Integrated Prevention Act, a change requiring an amended
 
 The assessment considers the actual change and statutory criteria. Its commercial description or cost alone does not determine substantiality.
 
+For a new line in an installation with an integrated permit, report the planned change and identify changes to capacity, releases, outlets and conditions. Under Section 19a the authority determines the procedure and any supporting evidence. Check applicable BAT conclusions and the relevance of previous studies. If the change requires a permit amendment, allow for the amendment to become final before implementing it under Section 45.
+
 ## Preparing the decision
 
 The existing permit and a clear comparison of current and proposed operation help define the necessary documents. Technical reports, noise or dispersion studies may need updating according to the change.

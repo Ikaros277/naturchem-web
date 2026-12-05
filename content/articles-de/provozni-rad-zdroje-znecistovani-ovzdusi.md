@@ -18,6 +18,8 @@ In Tschechien folgt die Pflicht aus Quelleneinstufung und Luftreinhalterecht. Re
 
 Die Betriebsvorschrift gehört zur jeweiligen Genehmigungsregelung. Sie ist nicht automatisch für jedes Industriegerät erforderlich.
 
+**Spalte C in Anhang 2** des tschechischen Luftreinhaltegesetzes kennzeichnet die Pflicht zu einer Betriebsvorschrift. Die Inhalte ergeben sich aus Anhang 12 der Verordnung Nr. 415/2012. Bei einem neuen Filter können Warnwerte, Wartung oder Verhalten bei Ausfall betroffen sein. Prüfen Sie die genehmigte Vorschrift und den Bescheid; eine neue Schichtanweisung ändert den Bescheid nicht.
+
 ## Bedeutung im Alltag
 
 | Bereich | Praktischer Bezug |

@@ -29,6 +29,8 @@ Die Fachbeurteilung betrachtet einschlägige Kriterien und die ausgeführte Anla
 
 Zusätzliche Leuchten sind eine Möglichkeit. Wartung, andere Positionen oder örtliche Beleuchtung können im Einzelfall geeigneter sein.
 
+Ein Bericht über Beleuchtungsstärke und Gleichmäßigkeit beschreibt Menge und Verteilung des Lichts. Geht es um Bildschirmblendung oder Flimmern, nennen Sie dies im Auftrag; dafür ist eine gesonderte Beurteilung nötig. Sicherheitsbeleuchtung hat einen eigenen Zweck. Für die Nutzungsfreigabe gelten die [tschechischen Nachweisregeln und Ausnahmen](/de/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
+
 ## Wann eine Messung hilft
 
 Eine Messung erfasst den Zustand und kann Verbesserungen überprüfen. Der Arbeitsplatz sollte seiner vorgesehenen Nutzung entsprechen.

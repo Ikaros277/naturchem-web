@@ -30,6 +30,8 @@ The authorised organisation chooses the technical method and assessment conditio
 
 The operator does not need to design sampling or calculate the laboratory result. The required information and arrangements should be agreed with the measuring organisation.
 
+*For batch production, agree which batch will represent normal operation.* Tell the laboratory when your line runs, which process stages affect emissions and when the control equipment is active. If the batch moves, check the date notice and the revised lead time before bringing the laboratory in.
+
 ## Notification and later use
 
 In Czechia, the operator notifies the test through ISPOP with the statutory advance period. The authorised person has a separate duty to report results. Representation for administrative actions must be agreed.

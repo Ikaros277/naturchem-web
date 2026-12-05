@@ -27,6 +27,8 @@ The noise and vibration regulation sets exposure requirements. Results can suppo
 
 Protective measures may include equipment selection, maintenance, suitable seats, improved travel surfaces and work organisation. The most useful measure depends on the source of exposure.
 
+*A maintenance worker may use a grinder and later drive a lift truck in the same shift.* These are separate assessments: hand-arm exposure from the tool and whole-body exposure during driving. Record the normal time on each task and, for the vehicle, the routes and surfaces. A report for one task does not describe the other.
+
 ## Changes and common questions
 
 A new forklift route or damaged floor can increase whole-body vibration without a vehicle change. Tool maintenance and the material being worked can affect hand-arm exposure.

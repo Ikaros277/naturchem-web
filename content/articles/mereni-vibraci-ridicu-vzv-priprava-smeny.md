@@ -1,4 +1,5 @@
 ---
+headingIds: {"Hodnocení expozice a kategorizace práce":"kapitola-co-ma-zamestnavatel-vyhodnotit","Vliv trasy, sedadla a doby řízení":"kapitola-proc-se-mohou-stejne-voziky-lisit","Změny provozu a jejich posouzení":"kapitola-bezne-provozni-situace","Protokol o měření a jeho využití":"kapitola-jaky-vystup-dostanete"}
 headingAliases: {"kapitola-co-se-hodnoti-u-ridice-vzv":"kapitola-co-ma-zamestnavatel-vyhodnotit","kapitola-cinnosti-a-delka-expozice":"kapitola-co-ma-zamestnavatel-vyhodnotit","kapitola-trasy-a-provozni-podminky":"kapitola-bezne-provozni-situace","kapitola-priprava-voziku-a-provozu":"kapitola-proc-se-mohou-stejne-voziky-lisit","kapitola-protokol-a-kategorizace-praci":"kapitola-bezne-provozni-situace","kapitola-ma-se-merit-kazdy-vozik-samostatne":"kapitola-proc-se-mohou-stejne-voziky-lisit","kapitola-co-poslat-pro-nabidku-mereni":"kapitola-jaky-vystup-dostanete"}
 title: "Vibrace řidičů VZV: kdy je potřeba měření"
 slug: "mereni-vibraci-ridicu-vzv-priprava-smeny"
@@ -13,13 +14,13 @@ heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
 
 U řidičů vysokozdvižných vozíků se zpravidla řeší celkové vibrace přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Posouzení je důležité pro ochranu zdraví a správné zařazení práce do kategorie.
 
-## Co má zaměstnavatel vyhodnotit
+## Hodnocení expozice a kategorizace práce
 
 Nařízení vlády č. 272/2011 Sb. upravuje hodnocení rizika vibrací, limity a opatření. Uplatní se skutečné podmínky používání vozíku, nikoli pouze označení modelu. Podle potřeby na hodnocení naváže měření při práci.
 
 Pro kategorizaci se používají také kritéria vyhlášky č. 432/2003 Sb. a postup podle zákona č. 258/2000 Sb. Protokol poskytuje podklad pro faktor vibrací; celkové zařazení práce zohledňuje i další relevantní faktory.
 
-## Proč se mohou stejné vozíky lišit
+## Vliv trasy, sedadla a doby řízení
 
 | Podmínka | Možný význam pro expozici |
 | --- | --- |
@@ -30,17 +31,14 @@ Pro kategorizaci se používají také kritéria vyhlášky č. 432/2003 Sb. a p
 
 Pro skupinu vozíků se srovnatelným použitím lze odborně posoudit reprezentativní situace. Odlišná trasa nebo pracovní režim mohou vyžadovat vlastní vyhodnocení. Rozsah určí laboratoř podle provozu.
 
-## Běžné provozní situace
+## Změny provozu a jejich posouzení
 
-**Zvýšila se expedice.** Řidič může trávit na vozíku delší část směny. Je vhodné přezkoumat, zda dosavadní hodnocení odpovídá nové době řízení.
+- **Delší doba řízení při expedici.** Řidič může trávit na vozíku delší část směny. Je vhodné přezkoumat, zda dosavadní hodnocení odpovídá nové době řízení.
+- **Trasa přes venkovní plochu.** Posouzení má zohlednit nerovnosti a četnost přejezdů. Oprava nejvíce zatěžujících úseků může být účelným opatřením.
+- **Výměna sedadla.** Výsledek závisí také na jeho vhodnosti, stavu a správném nastavení. Účinek změny lze podle potřeby ověřit.
+- **Údaj výrobce.** Je užitečným podkladem k hodnocení rizika. Jeho použitelnost pro konkrétní práci se posuzuje spolu s provozními podmínkami.
 
-**Trasa nově vede přes venkovní plochu.** Posouzení má zohlednit nerovnosti a četnost přejezdů. Oprava nejvíce zatěžujících úseků může být účelným opatřením.
-
-**Vyměnilo se sedadlo.** Výsledek závisí také na jeho vhodnosti, stavu a správném nastavení. Účinek změny lze podle potřeby ověřit.
-
-**Máte údaj výrobce.** Je užitečným podkladem k hodnocení rizika. Jeho použitelnost pro konkrétní práci se posuzuje spolu s provozními podmínkami.
-
-## Jaký výstup dostanete
+## Protokol o měření a jeho využití
 
 Měření spojuje zjištěné vibrace s popisem práce a dobami expozice. Výsledek pomůže rozhodnout o technických opatřeních, organizaci jízd a návaznosti na kategorizaci. Zdravotní obtíže zaměstnance se řeší také s pracovnělékařskými službami.
 

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Rozšíření provozu, povolení a prašnost":"kapitola-co-resit-pri-rozsireni-provozu"}
 headingAliases: {"kapitola-proc-recyklacni-stredisko-nestaci-popsat-jen-jako-vyuziti-odpadu":"kapitola-jaka-povoleni-se-mohou-tykat-strediska","kapitola-drceni-a-trideni-jako-hlavni-technologicke-zdroje":"kapitola-jaka-povoleni-se-mohou-tykat-strediska","kapitola-prasnost-nejde-jen-o-viditelny-oblak-prachu":"kapitola-hluk-a-prasnost-v-okoli","kapitola-nakladka-manipulace-a-skladovani":"kapitola-jaka-povoleni-se-mohou-tykat-strediska","kapitola-doprava-pocet-jizd-je-stejne-dulezity-jako-technologie":"kapitola-hluk-a-prasnost-v-okoli","kapitola-hlukova-studie":"kapitola-hluk-a-prasnost-v-okoli","kapitola-rozptylova-studie":"kapitola-hluk-a-prasnost-v-okoli","kapitola-eia-a-zjistovaci-rizeni":"kapitola-co-resit-pri-rozsireni-provozu","kapitola-ochrana-ovzdusi-a-vyjmenovany-zdroj":"kapitola-co-resit-pri-rozsireni-provozu","kapitola-nejcastejsi-chyby-v-priprave-zameru":"kapitola-podklady-pro-vas-zamer","kapitola-jak-zamer-pripravit-aby-obstal":"kapitola-podklady-pro-vas-zamer","kapitola-shrnuti":"kapitola-podklady-pro-vas-zamer","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/recyklace-clanek.webp"
 title: "Recyklační středisko: hluk, prašnost a povolení"
@@ -31,7 +32,7 @@ U EIA se porovnává celý záměr s přílohou č. 1 zákona č. 100/2001 Sb. O
 
 Hluková studie hodnotí předpokládaný provoz a umožňuje vybrat vhodné umístění techniky nebo protihlukové opatření. Rozptylová studie posuzuje dopad emisí na kvalitu ovzduší. Její potřebnost se odvíjí od příslušného řízení a podmínek zákona, nikoli automaticky od každého použití drtiče.
 
-## Co řešit při rozšíření provozu
+## Rozšíření provozu, povolení a prašnost
 
 Přidání druhé linky, větší množství materiálu nebo delší provozní doba mohou změnit dopad střediska na okolí. Stávající povolení má určitý rozsah; před změnou je vhodné ověřit, zda plánovanou činnost pokrývá a jaké úpravy podmínek budou potřeba.
 

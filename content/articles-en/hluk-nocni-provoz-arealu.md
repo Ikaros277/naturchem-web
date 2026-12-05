@@ -18,6 +18,8 @@ Under the Czech noise framework, night generally runs from **22:00 to 06:00**. T
 
 For typical stationary-source assessment, the relevant night operating scenario must be identified. Tonal or impulsive characteristics can affect the criteria.
 
+For the ordinary stationary noise covered by [Section 12(1) of Czech Government Regulation No. 272/2011](https://e-sbirka.gov.cz/sb/2011/272), the night-time assessment concerns the **loudest hour**, rather than an average across the entire night. A loading operation may coincide with refrigeration and exhaust fans during that hour. Give the assessor overlapping operating times and separate site movements from public-road traffic, which may have different assessment rules.
+
 ## Sources worth considering
 
 | Source | Relevant operating issue |

@@ -27,7 +27,9 @@ Nach § 45 des Gesetzes zur integrierten Vermeidung darf eine genehmigungsänder
 | Geänderte Behandlung | Überwachung und Betriebsbedingungen |
 | Standorterweiterung | Gesamtumfang der Anlage |
 
-Maßgeblich sind tatsächliche Änderung und gesetzliche Kriterien. Bezeichnung oder Investitionskosten entscheiden nicht allein.
+Beschreiben Sie für die Entscheidung die konkrete Änderung und ihre Auswirkungen auf die Umwelt.
+
+Melden Sie eine geplante neue Linie in einer integriert genehmigten Anlage und beschreiben Sie Änderungen an Kapazität, Emissionen, Ableitungen und Auflagen. Nach § 19a legt die Behörde das Verfahren und die nötigen Unterlagen fest. Prüfen Sie einschlägige BVT-Schlussfolgerungen und die Verwendbarkeit vorhandener Studien. Ist eine Änderung des Bescheids erforderlich, setzen Sie die Anlagenänderung nach § 45 erst nach deren Rechtskraft um.
 
 ## Fachliche Vorbereitung
 

@@ -22,6 +22,8 @@ Posuzuje se plocha určená k dané činnosti. Rozložení hromad se během roku
 
 U staršího areálu bývá potřeba vyjasnit vymezení ploch podle dostupné dokumentace. Jednotlivé oddělené činnosti a souvislá manipulační plocha mohou mít rozdílné posouzení.
 
+*Příklad: kamenivo leží na části oploceného areálu.* Zmapujte celou plochu skutečně určenou k jeho skladování a manipulaci. Sezónně volné části mohou do stejné vymezené plochy patřit. Vedlejší prostor určený výhradně pro uzavřené nádoby posuďte zvlášť. Pokud projektová dokumentace neumožňuje výměru určit, [sdělení MŽP](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) připouští využití jiných podkladů, například map nebo celkové povolené kapacity.
+
 ## Jaké povinnosti mohou vzniknout
 
 **Vyjmenovaný zdroj potřebuje povolení provozu.** Podle zařazení a druhu řízení se řeší také provozní řád, odborný posudek a případná rozptylová studie.
@@ -49,4 +51,4 @@ Posoudíme zařazení a připravíme [povolení provozu](/sluzby/povoleni-provoz
 ### Právní a metodické podklady
 
 - [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201), příloha č. 2.
-- [MŽP: sdělení ke kódu 12.1, 6. února 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP: sdělení ke kódu 12.1, 6. února 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

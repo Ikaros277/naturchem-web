@@ -18,9 +18,11 @@ Při rozšiřování výroby se může změnit zařazení zdrojů znečišťová
 
 ## Co se při posouzení zohledňuje
 
-U technologických zdrojů jsou důležité zejména typ činnosti a příslušný kód, umístění ve stejné provozovně a podmínky společného odvodu emisí. Právní úprava obsahuje také výjimky. Například u použití organických rozpouštědel se mohou kapacity sčítat bez ohledu na společný výduch.
+Pro technologické zdroje podle **§ 4b odst. 1** je podstatný stejný typový kód, stejná provozovna a společný odvod emisí nebo jeho technická možnost. Zda je společný odvod technicky možný, se posoudí podle uspořádání zařízení. Zákon upravuje také výjimky.
 
-Spalovací zdroje mají vlastní pravidla pro sčítání jmenovitých tepelných příkonů. Posouzení kotelny se proto může lišit od posouzení výrobních linek.
+U činností s organickými rozpouštědly podle § 4b odst. 4 se projektované kapacity činností stejného kódu v provozovně sčítají **i při samostatných výduších**. *Dva boxy stejného kódu 9.8 mají v jedné provozovně projektovanou spotřebu 350 a 300 kg rozpouštědel za rok.* Pro porovnání s hranicí **0,6 t/rok** je rozhodný součet **650 kg/rok**, i když každá kabina odvádí vzduch jinam.
+
+Spalovací zdroje mají vlastní podmínky sčítání tepelných příkonů. U kotlů si proto připravte i data o uvedení do provozu a odvodu spalin. Podrobnosti k technologiím vysvětluje [metodika MŽP k § 4b](https://mzp.gov.cz/system/files/2025-10/OOO-Metodika_scitani_technologicke_zdroje-20251014.pdf).
 
 ## Kdy může nastat změna
 

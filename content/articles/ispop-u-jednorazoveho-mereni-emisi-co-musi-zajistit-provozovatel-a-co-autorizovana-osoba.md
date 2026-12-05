@@ -35,6 +35,8 @@ Provozovatel potřebuje protokol také pro vlastní evidenci. Důležitý je zá
 | Změnil se datum nebo rozsah | Kdo zajistí příslušnou změnu či nové hlášení |
 | Střídá se správce agendy | Kdo sleduje otevřená hlášení a navazující úkony |
 
+Před potvrzením termínu si nechte od osoby pověřené ohlášením potvrdit také **číslo nebo potvrzení podání a oznámený rozsah**. Příklad: laboratoř může odpovídat za měření i ohlášení výsledku, zatímco oznámení samotného termínu zajišťuje Váš ekolog. Při plánované odstávce víte, kdo má původní termín včas zrušit.
+
 ## Změny a běžné komplikace
 
 Při změně data se původní termín zruší a nový se ohlásí řádným hlášením. Musí být dodržen nový zákonný předstih. Předvídatelné změny a rušení mají také vlastní oznamovací lhůtu.

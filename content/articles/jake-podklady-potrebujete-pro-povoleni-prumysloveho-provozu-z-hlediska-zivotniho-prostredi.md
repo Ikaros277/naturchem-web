@@ -1,4 +1,5 @@
 ---
+headingIds: {"Vstupní údaje pro přípravu investice":"kapitola-co-se-vyplati-vyjasnit-pred-investici"}
 headingAliases: {"kapitola-proc-je-vhodne-resit-zivotni-prostredi-uz-v-projektu":"kapitola-ovzdusi-a-hluk-v-projektu","kapitola-zakladni-prehled-podkladu":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-ovzdusi-zdroje-vyduchy-a-emisni-podklady":"kapitola-ovzdusi-a-hluk-v-projektu","kapitola-rozptylova-studie":"kapitola-ktere-oblasti-se-vas-mohou-tykat","kapitola-odborny-posudek":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-hluk-technologie-vzt-a-doprava":"kapitola-ovzdusi-a-hluk-v-projektu","kapitola-odpady-a-provozni-rad-zarizeni":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-voda-srazkove-technologicke-a-havarijni-vody":"kapitola-eia-jes-a-integrovane-povoleni","kapitola-eia-a-zjistovaci-rizeni":"kapitola-eia-jes-a-integrovane-povoleni","kapitola-jes-jednotne-environmentalni-stanovisko":"kapitola-eia-jes-a-integrovane-povoleni","kapitola-provozni-rady":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-jake-udaje-ma-investor-dodat-na-zacatku":"kapitola-co-se-vyplati-vyjasnit-pred-investici","kapitola-nejcastejsi-chyby-investoru-a-projektantu":"kapitola-ovzdusi-a-hluk-v-projektu","kapitola-doporuceny-postup":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-shrnuti":"kapitola-odborne-podklady-pro-vas-provoz","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/podklady-prumyslovy-provoz.webp"
 title: "Povolení výroby: potřebné podklady"
@@ -39,7 +40,14 @@ Jednotné environmentální stanovisko soustředí zákonem vymezené environmen
 
 Integrované povolení se týká činností vymezených zákonem č. 76/2002 Sb. Soustřeďuje vybrané provozní podmínky a náhrady rozhodnutí do společného řízení. Zařazení závisí na konkrétní činnosti a její kapacitě.
 
-## Co se vyplatí vyjasnit před investicí
+1. **Před výběrem technologie a lokality.** Popište plánovanou kapacitu, využití pozemku a směnnost. Prověřte režim EIA, zda vzniká vyjmenovaný zdroj a které podklady k ovzduší potřebujete.
+2. **Při projektování a přípravě žádosti.** Sjednoťte verzi výkresů a provozní předpoklady. Studie mají popisovat stejné výduchy, dopravu a provoz jako podklady pro povolení.
+3. **Před zahájením užívání.** Porovnejte skutečně instalovaná zařízení s povoleným stavem a požadovanými doklady ke kolaudaci.
+4. **Při rozběhu výroby.** Domluvte reprezentativní provoz pro předepsaná měření a samostatně řešte povinnosti zaměstnavatele ke kategorizaci.
+
+U přístavby stávající výroby si nejdřív ujasněte, co už pokrývají vydané akty a jaká rozhodnutí se mění. Rozsah podkladů lze určit i v době, kdy vybíráte z více technologických variant.
+
+## Vstupní údaje pro přípravu investice
 
 Důležité jsou reálné kapacity, počet směn, dopravní zatížení, používané látky a umístění výduchů. Stejné údaje by měly být v projektu, studiích a žádostech. Při výběru mezi technologiemi lze jejich environmentální nároky porovnat ještě před uzavřením dodavatelské smlouvy.
 

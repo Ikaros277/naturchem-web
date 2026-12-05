@@ -33,6 +33,8 @@ Fans, cooling units, loading and traffic can affect neighbouring properties. Nig
 
 A noise study predicts a defined scenario. Measurement documents actual conditions. The appropriate evidence depends on the project, permit or authority requirement.
 
+*A compressor can expose staff inside a hall and disturb occupants of a neighbouring building.* For staff, assess the work and time spent in the noise. For the surroundings, identify the relevant protected space and when the compressor and its exhausts run. A property-boundary reading does not in itself describe the legally relevant assessment point.
+
 ## When previous evidence needs review
 
 A new machine, relocated fan or longer operating hours can change either assessment. The scope should follow the affected people and the changed conditions.

@@ -41,6 +41,8 @@ We prepare air protection reports and dispersion studies for your proposed insta
 
 [Air protection reports: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air protection reports](/en/sluzby/odborne-posudky/).
 
+For a Czech project already in permitting, keep the dated application and the favourable air protection opinion, if issued. Under the [November 2026 MŽP guidance](https://mzp.gov.cz/cz/system/files?file=2026-11%2FOOO-sdeleni_minimalni_vzdalenosti_final_podepsane-20261103.pdf), the transitional date for relevant procedures is **2 July 2026 or later**. An earlier favourable opinion for the same project can affect whether distances are considered in a later operating permit. The measurement point also depends on the source under Section 27d: it may be a building edge, the source centre or the site's defined boundary.
+
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).

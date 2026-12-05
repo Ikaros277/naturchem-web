@@ -35,6 +35,8 @@ Podle § 30 zákona č. 258/2000 Sb. musí zajistit dodržení stanovených hygi
 
 Při přípravě technologie je vhodné řešit akustické vlastnosti a umístění předem. Pokud se již objevuje stížnost, odborné měření může ověřit charakter a význam hluku.
 
+*Pískání střešního ventilátoru je v noci slyšet u sousedního domu.* Nechte ověřit, zda se prokazatelná tónová složka vztahuje právě k ventilátoru a k posuzované době v chráněném prostoru. Hodnocení hluku zaměstnanců u stroje má jiný účel; korekci pro venkovní prostředí do něj nepřenášejte. K orientaci pomohou časy výskytu a změny režimu ventilátoru.
+
 ## Běžné otázky
 
 **Zařízení ruší jen při některých otáčkách.** Je vhodné posoudit právě tyto běžně používané režimy. Může se uplatňovat rezonance nebo změna charakteru hluku.

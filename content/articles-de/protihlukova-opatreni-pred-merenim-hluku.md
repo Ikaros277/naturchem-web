@@ -10,7 +10,7 @@ updatedAt: "2026-11-19"
 topic: "Noise"
 ---
 
-Eine geeignete Lärmschutzmaßnahme setzt an maßgeblicher Quelle und Übertragungsweg an. Die teuerste Lösung ist nicht automatisch für jede Anlage passend.
+Wählen Sie die Maßnahme nach Schallquelle und Übertragungsweg. Eine Einhausung kann Luftschall mindern, während sich Schwingungen weiterhin über die Auflager ausbreiten. Klären Sie am Beurteilungsort, welcher Weg maßgeblich ist. Prüfen Sie die Wirkung nach der Anpassung unter vergleichbaren Betriebsbedingungen.
 
 ## Mögliche Maßnahmen
 

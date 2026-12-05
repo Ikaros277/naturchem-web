@@ -1,4 +1,5 @@
 ---
+headingIds: {"Protokol, kategorizace a ochranná opatření":"kapitola-co-nasleduje-po-mereni"}
 headingAliases: {"kapitola-proc-se-mereni-pracovniho-prostredi-provadi":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-jake-faktory-se-nejcasteji-meri":"kapitola-kdy-se-pozadavek-objevuje","kapitola-chemicke-faktory":"kapitola-kdy-se-pozadavek-objevuje","kapitola-prach-na-pracovisti":"kapitola-co-se-muze-merit","kapitola-hluk-na-pracovisti":"kapitola-co-se-muze-merit","kapitola-vibrace":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-mikroklima":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-osvetleni":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-mereni-jako-podklad-pro-kategorizaci-praci":"kapitola-co-nasleduje-po-mereni","kapitola-co-ma-zamestnavatel-pripravit":"kapitola-bezne-otazky-zamestnavatelu","kapitola-proc-mereni-neodkladat":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-shrnuti":"kapitola-co-nasleduje-po-mereni"}
 heroImage: "/hero/generated-2026-09/khs-pracovni-prostredi.webp"
 title: "Pracovní prostředí: kdy KHS žádá měření"
@@ -44,7 +45,9 @@ Měření pro zařazení práce do druhé až čtvrté kategorie musí splňovat
 
 **V provozu se práce výrazně střídá.** Laboratoř navrhne měření podle významných běžných činností. Provozovatel popíše jejich průběh; nemusí sám určovat měřicí metody.
 
-## Co následuje po měření
+Pokud se blíží lhůta a zátěž se projevuje jen v určité sezoně nebo při konkrétní směně, sdělte to KHS včas. Uveďte, které podklady máte k dispozici, co je třeba ověřit a kdy lze zajistit reprezentativní práci. Termín kontroly, podání ke kategorizaci a doklady potřebné pro užívání stavby mohou být různé. Z protokolu pak má být zřejmé, pro který účel a které podmínky je použitelný.
+
+## Protokol, kategorizace a ochranná opatření
 
 Protokol poskytne výsledky pro vymezené podmínky. Podle nich se doplní kategorizace, ochranná opatření a případně další požadované podklady. Při nevyhovujícím stavu se řeší příčina a ochrana zaměstnanců.
 

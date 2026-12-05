@@ -31,6 +31,8 @@ Arbeitsplatzmessungen beurteilen die inhalative Exposition unter dokumentierten 
 
 Das Labor berücksichtigt Tätigkeitsverlauf sowie relevante Kurz- und Langzeitkriterien. Die Anforderungen können sich zwischen Stoffen unterscheiden.
 
+Prüfen Sie, ob der Bericht die relevanten Stoffe im Normalbetrieb und bei kurzen Tätigkeiten wie der Reinigung erfasst. Der tschechische **PEL** betrifft die Schichtexposition; die **NPK-P** ist die höchstzulässige Konzentration für kurzzeitige Exposition, soweit anwendbar. Bei Lösemitteln mit gleichartiger Wirkung ist die einschlägige gemeinsame Bewertung zu beachten. Der VOC-Summenwert der Abluft belegt nicht die Konzentration der einzelnen Stoffe in der Atemluft der Beschäftigten.
+
 ## Schutz und Änderungen
 
 Absaugung, geschlossene Handhabung, geeignete Behälter und Organisation können die Belastung mindern. Hautkontakt ist bei der Schutzausrüstung gesondert zu berücksichtigen.

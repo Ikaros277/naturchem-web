@@ -1,4 +1,5 @@
 ---
+headingIds: {"Provozní záznamy a postup při odchylce":"kapitola-co-to-znamena-pro-kazdodenni-provoz"}
 headingAliases: {"kapitola-proc-se-provozni-parametr-resi":"kapitola-co-provozni-parametr-vyjadruje","kapitola-koho-se-povinnost-muze-tykat":"kapitola-kdy-vznika-povinnost","kapitola-jaky-provozni-parametr-muze-byt-vhodny":"kapitola-co-provozni-parametr-vyjadruje","kapitola-rozdil-mezi-merenim-emisi-a-provoznim-parametrem":"kapitola-co-provozni-parametr-vyjadruje","kapitola-kde-povinnost-hledat":"kapitola-kdy-vznika-povinnost","kapitola-co-kdyz-vhodny-parametr-nelze-stanovit":"kapitola-co-provozni-parametr-vyjadruje","kapitola-jak-maji-vypadat-zaznamy":"kapitola-kdy-vznika-povinnost","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-co-to-znamena-pro-kazdodenni-provoz","kapitola-co-si-ma-provozovatel-zkontrolovat":"kapitola-co-provozni-parametr-vyjadruje","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-co-to-znamena-pro-kazdodenni-provoz","kapitola-shrnuti":"kapitola-kdyz-stavajici-podminky-neodpovidaji-zarizeni","kapitola-vecna-opora-clanku":"kapitola-pravni-a-metodicke-podklady","kapitola-uzitecne-odkazy":"kapitola-kdyz-stavajici-podminky-neodpovidaji-zarizeni"}
 title: "Provozní parametr: sledování a evidence"
 slug: "provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat"
@@ -18,13 +19,13 @@ Měření emisí zjišťuje množství či koncentraci vypouštěných látek. P
 
 ## Kdy vzniká povinnost
 
-Požadavek se týká vybraných zdrojů a technologií podle přílohy č. 19 vyhlášky č. 415/2012 Sb., v návaznosti na pravidelné jednorázové měření příslušných látek. **Konkrétní sledování a zaznamenávání musí být stanoveno v povolení provozu.**
+V [příloze č. 19 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415) porovnejte **kód zdroje, způsob omezování emisí a látku**, kterou musíte pravidelně jednorázově měřit. Příloha spojuje tyto podmínky. Filtr na zdroji může pracovat například s prachem, zatímco povinné měření se týká jiné látky. U takové kombinace samotná přítomnost filtru povinnost nezakládá.
 
-Samotná instalace filtru tedy neurčuje, zda se na zdroj tento režim vztahuje. Při posouzení se vychází z technologie, měřených emisí, předpisů a platného rozhodnutí.
+**Konkrétní parametr a režim záznamu stanovuje povolení provozu.** Pokud máte starší povolení, ověřte, zda jeho podmínky potřebují aktualizaci. Podle § 6 odst. 4 může krajský úřad místo parametru stanovit technickou podmínku provozu, když vhodný parametr nelze určit.
 
-## Co to znamená pro každodenní provoz
+## Provozní záznamy a postup při odchylce
 
-Obsluha potřebuje vědět, jaký údaj se sleduje, co signalizuje závadu a jak se na odchylku reaguje. Záznamy mají být dostupné při kontrole a odpovídat skutečnému provozu.
+Pro obsluhu je rozhodující příslušná podmínka povolení: co sleduje, jak pozná odchylku a jak na ni reaguje. Jestliže povolení stanoví nepřetržité sledování a zaznamenávání, podle § 17 odst. 3 písm. k) uchovávejte záznamy **nejméně 6 let v místě provozu**, dostupné ke kontrole. Při výpadku snímače zaznamenejte dobu výpadku a skutečný stav zařízení. Další postup se řídí povolením a případně provozním řádem.
 
 U nově pořizovaného zařízení je vhodné projednat požadavky na sledování s dodavatelem předem. Při výměně filtru nebo změně technologie se ověřuje návaznost na povolení a provozní řád.
 

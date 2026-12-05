@@ -20,6 +20,10 @@ Nach den in Tschechien im Jahr 2026 geltenden Regeln kann die UVP-Stellungnahme 
 
 Der geeignete Weg hängt vom Planungsstand und den verfügbaren Angaben für die einzelnen Umweltakte ab. Die fachlichen Anforderungen gelten für beide Verfahrenswege.
 
+**Bei laufender UVP sind die Verfahrensdaten wichtig.** Art. XLVI Nrn. 1 bis 3 des Gesetzes Nr. 215/2026 regelt die Fortführung und Ausnahmen. Wurde eine gemeinsame JES- und UVP-Stellungnahme **vor dem 1. Januar 2027** beantragt, bleiben die dort genannten bisherigen Vorschriften anwendbar. Halten Sie den Eingangsnachweis bereit und prüfen Sie, welche Verfahren schon begonnen haben.
+
+Bei ab diesem Datum eingeleiteten Prüfungen kann die UVP-Stellungnahme nach § 9a Abs. 1 letzter Satz die im Gesetz genannten Zustimmungen zum Eingriff in ein bedeutsames Landschaftselement oder zur Beeinträchtigung des Landschaftsbilds ersetzen, soweit sie erforderlich sind. Klären Sie die übrigen Umweltunterlagen und Genehmigungen getrennt.
+
 ## Wichtige Entscheidungen für Investoren
 
 | Situation | Relevanter Punkt |

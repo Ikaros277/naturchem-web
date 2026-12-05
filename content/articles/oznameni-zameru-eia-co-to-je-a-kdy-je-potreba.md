@@ -24,6 +24,8 @@ Základní zařazení vychází z § 4 a přílohy č. 1 zákona č. 100/2001 Sb
 
 Téma se může týkat průmyslových provozů, energetiky, odpadových zařízení, zemědělství i dalších investic. Také rozšíření existujícího areálu může vyžadovat nové posouzení, například při změně technologie nebo kapacity.
 
+**Pokud zjišťovací řízení už běželo při změně prahů**, ověřte, jestli je podle nového znění pro Váš záměr ještě vyžadováno. Čl. XLVI bod 4 novely stanoví pro dotčené rozpracované případy ukončení příslušným úřadem, pokud nová úprava postup již nevyžaduje. Doložte úřadu číslo spisu a kapacitu aktuální varianty. Závěr o režimu si potvrďte před změnou harmonogramu dalších povolení.
+
 ## Zjišťovací řízení a další posuzování
 
 | Režim | Co znamená pro investora |

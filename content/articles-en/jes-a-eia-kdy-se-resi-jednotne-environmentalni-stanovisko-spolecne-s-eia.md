@@ -20,6 +20,10 @@ Under the Czech rules effective in 2026 and on request, the EIA opinion can also
 
 The appropriate route depends on the project stage and whether the information required for the combined opinion is available. The substantive assessment requirements apply in both routes.
 
+**Check the dates on an ongoing assessment.** Article XLVI(1)–(3) of Act No. 215/2026 sets a general rule for unfinished assessments and specific exceptions. A combined JES and EIA opinion requested **before 1 January 2027** retains specified earlier provisions. Keep proof of the filing and identify which proceedings have actually started.
+
+For assessments begun on or after that date, the revised last sentence of Section 9a(1) allows the EIA opinion to replace the specific nature-conservation consents for an intervention in a significant landscape feature or a change to landscape character, where required. Identify other permits and supporting documents separately with the project team.
+
 ## The investor's main decisions
 
 | Situation | What matters |

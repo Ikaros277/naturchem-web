@@ -30,6 +30,8 @@ Where changed conditions affect assignment to hazardous category 2, category 3 o
 
 Reviewing the change while the equipment is being introduced helps coordinate supporting measurements and protective measures.
 
+*If an assembly line changes from mechanical fastening to adhesive bonding,* review the chemical exposure using the new safety data sheet, ventilation and time on task. Existing noise evidence may still apply to unchanged work. Where the altered conditions affect hazardous category 2, 3 or 4, submit the required application to the competent Czech regional public health authority without delay.
+
 ## Are existing reports usable?
 
 Their relevance depends on the work and conditions described. Age alone does not determine suitability. A recent report for a different process may be less useful than older evidence for unchanged work.

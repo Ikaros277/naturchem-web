@@ -24,6 +24,8 @@ Bei Stein, Beton und ähnlichen Materialien kann alveolengängiger Quarzstaub en
 
 Die Einhaltung eines Expositionskriteriums beseitigt nicht sämtliche zusätzlichen Schutzpflichten. Vermeidung und Verminderung bleiben wichtig.
 
+Entsteht Staub bei der Bearbeitung und beim Reinigen, nennen Sie der Messstelle die bearbeiteten Stoffe und die übliche Reinigung. Der Bericht soll Material, Staubfraktion und erfasste Tätigkeiten erkennen lassen. Damit können Sie gezielt Absaugung, Reinigung oder Arbeitsorganisation prüfen. Bei anderem Material oder Verfahren prüfen Sie die Übertragbarkeit des Berichts.
+
 ## Typische Tätigkeiten
 
 | Tätigkeit | Möglicher Prüfbereich |

@@ -31,6 +31,12 @@ Andere Lieferanten können die Einstufung verändern. Größere Mengen oder neue
 
 Beschädigte Gebinde, offene Handhabung oder arbeitsplatznahe Lagerung können Expositionen verändern. Lüftung und Organisation müssen zu Produkt und Tätigkeit passen.
 
+| Änderung | Was in Tschechien zu prüfen ist |
+| --- | --- |
+| Offenes Umfüllen statt geschlossener Gebinde | Exposition, Absaugung, Kennzeichnung und besondere Pflichten für akut toxische Stoffe der Kategorien 1 und 2 nach § 44a des Gesundheitsschutzgesetzes prüfen. |
+| Neuer Arbeitsplatz neben einem Bodenablauf | Ablaufweg und Rückhaltung klären. Bei größerem Umfang oder erhöhter Gefahr können nach [§ 39 des Wassergesetzes](https://e-sbirka.gov.cz/sb/2001/254) ein Notfallplan und zusätzliche Pflichten gelten. |
+| Höhere Bestände | Höchstmengen relevanter gefährlicher Stoffe im gesamten abgegrenzten Betriebsbereich nach [Gesetz Nr. 224/2015](https://e-sbirka.gov.cz/sb/2015/224) prüfen, einschließlich einschlägiger Produktions- und Lagermengen. |
+
 ## Fachliche Beurteilung
 
 Eine Prüfung klärt Dokumentationsbedarf, Abweichungen und gegebenenfalls gezielte Luftmessungen. Luftwerte bewerten nicht sämtliche Lager- oder Hautkontaktrisiken.

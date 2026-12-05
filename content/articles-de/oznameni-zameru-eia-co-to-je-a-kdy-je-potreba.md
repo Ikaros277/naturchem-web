@@ -20,6 +20,8 @@ Das tschechische UVP-Gesetz nennt Kategorien und Kapazitätskriterien. Vorhaben 
 
 Auch bestimmte Änderungen bestehender Vorhaben sind erfasst. Maßgeblich sind Tätigkeit, Umfang und gesetzliche Voraussetzungen.
 
+**Lief das Screening schon bei der Änderung des Schwellenwerts?** Nach Art. XLVI Nr. 4 des Gesetzes Nr. 215/2026 beendet die zuständige Behörde betroffene laufende Verfahren, wenn das neue Recht sie nicht mehr verlangt. Klären Sie den Stand anhand von Aktenzeichen und aktueller Auslegungskapazität, bevor Sie den Zeitplan für weitere Genehmigungen ändern.
+
 ## Anzeige und vollständige Dokumentation
 
 Die Anzeige folgt Anhang 3. Die vollständige UVP-Dokumentation hat einen anderen Umfang nach Anhang 4. Screening-Ergebnis und abschließende UVP-Stellungnahme sind verschiedene Dokumente.

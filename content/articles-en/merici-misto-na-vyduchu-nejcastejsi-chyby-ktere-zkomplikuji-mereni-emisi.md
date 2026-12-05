@@ -29,6 +29,8 @@ In Czechia, the operator must provide the conditions required for authorised emi
 
 The laboratory assesses whether the available point is suitable and specifies the necessary cooperation. Access and workplace safety need to be resolved alongside measurement quality.
 
+*After a fan replacement or duct alteration,* send the laboratory the current drawing, access photographs and the last report. A previously usable port may no longer fit the flow or safe access conditions. Resolve the technical question with the designer and measurement provider before confirming an appointment.
+
 ## Existing equipment
 
 When a problem is found, the appropriate response may be a duct modification, access improvement or assessment of an alternative solution under the applicable rules.

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Povinnosti provozovatele v roce 2026":"kapitola-co-je-pro-provozovatele-aktualni"}
 headingAliases: {"kapitola-rok-2026-jako-prakticky-dopad-novely-ovzdusi":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-prehled-hlavnich-zmen-a-praktickych-temat":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-povoleni-provozu-starsi-rozhodnuti-nemusi-stacit-beze-zmeny":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-provozni-parametr-nova-povinnost-ale-ne-automaticky-pro-vsechny":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-ispop-a-jednorazove-mereni-emisi":"kapitola-mereni-emisi-se-ohlasuje-pres-ispop","kapitola-kod-12-1-manipulace-se-sypkymi-materialy-a-deponie":"kapitola-mereni-emisi-se-ohlasuje-pres-ispop","kapitola-odborny-posudek-a-rozptylova-studie-u-nove-zarazenych-zdroju":"kapitola-mereni-emisi-se-ohlasuje-pres-ispop","kapitola-zalozni-zdroje-energie-a-provozni-hodiny":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-nox-u-spalovacich-zdroju-na-plynne-palivo":"kapitola-povoleni-a-sledovani-funkce-technologie","kapitola-poplatky-za-znecistovani-ovzdusi":"kapitola-povoleni-a-sledovani-funkce-technologie","kapitola-emisni-faktory-a-vypocet-emisi":"kapitola-mereni-emisi-se-ohlasuje-pres-ispop","kapitola-scitani-kapacit-technologickych-zdroju":"kapitola-povoleni-a-sledovani-funkce-technologie","kapitola-co-by-meli-provozovatele-v-roce-2026-prakticky-zkontrolovat":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-dopad-na-odborne-posudky-rozptylove-studie-a-provozni-rady":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-nejcastejsi-rizika-pro-provozovatele":"kapitola-co-je-pro-provozovatele-aktualni","kapitola-shrnuti":"kapitola-kdy-pozadat-o-posouzeni","kapitola-vecna-opora-clanku":"kapitola-pravni-a-metodicke-podklady"}
 heroImage: "/hero/generated-2026-09/povolovani-2026.webp"
 title: "Ochrana ovzduší 2026: nové povinnosti"
@@ -12,11 +13,19 @@ updatedAt: "2026-11-20"
 
 **Další změny od 1. ledna 2027:** [novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) mění vybraná závazná stanoviska ochrany ovzduší na vyjádření a upravuje jejich návaznost na povolování staveb. Povolení provozu vyjmenovaného stacionárního zdroje má nadále vlastní režim. U připravované stavby nebo změny technologie je proto vhodné posoudit oba okruhy požadavků společně.
 
-## Co je pro provozovatele aktuální
+## Povinnosti provozovatele v roce 2026
 
 V roce 2026 se uplatňují změny zákona o ochraně ovzduší a emisní vyhlášky. Pro běžný provoz jsou důležité zejména povolení, elektronické ohlašování měření, evidence emisí a požadavky na funkci zařízení ke snižování emisí.
 
 **Rozsah povinností závisí na zařazení zdroje a jeho povolení.** Provozovatel kotelny, lakovny nebo recyklačního střediska proto řeší odlišné podmínky.
+
+| Který termín řešíte | Co prověřit |
+| --- | --- |
+| Jednorázové měření plánované v roce 2026 a dále | Provozovatel ohlašuje termín v ISPOP; autorizovaná osoba ohlašuje údaje z protokolu. |
+| Povolení postrádá náležitosti po novele č. 42/2025 Sb. | Čl. II bod 5 stanoví pro dotčené zdroje lhůtu žádosti o změnu do **1. března 2027**. Ověřte, co ve Vašem rozhodnutí skutečně chybí. |
+| Připravujete nový záměr na rok 2027 | [Čl. LXVIII a LXIX novely č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) mění některé podklady a přechodná pravidla. Samostatně zkontrolujte povolení záměru a režim provozu zdroje. |
+
+Dřívější lhůta do **1. března 2026** se týkala žádosti o povolení stávajících zdrojů nově zařazených do přílohy č. 2. Pozdější lhůta pro změnu existujícího rozhodnutí tuto povinnost neposouvá.
 
 ## Měření emisí se ohlašuje přes ISPOP
 

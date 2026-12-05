@@ -1,4 +1,5 @@
 ---
+headingIds: {"Ochranná opatření a pracovnělékařské služby":"kapitola-co-resit-soucasne"}
 headingAliases: {"kapitola-proc-stara-kategorizace-nemusi-po-zmene-provozu-stacit":"kapitola-co-vyzaduje-zakon","kapitola-co-se-povazuje-za-vyznamnou-zmenu":"kapitola-co-vyzaduje-zakon","kapitola-kdy-nove-mereni-obvykle-dava-smysl":"kapitola-kdy-jsou-stare-protokoly-pouzitelne","kapitola-kdy-neni-nutne-merit-vsechno-znovu":"kapitola-kdy-jsou-stare-protokoly-pouzitelne","kapitola-jak-postupovat-prakticky":"kapitola-ktere-zmeny-byvaji-podstatne","kapitola-co-si-ma-firma-pripravit":"kapitola-kdy-jsou-stare-protokoly-pouzitelne","kapitola-priklady-z-praxe":"kapitola-kdy-jsou-stare-protokoly-pouzitelne","kapitola-co-hrozi-kdyz-se-zmena-neresi":"kapitola-kdy-jsou-stare-protokoly-pouzitelne","kapitola-jak-pomaha-odborne-posouzeni":"kapitola-jak-predejit-zbytecnemu-rozsahu-mereni","kapitola-vystup-pro-khs-a-interni-dokumentaci":"kapitola-jak-predejit-zbytecnemu-rozsahu-mereni","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-shrnuti-a-dalsi-krok":"kapitola-co-resit-soucasne"}
 title: "Změna technologie a kategorizace prací"
 slug: "kategorizace-praci-po-zmene-technologie-nove-mereni"
@@ -31,6 +32,8 @@ Včasné posouzení změny umožní připravit podklady a případná opatření
 
 Změna může expozici zvýšit i snížit. Například zakrytování a nové odsávání mohou zlepšení doložit odpovídajícími výsledky.
 
+*Příklad: montážní linka přechází z mechanického spojování na lepení.* Srovnejte nový bezpečnostní list, místo aplikace, větrání a dobu práce s původním stavem. Posouzení se zaměří na novou chemickou expozici. Podklady pro hluk lze využít, pokud popisují stejné podmínky a zůstávají relevantní. Změnu s dopadem na dříve rozhodnutou rizikovou kategorii řešte bezodkladně s KHS podle § 37 odst. 5.
+
 ## Kdy jsou staré protokoly použitelné
 
 Podstatné je, co protokol popisuje a zda jsou podmínky srovnatelné. Hodnotí se technologie, materiály, pracovní činnosti, doba expozice i ochranná opatření.
@@ -43,7 +46,7 @@ Odborné porovnání starého a nového stavu ukáže, které faktory potřebuj�
 
 Rozhodnutí o rozsahu musí být věcně odůvodněné. Protokoly mají popisovat reálné podmínky nové práce a poskytovat použitelný podklad pro kategorizaci.
 
-## Co řešit současně
+## Ochranná opatření a pracovnělékařské služby
 
 Výsledek může ovlivnit ochranné prostředky, informování zaměstnanců, pracovní režim a podklady pracovnělékařských služeb. Je proto vhodné zapojit odpovědné osoby už při přípravě změny.
 

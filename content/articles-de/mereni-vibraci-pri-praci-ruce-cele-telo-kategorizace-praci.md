@@ -27,6 +27,8 @@ Die Lärm- und Vibrationsverordnung regelt die Expositionsanforderungen. Ergebni
 
 Maßnahmen können Geräteauswahl, Wartung, passende Sitze, bessere Fahrwege und Organisation umfassen. Entscheidend ist die konkrete Belastungsursache.
 
+*Eine Person kann in derselben Schicht mit einer Handschleifmaschine arbeiten und später einen Stapler fahren.* Beurteilt werden zwei Belastungen: Hand-Arm-Vibrationen am Werkzeug und Ganzkörpervibrationen beim Fahren. Geben Sie die übliche Dauer je Tätigkeit und beim Fahrzeug auch Fahrwege und Belag an. Der Bericht zur einen Tätigkeit deckt die andere nicht ab.
+
 ## Änderungen und typische Fragen
 
 Neue Staplerrouten oder beschädigte Böden können Ganzkörpervibrationen erhöhen. Werkzeugwartung und bearbeitetes Material beeinflussen Hand-Arm-Belastungen.

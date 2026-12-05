@@ -29,6 +29,8 @@ In Tschechien muss der Betreiber die erforderlichen Bedingungen für die autoris
 
 Das Labor beurteilt die Eignung und benennt die notwendige Mitwirkung. Arbeitssicherheit und Messqualität sind gemeinsam zu berücksichtigen.
 
+*Nach dem Austausch eines Ventilators oder einem Umbau der Abluft* übermitteln Sie der Messstelle aktuelles Schema, Fotos des Zugangs und den letzten Bericht. Ein früher geeigneter Messanschluss kann unter den neuen Strömungs- oder Zugangsbedingungen ungeeignet sein. Klären Sie die technische Frage mit Planung und Messstelle vor dem Termin.
+
 ## Bestehende Anlagen
 
 Mögliche Lösungen sind Kanalumbau, verbesserter Zugang oder die Prüfung einer anderen zulässigen Lösung.

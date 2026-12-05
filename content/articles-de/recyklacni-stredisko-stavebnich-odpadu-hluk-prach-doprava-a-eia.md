@@ -18,7 +18,7 @@ Das Abfallgesetz verlangt grundsätzlich eine Genehmigung der Regionalbehörde, 
 
 Recyclinglinien für Baustoffe ab **25 m³ Auslegungsleistung täglich** sind unter Luftquellencode 5.11 gelistet. Die tatsächliche Technik bestimmt die Einstufung.
 
-UVP-Anforderungen folgen Kategorie, Kapazität und weiteren gesetzlichen Voraussetzungen. Mobile Technik entscheidet nicht allein über Genehmigungsfreiheit.
+UVP-Anforderungen folgen Kategorie, Kapazität und weiteren gesetzlichen Voraussetzungen. Prüfen Sie bei mobilen Anlagen, welche Genehmigung den Einsatz am geplanten Standort erfasst.
 
 ## Lärm und Staub
 

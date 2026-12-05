@@ -1,4 +1,5 @@
 ---
+headingIds: {"Změna termínu nebo rozsahu měření":"kapitola-co-resit-pri-zmene-terminu"}
 headingAliases: {"kapitola-co-se-meni-od-roku-2026":"kapitola-co-plati-pro-mereni-od-roku-2026","kapitola-ohlaseni-terminu-mereni":"kapitola-co-plati-pro-mereni-od-roku-2026","kapitola-zmena-zuzeni-rozsahu-nebo-zruseni-terminu":"kapitola-co-resit-pri-zmene-terminu","kapitola-predavani-udaju-z-protokolu":"kapitola-co-plati-pro-mereni-od-roku-2026","kapitola-stary-a-novy-rezim-proc-zalezi-na-datu-mereni":"kapitola-co-plati-pro-mereni-od-roku-2026","kapitola-prechodne-obdobi-do-24-5-2026":"kapitola-prechodne-obdobi-jiz-skoncilo","kapitola-co-delat-pri-vypadku-ispop":"kapitola-prechodne-obdobi-jiz-skoncilo","kapitola-prakticky-dopad-na-provozovatele":"kapitola-bezne-provozni-otazky","kapitola-vztah-k-autorizovane-osobe":"kapitola-co-resit-pri-zmene-terminu","kapitola-provozni-rezim-v-den-mereni":"kapitola-co-plati-pro-mereni-od-roku-2026","kapitola-dopad-na-kontroly-a-dokladovani":"kapitola-co-resit-pri-zmene-terminu","kapitola-nejcastejsi-chyby":"kapitola-co-resit-pri-zmene-terminu","kapitola-co-ma-provozovatel-udelat-prakticky":"kapitola-bezne-provozni-otazky","kapitola-shrnuti":"kapitola-bezne-provozni-otazky","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/elektronicke-protokoly.webp"
 title: "Měření emisí v roce 2026: elektronické hlášení"
@@ -30,9 +31,15 @@ MŽP připustilo do 24. května 2026 včetně přechodné předání do datové 
 
 Měření provedená do konce roku 2025 mají vlastní přechodná pravidla pro předávání protokolů. Rozhoduje datum provedení měření, nikoli pouze datum vyhotovení dokumentu.
 
-## Co řešit při změně termínu
+## Změna termínu nebo rozsahu měření
 
-Při předvídatelné změně nebo zrušení stanoví zákon ohlášení nejméně jeden pracovní den před původním termínem. Přesun na nové datum vyžaduje zrušení původního termínu a nové řádné hlášení se splněním pětidenního předstihu. Zúžení a rozšíření rozsahu mají odlišné podmínky.
+| Změna | Co zajistí provozovatel |
+| --- | --- |
+| Měření odpadne nebo se rozsah zúží | Při předvídatelném důvodu ohlaste zrušení či zúžení nejméně **1 pracovní den** před původním termínem. |
+| Měření se přesune | Zrušte původní termín a ohlaste nový s nejméně **5 pracovními dny** mezi ohlášením a měřením. Při předvídatelném přesunu platí i uvedená lhůta pro zrušení. |
+| Přibude zdroj nebo rozsah měření | Pro rozšíření dodržte **5 pracovních dnů** předstihu jako u řádného ohlášení. |
+
+*Příklad: plánovaná odstávka lakovny se překryje s měřením.* Domluvte termín, kdy bude lakovna pracovat v režimu potřebném pro měření. Předem určete, kdo zruší původní ohlášení a odešle nové. Pouhá dohoda s laboratoří datum v ISPOP nemění.
 
 Provozovatel proto potřebuje změnu výroby či odstávku včas komunikovat s laboratoří. Podrobné ovládání formulářů popisují oficiální pokyny ISPOP.
 

@@ -31,6 +31,8 @@ Workplace measurements assess inhalation exposure under documented conditions. T
 
 The laboratory considers the work pattern and relevant short- or long-term criteria. Different substances can have different effects and applicable requirements.
 
+Check whether the report covers the relevant substances during both normal production and short tasks such as cleaning. The Czech **PEL** relates to shift exposure; **NPK-P** is the maximum permissible concentration for short exposures where applicable. When several solvents have a common effect, check the applicable combined-exposure assessment. A sum of VOCs in exhaust air has a different purpose; it cannot establish the concentrations employees inhale.
+
 ## Protective measures and changes
 
 Extraction, closed handling, suitable containers and work organisation can reduce exposure. Skin contact requires separate consideration when selecting protective equipment.

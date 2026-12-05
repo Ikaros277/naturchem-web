@@ -1,4 +1,5 @@
 ---
+headingIds: {"Kontrola prašnosti a sledování aktivních etap":"kapitola-co-zkontrolovat-v-arealu"}
 title: "Skládky: podmínky provozu od roku 2027"
 slug: "skladky-ovzdusi-povinnosti-2027"
 excerpt: "Koho se od ledna 2027 týkají nové požadavky na prašnost, sledování aktivních etap skládky a nakládání se skládkovým plynem."
@@ -27,7 +28,7 @@ Podmínky pro skládku se vztahují k ukládání odpadu. Pokud v areálu provoz
 
 Sledování aktivních etap slouží k prevenci zahoření. Povinnost používat termokameru nebo obdobný prostředek proto odvozujte od toho, jaký odpad ukládáte. Vyhláška umožňuje i jiné technické řešení, pokud plní stanovený účel.
 
-## Co zkontrolovat v areálu
+## Kontrola prašnosti a sledování aktivních etap
 
 U prašnosti začněte na místech, kde se odpad vykládá, přesouvá nebo kde vozidla vyjíždějí z aktivní části skládky. Při revizi provozního řádu zkontrolujte, zda odpovídá dostupnému vybavení a skutečnému způsobu úklidu a skrápění.
 

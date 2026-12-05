@@ -18,6 +18,8 @@ Das tschechische Luftreinhaltegesetz bestimmt relevante Quellen und Genehmigungs
 
 Sie ist nicht automatisch für jeden Abluftpunkt vorgeschrieben. Quellencode, Schadstoffe, Änderung und Verfahren bestimmen den Umfang.
 
+Prüfen Sie bei einer gelisteten Quelle den Code in Anhang 2 und die Kennzeichnung in **Spalte A** nach [§ 11 Abs. 8 des tschechischen Luftreinhaltegesetzes](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164). Maßgeblich sind die einschlägigen Immissionsgrenzwerte und bei einer Genehmigungsänderung die Erhöhung der Auslegungsleistung, Kapazität oder Emissionen. Eine Ausnahme betrifft beispielsweise die Codes 1.1 bis 1.4 bei ausschließlicher Erdgasfeuerung bis einschließlich **5 MW Gesamtfeuerungswärmeleistung**. Steigt die Kapazität ohne höheren Immissionsbeitrag, kann die Kreisbehörde wegen der örtlichen Verhältnisse trotzdem eine Studie verlangen. Prüfen Sie Anforderungen der UVP gesondert. Ab 1. Januar 2027 sind [Art. LXVIII und LXIX des Gesetzes Nr. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) für die Verfahrensänderung und Übergangsregeln maßgeblich.
+
 ## Aussage des Ergebnisses
 
 | Grundlage | Bedeutung |

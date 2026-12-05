@@ -29,6 +29,8 @@ Workplace risk assessment considers hazardous properties, exposure duration and 
 
 **Air monitoring assesses inhalation exposure.** Skin contact and other exposure routes require their own consideration. Sensitisers and carcinogenic, mutagenic or reproductive-toxic substances can require additional measures.
 
+**Where to look.** Sections 2 and 3 cover hazards and composition. Sections 7 and 8 cover storage, handling, exposure and controls. Section 6 describes spill measures. Use the [REACH Annex II format](https://eur-lex.europa.eu/eli/reg/2020/878/oj) to check that changes in a revised sheet reach the people who handle the product. If it is transferred to a secondary container at work, check the applicable workplace labelling and whether the substance can be identified by staff on each shift.
+
 ## Product changes and outdated assessments
 
 A different hardener or supplier can change the hazards even when the product has the same purpose. Switching from manual application to spraying can introduce aerosol exposure. Updated classification or exposure information should therefore be reflected in the risk assessment.

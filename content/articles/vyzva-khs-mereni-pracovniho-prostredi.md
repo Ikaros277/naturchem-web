@@ -1,4 +1,5 @@
 ---
+headingIds: {"Výsledky pro KHS a návazná opatření":"kapitola-co-nasleduje-po-vysledcich"}
 headingAliases: {"kapitola-nejdrive-si-presne-prectete-co-khs-pozaduje":"kapitola-co-vyzva-muze-znamenat","kapitola-co-muze-byt-predmetem-mereni":"kapitola-co-vyzva-muze-znamenat","kapitola-zakladem-je-spravne-popsana-pracovni-pozice":"kapitola-co-vyzva-muze-znamenat","kapitola-co-je-charakteristicka-smena":"kapitola-jake-povinnosti-zustavaji-zamestnavateli","kapitola-jedna-pracovni-pozice-muze-vyzadovat-nekolik-druhu-mereni":"kapitola-co-vyzva-muze-znamenat","kapitola-chemicke-latky-poslete-bezpecnostni-listy-predem":"kapitola-jake-povinnosti-zustavaji-zamestnavateli","kapitola-hluk-pocet-pracovnich-mist-nemusi-odpovidat-poctu-zamestnancu":"kapitola-jake-povinnosti-zustavaji-zamestnavateli","kapitola-vibrace-dulezita-je-skutecna-doba-pouzivani-naradi":"kapitola-kdy-lze-vyuzit-starsi-podklady","kapitola-tepelna-a-chladova-zatez-vyzaduji-spravny-termin":"kapitola-lze-mereni-spojit-do-jednoho-terminu","kapitola-fyzicka-zatez-a-pracovni-poloha-mohou-vyzadovat-jiny-postup":"kapitola-lze-mereni-spojit-do-jednoho-terminu","kapitola-muze-se-vsechno-zmerit-behem-jednoho-dne":"kapitola-co-vyzva-muze-znamenat","kapitola-mereni-pro-kategorizaci-musi-splnovat-zakonne-pozadavky":"kapitola-lze-mereni-spojit-do-jednoho-terminu","kapitola-co-bude-khs-potrebovat-pro-kategorizaci":"kapitola-co-nasleduje-po-vysledcich","kapitola-co-nam-poslat-kdyz-prijde-vyzva-khs":"kapitola-co-vyzva-muze-znamenat","kapitola-souvisejici-pravni-predpisy":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/vyzva-khs.webp"
 title: "Výzva KHS k měření: co to pro firmu znamená"
@@ -18,6 +19,11 @@ Výzva KHS k doplnění měření zpravidla řeší konkrétní chybějící inf
 Požadavek může souviset s kategorizací, kontrolou nebo změnou provozu. Může se týkat například hluku u obsluhy strojů, chemických látek při lakování nebo vibrací u řidičů VZV. Rozhodující je celé znění dokumentu včetně jeho odůvodnění.
 
 Pokud rozsah nebo termín vyžaduje vysvětlení, je vhodné požádat KHS o upřesnění včas. U faktorů závislých na ročním období může být nutné projednat způsob doložení odpovídajících podmínek.
+
+1. **Zapište rozsah a lhůtu.** Z výzvy vyčtěte místo, práce, požadované faktory a účel; u nejasností včas kontaktujte KHS.
+2. **Porovnejte existující protokoly se skutečnou prací.** Změny směn, techniky nebo používaných látek mohou omezit jejich použitelnost.
+3. **Domluvte termín za odpovídajících podmínek.** Pokud výzva žádá zimní měření, ale lhůta končí dříve, projednejte postup s KHS. Objednání měření samo nemění stanovenou lhůtu.
+4. **Doložte výsledek pro daný účel.** Rozlište požadavek na předání protokolu, podklady ke kategorizaci a navazující opatření.
 
 ## Jaké povinnosti zůstávají zaměstnavateli
 
@@ -43,7 +49,7 @@ Některé faktory lze koordinovat, pokud současně probíhají relevantní čin
 
 Laboratoř navrhne organizaci měření. Od provozovatele potřebuje zejména popis běžné práce a dostupnost provozu, nikoli vlastní návrh odběrů.
 
-## Co následuje po výsledcích
+## Výsledky pro KHS a návazná opatření
 
 Podle výsledku se doloží požadované skutečnosti, aktualizuje kategorizace a řeší případná ochranná opatření. Protokol má jasně popisovat posouzenou práci a podmínky. Rozhodnutí KHS se odvíjí také od ostatních podkladů a konkrétního řízení.
 

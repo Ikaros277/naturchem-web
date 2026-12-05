@@ -18,6 +18,8 @@ The source category for powder coating has its own legal conditions. Using no co
 
 For the applicable regime at design powder consumption of at least 10 tonnes per year, the implementing rules specify a TOC limit of 50 mg/m³ for curing and cooling. Its scope should be checked against the particular installation; it is not a universal dust limit for every outlet.
 
+Powder application under **code 9.11** of Annex 2 to the Czech Air Protection Act has no lower consumption threshold for listing. The **10 tonnes/year** threshold above concerns the specified limit for curing and cooling; it does not determine whether the powder coating line needs an operating permit. Check the booth and ovens separately in the technical documentation.
+
 ## What the operator needs to distinguish
 
 | Part of the operation | Relevant issue |

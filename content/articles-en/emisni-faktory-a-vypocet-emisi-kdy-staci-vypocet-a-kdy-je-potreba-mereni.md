@@ -24,6 +24,8 @@ The Air Protection Act and Decree No. 415/2012 define cases where emissions are 
 
 An emission factor from an unrelated technology or an old research report does not automatically provide an accepted method for your source.
 
+A gas boiler covered by the calculation regime in Section 3(6) of Decree No. 415/2012 can use documented fuel consumption and the applicable [Czech emission factors](https://mzp.gov.cz/system/files/2025-12/OOO-Sdeleni_emisni_faktory-20251217.pdf). At a larger source, a measured release and operating records may support an annual inventory instead. The annual total and concentration during a statutory test answer different questions.
+
 ## Common changes that matter
 
 | Change | Possible consequence |

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Vyhodnocení expozice a ochranná opatření":"kapitola-co-delat-po-mereni"}
 headingAliases: {"kapitola-co-znamena-voc-a-proc-nestaci-zmerit-celkove-voc":"kapitola-co-znamena-voc-a-co-se-hodnoti","kapitola-pel-a-npk-p-hodnoti-rozdilne-typy-expozice":"kapitola-co-znamena-voc-a-co-se-hodnoti","kapitola-zakladem-jsou-aktualni-bezpecnostni-listy":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-bezpecnostni-list-neni-automaticky-seznam-vseho-co-se-ma-merit":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-prakticky-priklad-lakyrnik-pouziva-ctyri-vyrobky":"kapitola-co-znamena-voc-a-co-se-hodnoti","kapitola-rozhodujici-je-skutecna-pracovni-operace":"kapitola-co-znamena-voc-a-co-se-hodnoti","kapitola-pozor-na-smesny-ucinek-rozpoustedel":"kapitola-co-znamena-voc-a-co-se-hodnoti","kapitola-kategorizace-prace-zacina-uz-pri-30-pel":"kapitola-ktere-bezne-situace-meni-expozici","kapitola-latka-uvedena-v-bezpecnostnim-listu-nemusi-byt-jedinym-rizikem":"kapitola-ktere-bezne-situace-meni-expozici","kapitola-osobni-odber-je-pro-expozici-zamestnance-nejcennejsi":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-mereni-musi-reprezentovat-beznou-nebo-nejmene-priznivou-smenu":"kapitola-co-delat-po-mereni","kapitola-kdy-musi-mereni-provest-akreditovany-nebo-autorizovany-subjekt":"kapitola-co-delat-po-mereni","kapitola-co-pripravit-pred-objednanim-mereni":"kapitola-co-delat-po-mereni","kapitola-souvisejici-pravni-predpisy-a-zdroje":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/rozpoustedla-voc.webp"
 title: "Rozpouštědla na pracovišti: rizika a měření"
@@ -43,7 +44,7 @@ Při delších směnách nebo odlišné fyzické zátěži se zohledňují pří
 
 **Více rozpouštědel současně.** Pokud působí obdobným účinkem, uplatní se pravidla společného hodnocení. O jednotlivých výsledcích proto rozhoduje i jejich souvislost.
 
-## Co dělat po měření
+## Vyhodnocení expozice a ochranná opatření
 
 Protokol má uvádět, které činnosti a provozní podmínky byly posouzeny. Při nevyhovujícím výsledku se řeší příčina a odpovídající ochranná opatření. Může jít o místní odsávání, uzavření manipulace, vhodnější materiál nebo změnu organizace práce.
 

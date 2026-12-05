@@ -16,7 +16,9 @@ Beim Lagern, Verladen und Befahren von Schüttgutflächen kann Staub entstehen. 
 
 Die Schwelle beträgt **3.000 m²**. Tätigkeit und Betriebsfläche müssen jedoch fachlich eingeordnet werden. Die überarbeitete MŽP-Auslegung vom Februar 2026 erläutert Umfang, Ausnahmen und speziellere Quellencodes.
 
-Mehrere Haufen einer Tätigkeit bilden nicht zwangsläufig getrennte Quellen. Andere Grundstücksteile werden umgekehrt nicht allein wegen gemeinsamen Eigentums einbezogen.
+Entscheidend ist der für dieselbe Tätigkeit vorgesehene Bereich. Klären Sie bei getrennten Flächen, welche Vorgänge tatsächlich zusammengehören.
+
+*Ist heute nur ein Teil des Schüttgutplatzes belegt,* ermitteln Sie die gesamte für aktive Handhabung und Lagerung vorgesehene Fläche einschließlich saisonal genutzter Teile. Flächen ausschließlich für Material in Behältern sind getrennt zu betrachten. Ist die Auslegung in den Projektunterlagen nicht bestimmbar, nennt der [MŽP-Hinweis](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) andere Unterlagen wie Karten oder die genehmigte Kapazität.
 
 ## Bestehende Betriebe und Fristen
 
@@ -42,4 +44,4 @@ Wir prüfen die Einstufung und erstellen passende Genehmigungsunterlagen.
 ### Quellen
 
 - [Tschechisches Luftreinhaltegesetz](https://e-sbirka.gov.cz/sb/2012/201).
-- [MŽP-Auslegung zu Quellencode 12.1, Februar 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP-Auslegung zu Quellencode 12.1, Februar 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

@@ -47,6 +47,8 @@ Kontrolu upravuje také kontrolní řád. Provozovatel poskytuje součinnost a p
 
 NATURCHEM Vám pomůže posoudit stav před kontrolou i odborné otázky po jejím provedení. Zajistíme [podklady pro povolení provozu](/sluzby/povoleni-provozu/), aktualizaci provozního řádu nebo [měření emisí](/sluzby/mereni-emisi/). [Obraťte se na nás s konkrétním požadavkem](/kontakt/).
 
+**Po doručení protokolu.** Zkontrolujte skutková zjištění, dokumenty, z nichž inspekce vychází, a poučení. Pokud s konkrétním zjištěním nesouhlasíte, podle [§ 13 kontrolního řádu](https://mze.gov.cz/public/portal/mze/legislativa/vap77903-1303) lze podat písemné odůvodněné námitky do **15 dnů od doručení protokolu**, není-li v protokolu lhůta delší. Označte konkrétní zjištění a přiložte odpovídající podklad. Samostatně sledujte lhůty a povinnosti k nápravě, které Vám byly uloženy.
+
 ### Právní a úřední zdroje
 
 - [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201), povinnosti provozovatelů a kontrolní pravomoci.

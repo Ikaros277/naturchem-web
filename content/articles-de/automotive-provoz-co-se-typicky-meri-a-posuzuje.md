@@ -33,6 +33,8 @@ Emissionsmessungen am Abluftkanal beschreiben die Freisetzung nach außen. Arbei
 
 In der Nachbarschaft können Lüftung, Kühlung, Verladung und Verkehr relevant sein. Nachtbetrieb kann eine neue Lärmbeurteilung erforderlich machen.
 
+*Bei einem neuen Montageprogramm können sich Klebstoff, Lüftung und Schichtzeiten ändern.* Für den Arbeitsschutz sind Sicherheitsdatenblatt und Anwendung wichtig. Für die Luftgenehmigung prüfen Sie projektierten Lösemittelverbrauch und Abluftführung. Bei Nachtproduktion beurteilen Sie zusätzlich Kühlung und Verladung im Hinblick auf die Nachbarschaft.
+
 ## Änderungen im Betrieb
 
 Ein anderer Klebstoff, Werkstoff oder Schichtplan kann die Exposition verändern. Höherer Lösemittelverbrauch kann auch die Luftgenehmigung betreffen. Bestehende Messberichte und Bescheide bilden die Grundlage für die Prüfung.

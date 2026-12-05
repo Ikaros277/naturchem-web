@@ -29,6 +29,8 @@ Messungen können Gefährdungsbeurteilung, Arbeitseinstufung oder eine KHS-Anfor
 
 Lange Schichten oder gemischte Tätigkeiten können die Interpretation beeinflussen. Messverfahren und Beurteilungsansatz bestimmt das Labor.
 
+In tschechischen Berichten steht **PEL** für den zulässigen schichtbezogenen Expositionsgrenzwert, **NPK-P** für die höchstzulässige Konzentration bei kurzzeitiger Belastung nach den einschlägigen Vorschriften. Wird eine sonst geschlossene Linie am Schichtende mit Lösemittel gereinigt, prüfen Sie, ob der Bericht diesen Arbeitsschritt und die relevante Kurzzeitexposition erfasst. Der Befund hilft bei der Einstufung der Arbeit und bei Entscheidungen zur Absaugung oder Produktauswahl.
+
 ## Änderungen überprüfen
 
 Spritzen statt Streichen, andere Härter, höhere Temperaturen oder veränderte Absaugung können die Belastung verändern. Ergebnisse aus anderen Bedingungen benötigen dann gegebenenfalls Ergänzungen.

@@ -29,6 +29,8 @@ The statutory exceptions matter. Permit amendments without increased design outp
 
 The original permit and an accurate description of the proposed change allow the required evidence to be defined. An existing report may provide useful background, but its conclusion applies to the installation it assessed.
 
+For a replacement with unchanged design output, also check whether capacity, emissions and the permit conditions change. Under [Section 11(7)](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164), the exception for a permit amendment without increased output, capacity or releases does not cover proceedings to set a technical operating condition in place of a specific limit. Check the need to amend the permit separately.
+
 ## Authority requests
 
 A request for further information should be interpreted in the context of the particular procedure and legal basis. It may concern a targeted supplement rather than an entirely new set of studies.

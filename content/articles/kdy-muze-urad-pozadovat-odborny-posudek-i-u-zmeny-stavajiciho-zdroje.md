@@ -22,6 +22,8 @@ Podle § 11 odst. 7 zákona o ochraně ovzduší existuje výjimka pro změny po
 
 Závěr se opírá o porovnání původního a navrhovaného stavu. I při využití výjimky může být potřeba předložit technické podklady vysvětlující rozsah změny.
 
+*Vyměňujete zařízení za jiné se stejným projektovaným výkonem.* Porovnejte vedle výkonu také kapacitu, emisní údaje a opatření uvedená v povolení. Výjimku z posudku u změny povolení prověřte podle [§ 11 odst. 7](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164). Výjimka platí za podmínek zákona; pokud se v řízení stanovuje technická podmínka nahrazující specifický emisní limit, nelze ji použít. Potřebu změnit povolení posuzujte odděleně.
+
 ## Které změny mohou mít význam
 
 | Změna | Možný dopad |

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Podklady podle fáze přípravy záměru":"kapitola-co-z-toho-plyne-pro-investora","Soulad projektu se studiemi":"kapitola-co-muze-pripravu-zkomplikovat"}
 headingAliases: {"kapitola-co-je-jednotne-environmentalni-stanovisko":"kapitola-dva-rozdilne-ucely","kapitola-jak-jes-souvisi-s-eia":"kapitola-dva-rozdilne-ucely","kapitola-kdy-jes-navazuje-na-eia":"kapitola-kdy-se-mohou-spojit","kapitola-kdy-se-vyplati-resit-jes-spolecne-s-eia":"kapitola-kdy-se-mohou-spojit","kapitola-kdy-muze-byt-vhodnejsi-resit-jes-az-po-eia":"kapitola-kdy-se-mohou-spojit","kapitola-jake-podklady-se-pro-jes-a-eia-obvykle-pripravuji":"kapitola-co-muze-pripravu-zkomplikovat","kapitola-proc-je-dulezite-sladit-hluk-ovzdusi-odpady-vodu-prirodu-a-dopravu":"kapitola-co-z-toho-plyne-pro-investora","kapitola-typicke-chyby-pri-priprave-jes-a-eia":"kapitola-co-muze-pripravu-zkomplikovat","kapitola-prakticky-postup-pro-investora-nebo-projektanta":"kapitola-co-z-toho-plyne-pro-investora","kapitola-kdy-se-vyplati-predbezne-posouzeni":"kapitola-kdy-se-mohou-spojit","kapitola-shrnuti":"kapitola-jak-zacit-s-pripravovanym-zamerem"}
 heroImage: "/hero/generated-2026-09/jes-eia-clanek.webp"
 title: "JES a EIA: návaznost při povolování investice"
@@ -24,7 +25,11 @@ Podle úpravy účinné v roce 2026 lze vydat stanovisko EIA současně jako JES
 
 Pokud se JES nevydává společně s EIA, řeší se potřebná návaznost samostatně. Volba postupu se odvíjí od připravenosti projektu a jeho právního režimu.
 
-## Co z toho plyne pro investora
+**Máte rozpracovanou EIA?** Zjistěte, kdy bylo posuzování zahájeno a zda byla před 1. lednem 2027 podána výslovná žádost o společné vydání JES a závazného stanoviska EIA. Čl. XLVI body 1 až 3 novely rozlišují obecné dokončení rozpracovaného posuzování podle nové úpravy, výjimky použitelné jen pro nově zahájené posuzování a zachování vybraných starších pravidel pro společné žádosti.
+
+U posuzování zahájeného **od 1. ledna 2027** může nové stanovisko EIA podle § 9a odst. 1 poslední věty nahradit souhlasy k zásahu do významného krajinného prvku nebo ke snížení či změně krajinného rázu, pokud je záměr potřebuje. Jde o tyto konkrétní souhlasy. U projektu si se zpracovatelem projděte i další dotčené zájmy a akty, které budete potřebovat samostatně.
+
+## Podklady podle fáze přípravy záměru
 
 | Stav přípravy | Co má smysl vyjasnit |
 |---|---|
@@ -35,7 +40,7 @@ Pokud se JES nevydává společně s EIA, řeší se potřebná návaznost samos
 
 **JES ani stanovisko EIA samo nenahrazuje veškerá povolení potřebná k provozu.** Například provozní podmínky zdrojů emisí nebo zařízení k nakládání s odpady mají vlastní návaznosti.
 
-## Co může přípravu zkomplikovat
+## Soulad projektu se studiemi
 
 Jednotlivé podklady někdy zachycují jinou podobu investice. Hluková studie například předpokládá denní provoz, zatímco projekt počítá s noční směnou. Při změně návrhu je potřeba posoudit také jeho vliv na již zpracovaná hodnocení.
 

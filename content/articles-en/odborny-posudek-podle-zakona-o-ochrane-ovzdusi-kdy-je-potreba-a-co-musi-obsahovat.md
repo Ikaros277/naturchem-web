@@ -18,6 +18,8 @@ New listed sources and certain changes can require a report. The Act provides ex
 
 A dispersion study is a separate document assessing effects on ambient air. One document does not automatically replace the other.
 
+**Check Section 11(7) before ordering.** For example, the report requirement does not apply to codes 1.1–1.4 firing exclusively natural gas with total rated thermal input up to and including **5 MW**. A separate exception covers codes 1.2 and 1.3 up to and including **5 MW**, firing gaseous or liquid fuel as backup sources and operating no more than **300 hours per calendar year**. These conditions concern the report, not a general exemption from permitting or emission duties. See the [statutory text](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164). From 1 January 2027, check the change from a binding opinion to a statement under Section 11(2)(b) and the transitional provisions of [Act No. 215/2026](https://e-sbirka.gov.cz/sb/2026/215).
+
 ## What matters to the operator
 
 | Subject | Practical relevance |

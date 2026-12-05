@@ -18,6 +18,8 @@ Im tschechischen Lärmrecht gilt grundsätzlich **22:00 bis 06:00 Uhr** als Nach
 
 Bei stationären Quellen ist der einschlägige nächtliche Betriebszustand zu bestimmen. Ton- oder impulshaltige Geräusche können die Beurteilung beeinflussen.
 
+Bei gewöhnlichem Anlagenlärm nach [§ 12 Abs. 1 der tschechischen Regierungsverordnung Nr. 272/2011](https://e-sbirka.gov.cz/sb/2011/272) ist nachts die **lauteste Stunde** maßgeblich. Eine Verladung kann in dieser Stunde mit Kühlung und Abluftbetrieb zusammenfallen. Geben Sie die gleichzeitigen Betriebszustände an und unterscheiden Sie Werksverkehr vom Verkehr auf öffentlichen Straßen, für den andere Bewertungsregeln gelten können.
+
 ## Relevante Quellen
 
 | Quelle | Wichtiger Betriebsaspekt |

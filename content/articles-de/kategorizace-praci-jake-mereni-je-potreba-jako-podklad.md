@@ -14,9 +14,17 @@ Die Einstufung von Arbeiten beschreibt Gesundheitsrisiken bestimmter Tätigkeite
 
 ## Wer entscheidet?
 
-Kategorie 2 ordnet der Arbeitgeber zu und meldet sie der zuständigen Gesundheitsbehörde. Über Kategorien 3 und 4 entscheidet die Behörde auf Antrag. Das Gesetz kennt außerdem risikobehaftete Arbeit der Kategorie 2.
+| Situation | Was der Arbeitgeber veranlasst |
+| --- | --- |
+| Neue Tätigkeit voraussichtlich in Kategorie 2 | Innerhalb von **30 Kalendertagen** ab Arbeitsaufnahme einstufen und der zuständigen regionalen Gesundheitsbehörde (KHS) unverzüglich melden. |
+| Neue Tätigkeit voraussichtlich in Kategorie 3 oder 4 | Antrag innerhalb von **30 Kalendertagen** ab Arbeitsaufnahme stellen. Die zuständige Behörde entscheidet über die Kategorie. |
+| Geänderte Bedingungen wirken sich auf die Risikokategorie 2, 3 oder 4 aus | Antrag nach § 37 Abs. 5 unverzüglich stellen. |
 
-Die Gesamteinstufung folgt dem ungünstigsten relevanten Faktor. Die Berufsbezeichnung allein legt die Kategorie nicht fest.
+Rechtfertigt eine Änderung die gewöhnliche Kategorie 2, beginnt die 30-Tage-Frist mit der Änderung. Folgt die Einstufung auf eine vollstreckbare Entscheidung nach § 37 Abs. 5, beträgt die Frist 10 Tage ab Vollstreckbarkeit. Für die risikobehaftete Kategorie 2 gilt § 39. Für die Gesamteinstufung ist der ungünstigste relevante Faktor maßgeblich.
+
+**Unterlagen für die Behörde.** Beschreiben Sie Tätigkeit und Arbeitsstätte, Schichtmodell, Beschäftigtenzahl einschließlich der Zahl der Frauen, repräsentative Exposition und Schutzmaßnahmen. Fügen Sie die einschlägigen Mess- oder Fachberichte bei. Geben Sie bei einem Antrag auch die vorgeschlagene Kategorie an.
+
+**Probebetrieb einer baulichen Anlage.** § 37 Abs. 1 nimmt Tätigkeiten an Arbeitsplätzen in vorläufig für einen höchstens einjährigen Probebetrieb genutzten Bauten von der Einstufung aus. Gefährdungsbeurteilung und Beschäftigtenschutz bleiben erforderlich.
 
 ## Mögliche Beurteilungsfaktoren
 

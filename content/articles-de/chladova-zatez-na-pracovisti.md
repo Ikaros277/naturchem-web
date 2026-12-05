@@ -29,6 +29,8 @@ Die Arbeitsschwere beschreibt den Energieumsatz. Die gesetzliche Einstufung der 
 
 Bei technisch aufrechterhaltenen Innentemperaturen unter 4°C und korrigierten Außentemperaturen unter 4°C verlangt § 8 ein warmes Schutzgetränk von mindestens einem halben Liter je achtstündiger Schicht.
 
+**Aufwärmpause und Schutzgetränk haben unterschiedliche Schwellen.** Nach § 8 gilt das warme Getränk bei technologisch vorgeschriebener operativer bzw. resultierender Temperatur **unter 4 °C** im Innenbereich oder bei korrigierter Lufttemperatur **unter 4 °C** im Freien. Für die in § 7 Abs. 2 erfasste Arbeit bei **4 °C oder weniger** und mehr als zwei Stunden je Schicht gilt eine Sicherheitspause im Aufwärmraum von mindestens **zehn Minuten**. Prüfen Sie Art und Dauer der Arbeit; ein einzelner Temperaturwert reicht für die Einordnung nicht.
+
 ## Typische Betriebsprobleme
 
 Zugluft an Ladetoren kann durch eine andere Organisation, räumliche Trennung oder geeignete Tore vermindert werden. Längere Aufenthalte im Kühlraum können geänderte Schutzmaßnahmen erfordern. Sommermessungen bilden winterliche Probleme in einer unbeheizten Halle möglicherweise nicht ab.

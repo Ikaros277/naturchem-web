@@ -24,6 +24,8 @@ Der Arbeitgeber beurteilt tatsächlich eingesetzte und im Verfahren entstehende 
 
 Zustand der Absaugung und Lage manueller Tätigkeiten beeinflussen die Exposition. Arbeitsplatzmessungen und Emissionsmessungen am Abluftpunkt beantworten unterschiedliche Fragen.
 
+Ändern sich Badchemie und Spülstufe, vergleichen Sie Verfahren, Badvolumen, Abluft und Abwasserweg mit den vorliegenden Bescheiden. Prüfen Sie die Exposition bei Handhabung und Wartung getrennt. Ein einfaches Schema von Bestand und Planung zeigt, welche Nachweise zu aktualisieren sind.
+
 ## Änderungen im Betrieb
 
 | Änderung | Mögliche Folge |

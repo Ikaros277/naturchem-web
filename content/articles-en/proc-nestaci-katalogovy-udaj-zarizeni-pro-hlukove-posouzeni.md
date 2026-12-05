@@ -18,6 +18,8 @@ Sound power describes the acoustic output of a source. Sound pressure describes 
 
 A pressure value should therefore include the relevant distance and conditions. Neither quantity alone states the final level at a neighbouring home.
 
+For procurement, ask for the A-weighted **sound power level (LWA)** in each proposed operating mode. If the supplier provides **A-weighted sound pressure (LpA)**, ask at which distance, position and conditions it was determined. An identical value in dB(A) can describe a different quantity or operating condition, so compare like with like before selecting equipment.
+
 ## What affects the site result
 
 | Feature | Why it matters |

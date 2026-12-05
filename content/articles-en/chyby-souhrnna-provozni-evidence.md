@@ -33,6 +33,8 @@ A one-off emission test describes particular operating conditions. Annual emissi
 
 The specialist preparing the report selects the appropriate method. The operator supplies accurate information about the installation and its operation.
 
+*If an outlet was renamed after a rebuild,* reconcile the permit, the duct plan and the test report before correcting the figures. Where several sources share one exhaust, identify the scope of the report so that a result is not used twice. Follow the [ISPOP procedure](https://www.ispop.cz/casto-kladene-dotazy-faq/#kontrola-hlaseni-overovatel) for a correction, confirm the filing status and check whether an air pollution fee report is also affected.
+
 ## Correcting an identified problem
 
 A discrepancy may affect related entries or the pollution fee declaration. The appropriate correction depends on the report's status and type in ISPOP. Keeping the submitted version, supporting records and confirmation together helps maintain continuity.

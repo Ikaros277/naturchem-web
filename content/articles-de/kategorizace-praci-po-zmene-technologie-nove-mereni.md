@@ -30,6 +30,8 @@ Beeinflussen geänderte Bedingungen die risikobehaftete Kategorie 2 oder Kategor
 
 Eine Prüfung bei Einführung der Technik ermöglicht die Abstimmung von Messungen und Schutzmaßnahmen.
 
+*Wenn eine Montagelinie von mechanischer Verbindung auf Kleben umstellt,* prüfen Sie die chemische Exposition anhand des neuen Sicherheitsdatenblatts, der Lüftung und der Tätigkeitsdauer. Bestehende Lärmberichte können für unveränderte Arbeit weiterhin verwendbar sein. Wirkt sich die Änderung auf die Risikokategorie 2, 3 oder 4 aus, reichen Sie den erforderlichen Antrag unverzüglich bei der zuständigen tschechischen Gesundheitsbehörde ein.
+
 ## Vorhandene Berichte nutzen
 
 Ihre Verwendbarkeit hängt von beschriebenen Tätigkeiten und Bedingungen ab. Das Alter allein entscheidet nicht. Ein neuer Bericht für einen anderen Prozess kann weniger geeignet sein als ältere Daten für unveränderte Arbeit.

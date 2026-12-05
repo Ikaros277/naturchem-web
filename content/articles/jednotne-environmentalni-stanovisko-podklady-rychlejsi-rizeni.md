@@ -44,6 +44,14 @@ Podle úpravy účinné v roce 2026 lze u záměru posuzovaného v EIA za zákon
 
 Investor by měl znát zvolenou návaznost řízení před stanovením harmonogramu. Samostatnou pozornost vyžadují například zvláště chráněná území, kde některé úkony ochrany přírody podléhají jinému režimu.
 
+| V jaké fázi jste | Co ověřit |
+| --- | --- |
+| Záměr se v roce 2026 připravuje a JES ještě nemáte | Které správní úkony skutečně potřebujete, kdy bude žádost podána a zda je vedeno posuzování EIA. |
+| O společné vydání JES a stanoviska EIA jste požádali před 1. lednem 2027 | Čl. XLVI bod 3 novely zachovává vyjmenovaná dosavadní pravidla pro takový postup. Připravte potvrzení o podání a dosavadní vyjádření. |
+| Připravujete nový postup v roce 2027 | Ověřte příslušnost úřadu a režim jednotlivých úkonů. U ovzduší novela mění např. závazné stanovisko podle § 11 odst. 2 písm. b) zákona č. 201/2012 Sb. na vyjádření k povolení záměru. |
+
+V roce 2027 proto podle názvu dokumentu samotného nepoznáte, které podmínky potřebujete pro svou investici. Pracujte s výrokem vydaného stanoviska nebo rozhodnutí a s datem podání. Odlišujte **povolení záměru** od **povolení provozu zdroje**. K časovému režimu viz [čl. XLVI, LXVIII, LXIX a LXXXV zákona č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215).
+
 ## Jak připravit přiměřený rozsah podkladů
 
 Výchozím bodem je aktuální projekt a popis zamýšleného provozu. Z nich lze určit, zda budou potřebné rozptylové, hlukové nebo jiné odborné podklady. U složitějšího záměru může pomoci předběžná konzultace s příslušným orgánem.

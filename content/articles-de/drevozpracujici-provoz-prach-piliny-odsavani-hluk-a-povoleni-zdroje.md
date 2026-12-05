@@ -24,6 +24,8 @@ Holzverarbeitende Tätigkeiten können nach tschechischem Luftreinhalterecht zu 
 
 Messungen an der Abluft und in der Arbeitsplatzluft erfassen unterschiedliche Bereiche. Auch abgeschiedener Staub muss geeignet gehandhabt werden.
 
+Beim Wechsel von Massivholz zu Plattenwerkstoffen prüfen Sie Staubzusammensetzung und Tätigkeiten. Nach einem Umbau der Absaugung aktualisieren Sie die Zuordnung der Maschinen und Ableitungen. Arbeitsplatzexposition und Emissionen ins Freie benötigen unterschiedliche Nachweise, auch wenn dieselbe Anlage betroffen ist.
+
 ## Typische Betriebsfragen
 
 | Problem | Möglicher Prüfbereich |

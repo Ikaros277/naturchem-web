@@ -24,6 +24,8 @@ Schweißbetriebe können nach den einschlägigen Tätigkeits- und elektrischen L
 
 Arbeitsplatzmessungen beurteilen Beschäftigte, Emissionsmessungen Freisetzungen nach außen. Dafür gelten getrennte Anforderungen.
 
+Wird von unbeschichtetem Material auf beschichtete Teile gewechselt oder im Inneren eines Bauteils geschweißt, benennen Sie Werkstoff, Zusatz, Beschichtung, Tätigkeitszeit und Absaugung. Die Änderungen können Exposition und Verwendbarkeit früherer Unterlagen beeinflussen. Vergleichen Sie die im Bericht erfassten Tätigkeiten und Bedingungen mit dem neuen Arbeitsablauf.
+
 ## Änderungen und Betriebsfragen
 
 | Situation | Mögliche Bedeutung |

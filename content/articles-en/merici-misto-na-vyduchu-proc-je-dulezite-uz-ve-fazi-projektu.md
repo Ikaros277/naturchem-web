@@ -31,6 +31,8 @@ Czech air legislation and the permit determine whether and when authorised measu
 
 An outlet that looks accessible from the ground may still need a platform or other safe arrangement. These requirements are easier to coordinate before construction.
 
+In the equipment contract, assign responsibility for a suitable measurement section, ports, safe access and an as-built drawing. If a fan or bend moves during design, ask the designer and measurement provider to review the change before fabrication. For handover, check that access still works after the surrounding equipment has been installed.
+
 ## When equipment changes
 
 A new filter, fan or connected production line can alter the suitability of the original measuring location. Its continued use should be reviewed with the changed installation.

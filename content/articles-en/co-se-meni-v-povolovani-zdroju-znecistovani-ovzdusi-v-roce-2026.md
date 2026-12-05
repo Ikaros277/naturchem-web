@@ -20,6 +20,8 @@ For existing installations newly brought within listed-source regulation, the tr
 
 A separate transitional deadline, 1 March 2027, concerns applications to amend permits where the newly required content is missing. These deadlines apply to different situations and cannot be substituted for one another.
 
+**Add the testing notice to your operating calendar.** Since 2026 the operator files the date of the statutory one-off test through ISPOP. The authorised tester reports the results. Separately, where the 2025 amendment requires a permit-content update, check the **1 March 2027** deadline and which conditions actually need amendment. For a new development in 2027, review the procedure and transition under [Articles LXVIII and LXIX of Act No. 215/2026](https://e-sbirka.gov.cz/sb/2026/215).
+
 ## What may affect your operation
 
 | Issue | Potential consequence |
@@ -43,4 +45,4 @@ We assess the classification and required permit documents for your source in Cz
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).
 - [Air protection implementing rules](https://e-sbirka.gov.cz/sb/2012/415).
-- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

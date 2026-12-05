@@ -17,7 +17,8 @@ A noise study predicts the effect of a defined operation on specified receiving 
 | Term | Meaning for the reader |
 | --- | --- |
 | Equivalent level | A level representing sound energy over an assessment period |
-| Maximum level | A peak value defined by the relevant metric and conditions |
+| LAeq,T | Energy-equivalent A-weighted sound level over the stated time T |
+| LAFmax | Highest A-weighted sound level measured with Fast time weighting; a different quantity from peak sound pressure |
 | Protected space | A location to which the applicable health requirements relate |
 | Assessment scenario | The equipment and operating conditions included |
 
@@ -28,6 +29,8 @@ The assessment metric depends on the situation. Workplace exposure, stationary-s
 The study should identify the assessed equipment, operating hours, relevant simultaneous activity and receiving points. A conclusion for daytime operation may not cover night-time operation.
 
 Source data and modelling assumptions influence the result. Acoustic power and sound pressure describe different quantities and need suitable interpretation.
+
+*A favourable night-time conclusion may assume enclosed equipment and closed loading doors.* Identify the protected location, time period, metric and applicable limit. If night deliveries require open doors, ask for that operating condition to be assessed before relying on the conclusion.
 
 ## Uncertainty and actual operation
 

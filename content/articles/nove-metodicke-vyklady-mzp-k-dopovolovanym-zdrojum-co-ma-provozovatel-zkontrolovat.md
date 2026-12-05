@@ -47,8 +47,10 @@ Při přípravě žádosti posoudíme konkrétní řízení, předchozí povolen
 
 Zajistíme [odborné posudky](/sluzby/odborne-posudky/) a navazující dokumentaci. [Pošlete nám stávající rozhodnutí a popis provozu](/kontakt/).
 
+**Máte existující deponii, kterou novela nově zařadila pod kód 12.1?** Pokud pro ni potřebujete první povolení provozu, podle sdělení MŽP se předkládá odborný posudek. U již provozovaného zdroje, který byl nově zařazen bez změny jeho kapacity a vlivů, MŽP vykládá § 11 odst. 8 tak, že pro toto řízení není třeba rozptylová studie. Odlišně se posuzuje nový záměr nebo rozšíření. U plochy již zahrnuté v povolení nejdřív porovnejte jeho výrok a podmínky se skutečnou činností.
+
 ### Právní a metodické podklady
 
 - [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201).
 - [Novela č. 42/2025 Sb.](https://e-sbirka.gov.cz/sb/2025/42), přechodná ustanovení.
-- [MŽP: revidované sdělení ke kódu 12.1 ze dne 6. února 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP: revidované sdělení ke kódu 12.1 ze dne 6. února 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

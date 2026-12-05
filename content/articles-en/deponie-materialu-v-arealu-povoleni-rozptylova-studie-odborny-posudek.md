@@ -42,4 +42,4 @@ We assess the classification and supporting documents for your stockpile or hand
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).
-- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

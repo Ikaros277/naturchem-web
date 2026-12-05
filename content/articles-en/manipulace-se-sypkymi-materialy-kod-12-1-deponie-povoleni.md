@@ -18,6 +18,8 @@ The threshold is **3,000 m²**, but classification requires interpretation of th
 
 Several piles within one activity do not necessarily form separate sources. Conversely, unrelated land is not automatically included merely because it belongs to the same company.
 
+*If only part of the aggregate yard is occupied today,* identify the full area designated for active bulk-material handling and storage, including areas in seasonal use. Separately identify any area used exclusively for materials in containers. Where the project file cannot establish the designated area, the [MŽP guidance](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) discusses using other evidence such as mapping or permitted capacity.
+
 ## Existing operations and deadlines
 
 For existing installations newly included among listed sources, the transitional permit-application deadline was 1 March 2026. Operators still lacking the required permit need to resolve their position.
@@ -42,4 +44,4 @@ We assess source classification and prepare relevant permit documents.
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).
-- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP interpretation of source code 12.1, February 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

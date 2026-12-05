@@ -1,4 +1,5 @@
 ---
+headingIds: {"Opatření ke snížení expozice":"kapitola-co-delat-pri-nevyhovujicim-vysledku"}
 headingAliases: {"kapitola-proc-nestaci-obecne-zadani-zmerit-chemii":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-co-rozhoduje-o-rozsahu-mereni":"kapitola-co-se-pri-mereni-zjistuje","kapitola-bezpecnostni-listy-jako-vychozi-podklad":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-pracovni-postup-kdy-latka-opravdu-vznika-nebo-unika":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-delka-smeny-a-doba-expozice":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-jednoduchy-priklad":"kapitola-co-se-pri-mereni-zjistuje","kapitola-pel-a-npk-p-dva-ruzne-pohledy-na-limit":"kapitola-co-se-pri-mereni-zjistuje","kapitola-twa-casove-vazeny-prumer":"kapitola-co-se-pri-mereni-zjistuje","kapitola-osobni-odber-a-stacionarni-odber":"kapitola-co-se-pri-mereni-zjistuje","kapitola-vyber-reprezentativni-smeny":"kapitola-co-se-pri-mereni-zjistuje","kapitola-priklad-lakovna":"kapitola-bezne-problemy-v-provozu","kapitola-priklad-lepeni":"kapitola-bezne-problemy-v-provozu","kapitola-priklad-cisteni-a-odmastovani":"kapitola-bezne-problemy-v-provozu","kapitola-smesi-chemickych-latek-a-aditivni-ucinek":"kapitola-bezne-problemy-v-provozu","kapitola-co-pripravit-pred-merenim":"kapitola-co-se-pri-mereni-zjistuje","kapitola-nejcastejsi-chyby-pri-mereni-chemickych-latek":"kapitola-co-se-pri-mereni-zjistuje","kapitola-jak-mereni-pomuze-provozovateli":"kapitola-co-se-pri-mereni-zjistuje","kapitola-shrnuti":"kapitola-co-delat-pri-nevyhovujicim-vysledku","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/chemicke-latky-rozsah.webp"
 title: "Chemické látky na pracovišti: kdy měřit"
@@ -24,12 +25,14 @@ Laboratoř posuzuje konkrétní látky a pracovní činnosti. V lakovně mohou b
 
 | Údaj ve výsledku | Co znamená pro provoz |
 | --- | --- |
-| Porovnání s PEL | Posouzení celosměnové expozice za stanovených podmínek |
-| Porovnání s NPK-P | Posouzení krátkodobě zvýšených koncentrací |
+| PEL — přípustný expoziční limit | Hodnocení expozice vztažené k pracovní směně podle podmínek předpisu |
+| NPK-P — nejvyšší přípustná koncentrace | Posouzení krátkodobé expozice v době, kdy může být koncentrace vysoká |
 | Hodnocení směsi látek | Zohlednění společného účinku, pokud se příslušné pravidlo uplatní |
 | Popis provozních podmínek | Určení, pro jaké činnosti a režimy výsledek platí |
 
 Výsledek měření ovzduší se vztahuje k inhalační expozici. Možný kontakt s pokožkou a další rizika se hodnotí zvlášť.
+
+*Příklad: obsluha pracuje většinu směny u uzavřené linky a na konci ji krátce čistí rozpouštědlem.* Ve výsledku hledejte, zda se hodnocení vztahuje i na čištění, a zda byla posouzena krátkodobá expozice příslušným látkám. Pokud se potíže objevují právě tehdy, přezkoumejte odsávání a otevřenou manipulaci s čističem. Příslušné limity vycházejí z [§ 9 a přílohy č. 2 nařízení vlády č. 361/2007 Sb.](https://ppropo.mpsv.cz/narizeni_vlady_361_2007)
 
 ## Běžné problémy v provozu
 
@@ -41,7 +44,7 @@ Výsledek měření ovzduší se vztahuje k inhalační expozici. Možný kontak
 
 **Výroba se v jednotlivých dnech liší.** Při objednání je užitečné popsat významné běžné režimy. Z protokolu pak musí být patrné, které podmínky byly posouzeny.
 
-## Co dělat při nevyhovujícím výsledku
+## Opatření ke snížení expozice
 
 Navazující opatření vycházejí z příčiny: může jít o úpravu odsávání, uzavření procesu, náhradu výrobku nebo změnu organizace práce. Zaměstnavatel současně řeší potřebnou ochranu zaměstnanců a návaznost na kategorizaci a pracovnělékařské služby. Po provedení opatření se podle situace ověřuje jejich účinnost.
 

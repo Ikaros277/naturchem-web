@@ -24,6 +24,8 @@ Under Czech air protection legislation, wood-processing activities may fall with
 
 A stack test and workplace air monitoring examine different parts of the operation. Dust collected by extraction also requires appropriate handling.
 
+If work moves from solid wood to composite boards, check whether dust composition and tasks have changed. If plant extraction is modified, update the connected machine and outlet plan. Evidence for employee exposure and for a release outdoors serves different purposes, even when both concern the same duct system.
+
 ## Noise and everyday problems
 
 | Problem | Possible area for assessment |

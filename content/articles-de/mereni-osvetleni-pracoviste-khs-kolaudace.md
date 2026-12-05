@@ -20,7 +20,12 @@ Unterschiedliche Tätigkeiten können verschiedene Bedingungen benötigen. Ein H
 
 ## Wann eine Überprüfung relevant ist
 
-Die tschechischen Arbeitsplatzregeln behandeln die Beleuchtungsprüfung und enthalten eine bedingte Ausnahme für künstliche Beleuchtung. Dafür müssen die festgelegten Planungs- und Ausführungsvoraussetzungen erfüllt sein.
+Nach § 45a Abs. 4 der tschechischen Regierungsverordnung Nr. 361/2007 wird die elektrische Beleuchtung nach der Ausführung grundsätzlich durch Messung geprüft. Von dieser Messung kann abgesehen werden, wenn **beide** Voraussetzungen vorliegen:
+
+- Die Leuchtentypen und ihre Anordnung entsprechen nachweislich der Planung.
+- Die berechnete Wartungsbeleuchtungsstärke erreicht mindestens **das 1,2-Fache** des tschechischen Normwerts für die konkrete Sehaufgabe.
+
+*Bei einem Leuchtenwechsel während der Montage* benötigen Sie die tatsächlichen Typen und Einbaupositionen. Die ursprüngliche Planung mit anderen Leuchten belegt die Übereinstimmung nicht. Klären Sie, ob eine aktualisierte Berechnung und eine Prüfung der betroffenen Arbeitsbereiche erforderlich sind. Die Ausnahme betrifft ausschließlich diese Überprüfung der elektrischen Beleuchtung.
 
 Eine KHS-Stellungnahme kann die für das Vorhaben benötigten Nachweise benennen.
 

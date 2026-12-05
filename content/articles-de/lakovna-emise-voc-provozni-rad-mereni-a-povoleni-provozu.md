@@ -18,6 +18,8 @@ Die Quelleneinstufung richtet sich nach Beschichtungstätigkeit und Auslegungsl�
 
 Der Bescheid bestimmt Anforderungen an Emissionen, Abgasreinigung, Überwachung und Aufzeichnungen. Erforderliche Betriebsvorschriften müssen die tatsächliche Anlage beschreiben.
 
+Die allgemeine Beschichtung nach Code **9.8** in Anhang 2 ist ab einem projektierten Gesamtverbrauch von **0,6 Tonnen organischer Lösemittel pro Jahr** gelistet. Prüfen Sie zunächst, ob für die Tätigkeit ein spezieller Beschichtungscode gilt. Bei einer zweiten Kabine benötigen Sie Angaben zu Auslegungsverbrauch, Produkten und Reinigung beider Kabinen. Getrennte Abluftkanäle schließen eine Zusammenrechnung von Lösemitteltätigkeiten nicht aus.
+
 ## Lösemittelbilanz und Arbeitsplatzluft
 
 Eine Lösemittelbilanz unterstützt die einschlägige Jahresbewertung und Meldung. Einkauf, Bestandsänderungen, Produktzusammensetzung und lösemittelhaltige Ausgänge können relevant sein. Die Berechnungsmethode bestimmt der Fachbearbeiter.

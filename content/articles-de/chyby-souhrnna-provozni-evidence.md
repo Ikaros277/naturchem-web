@@ -33,6 +33,8 @@ Eine Einzelmessung beschreibt bestimmte Betriebsbedingungen. Für die Jahresemis
 
 Der Fachbearbeiter wählt die geeignete Methode. Der Betreiber stellt zutreffende Angaben zur Anlage und ihrem Betrieb bereit.
 
+*Wurde eine Abluftöffnung nach dem Umbau umbenannt,* gleichen Sie Bescheid, Abluftschema und Prüfbericht ab. Bei gemeinsamer Ableitung klären Sie den erfassten Umfang, um Angaben nicht doppelt zu verwenden. Nutzen Sie für die Berichtigung das [ISPOP-Verfahren](https://www.ispop.cz/casto-kladene-dotazy-faq/#kontrola-hlaseni-overovatel), prüfen Sie den Bearbeitungsstatus und ob sich die Änderung auf eine Abgabenmeldung auswirkt.
+
 ## Berichtigung einer Unstimmigkeit
 
 Ein Fehler kann weitere Meldungsfelder oder die Abgabenerklärung betreffen. Die richtige Berichtigung hängt vom Meldungstyp und Bearbeitungsstand in ISPOP ab. Eingereichte Fassung, Grundlagen und Bestätigung sollten nachvollziehbar zusammenbleiben.

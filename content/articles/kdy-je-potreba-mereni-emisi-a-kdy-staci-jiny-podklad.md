@@ -18,6 +18,15 @@ Zákon č. 201/2012 Sb. a vyhláška č. 415/2012 Sb. upravují zjišťování �
 
 Pod pojem jednorázové měření spadá i měření pravidelně opakované. Označení tedy neznamená, že zdroj bude měřen pouze jednou za celou životnost.
 
+| Situace | Co prověřit v podmínkách zdroje |
+| --- | --- |
+| Zdroj začíná pracovat | Režim prvního měření podle § 3 odst. 1 vyhlášky, výduchy, látky a provozní podmínky. |
+| Mění se technologie, palivo nebo surovina | Zda jde o změnu uvedenou v § 3 odst. 1 a zda potřebujete aktualizovat povolení. Posuzujte konkrétní dopad na emise. |
+| Hlídáte pravidelné termíny | Četnost pro daný zdroj, datum posledního měření a způsob počítání lhůty. Prověřte zvláštní režim zdroje. |
+| Používáte výpočet nebo nepřetržité měření | Pro kterou látku, zdroj a účel se použije tento způsob. Údaj pro roční evidenci sám o sobě nedokládá splnění koncentrace v konkrétním výduchu. |
+
+**Když povolení nemáte**, nejdřív ověřte, zda zařízení patří mezi vyjmenované zdroje. K posouzení pomohou údaje o projektované kapacitě, palivu či používaných materiálech a zapojení odsávání. Ojedinělé měření nenahrazuje potřebné povolení.
+
 ## Jak se liší odborné podklady
 
 | Podklad | Jakou otázku řeší |

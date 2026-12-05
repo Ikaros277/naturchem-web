@@ -18,6 +18,8 @@ The duty concerns listed stationary-source operators under the Air Protection Ac
 
 The reporting year must be clear. Data for 2026 is reported in 2027; a submission made in 2026 ordinarily concerns the preceding year.
 
+A simplified filing is still a Czech annual summary operating report (**SPE**). For 2026 an eligible example is an establishment with qualifying code 1.1 boilers firing gaseous or liquid fuel, up to and including **5 MW** rated thermal input in total. Check the mix of sources against Annex 11 and the [2026 ISPOP data standard](https://www.ispop.cz/wp-content/uploads/Popis_F_OVZ_SPE_2026_1.pdf). If another listed source is added, recheck eligibility. Keep the submitted report, confirmation and supporting annual records.
+
 ## What the records draw on
 
 | Information | Relevant basis |

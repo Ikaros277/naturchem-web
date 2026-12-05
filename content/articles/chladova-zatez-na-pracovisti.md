@@ -31,7 +31,12 @@ Třída práce vyjadřuje energetickou náročnost činnosti. Kategorizace prác
 
 Konkrétní přestávky a přípustná doba práce se stanovují podle podmínek upravených v nařízení. Jednotný režim pro všechny zaměstnance skladu by nemusel odpovídat jejich rozdílným činnostem.
 
-Při technologicky udržované teplotě nevenkovního pracoviště nižší než 4 °C a při venkovní korigované teplotě nižší než 4 °C stanoví § 8 poskytování teplého ochranného nápoje. Jeho množství činí nejméně půl litru za osmihodinovou směnu.
+**Kdy vzniká povinnost poskytnout teplý ochranný nápoj podle § 8:**
+
+- V chladírně či jiném nevenkovním pracovišti, kde technologie vyžaduje operativní nebo výslednou teplotu **nižší než 4 °C**.
+- Na venkovním pracovišti, kde je korigovaná teplota vzduchu **nižší než 4 °C**.
+
+Stačí splnění podmínky pro daný typ pracoviště. Množství je nejméně **0,5 litru za osmihodinovou směnu**. U bezpečnostní přestávky v ohřívárně je podle § 7 odst. 2 hranice jiná: **4 °C a méně** při vymezené práci delší než dvě hodiny za směnu, s přestávkou nejméně deset minut. U nevytápěné běžné haly samostatně prověřte obecné požadavky na mikroklima a podmínky u vrat. Teplota na jednom displeji sama nerozliší příčinu ani použitelný režim.
 
 ## Střídání teplotních prostor
 

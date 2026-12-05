@@ -18,6 +18,8 @@ Die Pflicht betrifft Betreiber gelisteter stationärer Quellen mit gesetzlichen 
 
 Das Berichtsjahr ist zu unterscheiden: Daten für 2026 werden 2027 gemeldet. Eine Meldung im Jahr 2026 betrifft gewöhnlich das Vorjahr.
 
+Auch die vereinfachte Meldung ist eine tschechische Jahresmeldung zum Anlagenbetrieb (**SPE**). Ein mögliches Beispiel für 2026 ist eine Betriebsstätte mit geeigneten Kesseln des Codes 1.1 für gasförmige oder flüssige Brennstoffe bis einschließlich **5 MW Gesamtfeuerungswärmeleistung**. Prüfen Sie die Quellenkombination anhand von Anhang 11 und dem [ISPOP-Datenstandard 2026](https://www.ispop.cz/wp-content/uploads/Popis_F_OVZ_SPE_2026_1.pdf). Bei einer weiteren gelisteten Quelle ist die Eignung neu zu beurteilen. Bewahren Sie Meldung, Bestätigung und die Jahresunterlagen auf.
+
 ## Grundlagen der Meldung
 
 | Angabe | Grundlage |

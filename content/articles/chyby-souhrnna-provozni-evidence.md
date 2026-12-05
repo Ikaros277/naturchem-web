@@ -1,4 +1,5 @@
 ---
+headingIds: {"Oprava údajů v evidenci a ISPOP":"kapitola-co-delat-pri-nalezenem-rozdilu"}
 headingAliases: {"kapitola-kdo-podava-souhrnnou-provozni-evidenci":"kapitola-kdo-spe-ohlasuje","kapitola-zdroj-vyduch-a-provozovna-jsou-rozdilne-udaje":"kapitola-kdo-spe-ohlasuje","kapitola-chyba-c-1-cislovani-neodpovida-povoleni-provozu":"kapitola-kdo-spe-ohlasuje","kapitola-chyba-c-2-stary-zdroj-zustava-v-evidenci-nebo-novy-chybi":"kapitola-kdo-spe-ohlasuje","kapitola-chyba-c-3-nespravne-zarazeni-podle-prilohy-c-2-zakona":"kapitola-jake-nesrovnalosti-se-objevuji","kapitola-chyba-c-4-vyduchy-neodpovidaji-skutecnemu-provozu":"kapitola-jake-nesrovnalosti-se-objevuji","kapitola-chyba-c-5-provozni-hodiny-jsou-odhadnuty-prilis-obecne":"kapitola-jake-nesrovnalosti-se-objevuji","kapitola-chyba-c-6-emise-v-tunach-za-rok-neodpovidaji-mereni-nebo-bilanci":"kapitola-mereni-a-rocni-emise","kapitola-chyba-c-7-soucet-emisi-za-zdroj-a-vyduchy-nesedi":"kapitola-mereni-a-rocni-emise","kapitola-chyba-c-8-udaje-z-autorizovaneho-mereni-nejsou-spravne-promitnuty":"kapitola-mereni-a-rocni-emise","kapitola-chyba-c-9-voc-spotreby-surovin-a-vyroba-si-navzajem-neodpovidaji":"kapitola-co-delat-pri-nalezenem-rozdilu","kapitola-prevzeti-udaju-z-minuleho-roku-setri-cas-ale-vyzaduje-kontrolu":"kapitola-co-delat-pri-nalezenem-rozdilu","kapitola-co-pripravit-pred-vyplnenim-f-ovz-spe":"kapitola-kdo-spe-ohlasuje","kapitola-oprava-jiz-podaneho-hlaseni":"kapitola-jak-predejit-opakovanym-komplikacim","kapitola-co-nam-muzete-poslat-a-co-overime":"kapitola-jak-predejit-opakovanym-komplikacim","kapitola-souvisejici-pravni-predpisy-a-zdroje":"kapitola-zdroje"}
 title: "SPE: běžné nesrovnalosti v hlášení"
 slug: "chyby-souhrnna-provozni-evidence"
@@ -37,11 +38,13 @@ Protokol z jednorázového měření obsahuje výsledky pro konkrétní podmínk
 
 Koncentrace, hmotnostní tok a tuny za rok mají rozdílný význam. Provozovatel nemusí sám vytvářet výpočetní metodiku; odborný zpracovatel zvolí postup podle zdroje, předpisů a povolení. Potřebuje však správné informace o skutečném provozu.
 
-## Co dělat při nalezeném rozdílu
+## Oprava údajů v evidenci a ISPOP
 
 Nejprve je důležité zjistit příčinu a rozsah. Oprava může ovlivnit více souvisejících údajů, případně i poplatkové přiznání. Další podání se provede podle stavu a typu hlášení v ISPOP.
 
 Technická kontrola formuláře prověřuje jinou oblast než věcná kontrola roční bilance. Zpracované podklady je proto vhodné uchovat společně s podanou verzí a potvrzením.
+
+*Příklad: po rekonstrukci se změnilo označení výduchu.* Nejdřív přiřaďte protokol ke skutečnému zdroji podle povolení, schématu a data měření. Pokud jeden výduch obsluhuje více technologií, ověřte, co protokol zahrnuje, aby se stejný výsledek nepoužil dvakrát. Až po opravě podkladů řešte doplnění přes [postup ISPOP](https://www.ispop.cz/casto-kladene-dotazy-faq/#kontrola-hlaseni-overovatel). Zkontrolujte výsledek zpracování podání a případný dopad na poplatkové hlášení.
 
 ## Jak předejít opakovaným komplikacím
 

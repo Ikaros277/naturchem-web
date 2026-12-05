@@ -16,7 +16,9 @@ Eine gelistete stationäre Quelle gehört nach den einschlägigen Kriterien zu A
 
 Verfahren, Auslegungskapazität, Brennstoff oder Lösemittelverbrauch können relevant sein. Bei mehreren Geräten gelten gegebenenfalls Zusammenrechnungsregeln.
 
-Handelsbezeichnung oder geringe Jahresproduktion bestimmen die Kategorie nicht allein.
+Für die Einstufung vergleichen Sie den tatsächlichen Prozess und die Auslegungskapazität mit den Kriterien der Quellenliste.
+
+Vergleichen Sie Tätigkeit und Auslegungskapazität mit Anhang 2. **Spalte A** betrifft die Ausbreitungsstudie, **B** Kompensationsmaßnahmen und **C** die Betriebsvorschrift. Prüfen Sie jeweils die einschlägige Regelung und Ausnahmen. Ist die Einstufung einer bestehenden Quelle unklar, entscheidet die Kreisbehörde nach [§ 19](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-18668). Wird eine laufende Quelle dadurch als gelistet eingestuft, ist der Genehmigungsantrag innerhalb von **90 Tagen** ab Rechtskraft zu stellen.
 
 ## Mögliche Pflichten
 

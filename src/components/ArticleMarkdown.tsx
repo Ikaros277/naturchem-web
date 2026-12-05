@@ -2,6 +2,7 @@ import Markdown from "react-markdown";
 import type { Components } from "react-markdown";
 import { Children, isValidElement } from "react";
 import remarkGfm from "remark-gfm";
+import type { Element, ElementContent } from "hast";
 import type { Root } from "mdast";
 import type { Locale } from "@/lib/i18n/locales";
 import { addArticleHeadingAnchors, articleReadingCopy, distinctArticleSummary, resolveArticleHeadingAliases, type ArticleHeading, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
@@ -25,6 +26,41 @@ function hasInquiryLink(tree: Root): boolean {
   return visit(tree);
 }
 
+function childElements(node: Element | undefined, tag: string) {
+  return node?.children.filter((child): child is Element => child.type === "element" && child.tagName === tag) ?? [];
+}
+
+function firstContent(children: ElementContent[]) {
+  return children.find(child => child.type === "element" || (child.type === "text" && child.value.trim()));
+}
+
+/** A bold label at the start of every item distinguishes stages/situations from ordinary lists. */
+function hasLabelledItems(node: Element | undefined) {
+  const items = childElements(node, "li");
+  return items.length > 1 && items.every(item => {
+    const first = firstContent(item.children);
+    const inline = first?.type === "element" && first.tagName === "p" ? firstContent(first.children) : first;
+    return inline?.type === "element" && inline.tagName === "strong";
+  });
+}
+
+function textContent(node: ElementContent): string {
+  if (node.type === "text") return node.value;
+  return node.type === "element" ? node.children.map(textContent).join("") : "";
+}
+
+/** Short two-column comparisons fit on narrow displays without a horizontal pan. */
+function isCompactComparison(node: Element | undefined) {
+  const headers = childElements(childElements(node, "thead")[0], "tr");
+  const data = childElements(childElements(node, "tbody")[0], "tr");
+  const shortPair = (row: Element, tag: string) => {
+    const cells = childElements(row, tag);
+    return cells.length === 2 && cells.every(cell => textContent(cell).trim().length <= 42);
+  };
+  return headers.length === 1 && data.length >= 2 && data.length <= 3
+    && shortPair(headers[0], "th") && data.every(row => shortPair(row, "td"));
+}
+
 function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<string, readonly string[]>): Components {
   const legacyAnchors = (id?: string) => (id ? aliases().get(id) ?? [] : []).map(alias => <span key={alias} id={alias} aria-hidden="true" className="article-legacy-anchor" />);
   return {
@@ -40,11 +76,27 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
     h4: ({ children, id }) => <h4 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h4>,
     h5: ({ children, id }) => <h5 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h5>,
     h6: ({ children, id }) => <h6 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h6>,
-    table({ children }) {
+    ol({ children, node, className, ...props }) {
+      const classes = [className, hasLabelledItems(node) ? "article-stage-list" : undefined].filter(Boolean).join(" ");
+      return <ol {...props} className={classes || undefined}>{children}</ol>;
+    },
+    ul({ children, node, className, ...props }) {
+      const labelled = hasLabelledItems(node);
+      const classes = [className, labelled ? "article-situation-list" : undefined].filter(Boolean).join(" ");
+      return <ul {...props} role={labelled ? "list" : props.role} className={classes || undefined}>{children}</ul>;
+    },
+    table({ children, node }) {
+      const compact = isCompactComparison(node);
       return (
         <div>
-          <p className="article-table-hint">{articleReadingCopy[locale].tableHint}</p>
-          <div className="article-table-wrap" role="region" aria-label={articleReadingCopy[locale].table} tabIndex={0}>
+          {!compact && <p className="article-table-hint">{articleReadingCopy[locale].tableHint}</p>}
+          <div
+            className="article-table-wrap"
+            data-article-table-compact={compact ? "" : undefined}
+            role={compact ? undefined : "region"}
+            aria-label={compact ? undefined : articleReadingCopy[locale].table}
+            tabIndex={compact ? undefined : 0}
+          >
             <table>{children}</table>
           </div>
         </div>

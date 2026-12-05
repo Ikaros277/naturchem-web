@@ -1,4 +1,5 @@
 ---
+headingIds: {"Zdroje emisí a varianty projektu":"kapitola-co-byva-pro-investici-dulezite"}
 headingAliases: {"kapitola-k-cemu-slouzi-rozptylova-studie":"kapitola-co-rozptylova-studie-hodnoti","kapitola-kdy-se-rozptylova-studie-zpracovava":"kapitola-co-rozptylova-studie-hodnoti","kapitola-rozdil-mezi-emisemi-a-imisemi":"kapitola-emise-a-vliv-na-okoli","kapitola-co-znamena-imisni-prispevek":"kapitola-kdy-se-studie-vyzaduje","kapitola-jake-vstupy-jsou-pro-rozptylovou-studii-potreba":"kapitola-co-rozptylova-studie-hodnoti","kapitola-proc-je-dulezita-vetrna-ruzice":"kapitola-co-byva-pro-investici-dulezite","kapitola-proc-se-musi-resit-doprava":"kapitola-emise-a-vliv-na-okoli","kapitola-co-je-resuspenze-a-proc-se-hodnoti":"kapitola-co-rozptylova-studie-hodnoti","kapitola-rozptylova-studie-u-stavajiciho-a-noveho-stavu":"kapitola-co-rozptylova-studie-hodnoti","kapitola-typicke-chyby-v-podkladech":"kapitola-co-byva-pro-investici-dulezite","kapitola-proc-nestaci-jen-technicky-list-zarizeni":"kapitola-co-byva-pro-investici-dulezite","kapitola-prakticky-postup-pro-investora-nebo-projektanta":"kapitola-co-byva-pro-investici-dulezite","kapitola-shrnuti":"kapitola-jaky-vysledek-dostanete"}
 heroImage: "/hero/generated-2026-09/rozptylova-studie-clanek.webp"
 title: "Rozptylová studie: kdy ji potřebujete"
@@ -18,11 +19,16 @@ Rozptylová studie výpočtem posuzuje, jak se emise z technologie, dopravy nebo
 
 ## Kdy se studie vyžaduje
 
-Povinnost stanoví zejména § 11 odst. 8 zákona o ochraně ovzduší. U stacionárních zdrojů je důležité zařazení podle přílohy č. 2, včetně označení ve sloupci A, a charakter povolovacího řízení. Zákon obsahuje také výjimky.
+U vyjmenovaného zdroje začněte kódem v příloze č. 2 zákona č. 201/2012 Sb. a označením ve **sloupci A**. Podle [§ 11 odst. 8](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se pak řeší příslušné řízení a látky s imisním limitem podle bodů 1 až 3 přílohy č. 1. U změny povolení je důležité, zda roste projektovaný výkon, kapacita nebo emise. Od 1. ledna 2027 se mění označení podkladu pro povolení záměru na **vyjádření**; u rozpracovaných věcí prověřte čl. LXIX [novely č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215).
 
-Studie se může uplatnit při novém záměru nebo změně provozu s dopadem na emise. Dalším účelem je posouzení vlivů na životní prostředí, kde rozsah hodnocení odpovídá konkrétnímu záměru.
+Příklady výjimek podle § 11 odst. 8:
 
-U existujícího zdroje nově zařazeného mezi vyjmenované může být režim jiný než u nové investice. Potřebu studie proto posuzujeme podle skutečné situace.
+- Spalovací zdroj kódu 1.1 až 1.4: výlučně zemní plyn, celkový jmenovitý tepelný příkon **do 5 MW včetně**.
+- Záložní zdroj kódu 1.2 nebo 1.3: plynné nebo kapalné palivo, celkový jmenovitý tepelný příkon **do 5 MW včetně** a nejvýše **300 hodin za kalendářní rok**.
+- Zdroj kódu 3.1: výlučně zemní plyn a celkový jmenovitý tepelný příkon **do 1 MW**.
+- Při vyšším projektovaném výkonu či kapacitě, kdy se prokazatelně nezvýší příspěvek zdroje ke znečištění, může odpadnout potřeba studie. Krajský úřad ji však může s ohledem na místní podmínky vyžádat.
+
+U EIA se potřeba odborných podkladů posuzuje také podle vlivů a rozsahu konkrétního záměru. U výjimky k povolení provozu proto samostatně ověřte požadavky dalšího řízení.
 
 ## Emise a vliv na okolí
 
@@ -35,7 +41,7 @@ U existujícího zdroje nově zařazeného mezi vyjmenované může být režim 
 
 Splnění emisního limitu na výduchu a přijatelnost vlivu na okolí jsou odlišné otázky. Výsledek ovlivňuje také poloha a výška výduchu nebo blízkost okolní zástavby.
 
-## Co bývá pro investici důležité
+## Zdroje emisí a varianty projektu
 
 U prašných provozů může mít význam manipulace na otevřených plochách a pojezdy vozidel. U jiných záměrů převažují technologické výduchy. Rozsah studie má odpovídat skutečným zdrojům emisí.
 

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Rozsah nabídky a dodávané dokumenty":"kapitola-co-ma-byt-v-nabidce-srozumitelne"}
 headingAliases: {"kapitola-orientacni-ceny-podkladu-pro-ochranu-ovzdusi":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-co-ovlivnuje-konecnou-cenu":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-odborny-posudek":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-kolik-stoji-rozptylova-studie":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-provozni-rad":"kapitola-co-cenu-ovlivnuje","kapitola-kolik-stoji-zpracovani-zadosti-o-povoleni-provozu":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-spravni-poplatek-za-povoleni-provozu":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-je-vyhodnejsi-objednat-podklady-spolecne":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-jak-predejit-dodatecnym-nakladum":"kapitola-cena-zpracovani-a-spravni-poplatky","kapitola-co-nam-muzete-poslat-pro-presnou-cenovou-nabidku":"kapitola-ktere-podklady-muzete-potrebovat","kapitola-souvisejici-pravni-predpisy-a-zdroje":"kapitola-zdroje"}
 title: "Cena posudku a rozptylové studie"
 slug: "cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu"
@@ -30,7 +31,7 @@ Význam má počet technologií a zdrojů, sledované látky, výduchy, provozn�
 
 Důležitá je také dostupnost aktuálních podkladů. Pokud se dokumenty rozcházejí v kapacitě, označení nebo skutečném provedení, je potřeba nesoulad odborně vyjasnit. Potřebná prohlídka či měření se zahrnou do nabídky podle situace.
 
-## Co má být v nabídce srozumitelné
+## Rozsah nabídky a dodávané dokumenty
 
 Firma by měla vědět, které dokumenty dostane, pro jaký stav a účel budou zpracované a jaká součinnost je potřebná. Vhodné je vymezit také případné varianty, měření, komunikaci s úřadem a podmínky aktualizace při změně projektu.
 

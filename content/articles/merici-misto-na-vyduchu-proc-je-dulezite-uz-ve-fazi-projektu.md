@@ -40,6 +40,8 @@ Technické rozměry a provedení stanoví projektant ve spolupráci s odborníke
 
 Užitečné je ověřit tyto návaznosti před objednáním výroby potrubí a znovu při změně projektu. Odvětrání haly a výduch technologických emisí mohou mít odlišný účel i požadavky; v dokumentaci mají být jednoznačně rozlišeny.
 
+Do zadání dodávky zahrňte odpovědnost za návrh použitelného průřezu, měřicí otvory, bezpečný přístup a dokumentaci skutečného provedení. Má-li dodavatel po schválení projektu posunout ventilátor nebo vložit koleno, projednejte dopad s projektantem a laboratoří dříve, než se úsek vyrobí. Při převzetí si vyžádejte aktuální nákres a ověřte, že místo zůstane volně přístupné i po instalaci okolních technologií.
+
 ## Předání zařízení do provozu
 
 Při převzetí technologie je vhodné spolu s dodavatelem a měřicí skupinou ověřit skutečný stav. Důležité je, zda odpovídá dokumentaci, zda je stanoviště přístupné a zda lze zajistit provozní režim potřebný pro měření.

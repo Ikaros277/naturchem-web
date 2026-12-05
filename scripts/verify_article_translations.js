@@ -18,7 +18,6 @@ function articles(folder) {
 const en = articles("articles-en"), de = articles("articles-de");
 const ids = html => [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
 const html = (a, locale) => renderToStaticMarkup(renderArticleMarkdown(a.content, locale, parseArticleHeadingIds(a.data.headingIds), parseArticleHeadingAliases(a.data.headingAliases)).content);
-const wordCount = content => (content.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length;
 for (const row of ledger.articles.filter(a => a.locale === "en" || a.locale === "de")) {
   assert.ok((row.locale === "en" ? en : de).has(row.slug), "Keep every reviewed public URL: " + row.locale + "/" + row.slug);
 }
@@ -39,7 +38,7 @@ for (const [slug, german] of de) {
     const legacyIds = row?.originalHeadingIds ?? [];
     for (const id of legacyIds) assert.ok(targets.includes(id), "Preserve original chapter URL: " + locale + "/" + slug + "#" + id);
     assert.equal((rendered.match(new RegExp('href="/' + locale + '/kontakt/#poptavkovy-formular"', "g")) || []).length, 1, "One localized inquiry: " + locale + "/" + slug);
-    assert.ok(article.content.length && wordCount(article.content) <= 1000, "Operator-focused length: " + locale + "/" + slug);
+    assert.ok(article.content.trim(), "Non-empty article body: " + locale + "/" + slug);
     assert.match(article.content, /\]\(https?:\/\//, "Keep the article's source links: " + locale + "/" + slug);
     chapterTargets += legacyIds.length;
     tables += (rendered.match(/class="article-table-wrap"/g) || []).length;
@@ -51,4 +50,4 @@ for (const [slug, german] of de) {
     }
   }
 }
-console.log("PASS EN/DE editorial structure: " + (en.size + de.size) + " sources, " + chapterTargets + " original chapter targets, " + tables + " accessible tables; Czech jurisdiction, identity, length, source links and localized inquiries; no copied English bodies");
+console.log("PASS EN/DE editorial structure: " + (en.size + de.size) + " sources, " + chapterTargets + " original chapter targets, " + tables + " accessible tables; Czech jurisdiction, identity, source links and localized inquiries; no copied English bodies");

@@ -18,6 +18,8 @@ Für Pulverbeschichtung gelten eigene Quellenvoraussetzungen. Der Verzicht auf �
 
 Im einschlägigen Regime ab 10 Tonnen Auslegungspulververbrauch jährlich nennt die Durchführungsverordnung einen TOC-Grenzwert von 50 mg/m³ für Einbrennen und Abkühlen. Das ist kein allgemeiner Staubgrenzwert für jede Abluftstelle.
 
+Das Auftragen von Kunststoffpulver nach **Code 9.11** in Anhang 2 des tschechischen Luftreinhaltegesetzes hat für die Einstufung keine untere Verbrauchsschwelle. Die oben genannten **10 Tonnen pro Jahr** betreffen den Grenzwert für Aushärtung und Kühlung, nicht die Betriebsgenehmigung der Pulverbeschichtungsanlage. Ordnen Sie in den Unterlagen Kabine und Öfen den jeweiligen Ableitungen zu.
+
 ## Bereiche unterscheiden
 
 | Anlagenteil | Relevantes Thema |
@@ -27,7 +29,7 @@ Im einschlägigen Regime ab 10 Tonnen Auslegungspulververbrauch jährlich nennt 
 | Brenner | Eigenständige Feuerungsanforderungen |
 | Reinigung und Vorbehandlung | Chemikalien und Verfahrensemissionen |
 
-Der Messumfang folgt Vorschriften und Bescheid, nicht allein der Handelsbezeichnung der Linie.
+Der Messumfang richtet sich nach der tatsächlich installierten Technik, den einschlägigen Vorschriften und dem Genehmigungsbescheid.
 
 ## Arbeitsplatzbelastung
 

@@ -29,6 +29,8 @@ Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer
 
 **Luftmessungen beurteilen die inhalative Exposition.** Hautkontakt und andere Aufnahmewege sind gesondert zu berücksichtigen. Für sensibilisierende, krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe können zusätzliche Anforderungen gelten.
 
+**Wo die Angaben stehen.** Die Abschnitte 2 und 3 beschreiben Gefahren und Zusammensetzung. Die Abschnitte 7 und 8 behandeln Lagerung, Handhabung, Exposition und Schutz. Abschnitt 6 nennt Maßnahmen bei Freisetzung. Nutzen Sie die [Gliederung nach REACH-Anhang II](https://eur-lex.europa.eu/eli/reg/2020/878/oj), um Änderungen gezielt an die Beschäftigten weiterzugeben. Beim Umfüllen prüfen Sie die erforderliche Arbeitsplatzkennzeichnung und die eindeutige Erkennbarkeit des Stoffes in jeder Schicht.
+
 ## Änderungen im Betrieb
 
 Ein anderer Härter oder Lieferant kann die Gefahren verändern, auch bei gleichem Verwendungszweck. Beim Wechsel zum Spritzverfahren kann eine Aerosolbelastung entstehen. Neue Einstufungen oder Expositionsangaben sollten deshalb in die Beurteilung einfließen.

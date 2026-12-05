@@ -1,4 +1,5 @@
 ---
+headingIds: {"Zjišťování emisí a podmínky měření":"kapitola-kdy-resit-mereni"}
 title: "Emise z broušení kovů a plastů od roku 2028"
 slug: "brouseni-kovu-plastu-emisni-limit-2028"
 excerpt: "Od ledna 2028 klesne limit emisí prachu při suchém broušení vyjmenovaných zdrojů. Kterých provozů se změna týká a co ověřit předem."
@@ -32,7 +33,7 @@ Jako výchozí podklady použijte poslední protokol, evidenci údržby odlučov
 
 Pokud je srovnatelný výsledek **vyšší než 20 mg/m³**, zabývejte se novým limitem včas, i když měření vyhovělo dosavadním požadavkům. Při rozhodování o úpravách nejdřív prověřte technický stav stávajícího odlučovače a to, zda odsávání zachytává prach ze všech připojených pracovišť.
 
-## Kdy řešit měření
+## Zjišťování emisí a podmínky měření
 
 U zdrojů pod bodem 3.8.3 nahrazuje vyhláška **pravidelné jednorázové měření podle § 3 odst. 3** zjišťováním emisí výpočtem podle § 3 odst. 6 písm. d). První uvedení zdroje do provozu nebo vymezené změny zdroje mají samostatný režim. Před objednáním měření si proto ujasněte jeho účel a zkontrolujte povolení.
 

@@ -48,6 +48,8 @@ U NATURCHEMu zajistíme [měření osvětlení pracoviště](/sluzby/mereni-osve
 
 [Posoudit osvětlení pracoviště](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
 
+Pokud ověřujete nové osvětlení pro užívání stavby, připravte vedle protokolu také dokumentaci skutečně instalovaných svítidel a podmínky úřadu. Související [pravidla ověřování elektrického osvětlení při kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) vysvětlují, kdy lze místo měření využít doloženou shodu s návrhem.
+
 ## Zdroje
 
 - [Nařízení vlády č. 361/2007 Sb., § 45 až § 45c](https://ppropo.mpsv.cz/narizeni_vlady_361_2007).

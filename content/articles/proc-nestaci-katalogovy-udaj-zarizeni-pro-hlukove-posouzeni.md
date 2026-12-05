@@ -56,4 +56,4 @@ U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a upřesníme
 
 - [Nařízení vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272).
 - [Zákon č. 258/2000 Sb.](https://e-sbirka.gov.cz/sb/2000/258).
-- [ISO: akustický výkon a související normy](https://www.iso.org/standard/80866.html).
+- [ISO 3744:2025: určení akustického výkonu z hladin akustického tlaku, katalog ISO](https://www.iso.org/standard/80866.html?browse=ics).

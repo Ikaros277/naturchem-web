@@ -1,4 +1,5 @@
 ---
+headingIds: {"Měření emisí a posouzení vlivu na okolí":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-proc-je-rozdil-mezi-emisemi-a-imisemi-dulezity":"kapitola-zakladni-rozdil","kapitola-emise-ze-zdroje":"kapitola-zakladni-rozdil","kapitola-imise-v-okoli":"kapitola-zakladni-rozdil","kapitola-rozptylovy-model":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-imisni-limity":"kapitola-co-musi-resit-provozovatel","kapitola-pozadove-znecisteni":"kapitola-co-musi-resit-provozovatel","kapitola-prispevek-zameru":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-proc-nestaci-splnit-emisni-limit":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-priklady-z-praxe":"kapitola-bezne-situace","kapitola-jake-podklady-jsou-potreba":"kapitola-bezne-situace","kapitola-nejcastejsi-chyby":"kapitola-bezne-situace","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/emise-imise.webp"
 title: "Emise a imise: co znamenají pro provozovatele"
@@ -43,7 +44,7 @@ Pro provozovatele je výsledkem informace o dopadu záměru a případných pot�
 
 **V okolí je již zhoršená kvalita ovzduší.** Význam nového příspěvku se hodnotí v souvislosti s tímto stavem a použitelnými požadavky.
 
-## Jak Vám pomůžeme
+## Měření emisí a posouzení vlivu na okolí
 
 Zajistíme [měření emisí](/sluzby/mereni-emisi/) a zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) podle účelu podkladu. Při návrhu lze porovnat umístění a opatření ještě před realizací.
 

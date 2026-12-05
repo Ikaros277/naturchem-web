@@ -44,6 +44,8 @@ Nové lepidlo, jiný kovový materiál nebo delší směna mohou změnit expozic
 
 Při změně výroby je proto vhodné porovnat plánovaný stav s kategorizací prací, měřeními a platnými rozhodnutími. U rozsáhlejších zařízení se prověřuje také integrované povolení.
 
+*Příklad: montážní závod zavádí nový díl a mění lepidlo i větrání.* Připravte bezpečnostní list, popis aplikace a směnový režim pro posouzení práce. K povolení ověřte, zda se mění projektovaná spotřeba nebo odvod emisí. Pokud přibude noční výroba, samostatně posuďte chlazení a expedici vůči okolí. Každý podklad odpoví na jinou otázku.
+
 ## Hluk v okolí závodu
 
 Vedle výrobních strojů má význam vzduchotechnika, chlazení, nakládka a doprava. Přechod na noční provoz může vyžadovat nové akustické posouzení i bez stavebních změn.

@@ -32,6 +32,8 @@ A noise study evaluates the proposed equipment and operating scenario. Actual me
 
 EIA assesses environmental effects under Act No. 100/2001. The unified environmental opinion, JES, combines specified environmental acts. An integrated permit regulates installations falling within IPPC criteria. These instruments have different functions.
 
+**Plan evidence at the stage when it can answer the question.** Before choosing a site or technology, confirm design capacities and check whether EIA, a listed source or integrated permitting applies. During design, use the same operating hours, traffic and exhaust layout in each study. Before occupation, compare the installed plant with the approval conditions. Workplace exposure tests may require representative production and have a separate purpose from building approval.
+
 ## Preparing a new or modified operation
 
 Capacity, working hours, transport and materials should describe the same intended operation across the project documents. When an existing site expands, current permits provide the starting point.

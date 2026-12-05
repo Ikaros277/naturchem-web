@@ -14,7 +14,7 @@ Ein Blockheizkraftwerk erzeugt Strom und nutzbare Wärme. Umweltanforderungen h�
 
 ## Luftreinhaltung in Tschechien
 
-Für die Einstufung ist die einschlägige Feuerungswärmeleistung maßgeblich, nicht allein die elektrische Leistung. Zusammenrechnungsregeln und Anlagenanordnung können das Ergebnis beeinflussen.
+Für die Einstufung benötigen Sie die Feuerungswärmeleistung aus dem technischen Datenblatt. Die elektrische Leistung gibt die abgegebene Leistung an. Zusammenrechnungsregeln und Anlagenanordnung können das Ergebnis beeinflussen.
 
 Vorschriften und Bescheid bestimmen Grenzwerte, Überwachung und mögliche rechnerische Ermittlung. Eine Regel für Gaskessel gilt nicht automatisch für Verbrennungsmotoren.
 

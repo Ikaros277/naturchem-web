@@ -18,6 +18,8 @@ Neue gelistete Quellen und bestimmte Änderungen können ein Gutachten erfordern
 
 Eine Ausbreitungsstudie beurteilt gesondert die Auswirkungen auf die Umgebungsluft. Beide Unterlagen erfüllen unterschiedliche Aufgaben.
 
+**Prüfen Sie vor der Beauftragung § 11 Abs. 7.** Die Gutachtenpflicht gilt beispielsweise nicht für die Codes 1.1 bis 1.4 bei ausschließlicher Erdgasfeuerung bis einschließlich **5 MW Gesamtfeuerungswärmeleistung**. Eine eigene Ausnahme betrifft Reservequellen der Codes 1.2 und 1.3 bis einschließlich **5 MW**, mit gasförmigem oder flüssigem Brennstoff und höchstens **300 Betriebsstunden je Kalenderjahr**. Das betrifft das Gutachten; Genehmigungs- und Emissionspflichten sind gesondert zu prüfen. Siehe [Gesetzestext](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164). Ab 1. Januar 2027 sind die geänderte Stellungnahme nach § 11 Abs. 2 Buchst. b und die Übergangsvorschriften des [Gesetzes Nr. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) zu beachten.
+
 ## Bedeutung für Betreiber
 
 | Thema | Praktischer Bezug |

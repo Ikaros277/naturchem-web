@@ -14,9 +14,17 @@ Job categorisation describes health risks associated with particular work in Cze
 
 ## Who decides
 
-The employer assigns category 2 and notifies the competent public health authority. Categories 3 and 4 are decided by the authority on an application. The law also provides for hazardous work in category 2.
+| Situation | Employer's next step |
+| --- | --- |
+| New work expected to fall in category 2 | Assign the category within **30 calendar days** of starting the work, then notify the competent regional public health authority (KHS) without delay. |
+| New work expected to fall in category 3 or 4 | Apply within **30 calendar days** of starting the work. The competent authority decides the category. |
+| Changed conditions affect hazardous category 2, 3 or 4 | Apply without delay under Section 37(5). |
 
-The overall classification follows the least favourable relevant factor. A job title alone does not establish the category.
+If a change warrants ordinary category 2, the 30 calendar days run from that change. If assignment follows an enforceable decision under Section 37(5), the statutory period is 10 days from enforceability. Hazardous category 2 has a separate regime under Section 39. The overall category follows the highest relevant risk rating, based on the actual work.
+
+**Evidence for the authority.** Describe the work and workplace, shifts, headcount including the number of women, representative exposure and the protective measures in place. Attach the applicable measurement or professional assessment reports. For an application, state the proposed category.
+
+**Building trial operation.** Section 37(1) excludes work at workplaces in buildings provisionally used for trial operation lasting no more than one year from job categorisation. The specific exclusion does not remove the employer's duties to assess risks and protect staff.
 
 ## What may need assessment
 

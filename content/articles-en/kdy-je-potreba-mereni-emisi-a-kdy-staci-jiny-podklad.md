@@ -30,6 +30,15 @@ The rules can require measurements after commissioning, after relevant changes a
 
 Some sources qualify for calculation instead. The existence of an emission factor alone does not remove a measurement duty.
 
+| Situation | What to check before booking |
+| --- | --- |
+| A source is entering service | The initial test requirements for the source, outlets, pollutants and operating conditions. |
+| The process, fuel or feedstock changes | Whether Section 3(1) of Czech Decree No. 415/2012 applies to the change, and whether the permit needs review. |
+| A routine test may be due | The interval applicable to the source, the last test date and how the deadline is calculated. |
+| You estimate annual releases | Whether calculation is allowed for the particular source and purpose. An annual inventory value cannot establish a stack concentration on the test date. |
+
+If there is no permit, first determine whether the source is listed under Czech law. The design capacity, process and exhaust arrangement help establish that. A test does not substitute for a permit that the law requires.
+
 ## Common operational questions
 
 A new filter or changed fuel may affect the required evidence. Backup installations have specific conditions that need separate assessment.

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Odsávání a typické provozní situace":"kapitola-co-byva-v-provozu-problemem"}
 headingAliases: {"kapitola-proc-svarovnu-nestaci-hodnotit-jen-podle-viditelneho-koure":"kapitola-co-vznika-pri-svarovani","kapitola-svarecske-dymy-a-jejich-slozeni":"kapitola-co-vznika-pri-svarovani","kapitola-prach-a-kovy-ve-svarovne":"kapitola-co-vznika-pri-svarovani","kapitola-lokalni-odsavani-dulezite-je-zachytit-dym-u-zdroje":"kapitola-jake-povinnosti-se-vztahuji-k-pracovnimu-prostredi","kapitola-mereni-pracovniho-ovzdusi-ve-svarovne":"kapitola-co-vznika-pri-svarovani","kapitola-reprezentativni-smena-merit-ve-spravny-den":"kapitola-co-byva-v-provozu-problemem","kapitola-rucni-svarovani-roboticke-pracoviste-a-brouseni":"kapitola-co-vznika-pri-svarovani","kapitola-kdy-muze-byt-svarovna-take-zdrojem-emisi-do-ovzdusi":"kapitola-kdy-se-resi-emise-do-venkovniho-ovzdusi","kapitola-co-by-mel-mit-provozovatel-pripravene":"kapitola-co-byva-v-provozu-problemem","kapitola-nejcastejsi-chyby":"kapitola-kdy-se-resi-emise-do-venkovniho-ovzdusi","kapitola-shrnuti":"kapitola-mereni-a-odborne-podklady","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/svarovna-clanek.webp"
 title: "Svařovna: svářečské dýmy a povinnosti firmy"
@@ -22,7 +23,9 @@ Zaměstnavatel musí chránit zdraví pracovníků, omezovat expozici a zajistit
 
 **Měření pracovního ovzduší objasňuje expozici zaměstnance při práci.** Rozsah se stanovuje podle technologie a rizikových složek. Provozovatel dodá informace o materiálech, pracovním režimu a odsávání; odborný způsob odběru zajistí měřicí skupina.
 
-## Co bývá v provozu problémem
+*Svařovna začala zpracovávat díly s jiným povlakem.* Pro posouzení připravte údaje o základním a přídavném materiálu, povrchové úpravě, době práce a používaném odsávání. Starší protokol může zůstat použitelný jen pro některé práce. Pokud přibylo svařování uvnitř svařence, popište je zvlášť; změna polohy pracovníka a větrání ovlivní jeho expozici.
+
+## Odsávání a typické provozní situace
 
 | Situace | Co je vhodné posoudit |
 |---|---|

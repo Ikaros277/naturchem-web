@@ -37,7 +37,9 @@ Specially protected areas can also involve separate nature-conservation decision
 
 Current project information allows the necessary specialist work to be identified. A preliminary consultation with the competent authority can help with complex cases.
 
-Under the Czech rules effective in 2026, JES and EIA can be coordinated or combined where the statutory conditions are met. The chosen approach should fit the project's stage and available evidence.
+The 2026 rules allow a combined JES and EIA opinion where the statutory conditions are met. If your request for a combined opinion was filed **before 1 January 2027**, Article XLVI(3) of Act No. 215/2026 preserves specified earlier provisions. Keep the dated receipt and the opinions you already have.
+
+For a new procedure in 2027, check which authority and type of environmental act apply. For example, the air protection opinion for development involving a listed source changes in status under Article LXVIII of the amendment. Identify the conditions for the development permit separately from the conditions for the source's operating permit.
 
 We prepare relevant specialist studies and environmental supporting documents.
 

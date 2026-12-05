@@ -18,6 +18,8 @@ The relevant source classification depends on the coating activity and design so
 
 The permit sets applicable conditions for emissions, abatement, monitoring and records. Where required, operating rules describe the actual installation and controls.
 
+General coating under code **9.8** of Annex 2 is listed at a combined design consumption of **0.6 tonnes of organic solvents per year** or more. Check first whether another specific coating code applies. If you add a booth, collect the design consumption, materials and cleaning practices for both booths. Separate exhausts do not rule out aggregation of solvent activities in Czechia.
+
 ## Solvent balance and workplace air
 
 A solvent balance supports the relevant annual assessment and reporting. Purchases, stock changes, product composition and solvent-containing outputs can all matter. The specialist selects the appropriate calculation approach.

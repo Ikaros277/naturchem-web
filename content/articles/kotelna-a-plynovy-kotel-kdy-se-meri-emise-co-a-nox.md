@@ -30,6 +30,8 @@ U větších plynových kotelen se rozsah a četnost měření určují podle p�
 
 Při nejasném nebo starším rozhodnutí je vhodné porovnat jeho obsah s aktuální úpravou. Povinnost měření či výpočtu určíme pro konkrétní kotelnu.
 
+*Dva plynové kotle s tepelným příkonem 200 kW a společným komínem.* Pokud splňují podmínky sčítání podle § 4b, posuzují se jako celkových **400 kW**. To může znamenat povolení i u zařízení, z nichž každé samostatně hranice 0,3 MW nedosahuje. Způsob zjišťování emisí se potom posoudí zvlášť; u popsaného plynového zdroje zkontrolujte podmínky pro výpočet. Pro první posouzení stačí přehled příkonů, schéma spalinových cest a případný stávající povolení.
+
 ## Servis a autorizované měření
 
 | Činnost | Účel |

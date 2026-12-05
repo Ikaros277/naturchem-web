@@ -34,6 +34,8 @@ Das tschechische UVP-Gesetz erfasst auch bestimmte Bestandsänderungen. Bei IPPC
 
 Eine Änderung mit erforderlicher Genehmigungsanpassung darf erst nach Rechtskraft der Entscheidung umgesetzt werden. Baurecht und JES haben eigene Anwendungsbereiche.
 
+*Erfordert eine neue Fertigungslinie auch Nachtarbeit,* vergleichen Sie vor der Bestellung Kapazität, Einsatzstoffe und Abluft mit der bestehenden Luft- oder integrierten Genehmigung. Prüfen Sie nächtlichen Kühlungs- und Verladelärm in der Planung. Planen Sie erforderliche Messungen bei repräsentativer Produktion unter den genehmigten Bedingungen. Der Arbeitgeber prüft getrennt die Exposition und Einstufung der neuen Tätigkeiten.
+
 ## Arbeiten abstimmen
 
 Bescheide und Beschreibung des Vorhabens klären den fachlichen Umfang. Kapazität und Betriebsszenario sollten in allen Unterlagen übereinstimmen.

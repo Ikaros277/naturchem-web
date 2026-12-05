@@ -39,6 +39,8 @@ We arrange authorised emission testing and agree the related administrative coop
 
 [Emission measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Emission measurements](/en/sluzby/mereni-emisi/).
 
+Before the appointment, confirm who will file the date notice and obtain confirmation of submission and its scope. The authorised tester reports the results; the operator or its authorised representative files the appointment notice. For a foreseeable cancellation or narrower scope, notify at least **one working day** before the original appointment. Moving the date requires cancelling the old notice and filing a new one with **five intervening working days**. The same lead time applies to an expanded scope.
+
 ### Sources
 
 - [Czech Air Protection Act](https://e-sbirka.gov.cz/sb/2012/201).

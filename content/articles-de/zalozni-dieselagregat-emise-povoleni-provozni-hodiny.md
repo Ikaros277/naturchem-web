@@ -20,6 +20,8 @@ Für bestimmte Motoren oder Turbinen gilt bei einzelnen Emissionsgrenzwerten ein
 
 Daraus entsteht keine allgemeine Befreiung für jedes Aggregat.
 
+*Die Aufzeichnungen ergeben 200, 350 und 500 Stunden in drei Kalenderjahren.* Der Durchschnitt beträgt **350 Stunden pro Jahr**. Damit ist die Stundenvoraussetzung für die Berechnung nach § 6 Abs. 8 erfüllt, sofern es sich um eine Reservequelle der Codes 1.1, 1.2 oder 1.3 mit Gesamtfeuerungswärmeleistung **unter 50 MW** handelt und die weiteren Voraussetzungen vorliegen. Die Ausnahme für **weniger als 300 Stunden** gilt im Jahr mit 350 Stunden nicht. Für die Antragsunterlagen nach § 11 gelten gesondert **höchstens 300 Stunden je Kalenderjahr** und weitere Bedingungen.
+
 ## Tatsächliche Nutzung
 
 Die einschlägige Reservefunktion muss erfüllt sein. Die aktuelle MŽP-Auslegung lässt bestimmte Regelreservefälle unter zusätzlichen Bedingungen zu, aber keine unbegrenzte gewöhnliche Stromproduktion.

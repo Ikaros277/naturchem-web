@@ -30,6 +30,8 @@ The measurement date must allow for notification and representative operation of
 
 Providing the laboratory with the current permit and an accurate equipment description helps connect the test to the correct source.
 
+**If the plan changes.** Where cancellation or a narrower scope can be foreseen, notify it at least **one working day** before the original date. To reschedule, cancel the original date and file a fresh notification with the **five-working-day** interval for the new date. An expanded scope also requires the normal five-working-day lead time. For a foreseeable move, observe the cancellation deadline as well. Contact the laboratory early so that the new appointment matches actual production.
+
 ## A report and ongoing compliance
 
 The protocol documents the conditions and results of the test. The operator also continues to meet permit conditions, maintain required records and address any identified exceedance.

@@ -17,7 +17,8 @@ Eine Lärmstudie prognostiziert die Wirkung eines definierten Betriebs an bestim
 | Begriff | Bedeutung |
 | --- | --- |
 | Äquivalenter Pegel | Energetische Beschreibung über einen Beurteilungszeitraum |
-| Maximalpegel | Spitzenwert nach der jeweiligen Kenngröße |
+| LAeq,T | Energieäquivalenter A-bewerteter Schalldruckpegel im genannten Zeitraum T |
+| LAFmax | Höchster A-bewerteter Schalldruckpegel mit Zeitbewertung Fast; eine andere Größe als der Spitzenschalldruckpegel |
 | Geschützter Bereich | Ort mit einschlägigen Gesundheitsschutzanforderungen |
 | Betriebsszenario | Berücksichtigte Anlagen und Betriebsbedingungen |
 
@@ -28,6 +29,8 @@ Die maßgebliche Kenngröße hängt von der Situation ab. Arbeitsplatzexposition
 Die Studie sollte Anlagen, Betriebszeiten, relevante Gleichzeitigkeit und Immissionsorte erkennen lassen. Eine Aussage zum Tagesbetrieb deckt Nachtbetrieb nicht automatisch ab.
 
 Quelldaten und Modellannahmen beeinflussen das Ergebnis. Schallleistung und Schalldruck beschreiben unterschiedliche Größen.
+
+*Eine günstige Aussage zum Nachtbetrieb kann eingehauste Technik und geschlossene Ladetore voraussetzen.* Prüfen Sie Schutzort, Zeitraum, Kenngröße und geltenden Grenzwert. Bleiben die Tore bei Nachtanlieferungen offen, lassen Sie diese Betriebsweise berücksichtigen, bevor Sie den Befund auf Ihren Betrieb übertragen.
 
 ## Unsicherheit und tatsächlicher Betrieb
 

@@ -30,6 +30,15 @@ Messungen können nach Inbetriebnahme, relevanten Änderungen und in bestimmten 
 
 Bei bestimmten Quellen ist eine rechnerische Ermittlung vorgesehen. Ein vorhandener Emissionsfaktor hebt eine Messpflicht jedoch nicht von selbst auf.
 
+| Situation | Vor Beauftragung klären |
+| --- | --- |
+| Inbetriebnahme | Welche Erstmessung ist für die Quelle, Ableitungen, Stoffe und Betriebsbedingungen erforderlich? |
+| Änderung von Verfahren, Brenn- oder Einsatzstoffen | Fällt die Änderung unter § 3 Abs. 1 der tschechischen Verordnung Nr. 415/2012? Muss der Bescheid geprüft werden? |
+| Wiederkehrende Messung | Welches Intervall gilt für die Quelle und ab welchem Datum berechnet sich die Frist? |
+| Berechnung der Jahresfracht | Ist die Berechnung für diese Quelle und diesen Zweck zulässig? Eine Jahresfracht belegt keine Konzentration am Abluftkanal am Messtag. |
+
+Liegt kein Bescheid vor, prüfen Sie zuerst anhand von Auslegungskapazität, Verfahren und Abluftführung, ob es sich um eine gelistete Quelle handelt. Eine Messung ersetzt keine erforderliche Genehmigung.
+
 ## Typische Betriebsfragen
 
 Neue Filter oder andere Brennstoffe können den Nachweisbedarf verändern. Reserveanlagen haben besondere Voraussetzungen.

@@ -36,6 +36,8 @@ Hluková studie může porovnat polohy jednotky, vhodné modely a účinek opat�
 
 Při změně dodavatele nebo polohy po zpracování studie je vhodné ověřit, zda původní závěr zůstává použitelný.
 
+*Dodavatel navrhl jiný model venkovní jednotky.* Porovnejte akustický výkon v režimech, ve kterých bude pracovat, polohu vůči chráněným prostorům a způsob uchycení. Přesun ke stěně nebo změna uchycení mohou ovlivnit hluk odrazy či přenosem konstrukcí. Vyjasněte se zpracovatelem, zda stávající studie změnu ještě pokrývá. Výstup ke kolaudaci se řídí konkrétními podmínkami povolení a požadavky úřadu.
+
 ## Kdy se měří po instalaci
 
 Měření může ověřovat podmínku povolení či kolaudace, skutečný stav při stížnosti nebo účinek opatření. Rozsah a provozní podmínky určí laboratoř podle účelu ověření.

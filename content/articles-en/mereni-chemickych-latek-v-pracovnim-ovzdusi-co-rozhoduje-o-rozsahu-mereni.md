@@ -29,6 +29,8 @@ Monitoring can support risk assessment, job categorisation or a KHS requirement.
 
 A long shift or mixed work can affect interpretation. The laboratory chooses the relevant methods and assessment approach.
 
+In Czech reports, **PEL** is the permissible exposure limit used for shift exposure, while **NPK-P** is the maximum permissible concentration for short-term exposure under the applicable rules. If a solvent is used briefly to clean an otherwise enclosed line, check that the report describes that task and addresses short-term exposure where relevant. These results can support job categorisation and a decision about extraction or changing the product.
+
 ## Changes that warrant review
 
 Spraying instead of brushing, a different hardener, higher temperature or altered extraction may change exposure. Measurement from another operating scenario may then need supplementation.

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Dopady změny na podmínky povolení":"kapitola-co-muze-byt-pro-posouzeni-dulezite"}
 headingAliases: {"kapitola-zakladni-pravidlo-zmenu-nejdrive-porovnejte-s-povolenim":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-ne-kazda-zmena-je-podstatna-zmena":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-kdy-je-zmena-vzdy-povazovana-za-podstatnou":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-jake-zmeny-doporucujeme-vzdy-predem-proverit":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-priklad-nova-vyrobni-linka":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-priklad-vymena-zarizeni-za-obdobne":"kapitola-podstatna-a-nepodstatna-zmena","kapitola-co-se-stane-po-ohlaseni-zmeny":"kapitola-kdy-ma-provozovatel-zmenu-ohlasit","kapitola-nedelejte-zmenu-nejdrive-a-administrativu-az-potom":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-pozor-na-navaznost-na-eia-ovzdusi-a-dalsi-predpisy":"kapitola-dalsi-postup-po-ohlaseni","kapitola-bat-muze-byt-pri-zmene-zasadni":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-co-si-pripravit-pro-posouzeni-zmeny":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-nejcastejsi-chyby-provozovatelu":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-zkontrolujte-aktualni-uplne-zneni-povoleni":"kapitola-kdy-lze-zmenu-uskutecnit","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-kratke-shrnuti":"kapitola-co-muze-byt-pro-posouzeni-dulezite","kapitola-vecna-opora-clanku":"kapitola-dalsi-postup-po-ohlaseni"}
 title: "Změna povolení IPPC: povinnosti firmy"
 slug: "zmena-integrovaneho-povoleni-ippc-podstatna-zmena"
@@ -23,7 +24,7 @@ Může jít o novou výrobní linku, jiné palivo, změnu vstupů či odpadů ne
 
 Nepodstatná změna může rovněž vyžadovat úpravu povolení. Rozlišení tedy neodpovídá jednoduchému dělení na změny s dokumentací a bez dokumentace.
 
-## Co může být pro posouzení důležité
+## Dopady změny na podmínky povolení
 
 | Změna | Příklad dotčených podmínek |
 |---|---|
@@ -46,6 +47,8 @@ Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se
 Úřad určí potřebný režim podle § 19a. Při přípravě změny se mohou doplnit odborné studie, provozní dokumentace a posouzení vůči použitelným závěrům o BAT.
 
 V NATURCHEMu zajistíme [posouzení a změnu integrovaného povolení](/sluzby/ippc-integrovana-povoleni/). [Pošlete nám platné rozhodnutí a popis připravované změny](/kontakt/).
+
+*Příklad: přidáváte linku do závodu s integrovaným povolením.* Ohlaste zamýšlený stav a uveďte, které kapacity, emise, výduchy nebo podmínky budou jiné. Pokud úřad potřebuje rozhodnutí o změně, upřesní postup a podklady podle § 19a. Po vyjasnění rozsahu prověřte spolu s projektantem, které dřívější studie lze využít a zda se mění podmínky BAT. Vyžaduje-li záměr změnu integrovaného povolení, počítejte v harmonogramu s jeho pravomocnou změnou před uskutečněním změny zařízení.
 
 ### Právní a úřední zdroje
 

@@ -29,6 +29,8 @@ Gesetzliche Ausnahmen sind zu berücksichtigen. Für Genehmigungsänderungen ohn
 
 Vorhandener Bescheid und Beschreibung der Änderung klären den Nachweisbedarf. Ein früheres Gutachten bietet Grundlagen, seine Aussage bezieht sich jedoch auf den damals bewerteten Zustand.
 
+Prüfen Sie beim Ersatz mit unveränderter Auslegungsleistung auch Kapazität, Emissionen und Bescheidauflagen. Die Ausnahme nach [§ 11 Abs. 7](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) bei einer Änderung ohne Erhöhung von Leistung, Kapazität oder Emissionen gilt nicht für ein Verfahren, das eine technische Betriebsbedingung anstelle eines spezifischen Emissionsgrenzwerts festlegt. Die Notwendigkeit einer Bescheidänderung ist eigenständig zu prüfen.
+
 ## Anforderungen der Behörde
 
 Eine Ergänzungsanforderung ist im Zusammenhang mit Verfahren und Rechtsgrundlage zu lesen. Sie kann eine gezielte Ergänzung statt vollständiger neuer Studien betreffen.

@@ -42,4 +42,4 @@ Wir prüfen Einstufung und Fachunterlagen für Ihre Lager- oder Umschlagtätigke
 ### Quellen
 
 - [Tschechisches Luftreinhaltegesetz](https://e-sbirka.gov.cz/sb/2012/201).
-- [MŽP-Auslegung zu Quellencode 12.1, Februar 2026](https://mzp.gov.cz/system/files/2026-02/OOO-sdeleni_kod_12_1_revidovane-20260206.pdf).
+- [MŽP-Auslegung zu Quellencode 12.1, Februar 2026](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).

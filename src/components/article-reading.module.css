@@ -31,6 +31,50 @@
 .reading :global(.article-body) h2:focus-visible, .reading :global(.article-body) h3:focus-visible { outline: 2px solid var(--forest); outline-offset: 6px; }
 .reading :global(.article-body) ul, .reading :global(.article-body) ol { padding-left: 1.4rem; }
 .reading :global(.article-body) li + li { margin-top: 0.45rem; }
+.reading :global(.article-body) > :global(.article-stage-list) {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1.2rem 0 1.5rem;
+  padding-left: 1.85rem;
+}
+.reading :global(.article-body) > :global(.article-stage-list) > li {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid #679684;
+  background: #edf5f1;
+}
+.reading :global(.article-stage-list) > li::marker { color: #225d4b; font-weight: 800; }
+.reading :global(.article-body) > :global(.article-situation-list) {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.2rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.reading :global(.article-body) > :global(.article-situation-list) > li {
+  min-width: 0;
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-top: 2px solid #9aafbf;
+  background: #eef3f7;
+}
+.reading :global(.article-stage-list) > li > strong:first-child,
+.reading :global(.article-stage-list) > li > p:first-child > strong:first-child,
+.reading :global(.article-situation-list) > li > strong:first-child,
+.reading :global(.article-situation-list) > li > p:first-child > strong:first-child {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--navy);
+}
+.reading :global(.article-stage-list) > li > p:last-child,
+.reading :global(.article-situation-list) > li > p:last-child { margin-bottom: 0; }
+.reading :global(.article-body) :global([data-article-table-compact]) {
+  border-top: 2px solid var(--forest);
+  box-shadow: none;
+}
+.reading :global(.article-body) :global([data-article-table-compact]) table { min-width: 0; table-layout: fixed; }
+.reading :global(.article-body) :global([data-article-table-compact]) th,
+.reading :global(.article-body) :global([data-article-table-compact]) td { overflow-wrap: anywhere; }
 .reading :global(.article-body) blockquote { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--forest); border-radius: var(--radius-sharp); background: #f0f6f4; color: #284352; }
 .reading :global(.article-body) blockquote p:last-child { margin-bottom: 0; }
 .reading :global(.article-body) a { text-decoration: underline; text-underline-offset: 0.18em; }
@@ -38,6 +82,12 @@
 .reading :global(.article-table-hint) { display: none; }
 .back { margin: 1.8rem 0 0; padding-top: 1rem; border-top: 1px solid #dce7e3; font-size: 0.95rem; }
 .back a { color: var(--forest-dark); font-weight: 700; }
+
+@media (min-width: 768px) {
+  .reading :global(.article-body) > :global(.article-situation-list) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  }
+}
 
 @media (max-width: 1023px) {
   .frame { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }

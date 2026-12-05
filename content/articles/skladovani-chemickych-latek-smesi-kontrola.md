@@ -1,4 +1,5 @@
 ---
+headingIds: {"Dokumentace a posouzení chemického skladu":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-nejdrive-si-udelejte-prehled-co-ve-skladu-skutecne-mate":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-bezpecnostni-list-neni-dokument-do-sanonu":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-chemicke-latky-nelze-skladovat-jen-podle-toho-kam-se-vejdou":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-oznaceni-obalu-musi-zustat-citelne":"kapitola-usporadani-a-oznaceni","kapitola-zachyt-uniku-a-ochrana-vody":"kapitola-ochrana-pred-unikem-do-vody","kapitola-pozor-na-kanalizacni-vpusti-primo-ve-skladu":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-kdy-muze-byt-potreba-havarijni-plan":"kapitola-ochrana-pred-unikem-do-vody","kapitola-kontroly-skladu-a-tesnosti-nadrzi":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-akutne-toxicke-latky-maji-zvlastni-rezim":"kapitola-ochrana-pred-unikem-do-vody","kapitola-horlaviny-potrebuji-nejen-spravny-regal":"kapitola-mnozstvi-latek-v-celem-objektu","kapitola-pozor-na-mnozstvi-chemikalii-v-celem-arealu":"kapitola-mnozstvi-latek-v-celem-objektu","kapitola-sklad-a-pracovni-prostredi-spolu-souviseji":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-co-by-mela-firma-pred-kontrolou-projit":"kapitola-ochrana-pred-unikem-do-vody","kapitola-nejcastejsi-chyby-v-chemickych-skladech":"kapitola-co-rozhoduje-o-pozadavcich-na-sklad","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-provozni-problemy","kapitola-kratke-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Skladování chemikálií: povinnosti firmy"
 slug: "skladovani-chemickych-latek-smesi-kontrola"
@@ -58,7 +59,7 @@ Podle výsledku se řeší protokol o nezařazení nebo zařazení do skupiny A 
 
 **Dokumentace uvádí staré uspořádání.** Změny ve skladech, nádržích a kanalizaci mají být promítnuty do relevantních provozních a havarijních podkladů.
 
-## Jak Vám pomůžeme
+## Dokumentace a posouzení chemického skladu
 
 Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověříme dokumentaci a podmínky nakládání. Pro první vyhodnocení využijeme přehled výrobků, bezpečnostní listy a stručný popis skladu. Podle situace naváže odborné posouzení konkrétních povinností.
 
@@ -68,5 +69,5 @@ Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověř
 
 - [REACH](https://eur-lex.europa.eu/eli/reg/2006/1907) a [CLP](https://eur-lex.europa.eu/eli/reg/2008/1272).
 - [Zákon č. 258/2000 Sb., § 44a](https://e-sbirka.gov.cz/sb/2000/258).
-- [Vodní zákon, § 39](https://mze.gov.cz/public/portal/mze/legislativa/vap51514-32666).
+- [Vodní zákon, § 39](https://e-sbirka.gov.cz/sb/2001/254).
 - [Portál veřejné správy: protokol o nezařazení](https://portal.gov.cz/sluzby-vs/protokol-o-nezarazeni-podle-zakona-o-prevenci-zavaznych-havarii-zpusobenych-vybranymi-nebezpecnymi-chemickymi-latkami-nebo-chemickymi-smesmi-S8712).

@@ -16,7 +16,7 @@ Ein deutlich wahrnehmbarer Ton kann Maschinen oder Lüftungen auch bei mäßigem
 
 Die Lärmverordnung bestimmt Erkennung und Behandlung im jeweiligen Fall. Bei einschlägigem Umgebungslärm verändert eine Tonkorrektur das Beurteilungskriterium.
 
-Der Ton ist nach der Fachmethode festzustellen. Eine subjektive Beschreibung legt die rechtliche Korrektur nicht allein fest.
+Ob eine Tonkorrektur gilt, ergibt sich aus der fachlichen Beurteilung anhand der maßgeblichen Kriterien.
 
 ## Mögliche Quellen
 
@@ -28,6 +28,8 @@ Der Ton ist nach der Fachmethode festzustellen. Eine subjektive Beschreibung leg
 | Kanäle | Resonanzen und Ausbreitung |
 
 Vor Auswahl einer Maßnahme sind Quelle und Betriebszustand zu klären.
+
+*Ein Dachventilator kann nachts am Nachbarhaus pfeifen.* Halten Sie Zeiten und Betriebszustände fest. Die Fachbeurteilung klärt, ob die Tonhaltigkeit am maßgeblichen geschützten Ort und im relevanten Zeitraum nachgewiesen ist und eine Grenzwertkorrektur gilt. Für die Lärmexposition am Arbeitsplatz gelten eigene Regeln.
 
 ## Geeignete Lösungen
 

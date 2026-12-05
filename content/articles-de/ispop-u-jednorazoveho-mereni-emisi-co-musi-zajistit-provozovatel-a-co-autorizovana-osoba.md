@@ -39,6 +39,8 @@ Wir übernehmen autorisierte Emissionsmessungen und stimmen die zugehörige admi
 
 [Emissionsmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Emissionsmessungen](/de/sluzby/mereni-emisi/).
 
+Klären Sie vor dem Termin, wer die Terminmeldung einreicht. Lassen Sie sich die Einreichung und ihren Umfang bestätigen. Der Prüfer meldet die Ergebnisse; die Terminmeldung liegt beim Betreiber oder seinem bevollmächtigten Vertreter. Eine vorhersehbare Absage oder Einschränkung ist mindestens **einen Arbeitstag** vorher zu melden. Bei einer Verschiebung ist zunächst der alte Termin abzusagen. Melden Sie den neuen Termin mit **fünf dazwischenliegenden Arbeitstagen**. Bei einer Erweiterung gilt derselbe Vorlauf.
+
 ### Quellen
 
 - [Tschechisches Luftreinhaltegesetz](https://e-sbirka.gov.cz/sb/2012/201).

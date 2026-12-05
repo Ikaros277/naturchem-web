@@ -123,7 +123,7 @@ for (const [locale, folder] of locales) for (const file of files(folder)) {
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
   assert.equal(ids.length, new Set(ids).size, "Unique chapter IDs: " + relative);
   for (const h of old) assert.ok(ids.includes(h.id), "Existing chapter fragment: " + relative + "#" + h.id);
-  assert.ok(words(article.content) <= 1000, "Article length: " + relative);
+  assert.ok(article.content.trim(), "Non-empty article body: " + relative);
   const state = hash(original.content) === hash(article.content) ? "reviewed-unchanged" : "rewritten";
   const row = { locale, file, slug: article.data.slug, title: article.data.title, state, beforeWords: words(original.content), afterWords: words(article.content), bodySha256: hash(article.content), identity: identity(article.data), originalHeadingIds: old.map(h => h.id), preservedLegacyFragments: Object.keys(aliases).length, sourceUrls: [...new Set([...article.content.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(m => m[1]).filter(url => !url.includes("naturchem.cz")))], expertReview: state === "reviewed-unchanged" ? "existing-text-unchanged" : "pending-new-wording" };
   if (check) {

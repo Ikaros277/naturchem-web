@@ -30,6 +30,8 @@ U příslušného zpracování dřeva podle kódu 7.7 je rozhodnou hranicí **ce
 
 Vyjmenovaný zdroj potřebuje povolení provozu. Z něj a z předpisů vyplývá způsob zjišťování emisí, evidence a technické podmínky. Výroba jiných dřevních výrobků či navazující lakování mohou mít další samostatné požadavky.
 
+Při přechodu z masivu na deskové materiály přezkoumejte, zda se změnila skladba prachu a pracovní úkoly. U úpravy odsávání si ujasněte, které stroje jsou připojené, jak se změnilo zachytávání prachu a kam vzduch odchází. Účinnost zachycení na pracovišti a emise z výduchu se dokládají rozdílnými podklady.
+
 ## Co může zhoršit stav v provozu
 
 | Změna nebo situace | Co prověřit |

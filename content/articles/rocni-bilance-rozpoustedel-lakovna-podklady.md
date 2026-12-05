@@ -1,4 +1,5 @@
 ---
+headingIds: {"Dopad změn lakovny na bilanci":"kapitola-co-resit-pri-zmene-lakovny"}
 headingAliases: {"kapitola-co-bilance-sleduje":"kapitola-kdy-muze-byt-bilance-povinna","kapitola-nakup-zasoby-a-spotreba":"kapitola-kdy-muze-byt-bilance-povinna","kapitola-jednotky-a-slozeni-pripravku":"kapitola-co-z-bilance-provozovatel-zjisti","kapitola-technologie-a-vyduchy":"kapitola-bezne-nesrovnalosti","kapitola-prepocet-toc-na-voc":"kapitola-proc-se-rozlisuji-toc-a-voc","kapitola-priprava-vstupnich-dat":"kapitola-proc-se-rozlisuji-toc-a-voc","kapitola-podklady-pro-objednavku":"kapitola-co-resit-pri-zmene-lakovny"}
 title: "Bilance rozpouštědel v lakovně: kdy ji řešit"
 slug: "rocni-bilance-rozpoustedel-lakovna-podklady"
@@ -40,7 +41,7 @@ TOC vyjadřuje celkový organický uhlík. VOC označuje těkavé organické lá
 
 Zpracovatel posoudí dokumentaci k výrobkům, měření a skutečnému provozu. Provozovatel mu poskytne dostupné evidenční údaje; nemusí sám stanovovat výpočetní metodiku.
 
-## Co řešit při změně lakovny
+## Dopad změn lakovny na bilanci
 
 Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření.
 

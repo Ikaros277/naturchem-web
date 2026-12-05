@@ -29,6 +29,8 @@ A business may have a duty to submit operating records even where a fee exemptio
 
 A one-off concentration measurement is not an annual emission quantity. Operating data and an appropriate determination method are also needed.
 
+The ordinary filing threshold is **CZK 50,000 per establishment before** the specified reduction or relief. A model amount of CZK 60,000 falling to CZK 40,000 after relief still requires an ordinary return. A pre-relief amount below the threshold is treated differently; corrections have separate rules. For 2026 emissions, use the rates applicable to 2026 and the ordinary deadline of **31 March 2027**. See the [MŽP guidance](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf).
+
 ## Changes between years
 
 Rates applicable to emissions in 2026 must be distinguished from those for 2025. A declaration submitted during one year can relate to the preceding reporting year.

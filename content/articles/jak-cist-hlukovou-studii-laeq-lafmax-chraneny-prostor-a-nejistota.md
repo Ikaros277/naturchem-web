@@ -1,4 +1,5 @@
 ---
+headingIds: {"Použitelnost závěru pro Váš provoz":"kapitola-co-je-dulezite-pro-vase-rozhodnuti"}
 headingAliases: {"kapitola-proc-nestaci-divat-se-jen-na-jedno-cislo":"kapitola-vypocet-a-skutecne-mereni","kapitola-co-znamena-laeq":"kapitola-co-znamena-nejistota","kapitola-co-znamena-lafmax":"kapitola-co-znamena-nejistota","kapitola-denni-a-nocni-doba":"kapitola-zakladni-pojmy","kapitola-chraneny-venkovni-prostor-a-chraneny-venkovni-prostor-staveb":"kapitola-kde-se-hluk-posuzuje","kapitola-nejistota-mereni":"kapitola-vypocet-a-skutecne-mereni","kapitola-proc-kazde-cislo-nad-limitem-nemusi-znamenat-prekroceni":"kapitola-co-znamena-nejistota","kapitola-co-si-pri-cteni-studie-zkontrolovat":"kapitola-co-znamena-nejistota","kapitola-shrnuti":"kapitola-co-je-dulezite-pro-vase-rozhodnuti"}
 heroImage: "/hero/generated-2026-09/cteni-hlukove-studie.webp"
 title: "Jak číst hlukovou studii a protokol"
@@ -41,7 +42,9 @@ Nejistota se u měření zohledňuje způsobem stanoveným příslušnými před
 
 Při výsledku blízko limitu je vhodné požádat zpracovatele o vysvětlení rozhodovacího pravidla a významu závěru pro provoz.
 
-## Co je důležité pro Vaše rozhodnutí
+*Modelový závěr: venkovní hluk vychází pro navrženou noční směnu příznivě při zakrytované jednotce a zavřených vratech.* V posudku si ověřte, kde a za jaký čas byl hluk hodnocen, jaký ukazatel a limit se použily a zda je opatření podmínkou závěru. Pokud vrata při expedici zůstávají otevřená, vyžádejte si posouzení skutečného režimu. Číslo bez uvedeného místa, období a provozu k tomuto rozhodnutí nestačí.
+
+## Použitelnost závěru pro Váš provoz
 
 **Zahrnuje dokument zamýšlenou noční práci?** Závěr pro denní režim neposuzuje automaticky další provozní varianty.
 

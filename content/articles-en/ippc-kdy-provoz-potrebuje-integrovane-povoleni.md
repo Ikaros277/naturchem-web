@@ -18,6 +18,8 @@ Energy production, metal processing, chemical production, waste management and c
 
 A small current production volume does not necessarily exclude an installation whose relevant capacity exceeds the statutory threshold.
 
+Two examples from [Annex 1 to Czech Act No. 76/2002](https://e-sbirka.gov.cz/sb/2002/76?odkazId=197979011): combustion installations with total rated thermal input of **50 MW or more** (point 1.1), and electrolytic or chemical surface treatment of metals or plastics with treatment vat volume **above 30 m³** (point 2.6). Provide the layout and capacities of the connected activities. The applicable installation boundary and aggregation rules matter; unrelated categories have their own thresholds.
+
 ## What changes for the operator
 
 The permit sets binding conditions for the installation, including relevant emissions, resource use, monitoring and prevention of pollution. Applicable best available techniques inform the assessment.

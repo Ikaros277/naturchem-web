@@ -31,6 +31,8 @@ Tschechisches Luftreinhalterecht und Bescheid bestimmen, ob und wann autorisiert
 
 Ein vom Boden erreichbar wirkender Abluftpunkt kann trotzdem ein Podest oder andere Sicherung erfordern. Diese Fragen lassen sich vor dem Bau besser koordinieren.
 
+Legen Sie bei der Beauftragung fest, wer Messquerschnitt, Anschlüsse, sicheren Zugang und Bestandszeichnung liefert. Werden Ventilator oder Rohrbogen in der Planung verschoben, stimmen Sie die Änderung vor der Fertigung mit Planung und Messstelle ab. Prüfen Sie bei der Übergabe den Zugang auch nach Einbau der benachbarten Technik.
+
 ## Geänderte Technik
 
 Neue Filter, Ventilatoren oder angeschlossene Linien können die Eignung der bisherigen Messstelle verändern. Ihre weitere Verwendung ist für den neuen Zustand zu prüfen.

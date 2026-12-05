@@ -18,7 +18,7 @@ Omezení v příloze XVII REACH, položce 74, se týká průmyslového a profesi
 
 Hranice tedy zahrnuje i výrobek s obsahem přesně 0,1 %. Rozhoduje obsah vymezený omezením, nikoli obecný obchodní název „PUR“ nebo „tvrdidlo“. Informace o výrobku a povinném školení poskytuje dodavatel.
 
-Rozsah školení musí odpovídat používání. Vedle aplikace mohou být relevantní například čištění zařízení a manipulace s nevytvrzenými zbytky. Doklad o školení má být přiřaditelný ke konkrétním pracovníkům a činnostem.
+Rozsah školení musí odpovídat práci, včetně činností, jako je čištění zařízení nebo manipulace s nevytvrzenými zbytky. Zaměstnavatel nebo OSVČ doloží úspěšné absolvování a zajistí obnovu školení **nejméně jednou za pět let** podle bodu 8 položky 74. Při změně tvrdidla si vyžádejte aktuální bezpečnostní list, zkontrolujte podmínky použití a ověřte, že dosavadní školení pokrývá nový způsob práce.
 
 ## Proč je důležitý způsob aplikace
 

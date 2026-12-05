@@ -1,4 +1,5 @@
 ---
+headingIds: {"Návrh opatření a ověření účinku":"kapitola-co-lze-z-vysledku-rozhodnout"}
 headingAliases: {"kapitola-kdy-se-mikroklima-na-pracovisti-resi":"kapitola-co-je-mikroklima","kapitola-co-se-pri-mereni-mikroklimatu-hodnoti":"kapitola-co-je-mikroklima","kapitola-kdy-mereni-objednat":"kapitola-kdy-ma-mereni-vyznam","kapitola-vyznam-rocniho-obdobi-a-provozniho-rezimu":"kapitola-kdy-ma-mereni-vyznam","kapitola-vystupy-mereni":"kapitola-kdy-ma-mereni-vyznam","kapitola-nejcastejsi-zjisteni-v-praxi":"kapitola-bezne-problemy-a-mozne-priciny","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-kdy-ma-mereni-vyznam","kapitola-shrnuti":"kapitola-kdy-ma-mereni-vyznam","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-co-lze-z-vysledku-rozhodnout"}
 title: "Mikroklima na pracovišti: horko, chlad a průvan"
 slug: "mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu"
@@ -41,7 +42,9 @@ Měření se využívá při opakovaných stížnostech, změně technologie, ú
 
 Záleží na ročním období a provozu. Zimní chlad u vrat je vhodné posuzovat v podmínkách, kdy se projevuje. U celoročního tepelného zdroje rozhoduje také jeho běžný výkon. Rozsah a termín navrhne laboratoř podle účelu hodnocení.
 
-## Co lze z výsledku rozhodnout
+*V jedné hale může být současně chlad u vrat a sálavé teplo u pece.* Při zadání popište běžný režim otevírání vrat, dobu práce v jednotlivých místech a provoz pece. Posouzení pak odliší dvě příčiny a pomůže zvolit dvě různá opatření. Třída práce popisuje energetickou náročnost činnosti; případná kategorie práce se stanoví podle vyhodnoceného zdravotního rizika.
+
+## Návrh opatření a ověření účinku
 
 Protokol popisuje posouzená místa, činnosti a provozní podmínky. Výsledky pomohou určit, zda je vhodná změna proudění, stínění, izolace zdroje, místní chlazení nebo úprava organizace práce.
 

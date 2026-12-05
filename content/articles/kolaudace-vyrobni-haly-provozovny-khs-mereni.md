@@ -1,4 +1,5 @@
 ---
+headingIds: {"Určení rozsahu měření":"kapitola-co-urcuje-rozsah-mereni","Měření podle fáze projektu":"kapitola-kdy-se-jednotlive-podminky-overuji","Rozdíly mezi projektem a skutečným provedením":"kapitola-kdyz-se-realizace-lisi-od-projektu"}
 headingAliases: {"kapitola-nejdrive-najdete-stanovisko-khs":"kapitola-co-urcuje-rozsah-mereni","kapitola-co-se-u-nove-provozovny-nejcasteji-resi":"kapitola-mereni-pro-vasi-provozovnu","kapitola-osvetleni-jedna-z-nejcastejsich-podminek":"kapitola-kdy-se-jednotlive-podminky-overuji","kapitola-denni-osvetleni-je-samostatna-otazka":"kapitola-co-urcuje-rozsah-mereni","kapitola-hluk-na-pracovisti-prazdnou-halu-nema-smysl-merit":"kapitola-kdy-se-jednotlive-podminky-overuji","kapitola-hluk-technologie-do-okoli-je-neco-jineho":"kapitola-kdy-se-jednotlive-podminky-overuji","kapitola-vetrani-nestaci-ze-je-v-projektu-napsano-vzt":"kapitola-kdyz-se-realizace-lisi-od-projektu","kapitola-prach-a-chemicke-latky-merte-az-pri-skutecne-vyrobe":"kapitola-kdyz-se-realizace-lisi-od-projektu","kapitola-co-lze-zmerit-pred-zahajenim-vyroby-a-co-az-potom":"kapitola-kdyz-se-realizace-lisi-od-projektu","kapitola-kolaudace-a-kategorizace-praci-nejsou-totez":"kapitola-kolaudace-a-povinnosti-zamestnavatele","kapitola-nejcastejsi-problem-skutecnost-uz-neodpovida-projektu":"kapitola-kdyz-se-realizace-lisi-od-projektu","kapitola-co-si-pripravit-pred-objednanim-mereni":"kapitola-co-urcuje-rozsah-mereni","kapitola-typicke-chyby-ktere-mohou-uvedeni-provozu-zbytecne-zdrzet":"kapitola-mereni-pro-vasi-provozovnu","kapitola-jak-postupovat-pred-planovanou-kolaudaci":"kapitola-kolaudace-a-povinnosti-zamestnavatele","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-mereni-pro-vasi-provozovnu","kapitola-kratke-shrnuti":"kapitola-mereni-pro-vasi-provozovnu","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 title: "Kolaudace haly: potřebná měření"
 slug: "kolaudace-vyrobni-haly-provozovny-khs-mereni"
@@ -15,7 +16,7 @@ Při dokončování výrobní haly nebo provozovny potřebuje investor doložit 
 
 **Změna od 1. prosince 2026:** [novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) umožňuje, aby kolaudační rozhodnutí za zákonných podmínek vydal také autorizovaný inspektor. Pro investora zůstává podstatné doložení požadavků na užívání stavby a ochranu zdraví. Potřebná měření se určují podle konkrétního provozu a příslušných podmínek.
 
-## Co určuje rozsah měření
+## Určení rozsahu měření
 
 Výrobní hala se svařováním má jiné požadavky než sklad nebo montážní provoz. Důležité jsou instalované stroje, pracovní místa, používané látky a provozní režim. Výchozími podklady jsou příslušná rozhodnutí, projekt a dostupná stanoviska k ochraně zdraví.
 
@@ -27,13 +28,20 @@ Výrobní hala se svařováním má jiné požadavky než sklad nebo montážní
 | Pracovní ovzduší | Prach, svařovací aerosoly, rozpouštědla a další látky podle výroby |
 | Mikroklima a vibrace | Tepelně zatížená pracoviště, nářadí, stroje a vozidla |
 
-## Kdy se jednotlivé podmínky ověřují
+## Měření podle fáze projektu
 
 Osvětlení lze zpravidla hodnotit po dokončení osvětlovací soustavy a vymezení pracovních míst. Požadavky na ověření upravuje nařízení vlády č. 361/2007 Sb.; obsahuje také podmíněnou výjimku z ověřování umělého osvětlení měřením. Její použitelnost závisí na souladu realizace s návrhem a parametrech výpočtu, proto se posuzuje konkrétně.
 
 Pracovní hluk, prach a chemické látky vypovídají o expozici zaměstnanců při reprezentativní výrobě. Termín takového měření je potřeba sladit s možností provozu technologie a s podmínkami příslušných rozhodnutí. Zkušební provoz se řídí příslušným rozhodnutím, které vymezuje jeho podmínky a dobu trvání.
 
-## Když se realizace liší od projektu
+1. **Před dokončením stavby.** Projděte povolení a stanoviska. S projektantem vyjasněte, co se změnilo oproti návrhu a které doklady potřebujete k užívání stavby.
+2. **Po instalaci zařízení.** U dokončeného osvětlení ověřte pracovní plochy. U venkovní techniky domluvte režim, ve kterém má být její působení posouzeno.
+3. **Při reprezentativní výrobě.** Naplánujte ověření hluku, prachu či chemických látek při příslušných činnostech. Pokud mají proběhnout ve zkušebním provozu, vycházejte z podmínek rozhodnutí.
+4. **Při převzetí haly zaměstnavatelem.** Předávejte také použitelné protokoly a seznam dosud neověřených expozic. Podklady pak využijete k posouzení práce.
+
+*U svařovny může být osvětlení dokončeného pracoviště možné ověřit dříve než expozici svářečským dýmům.* Měření ve stojící hale expozici při svařování nedoloží. Pokud potřebujete doklady ve dvou odlišných fázích, sladíme jejich termíny s projektem a podmínkami povolení.
+
+## Rozdíly mezi projektem a skutečným provedením
 
 Během výstavby může dojít ke změně svítidel, VZT, polohy zařízení nebo směnnosti. Tyto změny mohou ovlivnit původní výpočty i podmínky ochrany zdraví.
 

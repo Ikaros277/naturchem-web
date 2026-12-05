@@ -18,6 +18,8 @@ The time, location and character of the noise can be compared with operating rec
 
 The applicable Czech health requirements concern specific protected spaces and assessment conditions. The boundary fence is not a universal assessment point.
 
+Keep a short record of the dates, hours and equipment running when disturbances occur. Check for a fault or change in operations. If the regional public health authority (KHS) issues a formal request, check its deadline, location and required evidence. Give those details to the competent measurement provider rather than commissioning a general site survey.
+
 ## Measurement or study
 
 A noise measurement documents actual conditions. A study can assess expected effects or compare proposed measures. The appropriate choice follows from the problem and any authority request.

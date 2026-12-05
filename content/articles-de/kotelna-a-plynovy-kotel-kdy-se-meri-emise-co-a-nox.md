@@ -24,6 +24,8 @@ Die Verordnung Nr. 415/2012 sieht unter der einschlägigen Bestimmung für besti
 
 Kohlenmonoxid und Stickoxide können relevante Schadstoffe sein. Grenzwerte und Bezugsbedingungen richten sich nach Kategorie und Betriebsregime.
 
+*Zwei Gaskessel mit je 200 kW Feuerungswärmeleistung nutzen einen gemeinsamen Schornstein.* Greift § 4b zur Zusammenrechnung, beträgt die Gesamtfeuerungswärmeleistung **400 kW**. Damit kann die Anlage gelistet sein, obwohl jeder Kessel für sich unter 0,3 MW liegt. Prüfen Sie danach gesondert, ob Messung oder Berechnung vorgeschrieben ist. Halten Sie Kesseldaten und Abgasschema bereit.
+
 ## Typische Fragen
 
 | Situation | Prüfbereich |

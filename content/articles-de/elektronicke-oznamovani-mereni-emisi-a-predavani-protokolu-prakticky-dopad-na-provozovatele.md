@@ -30,6 +30,8 @@ Der Termin muss die Ankündigungsfrist und einen repräsentativen Anlagenbetrieb
 
 Aktuelle Genehmigung und eindeutige Anlagenbeschreibung helfen bei der Zuordnung zur richtigen Quelle.
 
+**Wenn sich der Plan ändert.** Melden Sie eine vorhersehbare Absage oder Einschränkung des Messumfangs mindestens **einen Arbeitstag** vor dem ursprünglichen Termin. Für eine Verschiebung sagen Sie den alten Termin ab und melden den neuen mit dem vorgeschriebenen Abstand von **fünf Arbeitstagen** an. Eine Erweiterung des Messumfangs erfordert ebenfalls fünf Arbeitstage Vorlauf. Bei einer vorhersehbaren Verschiebung gilt auch die Absagefrist. Stimmen Sie den neuen Termin rechtzeitig mit dem Labor und der Produktion ab.
+
 ## Nach der Messung
 
 Das Protokoll dokumentiert Messbedingungen und Ergebnisse. Daneben bleiben Genehmigungsbedingungen, Betriebsaufzeichnungen und gegebenenfalls Maßnahmen bei Grenzwertüberschreitungen bestehen.

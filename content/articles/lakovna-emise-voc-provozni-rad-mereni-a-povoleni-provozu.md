@@ -41,6 +41,8 @@ Filtr přestřiků zachycuje především částice a kapénky. Organické páry
 
 Při výběru filtrace má proto význam, jaké látky má zařízení omezit a za jakých provozních podmínek pracuje. Jeho údržba musí odpovídat dokumentaci a povolení.
 
+*Přidáváte druhý lakovací box s vlastním odtahem.* Připravte projektovanou spotřebu rozpouštědel obou boxů včetně souvisejícího čištění, půdorys a přehled nátěrových hmot. U zařízení se stejnou činností je třeba prověřit sčítání podle § 4b odst. 4. Samostatný výduch sám o sobě u činností s rozpouštědly neprokazuje samostatné zařazení.
+
 ## Běžné otázky při změně výroby
 
 Nový box, jiná nátěrová hmota nebo delší provoz mohou změnit spotřebu rozpouštědel a emise. Před realizací je vhodné posoudit návaznost na povolení a evidenci.

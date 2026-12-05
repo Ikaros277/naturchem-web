@@ -31,6 +31,12 @@ A change of supplier can alter product classification. Larger quantities or a ne
 
 Damaged containers, open handling or storage beside a work area can change exposure. Suitable ventilation and handling arrangements should reflect the product and task.
 
+| Change | What to check in Czechia |
+| --- | --- |
+| Transfer moves from closed containers to an open station | Check exposure, extraction, labelling and any special handling duties for acute toxicity categories 1 and 2 under Section 44a of the Public Health Protection Act. |
+| The new station is near a floor drain | Identify where it leads and review containment. Under [Section 39 of the Water Act](https://e-sbirka.gov.cz/sb/2001/254), larger-scale or higher-risk handling can trigger an emergency plan and further duties. |
+| Stock levels increase | Review the maximum inventory of relevant dangerous substances for the whole defined establishment under [Act No. 224/2015](https://e-sbirka.gov.cz/sb/2015/224), including applicable process and storage quantities. |
+
 ## What an assessment can clarify
 
 A review can identify relevant documentation, inconsistencies and the need for targeted workplace monitoring. Monitoring air alone does not evaluate every storage or skin-contact risk.

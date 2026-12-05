@@ -14,9 +14,9 @@ An operating parameter can help show whether a source or emission-control system
 
 ## When the duty applies
 
-Czech air rules define the relevant sources and pollutant combinations, including Annex 19 of Decree No. 415/2012. The operating permit sets the applicable conditions.
+Check the combination of **source code, emission-control technology and pollutant subject to periodic one-off testing** against Annex 19 of Czech Decree No. 415/2012. A filter may control dust while the installation's periodic test concerns a different pollutant; its presence does not establish the duty by itself.
 
-**Not every filter or source has the same monitoring duty.** The requirement must be identified for the actual installation and regulated pollutant.
+The **operating permit** specifies the continuous monitoring and recording requirements. If an older permit has no such condition, check whether it needs updating. If a suitable parameter cannot be defined, the regional authority can set a technical operating condition under Section 6(4) of the Act.
 
 ## What the operator needs to know
 
@@ -28,6 +28,8 @@ Czech air rules define the relevant sources and pollutant combinations, includin
 | An abnormal value | The prescribed response and follow-up |
 
 Technical selection and any relationship to measured emissions belong to the specialist assessment. The operator needs a clear, workable regime in the relevant documents.
+
+**Keep records available.** Where continuous monitoring and recording are prescribed in the permit, keep the recorded data **at the site for at least six years** for inspection (Section 17(3)(k) of the Czech Air Protection Act). When a sensor fails, record the outage and follow the applicable permit conditions and operating rules.
 
 ## Changes and maintenance
 

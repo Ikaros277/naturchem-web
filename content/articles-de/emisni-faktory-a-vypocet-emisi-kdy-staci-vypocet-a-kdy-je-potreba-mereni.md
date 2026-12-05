@@ -24,6 +24,8 @@ Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechner
 
 Ein Faktor aus einer anderen Technologie oder einem älteren Forschungsbericht ist nicht automatisch für die eigene Anlage zulässig.
 
+Eine nach § 3 Abs. 6 der Verordnung Nr. 415/2012 vom Berechnungsregime erfasste Gaskesselanlage kann dokumentierten Brennstoffverbrauch und die geltenden [tschechischen Emissionsfaktoren](https://mzp.gov.cz/system/files/2025-12/OOO-Sdeleni_emisni_faktory-20251217.pdf) verwenden. Bei einer größeren Quelle können Messwerte und Betriebsdaten die Jahresmeldung stützen. Die Jahresfracht und die Konzentration während einer vorgeschriebenen Messung sind unterschiedliche Ergebnisse.
+
 ## Änderungen mit möglichen Folgen
 
 | Änderung | Mögliche Auswirkung |

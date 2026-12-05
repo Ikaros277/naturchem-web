@@ -33,6 +33,8 @@ Ventilatoren, Kühlung, Verladung und Verkehr können die Nachbarschaft beeinflu
 
 Eine Lärmstudie prognostiziert einen definierten Zustand. Messungen dokumentieren reale Bedingungen. Geeignete Nachweise richten sich nach Projekt, Bescheid oder Behördenanforderung.
 
+*Ein Kompressor kann Beschäftigte in der Halle und Anwohner im Nachbargebäude belasten.* Für die Beschäftigten zählen Tätigkeit und Dauer der Exposition. Für die Nachbarschaft sind der nach tschechischem Recht geschützte Bereich und die Betriebszeiten von Kompressor und Abluft relevant. Die Grundstücksgrenze ist nicht automatisch der maßgebliche Beurteilungsort.
+
 ## Bestehende Nachweise überprüfen
 
 Neue Maschinen, versetzte Ventilatoren oder längere Betriebszeiten können die Beurteilung verändern. Der Umfang richtet sich nach betroffenen Personen und geänderten Bedingungen.

@@ -39,13 +39,21 @@ Metodiky [GHG Protocol](https://ghgprotocol.org/corporate-standard) rozlišují 
 
 U pronajatých zařízení a sdílených provozů záleží na vymezení organizace a metodice. Provozovatel potřebuje především vědět, kterou část činnosti objednaný výpočet pokrývá a k čemu bude výsledek použitelný.
 
+## Když odběratel chce údaj do dotazníku
+
+| Co odběratel poptává | Co si vyjasnit před objednáním výpočtu |
+| --- | --- |
+| Emise celé firmy | Za který rok, za které závody a v jakém rozsahu (Scope 1, 2 a případně 3). |
+| Emise dodávaného výrobku | Ke kterému výrobku a jednotce (například kg CO₂e na jeden díl) a kde ve výrobním řetězci má hodnocení končit. |
+| Údaj v předepsaném formuláři | Jakou metodiku a jaké podklady odběratel přijímá. Zda požaduje i nezávislé ověření. |
+
+*Příklad: zákazník chce číslo k součástce, kterou od Vás nakupuje.* Celkový údaj za podnik mu neřekne, jaké emise připadají na dodávaný díl. Pošlete k posouzení zadání, označení součástky a informaci, které údaje o výrobě už máte. Pokud část dat chybí, předem si vyjasněte, které odhady bude odběratel akceptovat a jak budou označené.
+
 ## Běžné otázky výrobních firem
 
-**Máme pouze faktury za energie.** Ty mohou být důležitým výchozím podkladem pro firemní výpočet. Potřeba doplnit materiály, dopravu nebo další položky vyplyne z požadovaného rozsahu. Dostupnost údajů ovlivňuje přesnost výsledku; případné odhady mají být ve výstupu rozpoznatelné.
-
-**Každý odběratel posílá jiný dotazník.** Jeden udržovaný přehled emisí může sloužit pro více obchodních požadavků. Při jeho použití je však nutné respektovat odlišná období a rozsahy. Údaj za celý podnik například potřebuje další zpracování, má-li se vztahovat ke konkrétnímu výrobku.
-
-**Po modernizaci výroby máme vyšší celkové emise.** Výsledek ovlivňuje i objem výroby, sortiment a změny v rozsahu společnosti. Pro řízení podniku může být užitečné sledovat celkové emise i vhodný ukazatel vztažený k produkci. Meziroční porovnání potřebuje srovnatelné metodické podmínky.
+- **K dispozici jsou pouze faktury za energie.** Ty mohou být důležitým výchozím podkladem pro firemní výpočet. Potřeba doplnit materiály, dopravu nebo další položky vyplyne z požadovaného rozsahu. Dostupnost údajů ovlivňuje přesnost výsledku; případné odhady mají být ve výstupu rozpoznatelné.
+- **Odběratelé vyžadují různé údaje.** Jeden udržovaný přehled emisí může sloužit pro více obchodních požadavků. Při jeho použití je však nutné respektovat odlišná období a rozsahy. Údaj za celý podnik například potřebuje další zpracování, má-li se vztahovat ke konkrétnímu výrobku.
+- **Celkové emise po modernizaci vzrostly.** Výsledek ovlivňuje i objem výroby, sortiment a změny v rozsahu společnosti. Pro řízení podniku může být užitečné sledovat celkové emise i vhodný ukazatel vztažený k produkci. Meziroční porovnání potřebuje srovnatelné metodické podmínky.
 
 ## Jak výsledek využít
 

@@ -37,6 +37,8 @@ Termín je proto vhodné domlouvat s dostatečným předstihem. Součinnost s la
 
 Potřebný režim a součinnosti upřesní laboratoř podle technologie. U šaržovité výroby může plánování ovlivňovat její běžný cyklus.
 
+Na starším protokolu porovnejte označení zdroje a výduchu se současnou skutečností. Pokud máte od výměny linky více výduchů než dříve, připravte jednoduché schéma, ze kterých operací je vzduch do každého odváděn. Usnadníte dohodu o rozsahu měření i výběr dne, kdy se potřebné činnosti skutečně vykonávají.
+
 ## Běžné provozní komplikace
 
 **Výroba v domluvený den neprobíhá.** Je potřeba včas domluvit další postup a splnit pravidla změny hlášení. Protokol musí odpovídat relevantnímu provozu.
@@ -45,7 +47,7 @@ Potřebný režim a součinnosti upřesní laboratoř podle technologie. U šar�
 
 **Změnila se filtrace nebo surovina.** Je vhodné přezkoumat dopad na povolení i měření. Změna může ovlivnit sledované látky a podmínky.
 
-**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení.
+**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení. Podrobněji k emisím: [Kdy je povinné měření emisí](/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
 
 *Příklad: lakovna vyrábí některé druhy dílů pouze ve středu.* Laboratoři předem popište běžnou velikost šarže, dobu nástřiku a sušení a okamžik, kdy pracuje odlučování. Společně vyberte reprezentativní režim a termín tak, abyste stihli ohlášení. Pokud se výroba posune, ověřte [pravidla změny termínu a rozsahu](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 

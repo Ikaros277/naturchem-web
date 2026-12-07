@@ -14,7 +14,7 @@ Pflichten einer Gaskesselanlage hängen von Feuerungswärmeleistung, Anordnung, 
 
 ## Einstufung in Tschechien
 
-Die relevante Kategorie gelisteter Quellen beginnt bei 0,3 MW Feuerungswärmeleistung. Nutzwärme- oder elektrische Leistung sind andere Größen.
+Die relevante Kategorie gelisteter Quellen beginnt bei 0,3 MW Feuerungswärmeleistung. Nutzwärme- oder elektrische Leistung sind andere Größen. Weitere Hinweise: [Kraft-Wärme-Kopplung: Umweltpflichten](/de/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/).
 
 Die Einstufung beeinflusst die Genehmigungspflicht. Messpflichten werden gesondert anhand von Vorschriften und Bescheid beurteilt.
 
@@ -35,7 +35,7 @@ Die Ausnahme hängt von genauer Kategorie und Voraussetzungen ab. Erdgas begrün
 
 NOx- und CO-Anforderungen richten sich nach dem konkreten Regime. Aufzeichnungen und Jahresmeldungen folgen den einschlägigen Pflichten und Ausnahmen.
 
-Wir prüfen Bescheid und Anlagendaten, erstellen erforderliche Unterlagen und übernehmen die passende Emissionsermittlung.
+Wir prüfen Bescheid und Anlagendaten, erstellen erforderliche Unterlagen und übernehmen die passende Emissionsermittlung. Weitere Hinweise: [Gaskessel: Emissionen und Messpflichten](/de/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
 [Betriebsgenehmigungen anfragen](/de/kontakt/#poptavkovy-formular) · [Betriebsgenehmigungen](/de/sluzby/povoleni-provozu/).
 

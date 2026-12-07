@@ -86,7 +86,14 @@ async function main() {
   }
   const noiseLanding = getSeoLanding("mereni-hluku-praha");
   const nextSteps = seoLandings.flatMap(landing => landing.sections.filter(section => section.nextStep).map(section => ({ slug: landing.slug, link: section.nextStep })));
-  assert.deepEqual(nextSteps, [{ slug: "mereni-hluku-praha", link: { href: "/sluzby/hlukove-studie", label: "Nabídka hlukových studií" } }]);
+  const approvalNextSteps = [
+    { href: "/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni", label: "Jaká měření řešit u výrobní haly" },
+    { href: "/mereni-hluku-ke-kolaudaci", label: "Kdy řešit měření a kdy hlukovou studii" }
+  ];
+  assert.deepEqual(nextSteps, [
+    ...approvalNextSteps.map(link => ({ slug: "mereni-pro-kolaudaci", link })),
+    { slug: "mereni-hluku-praha", link: { href: "/sluzby/hlukove-studie", label: "Nabídka hlukových studií" } }
+  ]);
   const renderLanding = async locale => renderToStaticMarkup(await DemandLandingLayout({ landing: noiseLanding, locale, schemas: null, contactHref: contactUrl(noiseLanding.contactService), faq: noiseLanding.faq }));
   const landingHtml = await renderLanding("cs");
   assert.equal((landingHtml.match(/data-landing-next-step=/g) || []).length, 1);
@@ -112,10 +119,14 @@ async function main() {
         assert.ok(checklist, slug + " scannable checklist");
         assert.equal((checklist.match(/<li>/g) || []).length, 3);
         assert.match(panel, /Chybějící podklady s Vámi upřesníme/);
+        const beforeInquiry = body.slice(0, body.indexOf('id="podklady"'));
+        const nextStepHrefs = [...beforeInquiry.matchAll(/data-landing-next-step="([^"]+)"/g)].map(match => match[1]);
+        assert.deepEqual(nextStepHrefs, slug === "mereni-pro-kolaudaci" ? approvalNextSteps.map(link => link.href) : [], "Offer contextual routes without replacing the inquiry");
+        if (slug === "mereni-pro-kolaudaci") assert.match(panel, /Pokud požadavek úřadu ještě nemáte/);
         assert.ok(panel.includes('href="' + escape(contactUrl(landing.contactService)) + '"'), "Same inquiry URL and selected service");
         assert.equal(body.includes('href="/reference/#reference-hala-pp"'), slug === "mereni-nove-haly");
       } else {
-        assert.ok(!body.includes("data-landing-docs-checklist") && !body.includes("data-landing-case-link"), "Keep EN/DE unchanged");
+        assert.ok(!body.includes("data-landing-docs-checklist") && !body.includes("data-landing-case-link") && !body.includes("data-landing-next-step"), "Keep EN/DE unchanged");
       }
     }
   }

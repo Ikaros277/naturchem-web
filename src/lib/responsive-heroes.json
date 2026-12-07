@@ -1016,6 +1016,24 @@
     "width": 1280,
     "height": 721
   },
+  "/uploads/poradna-2026/bilance-rozpoustedel-cista.webp": {
+    "base": "/hero/responsive-2026-10/image-f394bfb1e0c4",
+    "widths": [
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "/uploads/poradna-2026/brouseni-emise-2028.webp": {
+    "base": "/hero/responsive-2026-10/image-1b73e0324c59",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 675
+  },
   "/uploads/poradna-2026/hlukova-studie-cena.webp": {
     "base": "/hero/responsive-2026-10/image-f73556f9d159",
     "widths": [
@@ -1034,6 +1052,24 @@
     "width": 1280,
     "height": 720
   },
+  "/uploads/poradna-2026/prilohy-eia.webp": {
+    "base": "/hero/responsive-2026-10/image-b90a762e7b49",
+    "widths": [
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "/uploads/poradna-2026/skladky-ovzdusi-2027.webp": {
+    "base": "/hero/responsive-2026-10/image-3e2ae88453b7",
+    "widths": [
+      640,
+      1200
+    ],
+    "width": 1200,
+    "height": 675
+  },
   "/uploads/poradna-2026/uhlikova-stopa-firmy.webp": {
     "base": "/hero/responsive-2026-10/image-56e0e8edee31",
     "widths": [
@@ -1045,6 +1081,15 @@
   },
   "/uploads/poradna-2026/vibrace-vzv.webp": {
     "base": "/hero/responsive-2026-10/image-a5aad11a4350",
+    "widths": [
+      640,
+      1280
+    ],
+    "width": 1280,
+    "height": 720
+  },
+  "/uploads/poradna-2026/zadost-ippc.webp": {
+    "base": "/hero/responsive-2026-10/image-67a283a93720",
     "widths": [
       640,
       1280

@@ -16,7 +16,7 @@ ISPOP slouží k plnění vybraných ohlašovacích povinností v životním pro
 
 Existence provozovny sama neurčuje všechny formuláře a termíny. Posuzuje se konkrétní činnost, zdroj, nakládání a případné zákonné podmínky či prahy. Každá agenda má vlastní rozsah a lhůtu.
 
-Nový zdroj, změna technologie nebo zahájení jiné činnosti mohou povinnosti změnit. Je vhodné vyhodnotit je současně s provozní změnou, nikoli vycházet pouze z loňského seznamu podání.
+Nový zdroj, změna technologie nebo zahájení jiné činnosti mohou povinnosti změnit. Je vhodné vyhodnotit je současně s provozní změnou, nikoli vycházet pouze z loňského seznamu podání. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 ## Co lze předat externímu zpracovateli
 
@@ -42,6 +42,12 @@ U nových formulářů může být nutné posoudit, zda dosavadní zmocnění po
 **Změnil se externí ekolog.** Je vhodné zajistit návaznost na poslední podání a otevřené požadavky. Oprávnění pro nové podání se vymezí odpovídajícím způsobem.
 
 **Systém potvrdil příjem.** Význam stavu hlášení závisí na agendě. Je potřeba sledovat případné požadavky na opravu či doplnění; technické přijetí samo nepotvrzuje věcnou správnost všech údajů.
+
+### Dvě provozovny, dva soubory podkladů
+
+Výrobní firma poprvé objednává zpracování hlášení pro dvě provozovny. Podklady pro jednu obsahují provozní deník a platné povolení, za druhou má firma zatím poslední podání a seznam zařízení. Zpracovateli předejte oba soubory odděleně a u každého uveďte, z jakého roku údaje pocházejí. Loňské podání pomůže identifikovat provoz, schválené podmínky a letošní změny je ale třeba prověřit samostatně.
+
+Ještě před podáním si dohodněte, kdo ve firmě potvrzuje výrobní údaje a kdo sleduje případnou výzvu úřadu. Když například evidence neobsahuje prosincovou spotřebu, technik dohledá odečet a zpracovatel jej použije v odpovídajícím výpočtu. V předávacím soupisu má být zřejmé, kdo řeší jednotlivá místa i po odeslání hlášení.
 
 ## Jak Vám pomůžeme
 

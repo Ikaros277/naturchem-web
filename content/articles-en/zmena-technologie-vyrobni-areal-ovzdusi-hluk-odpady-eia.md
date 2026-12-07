@@ -30,7 +30,7 @@ Inside the workplace, materials, extraction and exposure duration can change. Th
 
 ## EIA and integrated permits
 
-The EIA Act also covers specified changes to existing projects. For IPPC installations, planned environmentally relevant changes must be notified to the regional authority.
+The EIA Act also covers specified changes to existing projects. For IPPC installations, planned environmentally relevant changes must be notified to the regional authority. Further guidance on noise: [Designers and environmental specialists](/en/poradna/projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia/).
 
 A change requiring an amended integrated permit can be implemented only after the relevant decision becomes final. Construction-related permissions and JES have their own scope.
 
@@ -40,7 +40,7 @@ A change requiring an amended integrated permit can be implemented only after th
 
 Current permits and a description of the intended change allow the specialist work to be targeted. Equipment data should describe the same capacity and operating scenario across the documents.
 
-We prepare studies and permit inputs and arrange relevant workplace measurements for your modification.
+We prepare studies and permit inputs and arrange relevant workplace measurements for your modification. Related guidance: [Automotive: workplace risks and emissions](/en/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
 
 [Environmental project documents: request an assessment](/en/kontakt/#poptavkovy-formular) · [Environmental project documents](/en/sluzby/technicke-prilohy/).
 

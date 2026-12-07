@@ -12,7 +12,7 @@ topic: "Pracovní prostředí"
 updatedAt: "2026-11-19"
 ---
 
-Lakovny, lepení a odmašťování patří mezi pracoviště, kde mohou zaměstnanci vdechovat páry organických rozpouštědel. Zdravotní riziko ovlivňuje složení používaných výrobků, způsob aplikace, větrání a délka práce. Měření poskytuje podklad k posouzení skutečné expozice.
+V lakovně se expozice rozpouštědlům může lišit při nástřiku, míchání i čištění nářadí. Podobně při lepení nebo odmašťování záleží na složení přípravku, způsobu práce, větrání a délce činnosti. Měření ukáže, jakým koncentracím jsou zaměstnanci při posuzované práci vystaveni.
 
 ## Jaké povinnosti má zaměstnavatel
 
@@ -38,7 +38,7 @@ Při delších směnách nebo odlišné fyzické zátěži se zohledňují pří
 
 **Přechod z ručního nanášení na nástřik.** Mění se způsob uvolňování látek a může vznikat aerosol. Je vhodné přezkoumat větrání a ochranu pracovníků.
 
-**Čištění pistolí nebo dílů.** Krátká operace s otevřenou nádobou může mít význam pro krátkodobou expozici, i když zabírá jen malou část směny.
+> **Modelová situace: čištění pistole v lakovně.** Pokud zaměstnanec čistí pistoli rozpouštědlem v otevřené nádobě, mohou i během krátké práce koncentrace vzrůst. Při zadání uveďte, čím a kde se pistole čistí, jak dlouho a při jakém větrání.
 
 **Nová barva, tvrdidlo nebo ředidlo.** Záměna výrobku může změnit sledované látky i potřebnou ochranu. Důležitá je aktuální dokumentace celého používaného systému.
 
@@ -46,11 +46,13 @@ Při delších směnách nebo odlišné fyzické zátěži se zohledňují pří
 
 ## Vyhodnocení expozice a ochranná opatření
 
-Protokol má uvádět, které činnosti a provozní podmínky byly posouzeny. Při nevyhovujícím výsledku se řeší příčina a odpovídající ochranná opatření. Může jít o místní odsávání, uzavření manipulace, vhodnější materiál nebo změnu organizace práce.
+V protokolu zkontrolujte, které činnosti a provozní podmínky měření pokrylo. Při nevyhovujícím výsledku se zaměřte na příčinu: řešením může být místní odsávání, uzavření manipulace, vhodnější materiál nebo úprava organizace práce.
 
-Zdravotní obtíže zaměstnanců patří také k řešení s poskytovatelem pracovnělékařských služeb. Výsledek koncentrací je jedním z podkladů celkového hodnocení.
+Používáte-li tvrdidla s diisokyanáty, podívejte se také na [požadavky na školení a ochranu zdraví při práci s diisokyanáty](/poradna/izokyanaty-ve-vyrobe-skoleni-bezpecnostni-listy-mereni-pracovniho-ovzdusi/).
 
-U NATURCHEMu zajistíme [měření rozpouštědel v pracovním prostředí](/sluzby/pracovni-prostredi/). Pro úvodní posouzení využijeme bezpečnostní listy a popis činností; měřicí postup stanoví laboratoř.
+Zdravotní obtíže zaměstnanců patří také k řešení s poskytovatelem pracovnělékařských služeb. Výsledek koncentrací je jedním z podkladů celkového hodnocení. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
+
+Pro první posouzení nám pošlete bezpečnostní listy a popis míchání, nanášení a čištění. Projdeme s Vámi, které činnosti zahrnout a jaký rozsah [měření rozpouštědel v pracovním prostředí](/sluzby/pracovni-prostredi/) odpovídá účelu zadání.
 
 [Poptat měření rozpouštědel](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

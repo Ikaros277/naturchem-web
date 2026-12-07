@@ -39,7 +39,7 @@ The definition of operating hours and treatment of start-up or shutdown must fol
 
 More frequent operation or a new commercial use can affect an earlier exemption. Review is appropriate before relying on the same measurement or permit regime.
 
-We assess the generator's conditions and prepare relevant permit and emission documents.
+We assess the generator's conditions and prepare relevant permit and emission documents. Further guidance on noise: [Backup generators: emissions and noise](/en/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/).
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 

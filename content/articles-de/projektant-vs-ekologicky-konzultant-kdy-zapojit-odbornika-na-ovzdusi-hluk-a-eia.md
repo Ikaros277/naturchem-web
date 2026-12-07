@@ -27,7 +27,7 @@ Der Projektplaner koordiniert Bau und Technik. Fachleute beurteilen relevante An
 
 Bei Anlagenwahl und Standortanordnung lassen sich praktikable Varianten vergleichen. Das kann für Lackierereien, Kesselanlagen oder Hallen nahe Wohnbebauung wichtig sein.
 
-Der konkrete Umfang richtet sich nach dem Vorhaben. UVP, JES, Quellengenehmigung und Gesundheitsschutz haben unterschiedliche Aufgaben.
+Der konkrete Umfang richtet sich nach dem Vorhaben. UVP, JES, Quellengenehmigung und Gesundheitsschutz haben unterschiedliche Aufgaben. Weitere Hinweise: [Vorhaben beurteilen: hilfreiche Informationen](/de/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
 
 ## Änderungen abstimmen
 
@@ -35,7 +35,7 @@ Andere Lieferanten, Leistungen oder Schichtpläne gehören zur Projektentwicklun
 
 Bei Bestandsprojekten sind außerdem aktuelle Genehmigungen und Betriebsbedingungen relevant.
 
-Wir erstellen Fachstudien und Umweltunterlagen in Abstimmung mit dem Projektplaner. Ziel sind einheitliche Grundlagen für das jeweilige Verfahren in Tschechien.
+Wir erstellen Fachstudien und Umweltunterlagen in Abstimmung mit dem Projektplaner. Ziel sind einheitliche Grundlagen für das jeweilige Verfahren in Tschechien. Zum weiteren Genehmigungsverfahren: [Industriebetriebe: Umweltunterlagen](/de/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 [Umweltprojektunterlagen anfragen](/de/kontakt/#poptavkovy-formular) · [Umweltprojektunterlagen](/de/sluzby/technicke-prilohy/).
 

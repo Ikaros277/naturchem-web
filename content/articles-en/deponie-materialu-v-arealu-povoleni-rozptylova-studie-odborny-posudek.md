@@ -31,7 +31,7 @@ The area occupied by material on a single day may differ from the area relevant 
 
 ## Studies and practical measures
 
-An expert report assesses the installation and air protection requirements. A dispersion study has a different purpose: assessing effects on ambient air. It is not automatically required in every existing-site permitting case.
+An expert report assesses the installation and air protection requirements. A [dispersion study](/en/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) has a different purpose: assessing effects on ambient air. It is not automatically required in every existing-site permitting case.
 
 Suitable measures may include covered storage, controlled handling, road maintenance and dust suppression. Their choice must reflect the material and the permit conditions.
 

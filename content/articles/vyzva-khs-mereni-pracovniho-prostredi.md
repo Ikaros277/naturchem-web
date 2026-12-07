@@ -29,7 +29,7 @@ Pokud rozsah nebo termín vyžaduje vysvětlení, je vhodné požádat KHS o up�
 
 Zaměstnavatel odpovídá za hodnocení rizik, správné podklady ke kategorizaci a plnění uložených požadavků. Zákon č. 258/2000 Sb. rozlišuje zařazování a oznamování druhé kategorie a rozhodování o třetí či čtvrté kategorii. Podrobnosti jednotlivých faktorů stanoví vyhláška č. 432/2003 Sb.
 
-Pro měření k zařazení práce do druhé až čtvrté kategorie platí požadavky § 38 na příslušnou akreditaci nebo autorizaci. Fyzická zátěž a pracovní polohy mohou za stanovených podmínek vyžadovat odlišný způsob odborného hodnocení.
+Pro měření k zařazení práce do druhé až čtvrté kategorie platí požadavky § 38 na příslušnou akreditaci nebo autorizaci. Fyzická zátěž a pracovní polohy mohou za stanovených podmínek vyžadovat odlišný způsob odborného hodnocení. Potřebná měření a jejich využití rozebíráme v přehledu [kategorizace prací](/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 ## Kdy lze využít starší podklady
 

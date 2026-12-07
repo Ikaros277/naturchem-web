@@ -16,7 +16,7 @@ heroImage: "/uploads/poradna-2026/prilohy-eia.webp"
 
 Při posuzování investice se hodnotí vlivy na životní prostředí a veřejné zdraví. U průmyslových areálů a odpadových zařízení bývají důležité hluk, kvalita ovzduší a doprava.
 
-Odborné studie vysvětlují konkrétní vlivy a účinek navržených opatření. Rozsah příloh závisí na typu záměru, lokalitě a fázi posuzování.
+Odborné studie vysvětlují konkrétní vlivy a účinek navržených opatření. Rozsah příloh závisí na typu záměru, lokalitě a fázi posuzování. Kdy se zpracovává a jaké podklady potřebujete, uvádíme v přehledu [rozptylových studií](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/).
 
 ## Co jednotlivé podklady objasní
 
@@ -40,6 +40,10 @@ Investor potřebuje vědět, jaká opatření mají být součástí projektu a 
 Přesun hlučného zařízení, jiný výduch, noční provoz nebo vyšší kapacita mohou změnit vliv záměru. Při změně projektu je proto vhodné ověřit použitelnost již připravených studií.
 
 U více zpracovatelů pomáhá koordinace: jednotlivé podklady mají popisovat stejný provoz. Tu řeší odborný tým s projektantem a investorem.
+
+### Jeden scénář dopravy pro více studií
+
+Při rozšíření výrobního areálu si například nechte společně potvrdit počty jízd, trasy a období, ve kterých bude probíhat zásobování. Pohyb uvnitř areálu a příjezd po veřejné komunikaci mohou mít odlišný význam pro obě studie. Pokud hlukové hodnocení pracuje s noční nakládkou a rozptylové výpočty dostanou jiný plán směn, nelze závěry bez kontroly vztáhnout ke stejné variantě. U změn zapisujte datum a dotčené podklady, ať investor ví, kterou verzi dokumentace předložit.
 
 ## Co zajistí NATURCHEM
 

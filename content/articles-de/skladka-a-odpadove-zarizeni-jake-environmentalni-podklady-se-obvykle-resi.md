@@ -32,7 +32,7 @@ Die Abfallgenehmigung deckt nicht automatisch sämtliche Bereiche ab. Eine integ
 
 ## Beschwerden und Änderungen
 
-Geruch oder Staub können mit Material, Lagerdauer, Umschlag oder Fahrwegen zusammenhängen. Maßnahmen richten sich nach Ursache und Bescheid.
+Geruch oder Staub können mit Material, Lagerdauer, Umschlag oder Fahrwegen zusammenhängen. Maßnahmen richten sich nach Ursache und Bescheid. Zur Lärmbeurteilung: [Recyclinganlagen: Lärm und Staub](/de/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/).
 
 Neue Abfallarten, höhere Kapazität oder andere Behandlung können Genehmigungsänderungen und Studien erfordern. Bei IPPC-Anlagen sind geplante umweltrelevante Änderungen der Regionalbehörde zu melden.
 

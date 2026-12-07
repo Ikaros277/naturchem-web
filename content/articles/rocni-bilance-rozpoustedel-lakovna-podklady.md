@@ -35,6 +35,12 @@ Pro vedení lakovny může být přehled užitečný i při porovnání výrobn�
 | Společné zásoby více provozů | Je potřeba správné přiřazení |
 | Změna odsávání nebo odlučování | Mění se relevantní výstupy a provozní podmínky |
 
+### Společný sklad lakovny a údržby
+
+Pokud sklad vydává stejné ředidlo pro lakování i pro údržbu strojů, sepište odděleně výdeje pro jednotlivé činnosti a uveďte, jak je lze doložit. Přiložte bezpečnostní listy pro používané výrobky a u evidence skladových pohybů rozlište převody, vratky a skutečné použití. Údaj o hmotnosti celého přípravku nelze bez znalosti jeho složení považovat za hmotnost rozpouštědla.
+
+Při výměně výrobku během roku pomůže údaj o datu změny a identifikace staré i nové směsi. Výstupy lze pak spojit s odpovídajícím provozem a zpracovatel ví, kterou verzi podkladů použít. Neznámé složení nebo chybějící část evidence je vhodné označit k dořešení.
+
 ## Proč se rozlišují TOC a VOC
 
 TOC vyjadřuje celkový organický uhlík. VOC označuje těkavé organické látky. Při použití výsledku měření pro odpovídající bilanci nebo poplatkové údaje je nutné respektovat příslušný způsob vyjádření a pravidla přepočtu.
@@ -43,7 +49,7 @@ Zpracovatel posoudí dokumentaci k výrobkům, měření a skutečnému provozu.
 
 ## Dopad změn lakovny na bilanci
 
-Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření.
+Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření. K navazujícímu povolování: [Lakovna: emise VOC a povolení](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 U NATURCHEMu připravíme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci pro ISPOP](/sluzby/ispop/) podle Vašeho zdroje.
 

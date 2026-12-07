@@ -34,11 +34,11 @@ A sound enclosure may also alter ventilation requirements. Acoustic and technica
 
 ## A useful design assessment
 
-A noise study uses suitable source data to assess the actual layout. Where data is uncertain, the limitation should be clear so the investor can obtain additional information or compare alternatives.
+A noise study uses suitable source data to assess the actual layout. Where data is uncertain, the limitation should be clear so the investor can obtain additional information or compare alternatives. Compare the scope and purpose of a [noise study and a noise measurement](/en/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 After installation, measurement may be needed to verify the actual condition or meet an authority requirement.
 
-We assess manufacturer information and prepare noise studies for the intended installation under Czech requirements.
+We assess manufacturer information and prepare noise studies for the intended installation under Czech requirements. Further guidance on noise: [Heat pump and HVAC noise assessment](/en/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/).
 
 [Noise studies: request an assessment](/en/kontakt/#poptavkovy-formular) · [Noise studies](/en/sluzby/hlukove-studie/).
 

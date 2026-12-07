@@ -18,7 +18,7 @@ Provozovatel potřebuje znát zařazení zdroje, povolené podmínky a způsob k
 
 ## Kdy je potřeba povolení
 
-U běžné aplikace nátěrových hmot podle kódu 9.8 je rozhodnou hranicí **celková projektovaná spotřeba organických rozpouštědel 0,6 t za rok a více**. Některé činnosti, například přestříkávání vozidel nebo práškové lakování, mají vlastní zařazení.
+U běžné aplikace nátěrových hmot podle kódu 9.8 je rozhodnou hranicí **celková projektovaná spotřeba organických rozpouštědel 0,6 t za rok a více**. Některé činnosti, například přestříkávání vozidel nebo [práškové lakování](/poradna/praskova-lakovna-povoleni/), mají vlastní zařazení.
 
 Množství spotřebované barvy a množství rozpouštědel jsou odlišné údaje. Při posouzení se vychází ze složení výrobků a projektovaných parametrů. Zohledňují se také pravidla sčítání zařízení v provozovně.
 
@@ -33,7 +33,7 @@ Vyjmenovaný zdroj potřebuje povolení provozu. To určuje konkrétní emisní,
 | Provozní evidence | Jak probíhala výroba, spotřeby a předepsané kontroly |
 | Provozní řád | Jaké závazné podmínky a provozní opatření se mají dodržovat |
 
-Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. U lakovny s více odtahy je důležité správně určit jejich vztah k jednotlivým částem výroby.
+Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. U lakovny s více odtahy je důležité správně určit jejich vztah k jednotlivým částem výroby. Podrobněji k emisím: [Bilance rozpouštědel v lakovně: kdy ji řešit](/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/).
 
 ## Co řeší filtrace
 

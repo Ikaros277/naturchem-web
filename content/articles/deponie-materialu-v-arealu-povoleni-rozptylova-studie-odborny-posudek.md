@@ -35,15 +35,20 @@ U příslušných otevřených deponií se ověřuje kód 12.1 a hranice projekt
 
 Odborný posudek hodnotí zdroj a podmínky provozu. Rozptylová studie posuzuje příspěvek emisí ke kvalitě ovzduší v okolí. Jejich potřeba se odvíjí od zákona a konkrétního řízení.
 
+Při rozšiřování areálu zakreslete **celou projektovanou plochu deponie**, včetně části určené ke skladování, kde právě žádný materiál neleží. Oddělte sklady sypkého materiálu od ostatních ploch a vyznačte, kde a jak probíhá přesyp a nakládka. K plánu připojte druhy materiálu a běžné trasy nákladních aut. Zpracovatel může porovnat dopad nového uspořádání i v případě, že se množství skladovaného materiálu nemění.
+
 ## Jak řešit prašnost
 
 Vhodná opatření mohou zahrnovat zakrytí citlivých materiálů, úpravu manipulace, skrápění nebo čištění komunikací. Volba musí odpovídat provozu i charakteru materiálu.
 
 Pokud se opatření stane součástí závazných podmínek, je potřeba zajistit jeho provádění a požadované záznamy. Při opakovaných potížích je vhodné vyhodnotit zdroj úniku a účinnost dosavadního řešení.
 
+Pokud se podněty objevují zejména za sucha při odjezdu vozidel, začněte prověřením pojezdů a výjezdu z areálu. Šíření prachu z povrchu komunikace vyžaduje jiné řešení než úlet přímo z hromady sypkého materiálu.
+
 Zpracujeme [odborný posudek](/sluzby/odborne-posudky/), [rozptylovou studii](/sluzby/rozptylove-studie/) a navazující podklady. [Pošlete nám popis situace a dostupná povolení](/kontakt/).
 
 ### Právní podklady
 
 - [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) a [vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415).
+- [MŽP: výklad kódu 12.1 a vymezení ploch deponií](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf).
 - [Zákon č. 541/2020 Sb., o odpadech](https://e-sbirka.gov.cz/sb/2020/541), pokud jde o nakládání s odpady.

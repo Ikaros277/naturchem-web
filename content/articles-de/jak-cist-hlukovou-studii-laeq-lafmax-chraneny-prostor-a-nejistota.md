@@ -34,7 +34,7 @@ Quelldaten und Modellannahmen beeinflussen das Ergebnis. Schallleistung und Scha
 
 ## Unsicherheit und tatsächlicher Betrieb
 
-Prognosewerte hängen von Eingaben und Beurteilungsansatz ab. Messunsicherheit betrifft Messergebnisse und wird nach der einschlägigen Methode behandelt. Sie ist kein frei wählbarer Abzug des Betreibers.
+Prognosewerte hängen von Eingaben und Beurteilungsansatz ab. Messunsicherheit betrifft Messergebnisse und wird nach der einschlägigen Methode behandelt. Sie ist kein frei wählbarer Abzug des Betreibers. Eine Gegenüberstellung zeigt, wann eine [Lärmstudie oder eine Lärmmessung](/de/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/) sinnvoll ist.
 
 Spätere Anlagenänderungen können eine Überprüfung der Studie erfordern. Wird nach Installation eine Verifizierung verlangt, beurteilt eine Messung den tatsächlichen Betriebszustand.
 

@@ -21,7 +21,7 @@ Měření se uplatní tam, kde je potřebné ke spolehlivému hodnocení expozic
 
 ## Co se při měření zjišťuje
 
-Laboratoř posuzuje konkrétní látky a pracovní činnosti. V lakovně mohou být důležitá rozpouštědla, při svařování například složky svářečského aerosolu a vznikající plyny. Rozhoduje skutečná technologie i používané materiály.
+Laboratoř posuzuje konkrétní látky a pracovní činnosti. V lakovně mohou být důležitá rozpouštědla, při svařování například složky svářečského aerosolu a vznikající plyny. Rozhoduje skutečná technologie i používané materiály. U [rozpouštědel na pracovišti](/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/) je užitečné popsat zvlášť běžnou výrobu a krátké činnosti, například čištění zařízení.
 
 | Údaj ve výsledku | Co znamená pro provoz |
 | --- | --- |
@@ -46,9 +46,9 @@ Výsledek měření ovzduší se vztahuje k inhalační expozici. Možný kontak
 
 ## Opatření ke snížení expozice
 
-Navazující opatření vycházejí z příčiny: může jít o úpravu odsávání, uzavření procesu, náhradu výrobku nebo změnu organizace práce. Zaměstnavatel současně řeší potřebnou ochranu zaměstnanců a návaznost na kategorizaci a pracovnělékařské služby. Po provedení opatření se podle situace ověřuje jejich účinnost.
+Navazující opatření vycházejí z příčiny: může jít o úpravu odsávání, uzavření procesu, náhradu výrobku nebo změnu organizace práce. Zaměstnavatel současně řeší potřebnou ochranu zaměstnanců a návaznost na kategorizaci a pracovnělékařské služby. Po provedení opatření se podle situace ověřuje jejich účinnost. Příklad provozu, kde je nutné oddělit pracovní ovzduší od emisí do okolí, uvádíme v přehledu k [galvanovnám](/poradna/galvanovna-povoleni-provozu/).
 
-Pro první posouzení využijeme popis práce, bezpečnostní listy a případný požadavek KHS. Zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a vysvětlíme, k jakým rozhodnutím lze výsledky využít.
+Pro první posouzení využijeme popis práce, [bezpečnostní listy](/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) a případný požadavek KHS. Zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a vysvětlíme, k jakým rozhodnutím lze výsledky využít.
 
 [Poptat měření chemických látek](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

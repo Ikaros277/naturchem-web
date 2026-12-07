@@ -22,7 +22,7 @@ The assessment requires suitable source information and a clear scenario. Its co
 
 Measurement can support an approval requirement, investigate a complaint or verify the effect of a noise-control measure. It should represent the conditions relevant to the assessment.
 
-Workplace noise and noise reaching neighbouring homes have different purposes and criteria under Czech legislation.
+[Workplace noise](/en/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/) and noise reaching neighbouring homes have different purposes and criteria under Czech legislation.
 
 ## Typical situations
 
@@ -39,7 +39,7 @@ A permit or authority request can define the evidence required in a particular c
 
 Different equipment, more units or night operation can affect the validity of an earlier conclusion. Review the changed scenario before relying on the previous document.
 
-We prepare noise studies, conduct measurements and explain which output addresses your situation.
+We prepare noise studies, conduct measurements and explain which output addresses your situation. Further guidance on noise: [Reading a noise study: results and scope](/en/poradna/jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota/).
 
 [Discuss the right assessment](/en/kontakt/#poptavkovy-formular) · [Noise studies](/en/sluzby/hlukove-studie/).
 

@@ -17,10 +17,19 @@ import type { serviceGroups as serviceGroupsCs } from "@/lib/service-groups";
 import { useAccordionHashOpen } from "@/lib/use-accordion-hash-open";
 import { partitionServiceCatalog } from "@/lib/service-catalog";
 
-const catalogCopy = {
-  cs: { situations: "Kolaudace a nový provoz" },
-  en: { situations: "Occupancy approval and new premises" },
-  de: { situations: "Abnahme und neue Betriebsstätten" },
+const catalogCopy: Record<Locale, { situations: string; shortDescriptions: Record<string, string> }> = {
+  cs: { situations: "Kolaudace a nový provoz", shortDescriptions: {
+    "/mereni-pro-kolaudaci": "Měřicí protokoly pro kolaudaci stavby.",
+    "/mereni-nove-haly": "Pracovní podmínky a kategorizace prací v nové hale."
+  } },
+  en: { situations: "Occupancy approval and new premises", shortDescriptions: {
+    "/mereni-pro-kolaudaci": "Measurement reports for occupancy approval.",
+    "/mereni-nove-haly": "Workplace conditions and work categorisation in a new facility."
+  } },
+  de: { situations: "Abnahme und neue Betriebsstätten", shortDescriptions: {
+    "/mereni-pro-kolaudaci": "Messprotokolle für die Bauabnahme.",
+    "/mereni-nove-haly": "Arbeitsbedingungen und Arbeitskategorisierung in der neuen Halle."
+  } },
 };
 
 const groupIcons: Record<string, ServiceIconKey> = {
@@ -125,7 +134,13 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
           <h2 id="service-situations-heading">{copy.situations}</h2>
           <div>{catalog.situations.map(item => <a key={item.href} href={localizeHref(item.href, locale)}>
             <div className="service-situation-visual"><ServiceCardThumb href={item.href} alt="" sizes="(max-width: 767px) 112px, 240px" /></div>
-            <ServiceIcon href={item.href} size={26} /><span className="service-situation-copy"><strong>{item.title}</strong><small>{item.text}</small></span><span className="service-situation-arrow" aria-hidden="true">↗</span>
+            <ServiceIcon href={item.href} size={26} />
+            <span className="service-situation-copy">
+              <strong>{item.title}</strong>
+              <small className="service-situation-description">{item.text}</small>
+              <small className="service-situation-short">{copy.shortDescriptions[item.href] ?? item.text}</small>
+            </span>
+            <span className="service-situation-arrow" aria-hidden="true">↗</span>
           </a>)}</div>
         </section> : null}
         <nav className="service-category-nav" aria-label={navigation.label}>

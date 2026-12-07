@@ -52,7 +52,7 @@ Při výsledku blízko limitu je vhodné požádat zpracovatele o vysvětlení r
 
 **Jsou opatření součástí závěru?** Příznivý výsledek může být podmíněn konkrétním tlumičem, umístěním nebo omezením režimu. Tyto podmínky je třeba promítnout do realizace.
 
-U NATURCHEMu Vám vysvětlíme výstup [hlukové studie](/sluzby/hlukove-studie/) nebo [měření hluku](/sluzby/mereni-hluku/) v souvislosti s Vaším provozem.
+U NATURCHEMu Vám vysvětlíme výstup [hlukové studie](/sluzby/hlukove-studie/) nebo [měření hluku](/sluzby/mereni-hluku/) v souvislosti s Vaším provozem. S volbou výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 [Posoudit hlukový podklad](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
 

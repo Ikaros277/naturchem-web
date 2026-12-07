@@ -36,7 +36,7 @@ U technologií vypouštějících znečišťující látky se posuzuje zařazen�
 
 Vyjmenované zdroje potřebují povolení a plnění jeho podmínek. Podle režimu se řeší měření nebo výpočty emisí, provozní evidence a související dokumentace.
 
-Měření na výduchu a měření pracovního ovzduší poskytují odlišné informace. Jedno popisuje emise ven, druhé expozici zaměstnanců při jejich práci.
+Měření na výduchu a [měření pracovního ovzduší](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/) poskytují odlišné informace. Jedno popisuje emise ven, druhé expozici zaměstnanců při jejich práci.
 
 ## Kdy přehodnotit dosavadní podklady
 

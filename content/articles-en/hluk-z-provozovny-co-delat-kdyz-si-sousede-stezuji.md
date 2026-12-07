@@ -22,7 +22,7 @@ Keep a short record of the dates, hours and equipment running when disturbances 
 
 ## Measurement or study
 
-A noise measurement documents actual conditions. A study can assess expected effects or compare proposed measures. The appropriate choice follows from the problem and any authority request.
+A noise measurement documents actual conditions. A study can assess expected effects or compare proposed measures. The appropriate choice follows from the problem and any authority request. Further guidance on noise: [Noise controls: selecting useful measures](/en/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 A short recording or phone application can help describe an event, but it does not provide the same evidence as a suitably conducted professional measurement.
 
@@ -37,7 +37,7 @@ A short recording or phone application can help describe an event, but it does n
 
 Any measure should address the source responsible for the relevant effect. Once installed, its performance may need to be checked under representative conditions.
 
-We provide noise measurements and studies, explain the findings and help define suitable further work.
+We provide noise measurements and studies, explain the findings and help define suitable further work. Further guidance on noise: [Night operation: noise risks for industrial sites](/en/poradna/hluk-nocni-provoz-arealu/).
 
 [Noise measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Noise measurements](/en/sluzby/mereni-hluku/).
 

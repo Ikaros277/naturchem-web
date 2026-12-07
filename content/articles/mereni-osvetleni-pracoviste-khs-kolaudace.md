@@ -26,7 +26,7 @@ U ověření elektrického osvětlení podle § 45a odst. 4 se po realizaci prov
 - instalované typy a rozmístění svítidel se prokazatelně shodují s návrhem;
 - vypočtená udržovaná osvětlenost dosahuje alespoň 1,2násobku normou požadované hodnoty pro konkrétní úkol a činnost.
 
-Jde o vymezenou možnost ověření elektrického osvětlení, nikoli o obecnou výjimku ze všech požadavků na osvětlení. Denní osvětlení a prostory bez trvalé práce mají vlastní pravidla. Způsob splnění konkrétní podmínky úřadu je vhodné vyjasnit předem.
+Jde o vymezenou možnost ověření elektrického osvětlení, nikoli o obecnou výjimku ze všech požadavků na osvětlení. Denní osvětlení a prostory bez trvalé práce mají vlastní pravidla. Způsob splnění konkrétní podmínky úřadu je vhodné vyjasnit předem. Pokud připravujete podklady pro celou halu, využijte [přehled měření pro její kolaudaci](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
 
 ## Co může změnit výsledek
 
@@ -37,7 +37,7 @@ Jde o vymezenou možnost ověření elektrického osvětlení, nikoli o obecnou 
 | Přesun stolu | Jiná osvětlenost a odlesky |
 | Jiná regulace | Odlišné podmínky během práce |
 
-Při posouzení je podstatný dokončený stav a skutečné pracovní úkoly. Projektant může před realizací ověřit navrhované úpravy; měření následně poskytne údaje o příslušném provedení.
+Při posouzení je podstatný dokončený stav a skutečné pracovní úkoly. Projektant může před realizací ověřit navrhované úpravy; měření následně poskytne údaje o příslušném provedení. Pro haly s regály navazuje praktický přehled [osvětlení skladu a expedice](/poradna/mereni-osvetleni-skladu-regaly-expedice/).
 
 *Příklad: dodavatel při montáži osadil jiná svítidla.* Vyžádejte si jejich přesné označení, skutečné rozmístění a aktuální výpočet. Původní návrh s odlišnými svítidly shodu nedokládá. Ujasněte si s projektantem, zda aktualizovat návrh a které pracovní plochy bude potřeba po dokončení ověřit.
 
@@ -45,7 +45,7 @@ Při posouzení je podstatný dokončený stav a skutečné pracovní úkoly. Pr
 
 Podle příčiny může pomoci doplnění místního světla, jiná regulace, údržba svítidel nebo změna rozmístění. Rozsáhlejší nesoulad může vyžadovat úpravu světelnětechnického návrhu. Vhodné je zaměřit zásah na konkrétní nevyhovující plochy a úkoly.
 
-Měření osvětlenosti a rovnoměrnosti má svůj rozsah. Posouzení oslnění, blikání nebo nouzového osvětlení je třeba vymezit podle příslušného účelu; nelze je automaticky odvozovat z jediného měření luxů.
+Měření osvětlenosti a rovnoměrnosti má svůj rozsah. Posouzení oslnění, blikání nebo nouzového osvětlení je třeba vymezit podle příslušného účelu; nelze je automaticky odvozovat z jediného měření luxů. Co prověřit v jednotlivých situacích, uvádíme v přehledu [nedostatečného osvětlení na pracovišti](/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 
 U NATURCHEMu zajistíme [měření osvětlení](/sluzby/mereni-osvetleni/). Pro první vymezení služby využijeme popis činností, půdorys a případný požadavek úřadu.
 

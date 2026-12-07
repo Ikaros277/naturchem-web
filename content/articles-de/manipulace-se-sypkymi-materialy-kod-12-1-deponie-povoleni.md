@@ -22,7 +22,7 @@ Entscheidend ist der für dieselbe Tätigkeit vorgesehene Bereich. Klären Sie b
 
 ## Bestehende Betriebe und Fristen
 
-Für bestehende, neu gelistete Quellen endete die Übergangsfrist für den Genehmigungsantrag am 1. März 2026. Eine noch ungeklärte Genehmigungslage ist zu bearbeiten.
+Für bestehende, neu gelistete Quellen endete die Übergangsfrist für den Genehmigungsantrag am 1. März 2026. Eine noch ungeklärte Genehmigungslage ist zu bearbeiten. Zum weiteren Genehmigungsverfahren: [Materiallager: Luft und Genehmigung](/de/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
 
 Davon zu unterscheiden ist die Frist 1. März 2027 für bestimmte Ergänzungen von Genehmigungsinhalten.
 
@@ -35,7 +35,7 @@ Davon zu unterscheiden ist die Frist 1. März 2027 für bestimmte Ergänzungen v
 | Fahrverkehr | Wegepflege und Reinigung |
 | Trockenheit und Wind | Geeignete Einschränkungen oder Staubbindung |
 
-Die Maßnahme muss zu Material und Standort passen. Gutachten- und Studienbedarf richtet sich nach dem Verfahren. Eine Ausbreitungsstudie ist nicht bei jeder Bestandsgenehmigung automatisch erforderlich.
+Die Maßnahme muss zu Material und Standort passen. Gutachten- und Studienbedarf richtet sich nach dem Verfahren. Eine Ausbreitungsstudie ist nicht bei jeder Bestandsgenehmigung automatisch erforderlich. Weitere Hinweise: [Mindestabstände für Emissionsquellen](/de/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
 Wir prüfen die Einstufung und erstellen passende Genehmigungsunterlagen.
 

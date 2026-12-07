@@ -20,7 +20,7 @@ Electronic notification of a one-off emission test and submission of its report 
 | Authorised measurement | Authorised measuring organisation |
 | Submission of results and report | Authorised person under the applicable rules |
 
-The operator notifies the measurement date through ISPOP at least **five working days in advance**. The day of notification and the measurement day are not counted in this interval.
+The operator [notifies the measurement date](/en/poradna/ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba/) through ISPOP at least **five working days in advance**. The day of notification and the measurement day are not counted in this interval.
 
 The authorised person submits the results and protocol within **60 days of the measurement**, using the applicable electronic reporting procedure. MŽP's guidance explains the transition to electronic submissions; the relevant transitional period has already ended.
 

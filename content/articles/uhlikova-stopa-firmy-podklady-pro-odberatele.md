@@ -59,7 +59,7 @@ U pronajatých zařízení a sdílených provozů záleží na vymezení organiz
 
 Přehled zdrojů emisí poskytuje obchodnímu oddělení podklad pro odpovědi zákazníkům. Vedení firmy pomáhá zaměřit úsporná opatření na významné položky. Výstup má srozumitelně uvádět, co zahrnuje, k jakému období se vztahuje a odkud pocházejí údaje.
 
-U NATURCHEMu zpracujeme [výpočet uhlíkové stopy a emisní podklady](/sluzby/ghg-overovani/) podle jejich účelu. Pro první posouzení postačí požadavek odběratele a stručný popis firmy. Nezávislé akreditované ověřování EU ETS neposkytujeme.
+U NATURCHEMu zpracujeme [výpočet uhlíkové stopy a emisní podklady](/sluzby/ghg-overovani/) podle jejich účelu. Pro první posouzení postačí požadavek odběratele a stručný popis firmy. Nezávislé akreditované ověřování EU ETS neposkytujeme. Pokud zároveň řešíte regulovaný emisní obchod, jeho pravidla shrnujeme zvlášť v [přehledu povinností EU ETS](/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/).
 
 [Posoudit požadavek na uhlíkovou stopu](/kontakt/#poptavkovy-formular).
 

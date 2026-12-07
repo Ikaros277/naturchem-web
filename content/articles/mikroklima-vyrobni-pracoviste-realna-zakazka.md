@@ -20,7 +20,7 @@ Měření mikroklimatu poskytuje údaje o prostředí. Hodnocení tepelné zát�
 
 ## Povinnosti zaměstnavatele
 
-Nařízení vlády č. 361/2007 Sb. upravuje hodnocení zátěže teplem a příslušná ochranná opatření. Podle podmínek mohou zahrnovat technické úpravy, režim práce a bezpečnostních přestávek i ochranné nápoje. Uplatnit se může také kategorizace prací podle vyhlášky č. 432/2003 Sb.
+Nařízení vlády č. 361/2007 Sb. upravuje hodnocení [zátěže teplem](/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/) a příslušná ochranná opatření. Podle podmínek mohou zahrnovat technické úpravy, režim práce a bezpečnostních přestávek i ochranné nápoje. Uplatnit se může také kategorizace prací podle vyhlášky č. 432/2003 Sb.
 
 Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údržbě, opravám a dalším činnostem skutečně vykonávaným u zařízení.
 
@@ -31,6 +31,12 @@ Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údr
 **Oděv je nutný kvůli jinému riziku.** Ochranný oděv může ovlivnit odvádění tepla. Jeho účel a používání se proto zohledňují společně s prostředím.
 
 **Potíže vznikají jen při určité zakázce.** Může jít o odlišnou teplotu formy, dobu údržby nebo náročnější manipulaci. Pro posouzení je užitečné popsat běžně se opakující varianty práce.
+
+### Údržba po skončení výrobní série
+
+Při běžné obsluze stojí zaměstnanec mimo dosah nejteplejších povrchů. Údržbář po odstavení stroje pracuje blízko ještě teplé formy, v pracovním oděvu a s nářadím. Teplota u stanoviště obsluhy proto nepopíše podmínky údržby. V zadání rozlište obě činnosti a uveďte, kdy se forma zpřístupňuje, jak dlouho u ní pracovník pobývá a kde tráví zbytek směny.
+
+Zásah může probíhat za odlišných podmínek po dlouhé výrobní sérii než při krátké zkoušce. Pro posouzení je důležité vědět, která situace se během běžné práce vyskytuje. Jestliže už máte protokol, porovnejte jeho popis práce s nynějšími úkony. Z výsledku pak lze určit, kterému místu nebo činnosti věnovat pozornost a zda má smysl například prověřit odstínění nebo změnit organizaci práce bez zásahu do bezpečného odstavení stroje.
 
 ## Jaké opatření může pomoci
 

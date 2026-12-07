@@ -14,7 +14,7 @@ An air protection expert report assesses the proposed technology and the conditi
 
 ## When it may be required
 
-New listed sources and certain changes can require a report. The Act provides exceptions, including defined permit-amendment situations. The exact source, capacity and change determine the requirement.
+New listed sources and certain changes can require a report. The Act provides exceptions, including defined permit-amendment situations. The exact source, capacity and change determine the requirement. For the related permitting steps: [Expert reports for source changes](/en/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/).
 
 A dispersion study is a separate document assessing effects on ambient air. One document does not automatically replace the other.
 
@@ -34,7 +34,7 @@ The report should correspond to the technology and operating scenario for which 
 
 ## Existing facilities
 
-Replacement equipment, different raw materials or higher capacity may affect an earlier report. Existing permits and studies help determine which parts remain applicable.
+Replacement equipment, different raw materials or higher capacity may affect an earlier report. Existing permits and studies help determine which parts remain applicable. For the related permitting steps: [Air reports and studies: costs](/en/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).
 
 A clear assessment can also identify design requirements before installation, such as suitable emission-control arrangements and future measurement access.
 

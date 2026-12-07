@@ -43,6 +43,10 @@ Při volbě umístění je důležitý odvod spalin vůči oknům, nasávání v
 
 Posouzení během projektu umožní koordinovat akustická opatření, výfuk i případné měřicí místo. Pozdější změny hotové instalace mohou být stavebně náročné.
 
+### Pravidelná zkouška v blízkosti obytné zástavby
+
+Do zadání uveďte typický čas zkoušky, přibližný režim chodu a to, zda mohou běžet současně další motory. K technickému listu přiložte půdorys s výfukem, větracími otvory a nejbližšími budovami. Akustický návrh pak může odlišit hluk přes opláštění od šíření otevřenou cestou, například větrací mřížkou. V evidenci provozu rozlišujte plánované zkoušky a skutečné výpadky, aby bylo jasné, jak k celkovým provozním hodinám došlo.
+
 ## Pomoc s přípravou a provozem
 
 Posoudíme povinnosti dieselagregátu, zpracujeme potřebné [hlukové studie](/sluzby/hlukove-studie/) a podklady ochrany ovzduší. Zajišťujeme také [měření emisí dieselagregátů](/mereni-emisi-dieselagregat/) tam, kde je potřebné. [Pro konzultaci nám pošlete technický list a situaci umístění](/kontakt/).

@@ -832,7 +832,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     description:
       "Autorizované měření expozice diisokyanátům na pracovištích: MDI, TDI, HDI a další. Osobní i stacionární odběry pro KHS, kategorizaci prací a opatření ke snížení expozice.",
     intro:
-      "PUR pěny, lakování nebo lepení s izokyanáty? Změříme expozici **MDI, TDI, HDI** a dalším diisokyanátům v reálném provozu — protokol pro **KHS** a **kategorizaci prací**.",
+      "Měříme expozici diisokyanátům (**MDI, TDI, HDI** a dalším) při práci s PUR pěnami, laky a lepidly. Výsledky zpracujeme do protokolu pro **kategorizaci prací** nebo podle požadavku **KHS**.",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [

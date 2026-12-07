@@ -21,7 +21,7 @@ Wählen Sie die Maßnahme nach Schallquelle und Übertragungsweg. Eine Einhausun
 | Schallaustritt aus der Halle | Tore, Öffnungen und Gebäudeübertragung |
 | Verladung | Organisation oder andere Technik |
 
-Die Wirkung hängt von Anordnung, Frequenzen und Immissionsort ab. Lüftung, Sicherheit und Wartung müssen möglich bleiben.
+Die Wirkung hängt von Anordnung, Frequenzen und Immissionsort ab. Lüftung, Sicherheit und Wartung müssen möglich bleiben. Zur Lärmbeurteilung: [Lärmbeschwerden: Ursachen und Maßnahmen](/de/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/).
 
 ## Vor dem Einbau beurteilen
 

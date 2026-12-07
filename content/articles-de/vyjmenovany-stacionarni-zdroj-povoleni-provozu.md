@@ -14,7 +14,7 @@ Eine gelistete stationäre Quelle gehört nach den einschlägigen Kriterien zu A
 
 ## Was die Einstufung bestimmt
 
-Verfahren, Auslegungskapazität, Brennstoff oder Lösemittelverbrauch können relevant sein. Bei mehreren Geräten gelten gegebenenfalls Zusammenrechnungsregeln.
+Verfahren, Auslegungskapazität, Brennstoff oder Lösemittelverbrauch können relevant sein. Bei mehreren Geräten gelten gegebenenfalls Zusammenrechnungsregeln. Weitere Hinweise: [Quellen zusammenrechnen: Kapazitätsregeln](/de/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/).
 
 Für die Einstufung vergleichen Sie den tatsächlichen Prozess und die Auslegungskapazität mit den Kriterien der Quellenliste.
 

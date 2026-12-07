@@ -14,7 +14,7 @@ A written KHS request identifies what the Czech public health authority needs cl
 
 ## What the request may concern
 
-Job categorisation, changed conditions, a new workplace or an inspection can lead to different measurement needs. The original wording and specified deadline help define the commission.
+[Job categorisation](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/), changed conditions, a new workplace or an inspection can lead to different measurement needs. The original wording and specified deadline help define the commission.
 
 | Information | Its relevance |
 | --- | --- |

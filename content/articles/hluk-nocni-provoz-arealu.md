@@ -38,6 +38,8 @@ Před zavedením noční směny umožní hluková studie prověřit zamýšlený
 
 U existujícího areálu slouží měření k ověření reálného stavu. Podmínky měření musí odpovídat posuzovanému nočnímu provozu. Odborný postup a potřebné provozní součinnosti stanoví laboratoř.
 
+Při plánování expedice do noci zakreslete rampu, pohyb vozidel a chladicí jednotky, které běží v době nakládky. Uveďte, které činnosti probíhají ve stejnou dobu. Zpracovatel může porovnat například variantu s přesunem nakládky na odvrácenou stranu objektu a variantu se změnou časů. Jestliže návrh počítá se zavřenými vraty, ověřte předem, že je takový režim při nakládce a větrání opravdu proveditelný.
+
 ## Opatření ke snížení nočního hluku
 
 - **Nepřetržitý provoz chlazení.** Prověřte potřebný výkon a dostupný noční režim v souladu s požadavky technologie.
@@ -45,7 +47,7 @@ U existujícího areálu slouží měření k ověření reálného stavu. Podm�
 - **Hluk při nakládce.** Pomoci může změna místa, povrchu nebo doby nakládky.
 - **Tónová složka hluku zařízení.** Posouzení může ukázat potřebu údržby, jiného uložení nebo konkrétní akustické úpravy.
 
-Volba opatření vychází z příspěvku zdrojů u dotčených chráněných prostor. Po realizaci může být potřebné ověřit výsledek.
+Volba opatření vychází z příspěvku zdrojů u dotčených chráněných prostor. Po realizaci může být potřebné ověřit výsledek. K posouzení hluku: [Protihluková opatření v provozu](/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 Zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a zajistíme [měření hluku](/sluzby/mereni-hluku/) podle situace Vašeho areálu.
 

@@ -31,7 +31,7 @@ Dokumenty musí umožnit jednoznačné přiřazení ke zdroji a výduchu. U vět
 
 ## Kde vznikají nesoulady
 
-Při postupné modernizaci se může změnit filtr, surovina nebo kapacita, zatímco starší povolení popisuje původní zařízení. Podobně mohou chybět návazné změny provozního řádu a rozsahu měření.
+Při postupné modernizaci se může změnit filtr, surovina nebo kapacita, zatímco starší povolení popisuje původní zařízení. Podobně mohou chybět návazné změny [provozního řádu](/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/) a rozsahu měření.
 
 Pokud takovou situaci zjistíte, je vhodné odborně posoudit její dopad a připravit odpovídající nápravu. Úprava dokumentace musí vycházet ze skutečného stavu a pravdivých údajů.
 

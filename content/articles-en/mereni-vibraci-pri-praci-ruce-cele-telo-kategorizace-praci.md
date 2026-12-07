@@ -23,7 +23,7 @@ The work performed, equipment condition, surfaces and exposure duration influenc
 
 ## Employer duties in Czechia
 
-The noise and vibration regulation sets exposure requirements. Results can support risk assessment and statutory job categorisation.
+The noise and vibration regulation sets exposure requirements. Results can support risk assessment and statutory [job categorisation](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 Protective measures may include equipment selection, maintenance, suitable seats, improved travel surfaces and work organisation. The most useful measure depends on the source of exposure.
 

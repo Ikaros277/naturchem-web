@@ -12,7 +12,7 @@ topic: "Legislativa"
 heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-1-.webp"
 ---
 
-Při přípravě souhrnné provozní evidence se propojují údaje z výroby, měření a povolení. Nesrovnalost často vzniká tím, že dokumenty popisují různá období nebo používají jiné označení zařízení. Její vyjasnění pomáhá správně ohlásit skutečný provoz.
+Při přípravě [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) se propojují údaje z výroby, měření a povolení. Nesrovnalost často vzniká tím, že dokumenty popisují různá období nebo používají jiné označení zařízení. Její vyjasnění pomáhá správně ohlásit skutečný provoz.
 
 ## Kdo SPE ohlašuje
 

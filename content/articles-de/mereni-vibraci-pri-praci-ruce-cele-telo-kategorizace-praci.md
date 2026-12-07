@@ -23,7 +23,7 @@ Tätigkeit, Gerätezustand, Untergrund und Dauer beeinflussen das Ergebnis. Kata
 
 ## Pflichten in Tschechien
 
-Die Lärm- und Vibrationsverordnung regelt die Expositionsanforderungen. Ergebnisse unterstützen Gefährdungsbeurteilung und gesetzliche Arbeitseinstufung.
+Die Lärm- und Vibrationsverordnung regelt die Expositionsanforderungen. Ergebnisse unterstützen Gefährdungsbeurteilung und gesetzliche Arbeitseinstufung. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 Maßnahmen können Geräteauswahl, Wartung, passende Sitze, bessere Fahrwege und Organisation umfassen. Entscheidend ist die konkrete Belastungsursache.
 

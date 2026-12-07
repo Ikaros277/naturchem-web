@@ -14,7 +14,7 @@ Welding can generate fumes containing different substances according to the proc
 
 ## Workplace exposure
 
-A general dust result may not describe every relevant metal or process-generated gas. Material information and the welding method help identify the substances requiring assessment.
+A general dust result may not describe every relevant metal or process-generated gas. Material information and the welding method help identify the substances requiring assessment. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 Extraction near the task, its condition and the surrounding work layout influence exposure. Nearby employees may also be affected.
 
@@ -37,7 +37,7 @@ If work moves from uncoated stock to coated parts or into a fabricated enclosure
 
 Grinding and other associated tasks can introduce additional dust and noise.
 
-We arrange workplace measurements and related air protection assessments. The scope follows the actual materials, processes and purpose of the evidence.
+We arrange workplace measurements and related air protection assessments. The scope follows the actual materials, processes and purpose of the evidence. Related guidance: [Workplace dust: fractions, silica and protection](/en/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

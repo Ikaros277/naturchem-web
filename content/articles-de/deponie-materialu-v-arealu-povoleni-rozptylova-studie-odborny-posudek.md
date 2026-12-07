@@ -31,7 +31,7 @@ Die an einem einzelnen Tag belegte Fläche kann von der rechtlich maßgeblichen 
 
 ## Unterlagen und Maßnahmen
 
-Ein Fachgutachten beurteilt die Anlage und Luftreinhalteanforderungen. Eine Ausbreitungsstudie untersucht die Auswirkungen auf die Umgebungsluft. Sie ist bei der Genehmigung bestehender Flächen nicht automatisch in jedem Fall erforderlich.
+Ein Fachgutachten beurteilt die Anlage und Luftreinhalteanforderungen. Eine [Ausbreitungsstudie](/de/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) untersucht die Auswirkungen auf die Umgebungsluft. Sie ist bei der Genehmigung bestehender Flächen nicht automatisch in jedem Fall erforderlich.
 
 Mögliche Maßnahmen sind geschützte Lagerung, angepasster Umschlag, Wegepflege und Staubbindung. Entscheidend sind Materialeigenschaften und Genehmigungsbedingungen.
 

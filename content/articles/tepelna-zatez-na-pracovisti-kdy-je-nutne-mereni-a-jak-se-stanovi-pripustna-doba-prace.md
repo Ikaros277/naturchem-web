@@ -46,7 +46,7 @@ Termín musí odpovídat posuzovanému problému. Letní přehřívání a celor
 
 **Ventilátor nepřinesl očekávanou úlevu.** Příčinou může být sálání nebo přívod teplého vzduchu. Vhodnější může být izolace zdroje, clona či místní chlazení.
 
-**Horko se týká jen části haly.** Opatření lze zaměřit na konkrétní pracovní místa a činnosti. Výsledek musí odpovídat pohybu zaměstnanců během směny.
+**Horko se týká jen části haly.** Opatření lze zaměřit na konkrétní pracovní místa a činnosti. Výsledek musí odpovídat pohybu zaměstnanců během směny. Související přehled: [Mikroklima na pracovišti: horko, chlad a průvan](/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
 
 ## Jaké řešení může navazovat
 

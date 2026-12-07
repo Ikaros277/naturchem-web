@@ -40,11 +40,11 @@ U již existujícího zdroje nově zařazeného mezi vyjmenované mohou platit o
 | Plocha stavební firmy | Stálý areál a staveniště podle stavebního zákona |
 | Starší povolení | Rozsah skutečně povolených činností |
 
-Návaznost na jiné kódy přílohy č. 2 se posuzuje před přípravou nové žádosti. Zákonné povinnosti vycházejí z příslušného zařazení a rozhodnutí, nikoli z názvu plochy v interní evidenci.
+Návaznost na jiné kódy přílohy č. 2 se posuzuje před přípravou nové žádosti. Zákonné povinnosti vycházejí z příslušného zařazení a rozhodnutí, nikoli z názvu plochy v interní evidenci. Související povinnosti: [Minimální vzdálenosti zdrojů: prach a zápach](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
 ## Prašnost při běžném provozu
 
-Úniky vznikají při manipulaci, pojezdech a působení větru. Vhodná opatření se odvíjejí od druhu materiálu a podmínek lokality. Součástí řešení může být skrápění, zakrytí, čištění komunikací nebo úprava organizace provozu.
+Úniky vznikají při manipulaci, pojezdech a působení větru. Vhodná opatření se odvíjejí od druhu materiálu a podmínek lokality. Součástí řešení může být skrápění, zakrytí, čištění komunikací nebo úprava organizace provozu. K navazujícímu povolování: [Deponie v areálu: prašnost a změny provozu](/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
 
 Posoudíme zařazení a připravíme [povolení provozu](/sluzby/povoleni-provozu/) i související [rozptylovou studii](/sluzby/rozptylove-studie/), pokud je potřebná. [Kontaktujte nás s popisem plochy a materiálů](/kontakt/).
 

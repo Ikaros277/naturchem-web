@@ -18,7 +18,7 @@ Eine wichtige Kategorie ist die Verbrennung mit insgesamt mehr als 20 MW Feuerun
 
 ## Pflichten des Betreibers
 
-Erfasste Anlagen benötigen die einschlägige Genehmigung und einen genehmigten Überwachungsplan. Jahresemissionen werden anhand nachvollziehbarer Daten berichtet und unabhängig geprüft.
+Erfasste Anlagen benötigen die einschlägige Genehmigung und einen genehmigten Überwachungsplan. Jahresemissionen werden anhand nachvollziehbarer Daten berichtet und unabhängig geprüft. Die umweltrechtlichen Betriebsauflagen behandeln wir getrennt im Überblick zur [integrierten Genehmigung in Tschechien](/de/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/).
 
 Im tschechischen System sind Emissionsbericht und Prüfunterlagen dem MŽP bis **15. März des Folgejahres** vorzulegen. Die gegebenenfalls erforderliche Abgabe von Berechtigungen erfolgt bis **30. September**. Für bestimmte Anlagen zur Verbrennung von Siedlungsabfällen besteht ein gesondertes Überwachungs-, Berichts- und Prüfregime.
 
@@ -35,3 +35,4 @@ NATURCHEM erstellt Berechnungen, Datenprüfungen und Berichtsgrundlagen. **Eine 
 ### Quellen
 
 - [Tschechisches Emissionshandelsgesetz](https://e-sbirka.gov.cz/sb/2012/383).
+- [Europäische Kommission: Anwendungsbereich des EU-Emissionshandels](https://climate.ec.europa.eu/areas-action/carbon-markets/scope-eu-ets_en).

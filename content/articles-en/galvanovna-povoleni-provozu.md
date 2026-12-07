@@ -24,7 +24,7 @@ The employer assesses substances actually used and generated in the process. Rel
 
 The condition of extraction and the location of manual tasks influence employee exposure. Air monitoring and emissions testing at an outlet assess different aspects of the installation.
 
-If a bath chemistry changes and a rinse stage is added, compare the type and volume of treatment, exhaust arrangement and wastewater pathway against the existing permits. Review worker exposure during handling and maintenance separately. A short before-and-after process diagram helps define what needs updating.
+If a bath chemistry changes and a rinse stage is added, compare the type and volume of treatment, exhaust arrangement and wastewater pathway against the existing permits. Review worker exposure during handling and maintenance separately. A short before-and-after process diagram helps define what needs updating. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 ## Changes requiring attention
 

@@ -14,7 +14,7 @@ Betriebsvorschriften beschreiben Betrieb und Überwachung einer bestimmten Emiss
 
 ## Wann sie erforderlich sind
 
-In Tschechien folgt die Pflicht aus Quelleneinstufung und Luftreinhalterecht. Relevante Quellen bezeichnet Anhang 2 des Luftreinhaltegesetzes in der entsprechenden Spalte.
+In Tschechien folgt die Pflicht aus Quelleneinstufung und Luftreinhalterecht. Relevante Quellen bezeichnet Anhang 2 des Luftreinhaltegesetzes in der entsprechenden Spalte. Weitere Hinweise: [Umweltinspektion: Pflichten zur Luftreinhaltung](/de/poradna/kontrola-cizp-ovzdusi/).
 
 Die Betriebsvorschrift gehört zur jeweiligen Genehmigungsregelung. Sie ist nicht automatisch für jedes Industriegerät erforderlich.
 
@@ -37,7 +37,7 @@ Neue Technik, Rohstoffe, Abluftstellen oder Abgasreinigung können Bedingungen v
 
 Jahresmeldungen und Emissionsmessungen erfüllen eigene Aufgaben. Einheitliche Kennzeichnungen unterstützen die Nachvollziehbarkeit.
 
-Wir erstellen und überarbeiten Betriebsvorschriften anhand Ihrer Anlage und aktuellen Genehmigungsbedingungen.
+Wir erstellen und überarbeiten Betriebsvorschriften anhand Ihrer Anlage und aktuellen Genehmigungsbedingungen. Weitere Hinweise: [Betriebsparameter: Überwachungspflichten](/de/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/).
 
 [Betriebsvorschriften anfragen](/de/kontakt/#poptavkovy-formular) · [Betriebsvorschriften](/de/sluzby/provozni-rady/).
 

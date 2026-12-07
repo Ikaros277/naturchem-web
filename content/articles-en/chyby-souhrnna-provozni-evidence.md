@@ -14,7 +14,7 @@ Annual air reporting brings together production records, permits and emission in
 
 ## Who reports and when
 
-Under Czech air protection legislation, operators of listed stationary sources submit annual summary operating records, subject to the applicable exceptions. The regular ISPOP deadline is **31 March for the previous calendar year**. Some operations qualify for a simplified reporting scope.
+Under Czech air protection legislation, operators of listed stationary sources submit annual [summary operating records](/en/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/), subject to the applicable exceptions. The regular ISPOP deadline is **31 March for the previous calendar year**. Some operations qualify for a simplified reporting scope.
 
 ## Where discrepancies arise
 

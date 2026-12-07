@@ -15,7 +15,7 @@ Recyklační středisko stavebních odpadů ovlivňuje okolí drcením, třídě
 
 ## Jaká povolení se mohou týkat střediska
 
-Povolení provozu zařízení pro nakládání s odpady upravuje zákon č. 541/2020 Sb. Základním pravidlem je povolení krajského úřadu; zákon stanoví také výjimky. Součástí povolení jsou provozní podmínky a provozní řád. Rozhoduje způsob nakládání, druhy odpadů a kapacita zařízení.
+Povolení provozu [zařízení pro nakládání s odpady](/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/) upravuje zákon č. 541/2020 Sb. Základním pravidlem je povolení krajského úřadu; zákon stanoví také výjimky. Součástí povolení jsou provozní podmínky a provozní řád. Rozhoduje způsob nakládání, druhy odpadů a kapacita zařízení.
 
 Další požadavky mohou vyplývat z ochrany ovzduší, ochrany veřejného zdraví, stavebních předpisů a EIA. **Recyklační linky stavebních hmot s projektovaným výkonem alespoň 25 m³ za den** jsou uvedené v příloze č. 2 zákona o ochraně ovzduší pod kódem 5.11. Přesné zařazení musí odpovídat skutečné technologii.
 
@@ -34,9 +34,9 @@ Hluková studie hodnotí předpokládaný provoz a umožňuje vybrat vhodné um�
 
 ## Rozšíření provozu, povolení a prašnost
 
-Přidání druhé linky, větší množství materiálu nebo delší provozní doba mohou změnit dopad střediska na okolí. Stávající povolení má určitý rozsah; před změnou je vhodné ověřit, zda plánovanou činnost pokrývá a jaké úpravy podmínek budou potřeba.
+Přidání druhé linky, větší množství materiálu nebo delší provozní doba mohou změnit dopad střediska na okolí. Stávající povolení má určitý rozsah; před změnou je vhodné ověřit, zda plánovanou činnost pokrývá a jaké úpravy podmínek budou potřeba. Samostatně rozebíráme [posouzení zařízení pro manipulaci se sypkými materiály](/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
 
-U stížností na prach bývá příčina také na manipulačních plochách a příjezdové cestě. Praktické řešení může zahrnovat zpevnění a úklid komunikací, omezení rychlosti, skrápění nebo změnu organizace práce. Opatření musí odpovídat konkrétnímu materiálu i podmínkám povolení.
+U stížností na prach bývá příčina také na manipulačních plochách a příjezdové cestě. Praktické řešení může zahrnovat zpevnění a úklid komunikací, omezení rychlosti, skrápění nebo změnu organizace práce. Opatření musí odpovídat konkrétnímu materiálu i podmínkám povolení. Související povinnosti: [Prašnost ze stavby: opatření a povinnosti](/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
 
 ## Podklady pro Váš záměr
 

@@ -14,9 +14,9 @@ Safety data sheets explain a product's hazards, handling requirements and emerge
 
 ## What the employer must address
 
-REACH governs suppliers' duties to provide safety data sheets and employers' duties to give workers access to relevant information. Products supplied to the Czech market require the applicable Czech-language documentation.
+REACH governs suppliers' duties to provide safety data sheets and employers' duties to give workers access to relevant information. Products supplied to the Czech market require the applicable Czech-language documentation. Related guidance: [Chemical storage: safety and employer duties](/en/poradna/skladovani-chemickych-latek-smesi-kontrola/).
 
-Workplace risk assessment considers hazardous properties, exposure duration and protective measures. Spraying, brushing and heating the same product can create different exposure conditions.
+Workplace risk assessment considers hazardous properties, exposure duration and protective measures. Spraying, brushing and heating the same product can create different exposure conditions. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 ## Information relevant to daily operation
 

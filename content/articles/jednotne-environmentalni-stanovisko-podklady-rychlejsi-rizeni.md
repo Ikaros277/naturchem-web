@@ -12,7 +12,7 @@ heroImage: "/uploads/chatgpt-image-16.-7.-2026-09_47_59.webp"
 
 Jednotné environmentální stanovisko, zkráceně JES, soustředí vybrané environmentální požadavky do jednoho závazného stanoviska. Pro investora představuje podklad pro povolení záměru. **Rozsah podkladů se odvíjí od toho, které složky životního prostředí záměr skutečně ovlivní.**
 
-**Pravidla na přelomu let 2026 a 2027:** [novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) od 1. ledna 2027 mění návaznost JES a EIA i související povolování. Pro dříve podané žádosti jsou důležitá přechodná ustanovení. Samotný zákon o JES se ruší až **1. ledna 2028**; příprava investice proto vyžaduje určení použitelného režimu.
+**Pravidla na přelomu let 2026 a 2027:** [novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) od 1. ledna 2027 mění návaznost [JES a EIA](/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/) i související povolování. Pro dříve podané žádosti jsou důležitá přechodná ustanovení. Samotný zákon o JES se ruší až **1. ledna 2028**; příprava investice proto vyžaduje určení použitelného režimu.
 
 ## Kdy se JES vydává
 

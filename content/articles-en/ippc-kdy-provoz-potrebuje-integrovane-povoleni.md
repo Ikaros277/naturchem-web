@@ -22,13 +22,13 @@ Two examples from [Annex 1 to Czech Act No. 76/2002](https://e-sbirka.gov.cz/sb/
 
 ## What changes for the operator
 
-The permit sets binding conditions for the installation, including relevant emissions, resource use, monitoring and prevention of pollution. Applicable best available techniques inform the assessment.
+The permit sets binding conditions for the installation, including relevant emissions, resource use, monitoring and prevention of pollution. Applicable best available techniques inform the assessment. Industrial operators can check the separate [EU ETS duties in Czechia](/en/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/) alongside these permitting requirements.
 
 The integrated procedure replaces only the decisions specified by law. Building approval, EIA and other requirements must be considered according to their own rules and the project.
 
 ## Existing permits and planned changes
 
-The operator must comply with the permit and notify the regional authority of planned changes that could have environmental consequences. The authority determines whether an amendment and a substantial-change procedure are needed.
+The operator must comply with the permit and notify the regional authority of planned changes that could have environmental consequences. The authority determines whether an amendment and a substantial-change procedure are needed. Related guidance: [IPPC changes: notification and permits](/en/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
 
 | Situation | What deserves review |
 | --- | --- |

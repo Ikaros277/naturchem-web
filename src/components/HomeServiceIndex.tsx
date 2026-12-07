@@ -7,25 +7,25 @@ import { getAuthenticPhoto } from "@/lib/authentic-photos";
 const servicePaths = ["mereni-emisi", "mereni-hluku", "pracovni-prostredi", "hlukove-studie", "rozptylove-studie", "eia-posudky-poradenstvi"] as const;
 const copy = {
   cs: [
-    ["Měření emisí", "Kotelny · lakovny · technologie"],
-    ["Měření hluku", "Provoz · technologie · okolí"],
-    ["Pracovní prostředí", "Hluk · prach · chemické látky"],
+    ["Měření emisí", "Kotelny, lakovny a výrobní linky"],
+    ["Měření hluku", "Hluk na pracovišti i v okolí provozu"],
+    ["Pracovní prostředí", "Hluk, prach a chemické látky"],
     ["Hlukové studie", "Akustické výpočty pro Váš projekt"],
     ["Rozptylové studie", "Posouzení vlivu na ovzduší"],
     ["EIA a dokumentace", "Oznámení záměru a odborné posudky"]
   ],
   en: [
-    ["Emission measurements", "Boiler plants · paint shops · technology"],
-    ["Noise measurements", "Operations · equipment · surroundings"],
-    ["Workplace environment", "Noise · dust · chemical substances"],
+    ["Emission measurements", "Boiler plants, paint shops and production lines"],
+    ["Noise measurements", "Noise at work and around the premises"],
+    ["Workplace environment", "Noise, dust and chemical substances"],
     ["Noise studies", "Acoustic calculations for your project"],
     ["Dispersion studies", "Assessment of air quality impacts"],
     ["EIA and documentation", "Project notifications and expert reports"]
   ],
   de: [
-    ["Emissionsmessungen", "Kesselanlagen · Lackierereien · Technik"],
-    ["Lärmmessungen", "Betrieb · Anlagen · Umgebung"],
-    ["Arbeitsumfeld", "Lärm · Staub · chemische Stoffe"],
+    ["Emissionsmessungen", "Kesselanlagen, Lackierereien und Fertigungslinien"],
+    ["Lärmmessungen", "Lärm am Arbeitsplatz und in der Umgebung"],
+    ["Arbeitsumfeld", "Lärm, Staub und chemische Stoffe"],
     ["Lärmstudien", "Akustische Berechnungen für Ihr Projekt"],
     ["Ausbreitungsstudien", "Bewertung der Luftqualitätsauswirkungen"],
     ["UVP und Dokumentation", "Vorhabenanzeigen und Gutachten"]

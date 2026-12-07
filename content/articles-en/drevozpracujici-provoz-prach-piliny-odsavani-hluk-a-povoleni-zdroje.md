@@ -14,7 +14,7 @@ Sawing, sanding, extraction and handling residues create different risks in a wo
 
 ## Dust at the workplace
 
-The assessment depends on the wood species, processes and time spent on each task. Wood dust can present serious health hazards; the applicable requirements must reflect its composition and classification.
+The assessment depends on the wood species, processes and time spent on each task. Wood dust can present serious health hazards; the applicable requirements must reflect its composition and classification. Related guidance: [Workplace dust: fractions, silica and protection](/en/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 Extraction performance, cleaning and maintenance influence exposure. A change to materials or sanding operations can make older measurements less representative.
 

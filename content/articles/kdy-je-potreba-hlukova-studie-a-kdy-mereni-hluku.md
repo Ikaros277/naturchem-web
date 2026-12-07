@@ -14,7 +14,7 @@ Připravujete novou technologii nebo potřebujete doložit hluk stávajícího p
 
 ## Kdy se používá studie
 
-Studie pomáhá při přípravě stavby, rozšíření výroby nebo změně provozní doby. Posoudí plánované zdroje u relevantních chráněných prostor a umožní porovnat varianty před investicí.
+Studie pomáhá při přípravě stavby, rozšíření výroby nebo změně provozní doby. Posoudí plánované zdroje u relevantních chráněných prostor a umožní porovnat varianty před investicí. Pokud už vybíráte zpracovatele, podívejte se na [orientační cenu hlukové studie a podklady pro nabídku](/poradna/cena-hlukove-studie-podklady-nabidka/).
 
 Je užitečná například při umístění chlazení, ventilace, kompresoru nebo nakládací rampy. U složitějšího areálu se hodnotí relevantní souběh technologií a dopravy. Konkrétní požadavek na doložení může vyplývat z povolovacího procesu nebo stanoviska úřadu.
 
@@ -34,7 +34,7 @@ Měření se uplatňuje při ověření dokončeného zařízení, kontrole podm
 
 Provozovatel musí podle § 30 zákona č. 258/2000 Sb. zajistit dodržování příslušných hygienických limitů. Podrobnosti stanoví nařízení vlády č. 272/2011 Sb. Druh zdroje, chráněný prostor a denní či noční režim ovlivňují použité požadavky.
 
-Při kolaudaci rozhoduje také konkrétní podmínka nebo požadavek příslušného orgánu. Studii nelze automaticky vydávat za ověření skutečného stavu po realizaci.
+Při kolaudaci rozhoduje také konkrétní podmínka nebo požadavek příslušného orgánu. Studii nelze automaticky vydávat za ověření skutečného stavu po realizaci. K posouzení hluku: [Jak číst hlukovou studii a protokol](/poradna/jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota/).
 
 ## Běžné otázky investorů
 
@@ -44,7 +44,9 @@ Při kolaudaci rozhoduje také konkrétní podmínka nebo požadavek příslušn
 
 **Studie je příznivá, ale změnil se projekt.** Nová poloha, počet jednotek nebo provozní doba mohou vyžadovat aktualizaci.
 
-**Potřebujeme i kategorizaci zaměstnanců.** Hluk na pracovišti se hodnotí samostatně podle expozice pracovníků. Jde o jinou otázku než dopad na okolí.
+**Potřebujeme i kategorizaci zaměstnanců.** [Hluk na pracovišti](/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/) se hodnotí samostatně podle expozice pracovníků. Jde o jinou otázku než dopad na okolí.
+
+Při instalaci nového chlazení může nejdřív pomoci studie, která porovná dvě polohy jednotky. Po zprovoznění se případné měření naplánuje pro režim, pro který byl výstup požadován. Předem proto ověřte, kdy bude možné jednotku zkoušet při běžné zátěži a které starší zdroje hluku mají běžet současně. Oba výstupy pak navazují na stejné zadání.
 
 U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a zajistíme [měření hluku](/sluzby/mereni-hluku/) podle účelu, pro který podklad potřebujete.
 

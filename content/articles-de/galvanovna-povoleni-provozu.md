@@ -20,7 +20,7 @@ Größere Anlagen können eine integrierte Genehmigung benötigen. Luftreinhalte
 
 ## Belastungen am Arbeitsplatz
 
-Der Arbeitgeber beurteilt tatsächlich eingesetzte und im Verfahren entstehende Stoffe. Relevant können Säuren, Laugen, Metalle oder andere Bestandteile sein. Sicherheitsdatenblätter, Betriebstemperatur und Handhabung helfen bei der Festlegung des Messumfangs.
+Der Arbeitgeber beurteilt tatsächlich eingesetzte und im Verfahren entstehende Stoffe. Relevant können Säuren, Laugen, Metalle oder andere Bestandteile sein. Sicherheitsdatenblätter, Betriebstemperatur und Handhabung helfen bei der Festlegung des Messumfangs. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 Zustand der Absaugung und Lage manueller Tätigkeiten beeinflussen die Exposition. Arbeitsplatzmessungen und Emissionsmessungen am Abluftpunkt beantworten unterschiedliche Fragen.
 

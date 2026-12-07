@@ -35,7 +35,7 @@ The source and operating conditions need to be identified before selecting a mea
 
 Maintenance, altered operating settings, attenuation or equipment changes may help, depending on the cause. Technical compatibility and safety remain relevant.
 
-A study can use suitable source information for a proposed installation. A measurement can assess actual noise and its character.
+A study can use suitable source information for a proposed installation. A measurement can assess actual noise and its character. Our guide to [equipment noise data](/en/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/) explains how to interpret the acoustic figures.
 
 Workplace noise and environmental noise have different criteria; tonal treatment should not be transferred between them without checking the applicable rules.
 

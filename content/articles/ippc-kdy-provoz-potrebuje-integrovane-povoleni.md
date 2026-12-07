@@ -13,7 +13,7 @@ updatedAt: "2026-11-19"
 
 ## Kterých zařízení se IPPC týká
 
-Integrovaná prevence, označovaná IPPC, se vztahuje zejména na vybraná energetická, průmyslová, odpadová a zemědělská zařízení. Rozhodují činnosti a kapacitní podmínky **přílohy č. 1 zákona č. 76/2002 Sb.**
+Integrovaná prevence, označovaná IPPC, se vztahuje zejména na vybraná energetická, průmyslová, odpadová a zemědělská zařízení. Rozhodují činnosti a kapacitní podmínky **přílohy č. 1 zákona č. 76/2002 Sb.** Pro zařízení v působnosti emisního obchodování shrnujeme také [povinnosti provozovatele v EU ETS](/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/).
 
 | Příklad činnosti | Kdy spadá pod uvedený bod přílohy č. 1 |
 | --- | --- |
@@ -46,9 +46,9 @@ Při plánování modernizace vycházejte ze závazných podmínek platného roz
 
 ## Povinnosti během provozu
 
-Provozovatel musí dodržovat integrované povolení a ohlašovat plánované změny, které mohou mít důsledky pro životní prostředí. Nová linka, jiné palivo nebo změna nakládání s odpady mohou vyžadovat změnu rozhodnutí.
+Provozovatel musí dodržovat integrované povolení a ohlašovat plánované změny, které mohou mít důsledky pro životní prostředí. Nová linka, jiné palivo nebo změna nakládání s odpady mohou vyžadovat změnu rozhodnutí. Související povinnosti: [Změna povolení IPPC: povinnosti firmy](/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
 
-Také postupné rozšiřování může ovlivnit zařazení zařízení. Režim IPPC je vhodné prověřit při přípravě investice, aby bylo možné potřebné podklady zahrnout do harmonogramu.
+Také postupné rozšiřování může ovlivnit zařazení zařízení. Režim IPPC je vhodné prověřit při přípravě investice, aby bylo možné potřebné podklady zahrnout do harmonogramu. K navazujícímu povolování: [Žádost IPPC: co potřebuje vědět provozovatel](/poradna/zadost-ippc-integrovane-povoleni-prilohy/).
 
 ## Žádost o integrované povolení a podklady
 

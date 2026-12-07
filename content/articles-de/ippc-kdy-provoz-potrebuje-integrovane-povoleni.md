@@ -24,11 +24,11 @@ Zwei Beispiele aus [Anhang 1 des tschechischen Gesetzes Nr. 76/2002](https://e-s
 
 Der Bescheid enthält verbindliche Bedingungen etwa zu Emissionen, Ressourcennutzung, Überwachung und Vermeidung von Umweltbelastungen. Die einschlägigen besten verfügbaren Techniken fließen in die Beurteilung ein.
 
-Das integrierte Verfahren ersetzt nur gesetzlich bestimmte Entscheidungen. Baurecht, UVP und weitere Anforderungen sind nach ihren eigenen Regeln zu berücksichtigen.
+Das integrierte Verfahren ersetzt nur gesetzlich bestimmte Entscheidungen. Baurecht, UVP und weitere Anforderungen sind nach ihren eigenen Regeln zu berücksichtigen. Ergänzend erläutern wir die gesonderten [Pflichten im EU-Emissionshandel](/de/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/).
 
 ## Bestehende Genehmigungen und Änderungen
 
-Betreiber müssen die Bedingungen erfüllen und geplante Änderungen mit möglichen Umweltauswirkungen der Regionalbehörde melden. Diese beurteilt Änderungsbedarf und Wesentlichkeit.
+Betreiber müssen die Bedingungen erfüllen und geplante Änderungen mit möglichen Umweltauswirkungen der Regionalbehörde melden. Diese beurteilt Änderungsbedarf und Wesentlichkeit. Weitere Hinweise: [IPPC-Änderungen: Meldung und Bescheid](/de/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
 
 | Situation | Prüfbereich |
 | --- | --- |

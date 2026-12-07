@@ -15,7 +15,7 @@ Stížnost na hluk je podnětem k prověření provozu. Provozovatel potřebuje 
 
 ## Hygienické limity a povinnosti provozovatele
 
-Zákon č. 258/2000 Sb. v § 30 ukládá provozovateli zdroje zajistit dodržení příslušných hygienických limitů. Podrobnosti stanoví nařízení vlády č. 272/2011 Sb. Rozhoduje mimo jiné chráněný prostor, druh hluku a denní či noční doba.
+Zákon č. 258/2000 Sb. v § 30 ukládá provozovateli zdroje zajistit dodržení příslušných hygienických limitů. Podrobnosti stanoví nařízení vlády č. 272/2011 Sb. Rozhoduje mimo jiné chráněný prostor, druh hluku a denní či noční doba. K posouzení hluku: [Noční provoz areálu: hluk a možnosti řešení](/poradna/hluk-nocni-provoz-arealu/).
 
 Samotná stížnost není výsledkem měření ani rozhodnutím o překročení limitu. Je vhodné ji řešit věcně a se znalostí konkrétních podmínek. Pokud se zapojí KHS, postup vychází také z jejího požadavku.
 
@@ -51,7 +51,7 @@ Pro úřední doložení je potřeba příslušné měření splňující zákon
 
 ## Jak komunikovat s úřadem
 
-Srozumitelný popis provozu, odpovídající protokol a informace o provedených opatřeních usnadní posouzení. Je důležité dodržet termíny uvedené v konkrétním dokumentu KHS a včas řešit případné nejasnosti.
+Srozumitelný popis provozu, odpovídající protokol a informace o provedených opatřeních usnadní posouzení. Je důležité dodržet termíny uvedené v konkrétním dokumentu KHS a včas řešit případné nejasnosti. K posouzení hluku: [Protihluková opatření v provozu](/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 U NATURCHEMu zajistíme [měření hluku](/sluzby/mereni-hluku/) a podle situace také [hlukovou studii](/sluzby/hlukove-studie/).
 

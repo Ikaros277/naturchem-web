@@ -37,7 +37,7 @@ Für Emissionen 2026 gelten gegebenenfalls andere Sätze als für 2025. Eine im 
 
 Falsche Einheiten, Zuordnungen oder Mengen können mehrere Meldungen beeinflussen. Berichtigungen sollten alle betroffenen Angaben berücksichtigen.
 
-Der ISPOP-Kalender nennt relevante Termine; gesetzliche Voraussetzungen bestimmen Melde- und Zahlungspflichten.
+Der ISPOP-Kalender nennt relevante Termine; gesetzliche Voraussetzungen bestimmen Melde- und Zahlungspflichten. Welche Angaben in die Jahresmeldung gehören, erläutert der Überblick zur [SPE-Betriebsberichterstattung](/de/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 Wir erstellen Jahresmeldungen und prüfen zugehörige Abgabenunterlagen im vereinbarten Umfang.
 

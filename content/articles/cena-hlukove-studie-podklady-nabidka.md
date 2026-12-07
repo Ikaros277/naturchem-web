@@ -24,13 +24,13 @@ Při nacenění posuzujeme počet zdrojů hluku, jejich umístění vůči okoln
 
 ## Akustické údaje zařízení
 
-U každého zařízení pomůže technický list s označením modelu a údaji o hluku. **Hladina akustického výkonu** popisuje zdroj. **Hladina akustického tlaku** se vztahuje k určitému místu a podmínkám. Z listu zjistíme, který údaj výrobce uvádí a pro jaký provozní režim platí.
+U každého zařízení pomůže technický list s označením modelu a údaji o hluku. **Hladina akustického výkonu** popisuje zdroj. **Hladina akustického tlaku** se vztahuje k určitému místu a podmínkám. Z listu zjistíme, který údaj výrobce uvádí a pro jaký provozní režim platí. Rozdíl mezi oběma veličinami a údaji z katalogu rozebíráme v přehledu [údajů o hluku zařízení](/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
 ## Studie a měření hluku
 
-[Hlukovou studií](/sluzby/hlukove-studie/) předem posoudíme hluk plánované technologie nebo změny provozu. [Měřením hluku](/sluzby/mereni-hluku/) zjistíme hladiny hluku při konkrétním provozu. U rozšíření areálu může měření stávajících zdrojů dodat vstupy pro výpočet budoucího stavu.
+[Hlukovou studií](/sluzby/hlukove-studie/) předem posoudíme hluk plánované technologie nebo změny provozu. [Měřením hluku](/sluzby/mereni-hluku/) zjistíme hladiny hluku při konkrétním provozu. U rozšíření areálu může měření stávajících zdrojů dodat vstupy pro výpočet budoucího stavu. K výběru vhodného výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
-Pokud řešíte požadavek úřadu nebo krajské hygienické stanice (KHS), přiložte jeho znění. Podle něj upřesníme, jaký výstup potřebujete.
+Pokud řešíte požadavek úřadu nebo krajské hygienické stanice (KHS), přiložte jeho znění. Podle něj upřesníme, jaký výstup potřebujete. Pro posuzování hluku mimo pracoviště lze použít [metodický návod Ministerstva zdravotnictví](https://mzd.gov.cz/vestnik/vestnik-14-2023/).
 
 ## Porovnání rozsahu nabídek
 

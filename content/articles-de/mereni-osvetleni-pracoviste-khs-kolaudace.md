@@ -38,13 +38,13 @@ Eine KHS-Stellungnahme kann die für das Vorhaben benötigten Nachweise benennen
 | Versetzte Arbeitsplätze | Andere Sehbedingungen |
 | Verschmutzte oder gealterte Leuchten | Verminderte Leistung |
 
-Tageslicht und Sicherheitsbeleuchtung haben andere Prüfzwecke als die gewöhnliche künstliche Arbeitsplatzbeleuchtung.
+Tageslicht und Sicherheitsbeleuchtung haben andere Prüfzwecke als die gewöhnliche künstliche Arbeitsplatzbeleuchtung. Weitere Hinweise: [Unzureichendes Licht am Arbeitsplatz](/de/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 
 ## Fachliche Unterstützung
 
 Die Beurteilung bestimmt relevante Arbeitsbereiche und Kriterien. Das Labor legt das Messverfahren fest und beschreibt die untersuchten Bedingungen.
 
-Wir übernehmen Beleuchtungsmessungen und erläutern die Bedeutung für Nutzung und Abnahmeunterlagen.
+Wir übernehmen Beleuchtungsmessungen und erläutern die Bedeutung für Nutzung und Abnahmeunterlagen. Weitere Hinweise: [Hallenabnahme: Messungen für die KHS](/de/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
 
 [Beleuchtungsmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Beleuchtungsmessungen](/de/sluzby/mereni-osvetleni/).
 

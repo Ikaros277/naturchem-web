@@ -14,7 +14,7 @@ Lösemittel können in Lacken, Klebstoffen, Reinigern und Entfettern vorkommen. 
 
 ## Arbeitgeberpflichten in Tschechien
 
-Der Arbeitgeber beurteilt chemische Risiken und setzt geeignete Schutzmaßnahmen um. Sicherheitsdatenblätter benennen Inhaltsstoffe und Gefahren; die tatsächliche Tätigkeit gehört ebenfalls zur Bewertung.
+Der Arbeitgeber beurteilt chemische Risiken und setzt geeignete Schutzmaßnahmen um. Sicherheitsdatenblätter benennen Inhaltsstoffe und Gefahren; die tatsächliche Tätigkeit gehört ebenfalls zur Bewertung. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 Auch geruchsarme oder wasserbasierte Produkte können relevante Gefahrstoffe enthalten.
 
@@ -31,15 +31,17 @@ Arbeitsplatzmessungen beurteilen die inhalative Exposition unter dokumentierten 
 
 Das Labor berücksichtigt Tätigkeitsverlauf sowie relevante Kurz- und Langzeitkriterien. Die Anforderungen können sich zwischen Stoffen unterscheiden.
 
-Prüfen Sie, ob der Bericht die relevanten Stoffe im Normalbetrieb und bei kurzen Tätigkeiten wie der Reinigung erfasst. Der tschechische **PEL** betrifft die Schichtexposition; die **NPK-P** ist die höchstzulässige Konzentration für kurzzeitige Exposition, soweit anwendbar. Bei Lösemitteln mit gleichartiger Wirkung ist die einschlägige gemeinsame Bewertung zu beachten. Der VOC-Summenwert der Abluft belegt nicht die Konzentration der einzelnen Stoffe in der Atemluft der Beschäftigten.
+Der tschechische **PEL** betrifft die Schichtexposition; die **NPK-P** ist die höchstzulässige Konzentration für kurzzeitige Exposition, soweit anwendbar. Bei Lösemitteln mit gleichartiger Wirkung ist die einschlägige gemeinsame Bewertung zu beachten. Aus dem VOC-Summenwert der Abluft lässt sich die Konzentration der einzelnen Stoffe in der Atemluft der Beschäftigten nicht ableiten.
+
+> **Beispiel: Reinigung einer Spritzpistole.** Ein Beschäftigter reinigt die Pistole zum Schichtende in einem offenen Lösemittelbehälter. Prüfen Sie, ob der Bericht diese Tätigkeit und den Normalbetrieb abdeckt. Geben Sie bei der Anfrage das Lösemittel, den Ort, die Dauer und die Lüftungsbedingungen der Reinigung an.
 
 ## Schutz und Änderungen
 
-Absaugung, geschlossene Handhabung, geeignete Behälter und Organisation können die Belastung mindern. Hautkontakt ist bei der Schutzausrüstung gesondert zu berücksichtigen.
+Absaugung, geschlossene Handhabung, geeignete Behälter und Arbeitsorganisation können die Belastung mindern. Berücksichtigen Sie bei der Schutzausrüstung auch den Hautkontakt. Für diisocyanathaltige Härter finden Sie ergänzende Hinweise zu [Schulung und Gesundheitsschutz](/de/poradna/izokyanaty-ve-vyrobe-skoleni-bezpecnostni-listy-mereni-pracovniho-ovzdusi/).
 
 Neue Reiniger, Härter oder Verfahren können den Prüfbedarf verändern. Vorhandene Messungen müssen zu aktuellen Produkten und Bedingungen passen.
 
-Wir prüfen Produktinformationen und übernehmen geeignete Messungen der chemischen Exposition.
+Schicken Sie uns die Sicherheitsdatenblätter und beschreiben Sie das Mischen, den Auftrag und die Reinigung. Wir besprechen mit Ihnen, welche Tätigkeiten für die Messung relevant sind.
 
 [Arbeitsplatzmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
 

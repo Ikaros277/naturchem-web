@@ -67,6 +67,8 @@ export default async function Home({ params }: Props) {
         credential={`${trustItems[0]} · ${trustItems[1]}`}
       />
 
+      <HomeSituationPaths locale={locale} />
+
       <section
         className={styles.stats}
         aria-label={messages.home.statsAria}
@@ -94,8 +96,6 @@ export default async function Home({ params }: Props) {
           ))}
         </div>
       </div>
-
-      <HomeSituationPaths locale={locale} />
 
       <section
         className={`${styles.section} ${styles.servicesSection}`}

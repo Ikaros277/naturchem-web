@@ -14,7 +14,7 @@ Heat stress depends on physical work, the thermal environment, clothing and expo
 
 ## Czech workplace requirements
 
-Government Regulation No. 361/2007 sets thermal-condition and protective requirements. The applicable regime depends on the work and conditions, rather than a single temperature limit for every workplace.
+Government Regulation No. 361/2007 sets thermal-condition and protective requirements. The applicable regime depends on the work and conditions, rather than a single temperature limit for every workplace. Related guidance: [Workplace climate: duties and assessment](/en/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
 
 Workload classes describe energy expenditure. Statutory job categories describe health risk and have a different purpose.
 

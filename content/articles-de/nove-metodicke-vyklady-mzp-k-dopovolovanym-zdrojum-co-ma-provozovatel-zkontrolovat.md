@@ -29,7 +29,7 @@ Hinweise zu einem Quellentyp sind nicht automatisch auf andere Technik übertrag
 
 Die Übergangsfrist für Anträge neu gelisteter Bestandsquellen endete am 1. März 2026. Die separate Frist 1. März 2027 betrifft bestimmte Ergänzungen des Genehmigungsinhalts.
 
-Nach der [MŽP-Auslegung zu Code 12.1](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) benötigt ein neu gelisteter bestehender Lagerplatz bei seiner ersten Betriebsgenehmigung ein Luftreinhaltegutachten. Eine Ausbreitungsstudie ist für die unveränderte Bestandsquelle unter den beschriebenen Voraussetzungen entbehrlich. Ein neuer oder erweiterter Lagerplatz ist gesondert zu beurteilen. Prüfen Sie den Umfang bereits vorliegender Bescheide.
+Nach der [MŽP-Auslegung zu Code 12.1](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) benötigt ein neu gelisteter bestehender Lagerplatz bei seiner ersten Betriebsgenehmigung ein Luftreinhaltegutachten. Eine Ausbreitungsstudie ist für die unveränderte Bestandsquelle unter den beschriebenen Voraussetzungen entbehrlich. Ein neuer oder erweiterter Lagerplatz ist gesondert zu beurteilen. Prüfen Sie den Umfang bereits vorliegender Bescheide. Weitere Hinweise: [Luftreinhalterecht: neue Pflichten](/de/poradna/novela-zakona-o-ochrane-ovzdusi-2025/).
 
 ## Studien und Aufzeichnungen
 

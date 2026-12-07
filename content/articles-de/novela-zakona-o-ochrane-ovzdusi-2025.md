@@ -26,13 +26,13 @@ Die Anforderungen gelten nicht einheitlich für jeden Betrieb.
 
 ## Übergangsfristen
 
-Für bestehende, neu gelistete Quellen endete die Antragsfrist am **1. März 2026**. Die separate Frist **1. März 2027** betrifft bestimmte Ergänzungen von Genehmigungsinhalten.
+Für bestehende, neu gelistete Quellen endete die Antragsfrist am **1. März 2026**. Die separate Frist **1. März 2027** betrifft bestimmte Ergänzungen von Genehmigungsinhalten. Weitere Hinweise: [Luftgenehmigungen 2026: neue Pflichten](/de/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
 
 Betreiber sollten zwischen einer bereits überfälligen Genehmigungsfrage und einer noch laufenden Änderungsfrist unterscheiden.
 
 ## Prüfung des Betriebs
 
-Ausgangspunkt sind Quellencode, Auslegungskapazität, Brenn- oder Einsatzstoffe und vorhandener Bescheid. Rechtsänderungen können auch ohne Umbau relevant sein.
+Ausgangspunkt sind Quellencode, Auslegungskapazität, Brenn- oder Einsatzstoffe und vorhandener Bescheid. Rechtsänderungen können auch ohne Umbau relevant sein. Weitere Hinweise: [Neu gelistete Quellen: MŽP-Auslegung](/de/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
 
 Ministerielle Hinweise unterstützen die Auslegung. Datum und Geltungsbereich müssen zum Fall passen.
 

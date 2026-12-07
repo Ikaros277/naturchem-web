@@ -16,7 +16,7 @@ Venkovní jednotka tepelného čerpadla, chlazení nebo vzduchotechniky může o
 
 Ochranu před hlukem upravuje zákon č. 258/2000 Sb. a nařízení vlády č. 272/2011 Sb. Provozovatel musí zajistit dodržování příslušných hygienických limitů. Konkrétní limit závisí na chráněném prostoru, době a charakteru hluku.
 
-Zařízení pro větrání a vytápění se posuzují také v příslušných situacích u obytných staveb. Případné osvobození stavby od určitého povolení samo o sobě neruší povinnost chránit okolí před hlukem.
+Zařízení pro větrání a vytápění se posuzují také v příslušných situacích u obytných staveb. Případné osvobození stavby od určitého povolení samo o sobě neruší povinnost chránit okolí před hlukem. Související povinnosti: [Tónový hluk: hučení, pískání a povinnosti](/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/).
 
 ## Co ovlivňuje dopad zařízení
 
@@ -46,7 +46,7 @@ Měření může ověřovat podmínku povolení či kolaudace, skutečný stav p
 
 ## Jaká opatření připadají v úvahu
 
-Možností je vhodnější poloha, tišší zařízení, tlumič, akustická clona nebo změna provozního režimu. U přenosu konstrukcí se posuzuje uložení a související cesty šíření. Návrh musí respektovat také proudění vzduchu, údržbu a funkci technologie.
+Možností je vhodnější poloha, tišší zařízení, tlumič, akustická clona nebo změna provozního režimu. U přenosu konstrukcí se posuzuje uložení a související cesty šíření. Návrh musí respektovat také proudění vzduchu, údržbu a funkci technologie. Jednotlivé akustické veličiny a jejich využití vysvětlujeme v přehledu [údajů o hluku zařízení](/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
 U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a provedeme [měření hluku](/sluzby/mereni-hluku/) podle Vaší situace.
 

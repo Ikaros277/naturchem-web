@@ -27,7 +27,7 @@ Eine allgemeine Pflicht, jeden Faktor überall zu messen, besteht nicht.
 
 ## Verantwortung des Arbeitgebers
 
-Der Arbeitgeber beurteilt Risiken und gewährleistet Einstufung sowie Schutzmaßnahmen. Messungen liefern dafür Grundlagen; laufende Pflichten bleiben bestehen.
+Der Arbeitgeber beurteilt Risiken und gewährleistet Einstufung sowie Schutzmaßnahmen. Messungen liefern dafür Grundlagen; laufende Pflichten bleiben bestehen. Weitere Hinweise: [KHS: Arbeitsplatzmessungen abstimmen](/de/poradna/vyzva-khs-mereni-pracovniho-prostredi/).
 
 Für Einstufungsmessungen gelten gesetzliche Anforderungen an Akkreditierung oder Autorisierung.
 

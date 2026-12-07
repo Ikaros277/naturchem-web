@@ -10,7 +10,7 @@ topic: "Pracovní prostředí"
 updatedAt: "2026-11-19"
 ---
 
-Řezání kamene, broušení betonu, zpracování dřeva nebo přesypávání surovin vytváří prach s rozdílnými vlastnostmi. Pro ochranu zaměstnanců rozhoduje množství, velikost částic i složení. Měření pomáhá zjistit skutečnou expozici a zvolit odpovídající opatření.
+Řezání kamene, broušení betonu, [zpracování dřeva](/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/) nebo přesypávání surovin vytváří prach s rozdílnými vlastnostmi. Pro ochranu zaměstnanců rozhoduje množství, velikost částic i složení. Měření pomáhá zjistit skutečnou expozici a zvolit odpovídající opatření.
 
 ## Proč se rozlišují jednotlivé druhy prachu
 
@@ -31,13 +31,13 @@ U kamenické výroby, stavebních prací a drcení minerálních materiálů je 
 
 ## Povinnosti zaměstnavatele
 
-Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné expoziční limity a ochranná opatření. Zaměstnavatel vyhodnocuje expozici, omezuje rizika a zajišťuje ochranu zaměstnanců. Na výsledky navazuje kategorizace prací podle zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb.
+Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné expoziční limity a ochranná opatření. Zaměstnavatel vyhodnocuje expozici, omezuje rizika a zajišťuje ochranu zaměstnanců. Na výsledky navazuje kategorizace prací podle zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Zvláštní situaci při souběhu svařování s broušením nebo jinou činností popisuje přehled [expozice ve svařovně](/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
 
 Technická opatření mohou zahrnovat zakrytování, účinné místní odsávání nebo vhodné zvlhčování. Výběr ochrany dýchacích cest se odvíjí od konkrétního rizika. Součástí řešení je také údržba zařízení a způsob úklidu.
 
 ## Běžné situace, které je vhodné řešit
 
-**Odsávání je instalované, ale prach se šíří k pracovníkovi.** Je vhodné prověřit záchyt přímo u operace, stav filtrů a uspořádání pracoviště. Měření může pomoci vyhodnotit dopad na expozici.
+**Odsávání je instalované, ale prach se šíří k pracovníkovi.** Je vhodné prověřit záchyt přímo u operace, stav filtrů a uspořádání pracoviště. Měření může pomoci vyhodnotit dopad na expozici. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 **Přibyl nový materiál.** Jiná surovina nebo recyklovaný vstup může změnit složení prachu. Starší výsledky je třeba posoudit vůči novým podmínkám.
 

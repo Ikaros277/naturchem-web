@@ -12,7 +12,7 @@ heroImage: "/uploads/poradna-2026/zadost-ippc.webp"
 
 ## K čemu žádost slouží
 
-Žádost o integrované povolení popisuje zařízení, jeho vlivy a navrhované podmínky provozu. Úřad z ní a dalších podkladů vychází při rozhodování podle zákona o integrované prevenci.
+Žádost o [integrované povolení](/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/) popisuje zařízení, jeho vlivy a navrhované podmínky provozu. Úřad z ní a dalších podkladů vychází při rozhodování podle zákona o integrované prevenci.
 
 Provozovatel potřebuje především vědět, **které části areálu povolení zahrne, jaké podmínky z něj vyplynou a co bude muset dlouhodobě sledovat**.
 

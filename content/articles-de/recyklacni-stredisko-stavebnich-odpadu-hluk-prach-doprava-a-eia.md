@@ -14,9 +14,9 @@ Baustoffrecycling beeinflusst die Umgebung durch Brechen, Sieben, Umschlag und V
 
 ## Genehmigungen in Tschechien
 
-Das Abfallgesetz verlangt grundsätzlich eine Genehmigung der Regionalbehörde, soweit keine gesetzliche Ausnahme greift. Betriebsbedingungen und Betriebsvorschrift gehören dazu.
+Das Abfallgesetz verlangt grundsätzlich eine Genehmigung der Regionalbehörde, soweit keine gesetzliche Ausnahme greift. Betriebsbedingungen und Betriebsvorschrift gehören dazu. Weitere Hinweise: [Abfallanlagen: Betriebspflichten](/de/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/).
 
-Recyclinglinien für Baustoffe ab **25 m³ Auslegungsleistung täglich** sind unter Luftquellencode 5.11 gelistet. Die tatsächliche Technik bestimmt die Einstufung.
+Recyclinglinien für Baustoffe ab **25 m³ Auslegungsleistung täglich** sind unter Luftquellencode 5.11 gelistet. Die tatsächliche Technik bestimmt die Einstufung. Weitere Hinweise: [Schüttgutumschlag: Quellencode 12.1](/de/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
 
 UVP-Anforderungen folgen Kategorie, Kapazität und weiteren gesetzlichen Voraussetzungen. Prüfen Sie bei mobilen Anlagen, welche Genehmigung den Einsatz am geplanten Standort erfasst.
 
@@ -33,7 +33,7 @@ Eine Lärmstudie kann Standortvarianten vergleichen. Eine Ausbreitungsstudie unt
 
 ## Betriebserweiterung
 
-Zweite Linie, mehr Material oder längere Zeiten können vorhandene Unterlagen überschreiten. Zu prüfen sind Bescheid und Gesamtbetrieb.
+Zweite Linie, mehr Material oder längere Zeiten können vorhandene Unterlagen überschreiten. Zu prüfen sind Bescheid und Gesamtbetrieb. Weitere Hinweise: [Baustellenstaub: Pflichten und Maßnahmen](/de/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
 
 Wegepflege, geeignete Staubbindung und angepasster Umschlag können Belastungen mindern.
 

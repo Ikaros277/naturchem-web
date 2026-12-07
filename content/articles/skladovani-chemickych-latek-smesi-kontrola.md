@@ -29,7 +29,7 @@ Základní přehled chemických výrobků je užitečným provozním podkladem. 
 
 ## Uspořádání a označení
 
-Chemicky neslučitelné výrobky potřebují odpovídající oddělení. Při společném úniku mohou některé látky reagovat, vyvíjet teplo nebo nebezpečné plyny. Rozdělení skladu a záchytných prostor proto vychází z konkrétních vlastností, zejména z oddílů 7 a 10 bezpečnostních listů.
+Chemicky neslučitelné výrobky potřebují odpovídající oddělení. Při společném úniku mohou některé látky reagovat, vyvíjet teplo nebo nebezpečné plyny. Rozdělení skladu a záchytných prostor proto vychází z konkrétních vlastností, zejména z oddílů 7 a 10 [bezpečnostních listů](/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/).
 
 Označení originálních obalů podléhá pravidlům CLP. U pracovních nádob se uplatní také požadavky bezpečnostního značení podle nařízení vlády č. 375/2017 Sb. Smyslem je bezpečná identifikace obsahu a jeho rizik po celou dobu používání.
 

@@ -86,8 +86,8 @@ const targets = {
     ".reading",
     ".summary",
     ".reading :global(.article-body) blockquote",
-    ".mobileOutline",
-    ".mobileOutline summary:focus-visible"
+    ".outlineDisclosure",
+    ".outlineDisclosure summary:focus-visible"
   ],
   "src/components/article-related-services.module.css": [
     ".inquiry"

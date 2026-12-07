@@ -16,7 +16,7 @@ An EIA notification describes a proposed project and its expected environmental 
 
 ## Which projects are covered
 
-The Czech EIA Act lists project categories and capacity criteria. Category I projects undergo full assessment; for relevant category II projects, screening determines whether full assessment is needed.
+The Czech EIA Act lists project categories and capacity criteria. Category I projects undergo full assessment; for relevant category II projects, screening determines whether full assessment is needed. For the related permitting steps: [JES and EIA: coordinating project approvals](/en/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/).
 
 Certain changes to existing projects are also covered. The requirement depends on the actual activity, scope and statutory conditions.
 

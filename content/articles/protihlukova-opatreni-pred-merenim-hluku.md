@@ -35,7 +35,7 @@ Konkrétní návrh musí zohlednit frekvenční charakter hluku, prostor a souvi
 
 Diagnostické měření může určit význam jednotlivých zdrojů a poskytnout výchozí stav. U složitějšího provozu pomůže výpočtové posouzení vybrat variantu a zaměřit investici.
 
-Provozovatel nemusí navrhovat akustickou konstrukci nebo měřicí postup. Důležité je vysvětlit problém, běžný provoz a omezení, která musí řešení respektovat.
+Provozovatel nemusí navrhovat akustickou konstrukci nebo měřicí postup. Důležité je vysvětlit problém, běžný provoz a omezení, která musí řešení respektovat. K posouzení hluku: [Hluk z provozovny: řešení stížnosti sousedů](/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/).
 
 ## Proč některé úpravy přinesou malou změnu
 
@@ -46,6 +46,8 @@ Provozovatel nemusí navrhovat akustickou konstrukci nebo měřicí postup. Důl
 **Návrh neodpovídá provozu.** Například změna otáček musí zachovat funkci větrání; provozní omezení musí být skutečně proveditelné.
 
 **Bariéra má nevhodnou polohu.** Její účinek závisí na prostorovém uspořádání a posuzovaném místě. Návrh je vhodné ověřit výpočtem.
+
+Když se hluk objevuje při otevřených vratech, ujasněte nejprve, co v hale v dané době běží a zda hluk nevzniká také venku při nakládce. Přesun venkovní manipulace a úprava provozu uvnitř haly řeší odlišné příčiny. Při zadání uveďte, které varianty jsou slučitelné s větráním, průjezdem a běžným rytmem výroby. Projektant tak neposuzuje opatření, které by provoz nemohl dlouhodobě dodržovat.
 
 ## Jak ověřit výsledek
 

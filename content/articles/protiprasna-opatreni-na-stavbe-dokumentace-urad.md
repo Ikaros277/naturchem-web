@@ -39,7 +39,9 @@ Volba musí respektovat vlastnosti materiálu i nakládání s vodou. U prašné
 
 Je užitečné zjistit, s jakou činností a počasím se podnět shoduje. Provozní nebo stavební záznamy mohou pomoci vyhodnotit příčinu a účinnost opatření. Podle situace lze upravit dopravu, způsob manipulace nebo časování nejprašnějších prací.
 
-Odborné posouzení může vyhodnotit dopad na okolní ovzduší a přiměřenost opatření. Rozptylová studie se nevyžaduje automaticky u každé stavby; její potřeba vychází z konkrétního záměru a příslušného řízení.
+Při demolici u obytných domů mohou podněty směřovat k odprašování samotných prací, ale i k prachu z výjezdu nákladních aut. Stavbyvedoucí může do pracovního plánu přidat trasu vozidel, místa čištění a záznam o úklidu výjezdu. Pokud prašnost pokračuje, je snazší určit, zda zlepšit provoz komunikace, nebo prověřit opatření na místě bourání.
+
+Odborné posouzení může vyhodnotit dopad na okolní ovzduší a přiměřenost opatření. [Rozptylová studie](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) se nevyžaduje automaticky u každé stavby; její potřeba vychází z konkrétního záměru a příslušného řízení.
 
 ## Posouzení Vaší stavby
 

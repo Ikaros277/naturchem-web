@@ -35,9 +35,9 @@ This is distinct from the 1 March 2027 transitional deadline for certain permit-
 | Vehicle movement | Road maintenance and cleaning |
 | Dry, windy periods | Appropriate restrictions or suppression |
 
-The measure must suit the material and actual site. The need for an expert report or dispersion study follows the applicable procedure; the latter is not automatic in every existing-source case.
+The measure must suit the material and actual site. The need for an expert report or dispersion study follows the applicable procedure; the latter is not automatic in every existing-source case. Related guidance: [Minimum distances for air sources](/en/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
-We assess source classification and prepare relevant permit documents.
+We assess source classification and prepare relevant permit documents. For the related permitting steps: [Material stockpiles: when a permit is relevant](/en/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 

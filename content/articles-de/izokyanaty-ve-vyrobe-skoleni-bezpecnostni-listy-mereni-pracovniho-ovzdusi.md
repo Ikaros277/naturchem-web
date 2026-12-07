@@ -20,7 +20,7 @@ Der Inhalt muss zur Tätigkeit passen. Spritzen oder Heißverarbeitung kann ande
 
 ## Weitere Arbeitgeberpflichten
 
-Die Schulung ergänzt Gefährdungsbeurteilung und Schutzmaßnahmen. Das Sicherheitsdatenblatt unterstützt die Bewertung von Zusammensetzung und Schutzmöglichkeiten.
+Die Schulung ergänzt Gefährdungsbeurteilung und Schutzmaßnahmen. Das Sicherheitsdatenblatt unterstützt die Bewertung von Zusammensetzung und Schutzmöglichkeiten. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 | Situation | Relevanter Aspekt |
 | --- | --- |

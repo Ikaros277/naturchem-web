@@ -13,7 +13,7 @@ updatedAt: "2026-11-19"
 
 ## Kdy je provozní řád povinný
 
-Provozní řád ochrany ovzduší je závaznou součástí povolení u vyjmenovaných zdrojů označených ve **sloupci C přílohy č. 2 zákona o ochraně ovzduší**. Povinnost závisí na přesném zařazení technologie.
+Provozní řád ochrany ovzduší je závaznou součástí povolení u vyjmenovaných zdrojů označených ve **sloupci C přílohy č. 2 zákona o ochraně ovzduší**. Povinnost závisí na přesném zařazení technologie. Související povinnosti: [Kontrola ČIŽP: ochrana ovzduší v provozu](/poradna/kontrola-cizp-ovzdusi/).
 
 Dokument popisuje provoz zařízení, kontrolu emisí, údržbu a řešení nestandardních stavů. Slouží obsluze i pracovníkům odpovědným za plnění podmínek povolení.
 
@@ -31,7 +31,7 @@ Návrh provozního řádu schvaluje krajský úřad v povolení provozu. U zař�
 
 Pro každodenní provoz jsou důležité především povolené suroviny a kapacity, funkce filtrace, předepsané kontroly a odpovědnosti. Obsluha musí znát také postup při poruše a podmínky případného omezení či odstavení technologie.
 
-U vybraných zdrojů dokument obsahuje podrobnosti sledování provozního parametru. Konkrétní požadavky se odvíjejí od technologie a povolení.
+U vybraných zdrojů dokument obsahuje podrobnosti sledování [provozního parametru](/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/). Konkrétní požadavky se odvíjejí od technologie a povolení.
 
 Pro obsluhu je užitečné mít po ruce provozní podmínky, které skutečně řídí směnu: povolený režim, sledované parametry, reakci při poruše a způsob zápisu. Tyto pokyny musejí odpovídat schválenému provoznímu řádu. Při výměně odlučovače prověřte, jestli se mění sledovaný parametr, údržba nebo podmínky poruchového provozu. Pokud změna zasahuje do závazného řádu, řešte ji v návaznosti na povolení s příslušným úřadem.
 

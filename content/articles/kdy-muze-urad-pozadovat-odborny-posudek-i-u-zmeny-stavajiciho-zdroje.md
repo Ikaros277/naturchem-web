@@ -14,7 +14,7 @@ topic: "EIA a povolování"
 
 Při rozšíření výroby nebo modernizaci technologie je potřeba posoudit vztah změny k platnému povolení provozu. Nový lakovací box, jiný druh paliva či úprava filtrace mohou ovlivnit emise i závazné podmínky.
 
-Odborný posudek hodnotí změnu z hlediska ochrany ovzduší. Jeho potřeba se odvíjí od zákonných pravidel a charakteru konkrétního řízení.
+[Odborný posudek](/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/) hodnotí změnu z hlediska ochrany ovzduší. Jeho potřeba se odvíjí od zákonných pravidel a charakteru konkrétního řízení.
 
 ## Kdy se uplatní výjimka
 

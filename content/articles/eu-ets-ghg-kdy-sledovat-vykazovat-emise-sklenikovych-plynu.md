@@ -37,11 +37,13 @@ Emise se u řady zařízení určují výpočtem z paliv a materiálových toků
 
 Při novém kotli, změně paliva nebo úpravě měření spotřeby se posuzuje potřeba změny plánu či povolení. Včasné vyjasnění usnadní roční výkaz i práci nezávislého ověřovatele.
 
+Pokud se v průběhu roku vyměňuje hlavní měřidlo paliva, uložte konečný stav původního měřidla a počáteční stav nového. Rozlište datum fyzické výměny a období uvedené ve fakturách. Údaje z evidencí pak lze spojit bez překryvu. Postup u případných chybějících dat řešte podle schváleného monitorovacího plánu, nikoli odhadem bez doloženého podkladu.
+
 ## EU ETS a uhlíková stopa
 
 EU ETS se vztahuje ke konkrétním činnostem a zařízením. Uhlíková stopa organizace může zahrnovat také nakoupenou elektřinu, dopravu nebo dodavatelský řetězec.
 
-Požadavek odběratele na uhlíkovou stopu může mít firma, která v EU ETS není. Při zadání je vhodné vyjasnit, zda jde o zákonný výkaz, stopu organizace, nebo stopu produktu.
+Požadavek odběratele na [uhlíkovou stopu](/poradna/uhlikova-stopa-firmy-podklady-pro-odberatele/) může mít firma, která v EU ETS není. Při zadání je vhodné vyjasnit, zda jde o zákonný výkaz, stopu organizace, nebo stopu produktu.
 
 ## S čím Vám pomůže NATURCHEM
 

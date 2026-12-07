@@ -34,7 +34,7 @@ Přechodná pravidla vysvětluje aktualizované stanovisko MŽP. Při příprav�
 
 Měření charakterizuje emise při konkrétních podmínkách. Pro roční bilanci jsou potřebné také údaje o provozu, palivech, surovinách či výrobě a přípustný způsob stanovení.
 
-Souhrnná provozní evidence a poplatkové přiznání mají odlišný účel. Odpovídající emisní údaje v nich ale musí mít věcnou návaznost. Rozdíl může upozornit na jiné období, jednotky nebo nesprávné přiřazení ke zdroji.
+[Souhrnná provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) a poplatkové přiznání mají odlišný účel. Odpovídající emisní údaje v nich ale musí mít věcnou návaznost. Rozdíl může upozornit na jiné období, jednotky nebo nesprávné přiřazení ke zdroji.
 
 ## Běžné otázky
 

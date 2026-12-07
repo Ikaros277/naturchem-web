@@ -20,7 +20,7 @@ A stated catalogue value therefore needs to be linked to the proposed installati
 
 ## Night operation and tonal noise
 
-In Czechia, the assessment follows the noise regulation and the protected space concerned. Night-time requirements and any tonal component can affect the result. A device that cycles or changes speed should be assessed for the relevant operating conditions.
+In Czechia, the assessment follows the noise regulation and the protected space concerned. Night-time requirements and any tonal component can affect the result. A device that cycles or changes speed should be assessed for the relevant operating conditions. Our guide to [equipment noise data](/en/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/) explains how to interpret the acoustic figures.
 
 | Design question | Why it matters |
 | --- | --- |
@@ -29,7 +29,7 @@ In Czechia, the assessment follows the noise regulation and the protected space 
 | Night cooling requirement | Applicable operating scenario |
 | Attenuation or enclosure | Performance and compatibility with the equipment |
 
-*If the supplier proposes a different outdoor unit,* compare sound power for the intended modes, location and mounting against the design basis. Wall or roof mounting can introduce a structure-borne path. Confirm whether the noise study covers the substitution and what evidence is required for Czech occupancy approval (*kolaudace*). Contractual handover is a separate matter.
+*If the supplier proposes a different outdoor unit,* compare sound power for the intended modes, location and mounting against the design basis. Wall or roof mounting can introduce a structure-borne path. Confirm whether the noise study covers the substitution and what evidence is required for Czech occupancy approval (*kolaudace*). Contractual handover is a separate matter. Related guidance: [Tonal noise: its effect on assessment](/en/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/).
 
 ## Approval and later changes
 

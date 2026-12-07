@@ -1535,13 +1535,15 @@ export const seoLandings: SeoLanding[] = [
         heading: "Co se obvykle dokládá",
         paragraphs: [
           "Nejčastěji hluk technologie, osvětlení, mikroklima a faktory pracovního prostředí. Konkrétní rozsah určuje účel stavby a stanovisko úřadu."
-        ]
+        ],
+        nextStep: { href: "/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni", label: "Jaká měření řešit u výrobní haly" }
       },
       {
         heading: "Hluk pro kolaudaci",
         paragraphs: [
           "U VZT, chlazení nebo tepelného čerpadla může být požadován protokol o měření hluku v obytné místnosti či jiném chráněném prostoru. Pro návrh může být vhodnější hluková studie."
-        ]
+        ],
+        nextStep: { href: "/mereni-hluku-ke-kolaudaci", label: "Kdy řešit měření a kdy hlukovou studii" }
       },
       {
         heading: "Co nám poslat",
@@ -1550,7 +1552,7 @@ export const seoLandings: SeoLanding[] = [
           "Relevantní část projektu a popis technologie",
           "Místo stavby a požadovaný termín"
         ],
-        checklist: { note: "Chybějící podklady s Vámi upřesníme." }
+        checklist: { note: "Pokud požadavek úřadu ještě nemáte, pošlete účel stavby a popis technologie. Chybějící podklady s Vámi upřesníme." }
       }
     ],
     serviceHref: "/sluzby/pracovni-prostredi",

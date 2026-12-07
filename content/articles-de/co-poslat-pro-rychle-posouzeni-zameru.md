@@ -35,7 +35,7 @@ Noch offene Parameter können als Varianten gekennzeichnet werden. Der ausgewäh
 
 Bei Änderungen sind geltende Bescheide und der tatsächliche Betrieb entscheidend. Andere Materialien, Schichten oder Absaugungen können Genehmigungsbedingungen und die Exposition der Beschäftigten verändern.
 
-Die ursprüngliche Anforderung einer tschechischen Gesundheits-, Regional- oder Umweltbehörde hilft, Zweck und Frist abzugrenzen. Die abschließenden Verwaltungsentscheidungen trifft die zuständige Behörde.
+Die ursprüngliche Anforderung einer tschechischen Gesundheits-, Regional- oder Umweltbehörde hilft, Zweck und Frist abzugrenzen. Die abschließenden Verwaltungsentscheidungen trifft die zuständige Behörde. Zum weiteren Genehmigungsverfahren: [Industriebetriebe: Umweltunterlagen](/de/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 [Schicken Sie uns eine Beschreibung Ihres Vorhabens](/de/kontakt/#poptavkovy-formular). Wir schlagen passende [Messungen und Studien](/de/sluzby/) vor.
 

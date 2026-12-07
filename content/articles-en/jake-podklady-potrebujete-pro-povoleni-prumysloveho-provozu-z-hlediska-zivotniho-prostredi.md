@@ -30,9 +30,9 @@ An air protection expert report and a dispersion study serve different purposes.
 
 A noise study evaluates the proposed equipment and operating scenario. Actual measurements may be required after installation or during an authorised operating stage.
 
-EIA assesses environmental effects under Act No. 100/2001. The unified environmental opinion, JES, combines specified environmental acts. An integrated permit regulates installations falling within IPPC criteria. These instruments have different functions.
+EIA assesses environmental effects under Act No. 100/2001. The [unified environmental opinion](/en/poradna/jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni/), JES, combines specified environmental acts. An integrated permit regulates installations falling within IPPC criteria. These instruments have different functions.
 
-**Plan evidence at the stage when it can answer the question.** Before choosing a site or technology, confirm design capacities and check whether EIA, a listed source or integrated permitting applies. During design, use the same operating hours, traffic and exhaust layout in each study. Before occupation, compare the installed plant with the approval conditions. Workplace exposure tests may require representative production and have a separate purpose from building approval.
+**Plan evidence at the stage when it can answer the question.** Before choosing a site or technology, confirm design capacities and check whether EIA, a listed source or integrated permitting applies. During design, use the same operating hours, traffic and exhaust layout in each study. Before occupation, compare the installed plant with the approval conditions. Workplace exposure tests may require representative production and have a separate purpose from building approval. For the related permitting steps: [Technology changes: permits and risks](/en/poradna/zmena-technologie-vyrobni-areal-ovzdusi-hluk-odpady-eia/).
 
 ## Preparing a new or modified operation
 

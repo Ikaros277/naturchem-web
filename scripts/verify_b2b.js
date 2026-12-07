@@ -222,6 +222,8 @@ async function main() {
     assert.ok(situations.includes('<h2 id="home-needs-heading">'), "Standalone situation navigation needs a level-two heading");
     assert.equal((situations.match(/<a\b/g) || []).length, 3, "Keep all three commercial demand paths");
     assert.equal((situations.match(/data-service-placement="home_situation_paths"/g) || []).length, 1, "One delegated placement identifies all three situation links without duplicated markup");
+    assert.ok(homepageSource.indexOf("<HomeHeroSection") < homepageSource.indexOf("<HomeSituationPaths"), "The headline remains the first orientation point");
+    assert.ok(homepageSource.indexOf("<HomeSituationPaths") < homepageSource.indexOf("className={styles.stats}"), "Put the three customer paths before counters and client links in reading order");
     assert.ok(homepageSource.indexOf("<HomeSituationPaths") < homepageSource.indexOf("<HomeServiceIndex"), "Situation paths must precede the service catalog");
     assert.equal((index.match(/data-service-placement="home_service_index"/g) || []).length, 6);
     for (const match of (demand + situations).matchAll(/href="([^"]+)"/g)) {

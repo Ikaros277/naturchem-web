@@ -30,9 +30,13 @@ Jejich existence sama nezavádí novou povinnost každému podniku. Závazné po
 
 Firma získává podklad pro rozhodování o záměru, nikoli povinnost osvojit si výzkumný výpočet.
 
+### Porovnání opatření na recyklační lince
+
+Při přípravě linky bude investor volit mezi otevřeným přesypem a místem chráněným krytem. Pro srovnání je potřeba uvést stejnou kapacitu, popsat vlastnosti materiálu a provoz obou řešení. Zpracovatel pak může vysvětlit, zda se dostupný výzkumný výsledek vztahuje na daný přesyp, nebo na jinou činnost či materiál. Pokud se předpokládá skrápění, má být v zadání vidět, za jakých podmínek se s ním počítá. Výpočet má umožnit srovnání reálných variant a popsat omezení použitých vstupů.
+
 ## Jak souvisejí metodiky a zákonné povinnosti
 
-Zákon č. 201/2012 Sb. a vyhláška č. 415/2012 Sb. stanoví pravidla zjišťování emisí a požadavky na dokumentaci. Pro některá použití zveřejňuje MŽP konkrétní emisní faktory. Výzkumnou hodnotu je třeba od těchto předepsaných podkladů odlišit.
+Zákon č. 201/2012 Sb. a vyhláška č. 415/2012 Sb. stanoví pravidla zjišťování emisí a požadavky na dokumentaci. Pro některá použití zveřejňuje MŽP konkrétní [emisní faktory](/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/). Výzkumnou hodnotu je třeba od těchto předepsaných podkladů odlišit.
 
 Pokud zdroj musí provádět autorizované měření, nový výzkumný faktor tuto povinnost automaticky nenahrazuje. Také schválené povolení je nutné respektovat nebo měnit příslušným postupem.
 

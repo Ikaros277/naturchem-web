@@ -35,7 +35,7 @@ Legen Sie bei der Beauftragung fest, wer Messquerschnitt, Anschlüsse, sicheren 
 
 ## Geänderte Technik
 
-Neue Filter, Ventilatoren oder angeschlossene Linien können die Eignung der bisherigen Messstelle verändern. Ihre weitere Verwendung ist für den neuen Zustand zu prüfen.
+Neue Filter, Ventilatoren oder angeschlossene Linien können die Eignung der bisherigen Messstelle verändern. Ihre weitere Verwendung ist für den neuen Zustand zu prüfen. Weitere Hinweise: [Ungeeignete Messstelle an der Abluft](/de/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
 
 Wir stimmen Messanforderungen mit der Planung ab und erstellen Luftreinhalteunterlagen. Ziel ist eine praktikable, sichere Messmöglichkeit für die konkrete Quelle.
 

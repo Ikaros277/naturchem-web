@@ -24,7 +24,7 @@ General coating under code **9.8** of Annex 2 is listed at a combined design con
 
 A solvent balance supports the relevant annual assessment and reporting. Purchases, stock changes, product composition and solvent-containing outputs can all matter. The specialist selects the appropriate calculation approach.
 
-Workplace monitoring assesses inhalation exposure during actual tasks. Spraying, mixing, cleaning and manual application can create different conditions. Skin contact needs separate consideration.
+Workplace monitoring assesses inhalation exposure during actual tasks. Spraying, mixing, cleaning and manual application can create different conditions. Skin contact needs separate consideration. Related guidance: [Solvents at work: exposure and protection](/en/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/).
 
 ## Changes affecting existing evidence
 
@@ -37,7 +37,7 @@ Workplace monitoring assesses inhalation exposure during actual tasks. Spraying,
 
 Water-based products can still contain relevant hazardous substances. Their use should be assessed using actual composition and processes.
 
-We prepare paint-shop permit documents and arrange appropriate workplace or emission measurements.
+We prepare paint-shop permit documents and arrange appropriate workplace or emission measurements. Related guidance: [Powder coating: emissions and permits](/en/poradna/praskova-lakovna-povoleni/).
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 

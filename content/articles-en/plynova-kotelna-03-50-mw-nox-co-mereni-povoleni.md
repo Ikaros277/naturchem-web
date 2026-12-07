@@ -33,9 +33,9 @@ The applicability of an exception depends on the precise equipment category and 
 | Different fuel | Classification and emission determination |
 | New outlet | Release conditions and safe measurement access |
 
-NOx and CO requirements must be selected for the applicable regime. Records and annual reporting follow the relevant duties and exceptions.
+NOx and CO requirements must be selected for the applicable regime. Records and annual reporting follow the relevant duties and exceptions. Related guidance: [Gas boilers: emissions and testing duties](/en/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
-We review the plant's current permit and technical information, prepare necessary documents and arrange the appropriate emission determination.
+We review the plant's current permit and technical information, prepare necessary documents and arrange the appropriate emission determination. Related guidance: [Cogeneration: emissions, noise and permits](/en/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/).
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 

@@ -30,7 +30,7 @@ Am Arbeitsplatz können Materialien, Absaugung und Dauer die Belastung veränder
 
 ## UVP und IPPC
 
-Das tschechische UVP-Gesetz erfasst auch bestimmte Bestandsänderungen. Bei IPPC-Anlagen sind geplante umweltrelevante Änderungen der Regionalbehörde zu melden.
+Das tschechische UVP-Gesetz erfasst auch bestimmte Bestandsänderungen. Bei IPPC-Anlagen sind geplante umweltrelevante Änderungen der Regionalbehörde zu melden. Zur Lärmbeurteilung: [Projektplanung und Umweltfachberatung](/de/poradna/projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia/).
 
 Eine Änderung mit erforderlicher Genehmigungsanpassung darf erst nach Rechtskraft der Entscheidung umgesetzt werden. Baurecht und JES haben eigene Anwendungsbereiche.
 
@@ -38,7 +38,7 @@ Eine Änderung mit erforderlicher Genehmigungsanpassung darf erst nach Rechtskra
 
 ## Arbeiten abstimmen
 
-Bescheide und Beschreibung des Vorhabens klären den fachlichen Umfang. Kapazität und Betriebsszenario sollten in allen Unterlagen übereinstimmen.
+Bescheide und Beschreibung des Vorhabens klären den fachlichen Umfang. Kapazität und Betriebsszenario sollten in allen Unterlagen übereinstimmen. Weitere Hinweise: [Automobilproduktion: Emissionen und Schutz](/de/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
 
 Wir erstellen Studien und Genehmigungsgrundlagen und übernehmen passende Arbeitsplatzmessungen.
 

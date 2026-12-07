@@ -14,7 +14,9 @@ export function ContactMapFallback({ variant, loading = false }: { variant: "her
           <li key={office.label}>
             <strong>{office.label}</strong>
             <span>{officeAddressLine(office)}</span>
-            <a href={officeMapsSearchUrl(office)} target="_blank" rel="noopener noreferrer">{contact.openInGoogleMaps}</a>
+            <a href={officeMapsSearchUrl(office)} target="_blank" rel="noopener noreferrer" aria-label={`${contact.openInGoogleMaps} – ${office.label}`}>
+              {contact.openInGoogleMaps}
+            </a>
           </li>
         ))}
       </ul>

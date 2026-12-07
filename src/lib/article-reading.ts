@@ -5,6 +5,19 @@ export type ArticleHeading = { id: string; title: string; level: number };
 export type ArticleHeadingIds = Readonly<Record<string, string>>;
 export type ArticleHeadingAliases = Readonly<Record<string, string>>;
 
+export function articleOutlineMode(headingCount: number, wordCount: number): "none" | "compact" | "rail" {
+  if (headingCount < 2) return "none";
+  return headingCount <= 4 && wordCount < 600 ? "compact" : "rail";
+}
+
+/** Reuse the Markdown tree; link destinations and markup do not count as prose. */
+export function articleWordCount(node: Nodes): number {
+  if (node.type === "text" || node.type === "inlineCode") {
+    return node.value.match(/[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+  }
+  return "children" in node ? node.children.reduce((sum, child) => sum + articleWordCount(child), 0) : 0;
+}
+
 /** Old chapter fragments point to the corresponding shorter, revised section. */
 export function parseArticleHeadingAliases(value: unknown): ArticleHeadingAliases | undefined {
   if (value == null) return undefined;

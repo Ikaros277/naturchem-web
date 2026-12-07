@@ -22,7 +22,7 @@ Erforderlich sind passende Quelldaten und ein klares Szenario. Das Ergebnis gilt
 
 Messungen können Abnahmeanforderungen erfüllen, Beschwerden untersuchen oder Maßnahmen überprüfen. Sie müssen die für den Zweck relevanten Betriebsbedingungen abbilden.
 
-Arbeitsplatzlärm und Geräusche an Wohnhäusern haben nach tschechischem Recht unterschiedliche Aufgaben und Kriterien.
+[Arbeitsplatzlärm](/de/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/) und Geräusche an Wohnhäusern haben nach tschechischem Recht unterschiedliche Aufgaben und Kriterien.
 
 ## Typische Anlässe
 
@@ -37,7 +37,7 @@ Bescheid oder Behördenanforderung können den konkreten Nachweis bestimmen. Vor
 
 ## Änderungen berücksichtigen
 
-Andere Geräte, zusätzliche Einheiten oder Nachtbetrieb können frühere Ergebnisse verändern. Das neue Szenario ist deshalb vor weiterer Verwendung zu prüfen.
+Andere Geräte, zusätzliche Einheiten oder Nachtbetrieb können frühere Ergebnisse verändern. Das neue Szenario ist deshalb vor weiterer Verwendung zu prüfen. Zur Lärmbeurteilung: [Lärmstudien: Ergebnisse verstehen](/de/poradna/jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota/).
 
 Wir erstellen Lärmstudien, führen Messungen durch und erläutern den passenden Leistungsumfang.
 

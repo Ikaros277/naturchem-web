@@ -45,6 +45,8 @@ Výsledky mohou být podkladem pro kategorizaci prací. Ta vychází ze zákona 
 
 U nářadí může pomoci vhodnější technologie, správný nástroj, údržba a úprava organizace práce. U vozidel jsou důležité pojezdové plochy, technický stav a vhodně nastavené sedadlo. Potřebný pracovní režim se odvíjí od vyhodnocení expozice.
 
+Při výběru náhrady za ruční nářadí porovnávejte stejný pracovní úkol a materiál. Nástroj s nižším deklarovaným údajem může při stejné operaci pracovat déle, než předpokládal projekt. Zaznamenejte také, kdy se v běžné směně střídá práce s nástrojem, manipulace s obrobkem a ostatní úkony. Rozhodnutí o účinnosti změny pak vychází ze skutečného způsobu práce.
+
 Měření poskytne protokol s popisem činností, podmínek a výsledků. Laboratoř určí měřicí postup; provozovatel popíše běžné používání zařízení.
 
 Zajistíme [měření vibrací na pracovišti](/sluzby/mereni-vibraci/), včetně posouzení [vibrací řidičů VZV](/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/).

@@ -32,7 +32,7 @@ Betriebsdaten helfen bei der Zuordnung gemeldeter Ereignisse.
 
 ## Messung und Maßnahmen
 
-Olfaktometrie charakterisiert die Geruchskonzentration einer Abluftprobe. Wirkungen an Wohnhäusern hängen auch von Gelände, Wetter und Freisetzung ab.
+Olfaktometrie charakterisiert die Geruchskonzentration einer Abluftprobe. Wirkungen an Wohnhäusern hängen auch von Gelände, Wetter und Freisetzung ab. Weitere Hinweise: [Mindestabstände für Emissionsquellen](/de/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
 Geschlossene Handhabung, kürzere Lagerung, gewartete Absaugung oder geeignete Abluftbehandlung können helfen.
 

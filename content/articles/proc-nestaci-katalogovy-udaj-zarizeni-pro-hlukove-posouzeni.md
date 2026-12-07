@@ -28,6 +28,8 @@ Poloha u fasády, střešní umístění nebo uzavřený dvůr mohou měnit ší
 
 Hlučnost se může měnit s výkonem a provozním stupněm. U zařízení pracujícího v noci je podstatné, jaký režim bude v tuto dobu skutečně používán.
 
+Při porovnání dvou ventilátorů si nechte od obou dodavatelů potvrdit údaje pro stejný pracovní bod. Jeden list může uvádět akustický výkon na výtlaku, druhý hladinu tlaku v určité vzdálenosti od skříně. Jde o různé informace. Pro návrh například potřebujete odlišit hluk vyzařovaný skříní u fasády od zvuku, který se potrubím přenáší k venkovnímu ústí.
+
 ## Jaké povinnosti platí
 
 Zákon č. 258/2000 Sb. ukládá provozovateli zajistit dodržování příslušných hygienických limitů. Nařízení vlády č. 272/2011 Sb. stanoví pravidla pro jednotlivé prostory a zdroje.
@@ -42,11 +44,11 @@ Katalogový parametr proto nelze přímo označit za výsledek posouzení u okol
 
 **Plánujeme více stejných jednotek.** Posuzuje se jejich relevantní společný provoz a další zdroje v místě.
 
-**Původní model už není dostupný.** Záměnu je vhodné ověřit vůči předchozí studii. Podobný elektrický výkon neznamená stejné akustické vlastnosti.
+**Původní model už není dostupný.** Záměnu je vhodné ověřit vůči předchozí studii. Podobný elektrický výkon neznamená stejné akustické vlastnosti. K posouzení hluku: [Tepelná čerpadla a VZT: hluk před kolaudací](/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/).
 
 ## Kdy využít odborné posouzení
 
-Hluková studie před instalací může porovnat modely, polohy a opatření. U existující technologie lze potřebné údaje doplnit vhodným měřením. Je účelné posoudit varianty v době, kdy lze výběr zařízení ještě změnit.
+Hluková studie před instalací může porovnat modely, polohy a opatření. U existující technologie lze potřebné údaje doplnit vhodným měřením. Je účelné posoudit varianty v době, kdy lze výběr zařízení ještě změnit. S volbou výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a upřesníme, které údaje od dodavatele budou potřebné. Pro první posouzení postačí dostupný list a zamýšlené umístění.
 

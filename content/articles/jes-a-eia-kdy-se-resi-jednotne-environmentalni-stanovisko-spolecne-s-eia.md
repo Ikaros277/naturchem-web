@@ -38,7 +38,7 @@ U posuzování zahájeného **od 1. ledna 2027** může nové stanovisko EIA pod
 | EIA již proběhla | Jak na její závěry naváže JES a další povolování |
 | Záměr EIA nepodléhá | Zda přesto potřebuje JES pro příslušné povolení |
 
-**JES ani stanovisko EIA samo nenahrazuje veškerá povolení potřebná k provozu.** Například provozní podmínky zdrojů emisí nebo zařízení k nakládání s odpady mají vlastní návaznosti.
+**JES ani stanovisko EIA samo nenahrazuje veškerá povolení potřebná k provozu.** Například provozní podmínky zdrojů emisí nebo zařízení k nakládání s odpady mají vlastní návaznosti. K navazujícímu povolování: [Oznámení záměru EIA: kdy je potřeba](/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/).
 
 ## Soulad projektu se studiemi
 

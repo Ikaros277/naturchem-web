@@ -2,6 +2,30 @@
 
 > Interní provozní dokument. Aktualizovat podle živého webu, GSC a GA4. Starší projektové roadmapy mohou být neaktuální.
 
+## Obsahová hloubka české Poradny — 7. 12. 2026, pouze lokálně
+
+Inventura vlastní prózy a věcných tabulek nezapočítává titulky, seznamy zdrojů ani samostatné výzvy ke kontaktu. Z 51 českých konceptů pro rok 2027 bylo 46 pod 350 slovy, z toho 24 pod 250. Medián se po redakci změnil z 254 na 373 slov (rozsah 350–600). Doplněno také 27 nejkratších vydaných a pět naplánovaných článků: všech 145 českých verzí v inventuře dosahuje přibližně jedné strany vlastního obsahu. Anglické a německé verze prošly inventurou rozsahu, nikoli stejnou hloubkovou redakcí. Hranice je redakční pomůcka, ne kritérium vyhledávače ani náhrada věcného posouzení.
+
+Změny vysvětlují rozhodnutí a typické odchylky provozovateli (osvětlení skladu před a po zaskladnění, rozlišení emisí a imisí, vstupy k bilanci lakovny, reprezentativní směna řidiče VZV). Modelové situace nevydáváme za klientské zakázky. Nepřidáváme návod na samotné měření, nové limity ani smyšlené zkušenosti. U upravených požadavků a odkazů ověřeno mimo jiné znění nařízení vlády č. 361/2007 Sb. k pracovnímu větrání, § 101 zákoníku práce u společného pracoviště, postup vydání a změny povolení na Portálu veřejné správy a sdělení MŽP k deponiím (ENV/2026/36084). Zůstávají původní adresy, kapitoly i termíny a stavy vydání. Před publikací nového znění je nutná odborná kontrola.
+
+Hypotéza: užitečnější vysvětlení sníží nejistotu před poptávkou studie, měření nebo povolení. Po případném samostatně schváleném nasazení sledovat vstupy na tematické články, návaznost na příslušnou službu a doručené kvalifikované B2B poptávky. U lednových evidenčních témat vzít v úvahu sezónnost a to, zda byl text v porovnávaném období vůbec dostupný. Délka sama nezakládá vyšší návštěvnost ani lepší pozice.
+
+## Čitelnější Poradna a výběr podkladů ke kolaudaci — 7. 12. 2026, pouze lokálně
+
+Ověřeno živým HTML: články již mají značku Article a jmenné autorství s odkazem na medailonek; na hlavní stránce jsou tři fotografie měření a tři stávající vektorové ilustrace studií a dokumentace. FAQPage existuje. Budějovická laboratoř měla starší typ ProfessionalService; nahradit jej typem LocalBusiness při zachování identity, adresy i tří provozoven vedených jako místa. Nedoplňovat domnělá autorství, recenze ani hromadné regionální stránky. Zobrazení FAQ jako bohatého výsledku Google od května 2026 již nepodporuje.
+
+Výchozí stav čtenářské šablony: každý text s více než jednou kapitolou měl shodnou postranní osnovu a druhý seznam pro mobil. Krátké články s nejvýše čtyřmi kapitolami nyní používají jediný kompaktní rozbalovací obsah bez nového JavaScriptu. Nezanikly žádné kotvy. V Poradně upraveny formulace a umístění návazností, při zachování vydání, zdrojů a odborných podmínek; u rozpouštědel oddělen příklad k čištění pistole od obecných pravidel a u mikroklimatu použita existující veřejná fotografie správné realizace. Kolaudace nabízí dva přímé další kroky i pro zákazníka, který teprve shání podklady. Nepřidáváme automatické rozhodnutí o zákonné povinnosti.
+
+Hypotéza: návštěvník snáze vybere správné zadání a pošle potřebné podklady. Po samostatném schváleném nasazení srovnávat vstupy a dostupné souhrny cest z Poradny, kolaudace a měření diisokyanátů za stejně dlouhá dokončená období; rozhodující jsou doručené kvalifikované B2B poptávky. Bez nové telemetrie a bez tvrzení o růstu konverzí či lepším pořadí vyhledávání.
+
+## Návaznost článků Poradny — 7. 12. 2026, pouze lokálně
+
+Výchozí stav: 286 z 301 českých, anglických a německých verzí včetně naplánovaných článků a konceptů nemělo v samotném textu odkaz na jiný článek. Kontrola veřejné mapy webu potvrdila 244 dostupných cílů. Doplněno 384 kontextových propojení ve stejném jazyce a 25 odkazů na konkrétní odborné zdroje, vždy k relevantní pasáži nebo do stávajícího přehledu zdrojů. Třináct verzí ponecháno bez zásahu, protože už měly použitelnou návaznost. Zachovány původní citace, termíny, stavy publikace, adresy a kapitoly.
+
+Lokálně ověřeno 301 vykreslených textů a nejméně jeden příchozí odkaz z jiného vydaného článku pro každý z 244 veřejných textů. Kompletní verify/build a následná kontrola 596 adres a dalších 281 interních cílů bez chyby. Změna nepřidává měření ani jiné skripty a není nasazena.
+
+Hypotéza: provozovatel snáze najde vysvětlení související povinnosti, případně správnou službu. Po samostatně schváleném vydání sledovat u témat kolaudace a osvětlení, hluku a evidence emisí stejně dlouhá dokončená 28/56denní období: tematické vstupy z GSC, dostupné souhrny cest k relevantním službám v GA4 a skutečně doručené kvalifikované poptávky. Nové publikace, sezónnost a souběžné úpravy uvést zvlášť. Samotné doplnění odkazů nedokládá změnu pozic ani růst poptávek.
+
 ## Navazující vydání lokálních úprav — 8. 11. 2026
 
 Omezený pilot Clarity je již nasazený jako `bf1d542`, produkční Ready ověřeno 8. 11. Následující oddíl o přípravě je historický. Na další výslovný pokyn k vydání hotových lokálních změn se připravuje užší sada nad tímto main: přepracovaný článek o ceně hlukové studie s třemi zadavatelem potvrzenými orientačními pásmy bez DPH a s přímou předvolbou správné služby; srozumitelná volba „Přijmout vše“ nově výslovně zahrnující popsaný účel Microsoft Clarity. Žádné předem zaškrtnuté volitelné souhlasy, převzetí starého souhlasu jako nového nebo změna rozsahu snímání. Jednotlivá volba Clarity, odmítnutí, odvolání a vyloučení formulářů zůstávají.

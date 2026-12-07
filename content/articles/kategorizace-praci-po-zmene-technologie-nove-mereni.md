@@ -44,7 +44,7 @@ Stáří dokumentu samo o sobě neurčuje jeho použitelnost pro každou situaci
 
 Odborné porovnání starého a nového stavu ukáže, které faktory potřebují doplnění. U nové brusky mohou být rozhodující hluk a prach, zatímco ostatní podmínky zůstanou srovnatelné. Přechod na jiný nátěrový systém může změnit chemickou expozici.
 
-Rozhodnutí o rozsahu musí být věcně odůvodněné. Protokoly mají popisovat reálné podmínky nové práce a poskytovat použitelný podklad pro kategorizaci.
+Rozhodnutí o rozsahu musí být věcně odůvodněné. Protokoly mají popisovat reálné podmínky nové práce a poskytovat použitelný podklad pro kategorizaci. Potřebná měření a jejich využití rozebíráme v přehledu [kategorizace prací](/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 ## Ochranná opatření a pracovnělékařské služby
 

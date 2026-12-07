@@ -16,7 +16,7 @@ Sicherheitsdatenblätter beschreiben Produktgefahren, den sicheren Umgang und Ma
 
 REACH regelt die Bereitstellung von Sicherheitsdatenblättern durch Lieferanten und den Zugang der Beschäftigten zu relevanten Informationen. Bei Lieferungen auf den tschechischen Markt sind die einschlägigen tschechischsprachigen Unterlagen erforderlich.
 
-Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer und Schutzmaßnahmen. Spritzen, Streichen und Erwärmen desselben Produkts können unterschiedliche Belastungen verursachen.
+Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer und Schutzmaßnahmen. Spritzen, Streichen und Erwärmen desselben Produkts können unterschiedliche Belastungen verursachen. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 ## Informationen für den Betriebsalltag
 
@@ -35,7 +35,7 @@ Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer
 
 Ein anderer Härter oder Lieferant kann die Gefahren verändern, auch bei gleichem Verwendungszweck. Beim Wechsel zum Spritzverfahren kann eine Aerosolbelastung entstehen. Neue Einstufungen oder Expositionsangaben sollten deshalb in die Beurteilung einfließen.
 
-Sicherheitsdatenblätter haben keine einheitliche allgemeine Ablauffrist. Entscheidend ist, ob das Dokument zum gelieferten Produkt passt und ob sich relevante Angaben geändert haben.
+Sicherheitsdatenblätter haben keine einheitliche allgemeine Ablauffrist. Entscheidend ist, ob das Dokument zum gelieferten Produkt passt und ob sich relevante Angaben geändert haben. Weitere Hinweise: [Chemikalien lagern: Sicherheit und Pflichten](/de/poradna/skladovani-chemickych-latek-smesi-kontrola/).
 
 Wir beurteilen [Chemikalien im Betrieb](/de/sluzby/chemicke-latky/) und übernehmen bei Bedarf Arbeitsplatzmessungen. [Besprechen Sie Ihre Gefahrstoffthemen mit uns](/de/kontakt/#poptavkovy-formular).
 

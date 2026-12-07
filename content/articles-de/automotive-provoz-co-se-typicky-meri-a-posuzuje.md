@@ -14,7 +14,7 @@ Automobilbetriebe verbinden häufig Pressen, Schweißen, Lackieren, Kleben und M
 
 ## Arbeitgeberpflichten in Tschechien
 
-Der Arbeitgeber beurteilt die Exposition und beschafft die erforderlichen Unterlagen für die gesetzliche Einstufung der Arbeiten. Relevant können Gefahrstoffe, Staub, Lärm, Vibrationen und thermische Bedingungen sein.
+Der Arbeitgeber beurteilt die Exposition und beschafft die erforderlichen Unterlagen für die gesetzliche Einstufung der Arbeiten. Relevant können Gefahrstoffe, Staub, Lärm, Vibrationen und thermische Bedingungen sein. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 | Tätigkeit | Mögliche Belastung |
 | --- | --- |

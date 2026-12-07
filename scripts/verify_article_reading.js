@@ -12,7 +12,7 @@ const load = require('./lib/load-typescript')({
   './article-reading.module.css': { __esModule: true, default: new Proxy({}, { get: (_, name) => String(name) }) }
 });
 const { renderArticleMarkdown } = load(path.join(root, 'src/components/ArticleMarkdown.tsx'));
-const { parseArticleHeadingIds, parseArticleHeadingAliases } = load(path.join(root, 'src/lib/article-reading.ts'));
+const { articleOutlineMode, parseArticleHeadingIds, parseArticleHeadingAliases } = load(path.join(root, 'src/lib/article-reading.ts'));
 const { ArticleReadingLayout } = load(path.join(root, 'src/components/ArticleReadingLayout.tsx'));
 const { getRelatedServicesForArticle } = load(path.join(root, 'src/lib/poradna-service-links.ts'));
 for (const file of ['src/components/ArticleMarkdown.tsx','src/components/ArticleReadingLayout.tsx','src/lib/article-reading.ts']) {
@@ -21,6 +21,15 @@ for (const file of ['src/components/ArticleMarkdown.tsx','src/components/Article
 }
 const fixture = '# Úvod\n\n## Časté **dotazy** s [odkazem](/sluzby/) a `kódem`\n\nText.\n\n### Podrobnost\n\n## Časté dotazy s odkazem a kódem\n\n```md\n## Toto není kapitola\n```\n\nDalší kapitola\n---\n\n> ## Citace není kapitola obsahu\n\n| Název | Výsledek |\n|---|---|\n| Případ | 1 |\n\n**Podklady** [Pošlete zadání](/kontakt/?service=Emise#poptavkovy-formular)';
 const parsed = renderArticleMarkdown(fixture);
+assert.equal(articleOutlineMode(1, 1200), 'none');
+assert.equal(articleOutlineMode(4, 599), 'compact');
+assert.equal(articleOutlineMode(5, 200), 'rail');
+assert.equal(articleOutlineMode(2, 600), 'rail');
+assert.equal(renderArticleMarkdown('Dva [krátké odkazy](/velmi/dlouha/adresa/).').wordCount, 3, 'Count words in the link label but not the URL');
+const referencePicture = renderToStaticMarkup(renderArticleMarkdown('![Měřicí sestava](/reference/authentic-2026-10-08/hala-mikroklima-640.webp)').content);
+assert.match(referencePicture, /<picture class="article-reference-image"><source type="image\/avif"/);
+assert.match(referencePicture, /width="960" height="540" alt="Měřicí sestava" loading="lazy"/);
+assert.doesNotMatch(referencePicture, /\/_next\/image|rel="preload"/, 'Do not optimize at runtime or preload an editorial inline photo');
 assert.equal(parsed.hasInquiry, true, 'Recognize an existing inquiry, including a nested bold link');
 for (const body of [
   '[Pošlete zadání](/kontakt/?service=Mikroklima#poptavkovy-formular)',
@@ -105,7 +114,7 @@ assert.doesNotMatch(translated.content, /For industrial, manufacturing|For a qui
 assert.match(translated.content, /\]\(\/de\/kontakt\/#poptavkovy-formular\)/, 'One relevant German inquiry path');
 const recommendedWordCount = 1000;
 const longArticles = [];
-let checked = 0, repeatedSummariesOmitted = 0;
+let checked = 0, repeatedSummariesOmitted = 0, compactOutlines = 0, compactPublic = 0;
 for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','articles-de']]) {
   for (const file of fs.readdirSync(path.join(root,'content',folder)).filter(f=>f.endsWith('.md') && !f.startsWith('_') && !/^(readme|changelog)\.md$/i.test(f))) {
     const article = matter(fs.readFileSync(path.join(root,'content',folder,file),'utf8'));
@@ -123,11 +132,19 @@ for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','ar
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
     assert.equal(new Set(ids).size,ids.length,'Unique anchors: ' + file);
     for (const heading of result.headings) assert.equal(ids.filter(id=>id===heading.id).length,1);
-    const shell = renderToStaticMarkup(React.createElement(ArticleReadingLayout,{locale,headings:result.headings,excerpt:result.summary,summaryLabel:'Summary',summaryAria:'Summary'},result.content));
+    const shell = renderToStaticMarkup(React.createElement(ArticleReadingLayout,{locale,headings:result.headings,wordCount:result.wordCount,excerpt:result.summary,summaryLabel:'Summary',summaryAria:'Summary'},result.content));
     assert.equal(shell.includes('class="article-tldr '), Boolean(result.summary), 'Display a summary only when it differs from the opening: ' + file);
     if (article.data.excerpt && !result.summary) repeatedSummariesOmitted++;
     assert.equal(shell.includes('id="article-outline"'),result.headings.length>1);
-    assert.equal([...shell.matchAll(/data-article-outline-link/g)].length,result.headings.length>1?result.headings.length*2:0);
+    const mode = articleOutlineMode(result.headings.length,result.wordCount);
+    assert.equal([...shell.matchAll(/data-article-outline-link/g)].length,result.headings.length*(mode==='rail'?2:mode==='compact'?1:0));
+    assert.equal(shell.includes('data-article-outline-compact'),mode==='compact');
+    if (mode === 'compact') {
+      compactOutlines++;
+      if (article.data.status !== 'draft' && Date.parse(article.data.publishedAt) <= Date.now()) compactPublic++;
+      assert.match(shell, /<details[^>]+data-article-outline-compact=""[^>]*><summary>/, 'One native disclosure for a short article');
+      assert.doesNotMatch(shell, /class="rail"/, 'Short articles do not need a sidebar');
+    }
     for (const service of getRelatedServicesForArticle(article.data.title||file,article.data.slug||file,undefined,locale)) assert.ok(!service.title.startsWith('/'),'No raw URL as a service title: ' + file);
     checked++;
   }
@@ -147,7 +164,7 @@ for (const name of ['headingIds', 'headingAliases']) {
   assert.equal(field.required, false);
   assert.deepEqual(field.default, {});
 }
-console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, exact text/links, unique AST anchors, fences/Setext/duplicates, native accessible outline, localized service labels; no extra client JS');
+console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, '+compactOutlines+' compact outlines ('+compactPublic+' published), exact text/links and unique anchors; no extra client JS');
 if (process.argv.includes('--rendered')) {
   function files(dir) { return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]); }
   let count=0;

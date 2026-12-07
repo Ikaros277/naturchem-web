@@ -18,7 +18,7 @@ Setkáte se s ním například při přípravě kotelny, lakovny, recyklační l
 
 ## Kdy se předkládá
 
-Podle [§ 11 odst. 7 zákona č. 201/2012 Sb.](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se posudek předkládá k podkladu ochrany ovzduší pro povolení záměru s vyjmenovaným zdrojem. Pokud se řízení podle jiného předpisu nevede, řeší se k vydání nebo změně povolení provozu. Od 1. ledna 2027 novela č. 215/2026 Sb. označuje podklad podle § 11 odst. 2 písm. b) jako **vyjádření**; pro probíhající řízení má přechodná pravidla v čl. LXIX.
+Podle [§ 11 odst. 7 zákona č. 201/2012 Sb.](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se posudek předkládá k podkladu ochrany ovzduší pro povolení záměru s vyjmenovaným zdrojem. Pokud se řízení podle jiného předpisu nevede, řeší se k vydání nebo [změně povolení provozu](/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/). Od 1. ledna 2027 novela č. 215/2026 Sb. označuje podklad podle § 11 odst. 2 písm. b) jako **vyjádření**; pro probíhající řízení má přechodná pravidla v čl. LXIX.
 
 | Situace | Kterou výjimku prověřit |
 | --- | --- |
@@ -39,7 +39,7 @@ Pro investora je důležité zjistit požadovaný rozsah příloh při příprav
 | Měření emisí | Jaké emise skutečně vypouští provozovaný zdroj v době měření? |
 | Provozní řád | Jaké technické a organizační podmínky má dodržovat obsluha? |
 
-Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků.
+Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků. K navazujícímu povolování: [Cena posudku a rozptylové studie](/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).
 
 ## Co ovlivňuje přípravu posudku
 

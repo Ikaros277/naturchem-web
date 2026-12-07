@@ -24,7 +24,7 @@ If a change warrants ordinary category 2, the 30 calendar days run from that cha
 
 **Evidence for the authority.** Describe the work and workplace, shifts, headcount including the number of women, representative exposure and the protective measures in place. Attach the applicable measurement or professional assessment reports. For an application, state the proposed category.
 
-**Building trial operation.** Section 37(1) excludes work at workplaces in buildings provisionally used for trial operation lasting no more than one year from job categorisation. The specific exclusion does not remove the employer's duties to assess risks and protect staff.
+**Building trial operation.** Section 37(1) excludes work at workplaces in buildings provisionally used for trial operation lasting no more than one year from job categorisation. The specific exclusion does not remove the employer's duties to assess risks and protect staff. Related guidance: [Workplace vibration: risks and assessment](/en/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/).
 
 ## What may need assessment
 
@@ -39,11 +39,11 @@ Lighting requirements and assessment of visual strain are related but distinct. 
 
 ## Measurements and changes
 
-The Public Health Protection Act sets accreditation or authorisation requirements for measurements supporting the specified categories and changes. Some factors require other professional assessment.
+The Public Health Protection Act sets accreditation or authorisation requirements for measurements supporting the specified categories and changes. Some factors require other professional assessment. Related guidance: [Changed technology: review job categorisation](/en/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/).
 
 A new material, machine or longer shift may make older evidence unsuitable. Existing reports should be reviewed for comparability, while any prescribed repeat-measurement requirements remain.
 
-We provide workplace measurements and explain their relevance to the assessed work and your categorisation documents.
+We provide workplace measurements and explain their relevance to the assessed work and your categorisation documents. Related guidance: [When KHS requests workplace measurements](/en/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/).
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

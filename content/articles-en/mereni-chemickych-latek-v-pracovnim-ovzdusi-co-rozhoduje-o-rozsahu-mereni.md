@@ -14,7 +14,7 @@ Chemical exposure depends on the substances used, the process and employees' tas
 
 ## Employer duties in Czechia
 
-The employer assesses hazardous properties, exposure and the effectiveness of controls. Safety data sheets are important inputs, together with substances generated during production.
+The employer assesses hazardous properties, exposure and the effectiveness of controls. [Safety data sheets](/en/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) are important inputs, together with substances generated during production.
 
 Monitoring can support risk assessment, job categorisation or a KHS requirement. Czech exposure limits and their assessment rules apply; values copied from a foreign safety data sheet may have a different legal status.
 
@@ -29,13 +29,13 @@ Monitoring can support risk assessment, job categorisation or a KHS requirement.
 
 A long shift or mixed work can affect interpretation. The laboratory chooses the relevant methods and assessment approach.
 
-In Czech reports, **PEL** is the permissible exposure limit used for shift exposure, while **NPK-P** is the maximum permissible concentration for short-term exposure under the applicable rules. If a solvent is used briefly to clean an otherwise enclosed line, check that the report describes that task and addresses short-term exposure where relevant. These results can support job categorisation and a decision about extraction or changing the product.
+In Czech reports, **PEL** is the permissible exposure limit used for shift exposure, while **NPK-P** is the maximum permissible concentration for short-term exposure under the applicable rules. If a solvent is used briefly to clean an otherwise enclosed line, check that the report describes that task and addresses short-term exposure where relevant. These results can support job categorisation and a decision about extraction or changing the product. Related guidance: [Solvents at work: exposure and protection](/en/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/).
 
 ## Changes that warrant review
 
 Spraying instead of brushing, a different hardener, higher temperature or altered extraction may change exposure. Measurement from another operating scenario may then need supplementation.
 
-For sensitising or carcinogenic substances, compliance with an air concentration criterion does not remove all additional protective duties.
+For sensitising or carcinogenic substances, compliance with an air concentration criterion does not remove all additional protective duties. For an example involving both workplace exposure and emissions outdoors, see our guide to [electroplating](/en/poradna/galvanovna-povoleni-provozu/).
 
 We assess the process and arrange appropriate workplace measurements. The result is explained in relation to the tasks and conditions actually evaluated.
 

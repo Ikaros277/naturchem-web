@@ -32,13 +32,19 @@ Požadavky na kvalitu plynu pro dodávku do sítě tvoří samostatnou technicko
 
 Nové kompresory a ventilátory mohou být významné zejména při nočním provozu. Hluková studie pomůže vyhodnotit umístění zařízení a případná opatření před objednáním finální technologie.
 
-Důležitý je také režim původní kogenerační jednotky. Pokud zůstává v provozu, posuzuje se předpokládaný souběh s novými zařízeními.
+Důležitý je také režim původní [kogenerační jednotky](/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/). Pokud zůstává v provozu, posuzuje se předpokládaný souběh s novými zařízeními.
 
 ## Kdy může změna souviset s EIA
 
 Zařazení se hodnotí podle § 4 a přílohy č. 1 zákona č. 100/2001 Sb. Význam mají rozsah změny i dosavadní posouzení stanice. Podle okolností může být potřeba zjišťovací řízení nebo další posouzení vlivů.
 
 Dřívější závěr či stanovisko pomáhá určit, z jakých kapacit a podmínek dosavadní provoz vycházel. Nový návrh je potřeba posoudit vůči skutečně povolenému stavu.
+
+### Podklad pro porovnání původního a budoucího provozu
+
+Ke stávající situaci areálu přidejte druhý výkres s novým zařízením. Označte, které jednotky zůstanou v provozu, které se používají pouze v určitých situacích a kde plánujete kompresory, chlazení nebo další výduchy. K tomu uveďte, zda se mění množství vstupních surovin, skladování nebo počet jízd. Tyto údaje lze následně použít pro společné zadání hluku, ovzduší i povolovacích podkladů.
+
+Protože dodavatelé mohou nabízet různé polohy kompresoru nebo různé režimy chlazení, nechte před výběrem porovnat jejich vliv vůči stejným místům v okolí, například k nejbližším obytným budovám. Zachytíte tím rozdíl mezi zvýšením kapacity a změnou technologie při stejné kapacitě.
 
 ## Příprava investice
 

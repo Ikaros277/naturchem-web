@@ -34,7 +34,7 @@ Bezpečnostní list suroviny poskytuje důležité údaje pro posouzení výsled
 
 ## Kdy je potřeba revize
 
-REACH nestanoví jednotnou pravidelnou „dobu platnosti“ všech bezpečnostních listů. Dodavatel je aktualizuje bez prodlení zejména při získání nových informací o nebezpečnosti nebo řízení rizik, při udělení či zamítnutí povolení a při uložení omezení podle REACH.
+REACH nestanoví jednotnou pravidelnou „dobu platnosti“ všech [bezpečnostních listů](/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/). Dodavatel je aktualizuje bez prodlení zejména při získání nových informací o nebezpečnosti nebo řízení rizik, při udělení či zamítnutí povolení a při uložení omezení podle REACH.
 
 V případech podle čl. 31 odst. 9 se datovaná aktualizace bezplatně předává také odběratelům, kterým dodavatel výrobek dodal v předchozích 12 měsících. Důvodem k odbornému přezkoumání může být také změna receptury, suroviny nebo klasifikace.
 

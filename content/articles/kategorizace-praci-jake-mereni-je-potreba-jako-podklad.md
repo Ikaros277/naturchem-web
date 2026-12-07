@@ -40,11 +40,11 @@ Osvětlení souvisí s podmínkami pracoviště a posouzením zrakové zátěže
 
 Měření objektivně určuje úroveň relevantních faktorů a expozici. Pro účely zařazení práce do druhé až čtvrté kategorie nebo změny takového zařazení stanoví § 38 podmínky akreditace či autorizace. U některých faktorů se uplatňuje odborné hodnocení podle příslušných pravidel.
 
-Rozsah se volí podle práce. U svařování mohou být důležité složky aerosolu, hluk a další expozice. U řidiče VZV zase vibrace, doba řízení a konkrétní provoz. Laboratoř určí potřebné měřicí postupy.
+Rozsah se volí podle práce. U svařování mohou být důležité složky aerosolu, hluk a další expozice. U řidiče VZV zase [vibrace přenášené na celé tělo](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/), doba řízení a konkrétní provoz. Laboratoř určí potřebné měřicí postupy.
 
 ## Kdy je vhodné podklady přezkoumat
 
-**Přibyl stroj nebo pracoviště.** Je třeba posoudit nové expozice a použitelnost dosavadních výsledků.
+**Přibyl stroj nebo pracoviště.** Je třeba posoudit nové expozice a použitelnost dosavadních výsledků. Samostatně popisujeme [přezkoumání kategorizace po změně technologie](/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/).
 
 **Změnila se chemie nebo materiál.** Bezpečnostní listy a technologie mohou ukázat potřebu hodnotit jinou látku či druh prachu.
 
@@ -54,7 +54,7 @@ Rozsah se volí podle práce. U svařování mohou být důležité složky aero
 
 ## Měření a podklady ke kategorizaci
 
-Provádíme [měření faktorů pracovního prostředí](/sluzby/pracovni-prostredi/) a připravíme podklady podle účelu kategorizace. Využijeme popis prací, dosavadní protokoly a případný požadavek KHS. Výsledek vysvětlíme v souvislosti s posouzenými podmínkami.
+Provádíme [měření faktorů pracovního prostředí](/sluzby/pracovni-prostredi/) a připravíme podklady podle účelu kategorizace. Využijeme popis prací, dosavadní protokoly a případný [požadavek KHS k měření](/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/). Výsledek vysvětlíme v souvislosti s posouzenými podmínkami.
 
 [Poptat podklady ke kategorizaci](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

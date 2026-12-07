@@ -39,11 +39,11 @@ Beleuchtungsanforderungen und die Bewertung visueller Belastung sind miteinander
 
 ## Messungen und Änderungen
 
-Das Gesundheitsschutzgesetz bestimmt Anforderungen an Akkreditierung oder Autorisierung der einschlägigen Messungen. Bei manchen Faktoren ist eine andere fachliche Bewertung erforderlich.
+Das Gesundheitsschutzgesetz bestimmt Anforderungen an Akkreditierung oder Autorisierung der einschlägigen Messungen. Bei manchen Faktoren ist eine andere fachliche Bewertung erforderlich. Weitere Hinweise: [KHS-Anforderungen an Arbeitsplatzdaten](/de/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/).
 
-Neue Materialien, Maschinen oder längere Schichten können ältere Unterlagen verändern. Vergleichbarkeit und gegebenenfalls vorgeschriebene Wiederholungsmessungen sind zu prüfen.
+Neue Materialien, Maschinen oder längere Schichten können ältere Unterlagen verändern. Vergleichbarkeit und gegebenenfalls vorgeschriebene Wiederholungsmessungen sind zu prüfen. Weitere Hinweise: [Neue Technik: Arbeitseinstufung überprüfen](/de/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/).
 
-Wir übernehmen Arbeitsplatzmessungen und erläutern ihre Bedeutung für Tätigkeit und Einstufungsunterlagen.
+Wir übernehmen Arbeitsplatzmessungen und erläutern ihre Bedeutung für Tätigkeit und Einstufungsunterlagen. Weitere Hinweise: [Vibrationen bei der Arbeit](/de/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/).
 
 [Arbeitsplatzmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
 

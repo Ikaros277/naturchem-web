@@ -15,7 +15,7 @@ updatedAt: "2026-11-19"
 
 Nanášení práškových plastů je v příloze č. 2 zákona o ochraně ovzduší zařazeno pod **kódem 9.11**. Pro zařazení není u tohoto kódu stanovena minimální spotřeba.
 
-Provozovatel potřebuje povolení provozu. Protože je zdroj označen ve sloupci C, součástí povolení je také provozní řád. Jeho podmínky musí odpovídat skutečné lakovací lince.
+Provozovatel potřebuje povolení provozu. Protože je zdroj označen ve sloupci C, součástí povolení je také provozní řád. Jeho podmínky musí odpovídat skutečné lakovací lince. K navazujícímu povolování: [Lakovna: emise VOC a povolení](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 ## Jaké emise vznikají
 
@@ -46,6 +46,8 @@ Provozní řád a evidence mají zahrnovat skutečně používané zařízení i
 ## Rozšíření nebo rekonstrukce
 
 Při nové kabině, jiné peci nebo zvýšení projektované spotřeby se posuzuje potřeba změny povolení a souvisejících příloh. Při nákupu linky je vhodné vyjasnit tyto požadavky během přípravy projektu.
+
+Od dodavatele si vyžádejte schéma toku vzduchu z kabiny a pece včetně míst, kde proud odchází ven nebo se vrací do haly. Přiložte projektovanou spotřebu prášku a popis běžného chodu. U přestavby označte, která zařízení zůstanou v provozu. Díky tomu lze odlišit změnu v aplikaci prášku od změny spalovacího režimu nebo vypalování.
 
 NATURCHEM zajistí [podklady pro povolení provozu](/sluzby/povoleni-provozu/), provozní řád a potřebné [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis linky a dostupnou dokumentaci](/kontakt/).
 

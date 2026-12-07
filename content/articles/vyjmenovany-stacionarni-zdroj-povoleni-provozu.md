@@ -37,7 +37,7 @@ V [příloze č. 2 zákona](https://mze.gov.cz/public/portal/mze/legislativa/vap
 
 ## Jaké povinnosti navazují
 
-Podmínky mohou zahrnovat emisní limity, měření, provozní evidenci, technická opatření nebo provozní řád. Potřeba odborného posudku a rozptylové studie se určuje podle konkrétního řízení a příslušných podmínek.
+Podmínky mohou zahrnovat emisní limity, měření, provozní evidenci, technická opatření nebo provozní řád. Potřeba odborného posudku a rozptylové studie se určuje podle konkrétního řízení a příslušných podmínek. Podrobněji k emisím: [Sčítání zdrojů emisí: dopad na Vaše povinnosti](/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/).
 
 Označení v dalších sloupcích přílohy č. 2 rozlišují navazující požadavky. Samotnou otázku, zda je zdroj vyjmenovaný, nelze odvozovat jen z přítomnosti jednotlivého křížku.
 

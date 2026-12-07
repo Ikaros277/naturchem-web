@@ -29,7 +29,7 @@ For non-combustion sources under Section 4b(1), the starting points are the same
 | Multiple boilers | Applicable combustion aggregation rules |
 | Shared outlet | Its relationship to classification |
 
-The grouping used for legal source classification may differ from the arrangement of equipment or entries in annual operating records.
+The grouping used for legal source classification may differ from the arrangement of equipment or entries in annual operating records. Related guidance: [Listed air sources: operating duties](/en/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/).
 
 ## Actual production and design capacity
 

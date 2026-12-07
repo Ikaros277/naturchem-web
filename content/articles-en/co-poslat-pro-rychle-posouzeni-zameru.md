@@ -33,7 +33,7 @@ Unconfirmed parameters can be identified as alternatives for assessment. The sel
 
 ## Existing operations
 
-Current permits and actual operating conditions are important when modifying a site. Different materials, shift patterns or extraction can affect both permit conditions and employees' exposure.
+Current permits and actual operating conditions are important when modifying a site. Different materials, shift patterns or extraction can affect both permit conditions and employees' exposure. For the related permitting steps: [Industrial permits: environmental inputs](/en/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 An original request from the public health authority, regional authority or inspectorate helps define the precise purpose and deadline. The final administrative decisions remain with the competent authorities.
 

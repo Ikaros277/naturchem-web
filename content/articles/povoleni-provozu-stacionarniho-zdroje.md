@@ -12,7 +12,7 @@ heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-2-.webp"
 updatedAt: "2026-11-19"
 ---
 
-Při povolování technologie může firma potřebovat odborný posudek, rozptylovou studii, provozní řád nebo zpracování žádosti. Cena závisí na skutečně potřebném rozsahu. U NATURCHEMu ji stanovujeme individuální nabídkou po posouzení záměru.
+Při povolování technologie může firma potřebovat odborný posudek, [rozptylovou studii](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/), provozní řád nebo zpracování žádosti. Cena závisí na skutečně potřebném rozsahu. U NATURCHEMu ji stanovujeme individuální nabídkou po posouzení záměru.
 
 ## Které podklady můžete potřebovat
 
@@ -37,6 +37,12 @@ Firma by měla vědět, které dokumenty dostane, pro jaký stav a účel budou 
 
 Společné zpracování navazujících podkladů umožňuje používat jednotné údaje. Pokud některý platný dokument zůstává použitelný, lze rozsah zakázky přizpůsobit.
 
+### Nová kabina ve stávající lakovně
+
+Při doplnění kabiny pošlete technický list nové technologie, platné povolení a plánek s výduchy. Uveďte, zda původní kabina zůstane v provozu, zda obě poběží současně a jestli se mění projektovaná spotřeba. U použitelné dokumentace pak lze určit, kterou část převzít a které údaje, výpočty či odborné závěry bude potřeba přepracovat.
+
+Při porovnávání nabídek si nechte zvlášť uvést zpracování dokumentů, případnou prohlídku nebo měření a zastupování při podání. Pro výběr zpracovatele je podstatné vědět, zda dostanete pouze dílčí posudek, nebo podklady a žádost pro celý sjednaný rozsah.
+
 ## Cena zpracování a správní poplatky
 
 Cena odborné služby je oddělená od případných správních poplatků. Jejich výše a podmínky se řídí příslušnou právní úpravou a úkonem. Aktuální informace k žádosti zveřejňuje Portál veřejné správy.
@@ -53,4 +59,4 @@ Zajišťujeme [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie]
 
 - [Zákon č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201).
 - [Vyhláška č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415).
-- [Portál veřejné správy: povolení provozu](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-povoleni-provozu-S8830).
+- [Portál veřejné správy: vydání povolení provozu](https://portal.gov.cz/sluzby-vs/vydavani-povoleni-provozu-S8830) a [změna stávajícího povolení](https://portal.gov.cz/sluzby-vs/zadost-o-zmenu-povoleni-provozu-S11986).

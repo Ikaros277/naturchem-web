@@ -1,9 +1,7 @@
 ﻿/** 301 přesměrování ze starých URL na finální strukturu. */
 const redirectRules: { source: string; destination: string; permanent: true }[] = [
   // --- Starý web Forpsi (2026) → homepage. Doplň podle GSC → Stránky → Nenalezeno (404). ---
-  { source: "/kariera", destination: "/", permanent: true },
-  { source: "/kariera/", destination: "/", permanent: true },
-  { source: "/kariera.php", destination: "/", permanent: true },
+  { source: "/kariera.php", destination: "/kariera/", permanent: true },
   { source: "/index.php", destination: "/", permanent: true },
   { source: "/index.html", destination: "/", permanent: true },
   { source: "/index.htm", destination: "/", permanent: true },

@@ -12,6 +12,7 @@ import { getAllSalesCategoryParams } from "@/lib/sales-categories";
 import { pcfElettronicaProducts } from "@/lib/pcf-elettronica-catalog";
 import { poradnaPageCount, poradnaPagePath } from "@/lib/poradna-pagination";
 import { getPageContentRevision } from "@/lib/page-content-revisions";
+import { careerPagePath } from "@/lib/careers";
 
 /** CMS publishing redeploys the site, so the sitemap remains static between deploys. */
 export const revalidate = false;
@@ -191,6 +192,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticSitemapEntries(staticPaths, poradnaHubDate),
+    {
+      url: localizedCanonical(careerPagePath, "cs"),
+      changeFrequency: "monthly",
+      priority: 0.6,
+      alternates: { languages: buildLocaleAlternatesLanguages(careerPagePath, ["cs"]) }
+    },
     ...listingPages,
     ...landingSitemapEntries(),
     ...articleSitemapEntries(articlesByLocale, slugLocaleMap)

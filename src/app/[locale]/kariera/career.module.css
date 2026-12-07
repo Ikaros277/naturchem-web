@@ -1,0 +1,194 @@
+.page {
+  color: #233948;
+  background: #f3f6f7;
+}
+
+.hero {
+  color: #fff;
+  background: linear-gradient(118deg, #0d2132 12%, #12334a 70%, #1b4a4b);
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  padding-block: clamp(2rem, 5vw, 4.75rem);
+}
+
+.heroCopy { min-width: 0; }
+.heroCopy :global(.breadcrumbs) { margin: 0 0 1.35rem; color: #bed1dd; font-size: 0.875rem; }
+.heroCopy :global(.breadcrumbs) a { color: #e0edf3; }
+.eyebrow, .roleArea {
+  margin: 0 0 0.48rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+.eyebrow { color: #b7e5d7; }
+.heroCopy h1 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(2.2rem, 4.2vw, 4.1rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.intro {
+  max-width: 43ch;
+  margin: 1.1rem 0 1.55rem;
+  color: #e0ebf0;
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
+}
+
+.jumpLinks { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.heroLink, .heroSecondary, .primaryLink, .secondaryLink {
+  display: inline-flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  padding: 0.7rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sharp);
+  font-weight: 750;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.heroLink { color: #132d30; background: #d3eee3; }
+.heroLink:hover { color: #0c2628; background: #e4f5ee; }
+.heroSecondary { color: #e0edf3; border-color: #708e99; background: #ffffff0a; }
+.heroSecondary:hover { color: #fff; background: #ffffff1a; }
+.jumpLinks svg { flex: 0 0 auto; }
+.primaryLink { color: #fff; background: #265f4e; }
+.primaryLink:hover { color: #fff; background: #19493c; }
+.secondaryLink { color: #19493c; border-color: #9cbbad; background: #fff; }
+.secondaryLink:hover { color: #113d31; background: #edf6f1; }
+.jumpLinks a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.roleFooter a:focus-visible, .contact a:focus-visible { outline: 2px solid #226153; outline-offset: 4px; }
+
+.figure { min-width: 0; margin: 0; }
+.photoFrame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border: 1px solid #5b787f;
+  border-radius: var(--radius-sharp);
+  background: #102837;
+}
+.figure figcaption { margin-top: 0.45rem; color: #c5d6dd; font-size: 0.84rem; line-height: 1.35; }
+
+.pageBody { padding-block: clamp(2rem, 5vw, 4.35rem); }
+.sectionHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 0.6rem 1.2rem;
+  margin-bottom: 1.2rem;
+}
+.sectionHeading h2, .contact h2 {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(1.65rem, 3vw, 2.45rem);
+  line-height: 1.16;
+}
+.sectionHeading h2 { scroll-margin-top: 1.1rem; }
+.sectionHeading p { margin: 0; color: #415967; line-height: 1.4; }
+.openings { display: grid; gap: 1.25rem; }
+
+.opening, .featured {
+  min-width: 0;
+  border: 1px solid #d5e0e4;
+  border-radius: var(--radius-sharp);
+  background: #fff;
+  scroll-margin-top: 1.1rem;
+}
+.featured { border-color: #b4cfc3; border-top: 4px solid #2f7662; }
+.roleHeader, .roleBody, .roleFooter { padding-inline: clamp(1.05rem, 3vw, 2rem); }
+.roleHeader { padding-block: 1.35rem 1.2rem; background: #ecf1f5; }
+.featured .roleHeader { background: #e6f2ec; }
+.roleArea { color: #295e51; }
+.roleHeader h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: clamp(1.42rem, 2.65vw, 2.15rem);
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.roleDescription { max-width: 64ch; margin: 0.7rem 0 0; line-height: 1.55; }
+.roleBody {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 4vw, 3.25rem);
+  padding-block: 1.2rem;
+}
+.roleBody h4 { margin: 0 0 0.6rem; color: var(--navy); font-size: 1.05rem; }
+.roleBody ul { margin: 0; padding-left: 1.2rem; }
+.roleBody li { margin: 0 0 0.45rem; line-height: 1.48; }
+.roleBody li:last-child { margin-bottom: 0; }
+.roleBody li::marker { color: #31715e; }
+.onboarding {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  align-items: center;
+  gap: 0.75rem 1.4rem;
+  margin: 1.15rem clamp(1.05rem, 3vw, 2rem) 0;
+  padding: 0.9rem 1rem;
+  border-left: 3px solid #679684;
+  background: #edf5f1;
+}
+.onboarding h4 { margin: 0; color: var(--navy); font-size: 1.05rem; }
+.onboarding p { max-width: 62ch; margin: 0.36rem 0 0; line-height: 1.48; }
+.onboarding span { max-width: 23ch; color: #245c4b; font-size: 0.92rem; font-weight: 750; line-height: 1.35; }
+.roleFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.7rem 1.25rem;
+  padding-block: 0.95rem;
+  border-top: 1px solid #dfe8e8;
+}
+.roleLocation { color: #415967; font-weight: 650; }
+
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-top: clamp(1.65rem, 4vw, 2.65rem);
+  padding: clamp(1.05rem, 3vw, 2rem);
+  border-top: 3px solid #8eafbe;
+  border-radius: var(--radius-sharp);
+  background: #e5eef3;
+}
+.contact h2 { font-size: clamp(1.4rem, 2.45vw, 1.85rem); }
+.contact p { max-width: 57ch; margin: 0.65rem 0 0; line-height: 1.55; }
+.contactLinks { display: grid; gap: 0.4rem; justify-items: start; min-width: 0; }
+.contactLinks a {
+  display: inline-flex;
+  gap: 0.35rem;
+  align-items: center;
+  min-height: 44px;
+  color: #215747;
+  font-weight: 720;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.17em;
+}
+
+@media (max-width: 767px) {
+  .heroInner, .roleBody, .onboarding, .contact { grid-template-columns: minmax(0, 1fr); }
+  .heroInner { gap: 1.25rem; padding-block: 1.4rem 1.6rem; }
+  .heroCopy :global(.breadcrumbs) { margin-bottom: 1.05rem; }
+  .intro { margin-block: 0.8rem 1.2rem; }
+  .photoFrame { aspect-ratio: 2 / 1; }
+  .sectionHeading { align-items: start; flex-direction: column; }
+  .roleFooter { display: grid; justify-content: stretch; }
+}
+
+@media (max-width: 479px) {
+  .jumpLinks { display: grid; }
+  .jumpLinks a { justify-content: space-between; }
+}

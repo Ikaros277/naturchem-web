@@ -14,7 +14,7 @@ Air pollution fees are linked to the relevant pollutants and annual emission qua
 
 ## Separate reporting purposes
 
-Summary operating records describe the source and annual operation. A pollution fee declaration has its own statutory conditions, exemptions and calculation rules.
+[Summary operating records](/en/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) describe the source and annual operation. A pollution fee declaration has its own statutory conditions, exemptions and calculation rules.
 
 A business may have a duty to submit operating records even where a fee exemption applies. The position must be assessed for the relevant source and reporting year.
 

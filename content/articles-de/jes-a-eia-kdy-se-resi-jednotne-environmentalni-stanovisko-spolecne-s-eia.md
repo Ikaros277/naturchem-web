@@ -33,7 +33,7 @@ Bei ab diesem Datum eingeleiteten Prüfungen kann die UVP-Stellungnahme nach § 
 | Geänderte Kapazität | Übereinstimmung mit der UVP-Beurteilung |
 | Empfindlicher Standort | Sonderregelungen und Zuständigkeiten |
 
-Ein Screening-Ergebnis und eine vollständige UVP-Stellungnahme sind unterschiedliche Ergebnisse. Der Bedarf folgt dem UVP-Gesetz und dem konkreten Vorhaben.
+Ein Screening-Ergebnis und eine vollständige UVP-Stellungnahme sind unterschiedliche Ergebnisse. Der Bedarf folgt dem UVP-Gesetz und dem konkreten Vorhaben. Zum weiteren Genehmigungsverfahren: [UVP-Anzeige: Bedeutung für Investoren](/de/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/).
 
 ## Einheitlicher Projektstand
 

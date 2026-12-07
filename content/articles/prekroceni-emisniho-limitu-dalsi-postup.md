@@ -24,7 +24,7 @@ Zákon č. 201/2012 Sb. stanoví pro vyjmenované zdroje povinnosti při technic
 
 Tato lhůta není univerzální lhůtou pro každé překročení. Zařízení pro tepelné zpracování odpadu mají zvláštní přísnější režim. U IPPC se uplatní také neprodlené oznámení porušení závazných podmínek a náprava podle zákona č. 76/2002 Sb.
 
-**Potřebné oznámení, ochranné opatření ani omezení provozu se neodkládá až na výsledek opakovaného měření.** Konkrétní postup musí odpovídat danému zdroji a povolení.
+**Potřebné oznámení, ochranné opatření ani omezení provozu se neodkládá až na výsledek opakovaného měření.** Konkrétní postup musí odpovídat danému zdroji a povolení. Související povinnosti: [Kontrola ČIŽP: ochrana ovzduší v provozu](/poradna/kontrola-cizp-ovzdusi/).
 
 ## Jak se vybírá náprava
 
@@ -36,6 +36,8 @@ Tato lhůta není univerzální lhůtou pro každé překročení. Zařízení p
 | Zásah do technologie | Potřeba technické úpravy a případně změny povolení |
 
 Technické zásahy zajišťuje odpovědný servis a odborníci podle povahy zařízení. Opatření má odstranit příčinu a respektovat ostatní bezpečnostní požadavky.
+
+Při podezření na poruchu filtrace je pro rozhodnutí užitečný čas posledního běžného chodu, záznamy obsluhy a informace o výrobě v době závady. Servis tak může rozlišit problém odlučovače od změny technologie nebo materiálu. Schéma výduchů a označení zdroje z povolení pomohou přiřadit výsledek ke správné části linky. Než se sjedná kontrolní měření, stanovte podle příslušných podmínek, v jakém případě lze zařízení po zásahu znovu provozovat.
 
 ## Kdy se provádí další měření
 

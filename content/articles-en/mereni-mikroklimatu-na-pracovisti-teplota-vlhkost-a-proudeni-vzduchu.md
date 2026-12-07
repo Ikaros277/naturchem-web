@@ -29,11 +29,11 @@ Workload classes describe energy expenditure. They should not be confused with h
 
 A room thermometer provides only part of this information. Professional assessment determines which measurements are relevant; the operator does not need to design the technical method.
 
-*One hall may have cold draughts at loading doors and radiant heat by an oven.* Tell the assessor where people work, for how long and under which door and production conditions. The corrections may differ by area. Physical workload class informs the thermal assessment; statutory job categorisation serves a separate purpose. If the assessment identifies heat or cold stress, check whether work-rest arrangements or protective drinks are required under the Czech rules.
+*One hall may have cold draughts at loading doors and radiant heat by an oven.* Tell the assessor where people work, for how long and under which door and production conditions. The corrections may differ by area. Physical workload class informs the thermal assessment; statutory job categorisation serves a separate purpose. If the assessment identifies heat or cold stress, check whether work-rest arrangements or protective drinks are required under the Czech rules. Related guidance: [Heat at work: assessment and employer duties](/en/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/).
 
 ## Typical operational problems
 
-Workstations beside doors can have different conditions from the centre of a hall. Heat from machinery may affect particular tasks. Cooling introduced for one area can create draughts elsewhere.
+Workstations beside doors can have different conditions from the centre of a hall. Heat from machinery may affect particular tasks. Cooling introduced for one area can create draughts elsewhere. Related guidance: [Working in cold conditions: employer duties](/en/poradna/chladova-zatez-na-pracovisti/).
 
 Season and operating state matter when using an old report. Winter evidence may not address a summer heat problem.
 

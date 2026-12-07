@@ -14,7 +14,7 @@ A change to an existing air pollution source may require amended permit document
 
 ## What the report assesses
 
-The expert report examines the technology, source classification, pollutants and proposed operating conditions. A dispersion study separately assesses effects on ambient air.
+The expert report examines the technology, source classification, pollutants and proposed operating conditions. A dispersion study separately assesses effects on ambient air. For the related permitting steps: [Air protection expert reports](/en/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/).
 
 The statutory exceptions matter. Permit amendments without increased design output, capacity or emissions have a different expert-report requirement from changes that increase those parameters.
 

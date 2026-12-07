@@ -20,7 +20,7 @@ Annual emission quantities commonly require information about fuel, production o
 
 ## When a calculation is applicable
 
-The Air Protection Act and Decree No. 415/2012 define cases where emissions are established by calculation. Source classification, fuel, thermal input and the particular provision determine whether an exception from measurement applies.
+The Air Protection Act and Decree No. 415/2012 define cases where emissions are established by calculation. Source classification, fuel, thermal input and the particular provision determine whether an exception from measurement applies. Related guidance: [ARAMIS research and air protection practice](/en/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
 
 An emission factor from an unrelated technology or an old research report does not automatically provide an accepted method for your source.
 
@@ -35,7 +35,7 @@ A gas boiler covered by the calculation regime in Section 3(6) of Decree No. 415
 | Higher design capacity | Changed classification or permit conditions |
 | New abatement equipment | Need to reassess the available evidence |
 
-A calculation should remain traceable to actual operations and its technical basis. Missing operating records can affect annual reporting even if a recent measurement exists.
+A calculation should remain traceable to actual operations and its technical basis. Missing operating records can affect annual reporting even if a recent measurement exists. For annual reporting, see our guide to [summary operating records (SPE)](/en/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 We review the relevant requirement and arrange emission testing or calculation within the agreed scope.
 

@@ -37,9 +37,11 @@ U stávajícího areálu mají velký význam platná rozhodnutí a skutečný s
 
 Pokud řešíte požadavek KHS, krajského úřadu nebo ČIŽP, pomůže původní znění výzvy. Umožní odlišit povinný podklad od širšího posouzení a navázat na stanovený termín.
 
+Například při přidání druhé linky do již povolené haly pošlete stávající rozhodnutí a krátce popište, co se skutečně mění: umístění zařízení, počet směn, výduchy a dopravu. Pokud zatím porovnáváte dvě varianty, označte údaje potvrzené dodavatelem a hodnoty, které teprve vybíráte. Při první konzultaci tak lze zvlášť řešit otázky společné oběma řešením a podklady, které se mají připravit až po volbě technologie.
+
 ## Jaký výsledek můžete očekávat
 
-Z úvodního posouzení vyplyne, které oblasti jsou pro Váš záměr významné a jaké služby dávají smysl. Může jít například o hlukovou či rozptylovou studii, podklady pro povolení zdroje ovzduší nebo měření pracovního prostředí. Zákonný rozsah určuje konkrétní zařazení záměru; výsledná rozhodnutí vydávají příslušné úřady.
+Z úvodního posouzení vyplyne, které oblasti jsou pro Váš záměr významné a jaké služby dávají smysl. Může jít například o hlukovou či rozptylovou studii, podklady pro povolení zdroje ovzduší nebo měření pracovního prostředí. Zákonný rozsah určuje konkrétní zařazení záměru; výsledná rozhodnutí vydávají příslušné úřady. K navazujícímu povolování: [Povolení výroby: potřebné podklady](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 Pošlete nám [popis záměru a dostupné podklady](/kontakt/). Navrhneme rozsah našich služeb a informace, které bude potřeba doplnit.
 

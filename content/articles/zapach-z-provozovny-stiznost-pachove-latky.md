@@ -31,6 +31,8 @@ Sousedské vztahy upravuje rovněž občanský zákoník. Jeho § 1013 rozlišuj
 
 Pachové látky mohou unikat hlavním výduchem i netěsnostmi, vraty nebo ze skladovacích ploch. Záznam doby výskytu a související činnosti pomáhá rozlišit tyto možnosti.
 
+Pokud se stížnosti opakují, porovnejte jejich čas a místo s provozními záznamy. Hledejte shodu s konkrétním úkonem, například s příjmem surovin při otevřených vratech, a zkontrolujte, zda ve stejné době běželo odsávání. Opakovaná časová shoda je vodítko k prověření. Sama neurčuje původ zápachu; pro rozlišení více zdrojů může být potřeba další odborné posouzení.
+
 ## Co může objasnit měření
 
 Olfaktometrické stanovení charakterizuje koncentraci pachových látek ve vzorku odpadního plynu. Vhodně zvolené měření může sloužit například k porovnání emisí před a po úpravě technologie.
@@ -41,7 +43,7 @@ Dopad na okolí závisí také na množství odpadního plynu, umístění výdu
 
 Podle zdroje může pomoci uzavření manipulace, kratší doba skladování, údržba odsávání nebo vhodná technologie čištění vzdušiny. Výběr biofiltru, pračky či adsorpčního zařízení závisí na vlastnostech odpadního plynu a pracovním režimu.
 
-Při plánování nové technologie je důležité posoudit také její umístění vůči okolí. U vybraných zdrojů upravuje zákon minimální vzdálenosti; jejich použití má konkrétní zákonné podmínky a výjimky.
+Při plánování nové technologie je důležité posoudit také její umístění vůči okolí. U vybraných zdrojů upravuje zákon [minimální vzdálenosti](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/); jejich použití má konkrétní zákonné podmínky a výjimky.
 
 ## Posouzení Vašeho provozu
 

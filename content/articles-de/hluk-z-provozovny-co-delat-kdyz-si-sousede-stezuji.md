@@ -22,7 +22,7 @@ Notieren Sie Zeitpunkt, Häufigkeit und Anlagenbetrieb bei den beschriebenen St�
 
 ## Messung oder Studie
 
-Eine Lärmmessung beschreibt reale Bedingungen. Eine Studie kann erwartete Auswirkungen oder geplante Maßnahmen vergleichen. Die Auswahl richtet sich nach dem Problem und einer möglichen Behördenanforderung.
+Eine Lärmmessung beschreibt reale Bedingungen. Eine Studie kann erwartete Auswirkungen oder geplante Maßnahmen vergleichen. Die Auswahl richtet sich nach dem Problem und einer möglichen Behördenanforderung. Zur Lärmbeurteilung: [Lärmschutz: Maßnahmen auswählen](/de/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 Eine Aufnahme oder Smartphone-Anwendung kann ein Ereignis veranschaulichen, liefert jedoch nicht dieselbe Grundlage wie eine geeignete Fachmessung.
 
@@ -37,7 +37,7 @@ Eine Aufnahme oder Smartphone-Anwendung kann ein Ereignis veranschaulichen, lief
 
 Die Maßnahme sollte an der für die Belastung maßgeblichen Quelle ansetzen. Nach dem Einbau kann eine Prüfung unter repräsentativen Bedingungen erforderlich sein.
 
-Wir übernehmen Lärmmessungen und Studien, erläutern Ergebnisse und stimmen geeignete weitere Arbeiten mit Ihnen ab.
+Wir übernehmen Lärmmessungen und Studien, erläutern Ergebnisse und stimmen geeignete weitere Arbeiten mit Ihnen ab. Zur Lärmbeurteilung: [Nachtbetrieb: Lärm am Standort](/de/poradna/hluk-nocni-provoz-arealu/).
 
 [Lärmmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Lärmmessungen](/de/sluzby/mereni-hluku/).
 

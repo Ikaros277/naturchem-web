@@ -1,6 +1,6 @@
 # NATURCHEM — odborné články (poradna)
 
-> 87 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
+> 88 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
 
 ## Index
 
@@ -63,6 +63,7 @@
 - Nedostatečné osvětlení: jak řešit pracoviště: https://www.naturchem.cz/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/
 - Nově vyjmenované zdroje: kdy řešit povolení: https://www.naturchem.cz/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/
 - Novela ochrany ovzduší: co se změnilo: https://www.naturchem.cz/poradna/novela-zakona-o-ochrane-ovzdusi-2025/
+- Studie k EIA: hluk, ovzduší a doprava: https://www.naturchem.cz/poradna/odborne-prilohy-eia-hluk-rozptyl-doprava/
 - Odborný posudek ovzduší: kdy je potřeba: https://www.naturchem.cz/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/
 - Oznámení záměru EIA: kdy je potřeba: https://www.naturchem.cz/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/
 - Plynová kotelna: povolení při stavbě a výměně: https://www.naturchem.cz/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/

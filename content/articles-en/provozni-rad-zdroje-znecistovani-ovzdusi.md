@@ -29,11 +29,11 @@ The Czech source list identifies a mandatory operating rule in **column C of Ann
 | Monitoring and records | Demonstrating compliance |
 | Malfunctions | Applicable responses and responsibilities |
 
-The scope follows the implementing requirements and source-specific conditions. Detailed text copied from another installation may describe a different process.
+The scope follows the implementing requirements and source-specific conditions. Detailed text copied from another installation may describe a different process. Related guidance: [Operating parameters: monitoring duties](/en/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/).
 
 ## When to update the document
 
-New equipment, raw materials, outlets or abatement can change the conditions. The need for an amended permit should be assessed alongside the document update.
+New equipment, raw materials, outlets or abatement can change the conditions. The need for an amended permit should be assessed alongside the document update. Related guidance: [Air inspection: duties and useful evidence](/en/poradna/kontrola-cizp-ovzdusi/).
 
 Annual reporting and emission tests have their own purposes. Consistent source identification across these documents helps maintain traceable records.
 

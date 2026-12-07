@@ -14,7 +14,7 @@ Safe chemical storage depends on the products, quantities and conditions at the 
 
 ## Information that determines the requirements
 
-Safety data sheets describe hazards, storage conditions and incompatibilities. The actual container, temperature and handling arrangements also matter.
+[Safety data sheets](/en/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) describe hazards, storage conditions and incompatibilities. The actual container, temperature and handling arrangements also matter.
 
 | Situation | Relevant consideration |
 | --- | --- |

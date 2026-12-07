@@ -29,7 +29,7 @@ Under Section 45 of the Integrated Prevention Act, a change requiring an amended
 
 The assessment considers the actual change and statutory criteria. Its commercial description or cost alone does not determine substantiality.
 
-For a new line in an installation with an integrated permit, report the planned change and identify changes to capacity, releases, outlets and conditions. Under Section 19a the authority determines the procedure and any supporting evidence. Check applicable BAT conclusions and the relevance of previous studies. If the change requires a permit amendment, allow for the amendment to become final before implementing it under Section 45.
+For a new line in an installation with an [integrated permit](/en/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/), report the planned change and identify changes to capacity, releases, outlets and conditions. Under Section 19a the authority determines the procedure and any supporting evidence. Check applicable BAT conclusions and the relevance of previous studies. If the change requires a permit amendment, allow for the amendment to become final before implementing it under Section 45.
 
 ## Preparing the decision
 
@@ -44,3 +44,4 @@ We prepare notification and amendment documents and the related specialist input
 ### Sources
 
 - [Integrated Prevention Act](https://e-sbirka.gov.cz/sb/2002/76).
+- [Czech Ministry of the Environment: integrated pollution prevention and control](https://mzp.gov.cz/cz/agenda/environmentalni-nastroje/integrovana-prevence-a-omezovani-znecistovani-ippc).

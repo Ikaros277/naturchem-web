@@ -18,7 +18,7 @@ U nové kotelny i rekonstrukce je proto důležité znát jmenovitý tepelný p�
 
 ## Co znamená povolení pro provozovatele
 
-Rozhodnutí stanoví povolený zdroj a závazné podmínky, například palivo, kapacitu a způsob zjišťování emisí. Provozovatel musí těmto podmínkám přizpůsobit provoz a evidenci.
+Rozhodnutí stanoví povolený zdroj a závazné podmínky, například palivo, kapacitu a způsob zjišťování emisí. Provozovatel musí těmto podmínkám přizpůsobit provoz a evidenci. Podrobněji k emisím: [Kogenerační jednotka: emise, hluk a povolení](/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/).
 
 Rozsah odborných příloh závisí na příkonu, palivu a druhu řízení. Například u spalovacích zdrojů výlučně na zemní plyn do 5 MW včetně zákon obsahuje výjimku z povinnosti předložit odborný posudek. Potřebu dalších příloh je potřeba posoudit samostatně.
 
@@ -36,13 +36,15 @@ U změny již povolené kotelny se porovnává zamýšlené řešení s rozhodnu
 
 ## Měření emisí a evidence
 
-U plynových kotelen se sledují zejména NOx a CO. Způsob zjišťování emisí stanoví právní předpisy a podmínky příslušného zdroje. U zdrojů do 1 MW se za podmínek vyhlášky používá namísto měření výpočet.
+U plynových kotelen se sledují zejména NOx a CO. Způsob zjišťování emisí stanoví právní předpisy a podmínky příslušného zdroje. U zdrojů do 1 MW se za podmínek vyhlášky používá namísto měření výpočet. Podrobněji k emisím: [Plynová kotelna: kdy se měří CO a NOx](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
 Provozovatel má znát způsob vedení evidence, požadované údaje o spotřebě a provozu i případné termíny měření. Pokud se má měřit, je vhodné vyřešit použitelné měřicí místo a přístup v návrhu kotelny.
 
 ## Jak předejít zdržení investice
 
 Pro úvodní posouzení je užitečné platné povolení a technický popis navrhované kotelny. Při změně dodavatele nebo parametrů zařízení je vhodné aktualizovat také podklady pro povolovací řízení.
+
+U výměny jednoho kotle v kaskádě přiložte k technickému listu i přehled ostatních kotlů, jejich příkony a schéma připojení ke komínům. Uveďte, které jednotky poběží souběžně a které mají zůstat jako záloha. Bez těchto údajů lze posoudit samotné zařízení, ale neurčíte správně, jak se změna promítne do podmínek celé kotelny a do evidence.
 
 Pomůžeme Vám s [povolením provozu](/sluzby/povoleni-provozu/) a [měřením emisí](/sluzby/mereni-emisi/). [Napište nám, jakou změnu připravujete](/kontakt/).
 

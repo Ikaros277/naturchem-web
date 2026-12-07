@@ -31,7 +31,7 @@ Ergebnisse unterstützen Schutzmaßnahmen und gegebenenfalls die gesetzliche Ein
 
 Ventilatoren, Kühlung, Verladung und Verkehr können die Nachbarschaft beeinflussen. Nachtbetrieb kann relevant sein, auch wenn die Produktionsmaschinen innerhalb der Halle stehen.
 
-Eine Lärmstudie prognostiziert einen definierten Zustand. Messungen dokumentieren reale Bedingungen. Geeignete Nachweise richten sich nach Projekt, Bescheid oder Behördenanforderung.
+Eine Lärmstudie prognostiziert einen definierten Zustand. Messungen dokumentieren reale Bedingungen. Geeignete Nachweise richten sich nach Projekt, Bescheid oder Behördenanforderung. Eine Gegenüberstellung zeigt, wann eine [Lärmstudie oder eine Lärmmessung](/de/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/) sinnvoll ist.
 
 *Ein Kompressor kann Beschäftigte in der Halle und Anwohner im Nachbargebäude belasten.* Für die Beschäftigten zählen Tätigkeit und Dauer der Exposition. Für die Nachbarschaft sind der nach tschechischem Recht geschützte Bereich und die Betriebszeiten von Kompressor und Abluft relevant. Die Grundstücksgrenze ist nicht automatisch der maßgebliche Beurteilungsort.
 

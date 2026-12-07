@@ -28,7 +28,7 @@ Fachgutachten und Ausbreitungsstudie ersetzen vorgeschriebene Messungen nicht au
 
 Messungen können nach Inbetriebnahme, relevanten Änderungen und in bestimmten Abständen erforderlich sein. Der tschechische Begriff der Einzelmessung umfasst auch regelmäßig wiederkehrende Messungen.
 
-Bei bestimmten Quellen ist eine rechnerische Ermittlung vorgesehen. Ein vorhandener Emissionsfaktor hebt eine Messpflicht jedoch nicht von selbst auf.
+Bei bestimmten Quellen ist eine rechnerische Ermittlung vorgesehen. Ein vorhandener Emissionsfaktor hebt eine Messpflicht jedoch nicht von selbst auf. Weitere Hinweise: [Emissionsmessung: Betreiberinformation](/de/poradna/priprava-na-mereni-emisi/).
 
 | Situation | Vor Beauftragung klären |
 | --- | --- |

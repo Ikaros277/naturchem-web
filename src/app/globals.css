@@ -9477,6 +9477,7 @@ main.home-page + .site-footer {
 .service-situation-copy { flex: 1; min-width: 0; padding-right: 20%; position: relative; }
 .service-situation-copy strong { font-size: 18px; line-height: 1.3; }
 .service-catalog-situations small { display: block; font-size: 14px; line-height: 1.5; color: #345746; margin-top: 6px; }
+.service-catalog-situations .service-situation-short { display: none; }
 .service-catalog-situations svg { flex-shrink: 0; color: #24634e; }
 .service-situation-visual { position: absolute; inset: 0 0 0 58%; z-index: -1; opacity: .72; mask-image: linear-gradient(90deg, transparent, #000 48%); }
 .service-situation-visual .article-card-thumb { width: 100%; height: 100%; aspect-ratio: auto; }
@@ -9495,7 +9496,8 @@ main.home-page + .site-footer {
   .service-situation-copy { padding-right: 0; }
   .service-situation-copy strong { font-size: 17px; }
   .service-situation-visual { left: 62%; opacity: .42; }
-  .service-catalog-situations small { display: none; }
+  .service-catalog-situations .service-situation-description { display: none; }
+  .service-catalog-situations .service-situation-short { display: block; line-height: 1.35; margin-top: 3px; }
 }
 .service-category-nav {
   display: grid;

@@ -5,7 +5,14 @@ import remarkGfm from "remark-gfm";
 import type { Element, ElementContent } from "hast";
 import type { Root } from "mdast";
 import type { Locale } from "@/lib/i18n/locales";
-import { addArticleHeadingAnchors, articleReadingCopy, distinctArticleSummary, resolveArticleHeadingAliases, type ArticleHeading, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
+import { addArticleHeadingAnchors, articleReadingCopy, articleWordCount, distinctArticleSummary, resolveArticleHeadingAliases, type ArticleHeading, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
+import { getReferencePhotographSources, referencePhotographs } from "@/lib/reference-photographs";
+
+const referenceImages = new Map(referencePhotographs.map(photo => {
+  const image = getReferencePhotographSources(photo);
+  return [image.src, image];
+}));
+const articleImageSizes = "(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 104px), 650px";
 
 /** Only actual links to our inquiry form suppress an additional article inquiry. */
 function hasInquiryLink(tree: Root): boolean {
@@ -76,6 +83,18 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
     h4: ({ children, id }) => <h4 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h4>,
     h5: ({ children, id }) => <h5 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h5>,
     h6: ({ children, id }) => <h6 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h6>,
+    img({ src, alt, title }) {
+      const photo = typeof src === "string" ? referenceImages.get(src) : undefined;
+      if (!photo) {
+        /* eslint-disable-next-line @next/next/no-img-element -- Preserve Markdown images without introducing remote optimization. */
+        return <img src={src} alt={alt ?? ""} title={title} loading="lazy" decoding="async" />;
+      }
+      return <picture className="article-reference-image">
+        <source type="image/avif" srcSet={photo.avifSrcSet} sizes={articleImageSizes} />
+        {/* Existing optimized and immutable photograph variants. */}
+        <img src={photo.src} srcSet={photo.srcSet} sizes={articleImageSizes} width={photo.width} height={photo.height} alt={alt ?? ""} title={title} loading="lazy" fetchPriority="low" decoding="async" />
+      </picture>;
+    },
     ol({ children, node, className, ...props }) {
       const classes = [className, hasLabelledItems(node) ? "article-stage-list" : undefined].filter(Boolean).join(" ");
       return <ol {...props} className={classes || undefined}>{children}</ol>;
@@ -122,6 +141,7 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
 export function renderArticleMarkdown(children: string, locale: Locale = "cs", headingIds?: ArticleHeadingIds, headingAliases?: ArticleHeadingAliases, excerpt = "") {
   let headings: ArticleHeading[] = [];
   let hasInquiry = false;
+  let wordCount = 0;
   let summary = excerpt;
   let aliases: ReadonlyMap<string, readonly string[]> = new Map();
   const content = Markdown({
@@ -131,12 +151,13 @@ export function renderArticleMarkdown(children: string, locale: Locale = "cs", h
         headings = addArticleHeadingAnchors(tree, headingIds);
         aliases = resolveArticleHeadingAliases(tree, headingAliases);
         hasInquiry = hasInquiryLink(tree);
+        wordCount = articleWordCount(tree);
         summary = distinctArticleSummary(tree, excerpt);
       };
     }],
     components: articleMarkdownComponents(locale, () => aliases)
   });
-  return { content, headings, hasInquiry, summary };
+  return { content, headings, hasInquiry, summary, wordCount };
 }
 
 type Props = {

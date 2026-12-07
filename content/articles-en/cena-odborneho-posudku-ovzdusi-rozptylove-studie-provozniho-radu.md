@@ -10,7 +10,7 @@ topic: "EIA and permitting"
 updatedAt: "2026-11-19"
 ---
 
-An air protection expert report, dispersion study, operating rules and permit application serve different purposes. The cost depends on the documents actually required for your project. **NATURCHEM prepares an individual quotation after assessing the scope.**
+An air protection expert report, [dispersion study](/en/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/), operating rules and permit application serve different purposes. The cost depends on the documents actually required for your project. **NATURCHEM prepares an individual quotation after assessing the scope.**
 
 ## Which documents may be needed
 

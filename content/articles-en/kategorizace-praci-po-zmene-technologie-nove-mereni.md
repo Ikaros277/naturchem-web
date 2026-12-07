@@ -40,7 +40,7 @@ Any specifically required repeat measurement must still be respected.
 
 ## A proportionate assessment
 
-Comparison of the previous and new operation identifies which factors need additional evidence. This can avoid repeating unaffected measurements while addressing the changed risks.
+Comparison of the previous and new operation identifies which factors need additional evidence. This can avoid repeating unaffected measurements while addressing the changed risks. See our guide to [work categorisation and supporting measurements in Czechia](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 We review your existing reports and arrange the workplace measurements relevant to the modification.
 

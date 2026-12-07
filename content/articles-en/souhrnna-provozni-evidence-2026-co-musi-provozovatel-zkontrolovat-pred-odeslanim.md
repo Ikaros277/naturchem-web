@@ -30,13 +30,13 @@ A simplified filing is still a Czech annual summary operating report (**SPE**). 
 | Emissions | Applicable measurement or calculation method |
 | Changes | New, modified or retired equipment |
 
-A one-off test result alone does not describe all annual operation. Correct units and consistent source identifiers help avoid mistakes.
+A one-off test result alone does not describe all annual operation. Correct units and consistent source identifiers help avoid mistakes. Before submission, check the most common [discrepancies in annual operating records](/en/poradna/chyby-souhrnna-provozni-evidence/).
 
 ## Outsourcing the work
 
 An authorised representative can prepare and submit the report within the agreed authority. The operator still needs accurate operating data and access to the submitted evidence.
 
-A new source or permit change should be reflected in the reporting arrangements. The pollution fee declaration is a separate duty with its own conditions.
+A new source or permit change should be reflected in the reporting arrangements. The pollution fee declaration is a separate duty with its own conditions. Related guidance: [Air pollution fees: annual records](/en/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).
 
 We prepare operating records and ISPOP submissions and explain the information needed from your facility.
 

@@ -33,13 +33,13 @@ Pro běžný provoz jsou důležité zejména povolené druhy odpadů, kapacita,
 
 ## Zápach, prach a stížnosti okolí
 
-Příčina obtěžování může souviset se skladovaným materiálem, dobou jeho uložení, větráním, manipulací nebo stavem cest. Náprava proto často zahrnuje provozní opatření: úpravu skladování, zakrytí, úklid, omezení přesypů nebo účinnější zachycování emisí.
+Příčina obtěžování může souviset se skladovaným materiálem, dobou jeho uložení, větráním, manipulací nebo stavem cest. Náprava proto často zahrnuje provozní opatření: úpravu skladování, zakrytí, úklid, omezení přesypů nebo účinnější zachycování emisí. Podrobněji k emisím: [Skládky: podmínky provozu od roku 2027](/poradna/skladky-ovzdusi-povinnosti-2027/).
 
 Při stížnosti je užitečné porovnat dobu výskytu s evidencí činností a podmínkami počasí. Odborné posouzení potom může určit, zda je vhodné měření, studie nebo úprava technologie. Zápach a koncentrace jednotlivých znečišťujících látek se hodnotí odlišnými postupy.
 
 ## Změna kapacity nebo druhu odpadu
 
-Rozšíření sortimentu odpadů, změna způsobu zpracování či prodloužení pracovní doby může vyžadovat změnu povolení a nové odborné podklady. U integrovaného povolení má provozovatel také oznamovací povinnost vůči krajskému úřadu při plánované změně, která by mohla mít důsledky pro životní prostředí.
+Rozšíření sortimentu odpadů, změna způsobu zpracování či prodloužení pracovní doby může vyžadovat změnu povolení a nové odborné podklady. U integrovaného povolení má provozovatel také oznamovací povinnost vůči krajskému úřadu při plánované změně, která by mohla mít důsledky pro životní prostředí. K posouzení hluku: [Recyklační středisko: hluk, prašnost a povolení](/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/).
 
 Před investicí je vhodné posoudit návaznost jednotlivých řízení. Údaje o kapacitě, technologii a dopravě by měly odpovídat skutečnému záměru ve všech dokumentech.
 

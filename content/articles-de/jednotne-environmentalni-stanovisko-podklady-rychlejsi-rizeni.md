@@ -22,7 +22,7 @@ Je nach gesetzlichem Umfang können Luftreinhaltung, Wasser, Landwirtschaftsflä
 
 ## Eigenständige Verfahren
 
-**JES ersetzt die gesetzlich bestimmten und im Dokument aufgeführten Akte.** Sie ist weder Baugenehmigung noch allgemeine Betriebserlaubnis. Gesundheitsschutz und integrierte Genehmigung haben eigene Verfahren.
+**JES ersetzt die gesetzlich bestimmten und im Dokument aufgeführten Akte.** Sie ist weder Baugenehmigung noch allgemeine Betriebserlaubnis. Gesundheitsschutz und integrierte Genehmigung haben eigene Verfahren. Zum weiteren Genehmigungsverfahren: [JES und UVP: Verfahren gemeinsam planen](/de/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/).
 
 In besonders geschützten Gebieten können gesonderte naturschutzrechtliche Entscheidungen erforderlich sein.
 

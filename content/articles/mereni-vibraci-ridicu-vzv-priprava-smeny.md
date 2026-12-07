@@ -12,7 +12,7 @@ topic: "Pracovní prostředí"
 heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
 ---
 
-U řidičů vysokozdvižných vozíků se zpravidla řeší celkové vibrace přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Posouzení je důležité pro ochranu zdraví a správné zařazení práce do kategorie.
+U řidičů vysokozdvižných vozíků se zpravidla řeší [celkové vibrace](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Posouzení je důležité pro ochranu zdraví a správné zařazení práce do kategorie.
 
 ## Hodnocení expozice a kategorizace práce
 
@@ -37,6 +37,12 @@ Pro skupinu vozíků se srovnatelným použitím lze odborně posoudit reprezent
 - **Trasa přes venkovní plochu.** Posouzení má zohlednit nerovnosti a četnost přejezdů. Oprava nejvíce zatěžujících úseků může být účelným opatřením.
 - **Výměna sedadla.** Výsledek závisí také na jeho vhodnosti, stavu a správném nastavení. Účinek změny lze podle potřeby ověřit.
 - **Údaj výrobce.** Je užitečným podkladem k hodnocení rizika. Jeho použitelnost pro konkrétní práci se posuzuje spolu s provozními podmínkami.
+
+### Jedna směna ve skladu i na dvoře
+
+Řidič ráno vychystává zboží v hale, po příjezdu kamionů opakovaně přejíždí mezi rampou a venkovní plochou. Do přehledu pro laboratoř uveďte přibližnou dobu jízdy v jednotlivých úsecích, obvyklé vozíky a směny, kdy se nakládka opakuje. V oddělené části označte práce mimo vozík. Celá délka směny totiž nemusí odpovídat době řízení a krátká obhlídka na hladké podlaze nevystihne přechody u rampy.
+
+Plánujete-li opravit venkovní povrch, zdokumentujte dotčené úseky a zachovejte přehled o současných trasách. Podle účelu lze porovnat situaci před změnou a po ní za srovnatelných pracovních podmínek.
 
 ## Protokol o měření a jeho využití
 

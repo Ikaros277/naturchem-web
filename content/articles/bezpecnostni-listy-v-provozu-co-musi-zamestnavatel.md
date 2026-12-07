@@ -29,7 +29,7 @@ Současně musí hodnotit zdravotní rizika práce. Podle nařízení vlády č.
 | Ochrana zaměstnanců | Omezování expozice a osobní ochranné prostředky |
 | Únik, požár nebo zasažení | První pomoc, hašení a opatření při úniku |
 
-Podrobné pracovní instrukce mají odpovídat Vašemu pracovišti. Údaje z bezpečnostního listu se do nich promítají spolu s hodnocením rizik.
+Podrobné pracovní instrukce mají odpovídat Vašemu pracovišti. Údaje z bezpečnostního listu se do nich promítají spolu s hodnocením rizik. Další podklady k chemickým látkám: [Bezpečnostní list: kdy jej firma potřebuje](/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/).
 
 **Kde v listu hledat.** Oddíl 2 uvádí nebezpečnost a prvky označení, oddíl 3 složení v rozsahu bezpečnostního listu. Pro sklad a použití je důležitý oddíl 7; ochranná opatření a expoziční údaje hledejte v oddílu 8. Při úniku porovnejte postup v oddílu 6 s tím, co mají pracovníci skutečně k dispozici. Strukturu upravuje [příloha II REACH ve znění nařízení (EU) 2020/878](https://eur-lex.europa.eu/eli/reg/2020/878/oj).
 
@@ -53,7 +53,7 @@ Měření pomáhá určit inhalační expozici při práci a posoudit ji vůči 
 
 ## Posouzení chemických látek na pracovišti
 
-Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověříme dostupnou dokumentaci a souvislosti s prací zaměstnanců. Pokud je potřeba ověřit expozici, navrhneme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pro první kontakt stačí popis činnosti a bezpečnostní listy používaných výrobků.
+Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověříme dostupnou dokumentaci a souvislosti s prací zaměstnanců. Pokud je potřeba ověřit expozici, navrhneme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pro první kontakt stačí popis činnosti a bezpečnostní listy používaných výrobků. Související povinnosti: [Skladování chemikálií: povinnosti firmy](/poradna/skladovani-chemickych-latek-smesi-kontrola/).
 
 [Posoudit chemické látky na pracovišti](/kontakt/?service=Chemick%C3%A9%20l%C3%A1tky%20v%20provozu#poptavkovy-formular).
 

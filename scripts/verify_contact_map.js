@@ -96,6 +96,8 @@ async function main() {
       const html = renderToStaticMarkup(React.createElement(ContactMapFallback, { variant: "hero" }));
       assert.equal((html.match(/<li>/g) || []).length, 3, "All office addresses remain available: " + locale);
       assert.equal((html.match(/href="https:\/\/www.google.com\/maps\/search/g) || []).length, 3);
+      const linkNames = [...html.matchAll(/<a\b[^>]*aria-label="([^"]+)"/g)].map(match => match[1]);
+      assert.equal(new Set(linkNames).size, 3, "Map links identify their destination office: " + locale);
       assert.ok(html.includes(require(path.join(root, "messages", locale + ".json")).contact.mapConsentManage));
       assert.doesNotMatch(html, /<script|<iframe|<img|<link/, "No external map request from SSR/denied placeholder");
     }
@@ -193,6 +195,8 @@ async function main() {
     assert.ok(values(".contact-offices-map-tab", "white-space").every(value => value === "normal"), "Never truncate an office name on mobile");
     assert.deepEqual(values(".contact-offices-map-tab.is-active", "box-shadow"), ["inset 0 -3px 0 #24634e"], "Active office has a non-color-only underline");
     assert.deepEqual(values(".contact-offices-map-tab:focus-visible", "outline"), ["2px solid #174b3c"], "Keyboard selection remains visible");
+    assert.deepEqual(values(".contact-hero-map", "height"), ["420px", "auto"], "Desktop map retains its size; mobile fallback can size to the address list");
+    assert.deepEqual(values(".contact-hero-map .contact-offices-map-placeholder-list a", "min-height"), ["44px"], "Compact directions remain usable by touch");
     assert.ok(!declarations.some(d => d.selector?.includes("contact-offices-map") && ["grid-row", "order"].includes(d.property)), "Office selector stays before the map in visual and DOM order");
     console.log("PASS contact map: one top map; compact accessible office toolbar; consent-gated settled activation, revocation, CS/EN/DE offline addresses, Leaflet/Google selection, early click, reduced motion and blocked assets; no network");
   } finally {

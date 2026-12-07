@@ -30,13 +30,13 @@ Auch die vereinfachte Meldung ist eine tschechische Jahresmeldung zum Anlagenbet
 | Emissionen | Zulässige Mess- oder Berechnungsmethode |
 | Änderungen | Neue, geänderte oder stillgelegte Anlagen |
 
-Ein Einzelmesswert bildet nicht den gesamten Jahresbetrieb ab. Richtige Einheiten und Kennzeichnungen unterstützen die Datenqualität.
+Ein Einzelmesswert bildet nicht den gesamten Jahresbetrieb ab. Richtige Einheiten und Kennzeichnungen unterstützen die Datenqualität. Für die Kontrolle vor dem Versand finden Sie hier [typische Unstimmigkeiten in den SPE-Meldedaten](/de/poradna/chyby-souhrnna-provozni-evidence/).
 
 ## Externe Bearbeitung
 
 Ein bevollmächtigter Vertreter kann die Meldung im vereinbarten Umfang erstellen und einreichen. Der Betreiber stellt zutreffende Betriebsdaten bereit.
 
-Neue Quellen und Bescheidänderungen sind zu berücksichtigen. Die Abgabenerklärung hat eigene Voraussetzungen.
+Neue Quellen und Bescheidänderungen sind zu berücksichtigen. Die [Abgabenerklärung](/de/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/) hat eigene Voraussetzungen.
 
 Wir erstellen Betriebsdaten und ISPOP-Meldungen und klären die benötigten Angaben.
 

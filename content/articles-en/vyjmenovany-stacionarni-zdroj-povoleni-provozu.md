@@ -14,7 +14,7 @@ A listed stationary source is an activity included in Annex 2 of the Czech Air P
 
 ## What determines classification
 
-The actual process, design capacity, fuel or solvent use can matter. Aggregation rules may apply to several pieces of equipment.
+The actual process, design capacity, fuel or solvent use can matter. [Aggregation rules](/en/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/) may apply to several pieces of equipment.
 
 A commercial name or a quiet production year does not by itself establish the legal category.
 

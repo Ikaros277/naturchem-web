@@ -44,11 +44,13 @@ Protokol vymezuje prostory, činnosti, podmínky a výsledky v dohodnutém rozsa
 
 Zaměstnavatel má zajistit také pravidelnou údržbu osvětlení. Účinek návrhu ovlivňuje stav svítidel, světlíků i ploch odrážejících světlo.
 
+Pokud lidé mají problém hlavně při kontrole výrobků ve druhé směně, uveďte konkrétní kontrolovaný detail, polohu pracovníka a dobu, kdy zrakové obtíže nastávají. Rozlište například stín od pracovního přípravku a odlesk na samotném výrobku. Podle toho lze rozhodnout, zda změnit polohu světla, pracovní místo nebo jinou část návrhu. Plošné zvýšení intenzity nemusí pomoci proti odleskům.
+
+Pokud ověřujete nové osvětlení pro užívání stavby, připravte vedle protokolu také dokumentaci skutečně instalovaných svítidel a podmínky úřadu. Související [pravidla ověřování elektrického osvětlení při kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) vysvětlují, kdy lze místo měření využít doloženou shodu s návrhem.
+
 U NATURCHEMu zajistíme [měření osvětlení pracoviště](/sluzby/mereni-osvetleni/). Pro první posouzení stačí popsat problém a činnosti v dotčené části provozu.
 
 [Posoudit osvětlení pracoviště](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
-
-Pokud ověřujete nové osvětlení pro užívání stavby, připravte vedle protokolu také dokumentaci skutečně instalovaných svítidel a podmínky úřadu. Související [pravidla ověřování elektrického osvětlení při kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) vysvětlují, kdy lze místo měření využít doloženou shodu s návrhem.
 
 ## Zdroje
 

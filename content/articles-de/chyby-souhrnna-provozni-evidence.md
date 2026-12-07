@@ -14,7 +14,7 @@ Jahresmeldungen zur Luftreinhaltung verbinden Produktionsdaten, Genehmigungen un
 
 ## Wer meldet und wann
 
-Betreiber gelisteter stationärer Quellen reichen in Tschechien zusammenfassende Betriebsdaten über ISPOP ein, soweit keine einschlägige Ausnahme greift. Der reguläre Termin ist **der 31. März für das vorherige Kalenderjahr**. Für bestimmte Betriebe gilt ein vereinfachter Umfang.
+Betreiber gelisteter stationärer Quellen reichen in Tschechien [zusammenfassende Betriebsdaten](/de/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) über ISPOP ein, soweit keine einschlägige Ausnahme greift. Der reguläre Termin ist **der 31. März für das vorherige Kalenderjahr**. Für bestimmte Betriebe gilt ein vereinfachter Umfang.
 
 ## Typische Abweichungen
 

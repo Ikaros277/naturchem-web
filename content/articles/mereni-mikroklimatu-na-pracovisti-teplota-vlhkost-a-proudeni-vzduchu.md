@@ -20,9 +20,9 @@ Podmínky se mohou lišit i uvnitř jedné místnosti. Význam má vzdálenost o
 
 ## Jaké povinnosti má zaměstnavatel
 
-Požadavky na pracovní prostředí a hodnocení tepelné či chladové zátěže upravuje nařízení vlády č. 361/2007 Sb. Posouzení zohledňuje typ pracoviště, třídu práce a konkrétní režim. Kancelář, technologicky chlazený sklad a venkovní pracoviště se hodnotí podle příslušných pravidel.
+Požadavky na pracovní prostředí a hodnocení tepelné či [chladové zátěže](/poradna/chladova-zatez-na-pracovisti/) upravuje nařízení vlády č. 361/2007 Sb. Posouzení zohledňuje typ pracoviště, třídu práce a konkrétní režim. Kancelář, technologicky chlazený sklad a venkovní pracoviště se hodnotí podle příslušných pravidel.
 
-Zaměstnavatel musí vyhodnotit rizika a přijmout opatření. Při významné zátěži mohou navazovat požadavky na pracovní režim, osobní ochranu, přestávky nebo ochranné nápoje. Podle podmínek se řeší také kategorizace prací.
+Zaměstnavatel musí vyhodnotit rizika a přijmout opatření. Při významné zátěži mohou navazovat požadavky na pracovní režim, osobní ochranu, přestávky nebo ochranné nápoje. Podle podmínek se řeší také kategorizace prací. Pokud je příčinou horko, podívejte se na [povinnosti zaměstnavatele a vhodná opatření při tepelné zátěži](/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/).
 
 ## Běžné problémy a možné příčiny
 
@@ -41,6 +41,10 @@ Subjektivní potíže jsou důležitým podnětem. Měření k nim doplní údaj
 Měření se využívá při opakovaných stížnostech, změně technologie, úpravě vzduchotechniky nebo požadavku KHS. Může být podkladem ke kategorizaci i k návrhu investice do technických opatření.
 
 Záleží na ročním období a provozu. Zimní chlad u vrat je vhodné posuzovat v podmínkách, kdy se projevuje. U celoročního tepelného zdroje rozhoduje také jeho běžný výkon. Rozsah a termín navrhne laboratoř podle účelu hodnocení.
+
+![Měřicí sestava na stativu v dílně údržby forem](/reference/authentic-2026-10-08/hala-mikroklima-640.webp)
+
+*Naše [měření mikroklimatu v dílně údržby forem](/reference/#reference-hala-pp) v Jihočeském kraji.*
 
 *V jedné hale může být současně chlad u vrat a sálavé teplo u pece.* Při zadání popište běžný režim otevírání vrat, dobu práce v jednotlivých místech a provoz pece. Posouzení pak odliší dvě příčiny a pomůže zvolit dvě různá opatření. Třída práce popisuje energetickou náročnost činnosti; případná kategorie práce se stanoví podle vyhodnoceného zdravotního rizika.
 

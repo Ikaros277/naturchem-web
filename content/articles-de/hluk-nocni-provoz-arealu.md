@@ -35,7 +35,7 @@ Die gemeinsame Wirkung der relevanten Anlagen ist entscheidend. Auch eine einzel
 
 Vorhandene Studien und Bescheide können ausschließlich Tagesbetrieb voraussetzen. Eine verlängerte Produktion oder Expedition erfordert deshalb die Prüfung des untersuchten Szenarios.
 
-Mögliche Maßnahmen sind Verlagerung, Schalldämpfung, Einhausung oder geänderte Logistik. Ihre Eignung hängt von Hauptquelle und geschütztem Immissionsort ab.
+Mögliche Maßnahmen sind Verlagerung, Schalldämpfung, Einhausung oder geänderte Logistik. Ihre Eignung hängt von Hauptquelle und geschütztem Immissionsort ab. Zur Lärmbeurteilung: [Lärmschutz: Maßnahmen auswählen](/de/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 Wir beurteilen geplanten Nachtbetrieb und übernehmen passende Messungen oder Lärmstudien für Standorte in Tschechien.
 

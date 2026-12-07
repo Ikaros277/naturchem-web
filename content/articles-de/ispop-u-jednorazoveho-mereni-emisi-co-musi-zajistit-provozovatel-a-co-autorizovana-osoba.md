@@ -33,7 +33,7 @@ Der Betreiber benötigt den Bericht außerdem für seine Aufzeichnungen und die 
 | Geänderter Termin | Stornierung und neue Ankündigung |
 | Wechsel der Betreuung | Offene Meldungen und Aufzeichnungen |
 
-Die Vertretungsbefugnis für eine Meldung unterscheidet sich von der fachlichen Messautorisierung. Bei einem neuen Termin sind Verfahren und Vorlauf erneut zu beachten.
+Die Vertretungsbefugnis für eine Meldung unterscheidet sich von der fachlichen Messautorisierung. Bei einem neuen Termin sind Verfahren und Vorlauf erneut zu beachten. Weitere Hinweise: [Emissionsmessung: elektronische Meldung](/de/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
 Wir übernehmen autorisierte Emissionsmessungen und stimmen die zugehörige administrative Mitwirkung vorab mit Ihnen ab.
 

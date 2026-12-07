@@ -40,7 +40,7 @@ Příslušným úřadem je podle zařazení krajský úřad nebo MŽP. Zveřejn�
 
 U výrobních záměrů se často řeší hluk, emise, doprava, odpady, voda a vztah k okolní zástavbě. Posuzují se také souvislosti s ostatními vlivy v území.
 
-Odborné přílohy se vybírají podle potřeby. Hluková studie může ověřit provoz vůči obytným budovám; rozptylová studie vliv emisí na kvalitu ovzduší. Další hodnocení se odvíjejí od povahy lokality.
+Odborné přílohy se vybírají podle potřeby. Hluková studie může ověřit provoz vůči obytným budovám; rozptylová studie vliv emisí na kvalitu ovzduší. Další hodnocení se odvíjejí od povahy lokality. K navazujícímu povolování: [Studie k EIA: hluk, ovzduší a doprava](/poradna/odborne-prilohy-eia-hluk-rozptyl-doprava/).
 
 ## Co pomáhá při přípravě investice
 

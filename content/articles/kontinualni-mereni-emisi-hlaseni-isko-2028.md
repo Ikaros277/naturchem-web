@@ -34,6 +34,10 @@ Zkontrolujte, zda výsledky, které už Váš systém zpracovává, dokážete p
 
 S dodavatelem měřicího systému si ujasněte, kdo zajistí předávání dat podle zveřejněného standardu. Určete také, kdo bude vyřizovat nesrovnalosti nebo výpadky. Změna ohlašování sama nevypovídá o tom, zda je potřeba měnit měřicí zařízení.
 
+### Kontrola jedné provozní změny
+
+Při přípravě si vezměte záznam z výměny paliva, odstávky nebo údržby měřicího systému. Porovnejte, jak je tato událost označená v provozním deníku a jak v datech připravených k předání. Pokud máte více výduchů, zkontrolujte také přiřazení výsledku ke správnému místu. Odhalíte tak například, že informace o stavu technologie má obsluha v jiné evidenci než dodavatel, který připravuje přenos.
+
 ## Kontinuální a jednorázové měření
 
 Termíny a výsledky [jednorázových měření emisí](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/) se řeší samostatně v **ISPOP**. Předávání půlhodinových údajů do **ISKO** se týká kontinuálního měření. Pokud u jednoho zdroje řešíte obě agendy, zkontrolujte odpovědnosti pro každou z nich.

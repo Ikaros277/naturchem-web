@@ -24,7 +24,7 @@ Příloha č. 2 zákona o ochraně ovzduší zahrnuje pístové motory od celkov
 
 ## Jak se řeší emise
 
-U plynových motorů jsou důležité zejména oxidy dusíku a oxid uhelnatý. Rozsah sledování se řídí typem motoru, palivem a příslušnými podmínkami.
+U plynových motorů jsou důležité zejména oxidy dusíku a oxid uhelnatý. Rozsah sledování se řídí typem motoru, palivem a příslušnými podmínkami. Podrobněji k emisím: [Plynová kotelna: kdy se měří CO a NOx](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
 Vyhláška stanoví případy použití výpočtu namísto měření, včetně spalovacích zdrojů podle § 13 na plynná či kapalná paliva do 1 MW celkového jmenovitého tepelného příkonu. U ostatních instalací se ověřuje příslušný režim měření. Význam mají také případná zařízení ke snižování emisí.
 
@@ -38,6 +38,8 @@ Vyhláška stanoví případy použití výpočtu namísto měření, včetně s
 | Provozní doba | Rozdílné podmínky denního a nočního hodnocení |
 
 Hluková studie pomůže před instalací posoudit konkrétní umístění a potřebná opatření. Měření může následně ověřit stav po zprovoznění. Posuzuje se skutečný rozsah zařízení a jeho souběh s ostatními zdroji v areálu.
+
+Při porovnávání nabídek požadujte od dodavatelů akustické údaje pro stejné provozní podmínky, zvlášť pro motor, výfuk a chlazení. K výkresu přiložte také předpokládanou polohu žaluzií a směry odvodu vzduchu. Pouhé srovnání hlučnosti samotných kontejnerů může přehlédnout ventilátor, který se spouští v noci. Zadání variant má zahrnovat i provoz stávající kotelny, pokud bude s jednotkou pracovat současně.
 
 ## Změna využití během provozu
 

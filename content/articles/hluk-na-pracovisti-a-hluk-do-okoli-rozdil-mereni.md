@@ -37,13 +37,15 @@ U výrobních areálů mohou být významné venkovní ventilátory, chlazení, 
 
 ## Měření, nebo studie?
 
-Měření zjišťuje skutečné podmínky stávajícího provozu. Hluková studie předpovídá dopad navrhované změny a umožňuje porovnat varianty. Při povolování nebo po realizaci mohou navazovat obě služby podle konkrétního požadavku.
+Měření zjišťuje skutečné podmínky stávajícího provozu. Hluková studie předpovídá dopad navrhované změny a umožňuje porovnat varianty. Při povolování nebo po realizaci mohou navazovat obě služby podle konkrétního požadavku. S volbou výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 Protokol pro zaměstnance odpovídá na otázku pracovní expozice. Podklad pro okolí vyhodnocuje dopad na příslušné chráněné prostory. Účel je vhodné vyjasnit při objednání.
 
 ## Běžné situace
 
-Při zavádění noční směny se posuzuje dopad na okolí i změněné pracovní podmínky. Při výměně kompresoru může nová technologie změnit obě oblasti. Při stížnosti na střechou šířený hluk je zase účelné zaměřit se na skutečné venkovní zdroje.
+Při zavádění noční směny se posuzuje dopad na okolí i změněné pracovní podmínky. Při výměně kompresoru může nová technologie změnit obě oblasti. Při stížnosti na hluk ze střechy je účelné zaměřit se na skutečné venkovní zdroje.
+
+Příklad: po uzavření vrat se k sousedním domům dostává méně hluku z haly. Obsluha ale dál pracuje u stejných strojů. Pokud chcete zjistit účinek vůči okolí i vůči obsluze, popište v zadání oba cíle. Přiložte situaci areálu pro posouzení okolí a přehled úkonů s dobou jejich trvání pro hodnocení práce. Stejné opatření se ve výsledcích může projevit rozdílně.
 
 U NATURCHEMu zajistíme [měření hluku](/sluzby/mereni-hluku/), [pracovní prostředí](/sluzby/pracovni-prostredi/) i [hlukovou studii](/sluzby/hlukove-studie/). Podle popisu situace vymezíme vhodnou službu.
 

@@ -58,6 +58,11 @@ async function main() {
     }
     for (const href of expectedLocaleHrefs) assert.ok(html.includes('href="' + localizeHref(href, locale) + '"'), "Server-rendered link, including closed groups: " + href);
     assert.equal((html.match(/<details\b/g) ?? []).length, 6, "Existing native disclosure structure");
+    const shortDescriptions = [...html.matchAll(/<small class="service-situation-short">([^<]+)<\/small>/g)].map(match => match[1]);
+    assert.deepEqual(shortDescriptions, locale === "cs" ? [
+      "Měřicí protokoly pro kolaudaci stavby.",
+      "Pracovní podmínky a kategorizace prací v nové hale."
+    ] : [], "Distinguish the existing situation links on small screens without adding translated replacements");
   }
   currentLocale = "cs";
   assert.equal(Object.keys(serviceOverviews).length, 8);

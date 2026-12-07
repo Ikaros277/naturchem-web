@@ -41,7 +41,7 @@ Posudek nebo studie mohou být potřebné při přípravě záměru. Nenahrazuj�
 
 ## Kdy lze použít výpočet
 
-Právní úprava vymezuje případy zjišťování emisí výpočtem. Může jít také o údaje pro evidenci a roční vykazování. Použitelnost se posuzuje pro konkrétní zdroj a účel; existence emisního faktoru sama neruší povinnost měření, pokud je stanovena.
+Právní úprava vymezuje případy zjišťování emisí výpočtem. Může jít také o údaje pro evidenci a roční vykazování. Použitelnost se posuzuje pro konkrétní zdroj a účel; existence emisního faktoru sama neruší povinnost měření, pokud je stanovena. Podrobněji k emisím: [Měření emisí: povinnosti provozovatele](/poradna/priprava-na-mereni-emisi/).
 
 U záložních zařízení mohou rozhodovat zvláštní podmínky provozu a doložené provozní hodiny. Tyto případy je vhodné posoudit samostatně.
 

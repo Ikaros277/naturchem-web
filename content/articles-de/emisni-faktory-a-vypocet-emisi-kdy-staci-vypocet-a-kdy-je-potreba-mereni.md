@@ -20,7 +20,7 @@ Für Jahresemissionen werden häufig Brennstoff-, Produktions- oder Betriebszeit
 
 ## Wann eine Berechnung anwendbar ist
 
-Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechnerischen Ermittlung. Quelleneinstufung, Brennstoff, Feuerungswärmeleistung und die konkrete Vorschrift entscheiden über eine Ausnahme von der Messpflicht.
+Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechnerischen Ermittlung. Quelleneinstufung, Brennstoff, Feuerungswärmeleistung und die konkrete Vorschrift entscheiden über eine Ausnahme von der Messpflicht. Weitere Hinweise: [ARAMIS: Forschung zur Luftreinhaltung](/de/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
 
 Ein Faktor aus einer anderen Technologie oder einem älteren Forschungsbericht ist nicht automatisch für die eigene Anlage zulässig.
 
@@ -35,7 +35,7 @@ Eine nach § 3 Abs. 6 der Verordnung Nr. 415/2012 vom Berechnungsregime erfasste
 | Höhere Auslegungskapazität | Geänderte Einstufung oder Genehmigung |
 | Neue Abgasreinigung | Überprüfung der vorhandenen Nachweise |
 
-Die Berechnung sollte auf den tatsächlichen Betrieb und eine nachvollziehbare fachliche Grundlage zurückzuführen sein. Fehlende Betriebsaufzeichnungen können die Jahresmeldung beeinträchtigen.
+Die Berechnung sollte auf den tatsächlichen Betrieb und eine nachvollziehbare fachliche Grundlage zurückzuführen sein. Fehlende Betriebsaufzeichnungen können die Jahresmeldung beeinträchtigen. Welche Angaben in die Jahresmeldung gehören, erläutert der Überblick zur [SPE-Betriebsberichterstattung](/de/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 Wir klären die einschlägigen Anforderungen und übernehmen Emissionsmessungen oder Berechnungen im vereinbarten Umfang.
 

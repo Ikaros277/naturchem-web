@@ -149,6 +149,7 @@ export default async function CmsArticlePage({ params }: Props) {
         <ArticleReadingLayout
           locale={locale}
           headings={reading.headings}
+          wordCount={reading.wordCount}
           excerpt={reading.summary}
           summaryLabel={messages.poradna.tldrLabel}
           summaryAria={messages.poradna.tldrAria}

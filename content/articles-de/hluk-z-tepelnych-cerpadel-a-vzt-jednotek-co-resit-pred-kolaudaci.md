@@ -14,13 +14,13 @@ Wärmepumpen, Kühlung und Lüftung können benachbarte Wohnhäuser beeinflussen
 
 ## Was die Wirkung bestimmt
 
-Herstellerangaben müssen im jeweiligen Zusammenhang betrachtet werden. Der Schallleistungspegel beschreibt die Quelle, der Schalldruckpegel einen Ort unter bestimmten Bedingungen. Abstand, Wände, Reflexionen und weitere Geräte beeinflussen den Pegel am Immissionsort.
+Herstellerangaben müssen im jeweiligen Zusammenhang betrachtet werden. Der Schallleistungspegel beschreibt die Quelle, der Schalldruckpegel einen Ort unter bestimmten Bedingungen. Abstand, Wände, Reflexionen und weitere Geräte beeinflussen den Pegel am Immissionsort. Wie sich die akustischen Kenngrößen einordnen lassen, erklären wir unter [Geräuschangaben zu Anlagen](/de/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
 Katalogangaben sind deshalb mit der geplanten Installation und Betriebsart zu verbinden.
 
 ## Nachtbetrieb und Tonhaltigkeit
 
-Die Beurteilung in Tschechien richtet sich nach der Lärmverordnung und dem betroffenen geschützten Bereich. Nachtbedingungen und Tonhaltigkeit können das Ergebnis beeinflussen. Taktende oder drehzahlgeregelte Geräte sind für die maßgeblichen Betriebszustände zu betrachten.
+Die Beurteilung in Tschechien richtet sich nach der Lärmverordnung und dem betroffenen geschützten Bereich. Nachtbedingungen und [Tonhaltigkeit](/de/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/) können das Ergebnis beeinflussen. Taktende oder drehzahlgeregelte Geräte sind für die maßgeblichen Betriebszustände zu betrachten.
 
 | Planungsfrage | Bedeutung |
 | --- | --- |

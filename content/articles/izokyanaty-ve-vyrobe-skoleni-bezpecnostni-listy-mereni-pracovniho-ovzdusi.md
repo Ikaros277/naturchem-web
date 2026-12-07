@@ -41,7 +41,7 @@ Zaměstnavatel hodnotí chemická rizika podle nařízení vlády č. 361/2007 S
 
 Měření může být potřebným podkladem pro hodnocení expozice, kategorizaci prací nebo požadavek KHS. Zvláštní pozornost zaslouží nástřik, ohřev, otevřené aplikace a změny větrání či technologie.
 
-Laboratoř určí sledované látky a metodu podle složení výrobků a účelu hodnocení. Výsledek musí odpovídat skutečným činnostem a použitelným limitům. Provozovatel obdrží protokol; vlastní odběrový a analytický postup zajišťuje laboratoř.
+Laboratoř určí sledované látky a metodu podle složení výrobků a účelu hodnocení. Výsledek musí odpovídat skutečným činnostem a použitelným limitům. Provozovatel obdrží protokol; vlastní odběrový a analytický postup zajišťuje laboratoř. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 ## Situace, které je vhodné přezkoumat
 

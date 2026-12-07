@@ -30,11 +30,11 @@ Fragen Sie beim Einkauf nach dem A-bewerteten **Schallleistungspegel (LWA)** fü
 | Frequenzcharakter | Mögliche Tonhaltigkeit |
 | Tag- und Nachtbetrieb | Maßgebliches Szenario |
 
-Eine Einhausung kann auch die Belüftung verändern. Akustische und technische Eignung sind gemeinsam zu betrachten.
+Eine Einhausung kann auch die Belüftung verändern. Akustische und technische Eignung sind gemeinsam zu betrachten. Zur Lärmbeurteilung: [Wärmepumpen und Lüftung: Lärmschutz](/de/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/).
 
 ## Fachliche Planungsgrundlage
 
-Eine Lärmstudie nutzt geeignete Quelldaten für die tatsächliche Anordnung. Unsichere Angaben sollten erkennbar sein, damit ergänzende Herstellerdaten oder Varianten bewertet werden können.
+Eine Lärmstudie nutzt geeignete Quelldaten für die tatsächliche Anordnung. Unsichere Angaben sollten erkennbar sein, damit ergänzende Herstellerdaten oder Varianten bewertet werden können. Eine Gegenüberstellung zeigt, wann eine [Lärmstudie oder eine Lärmmessung](/de/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/) sinnvoll ist.
 
 Nach Installation kann eine Messung den Zustand überprüfen oder behördliche Anforderungen erfüllen.
 

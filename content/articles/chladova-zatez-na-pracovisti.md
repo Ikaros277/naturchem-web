@@ -15,7 +15,7 @@ Práce v mrazírně, chladírně a zimní expedici vystavuje zaměstnance odliš
 
 ## Chladírna a nevytápěná hala
 
-U technologicky chlazeného prostoru je nízká teplota součástí výroby nebo skladování. Nařízení vlády č. 361/2007 Sb. pro takové podmínky stanoví zvláštní režim. V běžné hale se hodnotí také dodržení přípustných mikroklimatických podmínek podle vykonávané práce.
+U technologicky chlazeného prostoru je nízká teplota součástí výroby nebo skladování. Nařízení vlády č. 361/2007 Sb. pro takové podmínky stanoví zvláštní režim. V běžné hale se hodnotí také dodržení přípustných mikroklimatických podmínek podle vykonávané práce. Související přehled: [Mikroklima na pracovišti: horko, chlad a průvan](/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
 
 Třída práce vyjadřuje energetickou náročnost činnosti. Kategorizace práce hodnotí její zdravotní rizika. Jde o rozdílné pojmy, které se při posouzení mohou uplatnit současně.
 

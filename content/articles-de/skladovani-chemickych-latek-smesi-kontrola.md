@@ -14,7 +14,7 @@ Sichere Chemikalienlagerung hängt von Produkten, Mengen und Arbeitsplatzbedingu
 
 ## Maßgebliche Informationen
 
-Sicherheitsdatenblätter beschreiben Gefahren, Lagerbedingungen und Unverträglichkeiten. Behälter, Temperatur und tatsächliche Handhabung sind ebenfalls relevant.
+[Sicherheitsdatenblätter](/de/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) beschreiben Gefahren, Lagerbedingungen und Unverträglichkeiten. Behälter, Temperatur und tatsächliche Handhabung sind ebenfalls relevant.
 
 | Situation | Wichtiger Aspekt |
 | --- | --- |

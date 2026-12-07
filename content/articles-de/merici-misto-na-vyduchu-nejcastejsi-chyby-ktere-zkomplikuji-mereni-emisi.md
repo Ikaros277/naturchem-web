@@ -25,7 +25,7 @@ Geometrie und Verfahren hängen von Anlage und Schadstoffen ab. Allgemeine Maße
 
 ## Verantwortung des Betreibers
 
-In Tschechien muss der Betreiber die erforderlichen Bedingungen für die autorisierte Emissionsermittlung gewährleisten. Eine technische Schwierigkeit hebt die Messpflicht nicht automatisch auf.
+In Tschechien muss der Betreiber die erforderlichen Bedingungen für die autorisierte Emissionsermittlung gewährleisten. Eine technische Schwierigkeit hebt die Messpflicht nicht automatisch auf. Weitere Hinweise: [Emissionsmessstellen im Projekt](/de/poradna/merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu/).
 
 Das Labor beurteilt die Eignung und benennt die notwendige Mitwirkung. Arbeitssicherheit und Messqualität sind gemeinsam zu berücksichtigen.
 

@@ -31,15 +31,17 @@ Workplace measurements assess inhalation exposure under documented conditions. T
 
 The laboratory considers the work pattern and relevant short- or long-term criteria. Different substances can have different effects and applicable requirements.
 
-Check whether the report covers the relevant substances during both normal production and short tasks such as cleaning. The Czech **PEL** relates to shift exposure; **NPK-P** is the maximum permissible concentration for short exposures where applicable. When several solvents have a common effect, check the applicable combined-exposure assessment. A sum of VOCs in exhaust air has a different purpose; it cannot establish the concentrations employees inhale.
+The Czech **PEL** relates to shift exposure; **NPK-P** is the maximum permissible concentration for short exposures where applicable. When several solvents have a common effect, check the applicable combined-exposure assessment. Total VOCs in exhaust air do not establish the concentrations employees inhale.
+
+> **Example: cleaning a spray gun.** A worker cleans the gun in an open solvent container at the end of a shift. Check whether the report covers that task as well as normal production. When requesting measurements, tell the laboratory which solvent the worker uses, where they clean the gun, for how long and under what ventilation conditions.
 
 ## Protective measures and changes
 
-Extraction, closed handling, suitable containers and work organisation can reduce exposure. Skin contact requires separate consideration when selecting protective equipment.
+Extraction, closed handling, suitable containers and work organisation can reduce exposure. Consider skin contact when selecting protective equipment. If your hardeners contain diisocyanates, see our guide to [diisocyanate training and worker protection](/en/poradna/izokyanaty-ve-vyrobe-skoleni-bezpecnostni-listy-mereni-pracovniho-ovzdusi/).
 
 A new cleaner, hardener or application method can change the scope of assessment. Existing measurements should match the current products and operating conditions.
 
-We review the available product information and arrange appropriate chemical exposure measurements for your workplace.
+Send us your safety data sheets and a description of mixing, application and cleaning. We will review the tasks with you and propose a [scope for workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/) that fits the purpose.
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

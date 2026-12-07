@@ -39,7 +39,7 @@ Při přípravě technologie je vhodné řešit akustické vlastnosti a umístě
 
 ## Běžné otázky
 
-**Zařízení ruší jen při některých otáčkách.** Je vhodné posoudit právě tyto běžně používané režimy. Může se uplatňovat rezonance nebo změna charakteru hluku.
+**Zařízení ruší jen při některých otáčkách.** Je vhodné posoudit právě tyto běžně používané režimy. Může se uplatňovat rezonance nebo změna charakteru hluku. Jednotlivé akustické veličiny a jejich využití vysvětlujeme v přehledu [údajů o hluku zařízení](/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
 **Po zakrytování hučení zůstalo.** Je potřeba rozlišit cestu šíření. Přenos konstrukcí, potrubím a vzduchem mohou vyžadovat odlišné opatření.
 

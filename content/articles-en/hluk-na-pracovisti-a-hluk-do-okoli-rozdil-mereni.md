@@ -31,7 +31,7 @@ The results support risk control and, where applicable, job categorisation. Engi
 
 Fans, cooling units, loading and traffic can affect neighbouring properties. Night operation may be significant even when production machinery remains inside the building.
 
-A noise study predicts a defined scenario. Measurement documents actual conditions. The appropriate evidence depends on the project, permit or authority requirement.
+A noise study predicts a defined scenario. Measurement documents actual conditions. The appropriate evidence depends on the project, permit or authority requirement. Compare the scope and purpose of a [noise study and a noise measurement](/en/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 *A compressor can expose staff inside a hall and disturb occupants of a neighbouring building.* For staff, assess the work and time spent in the noise. For the surroundings, identify the relevant protected space and when the compressor and its exhausts run. A property-boundary reading does not in itself describe the legally relevant assessment point.
 

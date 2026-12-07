@@ -35,7 +35,7 @@ If several sources operate together, reducing a minor contributor may have littl
 
 After a measure is installed, representative operation matters when checking performance. Temporary quiet operation would describe a different scenario.
 
-We provide noise studies and measurements to support the selection and verification of suitable measures.
+We provide noise studies and measurements to support the selection and verification of suitable measures. Further guidance on noise: [Noise complaints: causes and responses](/en/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/).
 
 [Noise studies: request an assessment](/en/kontakt/#poptavkovy-formular) · [Noise studies](/en/sluzby/hlukove-studie/).
 

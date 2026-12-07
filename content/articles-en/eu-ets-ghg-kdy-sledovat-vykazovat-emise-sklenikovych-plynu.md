@@ -18,7 +18,7 @@ Fuel combustion in installations with total rated thermal input above 20 MW is a
 
 ## What the operator arranges
 
-A covered installation needs the relevant permit and an approved monitoring plan. Annual emissions are reported using documented data and independently verified.
+A covered installation needs the relevant permit and an approved monitoring plan. Annual emissions are reported using documented data and independently verified. Environmental operating conditions are covered separately in our guide to [integrated permits in Czechia](/en/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/).
 
 In the Czech regime, the emissions report and verification evidence are submitted to MŽP by **15 March of the following year**. Operators subject to allowance surrender fulfil that obligation by **30 September**. Certain municipal-waste combustion installations have a monitoring, reporting and verification regime distinct from full allowance surrender.
 
@@ -35,3 +35,4 @@ NATURCHEM prepares calculations, emission-data checks and reporting inputs. **We
 ### Sources
 
 - [Czech emissions trading legislation](https://e-sbirka.gov.cz/sb/2012/383).
+- [European Commission: sectors and greenhouse gases covered by the EU ETS](https://climate.ec.europa.eu/areas-action/carbon-markets/scope-eu-ets_en).

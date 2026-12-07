@@ -14,7 +14,7 @@ Ein Luftreinhaltegutachten beurteilt Technik und erforderliche Bedingungen für 
 
 ## Wann es erforderlich sein kann
 
-Neue gelistete Quellen und bestimmte Änderungen können ein Gutachten erfordern. Das Gesetz enthält Ausnahmen, auch für definierte Genehmigungsänderungen. Entscheidend sind Quelle, Kapazität und Änderung.
+Neue gelistete Quellen und bestimmte Änderungen können ein Gutachten erfordern. Das Gesetz enthält Ausnahmen, auch für definierte [Genehmigungsänderungen](/de/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/). Entscheidend sind Quelle, Kapazität und Änderung.
 
 Eine Ausbreitungsstudie beurteilt gesondert die Auswirkungen auf die Umgebungsluft. Beide Unterlagen erfüllen unterschiedliche Aufgaben.
 
@@ -34,7 +34,7 @@ Das Gutachten muss zur Technik und zum beantragten Betriebszustand passen.
 
 ## Bestehende Anlagen
 
-Andere Geräte, Rohstoffe oder höhere Kapazitäten können frühere Bewertungen verändern. Bescheide und Studien zeigen, welche Teile weiterverwendbar sind.
+Andere Geräte, Rohstoffe oder höhere Kapazitäten können frühere Bewertungen verändern. Bescheide und Studien zeigen, welche Teile weiterverwendbar sind. Zum weiteren Genehmigungsverfahren: [Luftgutachten und Studien: Kosten](/de/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).
 
 Die Beurteilung kann außerdem Anforderungen an Abgasreinigung oder Messzugänge rechtzeitig für die Planung klären.
 

@@ -38,7 +38,7 @@ Eine Ausbreitungsstudie ersetzt keine im Bescheid geforderte Emissionsmessung. E
 
 Ein neuer Abluftpunkt, höhere Kapazität oder andere Betriebszeiten können die Verwendbarkeit früherer Studien verändern. Der Vergleich mit Genehmigung und untersuchtem Betriebszustand klärt den Aktualisierungsbedarf.
 
-Wir erstellen Ausbreitungsstudien und zugehörige Luftreinhalteunterlagen für Betriebe in Tschechien.
+Wir erstellen [Ausbreitungsstudien](/de/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) und zugehörige Luftreinhalteunterlagen für Betriebe in Tschechien.
 
 [Ausbreitungsstudien anfragen](/de/kontakt/#poptavkovy-formular) · [Ausbreitungsstudien](/de/sluzby/rozptylove-studie/).
 

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { Locale } from "@/lib/i18n/locales";
-import { articleReadingCopy, type ArticleHeading } from "@/lib/article-reading";
+import { articleOutlineMode, articleReadingCopy, type ArticleHeading } from "@/lib/article-reading";
 import styles from "./article-reading.module.css";
 
 function OutlineLinks({ headings }: { headings: ArticleHeading[] }) {
@@ -11,34 +11,43 @@ function OutlineLinks({ headings }: { headings: ArticleHeading[] }) {
   </ol>;
 }
 
+function OutlineDisclosure({ headings, locale, compact = false }: { headings: ArticleHeading[]; locale: Locale; compact?: boolean }) {
+  const copy = articleReadingCopy[locale];
+  return <details className={`${styles.outlineDisclosure} ${compact ? styles.compactOutline : styles.mobileOutline}`} data-article-outline-compact={compact ? "" : undefined}>
+    <summary>
+      <span>{copy.contents}{!compact && <small>{copy.chapters}: {headings.length}</small>}</span>
+      <span className={styles.chevron} aria-hidden="true" />
+    </summary>
+    <nav aria-label={copy.contents}><OutlineLinks headings={headings} /></nav>
+  </details>;
+}
+
 type Props = {
   locale: Locale;
   headings: ArticleHeading[];
+  wordCount: number;
   excerpt: string;
   summaryLabel: string;
   summaryAria: string;
   children: ReactNode;
 };
 
-export function ArticleReadingLayout({ locale, headings, excerpt, summaryLabel, summaryAria, children }: Props) {
+export function ArticleReadingLayout({ locale, headings, wordCount, excerpt, summaryLabel, summaryAria, children }: Props) {
   const copy = articleReadingCopy[locale];
-  const hasOutline = headings.length > 1;
+  const mode = articleOutlineMode(headings.length, wordCount);
   const sentences = [...new Intl.Segmenter(locale, { granularity: "sentence" }).segment(excerpt)]
     .map(part => part.segment.trim()).filter(Boolean);
   const brief = sentences.slice(0, sentences.slice(0, 2).join(" ").length <= 380 ? 2 : 1);
   const moreLabel = locale === "cs" ? "Podrobnější souhrn" : locale === "de" ? "Ausführlichere Zusammenfassung" : "Full summary";
-  return <div className={`${styles.frame} ${hasOutline ? styles.withOutline : styles.withoutOutline}`} id={hasOutline ? "article-outline" : undefined}>
-    {hasOutline ? <aside className={styles.rail}>
+  return <div className={`${styles.frame} ${mode === "rail" ? styles.withOutline : styles.withoutOutline} ${mode === "compact" ? styles.compactFrame : ""}`} id={mode !== "none" ? "article-outline" : undefined}>
+    {mode === "rail" ? <aside className={styles.rail}>
       <nav className={styles.desktopOutline} aria-label={copy.contents}>
         <p className={styles.outlineTitle}>{copy.contents}</p>
         <p className={styles.count}>{copy.chapters}: {headings.length}</p>
         <OutlineLinks headings={headings} />
       </nav>
-      <details className={styles.mobileOutline}>
-        <summary><span>{copy.contents}<small>{copy.chapters}: {headings.length}</small></span><span className={styles.chevron} aria-hidden="true" /></summary>
-        <nav aria-label={copy.contents}><OutlineLinks headings={headings} /></nav>
-      </details>
-    </aside> : null}
+      <OutlineDisclosure locale={locale} headings={headings} />
+    </aside> : mode === "compact" ? <OutlineDisclosure locale={locale} headings={headings} compact /> : null}
     <article className={styles.reading} aria-labelledby="article-title">
       {excerpt ? <aside className={`article-tldr ${styles.summary}`} aria-label={summaryAria}>
         <p className="article-tldr-label">{summaryLabel}</p>
@@ -49,7 +58,7 @@ export function ArticleReadingLayout({ locale, headings, excerpt, summaryLabel, 
         </details> : null}
       </aside> : null}
       <div className="article-content"><div className="article-body" data-article-reading-body>{children}</div></div>
-      {hasOutline ? <p className={styles.back}><a href="#article-outline"><span aria-hidden="true">↑</span> {copy.back}</a></p> : null}
+      {mode === "rail" ? <p className={styles.back}><a href="#article-outline"><span aria-hidden="true">↑</span> {copy.back}</a></p> : null}
     </article>
   </div>;
 }

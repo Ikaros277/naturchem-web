@@ -33,7 +33,7 @@ Das Labor bestimmt Methoden und repräsentative Bedingungen. Arbeitgeber stellen
 
 ## Ergebnis und weitere Pflichten
 
-Der Bericht sollte Bedingungen und Befunde erläutern. Arbeitseinstufung und Schutzmaßnahmen unterliegen eigenen Anforderungen.
+Der Bericht sollte Bedingungen und Befunde erläutern. Arbeitseinstufung und Schutzmaßnahmen unterliegen eigenen Anforderungen. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 Ist eine gesetzte Frist nicht einzuhalten, muss dies mit der Behörde geklärt werden. Ein Lieferant kann sie nicht selbst verlängern.
 

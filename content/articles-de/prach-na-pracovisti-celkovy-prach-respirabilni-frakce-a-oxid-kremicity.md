@@ -16,7 +16,7 @@ Staubbelastung hängt von Material und freisetzendem Verfahren ab. Arbeitgeber b
 
 Einatembare und alveolengängige Fraktionen erfassen unterschiedliche Partikelgrößen. Sie haben verschiedene Bedeutung für die Atemwege und eigene Beurteilungskriterien.
 
-Auch die Zusammensetzung ist wichtig. Ein allgemeiner Staubwert beschreibt einen bestimmten gefährlichen Bestandteil möglicherweise nicht ausreichend.
+Auch die Zusammensetzung ist wichtig. Ein allgemeiner Staubwert beschreibt einen bestimmten gefährlichen Bestandteil möglicherweise nicht ausreichend. Zur Lärmbeurteilung: [Holzverarbeitung: Staub und Lärm](/de/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/).
 
 ## Kristallines Siliziumdioxid
 
@@ -24,7 +24,7 @@ Bei Stein, Beton und ähnlichen Materialien kann alveolengängiger Quarzstaub en
 
 Die Einhaltung eines Expositionskriteriums beseitigt nicht sämtliche zusätzlichen Schutzpflichten. Vermeidung und Verminderung bleiben wichtig.
 
-Entsteht Staub bei der Bearbeitung und beim Reinigen, nennen Sie der Messstelle die bearbeiteten Stoffe und die übliche Reinigung. Der Bericht soll Material, Staubfraktion und erfasste Tätigkeiten erkennen lassen. Damit können Sie gezielt Absaugung, Reinigung oder Arbeitsorganisation prüfen. Bei anderem Material oder Verfahren prüfen Sie die Übertragbarkeit des Berichts.
+Entsteht Staub bei der Bearbeitung und beim Reinigen, nennen Sie der Messstelle die bearbeiteten Stoffe und die übliche Reinigung. Der Bericht soll Material, Staubfraktion und erfasste Tätigkeiten erkennen lassen. Damit können Sie gezielt Absaugung, Reinigung oder Arbeitsorganisation prüfen. Bei anderem Material oder Verfahren prüfen Sie die Übertragbarkeit des Berichts. Weitere Hinweise: [Schweißen: Rauch, Metalle und Absaugung](/de/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
 
 ## Typische Tätigkeiten
 
@@ -37,7 +37,7 @@ Entsteht Staub bei der Bearbeitung und beim Reinigen, nennen Sie der Messstelle 
 
 Absaugung, geeignete Verfahren, Reinigung und Organisation können Belastungen mindern.
 
-Messungen unterstützen Gefährdungsbeurteilung und Arbeitseinstufung. Andere Materialien oder Arbeitsabläufe können frühere Nachweise verändern.
+Messungen unterstützen Gefährdungsbeurteilung und Arbeitseinstufung. Andere Materialien oder Arbeitsabläufe können frühere Nachweise verändern. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 Wir bestimmen den relevanten Messumfang und übernehmen Arbeitsplatzluftmessungen für das konkrete Verfahren.
 

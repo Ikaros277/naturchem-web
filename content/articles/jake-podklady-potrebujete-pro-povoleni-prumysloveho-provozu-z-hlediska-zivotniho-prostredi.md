@@ -36,9 +36,9 @@ Hluková studie pomáhá vyhodnotit navrhované umístění a pracovní režim z
 
 EIA posuzuje vlivy záměru na životní prostředí podle zákona č. 100/2001 Sb. U části záměrů předchází plnému posouzení zjišťovací řízení.
 
-Jednotné environmentální stanovisko soustředí zákonem vymezené environmentální úkony do jednoho závazného stanoviska. Nenahrazuje automaticky všechna povolení k provozu.
+[Jednotné environmentální stanovisko](/poradna/jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni/) soustředí zákonem vymezené environmentální úkony do jednoho závazného stanoviska. Nenahrazuje automaticky všechna povolení k provozu.
 
-Integrované povolení se týká činností vymezených zákonem č. 76/2002 Sb. Soustřeďuje vybrané provozní podmínky a náhrady rozhodnutí do společného řízení. Zařazení závisí na konkrétní činnosti a její kapacitě.
+Integrované povolení se týká činností vymezených zákonem č. 76/2002 Sb. Soustřeďuje vybrané provozní podmínky a náhrady rozhodnutí do společného řízení. Zařazení závisí na konkrétní činnosti a její kapacitě. K navazujícímu povolování: [Změna technologie: povolení a měření](/poradna/zmena-technologie-vyrobni-areal-ovzdusi-hluk-odpady-eia/).
 
 1. **Před výběrem technologie a lokality.** Popište plánovanou kapacitu, využití pozemku a směnnost. Prověřte režim EIA, zda vzniká vyjmenovaný zdroj a které podklady k ovzduší potřebujete.
 2. **Při projektování a přípravě žádosti.** Sjednoťte verzi výkresů a provozní předpoklady. Studie mají popisovat stejné výduchy, dopravu a provoz jako podklady pro povolení.

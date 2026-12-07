@@ -16,7 +16,7 @@ Dust exposure depends on the material and the process that releases it. Employer
 
 Inhalable and respirable fractions describe different particle-size selections. They have different relevance to deposition in the respiratory system and are assessed under the applicable criteria.
 
-The material's composition also matters. A general dust concentration may not describe a specific hazardous component.
+The material's composition also matters. A general dust concentration may not describe a specific hazardous component. Further guidance on noise: [Wood processing: dust, noise and permits](/en/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/).
 
 ## Crystalline silica
 
@@ -35,11 +35,11 @@ When dust is raised during both machining and clean-up, tell the laboratory what
 | Welding or metal processing | Aerosol composition and relevant metals |
 | Powder handling | Material properties and release conditions |
 
-Extraction, suitable methods, cleaning and organisation can reduce exposure. The appropriate approach follows the actual source.
+Extraction, suitable methods, cleaning and organisation can reduce exposure. The appropriate approach follows the actual source. Related guidance: [Welding: fumes, metals and extraction](/en/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
 
 Monitoring supports risk assessment and job categorisation. A new material, changed extraction or different task can require review of previous evidence.
 
-We identify relevant measurement requirements and provide workplace air measurements for the actual process.
+We identify relevant measurement requirements and provide [workplace air measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/) for the actual process.
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

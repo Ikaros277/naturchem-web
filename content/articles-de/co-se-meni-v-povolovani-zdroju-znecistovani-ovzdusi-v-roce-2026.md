@@ -12,7 +12,7 @@ updatedAt: "2026-11-20"
 
 Änderungen des tschechischen Luftreinhalterechts betreffen die Einstufung bestimmter bestehender Anlagen und den Inhalt von Betriebsgenehmigungen. **Maßgeblich sind Quelle, Kapazität und geltender Bescheid.**
 
-**Weitere Änderungen ab 1. Januar 2027:** [Gesetz Nr. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) ändert bestimmte bindende Stellungnahmen zur Luftreinhaltung in Äußerungen und passt ihre Rolle im Bauverfahren an. Betriebsgenehmigungen für gelistete stationäre Quellen bleiben eigenständig erforderlich. Bei Neubau oder Technikänderung sind beide Anforderungsbereiche zu prüfen.
+**Weitere Änderungen ab 1. Januar 2027:** [Gesetz Nr. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) ändert bestimmte bindende Stellungnahmen zur Luftreinhaltung in Äußerungen und passt ihre Rolle im Bauverfahren an. Betriebsgenehmigungen für [gelistete stationäre Quellen](/de/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/) bleiben eigenständig erforderlich. Bei Neubau oder Technikänderung sind beide Anforderungsbereiche zu prüfen.
 
 ## Zwei unterschiedliche Übergangsfristen
 

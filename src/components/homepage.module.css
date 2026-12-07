@@ -93,7 +93,7 @@
 .partnerLink { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: #173f59; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 .partnerLink span { font-size: 22px; }
 .partnerLink:hover { color: #112b3e; }
-.needsSection { padding-block: 32px 0; }
+.needsSection { padding-block: 32px; }
 .needsNav h2 { margin: 0 0 20px; font-size: clamp(26px, 2.4vw, 32px); line-height: 1.2; letter-spacing: -.025em; }
 .needsNav .situation { --need-background: #155b4b; --need-hover: #1d6b58; padding: 22px; gap: 14px; grid-template-columns: 44px minmax(0, 1fr) 38px; min-height: 136px; background: var(--need-background); color: #fff; border-color: var(--need-background); border-radius: var(--radius-sharp); }
 .needsNav li:nth-child(2) .situation { --need-background: #254e6d; --need-hover: #2e5c7c; }
@@ -204,7 +204,7 @@
   .audienceIcon { width: 38px; height: 38px; }
   .audienceTitle { font-size: 18px; }
   .partnerRow { margin-top: 22px; padding: 14px 16px; gap: 4px; }
-  .needsSection { padding-block: 28px 0; }
+  .needsSection { padding-block: 24px; }
   .needsNav .situation { padding: 16px; min-height: 104px; grid-template-columns: 34px minmax(0, 1fr) 34px; gap: 12px; }
   .needsNav .situationIcon, .needsNav .situationArrow { width: 34px; height: 34px; }
   .needsNav .situationIcon svg { width: 25px; height: 25px; }

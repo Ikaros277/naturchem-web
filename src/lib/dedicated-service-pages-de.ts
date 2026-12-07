@@ -766,7 +766,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Autorisierte Messung der Diisocyanat-Exposition am Arbeitsplatz: MDI, TDI, HDI und weitere. Persönliche und stationäre Probenahme für Hygienestation, Berufseinstufung und Maßnahmen zur Expositionsreduzierung.",
     intro:
-      "PUR-Schäume, Lackierung oder Verklebung mit Isocyanaten? Wir messen die Exposition gegenüber **MDI, TDI, HDI** und weiteren Diisocyanaten im realen Betrieb — Bericht für **KHS** und **Berufseinstufung**.",
+      "Wir messen die Exposition gegenüber **MDI, TDI, HDI** und weiteren Diisocyanaten bei der Verarbeitung von PUR-Schäumen, Lacken und Klebstoffen. Den Messbericht erstellen wir für die **Einstufung der Tätigkeiten** oder nach Vorgabe der **regionalen Hygienebehörde (KHS)**.",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [

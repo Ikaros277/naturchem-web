@@ -11,7 +11,7 @@ updatedAt: "2026-11-19"
 topic: "Emise"
 ---
 
-Při povolování technologie se můžete setkat s emisním limitem i požadavkem na rozptylovou studii. Každý podklad řeší jinou část ochrany ovzduší: co zdroj vypouští a jak se jeho provoz projeví v okolí.
+Při povolování technologie se můžete setkat s emisním limitem i požadavkem na [rozptylovou studii](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/). Každý podklad řeší jinou část ochrany ovzduší: co zdroj vypouští a jak se jeho provoz projeví v okolí.
 
 ## Základní rozdíl
 
@@ -33,6 +33,12 @@ Splnění emisního limitu a posouzení imisního příspěvku jsou odlišné z�
 Studie modeluje příspěvek záměru ke koncentracím v okolí. Zohledňuje emise, umístění a parametry vypouštění, terén, meteorologické podmínky a další příslušné vstupy. Součástí hodnocení je také stávající kvalita ovzduší.
 
 Pro provozovatele je výsledkem informace o dopadu záměru a případných potřebných opatřeních. Výpočetní postup stanoví autorizovaný zpracovatel; firma popisuje zamýšlený nebo skutečný provoz.
+
+### Příklad: výduch filtrace a prach u sousední budovy
+
+Protokol z výduchu říká, jaká byla při provozu filtrace koncentrace prachu v odpadním plynu a jak výsledek vychází vůči příslušnému emisnímu limitu. Pro posouzení okolí je potřeba vědět, kudy a v jaké výšce zdroj vypouští, kolik plynu odvádí, kdy linka pracuje a kde jsou místa, která záměr může ovlivnit. Při změně polohy výduchu proto může nový model ukázat odlišný příspěvek, ačkoli se filtrace ani koncentrace na výstupu nezměnily.
+
+Pokud někdo upozorní na prach u budovy, poznamenejte místo, čas a souběžné činnosti v areálu. Mohou být relevantní komunikace a volná manipulace, které protokol z jediného výduchu nepokrývá.
 
 ## Běžné situace
 

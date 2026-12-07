@@ -33,7 +33,7 @@ Prüfen Sie beim Ersatz mit unveränderter Auslegungsleistung auch Kapazität, E
 
 ## Anforderungen der Behörde
 
-Eine Ergänzungsanforderung ist im Zusammenhang mit Verfahren und Rechtsgrundlage zu lesen. Sie kann eine gezielte Ergänzung statt vollständiger neuer Studien betreffen.
+Eine Ergänzungsanforderung ist im Zusammenhang mit Verfahren und Rechtsgrundlage zu lesen. Sie kann eine gezielte Ergänzung statt vollständiger neuer Studien betreffen. Zum weiteren Genehmigungsverfahren: [Luftreinhaltegutachten: Zweck und Umfang](/de/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/).
 
 Wir prüfen den Bescheid und erstellen die zur Anlagenänderung passenden Fachunterlagen.
 

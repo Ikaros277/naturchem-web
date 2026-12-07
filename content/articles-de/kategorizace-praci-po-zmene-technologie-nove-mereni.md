@@ -26,7 +26,7 @@ Eine Änderung kann die Belastung erhöhen oder senken. Verbesserte Einhausung o
 
 ## Arbeitgeberpflichten in Tschechien
 
-Beeinflussen geänderte Bedingungen die risikobehaftete Kategorie 2 oder Kategorien 3 und 4, legt der Arbeitgeber der Gesundheitsbehörde unverzüglich den einschlägigen Antrag vor. Für Kategorie 2 gelten ebenfalls Zuordnungs- und Meldeverfahren.
+Beeinflussen geänderte Bedingungen die risikobehaftete Kategorie 2 oder Kategorien 3 und 4, legt der Arbeitgeber der Gesundheitsbehörde unverzüglich den einschlägigen Antrag vor. Für Kategorie 2 gelten ebenfalls Zuordnungs- und Meldeverfahren. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 Eine Prüfung bei Einführung der Technik ermöglicht die Abstimmung von Messungen und Schutzmaßnahmen.
 

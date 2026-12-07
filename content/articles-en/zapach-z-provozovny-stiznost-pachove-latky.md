@@ -32,7 +32,7 @@ Operating records can help connect reported events with actual activities.
 
 ## Measurement and control
 
-Olfactometric testing characterises odour concentration in an exhaust-gas sample. Effects at homes also depend on release conditions, terrain and weather.
+Olfactometric testing characterises odour concentration in an exhaust-gas sample. Effects at homes also depend on release conditions, terrain and weather. Related guidance: [Minimum distances for air sources](/en/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
 Closed handling, shorter storage, extraction maintenance or suitable treatment may be appropriate. The choice depends on the cause.
 

@@ -12,7 +12,7 @@ updatedAt: "2026-11-19"
 
 ## K čemu měřicí místo slouží
 
-Měřicí místo je část výduchu, ve které měřicí skupina zjišťuje emise odváděné z technologie do venkovního ovzduší. Jeho provedení ovlivňuje, zda lze získat reprezentativní výsledek a bezpečně pracovat s vybavením. Týká se například kotelen, lakoven a odsávání prašných provozů.
+Měřicí místo je část výduchu, ve které měřicí skupina zjišťuje emise odváděné z technologie do venkovního ovzduší. Jeho provedení ovlivňuje, zda lze získat reprezentativní výsledek a bezpečně pracovat s vybavením. Týká se například kotelen, lakoven a odsávání prašných provozů. Podrobněji k emisím: [Měřicí místo při stavbě a rekonstrukci](/poradna/merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu/).
 
 **Povinnost měřit emise vyplývá z režimu konkrétního zdroje a podmínek jeho provozu.** Samotná existence výduchu tuto povinnost neurčuje. U zdroje, na kterém se měření provádí, musí provozovatel zajistit odpovídající podmínky.
 

@@ -35,7 +35,7 @@ MŽP's construction-dust guidance offers technical recommendations. **Guidance a
 
 The choice should fit the material, weather and water-management conditions.
 
-Complaints can be compared with the work schedule to identify the relevant activity. A dispersion study is not required for every construction site; its need follows the project and procedure.
+Complaints can be compared with the work schedule to identify the relevant activity. A [dispersion study](/en/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) is not required for every construction site; its need follows the project and procedure.
 
 We prepare relevant air-quality assessments and dust-control supporting documents.
 

@@ -18,7 +18,7 @@ Provozovatel proto řeší **expozici zaměstnanců, ochranu venkovního ovzduš
 
 ## Dřevní prach na pracovišti
 
-Zaměstnavatel má hodnotit rizika a zajistit odpovídající ochranu zaměstnanců. U dřevního prachu je důležité, jaký materiál se opracovává a při jakých činnostech vzniká expozice.
+Zaměstnavatel má hodnotit rizika a zajistit odpovídající ochranu zaměstnanců. U dřevního prachu je důležité, jaký materiál se opracovává a při jakých činnostech vzniká expozice. Při volbě rozsahu měření pomůže přehled [druhů prachu a jejich frakcí](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 Prach tvrdých dřevin má zvláštní zdravotní význam a vztahují se k němu odpovídající požadavky ochrany zdraví. U desek s pojivy nebo povrchovými úpravami se zohledňuje také jejich složení.
 

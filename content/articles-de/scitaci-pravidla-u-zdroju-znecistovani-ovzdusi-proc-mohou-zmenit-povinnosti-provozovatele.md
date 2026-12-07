@@ -18,7 +18,7 @@ Die Regeln hängen von Quellencode und gesetzlichen Bedingungen ab. Bei technolo
 
 Lösemitteltätigkeiten und Feuerungsanlagen haben eigene Vorschriften. Eine allgemeine Additionsregel passt nicht zu sämtlichen Anlagen.
 
-Bei technologischen Quellen nach § 4b Abs. 1 sind gleicher Quellencodetyp, dieselbe Betriebsstätte und eine vorhandene oder technisch mögliche gemeinsame Ableitung die Ausgangspunkte. Für bestimmte Tätigkeiten gilt § 4b Abs. 4. Lösemittelverbräuche desselben Codes in derselben Betriebsstätte werden **auch bei getrennten Abluftkanälen** zusammen berücksichtigt. Bei zwei Kabinen des Codes 9.8 mit 350 und 300 kg Auslegungsverbrauch pro Jahr ergeben sich **650 kg** gegenüber der Schwelle von **0,6 t pro Jahr**. Für Feuerungen gelten eigene Regeln.
+Bei technologischen Quellen nach § 4b Abs. 1 sind gleicher Quellencodetyp, dieselbe Betriebsstätte und eine vorhandene oder technisch mögliche gemeinsame Ableitung die Ausgangspunkte. Für bestimmte Tätigkeiten gilt § 4b Abs. 4. Lösemittelverbräuche desselben Codes in derselben Betriebsstätte werden **auch bei getrennten Abluftkanälen** zusammen berücksichtigt. Bei zwei Kabinen des Codes 9.8 mit 350 und 300 kg Auslegungsverbrauch pro Jahr ergeben sich **650 kg** gegenüber der Schwelle von **0,6 t pro Jahr**. Für Feuerungen gelten eigene Regeln. Weitere Hinweise: [Gelistete Emissionsquellen: Betriebspflichten](/de/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/).
 
 ## Praktische Fälle
 

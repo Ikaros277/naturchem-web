@@ -16,7 +16,7 @@ Beim Schweißen entstehen je nach Verfahren, Grundwerkstoff und Zusatzmaterial u
 
 Ein allgemeiner Staubwert beschreibt möglicherweise nicht alle relevanten Metalle oder Prozessgase. Werkstoffangaben und Schweißverfahren helfen bei der Stoffauswahl.
 
-Arbeitsplatznahe Absaugung, ihr Zustand und die Hallenanordnung beeinflussen die Belastung. Auch benachbarte Beschäftigte können betroffen sein.
+Arbeitsplatznahe Absaugung, ihr Zustand und die Hallenanordnung beeinflussen die Belastung. Auch benachbarte Beschäftigte können betroffen sein. Weitere Hinweise: [Arbeitsplatzstaub: Fraktionen und Quarz](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 ## Luftreinhaltepflichten in Tschechien
 
@@ -37,7 +37,7 @@ Wird von unbeschichtetem Material auf beschichtete Teile gewechselt oder im Inne
 
 Schleifen und Begleittätigkeiten können zusätzliche Staub- und Lärmbelastungen verursachen.
 
-Wir übernehmen Arbeitsplatzmessungen und zugehörige Luftreinhaltebeurteilungen nach Materialien, Verfahren und Nachweiszweck.
+Wir übernehmen Arbeitsplatzmessungen und zugehörige Luftreinhaltebeurteilungen nach Materialien, Verfahren und Nachweiszweck. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 [Arbeitsplatzmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
 

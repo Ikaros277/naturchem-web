@@ -29,7 +29,7 @@ For a listed source, check its Annex 2 code and **column A** under [Section 11(8
 | Operating hours | The assessed scenario |
 | Background and surroundings | The existing air-quality context |
 
-A study predicts the defined situation. It is different from a measurement of actual emissions at the source.
+A study predicts the defined situation. It is different from a measurement of actual emissions at the source. For interpreting the result, see the distinction between [emissions and ambient concentrations](/en/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/).
 
 ## Changes and practical options
 

@@ -33,7 +33,7 @@ For assessments begun on or after that date, the revised last sentence of Sectio
 | Changed capacity or layout | Consistency with the project assessed in EIA |
 | Sensitive location | Special regimes and competent authorities |
 
-A screening conclusion and a full EIA opinion are different outputs. The exact requirement follows from the EIA Act and the particular project.
+A screening conclusion and a full EIA opinion are different outputs. The exact requirement follows from the EIA Act and the particular project. For the related permitting steps: [EIA notification: what it means for an investor](/en/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/).
 
 ## Keeping the project consistent
 

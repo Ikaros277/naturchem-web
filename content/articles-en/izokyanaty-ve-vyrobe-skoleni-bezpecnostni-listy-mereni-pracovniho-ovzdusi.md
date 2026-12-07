@@ -35,7 +35,7 @@ Workplace monitoring can clarify inhalation exposure and support the Czech job c
 
 A result for workplace air does not assess all skin exposure. Extraction, protective equipment and work organisation therefore remain relevant.
 
-We assess workplace chemical exposure and arrange suitable measurements. The required training and measurement scope are considered separately.
+We assess workplace chemical exposure and arrange suitable measurements. The required training and measurement scope are considered separately. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

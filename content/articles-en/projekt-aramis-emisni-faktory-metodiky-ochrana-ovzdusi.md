@@ -20,7 +20,7 @@ For an operator, the practical distinction is between research information, offi
 
 ## Emission factors and compliance
 
-A research emission factor is not automatically an accepted substitute for a required measurement. Its suitability depends on the legal purpose, source type and applicable official method.
+A research [emission factor](/en/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/) is not automatically an accepted substitute for a required measurement. Its suitability depends on the legal purpose, source type and applicable official method.
 
 | Intended use | What needs clarification |
 | --- | --- |

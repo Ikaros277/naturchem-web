@@ -31,6 +31,12 @@ Při realizaci, rekonstrukci nebo změně používání může být potřeba dol
 
 Světlo naměřené v otevřené části haly nemusí popisovat čtení štítků mezi plnými regály. Pro posouzení jsou podstatné plochy, na kterých lidé skutečně pracují.
 
+### Přejímka nového skladu a výsledky po zaskladnění
+
+Pokud se má sklad měřit před prvním naskladněním, vyjasněte se zpracovatelem, v jaké etapě lze ověřit jednotlivá stanoviště. Vysoké regály a zboží mohou po zahájení provozu stínit štítky nebo pracovní plochy, na které při přejímce světlo dopadá volně. Uveďte očekávanou výšku regálů a místa vychystávání a balení. Z výsledku pak bude zřejmé, které podmínky byly ověřeny a které má smysl zkontrolovat při běžné práci.
+
+Při stížnosti rozlište špatnou čitelnost na konkrétním stole od obtíží při pohybu u vrat. Vedoucí směny může v plánku vyznačit místa a časy, kdy se problém opakuje. Projektant pak řeší příčinu v konkrétní zóně.
+
 ## Kdy má smysl měření
 
 Měření pomůže při stížnostech na viditelnost, po přestavbě regálů nebo při ověřování nové osvětlovací soustavy. Podkladem může být také konkrétní požadavek KHS či stavebního úřadu.

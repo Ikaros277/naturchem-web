@@ -37,7 +37,7 @@ Noise affecting nearby homes can arise from ventilation, cooling, loading and si
 
 ## When to review existing evidence
 
-A different adhesive, metal, shift pattern or extraction system can affect exposure. Increased solvent capacity may also affect the air permit. Comparing the proposed changes with existing permits and measurement reports helps define the work required.
+A different adhesive, metal, shift pattern or extraction system can affect exposure. Increased solvent capacity may also affect the air permit. Comparing the proposed changes with existing permits and measurement reports helps define the work required. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 We provide [workplace measurements](/en/sluzby/pracovni-prostredi/), emission testing and noise studies. [Discuss your production change with us](/en/kontakt/#poptavkovy-formular).
 

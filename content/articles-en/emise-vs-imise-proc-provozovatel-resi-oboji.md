@@ -38,7 +38,7 @@ A dispersion study does not automatically replace an emission measurement requir
 
 A new outlet, increased capacity or changed operating hours can affect the applicability of earlier studies. Reviewing the change against the permit and assessed scenario helps define the necessary update.
 
-We prepare dispersion studies and related air protection documents for Czech industrial operations.
+We prepare [dispersion studies](/en/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) and related air protection documents for Czech industrial operations.
 
 [Dispersion studies: request an assessment](/en/kontakt/#poptavkovy-formular) · [Dispersion studies](/en/sluzby/rozptylove-studie/).
 

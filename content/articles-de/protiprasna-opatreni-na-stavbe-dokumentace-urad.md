@@ -35,7 +35,7 @@ Der MŽP-Leitfaden enthält technische Empfehlungen. **Empfehlungen und verbindl
 
 Die Auswahl muss zu Material, Wetter und Wasserbewirtschaftung passen.
 
-Beschwerden lassen sich mit dem Bauablauf vergleichen. Eine Ausbreitungsstudie ist nicht für jede Baustelle erforderlich; maßgeblich sind Vorhaben und Verfahren.
+Beschwerden lassen sich mit dem Bauablauf vergleichen. Eine [Ausbreitungsstudie](/de/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) ist nicht für jede Baustelle erforderlich; maßgeblich sind Vorhaben und Verfahren.
 
 Wir erstellen passende Luftqualitätsbeurteilungen und Fachunterlagen zur Staubminderung für Projekte in Tschechien.
 

@@ -35,7 +35,7 @@ The combined effect of relevant equipment matters. A quiet individual unit may s
 
 Existing studies and permits may assume daytime operation only. Extending production or dispatch therefore calls for a review of the assessed scenario and applicable conditions.
 
-Possible measures include relocating equipment, attenuation, enclosure or changes in logistics. Their usefulness depends on the dominant source and location of protected spaces.
+Possible measures include relocating equipment, attenuation, enclosure or changes in logistics. Their usefulness depends on the dominant source and location of protected spaces. Further guidance on noise: [Noise controls: selecting useful measures](/en/poradna/protihlukova-opatreni-pred-merenim-hluku/).
 
 We assess proposed night operation and arrange measurements or a noise study appropriate to the site.
 

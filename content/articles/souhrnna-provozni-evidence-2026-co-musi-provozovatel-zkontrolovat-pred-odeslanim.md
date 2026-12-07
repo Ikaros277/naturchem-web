@@ -40,11 +40,11 @@ Měření a výpočty se propojují s těmito údaji při stanovení ročních e
 
 ## Běžné otázky provozovatelů
 
-**Zdroj pracoval jen část roku.** Hlášení musí vystihovat skutečné podmínky vykazovaného období. Podstatná jsou data zahájení, odstavení a změn.
+**Zdroj pracoval jen část roku.** Hlášení musí vystihovat skutečné podmínky vykazovaného období. Podstatná jsou data zahájení, odstavení a změn. Při kontrole výpočtů pomůže i výčet [běžných nesrovnalostí v hlášení SPE](/poradna/chyby-souhrnna-provozni-evidence/).
 
 **Technologie se změnila.** Je potřeba posoudit návaznost na povolení a správný způsob vykázání. SPE sama nezajišťuje změnu povolení.
 
-**Podáváme i poplatkové přiznání.** Jde o jinou povinnost s vlastními podmínkami. Odpovídající údaje mají navazovat na společnou roční emisní bilanci.
+**Podáváme i [poplatkové přiznání](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).** Jde o jinou povinnost s vlastními podmínkami. Odpovídající údaje mají navazovat na společnou roční emisní bilanci.
 
 **Zpracování řeší externí ekolog.** Firma dodává správné provozní podklady; rozsah služby a zmocnění pro podání je vhodné vyjasnit předem.
 

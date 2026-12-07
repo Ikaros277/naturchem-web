@@ -12,7 +12,7 @@ heroImage: "/uploads/chatgpt-image-jun-14-2026-08_02_34-pm.webp"
 
 ## Koho se změny týkají
 
-Novela č. 42/2025 Sb. změnila zákon o ochraně ovzduší a řadu povinností provozovatelů. Dopady se liší podle technologie: jiné otázky řeší kotelna, jiné lakovna, recyklační provoz nebo otevřená deponie.
+Novela č. 42/2025 Sb. změnila zákon o ochraně ovzduší a řadu povinností provozovatelů. Dopady se liší podle technologie: jiné otázky řeší kotelna, jiné lakovna, recyklační provoz nebo otevřená deponie. Podrobněji k emisím: [Ochrana ovzduší 2026: nové povinnosti](/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
 
 Základem je **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Rozhodují technické parametry a projektovaná kapacita, u některých zařízení také pravidla sčítání. Od zařazení se odvíjí povolení provozu i navazující povinnosti.
 
@@ -20,7 +20,7 @@ Základem je **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Roz
 
 Povolení vymezuje povolenou technologii, její kapacitu a závazné podmínky. Starší rozhodnutí je potřeba porovnat s novými požadavky a skutečným provozem, zejména po rozšíření výroby nebo změně filtrace.
 
-Pro stávající vyjmenované zdroje, jejichž povolení nesplňuje nové obsahové požadavky, stanoví přechodná úprava **podání žádosti o změnu do 1. března 2027**. Jde o lhůtu pro příslušnou skupinu povolení, nikoli o společný termín všech povinností.
+Pro stávající vyjmenované zdroje, jejichž povolení nesplňuje nové obsahové požadavky, stanoví přechodná úprava **podání žádosti o změnu do 1. března 2027**. Jde o lhůtu pro příslušnou skupinu povolení, nikoli o společný termín všech povinností. Podrobněji k emisím: [Nově vyjmenované zdroje: kdy řešit povolení](/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
 
 U zdrojů nově zařazených mezi vyjmenované platil odlišný přechodný režim. Pokud dosud nemáte jejich povolení vyřešeno, je vhodné prověřit situaci s odborníkem a příslušným krajským úřadem bez odkladu.
 

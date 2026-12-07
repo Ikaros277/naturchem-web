@@ -25,7 +25,7 @@ Změna zákona může zařadit dosud nevyjmenovanou činnost mezi zdroje, které
 | Činnost je v rozhodnutí pouze zmíněna | Zda je její provoz skutečně povolen a v jakém rozsahu |
 | Současně se rozšiřuje výroba nebo skladování | Dopad rozšíření na povolení a odborné podklady |
 
-U povolení se posuzuje výrok i návazné závazné podmínky. U integrovaného povolení je důležité také to, které rozhodnutí podle zákona o ochraně ovzduší nahrazuje.
+U povolení se posuzuje výrok i návazné závazné podmínky. U integrovaného povolení je důležité také to, které rozhodnutí podle zákona o ochraně ovzduší nahrazuje. Související povinnosti: [Novela ochrany ovzduší: co se změnilo](/poradna/novela-zakona-o-ochrane-ovzdusi-2025/).
 
 ## Jaké termíny platí
 
@@ -35,7 +35,7 @@ Odlišná lhůta do **1. března 2027** se týká žádosti o změnu u povolení
 
 ## Deponie a kód 12.1
 
-Kód 12.1 zahrnuje manipulaci se sypkými materiály včetně skladování na otevřených plochách, jinde neuvedenou, s celkovou projektovanou plochou deponií **3 000 m² a více**, s výjimkou stavenišť.
+Kód 12.1 zahrnuje manipulaci se sypkými materiály včetně skladování na otevřených plochách, jinde neuvedenou, s celkovou projektovanou plochou deponií **3 000 m² a více**, s výjimkou stavenišť. Pro provozy s broušením jsme připravili samostatný přehled [emisních požadavků od roku 2028](/poradna/brouseni-kovu-plastu-emisni-limit-2028/).
 
 U stávajícího areálu bývá potřeba vyjasnit rozsah určené plochy a vztah deponie k ostatním povoleným technologiím. Plocha právě uložené hromady nemusí odpovídat projektované ploše činnosti.
 

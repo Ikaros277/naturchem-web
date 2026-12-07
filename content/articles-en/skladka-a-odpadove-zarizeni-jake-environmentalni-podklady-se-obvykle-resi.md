@@ -32,7 +32,7 @@ A waste permit does not automatically cover all these matters. An integrated per
 
 ## Complaints and changes
 
-Odour or dust may relate to stored material, duration of storage, handling or roads. Suitable measures depend on the cause and permit conditions.
+Odour or dust may relate to stored material, duration of storage, handling or roads. Suitable measures depend on the cause and permit conditions. Further guidance on noise: [Recycling centres: noise, dust and permits](/en/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/).
 
 New waste types, higher capacity or changed treatment can require amended permits and updated studies. For IPPC installations, planned changes with possible environmental consequences must be notified to the regional authority.
 

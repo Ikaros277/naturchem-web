@@ -37,7 +37,7 @@ Auch Betriebsstundendefinition sowie An- und Abfahrzeiten müssen den einschläg
 
 ## Geänderte Nutzung
 
-Häufigerer Betrieb oder neue kommerzielle Nutzung können eine frühere Ausnahme verändern. Vor weiterer Anwendung ist eine Prüfung sinnvoll.
+Häufigerer Betrieb oder neue kommerzielle Nutzung können eine frühere Ausnahme verändern. Vor weiterer Anwendung ist eine Prüfung sinnvoll. Zur Lärmbeurteilung: [Notstromaggregate: Luft und Lärm](/de/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/).
 
 Wir beurteilen Bedingungen und erstellen passende Genehmigungs- und Emissionsunterlagen.
 

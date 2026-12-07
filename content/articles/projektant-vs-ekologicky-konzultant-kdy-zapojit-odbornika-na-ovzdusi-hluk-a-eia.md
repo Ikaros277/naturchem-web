@@ -31,15 +31,17 @@ U nové lakovny se například řeší spotřeba rozpouštědel a odsávání. U
 
 ## Jaké povinnosti mohou ovlivnit přípravu
 
-Zařazení zdroje podle zákona o ochraně ovzduší určuje příslušné požadavky na povolení a jeho podklady. U záměrů splňujících podmínky zákona o EIA se řeší zjišťovací řízení nebo posouzení vlivů. JES sdružuje vybrané environmentální úkony podle zákonného rozsahu.
+Zařazení zdroje podle zákona o ochraně ovzduší určuje příslušné požadavky na povolení a jeho podklady. U záměrů splňujících podmínky zákona o EIA se řeší zjišťovací řízení nebo posouzení vlivů. JES sdružuje vybrané environmentální úkony podle zákonného rozsahu. K navazujícímu povolování: [Povolení výroby: potřebné podklady](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 Hluková studie vyhodnocuje dopad navrhovaného provozu na chráněné prostory. Její závěr závisí na posuzované pracovní době, souběhu zařízení a jejich parametrech. Změna těchto předpokladů se proto promítá také do odborných podkladů.
 
 ## Když se projekt během přípravy mění
 
-Změna dodavatele, výkonu nebo počtu směn je běžnou součástí přípravy investice. Pro rozhodování je užitečné rozlišit potvrzené údaje a varianty, které se teprve vybírají. Specialisté pak mohou posoudit dopad změny na studie a povolení.
+Změna dodavatele, výkonu nebo počtu směn je běžnou součástí přípravy investice. Pro rozhodování je užitečné rozlišit potvrzené údaje a varianty, které se teprve vybírají. Specialisté pak mohou posoudit dopad změny na studie a povolení. Podrobněji k emisím: [Posouzení provozu: co potřebujeme vědět](/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
 
 U fungujícího areálu má význam i návaznost na současná rozhodnutí. Ta určují dosavadní povolenou kapacitu a podmínky provozu.
+
+Na poradě si domluvte jeden přehled hodnot, které používají stavba, technologie i studie. U výrobní linky může obsahovat kapacitu, dobu provozu, počet pohybů vozidel a polohu výduchů. Po změně projektu v přehledu označte verzi výkresu a zaznamenejte, které posouzení je třeba aktualizovat. Investor tak může schválit změnu technologie se znalostí jejích dopadů na dokumentaci.
 
 Pro Váš projekt připravíme [environmentální podklady a studie](/sluzby/technicke-prilohy/). Navážeme na práci projektanta a domluvíme rozsah podle konkrétní technologie.
 

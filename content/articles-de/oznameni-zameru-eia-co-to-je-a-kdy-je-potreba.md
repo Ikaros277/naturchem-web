@@ -35,7 +35,7 @@ Die Anzeige folgt Anhang 3. Die vollständige UVP-Dokumentation hat einen andere
 
 ## Erwartungen an das Verfahren
 
-Bei Bedarf unterstützen Fachstudien die Prüfung. Stellungnahmen von Öffentlichkeit und Behörden können Ergänzungsbedarf aufzeigen.
+Bei Bedarf unterstützen Fachstudien die Prüfung. Stellungnahmen von Öffentlichkeit und Behörden können Ergänzungsbedarf aufzeigen. Zum weiteren Genehmigungsverfahren: [JES und UVP: Verfahren gemeinsam planen](/de/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/).
 
 Die UVP ist mit Folgegenehmigungen verbunden, erlaubt jedoch nicht selbst Bau oder Betrieb. JES kann unter den gesetzlichen Voraussetzungen abgestimmt werden.
 

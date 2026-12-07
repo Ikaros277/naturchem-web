@@ -41,7 +41,7 @@ Měření pro zařazení práce do druhé až čtvrté kategorie musí splňovat
 
 **Máme protokol z minulých let.** Jeho použitelnost se posoudí podle současné technologie, materiálů a režimu. Změna může vyžadovat doplnění jen části faktorů.
 
-**KHS požaduje měření v určité lhůtě.** Je vhodné včas ověřit dostupný termín a případné sezónní podmínky. Pokud je požadavek nejasný nebo objektivně obtížně splnitelný, řeší se upřesnění s KHS.
+**KHS požaduje měření v určité lhůtě.** Je vhodné včas ověřit dostupný termín a případné sezónní podmínky. Pokud je požadavek nejasný nebo objektivně obtížně splnitelný, řeší se upřesnění s KHS. Jaké podklady si připravit a jak si vyjasnit rozsah, popisujeme v části o [výzvě KHS k měření](/poradna/vyzva-khs-mereni-pracovniho-prostredi/).
 
 **V provozu se práce výrazně střídá.** Laboratoř navrhne měření podle významných běžných činností. Provozovatel popíše jejich průběh; nemusí sám určovat měřicí metody.
 

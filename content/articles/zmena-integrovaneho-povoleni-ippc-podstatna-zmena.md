@@ -36,6 +36,8 @@ Nepodstatná změna může rovněž vyžadovat úpravu povolení. Rozlišení te
 
 U stávajícího zařízení se vychází z aktuálního povolení včetně jeho změn. Starší studie se posoudí podle toho, jaký stav hodnotily.
 
+Pro vlastní kontrolu si můžete označit přímo v platném znění podmínky, které změna zasáhne. U zvýšení kapacity jde například o povolený rozsah výroby a vstupy, u nového výduchu o místo vypouštění, sledované látky a odběrné místo. Zpracovatel pak snáze vymezí návazné přílohy a prověří, které podmínky se mění i bez výměny celé technologie.
+
 ## Kdy lze změnu uskutečnit
 
 Podle **§ 45 zákona č. 76/2002 Sb.** lze změnu zařízení vyžadující změnu integrovaného povolení uskutečnit pouze na základě pravomocně schválené změny povolení.
@@ -48,7 +50,7 @@ Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se
 
 V NATURCHEMu zajistíme [posouzení a změnu integrovaného povolení](/sluzby/ippc-integrovana-povoleni/). [Pošlete nám platné rozhodnutí a popis připravované změny](/kontakt/).
 
-*Příklad: přidáváte linku do závodu s integrovaným povolením.* Ohlaste zamýšlený stav a uveďte, které kapacity, emise, výduchy nebo podmínky budou jiné. Pokud úřad potřebuje rozhodnutí o změně, upřesní postup a podklady podle § 19a. Po vyjasnění rozsahu prověřte spolu s projektantem, které dřívější studie lze využít a zda se mění podmínky BAT. Vyžaduje-li záměr změnu integrovaného povolení, počítejte v harmonogramu s jeho pravomocnou změnou před uskutečněním změny zařízení.
+*Příklad: přidáváte linku do závodu s integrovaným povolením.* Ohlaste zamýšlený stav a uveďte, které kapacity, emise, výduchy nebo podmínky budou jiné. Pokud úřad potřebuje rozhodnutí o změně, upřesní postup a podklady podle § 19a. Po vyjasnění rozsahu prověřte spolu s projektantem, které dřívější studie lze využít a zda se mění podmínky BAT. Vyžaduje-li záměr změnu [integrovaného povolení](/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/), počítejte v harmonogramu s jeho pravomocnou změnou před uskutečněním změny zařízení.
 
 ### Právní a úřední zdroje
 

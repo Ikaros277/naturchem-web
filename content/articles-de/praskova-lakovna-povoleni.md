@@ -29,7 +29,7 @@ Das Auftragen von Kunststoffpulver nach **Code 9.11** in Anhang 2 des tschechisc
 | Brenner | Eigenständige Feuerungsanforderungen |
 | Reinigung und Vorbehandlung | Chemikalien und Verfahrensemissionen |
 
-Der Messumfang richtet sich nach der tatsächlich installierten Technik, den einschlägigen Vorschriften und dem Genehmigungsbescheid.
+Der Messumfang richtet sich nach der tatsächlich installierten Technik, den einschlägigen Vorschriften und dem Genehmigungsbescheid. Zum weiteren Genehmigungsverfahren: [Lackierereien: VOC und Genehmigung](/de/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 ## Arbeitsplatzbelastung
 

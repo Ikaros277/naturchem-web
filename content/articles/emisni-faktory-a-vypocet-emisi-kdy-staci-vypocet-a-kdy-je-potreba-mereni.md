@@ -40,13 +40,13 @@ Výpočet pro roční bilanci automaticky nenahrazuje měření předepsané k j
 
 ## Běžné otázky firem
 
-**Máme údaje z měření.** Mohou být vstupem do ročního stanovení emisí, pokud jsou pro příslušný postup použitelné. Potřebné jsou i údaje o skutečném provozu.
+**Máme údaje z měření.** Mohou být vstupem do ročního stanovení emisí, pokud jsou pro příslušný postup použitelné. Potřebné jsou i údaje o skutečném provozu. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 **Změnil se emisní faktor.** Je vhodné posoudit důvod změny, časovou použitelnost a dopad na konkrétní dokumentaci.
 
 **Nakoupili jsme více materiálu, než jsme spotřebovali.** Pro bilanci je důležité správné období a přiřazení vstupů. Skladové změny mohou vysvětlit rozdíl proti účetním nákupům.
 
-**Chceme ověřit účinek nového filtru.** Výběr podkladu závisí na otázce a zákonném režimu. Pro skutečné emise může být potřebné příslušné měření.
+**Chceme ověřit účinek nového filtru.** Výběr podkladu závisí na otázce a zákonném režimu. Pro skutečné emise může být potřebné příslušné měření. Související povinnosti: [ARAMIS: co přinášejí nové podklady o emisích](/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
 
 ## Výpočty, emisní bilance a měření
 

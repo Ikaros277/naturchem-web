@@ -51,7 +51,7 @@ Před závěrečným ověřováním je proto užitečné porovnat projekt se sku
 
 Uvedení stavby do užívání a kategorizace prací jsou odlišné povinnosti. Kategorizace podle zákona č. 258/2000 Sb. vychází z pracovních podmínek zaměstnanců. Použitelnost měření pro oba účely závisí na jeho rozsahu, podmínkách a dokumentovaném provozu.
 
-Společné plánování může omezit zbytečné opakování měření. Zaměstnavatel však i po kolaudaci musí reagovat na změny pracovních podmínek.
+Společné plánování může omezit zbytečné opakování měření. Zaměstnavatel však i po kolaudaci musí reagovat na změny pracovních podmínek. Podmínky, za nichž lze osvětlení doložit bez nového měření, uvádíme v přehledu [osvětlení při kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
 
 ## Měření pro Vaši provozovnu
 

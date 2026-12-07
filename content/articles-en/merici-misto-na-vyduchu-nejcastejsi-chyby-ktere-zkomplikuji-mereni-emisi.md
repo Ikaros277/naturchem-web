@@ -37,7 +37,7 @@ When a problem is found, the appropriate response may be a duct modification, ac
 
 Equipment information, the current permit and photographs of the outlet can support an initial discussion. The final decision may require a site review.
 
-We assess measurement arrangements and organise the emission test in a scope appropriate to the installation.
+We assess measurement arrangements and organise the emission test in a scope appropriate to the installation. Related guidance: [Emission measurement points in design](/en/poradna/merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu/).
 
 [Emission measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Emission measurements](/en/sluzby/mereni-emisi/).
 

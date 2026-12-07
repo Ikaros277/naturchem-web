@@ -36,7 +36,7 @@ Source data and modelling assumptions influence the result. Acoustic power and s
 
 Predicted values depend on inputs and the chosen assessment approach. Measurement uncertainty concerns measured results and is treated under the relevant method; it is not a general amount an operator can deduct at will.
 
-A later equipment change can require review of the study. Where verification is requested after installation, measurement assesses the actual operating state.
+A later equipment change can require review of the study. Where verification is requested after installation, measurement assesses the actual operating state. Compare the scope and purpose of a [noise study and a noise measurement](/en/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 We prepare noise studies and explain the conclusion in relation to your intended operation.
 

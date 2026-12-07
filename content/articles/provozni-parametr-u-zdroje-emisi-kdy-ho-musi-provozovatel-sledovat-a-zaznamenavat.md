@@ -25,9 +25,13 @@ V [příloze č. 19 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012
 
 ## Provozní záznamy a postup při odchylce
 
-Pro obsluhu je rozhodující příslušná podmínka povolení: co sleduje, jak pozná odchylku a jak na ni reaguje. Jestliže povolení stanoví nepřetržité sledování a zaznamenávání, podle § 17 odst. 3 písm. k) uchovávejte záznamy **nejméně 6 let v místě provozu**, dostupné ke kontrole. Při výpadku snímače zaznamenejte dobu výpadku a skutečný stav zařízení. Další postup se řídí povolením a případně provozním řádem.
+Pro obsluhu je rozhodující příslušná podmínka povolení: co sleduje, jak pozná odchylku a jak na ni reaguje. Jestliže povolení stanoví nepřetržité sledování a zaznamenávání, podle § 17 odst. 3 písm. k) uchovávejte záznamy **nejméně 6 let v místě provozu**, dostupné ke kontrole. Při výpadku snímače zaznamenejte dobu výpadku a skutečný stav zařízení. Další postup se řídí povolením a případně [provozním řádem](/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
 
 U nově pořizovaného zařízení je vhodné projednat požadavky na sledování s dodavatelem předem. Při výměně filtru nebo změně technologie se ověřuje návaznost na povolení a provozní řád.
+
+### Záznam filtrace při běžném provozu
+
+Pokud povolení stanoví jako parametr tlakový rozdíl na filtru, domluvte s dodavatelem a obsluhou, jak se v záznamu pozná odstávka linky, servis filtru a porucha snímače. Při výměně řídicího systému ověřte, že zůstanou přístupné starší záznamy a že nové údaje lze přiřadit ke konkrétnímu zařízení. Pravidla pro odchylku a další provoz odvoďte od povolení a provozního řádu; hodnotu z jiné linky nepřebírejte jako závaznou podmínku.
 
 ## Když stávající podmínky neodpovídají zařízení
 

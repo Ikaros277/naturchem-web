@@ -16,7 +16,12 @@ for (const locale of ["cs", "en", "de"]) {
   const organization = buildOrganizationJsonLd(locale);
   assert.doesNotMatch(JSON.stringify(organization.hasCredential), /GHG|greenhouse|skleníkov|Treibhaus/i);
   assert.doesNotMatch(JSON.stringify(organization.knowsAbout), /GHG.*verification|ověřování emisí skleníkových|Überprüfung von Treibhausgasemissionen/i);
-  assert.equal(buildLocalBusinessJsonLd(locale).priceRange, undefined, "No invented price tier");
+  const lab = buildLocalBusinessJsonLd(locale);
+  assert.equal(lab["@type"], "LocalBusiness", "Use the supported type for the existing laboratory");
+  assert.ok(lab["@id"].endsWith("/#localbusiness") && lab.parentOrganization["@id"] === organization["@id"], "Preserve the linked business identity");
+  assert.equal(lab.address.addressLocality, "České Budějovice", "Preserve the actual South Bohemian laboratory");
+  assert.equal(organization.location.length, 3, "Preserve all known workplaces, without adding fictitious businesses");
+  assert.equal(lab.priceRange, undefined, "No invented price tier");
   const person = buildArticleAuthor("Ing. František Hezina", locale);
   assert.equal(person["@type"], "Person");
   assert.equal(person["@id"], expertAuthorId);

@@ -33,7 +33,7 @@ The required measurement scope follows the legislation and permit. It should not
 
 ## Workplace exposure
 
-Powder handling and cleaning can expose employees to dust. Composition, extraction and working arrangements influence the assessment.
+Powder handling and cleaning can expose employees to dust. Composition, extraction and working arrangements influence the assessment. For the related permitting steps: [Paint shops: VOC, exposure and air permits](/en/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 A new powder, oven or pretreatment stage can affect existing documents. We review source classification and permit conditions and arrange the relevant workplace or emission measurements.
 

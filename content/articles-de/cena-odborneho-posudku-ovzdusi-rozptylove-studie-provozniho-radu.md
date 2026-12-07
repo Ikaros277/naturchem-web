@@ -10,7 +10,7 @@ topic: "EIA and permitting"
 updatedAt: "2026-11-19"
 ---
 
-Luftreinhaltegutachten, Ausbreitungsstudie, Betriebsvorschrift und Genehmigungsantrag erfüllen unterschiedliche Aufgaben. Der Preis richtet sich nach den tatsächlich erforderlichen Leistungen. **NATURCHEM erstellt nach Prüfung des Vorhabens ein individuelles Angebot.**
+Luftreinhaltegutachten, [Ausbreitungsstudie](/de/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/), Betriebsvorschrift und Genehmigungsantrag erfüllen unterschiedliche Aufgaben. Der Preis richtet sich nach den tatsächlich erforderlichen Leistungen. **NATURCHEM erstellt nach Prüfung des Vorhabens ein individuelles Angebot.**
 
 ## Welche Unterlagen erforderlich sein können
 

@@ -12,7 +12,7 @@ updatedAt: "2026-11-20"
 
 Changes to Czech air protection legislation affect the classification of some existing installations and the content of operating permits. **The relevant duties depend on the source, its capacity and its current permit.**
 
-**Further changes from 1 January 2027:** [Act No. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) changes selected binding air-protection opinions into statements and revises their role in building permitting. Operating permits for listed stationary sources remain a separate requirement. A new installation or technology change should be assessed for both sets of duties.
+**Further changes from 1 January 2027:** [Act No. 215/2026](https://e-sbirka.gov.cz/sb/2026/215) changes selected binding air-protection opinions into statements and revises their role in building permitting. Operating permits for [listed stationary sources](/en/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/) remain a separate requirement. A new installation or technology change should be assessed for both sets of duties.
 
 ## Two deadlines with different purposes
 

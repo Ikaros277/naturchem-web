@@ -766,7 +766,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Authorised measurement of diisocyanate exposure at workplaces: MDI, TDI, HDI and others. Personal and stationary sampling for regional hygiene station, job categorisation and exposure reduction measures.",
     intro:
-      "PUR foams, painting or bonding with isocyanates? We measure exposure to **MDI, TDI, HDI** and other diisocyanates in actual operation — report for **KHS** and **job categorisation**.",
+      "We measure exposure to **MDI, TDI, HDI** and other diisocyanates when staff work with polyurethane foams, coatings and adhesives. We prepare a report for **work categorisation** or to meet the requirements of the **regional hygiene authority (KHS)**.",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [

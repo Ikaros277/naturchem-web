@@ -110,7 +110,7 @@ export function buildLocalBusinessJsonLd(locale: Locale = "cs") {
 
   return {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": "LocalBusiness",
     "@id": `${siteUrl}/#localbusiness`,
     name: company.name,
     alternateName: "NATURCHEM",

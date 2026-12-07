@@ -16,7 +16,7 @@ Sägen, Schleifen, Absaugung und die Handhabung von Reststoffen verursachen unte
 
 Die Beurteilung hängt von Holzart, Verfahren und Tätigkeitsdauer ab. Holzstaub kann erhebliche Gesundheitsgefahren verursachen. Die Anforderungen richten sich deshalb auch nach Zusammensetzung und Einstufung.
 
-Absaugleistung, Reinigung und Wartung beeinflussen die Belastung. Andere Materialien oder geänderte Schleifarbeiten können eine Überprüfung älterer Messungen erforderlich machen.
+Absaugleistung, Reinigung und Wartung beeinflussen die Belastung. Andere Materialien oder geänderte Schleifarbeiten können eine Überprüfung älterer Messungen erforderlich machen. Weitere Hinweise: [Arbeitsplatzstaub: Fraktionen und Quarz](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 ## Emissionen nach außen
 

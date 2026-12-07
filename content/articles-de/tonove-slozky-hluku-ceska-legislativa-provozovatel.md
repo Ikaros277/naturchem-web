@@ -33,7 +33,7 @@ Vor Auswahl einer Maßnahme sind Quelle und Betriebszustand zu klären.
 
 ## Geeignete Lösungen
 
-Wartung, Einstellungen, Dämpfung oder andere Technik können je nach Ursache helfen. Verträglichkeit und Sicherheit bleiben wichtig.
+Wartung, Einstellungen, Dämpfung oder andere Technik können je nach Ursache helfen. Verträglichkeit und Sicherheit bleiben wichtig. Wie sich die akustischen Kenngrößen einordnen lassen, erklären wir unter [Geräuschangaben zu Anlagen](/de/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
 Eine Studie kann Quelldaten für eine geplante Anlage berücksichtigen. Eine Messung beurteilt tatsächlichen Pegel und Geräuschcharakter.
 

@@ -33,7 +33,7 @@ Technical selection and any relationship to measured emissions belong to the spe
 
 ## Changes and maintenance
 
-A different filter, sensor or operating mode can affect the parameter's relevance. The permit and operating rules may need to be reviewed.
+A different filter, sensor or operating mode can affect the parameter's relevance. The permit and [operating rules](/en/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/) may need to be reviewed.
 
 Parameter monitoring complements the applicable emission-determination duties. It does not automatically replace authorised measurements.
 

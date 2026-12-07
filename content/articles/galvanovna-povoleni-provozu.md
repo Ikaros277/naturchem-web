@@ -40,7 +40,7 @@ Měření na výduchu popisuje emise ven. Expozice zaměstnanců se hodnotí př
 | Čištění a údržba | Odlišné podmínky oproti automatickému provozu |
 | Změna chemického přípravku | Nové látky a jejich nebezpečné vlastnosti |
 
-U karcinogenních a dalších zvlášť nebezpečných látek platí zvláštní požadavky ochrany zdraví. Rozsah hodnocení se stanoví podle chemické formy a skutečných činností.
+U karcinogenních a dalších zvlášť nebezpečných látek platí zvláštní požadavky ochrany zdraví. Rozsah hodnocení se stanoví podle chemické formy a skutečných činností. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 *Galvanovna mění chemii jedné lázně a doplňuje oplach.* Porovnejte s povolením druh úpravy, projektovaný objem lázní a způsob odvádění vzduchu. U ochrany zaměstnanců posuďte novou chemii a činnosti obsluhy, včetně manipulace a údržby. Změny vody a odpadů řešte samostatně. K prvotnímu posouzení pomůže platné rozhodnutí a jednoduché schéma stávajícího a navrhovaného stavu.
 

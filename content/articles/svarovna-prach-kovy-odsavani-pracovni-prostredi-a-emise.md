@@ -19,9 +19,9 @@ Zaměstnavatel má hodnotit rizika podle skutečných činností. Patří sem ta
 
 ## Jaké povinnosti se vztahují k pracovnímu prostředí
 
-Zaměstnavatel musí chránit zdraví pracovníků, omezovat expozici a zajistit podklady pro příslušnou kategorizaci prací. U chemických látek a prachu se vychází z nařízení vlády č. 361/2007 Sb. a z vlastností konkrétních materiálů.
+Zaměstnavatel musí chránit zdraví pracovníků, omezovat expozici a zajistit podklady pro příslušnou kategorizaci prací. U chemických látek a prachu se vychází z nařízení vlády č. 361/2007 Sb. a z vlastností konkrétních materiálů. Pro posouzení expozice se hodí rozlišit [vdechovatelnou a respirabilní frakci prachu](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
-**Měření pracovního ovzduší objasňuje expozici zaměstnance při práci.** Rozsah se stanovuje podle technologie a rizikových složek. Provozovatel dodá informace o materiálech, pracovním režimu a odsávání; odborný způsob odběru zajistí měřicí skupina.
+**[Měření pracovního ovzduší](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/) objasňuje expozici zaměstnance při práci.** Rozsah se stanovuje podle technologie a rizikových složek. Provozovatel dodá informace o materiálech, pracovním režimu a odsávání; odborný způsob odběru zajistí měřicí skupina.
 
 *Svařovna začala zpracovávat díly s jiným povlakem.* Pro posouzení připravte údaje o základním a přídavném materiálu, povrchové úpravě, době práce a používaném odsávání. Starší protokol může zůstat použitelný jen pro některé práce. Pokud přibylo svařování uvnitř svařence, popište je zvlášť; změna polohy pracovníka a větrání ovlivní jeho expozici.
 

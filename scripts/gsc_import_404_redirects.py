@@ -86,7 +86,6 @@ def suggest_destination(path: str) -> str | None:
         "/reference.php": "/reference",
         "/reference.html": "/reference",
         "/prodej": "/prodej",
-        "/kariera": "/",
         "/index.php": "/",
         "/index.html": "/",
     }

@@ -29,6 +29,8 @@ export function OutboundLinkTelemetry() {
       if (!(event.target instanceof Element)) return;
       const a = event.target.closest("a[href]");
       if (!(a instanceof HTMLAnchorElement)) return;
+      // Recruitment email is not a business inquiry and carries a role-specific subject.
+      if (a.dataset.contactContext === "recruitment") return;
       const href = a.getAttribute("href");
       if (!href) return;
       const { linkUrl, inquiryParams } = getContactLinkAnalytics(href, window.location.href);

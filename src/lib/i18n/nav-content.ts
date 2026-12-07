@@ -2,6 +2,7 @@ import type { Locale } from "@/lib/i18n/locales";
 import { pickLocale } from "@/lib/i18n/locale-pick";
 import { contactPageHref } from "@/lib/contact-url";
 import { company } from "@/lib/site";
+import { careerNavLink } from "@/lib/careers";
 
 export type FooterLink = {
   href: string;
@@ -118,7 +119,8 @@ export function getFooterNav(locale: Locale) {
     { href: "/reference", label: companyLabels.references },
     { href: "/akreditace-autorizace-dokumenty", label: companyLabels.accreditation },
     { href: "/poradna", label: companyLabels.articles },
-    { href: "/faq", label: companyLabels.faq }
+    { href: "/faq", label: companyLabels.faq },
+    ...(locale === "cs" ? [careerNavLink] : [])
   ];
 
   const footerSurveyLink: FooterLink = {

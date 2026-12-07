@@ -7,6 +7,7 @@ import { getONasMegaGroups } from "@/lib/i18n/o-nas-megamenu";
 import { getServiceMegaGroups } from "@/lib/i18n/service-megamenu";
 import type { Locale } from "@/lib/i18n/locales";
 import { company } from "@/lib/site";
+import { careerNavLink } from "@/lib/careers";
 
 type Props = {
   locale: Locale;
@@ -53,6 +54,7 @@ export async function Header({ locale }: Props) {
       <HeaderClient
         labels={t}
         experienceMegaGroups={experienceMegaGroups}
+        careerNavLink={locale === "cs" ? careerNavLink : undefined}
         salesNavLink={salesNavLink}
         serviceMegaGroups={serviceMegaGroups}
         oNasMegaGroups={oNasMegaGroups}

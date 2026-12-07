@@ -76,11 +76,13 @@ function useDelayedHover(delayMs = 240) {
 export function HeaderClient({
   labels: t,
   experienceMegaGroups,
+  careerNavLink,
   salesNavLink,
   serviceMegaGroups,
   oNasMegaGroups
 }: HeaderClientProps) {
   const pathname = useLocalizedPathname();
+  const careerIsActive = Boolean(careerNavLink && pathname.replace(/\/$/, "") === careerNavLink.href);
   const [menuOpen, setMenuOpen] = useState(false);
   const servicesMenu = useDelayedHover();
   const experienceMenu = useDelayedHover();
@@ -247,6 +249,11 @@ export function HeaderClient({
                 <LocaleLink href={kontaktNav.href} className="nav-mobile-link" onClick={closeMenu}>
                   {t.contact}
                 </LocaleLink>
+                {careerNavLink ? (
+                  <LocaleLink href={careerNavLink.href} className="nav-mobile-link" aria-current={careerIsActive ? "page" : undefined} onClick={closeMenu}>
+                    {careerNavLink.label}
+                  </LocaleLink>
+                ) : null}
                 <LocaleLink href={salesNavLink.href} className="nav-mobile-link nav-sales-link nav-secondary-link" prefetch={false} onClick={closeMenu}>
                   {salesNavLink.label}
                 </LocaleLink>
@@ -374,6 +381,9 @@ export function HeaderClient({
               ) : null}
             </div>
             <LocaleLink href={kontaktNav.href}>{t.contact}</LocaleLink>
+            {careerNavLink ? (
+              <LocaleLink href={careerNavLink.href} aria-current={careerIsActive ? "page" : undefined}>{careerNavLink.label}</LocaleLink>
+            ) : null}
             <LocaleLink href={salesNavLink.href} className="nav-sales-link nav-secondary-link" prefetch={false}>
               {salesNavLink.label}
             </LocaleLink>

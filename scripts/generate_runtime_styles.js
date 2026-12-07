@@ -13,7 +13,7 @@ function familyForRoute(route) {
   const first = clean.split("/")[0];
   return ({ sluzby: "services", kontakt: "contact", reference: "references", faq: "faq",
     poradna: "articles", "provozy-a-technologie": "sectors", "typicke-zakazky": "cases",
-    prodej: "sales", "o-spolecnosti-naturchem": "company", "proc-naturchem": "company",
+    prodej: "sales", "o-spolecnosti-naturchem": "company", "proc-naturchem": "company", kariera: "company",
     "akreditace-autorizace-dokumenty": "company", "pristrojove-vybaveni": "company", redakce: "company" })[first] || "other";
 }
 function familyForPage(file) {

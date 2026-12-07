@@ -41,7 +41,7 @@ export function useLocaleSwitchHref(targetLocale: Locale): string {
   }
   const pageLocales = localesForConstrainedPath(pathname);
   if (pageLocales && !pageLocales.includes(targetLocale)) {
-    return localizeHref("/sluzby", targetLocale);
+    return localizeHref(pathname.replace(/\/$/, "") === "/kariera" ? "/" : "/sluzby", targetLocale);
   }
   const match = pathname.match(poradnaArticlePattern);
 

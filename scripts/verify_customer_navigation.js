@@ -20,7 +20,27 @@ async function main() {
       const poradna = fs.readFileSync(path.join(app, locale, "poradna.html"), "utf8");
       assert.ok(poradna.includes('class="poradna-topic-select"') && poradna.includes('class="poradna-pagination"'), "Topics and crawlable pagination remain");
     }
-    console.log("PASS rendered customer navigation: " + files.length + " localized HTML documents without text-search controls, preserved topic and pagination paths");
+    const home = fs.readFileSync(path.join(app, "cs.html"), "utf8");
+    assert.ok([...home.matchAll(/<a\b[^>]*href="\/kariera\/"[^>]*>Kariéra<\/a>/g)].length >= 2, "Career has a direct Czech header and footer link");
+    const career = fs.readFileSync(path.join(app, "cs", "kariera.html"), "utf8");
+    assert.match(career, /<h1 id="kariera-heading">Volné pracovní pozice<\/h1>/);
+    assert.doesNotMatch(career, /NATURCHEMu/i, "Keep the career headings and metadata in a natural Czech voice");
+    const technician = career.indexOf('id="merici-technik"');
+    const consultant = career.indexOf('id="zivotni-prostredi"');
+    const technicianJump = career.indexOf('href="#merici-technik"');
+    const consultantJump = career.indexOf('href="#zivotni-prostredi"');
+    assert.ok(technicianJump >= 0 && consultantJump > technicianJump && technician > consultantJump, "Hero links jump to each role, with the priority role first");
+    assert.ok(technician >= 0 && consultant > technician, "Field technician remains the first opening");
+    const technicianCard = career.slice(technician, consultant);
+    assert.ok(technicianCard.indexOf("Zaškolení s kolegou") >= 0 && technicianCard.indexOf("Zaškolení s kolegou") < technicianCard.indexOf("Náplň práce"), "Show confirmed onboarding before job details");
+    assert.match(career, /rel="canonical" href="https:\/\/www\.naturchem\.cz\/kariera\/"/);
+    assert.doesNotMatch(career, /hrefLang="(?:en|de)" href="[^"]+\/kariera\/"/i, "Do not announce untranslated career pages");
+    assert.match(career, /image\/avif[^>]*prumyslove-mereni-640\.avif/, "Career uses the prepared company photograph");
+    assert.equal([...career.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 3, "All recruitment mail links opt out of inquiry telemetry");
+    const sitemap = fs.readFileSync(path.join(app, "sitemap.xml.body"), "utf8");
+    assert.equal([...sitemap.matchAll(/<loc>https:\/\/www\.naturchem\.cz\/kariera\/<\/loc>/g)].length, 1, "Exactly one canonical career URL");
+    assert.doesNotMatch(sitemap, /<loc>https:\/\/www\.naturchem\.cz\/(?:en|de)\/kariera\//);
+    console.log("PASS rendered customer navigation: " + files.length + " localized HTML documents, career, preserved topic and pagination paths");
     return;
   }
   const nativeLink = ({ children, href, prefetch, ...props }) => { void prefetch; return React.createElement("a", { ...props, href }, children); };
@@ -37,7 +57,16 @@ async function main() {
   const { FaqAccordionList } = load(path.join(root, "src/components/FaqAccordionList.tsx"));
   const { PoradnaFilterableList } = load(path.join(root, "src/components/PoradnaFilterableList.tsx"));
   const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
+  const { getFooterNav } = load(path.join(root, "src/lib/i18n/nav-content.ts"));
+  const { careerOpenings, careerApplicationHref, careerPagePath } = load(path.join(root, "src/lib/careers.ts"));
+  const { permanentRedirects } = load(path.join(root, "src/lib/redirects.ts"));
+  assert.equal(careerOpenings[0]?.id, "merici-technik", "Show the priority role first");
+  assert.notEqual(careerApplicationHref(careerOpenings[0]), careerApplicationHref(careerOpenings[1]), "Mail subjects distinguish the openings");
+  assert.equal(permanentRedirects.find(rule => rule.source === "/kariera.php")?.destination, "/kariera/");
+  assert.ok(!permanentRedirects.some(rule => rule.source === "/kariera" || rule.source === "/kariera/"), "Career page must not be redirected away");
+  assert.match(read("src/components/OutboundLinkTelemetry.tsx"), /a\.dataset\.contactContext\s*===\s*"recruitment"\)\s*return;/);
   for (const locale of ["cs", "en", "de"]) {
+    assert.equal(getFooterNav(locale).footerCompanyLinks.some(item => item.href === careerPagePath), locale === "cs");
     const messages = require(path.join(root, "messages", locale + ".json"));
     const render = node => renderToStaticMarkup(React.createElement(LocaleProvider, { locale, messages }, node));
     const groups = await getServiceGroups(locale);

@@ -1,5 +1,5 @@
 ---
-headingIds: {"Zpracování a podání provozní evidence":"kapitola-jak-vam-pomuzeme"}
+headingIds: {"Zpracování a podání provozní evidence":"kapitola-jak-vam-pomuzeme","Změny během roku a vazba na poplatky":"kapitola-bezne-otazky-provozovatelu"}
 headingAliases: {"kapitola-proc-spe-nepodcenovat":"kapitola-koho-se-povinnost-tyka","kapitola-co-zkontrolovat-pred-odeslanim":"kapitola-koho-se-povinnost-tyka","kapitola-identifikace-provozovny-a-zdroje":"kapitola-bezne-otazky-provozovatelu","kapitola-povoleni-provozu-a-skutecny-stav":"kapitola-bezne-otazky-provozovatelu","kapitola-provozni-hodiny-a-provozni-rezim":"kapitola-bezne-otazky-provozovatelu","kapitola-spotreby-paliv-surovin-a-rozpoustedel":"kapitola-co-firma-potrebuje-evidovat","kapitola-mereni-emisi-a-vypocty":"kapitola-co-firma-potrebuje-evidovat","kapitola-navaznost-na-poplatkove-priznani":"kapitola-co-firma-potrebuje-evidovat","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-bezne-otazky-provozovatelu","kapitola-prakticky-postup-pred-odeslanim":"kapitola-bezne-otazky-provozovatelu","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-provozovatelu","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Souhrnná provozní evidence: povinnosti firmy"
 slug: "souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim"
@@ -38,7 +38,7 @@ Rozsah průběžné evidence stanoví příloha č. 10 vyhlášky a příslušn�
 
 Měření a výpočty se propojují s těmito údaji při stanovení ročních emisí. Odborný postup se volí podle předpisů, zdroje a povolení. Samostatnou agendou jsou ohlášení termínů a údajů jednorázového měření.
 
-## Běžné otázky provozovatelů
+## Změny během roku a vazba na poplatky
 
 **Zdroj pracoval jen část roku.** Hlášení musí vystihovat skutečné podmínky vykazovaného období. Podstatná jsou data zahájení, odstavení a změn. Při kontrole výpočtů pomůže i výčet [běžných nesrovnalostí v hlášení SPE](/poradna/chyby-souhrnna-provozni-evidence/).
 

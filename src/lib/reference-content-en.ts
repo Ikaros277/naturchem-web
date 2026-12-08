@@ -21,13 +21,13 @@ export type ReferenceExample = {
   documented?: boolean;
 };
 
-export const referenceEyebrow = "36 years on the market · references from practice";
+export const referenceEyebrow = "Selected projects";
 
 export const referenceIntro =
-  "Over 36 years on the market, we have worked with many leading companies in industry and energy.";
+  "See what we measured at industrial sites and which studies or documents we prepared for new permits and changes to existing operations.";
 
 export const referenceCustomersIntro =
-  "Companies that rely on us for measurements, studies and authority documentation — from automotive and energy to the public sector.";
+  "A selection of clients we have worked with in manufacturing, energy and the public sector.";
 
 export const referenceExamplesHeading = "Project examples from practice";
 
@@ -41,7 +41,7 @@ export const referenceAreas: readonly ReferenceArea[] = [
   {
     title: "Industry and automotive",
     description:
-      "Emission and workplace measurements, technology noise, VOC/TOC, operating documentation and supporting documentation for production changes.",
+      "We measure emissions, workplace exposure and equipment noise, and prepare supporting documents for production changes.",
     contactService: "Měření emisí",
     imageSrc: "/hero/provozy/automotive.webp"
   },
@@ -76,7 +76,7 @@ export const referenceAreas: readonly ReferenceArea[] = [
   {
     title: "Construction and infrastructure",
     description:
-      "Noise studies, noise measurements for occupancy approval, HVAC and technology assessment, supporting documentation for investment projects.",
+      "We assess noise from ventilation systems and other equipment. We prepare studies for the design stage and measure noise for occupancy approval where the project calls for it.",
     contactService: "Měření hluku a akustika",
     imageSrc: "/hero/provozy/stavebni-zamery.webp"
   },

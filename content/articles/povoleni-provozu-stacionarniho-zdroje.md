@@ -33,7 +33,7 @@ Důležitá je také dostupnost aktuálních podkladů. Pokud se dokumenty rozch
 
 ## Rozsah nabídky a dodávané dokumenty
 
-Firma by měla vědět, které dokumenty dostane, pro jaký stav a účel budou zpracované a jaká součinnost je potřebná. Vhodné je vymezit také případné varianty, měření, komunikaci s úřadem a podmínky aktualizace při změně projektu.
+V nabídce si nechte rozepsat dokumenty, které dostanete, posuzovaný stav a podklady, jež dodáte Vy. Pokud porovnáváte více variant, ověřte, které jsou v ceně. Podobně si upřesněte případné měření, zastupování před úřadem a aktualizaci podkladů při změně projektu.
 
 Společné zpracování navazujících podkladů umožňuje používat jednotné údaje. Pokud některý platný dokument zůstává použitelný, lze rozsah zakázky přizpůsobit.
 

@@ -29,7 +29,7 @@ Guidance written for a specific source type should not be applied automatically 
 
 The 1 March 2026 transitional application deadline for newly listed existing sources has passed. The separate 1 March 2027 deadline concerns certain permit-content amendments.
 
-Under [MŽP's interpretation of code 12.1](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf), an existing yard newly listed and now needing its first operating permit requires an air protection expert report. The guidance distinguishes the dispersion study: it is not required for that unchanged existing source under the conditions described. A new or expanded yard needs a separate assessment. Check what any existing permit already covers. Related guidance: [Air Protection Act: changed duties](/en/poradna/novela-zakona-o-ochrane-ovzdusi-2025/).
+Under [MŽP's interpretation of code 12.1](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf), an existing yard newly listed and now needing its first operating permit requires an air protection expert report. The guidance distinguishes the dispersion study: it is not required for that unchanged existing source under the conditions described. A new or expanded yard needs a separate assessment. Check what any existing permit already covers. The guide to the [Air Protection Act amendment](/en/poradna/novela-zakona-o-ochrane-ovzdusi-2025/) explains how the duties changed for newly listed sources.
 
 ## Studies and ongoing records
 

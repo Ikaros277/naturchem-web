@@ -35,7 +35,7 @@ When dust is raised during both machining and clean-up, tell the laboratory what
 | Welding or metal processing | Aerosol composition and relevant metals |
 | Powder handling | Material properties and release conditions |
 
-Extraction, suitable methods, cleaning and organisation can reduce exposure. The appropriate approach follows the actual source. Related guidance: [Welding: fumes, metals and extraction](/en/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
+Extraction, suitable methods, cleaning and organisation can reduce exposure. The appropriate approach follows the actual source. The example of [welding fumes and extraction](/en/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/) shows how the process affects what to assess.
 
 Monitoring supports risk assessment and job categorisation. A new material, changed extraction or different task can require review of previous evidence.
 

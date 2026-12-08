@@ -16,7 +16,7 @@ Ein Blockheizkraftwerk erzeugt Strom und nutzbare Wärme. Umweltanforderungen h�
 
 Für die Einstufung benötigen Sie die Feuerungswärmeleistung aus dem technischen Datenblatt. Die elektrische Leistung gibt die abgegebene Leistung an. Zusammenrechnungsregeln und Anlagenanordnung können das Ergebnis beeinflussen.
 
-Vorschriften und Bescheid bestimmen Grenzwerte, Überwachung und mögliche rechnerische Ermittlung. Eine Regel für Gaskessel gilt nicht automatisch für Verbrennungsmotoren. Weitere Hinweise: [Gaskessel: Emissionen und Messpflichten](/de/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
+Vorschriften und Bescheid bestimmen Grenzwerte, Überwachung und mögliche rechnerische Ermittlung. Eine Regel für Gaskessel gilt nicht automatisch für Verbrennungsmotoren. Für Gaskessel gelten eigene [Vorgaben zur Emissionsmessung](/de/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
 ## Lärm und Umgebung
 

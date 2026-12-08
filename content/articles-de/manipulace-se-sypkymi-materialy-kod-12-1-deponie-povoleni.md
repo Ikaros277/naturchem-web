@@ -35,7 +35,7 @@ Davon zu unterscheiden ist die Frist 1. März 2027 für bestimmte Ergänzungen v
 | Fahrverkehr | Wegepflege und Reinigung |
 | Trockenheit und Wind | Geeignete Einschränkungen oder Staubbindung |
 
-Die Maßnahme muss zu Material und Standort passen. Gutachten- und Studienbedarf richtet sich nach dem Verfahren. Eine Ausbreitungsstudie ist nicht bei jeder Bestandsgenehmigung automatisch erforderlich. Weitere Hinweise: [Mindestabstände für Emissionsquellen](/de/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
+Die Maßnahme muss zu Material und Standort passen. Gutachten- und Studienbedarf richtet sich nach dem Verfahren. Eine Ausbreitungsstudie ist nicht bei jeder Bestandsgenehmigung automatisch erforderlich. Für eine neue Anlage prüfen Sie gesondert, ob [Mindestabstände](/de/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/) zu beachten sind.
 
 Wir prüfen die Einstufung und erstellen passende Genehmigungsunterlagen.
 

@@ -45,7 +45,7 @@ Pokud zdroj v domluveném termínu nemůže pracovat, je potřeba včas koordino
 
 ## K čemu slouží výsledný protokol
 
-Protokol je podkladem pro kontrolu plnění emisních limitů a související evidenci. Při nevyhovujícím výsledku je potřeba řešit příčinu a navazující zákonné povinnosti. Elektronické ohlášení výsledku tyto povinnosti provozovatele nemění. Podrobněji k emisím: [Měření emisí v roce 2026: elektronické hlášení](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
+Protokol je podkladem pro kontrolu plnění emisních limitů a související evidenci. Při nevyhovujícím výsledku je potřeba řešit příčinu a navazující zákonné povinnosti. Elektronické ohlášení výsledku tyto povinnosti provozovatele nemění. Při přesunu termínu nebo úpravě rozsahu navazuje [postup pro změnu oznámení měření](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
 U NATURCHEMu zajistíme [autorizované měření emisí](/sluzby/mereni-emisi/) a předem vymezíme dohodnuté součinnosti.
 

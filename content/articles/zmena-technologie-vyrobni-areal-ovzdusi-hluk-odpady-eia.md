@@ -38,7 +38,7 @@ Uvnitř provozu se samostatně hodnotí expozice zaměstnanců. Nové materiály
 
 Zákon o EIA se vztahuje také na určité změny existujících záměrů. Rozhoduje jejich charakter, rozsah a zákonné podmínky.
 
-U zařízení s integrovaným povolením musí provozovatel krajskému úřadu ohlásit plánovanou změnu, která by mohla mít důsledky pro životní prostředí. Úřad posoudí její povahu a potřebnou změnu povolení. Změnu vyžadující změnu integrovaného povolení lze realizovat až po nabytí právní moci příslušného rozhodnutí. K posouzení hluku: [Projektant a ekolog: příprava provozu](/poradna/projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia/).
+U zařízení s integrovaným povolením musí provozovatel krajskému úřadu ohlásit plánovanou změnu, která by mohla mít důsledky pro životní prostředí. Úřad posoudí její povahu a potřebnou změnu povolení. Změnu vyžadující změnu integrovaného povolení lze realizovat až po nabytí právní moci příslušného rozhodnutí. Kdy se má projektant obrátit na odborníka na hluk nebo ovzduší, shrnujeme v článku o [přípravě výrobního provozu](/poradna/projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia/).
 
 Stavební úpravy mají vlastní povolovací režim. Podle dotčených zájmů se může uplatnit také JES.
 
@@ -52,7 +52,7 @@ Tento postup umožní spojit sběr technických údajů, i když pro jednotlivé
 
 ## Jak si ujasnit rozsah před investicí
 
-Pro úvodní posouzení je užitečný popis současného a budoucího provozu spolu s platnými rozhodnutími. Díky tomu lze vymezit potřebné odborné práce a jejich návaznost na dodávku zařízení. Podrobněji k emisím: [Automobilová výroba: hygiena práce a emise](/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
+Pro úvodní posouzení je užitečný popis současného a budoucího provozu spolu s platnými rozhodnutími. Díky tomu lze vymezit potřebné odborné práce a jejich návaznost na dodávku zařízení. V [automobilové výrobě](/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/) se při změnách linek často současně řeší pracovní ovzduší, hluk a emise z výduchů.
 
 Zpracujeme [studie a povolovací podklady](/sluzby/) a zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) podle konkrétní změny ve Vašem areálu.
 

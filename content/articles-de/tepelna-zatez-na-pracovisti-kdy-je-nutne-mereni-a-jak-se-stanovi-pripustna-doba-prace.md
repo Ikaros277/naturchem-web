@@ -28,7 +28,7 @@ Arbeitsschwereklassen beschreiben Energieumsatz. Gesundheitliche Risikokategorie
 | Schutzkleidung | Eingeschränkte Wärmeabgabe |
 | Dauer | Arbeits- und Pausenregime |
 
-Die Fachbeurteilung bestimmt Messumfang und einschlägiges Arbeitsregime. Betreiber müssen keine eigene Messmethodik entwickeln. Weitere Hinweise: [Arbeitsplatzklima: Pflichten und Beurteilung](/de/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
+Die Fachbeurteilung bestimmt Messumfang und einschlägiges Arbeitsregime. Betreiber müssen keine eigene Messmethodik entwickeln. Welche Angaben für den Auftrag helfen, zeigt der Leitfaden zu [Messungen des Arbeitsplatzklimas](/de/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
 
 *Unterscheiden Sie sommerliche Hitze im Versand von der ganzjährigen Wärmestrahlung am Ofen.* Die Beurteilung braucht repräsentative Witterungs- oder Produktionsbedingungen, Arbeitsschwere und Aufenthaltszeiten. Prüfen Sie Pausen und die Akklimatisierung neuer Beschäftigter nach den einschlägigen Regeln. Vorgeschriebene Schutzgetränke stellt der Arbeitgeber nach [§ 104 des tschechischen Arbeitsgesetzbuchs](https://ppropo.mpsv.cz/zakon_262_2006) kostenlos bereit.
 

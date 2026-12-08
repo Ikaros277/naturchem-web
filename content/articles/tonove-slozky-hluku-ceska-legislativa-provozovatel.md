@@ -1,4 +1,5 @@
 ---
+headingIds: {"Hučení při určitých otáčkách a přenos konstrukcí":"kapitola-bezne-otazky"}
 headingAliases: {"kapitola-co-je-tonova-slozka-hluku":"kapitola-co-je-tonova-slozka","kapitola-proc-je-tonova-slozka-problem-v-povolovani-i-pri-stiznostech":"kapitola-co-je-tonova-slozka","kapitola-kde-se-tonove-slozky-nejcasteji-vyskytuji":"kapitola-co-je-tonova-slozka","kapitola-denni-a-nocni-hodnoceni-proc-je-noc-nejrizikovejsi":"kapitola-kdy-byva-tema-dulezite","kapitola-jak-se-tonova-slozka-meri-a-prokazuje":"kapitola-co-je-tonova-slozka","kapitola-co-ma-obsahovat-hlukova-studie-nebo-protokol":"kapitola-kdy-byva-tema-dulezite","kapitola-co-pripravit-pred-merenim":"kapitola-jake-povinnosti-ma-provozovatel","kapitola-nejcastejsi-chyby-z-praxe":"kapitola-jake-povinnosti-ma-provozovatel","kapitola-jaka-opatreni-mohou-pomoci":"kapitola-bezne-otazky","kapitola-kdy-resit-hlukovou-studii-a-kdy-mereni":"kapitola-kdy-byva-tema-dulezite","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky","kapitola-kratke-shrnuti":"kapitola-jake-reseni-muze-navazovat","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Tónový hluk: hučení, pískání a povinnosti"
 slug: "tonove-slozky-hluku-ceska-legislativa-provozovatel"
@@ -37,7 +38,7 @@ Při přípravě technologie je vhodné řešit akustické vlastnosti a umístě
 
 *Pískání střešního ventilátoru je v noci slyšet u sousedního domu.* Nechte ověřit, zda se prokazatelná tónová složka vztahuje právě k ventilátoru a k posuzované době v chráněném prostoru. Hodnocení hluku zaměstnanců u stroje má jiný účel; korekci pro venkovní prostředí do něj nepřenášejte. K orientaci pomohou časy výskytu a změny režimu ventilátoru.
 
-## Běžné otázky
+## Hučení při určitých otáčkách a přenos konstrukcí
 
 **Zařízení ruší jen při některých otáčkách.** Je vhodné posoudit právě tyto běžně používané režimy. Může se uplatňovat rezonance nebo změna charakteru hluku. Jednotlivé akustické veličiny a jejich využití vysvětlujeme v přehledu [údajů o hluku zařízení](/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 

@@ -169,7 +169,6 @@ export async function SectorPage(props: Props) {
       >
         <details className="sector-process-disclosure">
           <summary id="sector-process-heading">{copy.processHeading}</summary>
-          <p className="muted section-intro">{copy.processIntro}</p>
           <WorkProcessTimeline steps={processSteps} processAria={messages.common.cooperationProcess} />
         </details>
       </section>

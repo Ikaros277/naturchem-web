@@ -1,5 +1,5 @@
 ---
-headingIds: {"Návrh opatření a ověření účinku":"kapitola-co-lze-z-vysledku-rozhodnout"}
+headingIds: {"Návrh opatření a ověření účinku":"kapitola-co-lze-z-vysledku-rozhodnout","Průvan, horko a chlad u pracovních míst":"kapitola-bezne-problemy-a-mozne-priciny"}
 headingAliases: {"kapitola-kdy-se-mikroklima-na-pracovisti-resi":"kapitola-co-je-mikroklima","kapitola-co-se-pri-mereni-mikroklimatu-hodnoti":"kapitola-co-je-mikroklima","kapitola-kdy-mereni-objednat":"kapitola-kdy-ma-mereni-vyznam","kapitola-vyznam-rocniho-obdobi-a-provozniho-rezimu":"kapitola-kdy-ma-mereni-vyznam","kapitola-vystupy-mereni":"kapitola-kdy-ma-mereni-vyznam","kapitola-nejcastejsi-zjisteni-v-praxi":"kapitola-bezne-problemy-a-mozne-priciny","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-kdy-ma-mereni-vyznam","kapitola-shrnuti":"kapitola-kdy-ma-mereni-vyznam","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-co-lze-z-vysledku-rozhodnout"}
 title: "Mikroklima na pracovišti: horko, chlad a průvan"
 slug: "mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu"
@@ -24,7 +24,7 @@ Požadavky na pracovní prostředí a hodnocení tepelné či [chladové zátě�
 
 Zaměstnavatel musí vyhodnotit rizika a přijmout opatření. Při významné zátěži mohou navazovat požadavky na pracovní režim, osobní ochranu, přestávky nebo ochranné nápoje. Podle podmínek se řeší také kategorizace prací. Pokud je příčinou horko, podívejte se na [povinnosti zaměstnavatele a vhodná opatření při tepelné zátěži](/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/).
 
-## Běžné problémy a možné příčiny
+## Průvan, horko a chlad u pracovních míst
 
 | Projev | Co bývá vhodné prověřit |
 | --- | --- |

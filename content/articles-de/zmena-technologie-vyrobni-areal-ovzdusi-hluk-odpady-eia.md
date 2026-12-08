@@ -38,7 +38,7 @@ Eine Änderung mit erforderlicher Genehmigungsanpassung darf erst nach Rechtskra
 
 ## Arbeiten abstimmen
 
-Bescheide und Beschreibung des Vorhabens klären den fachlichen Umfang. Kapazität und Betriebsszenario sollten in allen Unterlagen übereinstimmen. Weitere Hinweise: [Automobilproduktion: Emissionen und Schutz](/de/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
+Bescheide und Beschreibung des Vorhabens klären den fachlichen Umfang. Kapazität und Betriebsszenario sollten in allen Unterlagen übereinstimmen. Für die [Umstellung einer Linie im Automobilbau](/de/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/) kann sich der Bedarf an Messungen am Arbeitsplatz und am Abluftkanal gleichzeitig ändern.
 
 Wir erstellen Studien und Genehmigungsgrundlagen und übernehmen passende Arbeitsplatzmessungen.
 

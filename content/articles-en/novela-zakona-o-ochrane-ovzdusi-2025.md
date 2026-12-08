@@ -26,13 +26,13 @@ The duties do not apply uniformly to every plant.
 
 ## Transitional dates
 
-For existing installations newly brought into listed-source regulation, the transitional permit-application deadline was **1 March 2026**. A separate **1 March 2027** deadline applies to specified permit-content amendments. Related guidance: [Air permitting in 2026: new duties](/en/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
+For existing installations newly brought into listed-source regulation, the transitional permit-application deadline was **1 March 2026**. A separate **1 March 2027** deadline applies to specified permit-content amendments. The overview of [changes to air permitting](/en/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/) explains which route applies to existing plants.
 
 An operator reviewing the changes now should distinguish an overdue permit question from the remaining amendment period.
 
 ## Practical review
 
-Current source classification, design capacity, fuel or raw materials and existing permit conditions provide the starting point. Changes in legislation may affect an installation even when production equipment has not changed. Related guidance: [Newly listed sources: MŽP guidance](/en/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
+Current source classification, design capacity, fuel or raw materials and existing permit conditions provide the starting point. Changes in legislation may affect an installation even when production equipment has not changed. For cases such as storage yards, check the [Ministry's guidance on newly listed sources](/en/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
 
 Ministry guidance can clarify interpretation, but its date and scope must match the situation.
 

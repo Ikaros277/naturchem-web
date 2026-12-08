@@ -24,7 +24,7 @@ Příloha č. 2 zákona o ochraně ovzduší zahrnuje pístové motory od celkov
 
 ## Jak se řeší emise
 
-U plynových motorů jsou důležité zejména oxidy dusíku a oxid uhelnatý. Rozsah sledování se řídí typem motoru, palivem a příslušnými podmínkami. Podrobněji k emisím: [Plynová kotelna: kdy se měří CO a NOx](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
+U plynových motorů jsou důležité zejména oxidy dusíku a oxid uhelnatý. Rozsah sledování se řídí typem motoru, palivem a příslušnými podmínkami. Zůstávají-li v areálu také kotle, posuďte [měření CO a NOx u plynové kotelny](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/) samostatně podle podmínek kotelny.
 
 Vyhláška stanoví případy použití výpočtu namísto měření, včetně spalovacích zdrojů podle § 13 na plynná či kapalná paliva do 1 MW celkového jmenovitého tepelného příkonu. U ostatních instalací se ověřuje příslušný režim měření. Význam mají také případná zařízení ke snižování emisí.
 

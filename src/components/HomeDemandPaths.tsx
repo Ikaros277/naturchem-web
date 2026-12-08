@@ -6,32 +6,32 @@ import styles from "./homepage.module.css";
 
 const campaignPaths = ["/mereni-pro-kolaudaci", "/mereni-pracovniho-prostredi-kategorizace-praci", "/pro-stavebni-firmy"];
 const copy = {
-  cs: { title: "Pro podniky i odborné partnery", kicker: "Spolupráce s NATURCHEM", needsTitle: "Co potřebujete vyřešit?", audiences: [
+  cs: { title: "Pro podniky, projektanty a ekology", kicker: "Spolupráce", needsTitle: "Měření a podklady podle situace", audiences: [
     "Podniky a specialisté EHS / BOZP",
     "Externí ekologové a environmentální firmy",
     "Projektanti, investoři a veřejná správa"
   ], partnerTitle: "Měření a podklady pro Vaše klienty", partnerLink: "Projednat spolupráci", partnerMessage: "Poptávka spolupráce pro klienta externího ekologa / environmentální firmy.\nPožadovaný rozsah a termín: ", items: [
-    ["Měření pro kolaudaci", "Rozsah podle projektu nebo požadavku úřadu.", "Zjistit rozsah"],
-    ["Kategorizace prací", "Měření a podklady pro pracovní prostředí.", "Připravit podklady"],
-    ["Dokumentace k projektu", "Studie, posudky a EIA pro povolovací řízení.", "Zjistit podklady"]
+    ["Měření pro kolaudaci", "Protokoly podle projektu nebo požadavku úřadu."],
+    ["Kategorizace prací", "Měření hluku, prachu a dalších faktorů práce."],
+    ["Dokumentace k projektu", "Studie, posudky a EIA pro povolovací řízení."]
   ]},
-  en: { title: "For businesses and specialist partners", kicker: "Working with NATURCHEM", needsTitle: "What do you need to resolve?", audiences: [
+  en: { title: "For businesses, designers and environmental consultants", kicker: "Working with us", needsTitle: "Measurements and documents for your project", audiences: [
     "Businesses and EHS specialists",
     "Environmental consultants and service providers",
     "Designers, investors and public authorities"
   ], partnerTitle: "Measurements and documents for your clients", partnerLink: "Discuss cooperation", partnerMessage: "Cooperation inquiry for a client of an environmental consultant / service provider.\nRequired scope and deadline: ", items: [
-    ["Building approval measurements", "Scope based on the project or authority requirements.", "View the scope"],
-    ["Work categorisation", "Workplace measurements and supporting documents.", "Prepare documents"],
-    ["Project documentation", "Studies, expert reports and EIA for permitting.", "View requirements"]
+    ["Building approval measurements", "Reports for your project or the authority's requirements."],
+    ["Work categorisation", "Measurements of noise, dust and other workplace factors."],
+    ["Project documentation", "Studies, expert reports and EIA for permitting."]
   ]},
-  de: { title: "Für Unternehmen und Fachpartner", kicker: "Zusammenarbeit mit NATURCHEM", needsTitle: "Welche Aufgabe möchten Sie lösen?", audiences: [
+  de: { title: "Für Unternehmen, Planer und Umweltberater", kicker: "Zusammenarbeit", needsTitle: "Messungen und Unterlagen für Ihr Vorhaben", audiences: [
     "Unternehmen und EHS-Fachkräfte",
     "Externe Umweltberater und Umweltdienstleister",
     "Planer, Investoren und öffentliche Verwaltung"
   ], partnerTitle: "Messungen und Unterlagen für Ihre Kunden", partnerLink: "Zusammenarbeit besprechen", partnerMessage: "Anfrage zur Zusammenarbeit für einen Kunden eines Umweltberaters / Umweltdienstleisters.\nGewünschter Umfang und Termin: ", items: [
-    ["Messungen zur Bauabnahme", "Umfang nach Projekt oder Behördenanforderung.", "Umfang ansehen"],
-    ["Arbeitskategorisierung", "Messungen und Unterlagen zum Arbeitsumfeld.", "Unterlagen vorbereiten"],
-    ["Projektunterlagen", "Studien, Gutachten und UVP für Genehmigungen.", "Unterlagen ansehen"]
+    ["Messungen zur Bauabnahme", "Protokolle nach Projekt oder Behördenvorgabe."],
+    ["Arbeitskategorisierung", "Messungen von Lärm, Staub und weiteren Arbeitsplatzfaktoren."],
+    ["Projektunterlagen", "Studien, Gutachten und UVP für Genehmigungen."]
   ]}
 } as const;
 
@@ -55,7 +55,7 @@ export function HomeDemandPaths({ locale }: { locale: Locale }) {
         <div className={styles.partnerRow}>
           <span>{content.partnerTitle}</span>
           <a className={styles.partnerLink} href={localizeHref(contactCategoryUrl("nevim", content.partnerMessage), locale)} data-b2b-audience="environmental_partner">
-            {content.partnerLink} <span aria-hidden="true">↗</span>
+            {content.partnerLink}
           </a>
         </div>
       </div>
@@ -72,13 +72,13 @@ export function HomeSituationPaths({ locale }: { locale: Locale }) {
         <nav className={styles.needsNav} aria-labelledby="home-needs-heading" data-service-placement="home_situation_paths">
           <h2 id="home-needs-heading">{content.needsTitle}</h2>
           <ul className={styles.situationGrid}>
-            {content.items.map(([title, , cta], index) => (
+            {content.items.map(([title, description], index) => (
               <li key={campaignPaths[index]}>
                 <a href={localizeHref(campaignPaths[index], locale)} className={styles.situation}>
                   <span className={styles.situationIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "contact-building" : index === 1 ? "pracovni-prostredi" : "posudek"} size={38} /></span>
                   <div className={styles.situationBody}>
                     <strong>{title}</strong>
-                    <span className={styles.situationCta}>{cta}</span>
+                    <span className={styles.situationDescription}>{description}</span>
                   </div>
                   <span className={styles.situationArrow} aria-hidden="true">→</span>
                 </a>

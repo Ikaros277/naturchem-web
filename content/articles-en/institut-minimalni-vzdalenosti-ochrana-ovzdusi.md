@@ -22,7 +22,7 @@ The method depends on the source type and defined area. It should be reviewed to
 
 The rules apply in the specified siting and planning situations. The Act provides exceptions and conditions for justified non-application.
 
-Amending an existing operating permit is treated differently from siting a new source. The statutory distance rule does not apply to the permit-amendment situation, but other air protection duties and operating conditions remain. Related guidance: [Bulk material handling: source code 12.1](/en/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
+Amending an existing operating permit is treated differently from siting a new source. The statutory distance rule does not apply to the permit-amendment situation, but other air protection duties and operating conditions remain. For storage yards, check how the rules apply to [bulk material handling under code 12.1](/en/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
 
 An expansion therefore needs to distinguish a change to an existing source from installation of a new one.
 
@@ -35,7 +35,7 @@ An expansion therefore needs to distinguish a change to an existing source from 
 | Expanding an existing operation | Existing-source change or new source |
 | Designing controls | Emission and odour requirements remain separate |
 
-Distance compliance is distinct from emission-limit compliance. A suitable assessment can clarify the applicable regime and the supporting expert documents. Related guidance: [Odour from a facility: duties and solutions](/en/poradna/zapach-z-provozovny-stiznost-pachove-latky/).
+Distance compliance is distinct from emission-limit compliance. A suitable assessment can clarify the applicable regime and the supporting expert documents. If the issue is odour at nearby buildings, the section on [investigating complaints about odour](/en/poradna/zapach-z-provozovny-stiznost-pachove-latky/) explains which information helps identify the source.
 
 We prepare air protection reports and dispersion studies for your proposed installation.
 

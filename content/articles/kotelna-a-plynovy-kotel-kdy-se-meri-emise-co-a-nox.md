@@ -26,7 +26,7 @@ Příloha č. 2 zákona o ochraně ovzduší zahrnuje kotle od celkového jmenov
 
 **Vyjmenovaný zdroj nemusí mít v každé situaci stejný režim měření.** Vyhláška č. 415/2012 Sb. stanoví případy, kdy se namísto měření použije výpočet. Patří mezi ně spalovací zdroje podle § 13 na plynná nebo kapalná paliva do celkového jmenovitého tepelného příkonu 1 MW.
 
-U větších plynových kotelen se rozsah a četnost měření určují podle předpisů a příslušného povolení. Význam má také datum uvedení zařízení do provozu a případné zvláštní režimy. Podrobněji k emisím: [Plynová kotelna: povolení při stavbě a výměně](/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/).
+U větších plynových kotelen se rozsah a četnost měření určují podle předpisů a příslušného povolení. Význam má také datum uvedení zařízení do provozu a případné zvláštní režimy. Při rekonstrukci zkontrolujte vedle měřicích povinností také [podmínky povolení plynové kotelny](/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/).
 
 Při nejasném nebo starším rozhodnutí je vhodné porovnat jeho obsah s aktuální úpravou. Povinnost měření či výpočtu určíme pro konkrétní kotelnu.
 

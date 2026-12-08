@@ -1,4 +1,5 @@
 ---
+headingIds: {"Další zařízení, změna materiálu a zdroj bez povolení":"kapitola-bezne-situace"}
 headingAliases: {"kapitola-zakladni-pravidlo-je-zdroj-v-priloze-c-2":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-pozor-na-sloupce-a-b-a-c":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-jak-se-spravne-urcuje-kod-zdroje":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-rozhoduje-projektovany-parametr-ne-pouze-skutecna-vyroba":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-typicke-priklady-vyjmenovanych-zdroju":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-kotle":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-pistove-spalovaci-motory":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-povrchove-upravy":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-brouseni-kovu-a-plastu":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-svarovani":"kapitola-ktere-udaje-jsou-rozhodujici","kapitola-recyklacni-linky-a-stavebni-hmoty":"kapitola-jake-povinnosti-navazuji","kapitola-synteticke-polymery-a-kompozity":"kapitola-jake-povinnosti-navazuji","kapitola-deponie-sypkych-materialu":"kapitola-jake-povinnosti-navazuji","kapitola-nejprve-konkretni-technologie-teprve-potom-obecne-emisni-kody":"kapitola-jake-povinnosti-navazuji","kapitola-pozor-na-scitani-zdroju":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-co-znamena-kdyz-je-zdroj-vyjmenovany":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-povoleni-provozu-je-potreba-resit-pred-uvedenim-technologie-do-bezneho-provozu":"kapitola-bezne-situace","kapitola-budu-potrebovat-odborny-posudek-rozptylovou-studii-a-provozni-rad":"kapitola-bezne-situace","kapitola-co-je-potreba-pripravit-pro-prvni-posouzeni":"kapitola-bezne-situace","kapitola-co-kdyz-si-ani-po-prostudovani-prilohy-nejste-jisti":"kapitola-bezne-situace","kapitola-mame-starsi-technologii-a-zadne-povoleni-jsme-nikdy-neresili":"kapitola-kdy-zacit","kapitola-typicke-chyby-pri-zarazovani-zdroju":"kapitola-co-znamena-vyjmenovany-zdroj","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-kdy-zacit","kapitola-kratke-shrnuti":"kapitola-kdy-zacit","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Vyjmenovaný zdroj: kdy potřebujete povolení"
 slug: "vyjmenovany-stacionarni-zdroj-povoleni-provozu"
@@ -37,11 +38,11 @@ V [příloze č. 2 zákona](https://mze.gov.cz/public/portal/mze/legislativa/vap
 
 ## Jaké povinnosti navazují
 
-Podmínky mohou zahrnovat emisní limity, měření, provozní evidenci, technická opatření nebo provozní řád. Potřeba odborného posudku a rozptylové studie se určuje podle konkrétního řízení a příslušných podmínek. Podrobněji k emisím: [Sčítání zdrojů emisí: dopad na Vaše povinnosti](/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/).
+Podmínky mohou zahrnovat emisní limity, měření, provozní evidenci, technická opatření nebo provozní řád. Potřeba odborného posudku a rozptylové studie se určuje podle konkrétního řízení a příslušných podmínek. Pokud posuzujete více zařízení v jednom areálu, ověřte také [pravidla sčítání zdrojů](/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/).
 
 Označení v dalších sloupcích přílohy č. 2 rozlišují navazující požadavky. Samotnou otázku, zda je zdroj vyjmenovaný, nelze odvozovat jen z přítomnosti jednotlivého křížku.
 
-## Běžné situace
+## Další zařízení, změna materiálu a zdroj bez povolení
 
 **Kupujete další menší zařízení.** Je vhodné prověřit, zda se uplatní sčítání s dosavadními jednotkami.
 

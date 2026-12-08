@@ -36,7 +36,7 @@ A one-off test result alone does not describe all annual operation. Correct unit
 
 An authorised representative can prepare and submit the report within the agreed authority. The operator still needs accurate operating data and access to the submitted evidence.
 
-A new source or permit change should be reflected in the reporting arrangements. The pollution fee declaration is a separate duty with its own conditions. Related guidance: [Air pollution fees: annual records](/en/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).
+A new source or permit change should be reflected in the reporting arrangements. The pollution fee declaration is a separate duty with its own conditions. The guide to [air pollution fees](/en/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/) explains which annual figures are used in that separate assessment.
 
 We prepare operating records and ISPOP submissions and explain the information needed from your facility.
 

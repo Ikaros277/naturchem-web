@@ -1,5 +1,5 @@
 ---
-headingIds: {"Kontrola bilance a poplatkové podklady":"kapitola-jak-vam-pomuzeme"}
+headingIds: {"Kontrola bilance a poplatkové podklady":"kapitola-jak-vam-pomuzeme","Úlevy, změny výroby a opravy SPE":"kapitola-bezne-otazky"}
 headingAliases: {"kapitola-proc-poplatky-resit-spolecne-s-evidenci-a-merenim":"kapitola-koho-se-poplatek-tyka","kapitola-koho-se-poplatkova-povinnost-tyka":"kapitola-koho-se-poplatek-tyka","kapitola-jak-spolu-souviseji-jednotlive-podklady":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-mereni-emisi-jako-vstup-do-poplatku":"kapitola-koho-se-poplatek-tyka","kapitola-vypocet-emisi-a-emisni-bilance":"kapitola-pro-ktery-rok-plati-pravidla","kapitola-nejcastejsi-chyby-v-poplatkovem-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-prakticky-postup-pred-podanim-priznani":"kapitola-jak-souviseji-mereni-a-rocni-emise","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky","kapitola-shrnuti":"kapitola-bezne-otazky","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-jak-vam-pomuzeme"}
 title: "Poplatky za ovzduší: povinnosti provozovatele"
 slug: "poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence"
@@ -36,7 +36,7 @@ Měření charakterizuje emise při konkrétních podmínkách. Pro roční bila
 
 [Souhrnná provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) a poplatkové přiznání mají odlišný účel. Odpovídající emisní údaje v nich ale musí mít věcnou návaznost. Rozdíl může upozornit na jiné období, jednotky nebo nesprávné přiřazení ke zdroji.
 
-## Běžné otázky
+## Úlevy, změny výroby a opravy SPE
 
 **Máme příznivé měření, vzniká automaticky úleva?** Jednotlivé snižující postupy mají vlastní podmínky a podklady. Nelze je odvodit z obecného závěru o splnění emisního limitu.
 

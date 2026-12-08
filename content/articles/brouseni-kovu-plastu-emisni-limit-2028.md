@@ -35,7 +35,7 @@ Pokud je srovnatelný výsledek **vyšší než 20 mg/m³**, zabývejte se nový
 
 ## Zjišťování emisí a podmínky měření
 
-U zdrojů pod bodem 3.8.3 nahrazuje vyhláška **pravidelné jednorázové měření podle § 3 odst. 3** zjišťováním emisí výpočtem podle § 3 odst. 6 písm. d). První uvedení zdroje do provozu nebo vymezené změny zdroje mají samostatný režim. Před objednáním měření si proto ujasněte jeho účel a zkontrolujte povolení. Podrobněji k emisím: [Měření emisí: povinnosti provozovatele](/poradna/priprava-na-mereni-emisi/).
+U zdrojů pod bodem 3.8.3 nahrazuje vyhláška **pravidelné jednorázové měření podle § 3 odst. 3** zjišťováním emisí výpočtem podle § 3 odst. 6 písm. d). První uvedení zdroje do provozu nebo vymezené změny zdroje mají samostatný režim. Před objednáním měření si proto ujasněte jeho účel a zkontrolujte povolení. Pro termín a provozní podmínky se Vám hodí přehled [povinností provozovatele před měřením emisí](/poradna/priprava-na-mereni-emisi/).
 
 Měření na výduchu poskytuje údaje o emisích do venkovního ovzduší. Pokud potřebujete znát expozici obsluhy prachu, řeší se [měření pracovního ovzduší](/sluzby/pracovni-prostredi/) a příslušné hygienické limity.
 

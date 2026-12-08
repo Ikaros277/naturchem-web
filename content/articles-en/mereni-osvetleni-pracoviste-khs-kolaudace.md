@@ -38,13 +38,13 @@ A KHS opinion or approval requirement can identify the evidence needed for the p
 | Relocated workplaces | Different task conditions |
 | Dirty or ageing fittings | Reduced performance |
 
-Daylight and emergency lighting have different assessment purposes from ordinary artificial task lighting. Related guidance: [Poor workplace lighting: solutions](/en/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
+Daylight and emergency lighting have different assessment purposes from ordinary artificial task lighting. If the result points to poor conditions, see how to approach [insufficient lighting at work](/en/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 
 ## Suitable assistance
 
 Professional assessment identifies the relevant work areas and criteria without asking the operator to design a measurement grid. The report describes the evaluated conditions and findings.
 
-We provide lighting measurements and explain their relevance to workplace use and your approval documents. Related guidance: [Hall approval: measurements for KHS](/en/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
+We provide lighting measurements and explain their relevance to workplace use and your approval documents. In a new building, plan lighting alongside the other [measurements for hall approval](/en/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
 
 [Lighting measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Lighting measurements](/en/sluzby/mereni-osvetleni/).
 

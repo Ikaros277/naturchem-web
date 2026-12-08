@@ -28,7 +28,7 @@ There is no universal set of measurements for every hall.
 
 ## Suitable timing
 
-Lighting can generally be assessed once the system and workplaces are complete. Czech workplace rules also contain a conditional exemption from verifying artificial lighting by measurement; its applicability depends on the design calculation and correspondence with the installation. Related guidance: [Workplace lighting: KHS and approval](/en/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
+Lighting can generally be assessed once the system and workplaces are complete. Czech workplace rules also contain a conditional exemption from verifying artificial lighting by measurement; its applicability depends on the design calculation and correspondence with the installation. The [workplace lighting guide](/en/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) explains which details to compare when the lighting design and installation are ready.
 
 Workplace exposure measurements need representative operation. Any trial operation must follow the applicable approval and its conditions.
 

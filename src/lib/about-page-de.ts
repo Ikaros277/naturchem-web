@@ -25,7 +25,7 @@ export const aboutPageContent = {
     paragraphs: [
       "NATURCHEM, s.r.o. ist ein akkreditiertes Mess- und Beratungsunternehmen. Wir führen Messungen durch und erstellen Studien in Havlíčkův Brod, České Budějovice und Prag; Wir wickeln Feldprojekte in der gesamten Tschechischen Republik ab.",
       "Die technische Seite jedes Projekts wird von einem Team unter der Aufsicht von Ing. František Hezina verwaltet – vom Scoping bis hin zu den Ergebnissen für die Behörden. Wir arbeiten für Industrieanlagen, Investoren, Planer und Behörden.",
-      "Wir sind nicht nur ein Labor mit einer einzigen Ausgabeart. Messungen, Berechnungen, Studien und Dokumentationen für Behörden können mit uns abgewickelt werden – ohne die Koordination mehrerer Lieferanten."
+      "Wenn ein Auftrag Messungen, Berechnungen, Studien und Unterlagen für Behörden erfordert, stimmen wir diese Arbeiten in einem Team ab."
     ],
     relatedLinksIntro:
       "Möchten Sie wissen, was wir in der Praxis tun können? Eine Übersicht über Leistungen, Einrichtungsarten und Referenzen finden Sie in den Rubriken",

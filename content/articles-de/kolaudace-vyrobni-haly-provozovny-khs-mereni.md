@@ -43,7 +43,7 @@ Expositionsmessungen benötigen repräsentativen Betrieb. Für einen Probebetrie
 
 Andere Leuchten, Lüftung, Maschinenpositionen oder Schichten können frühere Bewertungen verändern. Der Vergleich mit der Ausführung klärt den Prüfbedarf.
 
-Baurechtliche Abnahme und Arbeitseinstufung sind getrennte Anforderungen. Geeignete abgestimmte Messungen können beide Zwecke unterstützen. Weitere Hinweise: [Arbeitsplatzbeleuchtung: Abnahme und KHS](/de/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
+Baurechtliche Abnahme und Arbeitseinstufung sind getrennte Anforderungen. Geeignete abgestimmte Messungen können beide Zwecke unterstützen. Klären Sie für die [Beleuchtung am Arbeitsplatz](/de/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/), welche Unterlagen zu welchem Zweck gebraucht werden.
 
 Wir prüfen die Genehmigungsbedingungen und gegebenenfalls die KHS-Stellungnahme. Die relevanten Arbeitsplatzmessungen in Tschechien übernehmen wir für Sie.
 

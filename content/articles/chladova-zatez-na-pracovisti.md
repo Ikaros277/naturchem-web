@@ -1,4 +1,5 @@
 ---
+headingIds: {"Průvan u vrat, pobyt v mrazírně a starší protokol":"kapitola-bezne-problemy-a-jejich-reseni"}
 headingAliases: {"kapitola-kdy-se-prace-povazuje-za-praci-v-zatezi-chladem":"kapitola-chladirna-a-nevytapena-hala","kapitola-chladirna-mrazirna-a-nevytapena-hala-se-hodnoti-rozdilne":"kapitola-chladirna-a-nevytapena-hala","kapitola-pri-teplote-pod-10-c-vznikaji-konkretni-povinnosti":"kapitola-stridani-teplotnich-prostor","kapitola-jak-dlouho-muze-zamestnanec-pracovat-v-chladu":"kapitola-chladirna-a-nevytapena-hala","kapitola-stridani-chladirny-a-tepleho-prostoru-je-soucasti-hodnoceni":"kapitola-stridani-teplotnich-prostor","kapitola-kdy-se-prace-zarazuje-do-druhe-nebo-treti-kategorie":"kapitola-kdy-objednat-mereni","kapitola-teply-ochranny-napoj":"kapitola-stridani-teplotnich-prostor","kapitola-manipulace-se-studenymi-vyrobky":"kapitola-stridani-teplotnich-prostor","kapitola-co-se-pri-mereni-chladove-zateze-zjistuje":"kapitola-chladirna-a-nevytapena-hala","kapitola-co-muze-pozadovat-khs":"kapitola-bezne-problemy-a-jejich-reseni","kapitola-nevytapena-hala-muze-byt-problem-i-bez-mrazirenske-technologie":"kapitola-chladirna-a-nevytapena-hala","kapitola-co-pripravit-pred-merenim":"kapitola-kdy-objednat-mereni","kapitola-co-nam-muzete-poslat-a-co-overime":"kapitola-kdy-objednat-mereni","kapitola-souvisejici-pravni-predpisy":"kapitola-zdroje"}
 title: "Práce v chladu: povinnosti zaměstnavatele"
 slug: "chladova-zatez-na-pracovisti"
@@ -44,13 +45,11 @@ Skladník může vstupovat do mrazírny jen na část směny a zbytek pracovat v
 
 Podle vyhlášky č. 432/2003 Sb. se chladová zátěž promítá také do kategorizace prací. Zařazení se posuzuje podle podmínek konkrétní práce; název pozice „skladník“ kategorii neurčuje.
 
-## Běžné problémy a jejich řešení
+## Průvan u vrat, pobyt v mrazírně a starší protokol
 
-**Studený vzduch od vrat.** Pomoci může úprava organizace nakládky, rychloběžná vrata, clona nebo oddělení pracovního místa. Vhodné řešení vychází z příčiny proudění.
+Když do pracoviště proudí studený vzduch od vrat, pomůže nejprve popsat běžné otevírání během nakládky. Podle příčiny můžete upravit organizaci jízd, zvážit rychloběžná vrata či clonu nebo oddělit pracovní místo od průvanu. V mrazírně je naopak důležité, jak dlouho a jak často do ní lidé chodí. Změnu délky pobytu promítněte do posouzení pracovního režimu, ochranného oděvu a kategorizace.
 
-**Změnila se doba pobytu v mrazírně.** Je vhodné přezkoumat dosavadní režim, ochranný oděv a kategorizaci.
-
-**Starý protokol pochází z léta.** Použitelnost záleží na účelu a podmínkách měření. Zimní potíže v nevytápěné hale potřebují posouzení odpovídající zimnímu provozu.
+U staršího protokolu zkontrolujte účel a podmínky měření. Pokud byl pořízen v létě, nemusí popisovat zimu v nevytápěné hale. Pro ověření zimního provozu sdělte laboratoři, kdy problém nastává a co lidé na místě dělají.
 
 **Zaměstnanci si stěžují i při stejné teplotě.** Ochlazování ovlivňuje proudění, vlhký oděv, práce a délka expozice. Odborné posouzení rozliší význam jednotlivých vlivů.
 

@@ -40,7 +40,7 @@ A change requiring an amended integrated permit can be implemented only after th
 
 Current permits and a description of the intended change allow the specialist work to be targeted. Equipment data should describe the same capacity and operating scenario across the documents.
 
-We prepare studies and permit inputs and arrange relevant workplace measurements for your modification. Related guidance: [Automotive: workplace risks and emissions](/en/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
+We prepare studies and permit inputs and arrange relevant workplace measurements for your modification. For changes to automotive production, see how to account for [workplace exposure and emissions from the line](/en/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/).
 
 [Environmental project documents: request an assessment](/en/kontakt/#poptavkovy-formular) · [Environmental project documents](/en/sluzby/technicke-prilohy/).
 

@@ -20,7 +20,7 @@ Für Betreiber ist zwischen Forschungsergebnis, amtlicher Methodik und verbindli
 
 ## Emissionsfaktoren und Pflichten
 
-Ein Forschungsfaktor ersetzt nicht automatisch eine vorgeschriebene Messung. Seine Eignung hängt von Rechtszweck, Quelle und zulässiger amtlicher Methode ab. Weitere Hinweise: [Emissionen berechnen oder messen?](/de/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/)
+Ein Forschungsfaktor ersetzt nicht automatisch eine vorgeschriebene Messung. Seine Eignung hängt von Rechtszweck, Quelle und zulässiger amtlicher Methode ab. Die Übersicht [Messung oder Berechnung von Emissionen](/de/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/) erläutert, wann eine rechnerische Ermittlung in Betracht kommt.
 
 | Verwendungszweck | Klärungsbedarf |
 | --- | --- |

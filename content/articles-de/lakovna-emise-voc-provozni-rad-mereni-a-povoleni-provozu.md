@@ -18,11 +18,11 @@ Die Quelleneinstufung richtet sich nach Beschichtungstätigkeit und Auslegungsl�
 
 Der Bescheid bestimmt Anforderungen an Emissionen, Abgasreinigung, Überwachung und Aufzeichnungen. Erforderliche Betriebsvorschriften müssen die tatsächliche Anlage beschreiben.
 
-Die allgemeine Beschichtung nach Code **9.8** in Anhang 2 ist ab einem projektierten Gesamtverbrauch von **0,6 Tonnen organischer Lösemittel pro Jahr** gelistet. Prüfen Sie zunächst, ob für die Tätigkeit ein spezieller Beschichtungscode gilt. Bei einer zweiten Kabine benötigen Sie Angaben zu Auslegungsverbrauch, Produkten und Reinigung beider Kabinen. Getrennte Abluftkanäle schließen eine Zusammenrechnung von Lösemitteltätigkeiten nicht aus. Weitere Hinweise: [Pulverbeschichtung: Luft und Genehmigung](/de/poradna/praskova-lakovna-povoleni/).
+Die allgemeine Beschichtung nach Code **9.8** in Anhang 2 ist ab einem projektierten Gesamtverbrauch von **0,6 Tonnen organischer Lösemittel pro Jahr** gelistet. Prüfen Sie zunächst, ob für die Tätigkeit ein spezieller Beschichtungscode gilt. Bei einer zweiten Kabine benötigen Sie Angaben zu Auslegungsverbrauch, Produkten und Reinigung beider Kabinen. Getrennte Abluftkanäle schließen eine Zusammenrechnung von Lösemitteltätigkeiten nicht aus. Für die [Pulverbeschichtung](/de/poradna/praskova-lakovna-povoleni/) sind die dort eingesetzte Technik und die zutreffenden Genehmigungsvorgaben zu prüfen.
 
 ## Lösemittelbilanz und Arbeitsplatzluft
 
-Eine Lösemittelbilanz unterstützt die einschlägige Jahresbewertung und Meldung. Einkauf, Bestandsänderungen, Produktzusammensetzung und lösemittelhaltige Ausgänge können relevant sein. Die Berechnungsmethode bestimmt der Fachbearbeiter. Weitere Hinweise: [Lösemittel: Exposition und Schutz](/de/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/).
+Eine Lösemittelbilanz unterstützt die einschlägige Jahresbewertung und Meldung. Einkauf, Bestandsänderungen, Produktzusammensetzung und lösemittelhaltige Ausgänge können relevant sein. Die Berechnungsmethode bestimmt der Fachbearbeiter. Die Frage der [Lösemittelbelastung am Arbeitsplatz](/de/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/) ist getrennt von der Stoffbilanz zu beurteilen.
 
 Arbeitsplatzmessungen beurteilen die inhalative Exposition. Spritzen, Mischen, Reinigen und manuelles Auftragen können unterschiedliche Bedingungen erzeugen. Hautkontakt ist gesondert zu betrachten.
 

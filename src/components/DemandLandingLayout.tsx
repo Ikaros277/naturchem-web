@@ -42,8 +42,8 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const hall = locale === "cs" && landing.slug === "mereni-nove-haly";
   const title = kolaudace ? "Měření pro kolaudaci"
     : hall ? "Měření nové výrobní haly" : landing.h1;
-  const intro = kolaudace ? "Hluk, osvětlení a pracovní prostředí podle požadavků Vašeho projektu a úřadu."
-    : hall ? "Rozsah měření navrhneme podle technologie, pracovišť a požadavku KHS."
+  const intro = kolaudace ? "Změříme hluk, osvětlení nebo pracovní prostředí v rozsahu podle Vašeho projektu a požadavku úřadu."
+    : hall ? "Pro novou výrobní halu navrhneme rozsah měření podle technologie, pracovišť a požadavku KHS."
     : splitLeadSentence(landing.intro)?.lead ?? stripRichText(landing.intro);
   const contactLabel = localNoise ? "Poptat měření hluku"
     : kolaudace ? "Poptat měření pro kolaudaci"
@@ -61,10 +61,10 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
           <h1 id="service-title" className={title.length > 38 ? styles.longTitle : undefined}>{title}</h1>
           <p className={styles.lead}>{intro}</p>
           <div className={styles.heroActions}>
-            <a href={contactHref} className={`button ${styles.inquiry}`}><span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">↗</span></a>
+            <a href={contactHref} className={`button ${styles.inquiry}`}><span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">→</span></a>
             <a href="#podklady" className={styles.textLink}>{ui.docs} <span aria-hidden="true">↓</span></a>
           </div>
-          {localNoise ? <a href={href("/sluzby/hlukove-studie")} className={styles.textLink} data-regional-study-link>Potřebujete hlukovou studii? <span aria-hidden="true">↗</span></a> : null}
+          {localNoise ? <a href={href("/sluzby/hlukove-studie")} className={styles.textLink} data-regional-study-link>Hlukové studie pro plánovaný provoz</a> : null}
           {landing.highlights?.length ? <ul className={styles.highlights}>{landing.highlights.map(item => <li key={item}>{item}</li>)}</ul> : null}
         </div>
         <div className={styles.photo}><HeroPhoto theme={theme} priority /><span className={styles.photoCaption}>{photo?.caption[locale] ?? title}</span></div>
@@ -72,7 +72,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     </section>
     <div className={styles.credentials}><div className={`container ${styles.credentialInner}`}>
       <p><span className={styles.seal} aria-hidden="true">✓</span>{category === "measurement" ? ui.lab : categoryLabel}</p>
-      <a href={href("/akreditace-autorizace-dokumenty")}>{blocks.credentials.link} <span aria-hidden="true">↗</span></a>
+      <a href={href("/akreditace-autorizace-dokumenty")}>{blocks.credentials.link}</a>
     </div></div>
     <div className={`container ${styles.body}`}>
       <section className={styles.overview} aria-labelledby="service-overview-heading">
@@ -81,17 +81,17 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
           <div className={styles.features}>{overview.map((section, index) => <div className={styles.feature} key={section.heading ?? index}>
             <ServiceIcon icon={index === 0 ? "process-rozsah" : "process-vystup"} variant="plain" size={26} />
             <div><h3>{section.heading}</h3><p>{splitLeadSentence(section.paragraphs[0] ?? "")?.lead ?? stripRichText(section.paragraphs[0] ?? "")}</p>
-              {locale === "cs" && section.nextStep ? <a href={href(section.nextStep.href)} className={styles.textLink} data-landing-next-step={section.nextStep.href}>{section.nextStep.label} <span aria-hidden="true">↗</span></a> : null}
+              {locale === "cs" && section.nextStep ? <a href={href(section.nextStep.href)} className={styles.textLink} data-landing-next-step={section.nextStep.href}>{section.nextStep.label}</a> : null}
             </div>
           </div>)}</div>
-          <a href={href(landing.serviceHref)} className={styles.textLink}>{docsChecklist && landing.serviceHref === "/sluzby/pracovni-prostredi" ? "Měření pracovního prostředí" : copy.generalServicePage} <span aria-hidden="true">↗</span></a>
+          <a href={href(landing.serviceHref)} className={styles.textLink}>{service?.title ?? copy.generalServicePage}</a>
           {hall ? <p className={styles.situations}>
             <a className={styles.textLink} href={href("/reference#reference-hala-pp")} data-landing-case-link="hala-pp">
-              Ukázka měření ve výrobním provozu <span aria-hidden="true">↗</span>
+              Ukázka měření ve výrobním provozu
             </a>
           </p> : null}
           {kolaudace ? <section className={styles.evidence} aria-labelledby="kolaudace-reference-title">
-            <p className={styles.eyebrow}>Jihočeský kraj · 2015</p>
+            <p className={styles.eyebrow}>Jihočeský kraj, 2015</p>
             <h3 id="kolaudace-reference-title">Měření osvětlení pro kolaudaci výrobní haly</h3>
             <p>V nové výrobní hale jsme před uvedením do provozu změřili umělé osvětlení. Zpracovali jsme protokol jako podklad ke kolaudaci.</p>
           </section> : null}
@@ -102,7 +102,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             <ul data-landing-docs-checklist>{docsSection.paragraphs.map(text => <li key={text}>{renderRichText(text)}</li>)}</ul>
             <p>{docsChecklist.note}</p>
           </> : docsSection ? docsSection.paragraphs.map(text => <p className={styles.docsParagraph} key={text}>{renderRichText(text)}</p>) : topic ? <p>{blocks.send[topic]}</p> : <p>{landing.intro}</p>}
-          <a href={contactHref} className={styles.panelCta}>{ui.inquiry}<span aria-hidden="true">↗</span></a><p className={styles.response}>{ui.responseFull}</p>
+          <a href={contactHref} className={styles.panelCta}>{contactLabel}</a><p className={styles.response}>{ui.responseFull}</p>
         </aside>
       </section>
       {locale === "cs" && landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci" ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
@@ -125,8 +125,8 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         </div>
         {landing.sources?.length ? <div className={styles.sources}><h3>{landing.sourcesHeading}</h3><ul>{landing.sources.map(source => <li key={source.href}><a href={source.href} target="_blank" rel="noreferrer">{source.label}</a>{source.description ? <p>{source.description}</p> : null}</li>)}</ul></div> : null}
       </section>
-      {landing.relatedLinks?.length ? <nav className={styles.related} aria-label={ui.related}><h2>{ui.related}</h2><ul>{landing.relatedLinks.map(item => <li key={item.href}><a href={href(item.href)}><ServiceIcon href={item.href} size={24} className={styles.relatedIcon} /><span className={styles.relatedTitle}>{item.label}</span><span className={styles.relatedArrow} aria-hidden="true">↗</span></a></li>)}</ul></nav> : null}
-      {landing.oboryHref ? <p><a href={href(landing.oboryHref)} className={styles.textLink}>{copy.relatedFacility} ↗</a></p> : null}
+      {landing.relatedLinks?.length ? <nav className={styles.related} aria-label={ui.related}><h2>{ui.related}</h2><ul>{landing.relatedLinks.map(item => <li key={item.href}><a href={href(item.href)}><ServiceIcon href={item.href} size={24} className={styles.relatedIcon} /><span className={styles.relatedTitle}>{item.label}</span></a></li>)}</ul></nav> : null}
+      {landing.oboryHref ? <p><a href={href(landing.oboryHref)} className={styles.textLink}>{copy.relatedFacility}</a></p> : null}
     </div>
   </main>;
 }

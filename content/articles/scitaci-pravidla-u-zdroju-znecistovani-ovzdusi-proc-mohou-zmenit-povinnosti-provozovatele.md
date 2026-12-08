@@ -37,7 +37,7 @@ Projektovaná kapacita vyjadřuje parametry navrženého zařízení. Skutečná
 
 ## Co znamená společné posouzení
 
-Sčítání může změnit zařazení a související požadavky, ale samo o sobě nepředstavuje fyzické sloučení zařízení. Jednotlivé technologie a výduchy musí zůstat jednoznačně popsány v povolení a evidenci. Podrobněji k emisím: [Vyjmenovaný zdroj: kdy potřebujete povolení](/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/).
+Sčítání může změnit zařazení a související požadavky, ale samo o sobě nepředstavuje fyzické sloučení zařízení. Jednotlivé technologie a výduchy musí zůstat jednoznačně popsány v povolení a evidenci. Pokud výsledek vede k novému zařazení, naváže posouzení [povolení a povinností vyjmenovaného zdroje](/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/).
 
 U návazných výrobních operací, oddělených ploch nebo různých druhů technologií je potřeba zohlednit konkrétní zákonné podmínky. Univerzální součet všech strojů v areálu by mohl vést k nesprávnému závěru.
 

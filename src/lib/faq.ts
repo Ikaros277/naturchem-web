@@ -136,7 +136,7 @@ export const faqCategories: FaqCategory[] = [
         paragraphs: [
           "Měření ověřuje skutečný stav v provozu nebo v chráněném prostředí. Studie obvykle hodnotí předpokládaný nebo modelovaný stav, například imisní příspěvky nebo hlukovou situaci. Odborný posudek hodnotí technické, emisní a provozní souvislosti zdroje nebo záměru a slouží jako odborný podklad pro povolování."
         ],
-        tip: "Nejste si jistí? Pošlete výzvu úřadu, popis provozu a přílohy. Rozlišíme měření, studii a posudek podle účelu výstupu."
+        tip: "Pošlete nám výzvu úřadu a stručný popis provozu. Podle požadavku Vám řekneme, zda připravit měření, studii nebo posudek."
       },
       {
         q: "Jsou výstupy použitelné pro úřady?",
@@ -191,7 +191,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Kdo může provádět jednorázové měření emisí?",
         paragraphs: [
-          "Jednorázové měření emisí může provádět pouze autorizovaná osoba v příslušném rozsahu. Při výběru dodavatele ověřte nejen termín, ale také rozsah autorizace a akreditovaných metod."
+          "Jednorázové měření emisí může provádět pouze autorizovaná osoba v příslušném rozsahu. Při objednání si ověřte, že autorizace a rozsah akreditovaných metod pokrývají Vaše zadání."
         ],
         legal: {
           summary:
@@ -258,7 +258,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Co znamená reprezentativní provoz při měření emisí?",
         paragraphs: [
-          "Reprezentativní provoz znamená, že zařízení při měření pracuje tak, aby výsledky odpovídaly běžnému nebo požadovanému provoznímu stavu. Nestačí, aby zdroj pouze běžel. Musí být zřejmé, při jakém výkonu, surovině, palivu, teplotě, zatížení nebo provozním režimu bylo měření provedeno.",
+          "Při reprezentativním měření odpovídá provoz zařízení běžnému nebo požadovanému stavu. Podle typu zdroje potřebujeme znát výkon, zatížení, palivo, suroviny nebo třeba teplotu. Z těchto údajů je patrné, ke kterým podmínkám se výsledek vztahuje.",
           "Pokud je technologie cyklická, dávková nebo proměnlivá, je nutné popsat, která část cyklu byla měřena a proč je pro dané hodnocení relevantní."
         ]
       },
@@ -367,7 +367,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Co když zaměstnanci používají respirátory nebo jiné OOPP?",
         paragraphs: [
           "OOPP jsou důležité, ale samy o sobě nenahrazují posouzení pracovního prostředí. Při hodnocení je potřeba rozlišit koncentraci škodliviny v pracovním ovzduší, technická a organizační opatření, větrání, délku expozice a skutečné používání ochranných prostředků.",
-          "U rizikovějších prací je vhodné doložit nejen měření, ale také systém ochrany zaměstnanců, školení, výběr vhodných OOPP a kontrolu jejich používání."
+          "U rizikovějších prací je vhodné doložit výsledky měření a způsob ochrany zaměstnanců: školení, výběr ochranných prostředků a kontrolu jejich používání."
         ]
       },
       {
@@ -651,7 +651,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Má smysl odborný posudek zpracovat ještě před jednáním s úřadem?",
         paragraphs: [
-          "Ano, zejména u složitějších nebo neobvyklých technologií. Předběžný odborný rozbor pomůže připravit technickou argumentaci, navrhnout rozumné emisní limity, četnost měření, provozní podmínky a rozsah podkladů. Provozovatel pak jedná s úřadem na základě dat a ne pouze obecného popisu technologie."
+          "U složitější nebo neobvyklé technologie může předběžné posouzení pomoci při jednání s úřadem. Připravíme údaje o zdroji a návrh provozních podmínek, emisních limitů, četnosti měření a rozsahu žádosti k projednání."
         ]
       },
       {

@@ -36,7 +36,7 @@ Der Betreiber muss weder Probenahme noch Laborberechnung selbst entwickeln. Ben�
 
 In Tschechien meldet der Betreiber den Termin mit gesetzlichem Vorlauf über ISPOP. Die autorisierte Person hat eine gesonderte Pflicht zur Ergebnisübermittlung. Administrative Vertretung ist ausdrücklich zu vereinbaren.
 
-Das Protokoll beschreibt Messbedingungen und Ergebnisse. Für Jahresemissionen können zusätzlich Betriebsdaten erforderlich sein. Weitere Hinweise: [Wann Emissionsmessungen erforderlich sind](/de/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
+Das Protokoll beschreibt Messbedingungen und Ergebnisse. Für Jahresemissionen können zusätzlich Betriebsdaten erforderlich sein. Wenn Sie das Messregime erst festlegen, prüfen Sie, [wann eine Emissionsmessung erforderlich ist](/de/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
 
 Wir übernehmen autorisierte Emissionsmessungen und erläutern Ergebnisse sowie relevante Folgeschritte.
 

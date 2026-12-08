@@ -39,11 +39,11 @@ Beleuchtungsanforderungen und die Bewertung visueller Belastung sind miteinander
 
 ## Messungen und Änderungen
 
-Das Gesundheitsschutzgesetz bestimmt Anforderungen an Akkreditierung oder Autorisierung der einschlägigen Messungen. Bei manchen Faktoren ist eine andere fachliche Bewertung erforderlich. Weitere Hinweise: [KHS-Anforderungen an Arbeitsplatzdaten](/de/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/).
+Das Gesundheitsschutzgesetz bestimmt Anforderungen an Akkreditierung oder Autorisierung der einschlägigen Messungen. Bei manchen Faktoren ist eine andere fachliche Bewertung erforderlich. Bei einer [Anforderung der Hygienebehörde KHS](/de/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/) richtet sich die Auswahl der Daten nach der jeweiligen Fragestellung.
 
-Neue Materialien, Maschinen oder längere Schichten können ältere Unterlagen verändern. Vergleichbarkeit und gegebenenfalls vorgeschriebene Wiederholungsmessungen sind zu prüfen. Weitere Hinweise: [Neue Technik: Arbeitseinstufung überprüfen](/de/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/).
+Neue Materialien, Maschinen oder längere Schichten können ältere Unterlagen verändern. Vergleichbarkeit und gegebenenfalls vorgeschriebene Wiederholungsmessungen sind zu prüfen. Bei [geänderter Technik](/de/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/) prüfen Sie, auf welche Tätigkeiten die bisherigen Ergebnisse noch übertragbar sind.
 
-Wir übernehmen Arbeitsplatzmessungen und erläutern ihre Bedeutung für Tätigkeit und Einstufungsunterlagen. Weitere Hinweise: [Vibrationen bei der Arbeit](/de/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/).
+Wir übernehmen Arbeitsplatzmessungen und erläutern ihre Bedeutung für Tätigkeit und Einstufungsunterlagen. Bei Werkzeugen und Fahrzeugen kann es darauf ankommen, die [Vibrationen während der Arbeit](/de/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) zu beurteilen.
 
 [Arbeitsplatzmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
 

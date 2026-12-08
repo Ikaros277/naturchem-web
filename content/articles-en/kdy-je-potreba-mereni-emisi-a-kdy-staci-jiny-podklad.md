@@ -47,7 +47,7 @@ Missing access or a suitable measurement point is a technical issue to resolve; 
 
 Scheduling also needs to allow for advance notification through ISPOP and representative operation. The authorised organisation will define the measurement method and necessary cooperation.
 
-We review your source conditions and arrange emission testing or the relevant specialist document. Related guidance: [Emission testing: operator information](/en/poradna/priprava-na-mereni-emisi/).
+We review your source conditions and arrange emission testing or the relevant specialist document. If a test is due, see what to arrange [before the emission measurement visit](/en/poradna/priprava-na-mereni-emisi/).
 
 [Emission measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Emission measurements](/en/sluzby/mereni-emisi/).
 

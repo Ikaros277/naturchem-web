@@ -34,7 +34,7 @@ Fehlende Aufzeichnungen, technische Mängel und Genehmigungsfragen benötigen un
 
 Ungünstige Messergebnisse oder Ausfälle der Abgasreinigung können besondere Pflichten auslösen. Ursache, Bescheid und einschlägige Meldepflichten bestimmen die Reaktion. Eine allgemeine Frist für sämtliche Störungen wäre unzutreffend.
 
-Wir prüfen Luftreinhalteunterlagen, erstellen erforderliche Aktualisierungen und übernehmen autorisierte Emissionsmessungen. Der Umfang folgt Quelle und Behördenanforderung. Weitere Hinweise: [Betriebsvorschriften für Emissionsquellen](/de/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
+Wir prüfen Luftreinhalteunterlagen, erstellen erforderliche Aktualisierungen und übernehmen autorisierte Emissionsmessungen. Der Umfang folgt Quelle und Behördenanforderung. Wenn sich Technik oder Betriebsweise geändert haben, prüfen Sie die [vorliegende Betriebsvorschrift](/de/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/) auf Aktualität.
 
 [Betriebsgenehmigungen anfragen](/de/kontakt/#poptavkovy-formular) · [Betriebsgenehmigungen](/de/sluzby/povoleni-provozu/).
 

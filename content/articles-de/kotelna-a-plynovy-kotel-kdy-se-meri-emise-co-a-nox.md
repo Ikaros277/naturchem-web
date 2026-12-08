@@ -35,7 +35,7 @@ Kohlenmonoxid und Stickoxide können relevante Schadstoffe sein. Grenzwerte und 
 | Anderer Brennstoff | Bedingungen und Ermittlungsverfahren |
 | Andere Abgasführung | Dokumentation und Messzugang |
 
-Eine Wartungs-Abgasanalyse unterstützt die Einstellung des Kessels. Zweck und Befugnis unterscheiden sich von gesetzlich geforderten autorisierten Emissionsmessungen. Weitere Hinweise: [Gaskesselanlagen: Emissionen und Bescheid](/de/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/).
+Eine Wartungs-Abgasanalyse unterstützt die Einstellung des Kessels. Zweck und Befugnis unterscheiden sich von gesetzlich geforderten autorisierten Emissionsmessungen. Welche Angaben für die [Genehmigung und Messung an Gaskesselanlagen](/de/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/) eine Rolle spielen, hängt von der Anlage ab.
 
 Wir klären Ihre Anforderungen und übernehmen passende Messungen, Berechnungen und Unterlagen.
 

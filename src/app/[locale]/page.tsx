@@ -64,7 +64,7 @@ export default async function Home({ params }: Props) {
         ariaLabel={messages.homeHero.ariaLabel}
         pillarsAriaLabel={messages.homeHero.pillarsAria}
         locale={locale}
-        credential={`${trustItems[0]} · ${trustItems[1]}`}
+        credential={`${trustItems[0]} (${trustItems[1]})`}
       />
 
       <HomeSituationPaths locale={locale} />
@@ -85,7 +85,7 @@ export default async function Home({ params }: Props) {
 
       <div className={`${styles.container} ${styles.clients}`}>
         <a href={link("/reference#zakaznici")} className={styles.clientsLabel}>
-          {messages.home.clientsTitle} <span aria-hidden="true">↗</span>
+          {messages.home.clientsTitle}
         </a>
         <div className={styles.clientLogos}>
           {referenceClients.slice(0, 5).map((client) => (
@@ -114,10 +114,10 @@ export default async function Home({ params }: Props) {
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
                 <h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji</h3>
-                <p>{`Měření a studie v celém kraji · ${company.labAddress.street}, ${company.labAddress.city}`}</p>
+                <p>{`Měříme a zpracováváme studie v celém kraji. Laboratoř najdete na adrese ${company.labAddress.street}, ${company.labAddress.city}.`}</p>
               </div>
               <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>
-                Měření hluku v Českých Budějovicích <span aria-hidden="true">↗</span>
+                Měření hluku v Českých Budějovicích
               </a>
             </aside>
           ) : null}

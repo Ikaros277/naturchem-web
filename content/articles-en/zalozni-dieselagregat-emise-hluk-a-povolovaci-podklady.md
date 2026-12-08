@@ -31,7 +31,7 @@ A study can support siting and design. Measurement may verify actual operation w
 
 ## Operating purpose and exceptions
 
-Emergency operation, testing and other uses must be distinguished. MŽP's February 2026 interpretation also addresses defined balancing-reserve services; they are not automatically excluded from backup status in every case. Related guidance: [Backup generators: hours and exception rules](/en/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/).
+Emergency operation, testing and other uses must be distinguished. MŽP's February 2026 interpretation also addresses defined balancing-reserve services; they are not automatically excluded from backup status in every case. The guide to [operating hours and exceptions for backup generators](/en/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/) explains what to check in the records.
 
 Applicable hour thresholds and other conditions should be assessed together with the permit. Keeping suitable operating records is important.
 

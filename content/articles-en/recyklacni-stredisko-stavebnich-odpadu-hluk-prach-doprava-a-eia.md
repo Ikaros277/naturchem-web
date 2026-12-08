@@ -14,9 +14,9 @@ Construction-waste recycling can affect its surroundings through crushing, scree
 
 ## Permits in Czechia
 
-The Waste Act generally requires regional-authority permission for waste-treatment facilities, subject to its defined exceptions. The permit includes operating conditions and rules. Related guidance: [Waste facilities: permits and operating duties](/en/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/).
+The Waste Act generally requires regional-authority permission for waste-treatment facilities, subject to its defined exceptions. The permit includes operating conditions and rules. The overview of [waste facility permits](/en/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/) describes other documents used in that procedure.
 
-Construction-material recycling lines with design output of at least **25 m³ per day** are listed under air source code 5.11. The actual technology determines the relevant classification. Related guidance: [Bulk material handling: source code 12.1](/en/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
+Construction-material recycling lines with design output of at least **25 m³ per day** are listed under air source code 5.11. The actual technology determines the relevant classification. Where the site has a separate storage or loading area, consider the question of [bulk material handling under code 12.1](/en/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
 
 EIA requirements follow the project's category, capacity and other statutory conditions. Mobile equipment alone does not determine that no assessment or permit is required.
 
@@ -29,7 +29,7 @@ EIA requirements follow the project's category, capacity and other statutory con
 | Storage | Exposed surfaces and wind |
 | Traffic | Vehicle numbers, routes and roads |
 
-A noise study can compare layout and operating options. A dispersion study addresses effects on ambient air where required. Related guidance: [Construction dust: duties and control options](/en/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
+A noise study can compare layout and operating options. A dispersion study addresses effects on ambient air where required. For work outside the permanent site, check the separate guidance on [construction dust and control measures](/en/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
 
 ## Expanding an existing site
 

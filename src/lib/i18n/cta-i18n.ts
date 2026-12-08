@@ -32,8 +32,8 @@ export function getPageCtaPresets(locale: Locale): Record<string, PageCtaStripPr
     return {
       contact: {
         text: isDe
-          ? "Keine Antwort gefunden? Senden Sie Ihre Frage oder Unterlagen direkt."
-          : "Didn't find an answer? Send your question or documents directly.",
+          ? "Nennen Sie die Messung oder Unterlage, die Sie brauchen, und beschreiben Sie kurz das Vorhaben."
+          : "Tell us which measurement or document you need and what the work is for.",
         primaryLabel: isDe ? "NATURCHEM kontaktieren" : "Contact NATURCHEM",
         primaryHref: contactFormHref
       },
@@ -53,8 +53,8 @@ export function getPageCtaPresets(locale: Locale): Record<string, PageCtaStripPr
       },
       accreditation: {
         text: isDe
-          ? "Unsicher, ob Ihr Fall von der Akkreditierung abgedeckt ist? Senden Sie eine Quelle oder Projektbeschreibung — wir antworten."
-          : "Not sure whether your case is covered by accreditation? Send a source or project description — we will respond.",
+          ? "Nennen Sie die Emissionsquelle, den Arbeitsplatz und die zu messenden Stoffe oder Faktoren. Wir prüfen, welche Leistungen von unserer Akkreditierung oder Autorisierung abgedeckt sind."
+          : "Describe the source or workplace and list the substances or factors to measure. We can confirm which work is covered by our accreditation or authorisations.",
         primaryLabel: isDe ? "NATURCHEM kontaktieren" : "Contact NATURCHEM",
         primaryHref: contactFormHref,
         secondaryLabel: isDe ? "Alle Leistungen" : "All services",
@@ -62,8 +62,8 @@ export function getPageCtaPresets(locale: Locale): Record<string, PageCtaStripPr
       },
       cooperation: {
         text: isDe
-          ? "Brauchen Sie Beratung zum Umfang von Messungen, Studien oder Dokumentation? Schreiben Sie uns — wir schlagen die nächsten Schritte vor."
-          : "Need advice on the scope of measurements, studies or documentation? Write to us — we will propose next steps.",
+          ? "Senden Sie uns eine kurze Projektbeschreibung. Wir besprechen, welche Messungen oder Studien Sie brauchen und welche Unterlagen schon vorliegen."
+          : "Send us a short project brief. We will discuss which measurements or studies you need and which documents you already have.",
         primaryLabel: isDe ? "NATURCHEM kontaktieren" : "Contact NATURCHEM",
         primaryHref: contactFormHref,
         secondaryLabel: isDe ? "Alle Leistungen" : "All services",
@@ -87,22 +87,22 @@ export function getPageCtaPresets(locale: Locale): Record<string, PageCtaStripPr
       },
       reference: {
         text: isDe
-          ? "Haben Sie einen ähnlichen Betrieb oder eine Behördenanforderung? Senden Sie eine Aufforderung, Genehmigung oder kurze Beschreibung — wir schlagen Umfang und Termin vor."
-          : "Have a similar operation or authority requirement? Send a notice, permit or brief description — we will propose scope and timing.",
+          ? "Wenn eines der Beispiele zu Ihrer Anfrage passt, verweisen Sie darauf und beschreiben Sie Ihren Standort und Betrieb."
+          : "If one of these projects resembles your own, mention it and tell us about your site and operation.",
         primaryLabel: isDe ? "Unterlagen zur Prüfung senden" : "Send documents for review",
         primaryHref: contactUrl("Nejsem si jistý")
       },
       sectorIndex: {
         text: isDe
-          ? "Senden Sie eine kurze Betriebsbeschreibung, Technologie, Behördenanforderung oder Projektdokumentation. Wir klären, ob Messungen, Studien, Gutachten, Betriebsanweisungen oder andere Unterlagen erforderlich sind."
-          : "Send a brief operation description, technology, authority requirement or project documentation. We will determine whether measurements, studies, expert reports, operating rules or other documents are needed.",
+          ? "Beschreiben Sie Ihren Betrieb und die Unterlage, die Sie benötigen. Bei einem neuen Vorhaben hilft auch ein Lageplan."
+          : "Describe your operation and the report or document you need. For a new project, a site plan is useful too.",
         primaryLabel: isDe ? "Unterlagen zur Prüfung senden" : "Send documents for review",
         primaryHref: contactUrl("Nejsem si jistý")
       },
       sectorDetail: {
         text: isDe
-          ? "Senden Sie eine kurze Betriebsbeschreibung, Technologie oder Behördenanforderung. Wir schlagen den passenden Umfang von Messungen, Studien oder Dokumentation vor."
-          : "Send a brief operation description, technology or authority requirement. We will propose the right scope of measurements, studies or documentation.",
+          ? "Beschreiben Sie die Anlage und den Anlass Ihrer Anfrage. Bei Änderungen eines bestehenden Betriebs fügen Sie die Genehmigung oder das Schreiben der Behörde bei."
+          : "Describe the equipment and the reason for your inquiry. If you are changing an existing operation, attach the relevant permit or authority notice.",
         primaryLabel: isDe ? "Unterlagen zur Prüfung senden" : "Send documents for review",
         primaryHref: contactUrl("Nejsem si jistý"),
         secondaryLabel: isDe ? "Alle Betriebe" : "All industries",
@@ -110,31 +110,31 @@ export function getPageCtaPresets(locale: Locale): Record<string, PageCtaStripPr
       },
       typicalOrders: {
         text: isDe
-          ? "Benötigen Sie Messungen, eine Studie oder Schulung? Senden Sie eine kurze Betriebsbeschreibung oder eine Behördenaufforderung."
-          : "Need measurements, a study or training? Send a brief operation description or authority notice.",
+          ? "Wenn sich Ihre Frage in einem Beispiel wiederfindet, nennen Sie den betroffenen Betrieb oder Arbeitsplatz und eine etwaige Frist der Behörde."
+          : "If an example fits your situation, tell us which operation or work area it concerns and whether an authority has set a deadline.",
         primaryLabel: globalCta,
         primaryHref: contactFormHref
       },
       poradna: {
         text: isDe
-          ? "Senden Sie einen Bescheid, eine Aufforderung oder eine kurze Beschreibung. Auf Basis Ihrer Unterlagen schlagen wir die nächsten Schritte vor."
-          : "Send a decision, notice or brief description. Based on your documents we will propose next steps.",
+          ? "Bei einer Frage zum eigenen Betrieb können Sie das betreffende Protokoll, den Bescheid oder die Anforderung der Behörde mitsenden."
+          : "For a question about your own site, share the relevant measurement report, permit or request from an authority.",
         primaryLabel: isDe ? "NATURCHEM kontaktieren" : "Contact NATURCHEM",
         primaryHref: contactFormHref
       },
       equipment: {
         text: isDe
-          ? "Möchten Sie prüfen, ob wir Geräte für Ihren Parameter oder Ihre Quelle haben? Nennen Sie die Messart oder fügen Sie eine Behördenaufforderung bei."
-          : "Need to verify we have equipment for your parameter or source? Write the measurement type or attach an authority notice.",
-        primaryLabel: isDe ? "Geräteverfügbarkeit prüfen" : "Check equipment availability",
+          ? "Nennen Sie den Stoff oder Faktor, den Sie in Ihrem Betrieb prüfen möchten, und den Ort der Messung."
+          : "For measurements at your site, tell us which substance or factor you need to check and where.",
+        primaryLabel: isDe ? "Messung anfragen" : "Request a measurement",
         primaryHref: contactUrl("Nejsem si jistý"),
         secondaryLabel: isDe ? "Akkreditierung und Laborumfang" : "Accreditation & lab scope",
         secondaryHref: link("/akreditace-autorizace-dokumenty")
       },
       sales: {
         text: isDe
-          ? "Interesse an einem Gerät oder Zubehör aus unserem Angebot? Nennen Sie Gerätetyp, Parameter oder senden Sie eine Anfrage — wir erstellen ein Angebot."
-          : "Interested in an instrument or accessory from our range? Send the product type, parameters or your inquiry — we will prepare a quote.",
+          ? "Nennen Sie den Gerätetyp oder die Messaufgabe. Daraus erstellen wir ein Angebot für das Gerät und passendes Zubehör."
+          : "Send the instrument model or describe the measurement. We can quote for the instrument and suitable accessories.",
         primaryLabel: isDe ? "Gerät anfragen" : "Request a quote",
         primaryHref: contactCategoryUrl("pristroj"),
         secondaryLabel: isDe

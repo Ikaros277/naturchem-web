@@ -39,7 +39,7 @@ Překročení podmínek pro výpočet může změnit způsob zjišťování emis
 
 ## Proč vést průkaznou evidenci
 
-Provozovatel potřebuje doložit skutečné využití agregátu včetně zkoušek a mimořádných chodů. Je užitečné rozlišovat důvody spuštění a uchovávat údaje z řídicího systému i servisní dokumentaci. K posouzení hluku: [Dieselagregát: emise, hluk a umístění](/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/).
+Provozovatel potřebuje doložit skutečné využití agregátu včetně zkoušek a mimořádných chodů. Je užitečné rozlišovat důvody spuštění a uchovávat údaje z řídicího systému i servisní dokumentaci. Stejný přehled zkoušek pomůže při [posouzení hluku a umístění agregátu](/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/), zejména pokud mohou běžet i v noci.
 
 Způsob stanovení provozních hodin upravuje vyhláška. Zvlášť se posuzují podmínky uvádění do provozu a odstavování; jejich vymezení musí odpovídat provozní dokumentaci a právním pravidlům.
 

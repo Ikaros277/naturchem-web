@@ -1,5 +1,5 @@
 ---
-headingIds: {"Měření emisí a posouzení vlivu na okolí":"kapitola-jak-vam-pomuzeme"}
+headingIds: {"Měření emisí a posouzení vlivu na okolí":"kapitola-jak-vam-pomuzeme","Změny výduchu, plochy a režimu zdroje":"kapitola-bezne-situace"}
 headingAliases: {"kapitola-proc-je-rozdil-mezi-emisemi-a-imisemi-dulezity":"kapitola-zakladni-rozdil","kapitola-emise-ze-zdroje":"kapitola-zakladni-rozdil","kapitola-imise-v-okoli":"kapitola-zakladni-rozdil","kapitola-rozptylovy-model":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-imisni-limity":"kapitola-co-musi-resit-provozovatel","kapitola-pozadove-znecisteni":"kapitola-co-musi-resit-provozovatel","kapitola-prispevek-zameru":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-proc-nestaci-splnit-emisni-limit":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-priklady-z-praxe":"kapitola-bezne-situace","kapitola-jake-podklady-jsou-potreba":"kapitola-bezne-situace","kapitola-nejcastejsi-chyby":"kapitola-bezne-situace","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/emise-imise.webp"
 title: "Emise a imise: co znamenají pro provozovatele"
@@ -40,7 +40,7 @@ Protokol z výduchu říká, jaká byla při provozu filtrace koncentrace prachu
 
 Pokud někdo upozorní na prach u budovy, poznamenejte místo, čas a souběžné činnosti v areálu. Mohou být relevantní komunikace a volná manipulace, které protokol z jediného výduchu nepokrývá.
 
-## Běžné situace
+## Změny výduchu, plochy a režimu zdroje
 
 **Změníte polohu výduchu.** I při stejných emisích se může změnit jejich šíření. Je vhodné posoudit dopad na původní studii a povolení.
 

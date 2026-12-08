@@ -38,7 +38,7 @@ U střešního zařízení může být významné vyšší podlaží. Ve dvoře 
 
 ## Co znamená nejistota
 
-Nejistota se u měření zohledňuje způsobem stanoveným příslušnými předpisy a metodikou. Není obecnou rezervou, kterou lze libovolně odečíst od každého čísla. Výpočtovou studii a protokol z měření je také třeba v tomto ohledu odlišovat.
+V protokolu hledejte nejistotu měření a způsob, jak ji laboratoř podle předpisu a metodiky použila při hodnocení výsledku. V hlukové studii si místo toho všímejte vstupních údajů a podmínek výpočtu. Obě části pomáhají posoudit spolehlivost závěru, ale údaje z nich mají rozdílný význam.
 
 Při výsledku blízko limitu je vhodné požádat zpracovatele o vysvětlení rozhodovacího pravidla a významu závěru pro provoz.
 

@@ -7,7 +7,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Lärmstudien für KHS, Baubehörde und UVP: Betriebsgelände, HVAC, Wärmepumpen und Verkehr. Wir beraten, wann eine Studie genügt und wann eine Lärmmessung nötig ist.",
     intro:
-      "Hat die Hygienestation (**KHS**) oder die Baubehörde eine **Lärmstudie** verlangt, oder sind Sie unsicher, ob eine Studie genügt oder eine Messung nötig ist? Wir berechnen den Lärm von Technologien, Betriebsgelände, Verkehr, HVAC oder Wärmepumpen und empfehlen ein Vorgehen nach der Anforderung der Behörde.",
+      "Wir berechnen, wie sich der Lärm von Anlagen, Verkehr oder dem gesamten Betriebsgelände auf die Umgebung auswirkt. Liegt Ihnen eine Anforderung der regionalen Hygienebehörde (**KHS**) oder der Baubehörde vor, klären wir mit Ihnen, ob eine **Lärmstudie** oder eine Messung gefragt ist.",
     contactService: "Hlukové studie",
     faqCategoryId: "hluk",
     scope: [
@@ -73,7 +73,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Gutachterliche Gutachten nach dem Luftschutzgesetz für Quellen, Technologien, betriebliche Änderungen und Genehmigungsverfahren.",
     intro:
-      "Hat die Gebietskörperschaft ein **Gutachten** für eine Quellen- oder Technologieänderung angefordert? Wir erstellen Gutachten nach dem Luftschutzgesetz – im Zusammenhang mit Emissionsmessungen und **Betriebsgenehmigungen**.",
+      "Wir erstellen **Fachgutachten zur Luftreinhaltung** für neue stationäre Emissionsquellen und Änderungen an bestehenden Anlagen. Dabei berücksichtigen wir vorliegende Emissionsmessungen und Auflagen der Betriebsgenehmigung.",
     contactService: "Odborné posudky",
     faqCategoryId: "eia",
     scope: [
@@ -129,7 +129,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Erstellung und Aktualisierung von Betriebshandbüchern für stationäre Luftschadstoffquellen für Betreiber und regionale Behörden.",
     intro:
-      "Gibt die **Betriebsanleitung** nach einer Filterung, Brennstoff- oder Kapazitätsänderung nicht mehr den tatsächlichen Betrieb wieder? Wir erstellen ein neues Handbuch oder eine Überarbeitung – abgestimmt auf die **Genehmigung** und **Emissionsmessungen**.",
+      "Wir erstellen die **Betriebsvorschrift** für Ihre Emissionsquelle oder überarbeiten die vorhandene Fassung, etwa bei einem Filterumbau oder Brennstoffwechsel. Maßgeblich sind der tatsächliche Betrieb, die Genehmigung und die Vorgaben für die Emissionsmessung.",
     contactService: "Provozní řády",
     faqCategoryId: "eia",
     scope: [
@@ -185,7 +185,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Unterstützende Dokumentation für integrierte Genehmigungen, IPPC-Änderungen und fachmännische Koordination von Messungen, Studien und Betriebsdokumentationen.",
     intro:
-      "Ändern Sie eine Anlage mit **integrierter Genehmigung**? Wir konsolidieren Messungen, Studien und Betriebsvorgaben für **IPPC**-Verfahren oder eine Genehmigungsänderung.",
+      "Wir erstellen den Antrag auf eine **integrierte Genehmigung (IPPC)** oder auf deren Änderung und können ihn für Sie einreichen. Dazu stimmen wir die Fachunterlagen, Messungen und Betriebsdaten aufeinander ab.",
     contactService: "IPPC a integrovaná povolení",
     faqCategoryId: "eia",
     scope: [
@@ -241,7 +241,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "UVP-Projektanmeldung, Gutachteranhänge und Koordination der Dokumentation für Prüfverfahren und Folgegenehmigungen.",
     intro:
-      "Bereiten Sie ein Projekt mit Auswirkungen auf die Umwelt vor? Wir bereiten die **UVP**-Benachrichtigung vor und bündeln die Dokumentation zu **Luftqualität**, Lärm und Verkehr in einem Dokument.",
+      "Wir erstellen die Vorhabensanzeige für die **Umweltverträglichkeitsprüfung (UVP; in Tschechien EIA)**. Die Unterlagen zu Luftqualität, Lärm und Verkehr beziehen sich auf dieselbe Vorhabensvariante.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -297,7 +297,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "ISPOP, konsolidierte Betriebsaufzeichnungen und jährliche Berichterstattung für Quellenbetreiber im Zusammenhang mit Emissionsmessungen und Betriebsgenehmigungen.",
     intro:
-      "Steht die jährliche **ISPOP**-Berichterstattung bevor oder ist eine behördliche Inspektion fällig? Wir vergleichen **konsolidierte Aufzeichnungen** mit **Emissionsmessungen**, Genehmigungen und dem tatsächlichen Betrieb.",
+      "Wir erstellen den **jährlichen Betriebsbericht** zur Luftreinhaltung und können ihn für Sie im tschechischen Meldeportal **ISPOP** einreichen. Die Angaben gleichen wir mit Emissionsmessungen, Genehmigungen und Betriebsdaten ab.",
     contactService: "ISPOP",
     faqCategoryId: "ispop",
     scope: [
@@ -416,7 +416,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Überprüfung von Sicherheitsdatenblättern, Kennzeichnung von chemischen Stoffen und Gemischen, Etiketten, internen Behältern und Links zu Gesundheit und Sicherheit am Arbeitsplatz.",
     intro:
-      "**Sicherheitsdatenblätter** müssen der Lagerung und Handhabung der Stoffe vor Ort entsprechen. Wir überprüfen die Dokumentation und **Kennzeichnung** und schlagen bei Lücken Überarbeitungen vor.",
+      "Wir erstellen neue **Sicherheitsdatenblätter** und überarbeiten vorhandene Unterlagen. Wir prüfen auch die Kennzeichnung und berücksichtigen, wie Sie die Stoffe im Betrieb verwenden.",
     contactService: "Bezpečnostní listy",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -472,7 +472,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Praktische Hilfestellungen zum Umgang mit chemischen Stoffen im Betrieb, Lagerung, Kennzeichnung, Regeln für Mitarbeiter und Links zum Arbeitsschutz.",
     intro:
-      "Wir bewerten **chemische Stoffe** am Ort der Lagerung, Umfüllung und Verwendung. Wir bereiten Regeln für Schichtleiter vor, die auf der tatsächlichen **Handhabung** basieren und nicht nur auf Inventartabellen.",
+      "Wir prüfen, wo Ihre Beschäftigten **chemische Stoffe** lagern, umfüllen und verwenden. Aus den tatsächlichen Abläufen leiten wir Regeln ab, die Ihre Schichtleitung anwenden kann.",
     contactService: "Chemické látky v provozu",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -528,7 +528,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Akkreditierte Schwingungsmessung an Arbeitsplätzen für Berufseinstufung, Arbeitssicherheit und KHS-Anforderungen. Handwerkzeuge, Maschinen, Transportgeräte.",
     intro:
-      "**Stelleneinstufung** oder eine **KHS**-Anfrage zum Thema Vibrationen? Wir messen die Exposition an Werkzeugen und Maschinen auf der Grundlage tatsächlicher Abläufe – Bericht für KHS sowie **Arbeitsschutz**.",
+      "Wir messen **Hand-Arm- und Ganzkörpervibrationen** während der Arbeit. Der Messbericht dient der Einstufung der Tätigkeiten, dem Arbeitsschutz oder als Unterlage für die regionale Hygienebehörde (**KHS**).",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -584,7 +584,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Messung von Kunst- und Tageslicht am Arbeitsplatz und im Außenbereich. Unterlagen für KHS, Berufseinstufung, Arbeitssicherheit und Prüfung der künstlichen Außenbeleuchtung.",
     intro:
-      "Belegungsgenehmigung, **KHS**-Anfrage oder neuer Arbeitsplatz? Wir messen Kunst- und Tageslichtbeleuchtung innen sowie **künstliche Außenbeleuchtung** — Leistung für KHS, **Berufseinstufung** und Arbeitssicherheit.",
+      "Wir messen Tageslicht und künstliche Beleuchtung in Innenräumen sowie künstliche Beleuchtung im Freien. Der Bericht hält die Messbedingungen und Ergebnisse fest, etwa für die Beurteilung von Arbeitsplätzen oder eine Bauabnahme in Tschechien.",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -644,7 +644,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Messung mikroklimatischer Bedingungen an Arbeitsplätzen: Temperatur, Luftfeuchtigkeit, Luftbewegung. Dokumentation für KHS und Stellenkategorisierung.",
     intro:
-      "**Thermische Belastung**, **KHS**-Anforderung oder Lüftungswechsel? Wir messen Temperatur, Luftfeuchtigkeit und Luftbewegung im realen Betrieb – Bericht für KHS und **Berufseinstufung**.",
+      "Wir messen Temperatur, Luftfeuchtigkeit und Luftströmung während des Betriebs. Je nach Auftrag dient der Bericht der Einstufung von Tätigkeiten, dem Arbeitsschutz oder als Unterlage für die regionale Hygienebehörde (**KHS**).",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -705,7 +705,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Autorisierte Messung von Wärme- und Kältebelastung am Arbeitsplatz: mikroklimatische Parameter, Arbeitsklasse und zulässige Arbeitszeiten. Unterlagen für Hygienestation und Berufseinstufung.",
     intro:
-      "Fordert die **Hygienestation** eine Beurteilung der **Wärme- oder Kältebelastung**? Wir messen mikroklimatische Parameter im realen Betrieb — Bericht mit **Arbeitsklasse** und Empfehlungen zu zulässigen Arbeitszeiten.",
+      "Bei der Beurteilung der **Wärme- oder Kältebelastung** berücksichtigen wir das Raumklima, die körperliche Belastung und die Aufenthaltsdauer. Der Bericht dient der Bestimmung der Arbeitsklasse und der zulässigen Expositionsdauer.",
     contactService: "Měření tepelné a chladové zátěže",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -827,7 +827,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Akustische Gutachten und Gutachten zu Geräuschen aus Technologien, Technikräumen und Gebäudeumbauten mit Prozessbetrieb. Dokumentation für Baugenehmigung und KHS.",
     intro:
-      "Sie benötigen eine **akustische Begutachtung** für einen Technikraum oder die Technik innerhalb eines Gebäudes? Wir bewerten Lärm für **Baugenehmigungen** und **KHS** – ein anderer Umfang als eine Nachbarschaftslärmstudie für ein Projekt.",
+      "Wir begutachten Geräusche von Technikräumen und Anlagen innerhalb von Gebäuden, zum Beispiel für eine Baugenehmigung oder die regionale Hygienebehörde (**KHS**). Geht es um die Auswirkungen auf die Umgebung, erstellen wir eine Lärmstudie nach dem jeweiligen Auftrag.",
     contactService: "Měření hluku a akustika",
     faqCategoryId: "hluk",
     scope: [
@@ -883,7 +883,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Immissions- und Lärmmodellierungsberechnungen für Projekte, Betriebsänderungen und Technologievarianten. Dokumentation für Ausbreitungs- und Lärmstudien.",
     intro:
-      "Sie müssen schnell Stapel-, Technikraum- oder Transportvarianten vergleichen? Wir führen **Immissions**- und **Lärmmodellierungsberechnungen** durch – Dokumentation für eine Studie, **UVP** oder Behördenberatung.",
+      "Wir berechnen **Luftschadstoffimmissionen** und **Lärm**, um etwa Abluftführungen, Aufstellorte oder Verkehrsvarianten zu vergleichen. Die Ergebnisse bereiten wir für das Projekt, eine Studie oder die Abstimmung mit der Behörde auf.",
     contactService: "Rozptylové studie",
     faqCategoryId: "studie",
     scope: [
@@ -939,7 +939,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Integrierte Immissions- und Lärmbewertung für Investitionsvorhaben, Betriebsänderungen und UVP. Streuung, Rauschen und Varianten in einem Prozess.",
     intro:
-      "Beeinflusst ein Projekt sowohl die **Luftqualität** als auch den **Lärm**? Wir erstellen eine integrierte Bewertung mit denselben Daten – konsistente Dokumentation für **UVP**, die Gebietskörperschaft und KHS.",
+      "Für die Bewertung von **Luftqualität** und **Lärm** verwenden wir dieselben Angaben zu Betrieb, Kapazität und Verkehr. Wir bereiten die Ergebnisse für das Vorhaben, die **UVP** oder die zuständigen Behörden auf.",
     contactService: "Rozptylové studie",
     faqCategoryId: "studie",
     scope: [
@@ -995,7 +995,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Dokumentation zur Erteilung oder Änderung einer Betriebserlaubnis für eine stationäre Quelle. Messungen, Gutachten, Betriebshandbücher und Behördenkontakte.",
     intro:
-      "Befassen Sie sich mit der Erteilung oder Änderung einer **Quellenbetriebserlaubnis**? Wir schlagen den Umfang der **Emissionsmessungen**, Beurteilungen und **Betriebsanweisungen** je nach Technologietyp und regionalen behördlichen Anforderungen vor.",
+      "Wir erstellen den Antrag auf **Betriebsgenehmigung** für eine stationäre Emissionsquelle oder auf Änderung einer bestehenden Genehmigung. Wir klären, welche Messungen und Fachunterlagen erforderlich sind, und können den Antrag für Sie einreichen.",
     contactService: "Odborné posudky",
     faqCategoryId: "eia",
     scope: [
@@ -1051,7 +1051,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Sachverständigendokumentation für UVP-Prüfverfahren. Technische Inputs, Koordination von Messungen und Studien für den Investor und UVP-Praktiker.",
     intro:
-      "Befindet sich ein Projekt im **UVP-Prüfungsverfahren**? Wir liefern termingerecht technische Inputs aus **Messungen** und **Studien** – in einer für den UVP-Anwender nutzbaren Form.",
+      "Für die **Vorprüfung zur Umweltverträglichkeitsprüfung (UVP)** liefern wir Mess- und Studienergebnisse an die Fachleute, die die Vorhabensanzeige erstellen. Den Umfang stimmen wir auf das Projekt und die zu untersuchenden Auswirkungen ab.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -1107,7 +1107,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Technische Anhänge für Investoren und Planer: Ausbreitung, Lärm, Emissionen, Transport und Links zu Genehmigungen und UVP.",
     intro:
-      "Entscheiden Sie sich für den Technologiestandort, bevor Sie ihn den Behörden vorlegen? Für den Investor und Planer erstellen wir **technische Anhänge** zu **Immissionen**, **Lärm** und Verkehr.",
+      "Wir erstellen für Investoren und Planer Fachunterlagen zu **Luftqualität, Lärm und Verkehr**. Studien, Messungen und Betriebsangaben stimmen wir auf dieselbe Projektgrundlage ab.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -1163,7 +1163,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Praktische Schulung zu Chemikalienrecht, Sicherheitsdatenblättern, Kennzeichnung, Lagerung und Umgang mit chemischen Stoffen für Betriebe, Lager, Produktion und Labore.",
     intro:
-      "Praktische Schulung zum **Chemikalienrecht** für den Umgang mit Stoffen und Gemischen. Wir decken Pflichten, **Sicherheitsdatenblätter** und Regeln zur **Lagerung** und Handhabung ab.",
+      "In der Schulung erläutern wir Pflichten bei der Lagerung und Verwendung **chemischer Stoffe und Gemische**. Wir zeigen, wo Beschäftigte die für ihre Arbeit wichtigen Angaben in Sicherheitsdatenblättern finden.",
     contactService: "Školení chemického zákona / chemické legislativy",
     heroPanelTitle: "Typische Gründe für eine Anfrage",
     scope: [

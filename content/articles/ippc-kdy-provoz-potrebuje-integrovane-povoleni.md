@@ -48,7 +48,7 @@ Při plánování modernizace vycházejte ze závazných podmínek platného roz
 
 Provozovatel musí dodržovat integrované povolení a ohlašovat plánované změny, které mohou mít důsledky pro životní prostředí. Nová linka, jiné palivo nebo změna nakládání s odpady mohou vyžadovat změnu rozhodnutí. Související povinnosti: [Změna povolení IPPC: povinnosti firmy](/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
 
-Také postupné rozšiřování může ovlivnit zařazení zařízení. Režim IPPC je vhodné prověřit při přípravě investice, aby bylo možné potřebné podklady zahrnout do harmonogramu. K navazujícímu povolování: [Žádost IPPC: co potřebuje vědět provozovatel](/poradna/zadost-ippc-integrovane-povoleni-prilohy/).
+Také postupné rozšiřování může ovlivnit zařazení zařízení. Režim IPPC je vhodné prověřit při přípravě investice, aby bylo možné potřebné podklady zahrnout do harmonogramu. Přehled [příloh k žádosti o integrované povolení](/poradna/zadost-ippc-integrovane-povoleni-prilohy/) Vám pomůže rozdělit úkoly mezi provozovatele, projektanta a zpracovatele studií.
 
 ## Žádost o integrované povolení a podklady
 

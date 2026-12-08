@@ -1,5 +1,5 @@
 ---
-headingIds: {"Podklady a podmínky pro měření":"kapitola-co-je-potreba-zajistit-v-provozu"}
+headingIds: {"Podklady a podmínky pro měření":"kapitola-co-je-potreba-zajistit-v-provozu","Objednání autorizovaného měření":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-nejdrive-overte-co-se-ma-skutecne-merit":"kapitola-z-ceho-povinnost-vychazi","kapitola-termin-mereni-musi-byt-vcas-ohlasen":"kapitola-ohlaseni-terminu-v-ispop","kapitola-zdroj-musi-pracovat-v-reprezentativnim-rezimu":"kapitola-z-ceho-povinnost-vychazi","kapitola-jak-dlouho-musi-zdroj-vydrzet-ve-stabilnim-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-merici-misto-je-vhodne-zkontrolovat-predem":"kapitola-ohlaseni-terminu-v-ispop","kapitola-filtrace-musi-byt-ve-standardnim-provoznim-stavu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-pripravte-udaje-o-skutecnem-provozu":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-vice-vyduchu-muze-znamenat-vice-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-prvni-mereni-po-instalaci-nebo-zmene-technologie":"kapitola-bezne-provozni-komplikace","kapitola-nejcastejsi-duvody-proc-vznikne-potreba-dalsiho-mereni":"kapitola-co-je-potreba-zajistit-v-provozu","kapitola-co-doporucujeme-poslat-laboratori-predem":"kapitola-jak-vam-pomuzeme","kapitola-souvisejici-pravni-predpisy":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/priprava-mereni-emisi.webp"
 title: "Měření emisí: povinnosti provozovatele"
@@ -47,11 +47,11 @@ Na starším protokolu porovnejte označení zdroje a výduchu se současnou sku
 
 **Změnila se filtrace nebo surovina.** Je vhodné přezkoumat dopad na povolení i měření. Změna může ovlivnit sledované látky a podmínky.
 
-**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení. Podrobněji k emisím: [Kdy je povinné měření emisí](/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
+**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení. Pokud se mezitím změnila technologie, ověřte, jaká [povinnost zjišťovat emise](/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/) pro ni nyní platí.
 
 *Příklad: lakovna vyrábí některé druhy dílů pouze ve středu.* Laboratoři předem popište běžnou velikost šarže, dobu nástřiku a sušení a okamžik, kdy pracuje odlučování. Společně vyberte reprezentativní režim a termín tak, abyste stihli ohlášení. Pokud se výroba posune, ověřte [pravidla změny termínu a rozsahu](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
-## Jak Vám pomůžeme
+## Objednání autorizovaného měření
 
 U NATURCHEMu zajistíme [autorizované měření emisí](/autorizovana-osoba-mereni-emisi/). Pro první vymezení využijeme povolení provozu a popis změn od posledního měření. Předem vysvětlíme potřebnou provozní součinnost.
 

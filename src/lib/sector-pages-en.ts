@@ -11,7 +11,7 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
       "Which facility types we support with measurement, studies and documentation — from boiler plants and paint shops through biogas to recycling or HVAC.",
     introHeading: "Manufacturing, energy, agriculture and other sectors",
     introParagraphs: [
-      "We work across sectors — from manufacturing and energy through waste and recycling to farms, food processing and site technologies. For each facility type we address measurement, studies and authority documentation in the context of the specific technology, not just a generic service list."
+      "We work with manufacturers, energy and waste facilities, farms and food producers. The type of equipment and how you operate it inform what we measure, which studies we prepare and what the authorities need."
     ],
     introMuted:
       "Find the sector closest to you — on each facility page you will see typical situations, related services and how a project usually proceeds.",
@@ -347,7 +347,7 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
     title: "Biogas and biomethane",
     slug: "bioplyn-biometan",
     intro:
-      "Preparing biogas or biomethane and need to align dispersion, noise and EIA? We prepare documentation based on actual technology, not only after authority comments.",
+      "We prepare dispersion and noise studies and EIA documentation for biogas and biomethane projects. Using the same plant design and operating assumptions keeps the assessments comparable.",
     typicalProblems: [
       "delayed dispersion and noise work until after authority comments",
       "incomplete inputs on technology operating modes",

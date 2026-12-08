@@ -25,7 +25,7 @@ export const aboutPageContent = {
     paragraphs: [
       "NATURCHEM, s.r.o. is an accredited measurement and consulting company. We carry out measurements and prepare studies from Havlíčkův Brod, České Budějovice and Prague; we handle field projects throughout the Czech Republic.",
       "The technical side of every project is managed by a team under the supervision of Ing. František Hezina — from scoping through to deliverables for authorities. We work for industrial facilities, investors, designers and public authorities.",
-      "We are not just a laboratory with a single type of output. Measurements, calculations, studies and documentation for authorities can all be handled with us — without coordinating multiple suppliers."
+      "When a project calls for measurements, modelling, studies and documents for the authorities, we coordinate them within one team."
     ],
     relatedLinksIntro:
       "Want to know what we can do in practice? You will find an overview of services, facility types and references in the sections",

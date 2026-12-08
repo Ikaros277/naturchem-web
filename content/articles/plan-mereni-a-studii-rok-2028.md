@@ -8,7 +8,7 @@ publishedAt: "2027-12-27"
 topic: "Pracovní prostředí"
 ---
 
-Roční plán měření sestavte z rozhodnutí, pravidel pro konkrétní činnost a změn, které plánujete ve výrobě. U každé položky zaznamenejte vedle termínu i podmínky, za nichž má být práce provedena. Při objednání pak víte, zda je potřeba běžící linka, sezónní podmínky, projektový výkres nebo výsledek před uzávěrkou.
+Roční plán sestavte podle platných rozhodnutí, pravidel pro Vaši činnost a chystaných změn výroby. Zaznamenejte si, kdy poběží linka v potřebném režimu, kdy nastanou vhodné sezónní podmínky a kdy dostanete výkresy pro studii. U každé zakázky připojte také datum, do kterého potřebujete výsledek.
 
 ## Tři druhy termínů
 

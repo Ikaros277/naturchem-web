@@ -18,7 +18,7 @@ export const accreditationFacts = [
 export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
   { icon: "ippc", text: "Ergebnisse, die bei der Inspektion nachvollziehbar und vertretbar sind" },
   { icon: "bezpecnostni-listy", text: "Protokolle direkt für ČIŽP, KHS oder das Bauamt erstellt" },
-  { icon: "skoleni", text: "Professionelle Interpretation von Ergebnissen – nicht nur von Zahlen" },
+  { icon: "skoleni", text: "Wir werten die Ergebnisse aus und erläutern ihre Bedeutung" },
   { icon: "povoleni", text: "Immer im Einklang mit dem gültigen Zertifikat und dessen Anhang" }
 ];
 

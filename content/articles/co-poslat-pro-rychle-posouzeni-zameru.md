@@ -41,7 +41,7 @@ Například při přidání druhé linky do již povolené haly pošlete stávaj
 
 ## Jaký výsledek můžete očekávat
 
-Z úvodního posouzení vyplyne, které oblasti jsou pro Váš záměr významné a jaké služby dávají smysl. Může jít například o hlukovou či rozptylovou studii, podklady pro povolení zdroje ovzduší nebo měření pracovního prostředí. Zákonný rozsah určuje konkrétní zařazení záměru; výsledná rozhodnutí vydávají příslušné úřady. K navazujícímu povolování: [Povolení výroby: potřebné podklady](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
+Z úvodního posouzení vyplyne, které oblasti jsou pro Váš záměr významné a jaké služby dávají smysl. Může jít například o hlukovou či rozptylovou studii, podklady pro povolení zdroje ovzduší nebo měření pracovního prostředí. Zákonný rozsah určuje konkrétní zařazení záměru; výsledná rozhodnutí vydávají příslušné úřady. Jakmile je známá technologie a rozsah změny, můžete navázat přípravou [podkladů k povolení výroby](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
 Pošlete nám [popis záměru a dostupné podklady](/kontakt/). Navrhneme rozsah našich služeb a informace, které bude potřeba doplnit.
 

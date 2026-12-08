@@ -1,4 +1,5 @@
 ---
+headingIds: {"Doba pobytu u technologie a vliv oděvu":"kapitola-bezne-otazky-pri-udrzbe"}
 headingAliases: {"kapitola-zadani-zakazky":"kapitola-co-vytvari-tepelnou-zatez","kapitola-merici-mista":"kapitola-co-vytvari-tepelnou-zatez","kapitola-co-jsme-merili":"kapitola-povinnosti-zamestnavatele","kapitola-casovy-snimek-prace":"kapitola-bezne-otazky-pri-udrzbe","kapitola-vystup-zakazky":"kapitola-bezne-otazky-pri-udrzbe","kapitola-podklady-pro-objednavku":"kapitola-jake-opatreni-muze-pomoci"}
 title: "Mikroklima při práci u vyhřívané technologie"
 slug: "mikroklima-vyrobni-pracoviste-realna-zakazka"
@@ -24,7 +25,7 @@ Nařízení vlády č. 361/2007 Sb. upravuje hodnocení [zátěže teplem](/pora
 
 Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údržbě, opravám a dalším činnostem skutečně vykonávaným u zařízení.
 
-## Běžné otázky při údržbě
+## Doba pobytu u technologie a vliv oděvu
 
 **Práce u technologie trvá jen část směny.** Důležité je její trvání, opakování a podmínky při jednotlivých úkonech. Jediná teplota naměřená v dílně by takovou práci necharakterizovala.
 

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Noční směna, výměna stroje a uzavření vrat":"kapitola-bezne-situace"}
 headingAliases: {"kapitola-proc-se-hluk-na-pracovisti-a-hluk-do-okoli-nesmi-zamenovat":"kapitola-povinnosti-vuci-okoli","kapitola-hluk-na-pracovisti-kdyz-se-resi-zamestnanci":"kapitola-povinnosti-vuci-zamestnancum","kapitola-hluk-do-okoli-kdyz-se-resi-sousede-zastavba-nebo-povoleni-provozu":"kapitola-povinnosti-vuci-okoli","kapitola-kdy-potrebujete-mereni-a-kdy-hlukovou-studii":"kapitola-mereni-nebo-studie","kapitola-proc-nelze-jeden-protokol-pouzit-na-vsechno":"kapitola-povinnosti-vuci-zamestnancum","kapitola-co-po-vas-muze-chtit-khs-nebo-jiny-urad":"kapitola-povinnosti-vuci-zamestnancum","kapitola-jake-podklady-si-pripravit-pro-hluk-na-pracovisti":"kapitola-povinnosti-vuci-okoli","kapitola-jake-podklady-si-pripravit-pro-hluk-do-okoli-nebo-hlukovou-studii":"kapitola-povinnosti-vuci-okoli","kapitola-nejcastejsi-chyby-podniku":"kapitola-mereni-nebo-studie","kapitola-prakticky-postup-pro-podnik":"kapitola-mereni-nebo-studie","kapitola-vystup-pro-urady-a-interni-dokumentaci":"kapitola-mereni-nebo-studie","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-shrnuti-a-dalsi-krok":"kapitola-bezne-situace"}
 title: "Hluk na pracovišti a do okolí: co potřebujete"
 slug: "hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni"
@@ -41,13 +42,13 @@ Měření zjišťuje skutečné podmínky stávajícího provozu. Hluková studi
 
 Protokol pro zaměstnance odpovídá na otázku pracovní expozice. Podklad pro okolí vyhodnocuje dopad na příslušné chráněné prostory. Účel je vhodné vyjasnit při objednání.
 
-## Běžné situace
+## Noční směna, výměna stroje a uzavření vrat
 
 Při zavádění noční směny se posuzuje dopad na okolí i změněné pracovní podmínky. Při výměně kompresoru může nová technologie změnit obě oblasti. Při stížnosti na hluk ze střechy je účelné zaměřit se na skutečné venkovní zdroje.
 
 Příklad: po uzavření vrat se k sousedním domům dostává méně hluku z haly. Obsluha ale dál pracuje u stejných strojů. Pokud chcete zjistit účinek vůči okolí i vůči obsluze, popište v zadání oba cíle. Přiložte situaci areálu pro posouzení okolí a přehled úkonů s dobou jejich trvání pro hodnocení práce. Stejné opatření se ve výsledcích může projevit rozdílně.
 
-U NATURCHEMu zajistíme [měření hluku](/sluzby/mereni-hluku/), [pracovní prostředí](/sluzby/pracovni-prostredi/) i [hlukovou studii](/sluzby/hlukove-studie/). Podle popisu situace vymezíme vhodnou službu.
+Pro stávající zdroj zajistíme [měření hluku](/sluzby/mereni-hluku/) nebo posoudíme expozici v rámci [měření pracovního prostředí](/sluzby/pracovni-prostredi/). U chystaného provozu můžeme modelovat dopad na okolí v [hlukové studii](/sluzby/hlukove-studie/).
 
 [Posoudit hluk ve Vašem provozu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20hluku#poptavkovy-formular).
 

@@ -28,7 +28,7 @@ V převodním seznamu si oddělte tři údaje: kterého zdroje se podmínka týk
 
 ## Místo odběru a zdroj výsledku
 
-Výduch může odvádět vzduch z více částí technologie. Jeden zdroj může mít více výduchů. Než převezmete údaj do roční evidence, najděte v protokolu vymezení zdroje, odběrného místa, látky a provozního stavu. Shoda názvu sama o sobě nemusí stačit, například když se mezitím změnilo odsávání nebo číslování. Podrobněji k emisím: [Měřicí místo: problémy na výduchu](/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
+Výduch může odvádět vzduch z více částí technologie. Jeden zdroj může mít více výduchů. Než převezmete údaj do roční evidence, najděte v protokolu vymezení zdroje, odběrného místa, látky a provozního stavu. Shoda názvu sama o sobě nemusí stačit, například když se mezitím změnilo odsávání nebo číslování. Při nesouladu popisu v protokolu se skutečností zkontrolujte také [provedení měřicího místa na výduchu](/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
 
 Při práci s podklady k SPE využijte [technické pokyny ČHMÚ](https://www.chmi.cz/kvalita-ovzdusi/emise-a-zdroje-znecistovani-ovzdusi/souhrnna-provozni-evidence-stacionarnich-zdroju) a požadavky na údaje ve [vyhlášce č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415). Vlastní převodní soupis pomáhá údaje dohledat; nepřepisuje povolení ani výsledek měření.
 

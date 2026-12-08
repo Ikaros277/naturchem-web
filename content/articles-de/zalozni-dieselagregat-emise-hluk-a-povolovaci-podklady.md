@@ -31,7 +31,7 @@ Eine Studie unterstützt Standortwahl und Planung. Messungen können den Betrieb
 
 ## Zweck und Ausnahmen
 
-Notbetrieb, Probeläufe und andere Nutzungen sind zu unterscheiden. Die MŽP-Auslegung vom Februar 2026 behandelt auch bestimmte Regelreserveleistungen; diese schließen den Reservecharakter nicht pauschal aus. Weitere Hinweise: [Reserveaggregate: Stunden und Ausnahmen](/de/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/).
+Notbetrieb, Probeläufe und andere Nutzungen sind zu unterscheiden. Die MŽP-Auslegung vom Februar 2026 behandelt auch bestimmte Regelreserveleistungen; diese schließen den Reservecharakter nicht pauschal aus. Beim Abgleich der Nachweise hilft der Überblick zu [Betriebsstunden und Ausnahmen für Reserveaggregate](/de/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/).
 
 Stundengrenzen und weitere Bedingungen sind gemeinsam mit dem Bescheid zu beurteilen. Betriebsaufzeichnungen bleiben wichtig.
 

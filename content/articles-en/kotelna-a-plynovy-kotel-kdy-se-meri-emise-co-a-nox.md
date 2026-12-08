@@ -24,7 +24,7 @@ Decree No. 415/2012 provides a calculation regime for specified gas- or liquid-f
 
 CO and nitrogen oxides can be relevant pollutants. Applicable limits and assessment conditions depend on the particular category and regime.
 
-*Two gas boilers with 200 kW rated thermal input each use a common chimney.* If the aggregation rules in Section 4b apply, their combined input is **400 kW**. A boiler plant may therefore be listed even when each boiler is below the 0.3 MW threshold. Check separately whether the rules for the installation require testing or permit calculation. Gather the boiler ratings and flue layout before requesting an assessment. Related guidance: [Gas boiler plants: emissions and permits](/en/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/).
+*Two gas boilers with 200 kW rated thermal input each use a common chimney.* If the aggregation rules in Section 4b apply, their combined input is **400 kW**. A boiler plant may therefore be listed even when each boiler is below the 0.3 MW threshold. Check separately whether the rules for the installation require testing or permit calculation. Gather the boiler ratings and flue layout before requesting an assessment. Use the overview of [gas boiler plants and operating permits](/en/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/) to identify the relevant information in the permit.
 
 ## Common operating questions
 

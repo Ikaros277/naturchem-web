@@ -34,7 +34,7 @@ An inspection is a useful point to distinguish a missing record from a technical
 
 An unfavourable measurement or failure of emission control may trigger specific duties under the law and permit. The response should address the cause and applicable notifications. A general article cannot set one universal response deadline for every incident.
 
-We assess the air protection documents, prepare necessary updates and arrange authorised emission testing. The scope follows the actual source and any authority requirement. Related guidance: [Air-source operating rules: duties and updates](/en/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
+We assess the air protection documents, prepare necessary updates and arrange authorised emission testing. The scope follows the actual source and any authority requirement. If the operating rules need updating, see [what the document should reflect after a change](/en/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
 
 [Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 

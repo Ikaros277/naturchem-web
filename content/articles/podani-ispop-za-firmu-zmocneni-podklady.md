@@ -1,4 +1,5 @@
 ---
+headingIds: {"Změna provozu, předání agendy a kontrola podání":"kapitola-bezne-problemy-a-jejich-reseni","Podklady k převzetí hlášení":"kapitola-jak-vam-pomuzeme"}
 headingAliases: {"kapitola-rozsah-sluzby":"kapitola-kdy-firme-vznika-povinnost","kapitola-vstupni-podklady":"kapitola-kdy-firme-vznika-povinnost","kapitola-zastoupeni-v-crzp":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-kontrola-udaju":"kapitola-jak-funguje-zastupovani","kapitola-kontrola-doruceni-a-stavu-hlaseni":"kapitola-jak-funguje-zastupovani","kapitola-zmena-zpracovatele":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-podklady-pro-objednavku":"kapitola-jak-vam-pomuzeme"}
 title: "Hlášení ISPOP: povinnosti a externí zpracování"
 slug: "podani-ispop-za-firmu-zmocneni-podklady"
@@ -35,7 +36,7 @@ Externí osoba používá vlastní účet a příslušné zmocnění v Centráln
 
 U nových formulářů může být nutné posoudit, zda dosavadní zmocnění pokrývá také novou agendu. Oficiální pokyny CRŽP a ISPOP popisují konkrétní administrativní postupy.
 
-## Běžné problémy a jejich řešení
+## Změna provozu, předání agendy a kontrola podání
 
 **Od loňska se změnil provoz.** Zpracovatel potřebuje vědět o nových či zrušených zdrojích a změnách povolení. Ty mohou ovlivnit rozsah i obsah hlášení.
 
@@ -49,7 +50,7 @@ Výrobní firma poprvé objednává zpracování hlášení pro dvě provozovny.
 
 Ještě před podáním si dohodněte, kdo ve firmě potvrzuje výrobní údaje a kdo sleduje případnou výzvu úřadu. Když například evidence neobsahuje prosincovou spotřebu, technik dohledá odečet a zpracovatel jej použije v odpovídajícím výpočtu. V předávacím soupisu má být zřejmé, kdo řeší jednotlivá místa i po odeslání hlášení.
 
-## Jak Vám pomůžeme
+## Podklady k převzetí hlášení
 
 Zajistíme [zpracování i podání hlášení ISPOP](/sluzby/ispop/) v dohodnutém rozsahu. Pro první posouzení postačí popis činnosti a dostupné předchozí hlášení. Upřesníme potřebné podklady a zastupování.
 

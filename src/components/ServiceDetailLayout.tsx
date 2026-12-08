@@ -15,7 +15,7 @@ import { getServiceHeroTheme } from "@/lib/hero-images";
 import { getAuthenticPhoto } from "@/lib/authentic-photos";
 import { company } from "@/lib/site";
 import type { ServiceEvidence } from "@/lib/service-search-support";
-import type { ServiceCommercialIntent } from "@/lib/service-commercial-intent";
+import type { ServiceCommercialIntent, ServiceQuoteGuide } from "@/lib/service-commercial-intent";
 import { getServiceOverview } from "@/lib/service-overviews";
 import { referencePhotographs, getReferencePhotographSources } from "@/lib/reference-photographs";
 import { EmissionsServiceDetails } from "./EmissionsServiceDetails";
@@ -32,6 +32,7 @@ type Props = {
   evidence?: ServiceEvidence;
   commercialIntent?: ServiceCommercialIntent;
   quoteBasis?: string;
+  quoteGuide?: ServiceQuoteGuide;
   faqUiLabels?: FaqAccordionUiLabels;
 };
 
@@ -40,7 +41,7 @@ function DetailList({ items }: { items: string[] }) {
 }
 
 /** Shared server-rendered layout with an explicit, service-specific presentation option. */
-export function ServiceDetailLayout({ content, contactHref, contactLabel, faqItems, relatedItems, schemas, evidence, commercialIntent, quoteBasis, faqUiLabels }: Props) {
+export function ServiceDetailLayout({ content, contactHref, contactLabel, faqItems, relatedItems, schemas, evidence, commercialIntent, quoteBasis, quoteGuide, faqUiLabels }: Props) {
   const { locale } = content;
   const href = (path: string) => localizeHref(path, locale);
   const copy = getServiceCopy(locale);
@@ -142,6 +143,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             <DetailList items={editorialEmissions || decisionFirst ? content.docs : content.docs.slice(0, 3)} />
             {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
             {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
+            {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
             <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">→</span></a>
             <p className={styles.response}>{ui.responseFull}</p>
           </aside>

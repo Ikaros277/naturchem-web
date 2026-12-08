@@ -52,6 +52,19 @@ async function main() {
     assert.ok(body.includes(escape(intent.heading)) && body.includes(escape(intent.quoteBasis)));
     assert.equal((body.match(/data-service-quote-basis/g) ?? []).length, 1);
     assert.equal((body.match(/<h1\b/g) ?? []).length, 1);
+    if (slug === "hlukove-studie") {
+      const guideHref = "/poradna/cena-hlukove-studie-podklady-nabidka/";
+      const panel = body.match(/<aside[^>]*id="podklady"[^>]*>([\s\S]*?)<\/aside>/)?.[1];
+      assert.ok(panel, "The price guide belongs next to the study inquiry");
+      assert.equal((body.match(/data-service-quote-guide/g) ?? []).length, 1);
+      assert.equal(body.split(`href="${guideHref}"`).length, 2, "Link to the price article once");
+      assert.match(panel, /href="\/poradna\/cena-hlukove-studie-podklady-nabidka\/"[^>]* data-service-quote-guide(?:="[^"]*")?>Orientační ceny hlukových studií<\/a>/);
+      assert.ok(panel.indexOf("data-service-quote-guide") < panel.indexOf('class="panelCta"'));
+      const { content: priceArticle } = matter(fs.readFileSync(path.join(root, "content/articles", "cena-hlukove-studie-podklady-nabidka.md"), "utf8"));
+      assert.match(priceArticle, /\]\(\/kontakt\/\?[^)]+#poptavkovy-formular\)/, "Preserve the guide's direct inquiry path");
+    } else {
+      assert.ok(!body.includes("data-service-quote-guide"));
+    }
     const inquiries = inquiryHrefs(body);
     assert.equal(inquiries.length, 2, "Preserve the compact contact path");
     for (const href of inquiries) {
@@ -73,6 +86,7 @@ async function main() {
         : await getDedicatedService(slug, locale);
       const translatedHtml = renderToStaticMarkup(await ServicePage({ ...translated, locale }));
       assert.ok(!translatedHtml.includes("data-service-quote-basis"), "Do not leak Czech copy into localized pages");
+      assert.ok(!translatedHtml.includes("data-service-quote-guide"));
     }
   }
 

@@ -66,6 +66,10 @@
 .inquiryPanel .response { color: #c0d5dc; font-size: 13px; margin-top: 10px; }
 .inquiryPanel .quoteBasis { border-top: 1px solid #ffffff24; padding-top: 16px; font-size: 15px; color: #d4e3e9; }
 .quoteBasis strong { display: block; margin-bottom: 6px; color: #fff; }
+.inquiryPanel .quoteGuide { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2px; color: #bce7d4; font-size: 15px; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.inquiryPanel .quoteGuide:hover { color: #fff; }
+.inquiryPanel .quoteGuide:focus-visible { outline: 2px solid #bce7d4; outline-offset: 3px; }
+.inquiryPanel .quoteGuide + .panelCta { margin-top: 8px; }
 .inquiryPanel .docsParagraph { margin-bottom: 16px; }
 .inquiryPanel .panelCta { margin-top: 20px; }
 .fullIntro { grid-column: 1 / -1; margin: 0; }

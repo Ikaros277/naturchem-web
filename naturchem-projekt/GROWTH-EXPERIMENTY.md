@@ -2,6 +2,12 @@
 
 > Interní provozní dokument. Aktualizovat podle živého webu, GSC a GA4. Starší projektové roadmapy mohou být neaktuální.
 
+## Hlukové studie: orientační cena u nabídky — 8. 12. 2026
+
+Výchozí produkce `d545261`, česká stránka `/sluzby/hlukove-studie/`. Cenový průvodce je veřejný, z panelu podkladů k nabídce na něj ale nevede odkaz. Search Console (Web, Česko, 7. 9.–6. 12.): „hluková studie“ 113 zobrazení / 0 kliknutí, „zpracování hlukové studie“ 51 / 0, „hluková studie cena“ 132 / 1. Jde o výsledky dotazů za doménu, ne pořadí ani konverze jednotlivé URL.
+
+Kandidát A přidává jeden přímý odkaz na existující cenový průvodce vedle poptávky. Stávající tlačítka, stránky, metadata, ceny, přesměrování a měření zůstávají. Hypotéza: zájemce si udělá představu o rozpočtu a snáze zašle konkrétní zadání; odkaz sám o sobě nedokládá vyšší pozici. Ověřit po samostatném vydání za 28 dokončených dní proti stejně dlouhému období; při malém vzorku počkat 56 dní. Sledovat české vstupy na službu a cenový průvodce a kvalifikované doručené poptávky na hlukové studie, nevyvozovat vliv z několika analytických událostí. Nevydávat zároveň úpravu titulku této služby ani další zásah do její cesty k poptávce.
+
 ## Čitelnost zákaznických textů — 8. 12. 2026, pouze lokálně
 
 Výchozí stav v pracovní verzi: zkratkovité popisy služeb a přehledů, opakované šipky na interních odkazech a obecné přechody mezi články. Inventura zahrnuje vykreslené stránky všech tří jazyků a všech 301 zdrojů Poradny včetně konceptů. Návrhy vznikají po posouzení formulací v kontextu, nikoli náhradou všech podobných vět. Přepisy konkretizují výstupy a podklady, článkům ponechávají členění podle tématu. Při změně nadpisu kapitoly se zachovává původní kotva. Beze změny URL, rolí autorů, termínů, stavů vydání, rozsahu analytiky a doručování poptávek. Nové zkušenosti, záruky, lhůty ani odborné limity se nepřidávají.

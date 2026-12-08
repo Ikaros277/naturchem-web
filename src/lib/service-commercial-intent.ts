@@ -1,8 +1,11 @@
 /** Short visible offers based on existing service scope and owner-confirmed capabilities. */
+export type ServiceQuoteGuide = { href: string; label: string };
+
 export type ServiceInquiryIntent = {
   contactMessage: string;
   articlePrompt: string;
   quoteBasis?: string;
+  quoteGuide?: ServiceQuoteGuide;
 };
 
 export type ServiceCommercialIntent = ServiceInquiryIntent & {
@@ -75,6 +78,10 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Studie pro povolování", text: "Předáme hlukovou studii s výpočtem a vyhodnocením pro KHS, stavební úřad nebo jako přílohu EIA." },
     ],
     quoteBasis: "Cena závisí na počtu zdrojů, variantách a rozsahu posouzení okolí.",
+    quoteGuide: {
+      href: "/poradna/cena-hlukove-studie-podklady-nabidka/",
+      label: "Orientační ceny hlukových studií",
+    },
     contactMessage: "Poptávám zpracování hlukové studie. Záměr, zdroje hluku, provozní režim a požadavek úřadu: ",
     articlePrompt: "Pro nabídku hlukové studie pošlete situaci záměru, technické listy zdrojů a denní i noční režim.",
   },

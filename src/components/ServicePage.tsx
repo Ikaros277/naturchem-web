@@ -168,6 +168,7 @@ export async function ServicePage(props: ServicePageProps) {
       evidence={searchSupport?.evidence}
       commercialIntent={commercialIntent}
       quoteBasis={inquiryIntent?.quoteBasis}
+      quoteGuide={inquiryIntent?.quoteGuide}
       relatedItems={mergedRelated}
       schemas={<>
         <JsonLd data={serviceData} />

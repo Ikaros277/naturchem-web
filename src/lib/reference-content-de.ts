@@ -21,13 +21,13 @@ export type ReferenceExample = {
   documented?: boolean;
 };
 
-export const referenceEyebrow = "36 Jahre am Markt · Referenzen aus der Praxis";
+export const referenceEyebrow = "Ausgewählte Projekte";
 
 export const referenceIntro =
-  "In unserer 36-jährigen Marktpräsenz haben wir mit vielen führenden Unternehmen aus Industrie und Energie zusammengearbeitet.";
+  "An diesen Beispielen sehen Sie, was wir in Industriebetrieben gemessen und welche Studien und Unterlagen wir für Genehmigungen und Betriebsänderungen erstellt haben.";
 
 export const referenceCustomersIntro =
-  "Unternehmen, die sich bei Messungen, Studien und behördlichen Dokumentationen auf uns verlassen – von der Automobil- und Energiebranche bis hin zum öffentlichen Sektor.";
+  "Eine Auswahl unserer Kunden aus Industrie, Energiewirtschaft und öffentlichem Sektor.";
 
 export const referenceExamplesHeading = "Projektbeispiele aus der Praxis";
 
@@ -41,7 +41,7 @@ export const referenceAreas: readonly ReferenceArea[] = [
   {
     title: "Industrie und Automobil",
     description:
-      "Emissions- und Arbeitsplatzmessungen, Technologielärm, VOC/TOC, Betriebsdokumentation und Begleitdokumentation bei Produktionsänderungen.",
+      "Wir messen Emissionen, die Belastung am Arbeitsplatz sowie Anlagengeräusche. Bei Produktionsänderungen erstellen wir die erforderlichen Fachunterlagen.",
     contactService: "Měření emisí",
     imageSrc: "/hero/provozy/automotive.webp"
   },
@@ -76,7 +76,7 @@ export const referenceAreas: readonly ReferenceArea[] = [
   {
     title: "Bau und Infrastruktur",
     description:
-      "Lärmstudien, Lärmmessungen zur Belegungsgenehmigung, HVAC- und Technikbewertung, Begleitdokumentation für Investitionsvorhaben.",
+      "Wir beurteilen Geräusche von Lüftungsanlagen und anderen technischen Einrichtungen. Je nach Vorhaben erstellen wir eine Lärmstudie oder messen den Lärm für die Bauabnahme.",
     contactService: "Měření hluku a akustika",
     imageSrc: "/hero/provozy/stavebni-zamery.webp"
   },
@@ -88,7 +88,7 @@ export const referenceAreas: readonly ReferenceArea[] = [
     imageSrc: "/hero/provozy/verejne-budovy.webp"
   },
   {
-    title: "Designer, Investoren und UVP",
+    title: "Planer, Investoren und UVP",
     description:
       "Koordination von Messungen, Studien und technischen Anhängen für UVP, Betriebsgenehmigungen und Kommunikation mit Behörden.",
     contactService: "EIA a oznámení záměru",

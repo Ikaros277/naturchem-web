@@ -29,7 +29,7 @@ In Czechia, the assessment follows the noise regulation and the protected space 
 | Night cooling requirement | Applicable operating scenario |
 | Attenuation or enclosure | Performance and compatibility with the equipment |
 
-*If the supplier proposes a different outdoor unit,* compare sound power for the intended modes, location and mounting against the design basis. Wall or roof mounting can introduce a structure-borne path. Confirm whether the noise study covers the substitution and what evidence is required for Czech occupancy approval (*kolaudace*). Contractual handover is a separate matter. Related guidance: [Tonal noise: its effect on assessment](/en/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/).
+*If the supplier proposes a different outdoor unit,* compare sound power for the intended modes, location and mounting against the design basis. Wall or roof mounting can introduce a structure-borne path. Confirm whether the noise study covers the substitution and what evidence is required for Czech occupancy approval (*kolaudace*). Contractual handover is a separate matter. For equipment with a distinct tone, see how to interpret [tonal noise in a Czech assessment](/en/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/).
 
 ## Approval and later changes
 

@@ -44,7 +44,7 @@ Návaznost na jiné kódy přílohy č. 2 se posuzuje před přípravou nové ž
 
 ## Prašnost při běžném provozu
 
-Úniky vznikají při manipulaci, pojezdech a působení větru. Vhodná opatření se odvíjejí od druhu materiálu a podmínek lokality. Součástí řešení může být skrápění, zakrytí, čištění komunikací nebo úprava organizace provozu. K navazujícímu povolování: [Deponie v areálu: prašnost a změny provozu](/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
+Úniky vznikají při manipulaci, pojezdech a působení větru. Vhodná opatření se odvíjejí od druhu materiálu a podmínek lokality. Součástí řešení může být skrápění, zakrytí, čištění komunikací nebo úprava organizace provozu. Při výběru opatření zvažte i jejich dopad na [povolení a dokumentaci deponie](/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
 
 Posoudíme zařazení a připravíme [povolení provozu](/sluzby/povoleni-provozu/) i související [rozptylovou studii](/sluzby/rozptylove-studie/), pokud je potřebná. [Kontaktujte nás s popisem plochy a materiálů](/kontakt/).
 

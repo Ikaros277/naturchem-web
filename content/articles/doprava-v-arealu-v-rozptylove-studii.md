@@ -18,7 +18,7 @@ Když se při jízdě nákladních aut práší, vyznačte ve výkresu konkrétn
 | Nezpevněná plocha | Pomalé jízdy mezi skladem a místem vykládky | Povrch, délka jednotlivých tras, typ vozidla a sezónnost. |
 | Nakládka nebo manipulace | Čekání, vykládka a jízdy manipulační techniky | Kde a kdy probíhá, jaký materiál a zařízení se používá. |
 
-Jeden kamion může část trasy ujet vícekrát, zvlášť pokud najíždí na váhu nebo se přesouvá mezi nakládkami. Na plánu vyznačte také místa s pravidelným čištěním a dobu, kdy se skutečně provádí. Rozdíl mezi navrženým opatřením a nynější praxí pomůže správně popsat výchozí a budoucí variantu. K posouzení hluku: [Recyklační středisko: hluk, prašnost a povolení](/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/).
+Jeden kamion může část trasy ujet vícekrát, zvlášť pokud najíždí na váhu nebo se přesouvá mezi nakládkami. Na plánu vyznačte také místa s pravidelným čištěním a dobu, kdy se skutečně provádí. Rozdíl mezi navrženým opatřením a nynější praxí pomůže správně popsat výchozí a budoucí variantu. Na příkladu [recyklačního střediska](/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/) je vidět, jak stejné údaje o jízdách pomáhají posoudit hluk i prašnost.
 
 ### Příklad: stejný počet aut, delší cesta v areálu
 

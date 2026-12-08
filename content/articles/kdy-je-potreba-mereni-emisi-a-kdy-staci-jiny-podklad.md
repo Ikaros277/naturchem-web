@@ -1,4 +1,5 @@
 ---
+headingIds: {"Starší zdroj, nový filtr a nepřístupný výduch":"kapitola-bezne-otazky-provozovatelu"}
 headingAliases: {"kapitola-kdy-se-mereni-emisi-obvykle-resi":"kapitola-kdy-se-mereni-resi","kapitola-kdy-je-potreba-jednorazove-mereni-emisi":"kapitola-kdy-se-mereni-resi","kapitola-jednorazove-mereni-emisi-a-periodicke-mereni-emisi":"kapitola-kdy-se-mereni-resi","kapitola-kdy-muze-stacit-jiny-podklad-nez-mereni":"kapitola-kdy-se-mereni-resi","kapitola-role-ceske-inspekce-zivotniho-prostredi":"kapitola-kdy-lze-pouzit-vypocet","kapitola-oznamovani-terminu-mereni":"kapitola-kdy-se-mereni-resi","kapitola-co-ma-provozovatel-pripravit-pred-merenim":"kapitola-kdy-se-mereni-resi","kapitola-co-kdyz-zdroj-nema-vhodne-merici-misto":"kapitola-bezne-otazky-provozovatelu","kapitola-prakticky-postup-pro-provozovatele":"kapitola-bezne-otazky-provozovatelu","kapitola-shrnuti":"kapitola-termin-a-ohlaseni"}
 heroImage: "/hero/generated-2026-09/kdy-mereni-emisi.webp"
 title: "Kdy je povinné měření emisí"
@@ -41,11 +42,11 @@ Posudek nebo studie mohou být potřebné při přípravě záměru. Nenahrazuj�
 
 ## Kdy lze použít výpočet
 
-Právní úprava vymezuje případy zjišťování emisí výpočtem. Může jít také o údaje pro evidenci a roční vykazování. Použitelnost se posuzuje pro konkrétní zdroj a účel; existence emisního faktoru sama neruší povinnost měření, pokud je stanovena. Podrobněji k emisím: [Měření emisí: povinnosti provozovatele](/poradna/priprava-na-mereni-emisi/).
+Právní úprava vymezuje případy zjišťování emisí výpočtem. Může jít také o údaje pro evidenci a roční vykazování. Použitelnost se posuzuje pro konkrétní zdroj a účel; existence emisního faktoru sama neruší povinnost měření, pokud je stanovena. Pokud pro Váš zdroj vychází povinnost měřit, pokračujte k [přípravě měření a ohlášení termínu](/poradna/priprava-na-mereni-emisi/).
 
 U záložních zařízení mohou rozhodovat zvláštní podmínky provozu a doložené provozní hodiny. Tyto případy je vhodné posoudit samostatně.
 
-## Běžné otázky provozovatelů
+## Starší zdroj, nový filtr a nepřístupný výduch
 
 **Zdroj funguje mnoho let.** Je vhodné ověřit aktuální zařazení a podmínky povolení. Rozhoduje i případná změna technologie nebo právního režimu.
 

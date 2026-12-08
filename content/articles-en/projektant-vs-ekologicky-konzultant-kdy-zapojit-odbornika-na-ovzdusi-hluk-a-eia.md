@@ -31,7 +31,7 @@ The actual scope depends on the project. EIA, JES, source permits and public hea
 
 ## Managing design changes
 
-A different supplier, output or shift pattern is a normal part of project development. Identifying confirmed information and open alternatives allows their effects to be assessed. Related guidance: [Assessing your project: information that helps](/en/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
+A different supplier, output or shift pattern is a normal part of project development. Identifying confirmed information and open alternatives allows their effects to be assessed. For a preliminary review, assemble the [project information that helps define the scope](/en/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
 
 Existing-site projects also need to respect current permits and the operating conditions they cover.
 

@@ -36,7 +36,7 @@ Aktuelle Genehmigung und eindeutige Anlagenbeschreibung helfen bei der Zuordnung
 
 Das Protokoll dokumentiert Messbedingungen und Ergebnisse. Daneben bleiben Genehmigungsbedingungen, Betriebsaufzeichnungen und gegebenenfalls Maßnahmen bei Grenzwertüberschreitungen bestehen.
 
-Wir übernehmen autorisierte Emissionsmessungen und stimmen die erforderliche Mitwirkung mit Ihnen ab. Das elektronische Verfahren ersetzt weder die Betriebsgenehmigung noch ihre Bedingungen. Weitere Hinweise: [ISPOP-Messungen: Zuständigkeiten](/de/poradna/ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba/).
+Wir übernehmen autorisierte Emissionsmessungen und stimmen die erforderliche Mitwirkung mit Ihnen ab. Das elektronische Verfahren ersetzt weder die Betriebsgenehmigung noch ihre Bedingungen. Klären Sie vorab, [wer den Termin meldet und wer das Messprotokoll übermittelt](/de/poradna/ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba/).
 
 [Emissionsmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Emissionsmessungen](/de/sluzby/mereni-emisi/).
 

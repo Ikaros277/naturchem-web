@@ -20,7 +20,7 @@ Annual emission quantities commonly require information about fuel, production o
 
 ## When a calculation is applicable
 
-The Air Protection Act and Decree No. 415/2012 define cases where emissions are established by calculation. Source classification, fuel, thermal input and the particular provision determine whether an exception from measurement applies. Related guidance: [ARAMIS research and air protection practice](/en/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
+The Air Protection Act and Decree No. 415/2012 define cases where emissions are established by calculation. Source classification, fuel, thermal input and the particular provision determine whether an exception from measurement applies. The [ARAMIS research overview](/en/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/) explains how emission factors are developed for air protection work.
 
 An emission factor from an unrelated technology or an old research report does not automatically provide an accepted method for your source.
 

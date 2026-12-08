@@ -21,13 +21,13 @@ export function HomeHeroShell({ initialPhoto, children, pillars, ariaLabel, pill
       <div className={`${styles.container} ${styles.heroGrid}`}>
         <div className={styles.heroCopy}>
           <a className={styles.credential} href={localizeHref("/akreditace-autorizace-dokumenty", locale)}>
-            <span aria-hidden="true">✓</span><span>{credential}</span><span aria-hidden="true">↗</span>
+            <span aria-hidden="true">✓</span><span>{credential}</span>
           </a>
           {children}
           <nav className={styles.heroLinks} aria-label={pillarsAriaLabel}>
             {pillars.map((pillar) => (
               <a key={pillar.id} href={localizeHref(pillar.href, locale)}>
-                {pillar.label}<span aria-hidden="true">↗</span>
+                {pillar.label}
               </a>
             ))}
           </nav>

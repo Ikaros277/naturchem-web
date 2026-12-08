@@ -37,7 +37,7 @@ If work moves from uncoated stock to coated parts or into a fabricated enclosure
 
 Grinding and other associated tasks can introduce additional dust and noise.
 
-We arrange workplace measurements and related air protection assessments. The scope follows the actual materials, processes and purpose of the evidence. Related guidance: [Workplace dust: fractions, silica and protection](/en/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
+We arrange workplace measurements and related air protection assessments. The scope follows the actual materials, processes and purpose of the evidence. If other work generates dust nearby, check [which dust fraction and materials to assess](/en/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 [Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 

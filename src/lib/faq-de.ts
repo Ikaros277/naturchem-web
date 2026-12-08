@@ -72,7 +72,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Wir haben eine Aufforderung von KHS, ČIŽP, der Landesbehörde oder dem Bauamt erhalten. Was sollen wir zuerst tun?",
         paragraphs: [
           "Senden Sie uns zunächst die vollständige Aufforderung einschließlich Anlagen, Entscheidungen, Kontrollprotokolle oder früherer Kommunikation mit der Behörde. Aus dem Wortlaut der Anforderung ermitteln wir, ob die Behörde eine Messung, ein Gutachten, eine Ausbreitungs- oder Lärmstudie, eine Betriebsanleitung, Ergänzungen zum Antrag, eine Änderung der Betriebsgenehmigung oder eine andere fachliche Unterlage verlangt.",
-          "Wichtig ist, nicht nur allgemein zu antworten. Die Behörde verlangt in der Regel einen bestimmten Dokumenttyp, einen bestimmten Messumfang oder eine bestimmte Erläuterung des Betriebszustands. Wir helfen zu unterscheiden, was sofort eingereicht werden muss, was später ergänzt werden kann und wo es sinnvoll ist, zuerst den technischen Betriebszustand zu prüfen."
+          "Prüfen Sie, welches Dokument, welchen Messumfang oder welche Angaben zum Betriebszustand die Behörde verlangt. Wir helfen Ihnen zu klären, was fristgerecht einzureichen ist, was Sie ergänzen können und wann zunächst eine technische Prüfung sinnvoll ist."
         ]
       },
       {
@@ -166,7 +166,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Wer darf eine einmalige Emissionsmessung durchführen?",
         paragraphs: [
-          "Eine einmalige Emissionsmessung darf nur von einer im jeweiligen Umfang befugten Person durchgeführt werden. Achten Sie bei der Auswahl eines Lieferanten nicht nur auf den Zeitplan, sondern auch auf den Umfang der Berechtigungen und akkreditierten Methoden."
+          "Eine einmalige Emissionsmessung darf nur von einer im jeweiligen Umfang befugten Person durchgeführt werden. Prüfen Sie vor der Beauftragung, ob die Befugnis und die akkreditierten Methoden Ihre Messaufgabe abdecken."
         ],
         legal: {
           summary:
@@ -342,7 +342,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Was ist, wenn Mitarbeiter Atemschutzmasken oder andere PSA verwenden?",
         paragraphs: [
           "PSA ist wichtig, ersetzt aber allein keine Beurteilung der Arbeitsplatzumgebung. Bei der Bewertung muss zwischen Schadstoffkonzentration in der Arbeitsluft, technischen und organisatorischen Maßnahmen, Belüftung, Expositionsdauer und tatsächlicher Nutzung der Schutzausrüstung unterschieden werden.",
-          "Bei risikoreicheren Arbeiten ist es sinnvoll, nicht nur die Messung, sondern auch das Schutzsystem der Mitarbeiter, Schulungen, Auswahl geeigneter PSA und Kontrolle ihrer Nutzung nachzuweisen."
+          "Bei Arbeiten mit höherem Risiko empfiehlt es sich, die Messungen und die Schutzmaßnahmen zu dokumentieren: Schulungen, Auswahl der persönlichen Schutzausrüstung und Kontrolle ihrer Verwendung."
         ]
       },
       {
@@ -441,7 +441,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Was ist, wenn sich Nachbarn über Lärm aus unserem Betrieb beschweren?",
         paragraphs: [
           "Zuerst ist es sinnvoll zu unterscheiden, ob der Lärm von einer stationären Quelle, vom Verkehr, vom Handling, von der Technologie, von der Lüftung oder von mehreren Quellen gleichzeitig stammt. Je nach Situation können Lärmmessung, akustische Bewertung oder technische Maßnahmen durchgeführt werden.",
-          "Wichtig ist, eine Beschwerde nicht nur nach Schätzung zu lösen. Der Betreiber muss wissen, ob der Lärm tatsächlich über dem Grenzwert liegt, wann eine Überschreitung auftritt und welche Quelle entscheidend ist."
+          "Bei einer Beschwerde hilft es, die Geräuschquelle und die betroffenen Betriebszeiten einzugrenzen. Eine Messung kann zeigen, ob und unter welchen Bedingungen der maßgebliche Grenzwert überschritten wird."
         ]
       }
     ]
@@ -624,7 +624,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Macht es Sinn, ein Gutachten noch vor dem Gespräch mit der Behörde zu erstellen?",
         paragraphs: [
-          "Ja, besonders bei komplexeren oder ungewöhnlichen Technologien. Eine vorläufige fachliche Analyse hilft, technische Argumentation vorzubereiten, angemessene Emissionsgrenzwerte, Messhäufigkeit, Betriebsbedingungen und den Umfang der Unterlagen vorzuschlagen. Der Betreiber verhandelt dann mit der Behörde auf Basis von Daten und nicht nur auf Basis einer allgemeinen Technologiebeschreibung."
+          "Bei komplexer oder ungewöhnlicher Technik kann eine Vorprüfung das Gespräch mit der Behörde vorbereiten. Sie liefert die Daten für Vorschläge zu Emissionsgrenzwerten, Messhäufigkeit, Betriebsbedingungen und Fachunterlagen."
         ]
       },
       {
@@ -694,7 +694,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Sollten Anfahren und Stillstand der Technologie in der Betriebsanleitung beschrieben werden?",
         paragraphs: [
           "Ja, wenn diese Betriebszustände für Emissionen oder die sichere Betriebsführung bedeutsam sind. Bei zyklischen, chargenweisen, Verbrennungs-, Trocknungs-, Pyrolyse- oder sonst variablen Technologien ist es sinnvoll, Normalbetrieb, Anfahren, Stillstand, Störzustände und außergewöhnliche Situationen zu beschreiben.",
-          "Eine gute Betriebsanleitung sollte nicht nur ein formales Dokument sein. Sie sollte widerspiegeln, wie die Technologie tatsächlich arbeitet."
+          "Die Betriebsvorschrift sollte den tatsächlichen Betrieb der Anlage beschreiben."
         ]
       },
       {
@@ -743,7 +743,7 @@ export const faqCategories: FaqCategory[] = [
         ]
       },
       {
-        q: "Was sollen wir senden, damit das Angebot nicht nur orientierend ist?",
+        q: "Welche Angaben brauchen Sie für ein konkretes Angebot?",
         paragraphs: [
           "Ideal ist die Behördenaufforderung oder -anforderung, die Betriebsgenehmigung oder frühere Entscheidung, eine kurze Technologiebeschreibung, Betriebsregime und Kapazität, Projektdokumentation oder Standortplan, Fotos der Technologie, Auslässe, Schornsteine, Messpunkte oder Lärmquellen, Sicherheitsdatenblätter verwendeter Stoffe, frühere Protokolle und Studien sowie der gewünschte Fertigstellungstermin.",
           "Je genauer die Unterlagen sind, die wir erhalten, desto präziser lassen sich Preis, Termin und Auftragsumfang festlegen."

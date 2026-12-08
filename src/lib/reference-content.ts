@@ -23,13 +23,13 @@ export type ReferenceExample = {
   documented?: boolean;
 };
 
-export const referenceEyebrow = "36 let na trhu · reference z praxe";
+export const referenceEyebrow = "Vybrané zakázky";
 
 export const referenceIntro =
-  "Za 36 let na trhu jsme spolupracovali s mnoha významnými společnostmi v průmyslu i energetice.";
+  "Podívejte se, co jsme měřili v průmyslových provozech a jaké studie a podklady jsme připravili pro jejich povolení nebo změny.";
 
 export const referenceCustomersIntro =
-  "Společnosti, které u nás řeší měření, studie a podklady pro úřad — od automobilové výroby a energetiky po veřejný sektor.";
+  "Výběr zákazníků z výroby, energetiky a veřejného sektoru, pro které jsme pracovali.";
 
 export const referenceExamplesHeading = "Další reference";
 
@@ -43,56 +43,56 @@ export const referenceAreas: readonly ReferenceArea[] = [
   {
     title: "Průmysl a automobilová výroba",
     description:
-      "Měření emisí a pracovního prostředí, hluk technologií, VOC/TOC, provozní dokumentace a podklady pro změny výroby.",
+      "Ve výrobě měříme emise, pracovní prostředí a hluk technologií. Při změnách výroby připravujeme studie a provozní dokumentaci.",
     contactService: "Měření emisí",
     imageSrc: "/hero/provozy/automotive.webp"
   },
   {
     title: "Energetika, kotelny a kogenerace",
     description:
-      "Měření emisí kotelen a kogeneračních jednotek, rozptylové studie, povolení provozu, ISPOP a provozní řády.",
+      "Měříme emise z kotelen a kogeneračních jednotek. Podle zadání zpracujeme rozptylovou studii, povolovací podklady, provozní řád nebo hlášení do ISPOP.",
     contactService: "Měření emisí",
     imageSrc: "/hero/provozy/kotelny.webp"
   },
   {
     title: "Lakovny a povrchové úpravy",
     description:
-      "Měření VOC/TOC a TZL, nové výduchy, EIA, rozptylové studie a podklady pro povolení provozu lakovacích technologií.",
+      "Na výduších lakoven měříme emise těkavých organických látek a podle zadání také prach. Pro nové nebo upravené provozy zpracujeme podklady k povolení, rozptylovou studii nebo oznámení EIA.",
     contactService: "Měření emisí",
     imageSrc: "/hero/provozy/lakovny.webp"
   },
   {
     title: "Zemědělství a bioplyn",
     description:
-      "Měření emisí BPS, EIA a zjišťovací řízení, rozptylové studie, provozní řády a podklady pro zemědělské areály.",
+      "Měříme emise z bioplynových stanic. Pro zemědělské areály připravujeme rozptylové studie, provozní řády a podklady pro EIA.",
     contactService: "Rozptylové studie",
     imageSrc: "/hero/provozy/bioplyn-biometan.webp"
   },
   {
     title: "Odpady, recyklace a skládky",
     description:
-      "Rozptylové a hlukové studie, odborné posudky, EIA, provozní řády a kapacitní změny odpadových zařízení.",
+      "Pro recyklaci, skládky a další odpadová zařízení připravujeme studie a odborné posudky. Pomáháme i s provozní dokumentací a posouzením změn kapacity.",
     contactService: "Rozptylové studie",
     imageSrc: "/hero/provozy/odpady-recyklace.webp"
   },
   {
     title: "Stavebnictví a infrastruktura",
     description:
-      "Hlukové studie, měření hluku pro kolaudace, posouzení VZT a technologií, podklady pro investiční záměry.",
+      "Posuzujeme hluk technologií a vzduchotechniky. Zpracujeme hlukovou studii pro projekt a podle potřeby změříme hluk pro kolaudaci.",
     contactService: "Měření hluku a akustika",
     imageSrc: "/hero/provozy/stavebni-zamery.webp"
   },
   {
     title: "Veřejný sektor a zdravotnictví",
     description:
-      "Hlukové a rozptylové posouzení, měření pracovního prostředí, podklady pro veřejné stavby a provozy.",
+      "Pro veřejné stavby a zdravotnické provozy zajišťujeme měření pracovního prostředí a posouzení hluku nebo dopadů na ovzduší.",
     contactService: "Měření hluku a akustika",
     imageSrc: "/hero/provozy/verejne-budovy.webp"
   },
   {
     title: "Projektanti, investoři a EIA",
     description:
-      "Koordinace měření, studií a technických příloh pro EIA, povolení provozu a komunikaci s úřady.",
+      "Pro projektanty a investory sladíme měření, studie a technické přílohy podle toho, zda připravují EIA nebo povolení provozu.",
     contactService: "EIA a oznámení záměru",
     imageSrc: "/hero/provozy/odborne-posudky-povoleni.webp"
   }

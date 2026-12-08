@@ -14,7 +14,7 @@ Ein Betriebsparameter kann zwischen Emissionsmessungen Hinweise auf den ordnungs
 
 ## Wann die Pflicht gilt
 
-Vergleichen Sie **Quellencode, Emissionsminderungstechnik und den regelmäßig durch Einzelmessung zu prüfenden Schadstoff** mit Anhang 19 der tschechischen Verordnung Nr. 415/2012. Ein Staubfilter begründet die Pflicht nicht, wenn die vorgeschriebene Messung einen anderen Schadstoff betrifft und die in Anhang 19 festgelegte Kombination nicht vorliegt. Weitere Hinweise: [Betriebsvorschriften für Emissionsquellen](/de/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
+Vergleichen Sie **Quellencode, Emissionsminderungstechnik und den regelmäßig durch Einzelmessung zu prüfenden Schadstoff** mit Anhang 19 der tschechischen Verordnung Nr. 415/2012. Ein Staubfilter begründet die Pflicht nicht, wenn die vorgeschriebene Messung einen anderen Schadstoff betrifft und die in Anhang 19 festgelegte Kombination nicht vorliegt. Berücksichtigen Sie auch die Auflagen aus dem Bescheid und aus der [Betriebsvorschrift für die Quelle](/de/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/).
 
 Der Genehmigungsbescheid legt fest, was kontinuierlich zu überwachen und aufzuzeichnen ist. Prüfen Sie bei einem älteren Bescheid, ob er angepasst werden muss. Ist kein geeigneter Parameter bestimmbar, kann die Kreisbehörde nach § 6 Abs. 4 eine technische Betriebsbedingung festlegen.
 

@@ -1,5 +1,5 @@
 ---
-headingIds: {"Opatření ke snížení expozice":"kapitola-co-delat-pri-nevyhovujicim-vysledku"}
+headingIds: {"Opatření ke snížení expozice":"kapitola-co-delat-pri-nevyhovujicim-vysledku","Nový výrobek, čištění a střídání činností":"kapitola-bezne-problemy-v-provozu"}
 headingAliases: {"kapitola-proc-nestaci-obecne-zadani-zmerit-chemii":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-co-rozhoduje-o-rozsahu-mereni":"kapitola-co-se-pri-mereni-zjistuje","kapitola-bezpecnostni-listy-jako-vychozi-podklad":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-pracovni-postup-kdy-latka-opravdu-vznika-nebo-unika":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-delka-smeny-a-doba-expozice":"kapitola-jake-povinnosti-ma-zamestnavatel","kapitola-jednoduchy-priklad":"kapitola-co-se-pri-mereni-zjistuje","kapitola-pel-a-npk-p-dva-ruzne-pohledy-na-limit":"kapitola-co-se-pri-mereni-zjistuje","kapitola-twa-casove-vazeny-prumer":"kapitola-co-se-pri-mereni-zjistuje","kapitola-osobni-odber-a-stacionarni-odber":"kapitola-co-se-pri-mereni-zjistuje","kapitola-vyber-reprezentativni-smeny":"kapitola-co-se-pri-mereni-zjistuje","kapitola-priklad-lakovna":"kapitola-bezne-problemy-v-provozu","kapitola-priklad-lepeni":"kapitola-bezne-problemy-v-provozu","kapitola-priklad-cisteni-a-odmastovani":"kapitola-bezne-problemy-v-provozu","kapitola-smesi-chemickych-latek-a-aditivni-ucinek":"kapitola-bezne-problemy-v-provozu","kapitola-co-pripravit-pred-merenim":"kapitola-co-se-pri-mereni-zjistuje","kapitola-nejcastejsi-chyby-pri-mereni-chemickych-latek":"kapitola-co-se-pri-mereni-zjistuje","kapitola-jak-mereni-pomuze-provozovateli":"kapitola-co-se-pri-mereni-zjistuje","kapitola-shrnuti":"kapitola-co-delat-pri-nevyhovujicim-vysledku","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/chemicke-latky-rozsah.webp"
 title: "Chemické látky na pracovišti: kdy měřit"
@@ -34,13 +34,11 @@ Výsledek měření ovzduší se vztahuje k inhalační expozici. Možný kontak
 
 *Příklad: obsluha pracuje většinu směny u uzavřené linky a na konci ji krátce čistí rozpouštědlem.* Ve výsledku hledejte, zda se hodnocení vztahuje i na čištění, a zda byla posouzena krátkodobá expozice příslušným látkám. Pokud se potíže objevují právě tehdy, přezkoumejte odsávání a otevřenou manipulaci s čističem. Příslušné limity vycházejí z [§ 9 a přílohy č. 2 nařízení vlády č. 361/2007 Sb.](https://ppropo.mpsv.cz/narizeni_vlady_361_2007)
 
-## Běžné problémy v provozu
+## Nový výrobek, čištění a střídání činností
 
-**Změnil se výrobek.** Nové lepidlo nebo čistič může obsahovat jiné nebezpečné složky. Je vhodné přezkoumat hodnocení rizik a použitelnost staršího protokolu.
+Nové lepidlo nebo čistič může obsahovat jiné nebezpečné složky. Porovnejte bezpečnostní listy se starším hodnocením rizik a nechte posoudit, jestli dosavadní protokol pokrývá nový způsob práce.
 
-**Obtíže vznikají při čištění zařízení.** Expozice může být významná během pomocné operace, přestože hlavní výroba probíhá v uzavřeném zařízení. Do posouzení patří i údržba a obvyklý úklid.
-
-**Pracovníci střídají různé činnosti.** Pro hodnocení je podstatné, jak dlouho jednotlivé činnosti trvají. Odborný návrh měření přizpůsobíme průběhu práce; provozovatel nemusí určovat odběrovou metodu.
+U uzavřené technologie může být hlavním důvodem pro měření ruční čištění, při kterém se zařízení otevírá. Do zadání proto zahrňte i údržbu a úklid. Pokud pracovníci během směny střídají více činností, stačí pro první návrh popsat jejich průběh a délku. Odběrovou metodu vybereme podle látek a práce, kterou chceme posoudit.
 
 **Výroba se v jednotlivých dnech liší.** Při objednání je užitečné popsat významné běžné režimy. Z protokolu pak musí být patrné, které podmínky byly posouzeny.
 

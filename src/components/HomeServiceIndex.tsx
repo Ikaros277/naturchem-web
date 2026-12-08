@@ -66,7 +66,7 @@ export function HomeServiceIndex({ locale }: { locale: Locale }) {
                 </div>
               )}
               <div className={styles.serviceBody}>
-                <div className={styles.serviceTitle}><h3>{title}</h3><span className={styles.arrow} aria-hidden="true">↗</span></div>
+                <div className={styles.serviceTitle}><h3>{title}</h3></div>
                 <p>{description}</p>
               </div>
             </a>

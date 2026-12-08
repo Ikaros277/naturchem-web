@@ -33,7 +33,7 @@ The engine, cooling and ventilation can contribute to site noise. Continuous or 
 
 A different fuel, increased operating hours or another unit can affect the permit and earlier studies. The operator should know the applicable operating conditions and required records.
 
-The initial assessment can use equipment information, site layout and existing permits. It identifies whether expert reports, a dispersion study, noise assessment or emission testing are relevant. Related guidance: [Gas boilers: emissions and testing duties](/en/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
+The initial assessment can use equipment information, site layout and existing permits. It identifies whether expert reports, a dispersion study, noise assessment or emission testing are relevant. If your site also has gas boilers, check [their measurement duties](/en/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/) separately.
 
 We prepare air protection documents and arrange the measurements appropriate to your cogeneration installation.
 

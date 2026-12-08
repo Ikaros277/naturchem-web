@@ -19,7 +19,7 @@ V kotelně s několika kotli uveďte u objednávky měření, které jednotky b�
 | Provozní rozpis | Palivo, stav regulace, běžné zatížení, záskok a sezónní souběh. |
 | Předchozí doklady | Která konfigurace byla měřena a zda se od té doby měnil hořák, palivo nebo komín. |
 
-V modelové kotelně v létě pracuje kotel A jen pro technologickou vodu. V zimě přebírá špičku kotel B a při určitém odběru běží oba. Uveďte, které kombinace jsou možné, kdy nastávají a zda používají společnou spalinovou cestu. Pro technika je to praktičtější než samotný součet příkonů. Podrobněji k emisím: [Plynová kotelna: kdy se měří CO a NOx](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
+V modelové kotelně v létě pracuje kotel A jen pro technologickou vodu. V zimě přebírá špičku kotel B a při určitém odběru běží oba. Uveďte, které kombinace jsou možné, kdy nastávají a zda používají společnou spalinovou cestu. Pro technika je to praktičtější než samotný součet příkonů. Pro porovnání těchto kombinací nejprve ověřte, [kdy se u plynové kotelny měří CO a NOx](/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/).
 
 ### Který kotel lze při měření opravdu zatížit
 

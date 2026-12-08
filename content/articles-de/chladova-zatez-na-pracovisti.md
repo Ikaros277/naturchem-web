@@ -14,7 +14,7 @@ Kältebelastung hängt von Temperatur, Luftbewegung, Kleidung, körperlicher Arb
 
 ## Anforderungen in Tschechien
 
-Die Regierungsverordnung Nr. 361/2007 regelt den Schutz bei Kälte, einschließlich Kleidung, Arbeitsorganisation und Aufwärmmöglichkeiten unter den jeweiligen Voraussetzungen. Technisch gekühlte Räume und gewöhnliche unbeheizte Hallen werden unterschiedlich beurteilt. Weitere Hinweise: [Arbeitsplatzklima: Pflichten und Beurteilung](/de/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
+Die Regierungsverordnung Nr. 361/2007 regelt den Schutz bei Kälte, einschließlich Kleidung, Arbeitsorganisation und Aufwärmmöglichkeiten unter den jeweiligen Voraussetzungen. Technisch gekühlte Räume und gewöhnliche unbeheizte Hallen werden unterschiedlich beurteilt. Bei der Beurteilung hilft der Überblick zu den [Einflussgrößen des Arbeitsplatzklimas](/de/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
 
 Die Arbeitsschwere beschreibt den Energieumsatz. Die gesetzliche Einstufung der Arbeiten bewertet Gesundheitsrisiken; beide Begriffe haben unterschiedliche Funktionen.
 

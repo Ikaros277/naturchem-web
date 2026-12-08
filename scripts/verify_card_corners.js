@@ -129,7 +129,6 @@ const preserved = {
     ".service-category-nav .service-category-nav-arrow": "50%"
   },
   "src/components/homepage.module.css": {
-    ".arrow": "50%",
     ".needsNav .situationArrow": "50%",
     ".heroLinks a": "5px"
   },

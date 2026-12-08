@@ -35,7 +35,7 @@ Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer
 
 Ein anderer Härter oder Lieferant kann die Gefahren verändern, auch bei gleichem Verwendungszweck. Beim Wechsel zum Spritzverfahren kann eine Aerosolbelastung entstehen. Neue Einstufungen oder Expositionsangaben sollten deshalb in die Beurteilung einfließen.
 
-Sicherheitsdatenblätter haben keine einheitliche allgemeine Ablauffrist. Entscheidend ist, ob das Dokument zum gelieferten Produkt passt und ob sich relevante Angaben geändert haben. Weitere Hinweise: [Chemikalien lagern: Sicherheit und Pflichten](/de/poradna/skladovani-chemickych-latek-smesi-kontrola/).
+Sicherheitsdatenblätter haben keine einheitliche allgemeine Ablauffrist. Entscheidend ist, ob das Dokument zum gelieferten Produkt passt und ob sich relevante Angaben geändert haben. Welche Angaben Sie für die [Lagerung von Arbeitsstoffen](/de/poradna/skladovani-chemickych-latek-smesi-kontrola/) brauchen, erläutern wir für den Einsatz im Betrieb.
 
 Wir beurteilen [Chemikalien im Betrieb](/de/sluzby/chemicke-latky/) und übernehmen bei Bedarf Arbeitsplatzmessungen. [Besprechen Sie Ihre Gefahrstoffthemen mit uns](/de/kontakt/#poptavkovy-formular).
 

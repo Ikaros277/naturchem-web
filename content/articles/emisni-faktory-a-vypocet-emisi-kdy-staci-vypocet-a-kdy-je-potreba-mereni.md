@@ -1,5 +1,5 @@
 ---
-headingIds: {"Výpočty, emisní bilance a měření":"kapitola-jak-vam-pomuzeme"}
+headingIds: {"Výpočty, emisní bilance a měření":"kapitola-jak-vam-pomuzeme","Vstupy a změny v ročním výpočtu":"kapitola-bezne-otazky-firem"}
 headingAliases: {"kapitola-proc-je-dulezite-rozlisit-vypocet-a-mereni":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-nejprve-si-ujasnete-ucel-podkladu":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-kdy-muze-vypocet-emisi-stacit":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-kdy-je-potreba-autorizovane-mereni-emisi":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-jak-se-emise-pocitaji-pomoci-emisniho-faktoru":"kapitola-co-je-emisni-faktor","kapitola-vypocet-voc-a-bilance-rozpoustedel":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-vypocet-pro-spe-a-poplatky":"kapitola-kdy-se-emise-zjistuji-vypoctem","kapitola-prakticky-postup-pro-podnikoveho-ekologa":"kapitola-jaky-vystup-potrebujete","kapitola-nejcastejsi-chyby-v-praxi":"kapitola-bezne-otazky-firem","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-bezne-otazky-firem","kapitola-shrnuti":"kapitola-bezne-otazky-firem","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-uzitecne-odkazy":"kapitola-jak-vam-pomuzeme"}
 title: "Výpočet emisí: kdy se používá a co dokládá"
 slug: "emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni"
@@ -38,7 +38,7 @@ Provozovatel potřebuje vědět, z jakých skutečných údajů bilance vycház�
 
 Výpočet pro roční bilanci automaticky nenahrazuje měření předepsané k jinému účelu.
 
-## Běžné otázky firem
+## Vstupy a změny v ročním výpočtu
 
 **Máme údaje z měření.** Mohou být vstupem do ročního stanovení emisí, pokud jsou pro příslušný postup použitelné. Potřebné jsou i údaje o skutečném provozu. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 

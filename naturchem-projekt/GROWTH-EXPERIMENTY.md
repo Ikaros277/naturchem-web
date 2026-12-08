@@ -2,6 +2,12 @@
 
 > Interní provozní dokument. Aktualizovat podle živého webu, GSC a GA4. Starší projektové roadmapy mohou být neaktuální.
 
+## Čitelnost zákaznických textů — 8. 12. 2026, pouze lokálně
+
+Výchozí stav v pracovní verzi: zkratkovité popisy služeb a přehledů, opakované šipky na interních odkazech a obecné přechody mezi články. Inventura zahrnuje vykreslené stránky všech tří jazyků a všech 301 zdrojů Poradny včetně konceptů. Návrhy vznikají po posouzení formulací v kontextu, nikoli náhradou všech podobných vět. Přepisy konkretizují výstupy a podklady, článkům ponechávají členění podle tématu. Při změně nadpisu kapitoly se zachovává původní kotva. Beze změny URL, rolí autorů, termínů, stavů vydání, rozsahu analytiky a doručování poptávek. Nové zkušenosti, záruky, lhůty ani odborné limity se nepřidávají.
+
+Před případným vydáním ověřit aktuální main, odborně posoudit významově citlivé formulace a vyžádat samostatný souhlas. Hypotéza: popis konkrétní odpovědi, výstupu nebo dalšího kroku usnadní orientaci zejména u pracovního prostředí, kolaudace a odborných studií. Po vydání hodnotit tematické vstupy, návaznost na službu a doručené kvalifikované B2B poptávky ve stejně dlouhých úplných obdobích, oddělit sezónnost a souběžné úpravy. Redakce sama nedokládá změnu ve vyhledávání ani růst konverzí.
+
 ## Obsahová hloubka české Poradny — 7. 12. 2026, pouze lokálně
 
 Inventura vlastní prózy a věcných tabulek nezapočítává titulky, seznamy zdrojů ani samostatné výzvy ke kontaktu. Z 51 českých konceptů pro rok 2027 bylo 46 pod 350 slovy, z toho 24 pod 250. Medián se po redakci změnil z 254 na 373 slov (rozsah 350–600). Doplněno také 27 nejkratších vydaných a pět naplánovaných článků: všech 145 českých verzí v inventuře dosahuje přibližně jedné strany vlastního obsahu. Anglické a německé verze prošly inventurou rozsahu, nikoli stejnou hloubkovou redakcí. Hranice je redakční pomůcka, ne kritérium vyhledávače ani náhrada věcného posouzení.

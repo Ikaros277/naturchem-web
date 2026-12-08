@@ -6703,15 +6703,13 @@ main.services-index-page:has(> .page-hero-band) {
 
 .article-related-card-head h3 {
   margin: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 
 .article-related-card-head svg {
   color: var(--forest);
   flex-shrink: 0;
-}
-
-.article-related-card .card-inline-link {
-  margin-top: auto;
 }
 
 @media (max-width: 1023px) {

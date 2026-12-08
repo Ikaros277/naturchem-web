@@ -166,7 +166,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Who may carry out one-off emission measurement?",
         paragraphs: [
-          "One-off emission measurement may only be carried out by an authorised person within the relevant scope. When selecting a supplier, verify not only the schedule but also the scope of authorisation and accredited methods."
+          "One-off emission measurement may only be carried out by an authorised person within the relevant scope. Before booking, check that the authorisation and accredited methods cover the work you need."
         ],
         legal: {
           summary:
@@ -342,7 +342,7 @@ export const faqCategories: FaqCategory[] = [
         q: "What if employees use respirators or other PPE?",
         paragraphs: [
           "PPE is important, but on its own it does not replace workplace environment assessment. Evaluation must distinguish pollutant concentration in workplace air, technical and organisational measures, ventilation, exposure duration and actual use of protective equipment.",
-          "For higher-risk work it is advisable to document not only measurement but also the employee protection system, training, selection of suitable PPE and monitoring of its use."
+          "For higher-risk work, it is useful to document the measurements and how you protect staff: training, choice of personal protective equipment and checks on its use."
         ]
       },
       {
@@ -624,7 +624,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Does it make sense to prepare an expert assessment before meeting with the authority?",
         paragraphs: [
-          "Yes, especially for more complex or unusual technologies. A preliminary expert review helps prepare technical argumentation, propose reasonable emission limits, measurement frequency, operating conditions and scope of documentation. The operator then negotiates with the authority on the basis of data, not only a general technology description."
+          "A preliminary review can help when discussing complex or unusual equipment with the authority. It brings together the technical data and supports proposals on operating conditions, emission limits, measurement frequency and supporting documents."
         ]
       },
       {
@@ -743,7 +743,7 @@ export const faqCategories: FaqCategory[] = [
         ]
       },
       {
-        q: "What should we send so the quote is not only indicative?",
+        q: "What information do you need to prepare a quote?",
         paragraphs: [
           "Ideally send the authority request or requirement, operating permit or previous decision, brief technology description, operating regime and capacity, project documentation or site layout, photographs of technology, outlets, stacks, measurement points or noise sources, safety data sheets for substances used, previous protocols and studies, and the required completion date.",
           "The more accurate the documentation we receive, the more precisely price, schedule and project scope can be determined."

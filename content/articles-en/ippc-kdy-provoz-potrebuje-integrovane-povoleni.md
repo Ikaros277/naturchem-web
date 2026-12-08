@@ -28,7 +28,7 @@ The integrated procedure replaces only the decisions specified by law. Building 
 
 ## Existing permits and planned changes
 
-The operator must comply with the permit and notify the regional authority of planned changes that could have environmental consequences. The authority determines whether an amendment and a substantial-change procedure are needed. Related guidance: [IPPC changes: notification and permits](/en/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
+The operator must comply with the permit and notify the regional authority of planned changes that could have environmental consequences. The authority determines whether an amendment and a substantial-change procedure are needed. The distinction is explained under [changes to integrated permits](/en/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
 
 | Situation | What deserves review |
 | --- | --- |

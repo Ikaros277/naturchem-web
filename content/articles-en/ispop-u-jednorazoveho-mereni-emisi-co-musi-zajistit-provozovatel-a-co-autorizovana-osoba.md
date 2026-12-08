@@ -39,7 +39,7 @@ We arrange authorised emission testing and agree the related administrative coop
 
 [Emission measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Emission measurements](/en/sluzby/mereni-emisi/).
 
-Before the appointment, confirm who will file the date notice and obtain confirmation of submission and its scope. The authorised tester reports the results; the operator or its authorised representative files the appointment notice. For a foreseeable cancellation or narrower scope, notify at least **one working day** before the original appointment. Moving the date requires cancelling the old notice and filing a new one with **five intervening working days**. The same lead time applies to an expanded scope. Related guidance: [Emission tests: electronic notices and reports](/en/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
+Before the appointment, confirm who will file the date notice and obtain confirmation of submission and its scope. The authorised tester reports the results; the operator or its authorised representative files the appointment notice. For a foreseeable cancellation or narrower scope, notify at least **one working day** before the original appointment. Moving the date requires cancelling the old notice and filing a new one with **five intervening working days**. The same lead time applies to an expanded scope. Keep the [electronic appointment notice and submission of the measurement report](/en/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/) separate when assigning responsibilities.
 
 ### Sources
 

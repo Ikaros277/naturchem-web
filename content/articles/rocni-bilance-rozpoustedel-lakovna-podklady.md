@@ -49,7 +49,7 @@ Zpracovatel posoudí dokumentaci k výrobkům, měření a skutečnému provozu.
 
 ## Dopad změn lakovny na bilanci
 
-Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření. K navazujícímu povolování: [Lakovna: emise VOC a povolení](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
+Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření. Pro posouzení nového nátěrového systému využijte i přehled [povolovacích podmínek a měření VOC v lakovně](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 U NATURCHEMu připravíme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci pro ISPOP](/sluzby/ispop/) podle Vašeho zdroje.
 

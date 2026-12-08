@@ -15,7 +15,7 @@ updatedAt: "2026-11-19"
 
 Nanášení práškových plastů je v příloze č. 2 zákona o ochraně ovzduší zařazeno pod **kódem 9.11**. Pro zařazení není u tohoto kódu stanovena minimální spotřeba.
 
-Provozovatel potřebuje povolení provozu. Protože je zdroj označen ve sloupci C, součástí povolení je také provozní řád. Jeho podmínky musí odpovídat skutečné lakovací lince. K navazujícímu povolování: [Lakovna: emise VOC a povolení](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
+Provozovatel potřebuje povolení provozu. Protože je zdroj označen ve sloupci C, součástí povolení je také provozní řád. Jeho podmínky musí odpovídat skutečné lakovací lince. Pro linku, která zároveň používá kapalné nátěry, prověřte i podmínky [lakování s organickými rozpouštědly](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
 ## Jaké emise vznikají
 

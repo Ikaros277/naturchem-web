@@ -53,7 +53,6 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
                 <ServiceIcon icon={iconKey} size={22} variant="inline" />
                 <h3>{service.title}</h3>
               </div>
-              <span className="card-inline-link">{messages.common.viewService}</span>
             </a>
           );
         })}
@@ -65,7 +64,7 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
         {locale === "cs" ? "Ke změně IPPC nám pošlete aktuální povolení a popis plánované změny."
           : locale === "de" ? "Senden Sie uns für die IPPC-Änderung die aktuelle Genehmigung und eine Beschreibung der geplanten Änderung."
           : "For an IPPC amendment, send us the current permit and a description of the planned change."}
-        {" "}<a href={localizeHref(inquiryHref, locale)} className="why-proof-link">{getServiceDetailCopy(locale).inquiry} →</a>
+        {" "}<a href={localizeHref(inquiryHref, locale)} className="why-proof-link">{getServiceDetailCopy(locale).inquiry}</a>
       </p> : null}
     </section>
   );

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Nová kabina, nátěry a provozní doba":"kapitola-bezne-otazky-pri-zmene-vyroby"}
 headingAliases: {"kapitola-lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu":"kapitola-co-je-u-lakovny-dulezite","kapitola-voc-a-organicka-rozpoustedla":"kapitola-co-je-u-lakovny-dulezite","kapitola-kdy-je-lakovna-vyjmenovanym-zdrojem":"kapitola-co-je-u-lakovny-dulezite","kapitola-emise-z-lakovny-nejsou-jen-koncentrace-ve-vyduchu":"kapitola-co-je-u-lakovny-dulezite","kapitola-vyduchy-z-lakovny":"kapitola-co-je-u-lakovny-dulezite","kapitola-filtrace-a-omezovani-emisi":"kapitola-co-resi-filtrace","kapitola-bilance-voc":"kapitola-mereni-a-bilance-maji-ruzny-ucel","kapitola-jednoduchy-princip-bilance":"kapitola-mereni-a-bilance-maji-ruzny-ucel","kapitola-provozni-evidence":"kapitola-mereni-a-bilance-maji-ruzny-ucel","kapitola-mereni-emisi-z-lakovny":"kapitola-co-je-u-lakovny-dulezite","kapitola-co-musi-byt-pri-mereni-jasne":"kapitola-mereni-a-bilance-maji-ruzny-ucel","kapitola-provozni-rad-lakovny":"kapitola-co-je-u-lakovny-dulezite","kapitola-povoleni-provozu":"kapitola-kdy-je-potreba-povoleni","kapitola-kdy-nestaci-jen-mereni-a-je-potreba-dokumentace":"kapitola-kdy-je-potreba-povoleni","kapitola-nejcastejsi-chyby-u-lakoven":"kapitola-co-je-u-lakovny-dulezite","kapitola-jak-postupovat-pri-nove-nebo-menene-lakovne":"kapitola-co-je-u-lakovny-dulezite","kapitola-shrnuti":"kapitola-bezne-otazky-pri-zmene-vyroby","kapitola-vecna-opora-clanku":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/lakovna-clanek.webp"
 title: "Lakovna: emise VOC a povolení"
@@ -33,7 +34,7 @@ Vyjmenovaný zdroj potřebuje povolení provozu. To určuje konkrétní emisní,
 | Provozní evidence | Jak probíhala výroba, spotřeby a předepsané kontroly |
 | Provozní řád | Jaké závazné podmínky a provozní opatření se mají dodržovat |
 
-Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. U lakovny s více odtahy je důležité správně určit jejich vztah k jednotlivým částem výroby. Podrobněji k emisím: [Bilance rozpouštědel v lakovně: kdy ji řešit](/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/).
+Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. U lakovny s více odtahy je důležité správně určit jejich vztah k jednotlivým částem výroby. Jak evidovat spotřebu různých směsí a čištění popisuje přehled [roční bilance rozpouštědel v lakovně](/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/).
 
 ## Co řeší filtrace
 
@@ -43,7 +44,7 @@ Při výběru filtrace má proto význam, jaké látky má zařízení omezit a 
 
 *Přidáváte druhý lakovací box s vlastním odtahem.* Připravte projektovanou spotřebu rozpouštědel obou boxů včetně souvisejícího čištění, půdorys a přehled nátěrových hmot. U zařízení se stejnou činností je třeba prověřit sčítání podle § 4b odst. 4. Samostatný výduch sám o sobě u činností s rozpouštědly neprokazuje samostatné zařazení.
 
-## Běžné otázky při změně výroby
+## Nová kabina, nátěry a provozní doba
 
 Nový box, jiná nátěrová hmota nebo delší provoz mohou změnit spotřebu rozpouštědel a emise. Před realizací je vhodné posoudit návaznost na povolení a evidenci.
 

@@ -16,7 +16,7 @@ Beim Schweißen entstehen je nach Verfahren, Grundwerkstoff und Zusatzmaterial u
 
 Ein allgemeiner Staubwert beschreibt möglicherweise nicht alle relevanten Metalle oder Prozessgase. Werkstoffangaben und Schweißverfahren helfen bei der Stoffauswahl.
 
-Arbeitsplatznahe Absaugung, ihr Zustand und die Hallenanordnung beeinflussen die Belastung. Auch benachbarte Beschäftigte können betroffen sein. Weitere Hinweise: [Arbeitsplatzstaub: Fraktionen und Quarz](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
+Arbeitsplatznahe Absaugung, ihr Zustand und die Hallenanordnung beeinflussen die Belastung. Auch benachbarte Beschäftigte können betroffen sein. Für benachbarte Tätigkeiten kann relevant sein, [welche Staubfraktionen und Stoffe](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/) in die Bewertung einzubeziehen sind.
 
 ## Luftreinhaltepflichten in Tschechien
 

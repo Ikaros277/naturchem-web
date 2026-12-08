@@ -39,7 +39,7 @@ Pro investora je důležité zjistit požadovaný rozsah příloh při příprav
 | Měření emisí | Jaké emise skutečně vypouští provozovaný zdroj v době měření? |
 | Provozní řád | Jaké technické a organizační podmínky má dodržovat obsluha? |
 
-Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků. K navazujícímu povolování: [Cena posudku a rozptylové studie](/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).
+Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků. Při porovnání nabídek si nechte rozepsat, co obsahuje [cena posudku a rozptylové studie](/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).
 
 ## Co ovlivňuje přípravu posudku
 

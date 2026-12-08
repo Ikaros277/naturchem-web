@@ -14,7 +14,7 @@ Po přesunu kompresoru zkontrolujte i způsob uložení, potrubí a větrání k
 
 **Uvnitř budovy.** Zakreslete nové kotvení, stěny, průchody potrubí a větrací mřížky. Pro posouzení může mít význam i šíření zvuku konstrukcí nebo otvory.
 
-**Vně budovy.** Uveďte vzdálenost, výšku, směr vyústění a současné okolní zdroje. Přiložte provozní čas a informaci, zda zařízení běží i v noci. K posouzení hluku: [Protihluková opatření v provozu](/poradna/protihlukova-opatreni-pred-merenim-hluku/).
+**Vně budovy.** Uveďte vzdálenost, výšku, směr vyústění a současné okolní zdroje. Přiložte provozní čas a informaci, zda zařízení běží i v noci. Pokud polohu kompresoru nelze změnit, má smysl porovnat vhodná [opatření proti hluku](/poradna/protihlukova-opatreni-pred-merenim-hluku/) pro danou cestu šíření.
 
 **V provozním režimu.** Pokud byl spolu s přemístěním změněn způsob regulace, zapište ho. Rozdíl ve výsledku se jinak může omylem přičíst samotné poloze.
 

@@ -57,8 +57,7 @@
 .serviceTitle { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
 .serviceCard h3 { min-width: 0; overflow-wrap: anywhere; hyphens: auto; font-size: 23px; line-height: 1.2; letter-spacing: -.025em; margin: 0; color: inherit; }
 .serviceCard p { margin: 0; color: var(--home-muted); font-size: 15px; line-height: 1.45; }
-.arrow { color: var(--home-green); display: grid; place-items: center; border-radius: 50%; border: 1px solid #b5cfc4; width: 34px; height: 34px; flex: 0 0 auto; font-size: 22px; transition: background .18s, color .18s; }
-.serviceCard:hover .arrow { color: #fff; background: var(--home-green); border-color: var(--home-green); }
+.serviceCard:where(:hover, :focus-visible) .serviceTitle h3 { text-decoration: underline; text-underline-offset: 4px; }
 .studyCard { --home-study-bg: #eef4f8; --home-study-ink: #285a7a; background: var(--home-study-bg); }
 .documentationCard { --home-study-bg: #f7f3eb; --home-study-ink: #865b28; }
 .studyGraphic { height: 96px; color: var(--home-study-ink); overflow: hidden; padding: 0 10px; border-radius: var(--radius-sharp); }
@@ -73,7 +72,7 @@
 .situationIcon :global(.service-icon-plain) { color: inherit; }
 .situationBody { min-width: 0; }
 .situation strong { display: block; overflow-wrap: anywhere; hyphens: auto; color: #fff; font-size: 21px; line-height: 1.23; letter-spacing: -.02em; }
-.situationCta { display: block; padding-top: 9px; font-size: 14px; color: #d0e6df; }
+.situationDescription { display: block; margin-top: 6px; font-size: 15px; line-height: 1.4; color: #fff; }
 .situationArrow { color: #b7dfca; font-size: 24px; }
 .situation:hover { background: #ffffff10; border-color: #c1e4d1; }
 .situation:hover strong { text-decoration: underline; text-underline-offset: 5px; }
@@ -91,7 +90,6 @@
 .partnerRow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; margin-top: 26px; padding: 12px 20px; border-left: 3px solid #285a7a; border-radius: var(--radius-sharp); background: #e7eef3; color: #254d65; font-size: 16px; }
 .partnerRow > span { min-width: 0; }
 .partnerLink { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: #173f59; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
-.partnerLink span { font-size: 22px; }
 .partnerLink:hover { color: #112b3e; }
 .needsSection { padding-block: 32px; }
 .needsNav h2 { margin: 0 0 20px; font-size: clamp(26px, 2.4vw, 32px); line-height: 1.2; letter-spacing: -.025em; }
@@ -100,9 +98,8 @@
 .needsNav li:nth-child(3) .situation { --need-background: #79552e; --need-hover: #866035; }
 .needsNav .situationIcon { grid-column: auto; display: grid; place-items: center; width: 44px; height: 44px; color: #fff; background: #ffffff10; border: 1px solid #ffffff30; border-radius: 8px; }
 .needsNav .situationIcon svg { width: 28px; height: 28px; }
-.needsNav .situationBody { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; }
+.needsNav .situationBody { display: flex; flex-direction: column; }
 .needsNav .situation strong { color: #fff; font-size: 22px; font-weight: 750; }
-.needsNav .situationCta { padding-top: 10px; color: #fff; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
 .needsNav .situationArrow { display: grid; place-items: center; width: 38px; height: 38px; color: #fff; background: #ffffff12; border: 1px solid #ffffff60; border-radius: 50%; font-size: 25px; }
 .needsNav .situation:hover, .needsNav .situation:focus-visible { border-color: var(--need-hover); background: var(--need-hover); }
 .needsNav .situation:hover .situationArrow, .needsNav .situation:focus-visible .situationArrow { color: var(--need-background); background: #fff; }
@@ -187,7 +184,6 @@
   .serviceTitle { gap: 8px; }
   .serviceCard h3 { font-size: 21px; }
   .serviceCard p { font-size: 14px; line-height: 1.4; }
-  .arrow { width: 26px; height: 26px; font-size: 19px; }
   .studyCard { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; }
   .studyGraphic { padding: 0; height: 90px; border-radius: 0; }
   .studyGraphic svg { width: 190px; height: 90px; margin-left: -49px; }
@@ -209,7 +205,7 @@
   .needsNav .situationIcon, .needsNav .situationArrow { width: 34px; height: 34px; }
   .needsNav .situationIcon svg { width: 25px; height: 25px; }
   .needsNav .situation strong { font-size: 21px; }
-  .needsNav .situationCta { padding-top: 7px; font-size: 14px; }
+  .needsNav .situationDescription { font-size: 14px; }
   .needsNav .situationGrid { gap: 10px; }
   .evidenceCard h3 { font-size: 22px; }
   .evidenceCard dl { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 10px; margin-bottom: 4px; }
@@ -248,11 +244,11 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .situationArrow, .arrow { transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 220ms ease, color 220ms ease; }
+  .situationArrow { transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 220ms ease, color 220ms ease; }
   @media (hover: hover) and (pointer: fine) {
     .serviceCard, .situation, .article { transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease; }
     .serviceCard:hover, .situation:hover, .article:hover { transform: translateY(-2px); }
-    .situation:hover .situationArrow, .serviceCard:hover .arrow { transform: translateX(2px); }
+    .situation:hover .situationArrow { transform: translateX(2px); }
   }
 }
 @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {

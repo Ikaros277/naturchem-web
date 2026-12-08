@@ -12,13 +12,13 @@ Přichází-li hluk k sousední zástavbě z více areálů, začněte časovým
 
 ## Záznam situací před návštěvou
 
-**Společný chod.** Oba provozy mají pravidelný noční režim. Zapište předpokládané časové překrytí a seznam vlastních zdrojů, například chlazení nebo expedici. K posouzení hluku: [Hluk z provozovny: řešení stížnosti sousedů](/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/).
+**Společný chod.** Oba provozy mají pravidelný noční režim. Zapište předpokládané časové překrytí a seznam vlastních zdrojů, například chlazení nebo expedici. Jestliže se obracíte na laboratoř kvůli [stížnosti od sousedů](/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/), bude rozlišení doby chodu jednotlivých zdrojů užitečným podkladem.
 
 **Oddělený chod.** Jeden areál má pravidelně plánovanou přestávku. Zaznamenejte, kdy je známý stav, a informaci předejte technikovi. Může pomoci při určení příspěvků, pokud jsou srovnatelné i ostatní podmínky.
 
 **Krátká událost.** Při vykládce nebo rozjezdu zaznamenejte úkon, místo a opakování. Přidejte, zda se interval kryje se záznamem stížnosti či pozorování.
 
-K plánku míst připojte provozní deník, časy směn a pokud je znáte, údaje o jiných významných zdrojích v okolí. Nejisté zdroje označte jako nepotvrzené. Představa o původu podle směru pohledu nenahrazuje hodnocení.
+K plánku připojte provozní deník, časy směn a dostupné údaje o dalších zdrojích hluku. Do záznamu uveďte, odkud se zdálo, že zvuk přichází. Tento údaj pomůže při posouzení; původ hluku sám o sobě nepotvrzuje.
 
 ## Když se nepodaří provozy oddělit
 

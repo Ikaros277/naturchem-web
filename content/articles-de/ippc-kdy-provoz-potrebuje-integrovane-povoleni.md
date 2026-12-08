@@ -28,7 +28,7 @@ Das integrierte Verfahren ersetzt nur gesetzlich bestimmte Entscheidungen. Baure
 
 ## Bestehende Genehmigungen und Änderungen
 
-Betreiber müssen die Bedingungen erfüllen und geplante Änderungen mit möglichen Umweltauswirkungen der Regionalbehörde melden. Diese beurteilt Änderungsbedarf und Wesentlichkeit. Weitere Hinweise: [IPPC-Änderungen: Meldung und Bescheid](/de/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/).
+Betreiber müssen die Bedingungen erfüllen und geplante Änderungen mit möglichen Umweltauswirkungen der Regionalbehörde melden. Diese beurteilt Änderungsbedarf und Wesentlichkeit. Für die Planung ist die Unterscheidung zwischen [Meldung und Änderung einer integrierten Genehmigung](/de/poradna/zmena-integrovaneho-povoleni-ippc-podstatna-zmena/) wichtig.
 
 | Situation | Prüfbereich |
 | --- | --- |

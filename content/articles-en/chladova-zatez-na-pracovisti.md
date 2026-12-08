@@ -35,7 +35,7 @@ For technologically maintained indoor temperatures below 4°C and outdoor correc
 
 Draughts at loading doors may call for altered loading arrangements, separation or a suitable door system. Longer freezer visits can change the required protective regime. Measurements from summer may not describe winter problems in an unheated hall.
 
-An assessment considers the employee's whole pattern of work, including movement between temperature zones. Breaks and allowable exposure depend on the applicable conditions rather than a single rule for every warehouse employee. Related guidance: [Workplace climate: duties and assessment](/en/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/).
+An assessment considers the employee's whole pattern of work, including movement between temperature zones. Breaks and allowable exposure depend on the applicable conditions rather than a single rule for every warehouse employee. Our guide to [workplace climate](/en/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/) explains which conditions feed into the assessment.
 
 We provide [heat and cold stress assessment](/en/sluzby/mereni-tepelna-chladova-zatez/). [Discuss conditions at your workplace](/en/kontakt/#poptavkovy-formular).
 

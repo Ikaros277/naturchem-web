@@ -95,7 +95,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
       <div className={styles.credentials}>
         <div className={`container ${styles.credentialInner}`}>
           <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? ui.lab : company.name}</span></p>
-          <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink} <span aria-hidden="true">↗</span></a>
+          <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink}</a>
           <a href={`tel:${company.phones[0].replace(/\s/g, "")}`}>{company.phones[0]}</a>
         </div>
       </div>
@@ -139,11 +139,10 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
               <ServiceIcon icon="process-vystup" variant="plain" size={30} />
               <h2 id="service-docs-heading">{ui.docs}</h2>
             </div>
-            <p>{copy.docsIntro}</p>
             <DetailList items={editorialEmissions || decisionFirst ? content.docs : content.docs.slice(0, 3)} />
             {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
             {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
-            <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">↗</span></a>
+            <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">→</span></a>
             <p className={styles.response}>{ui.responseFull}</p>
           </aside>
         </section>
@@ -180,7 +179,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         {content.slug === "sluzby/mereni-hluku" ? <ContextualPageLinks locale={locale} topic="noise" /> : null}
         {relatedItems.length ? <nav className={styles.related} aria-label={ui.related}>
           <h2>{ui.related}</h2>
-          <ul>{relatedItems.slice(0, 3).map(item => <li key={item.href}><a href={href(item.href)}><ServiceIcon href={item.href} size={24} className={styles.relatedIcon} /><span className={styles.relatedTitle}>{item.title}</span><span className={styles.relatedArrow} aria-hidden="true">↗</span></a></li>)}</ul>
+          <ul>{relatedItems.slice(0, 3).map(item => <li key={item.href}><a href={href(item.href)}><ServiceIcon href={item.href} size={24} className={styles.relatedIcon} /><span className={styles.relatedTitle}>{item.title}</span></a></li>)}</ul>
           {relatedItems.length > 3 ? <details className={styles.moreRelated}>
             <summary>{ui.moreRelated}</summary>
             <ul>{relatedItems.slice(3).map(item => <li key={item.href}><a href={href(item.href)}>{item.title}<span aria-hidden="true">↗</span></a></li>)}</ul>

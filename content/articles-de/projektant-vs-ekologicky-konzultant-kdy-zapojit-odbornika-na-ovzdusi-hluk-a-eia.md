@@ -27,7 +27,7 @@ Der Projektplaner koordiniert Bau und Technik. Fachleute beurteilen relevante An
 
 Bei Anlagenwahl und Standortanordnung lassen sich praktikable Varianten vergleichen. Das kann für Lackierereien, Kesselanlagen oder Hallen nahe Wohnbebauung wichtig sein.
 
-Der konkrete Umfang richtet sich nach dem Vorhaben. UVP, JES, Quellengenehmigung und Gesundheitsschutz haben unterschiedliche Aufgaben. Weitere Hinweise: [Vorhaben beurteilen: hilfreiche Informationen](/de/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
+Der konkrete Umfang richtet sich nach dem Vorhaben. UVP, JES, Quellengenehmigung und Gesundheitsschutz haben unterschiedliche Aufgaben. Für eine erste fachliche Einordnung helfen die [Projektangaben zur geplanten Änderung](/de/poradna/co-poslat-pro-rychle-posouzeni-zameru/).
 
 ## Änderungen abstimmen
 

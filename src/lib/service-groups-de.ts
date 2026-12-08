@@ -22,37 +22,37 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Messungen der Arbeitsplatzumgebung",
         href: "/sluzby/pracovni-prostredi",
-        text: "Staub, chemische Substanzen, Lärm, Mikroklima, Beleuchtung, Vibration. Berufseinstufung, regionale Hygienestation."
+        text: "Wir messen Staub, chemische Stoffe, Lärm, Mikroklima, Beleuchtung und Schwingungen. Die Protokolle dienen etwa der Einstufung von Tätigkeiten oder als Unterlage für die KHS."
       },
       {
         title: "Messung von Wärme- und Kältebelastung",
         href: "/sluzby/mereni-tepelna-chladova-zatez",
-        text: "Mikroklimatische Parameter, Arbeitsklasse und zulässige Arbeitszeiten. Unterlage für Hygienestation und Berufseinstufung."
+        text: "Wir bewerten die Wärme- oder Kältebelastung anhand der Tätigkeit und der Aufenthaltsdauer unter diesen Bedingungen."
       },
       {
         title: "Diisocyanat-Messung (MDI, TDI, HDI)",
         href: "/sluzby/mereni-diisokyanatu",
-        text: "Isocyanat-Exposition bei PUR, Lackierung und Verklebung. Persönliche und stationäre Probenahme für die Hygienestation."
+        text: "Bei Arbeiten mit PUR-Schäumen, Lacken und Klebstoffen messen wir die Exposition durch personenbezogene oder ortsfeste Probenahmen."
       },
       {
         title: "Lärmmessung und Akustik",
         href: "/sluzby/mereni-hluku",
-        text: "Feldlärmmessungen, Bewertung der Auswirkungen auf Umgebung, Betrieb und Technologien."
+        text: "Wir messen Lärm an Anlagen, an Arbeitsplätzen und in der Umgebung von Betrieben."
       },
       {
         title: "Emissionsmessungen aus stationären Quellen",
         href: "/sluzby/mereni-emisi",
-        text: "Kesselanlagen, Lackierereien, Blockheizkraftwerke, Prozessabgaskamine. NOx, CO, TOC/VOC, PM."
+        text: "Wir messen Emissionen aus Kesselanlagen, Lackierereien, Blockheizkraftwerken und Fertigungsanlagen. Welche Stoffe wir erfassen, hängt von der Quelle ab."
       },
       {
         title: "Vibrationsmessungen",
         href: "/sluzby/mereni-vibraci",
-        text: "Hand-Arm- und Ganzkörpervibration. Berufseinstufung und Arbeitssicherheit und Gesundheitsschutz."
+        text: "Wir messen Hand-Arm- und Ganzkörperschwingungen, etwa bei der Arbeit mit Werkzeugen oder beim Führen von Fahrzeugen."
       },
       {
         title: "Beleuchtungsmessungen",
         href: "/sluzby/mereni-osvetleni",
-        text: "Arbeitsplatz- und künstliche Außenbeleuchtung für regionale Hygienestation, Berufseinstufung und Belegungsfreigabe."
+        text: "Wir messen die Beleuchtung an Arbeitsplätzen im Gebäude und im Freien. Das Protokoll dient der Einstufung von Tätigkeiten oder der Bauabnahme."
       },
       {
         title: "Mikroklimamessungen",
@@ -70,27 +70,27 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Ausbreitungsstudien",
         href: "/sluzby/rozptylove-studie",
-        text: "Immissionsbeiträge aus Quellen, Betriebsvarianten, Leistungsänderungen, Belege für Behörden."
+        text: "Wir berechnen, wie sich ein neuer oder veränderter Betrieb auf die Luftqualität in der Umgebung auswirkt."
       },
       {
         title: "Lärmstudien",
         href: "/sluzby/hlukove-studie",
-        text: "Computergestützte Lärmbewertung von Technologien, Standorten, Transport- und Bauprojekten."
+        text: "Wir berechnen, wie sich der Lärm von Anlagen, Werksgeländen oder Verkehr in der Umgebung auswirkt."
       },
       {
         title: "Akustische Berichte",
         href: "/sluzby/akusticke-posudky",
-        text: "Aussagen zum Lärm von Technik, Technikräumen und Betriebsquellen in Gebäuden."
+        text: "Wir beurteilen Lärm aus Anlagen und Technikräumen innerhalb von Gebäuden und empfehlen bei Bedarf Maßnahmen."
       },
       {
         title: "Modellberechnungen",
         href: "/sluzby/modelove-vypocty",
-        text: "Immissions- und Lärmmodellierung für Projekte und Betriebsvarianten."
+        text: "Wir vergleichen Standorte von Anlagen und Betriebsvarianten im Hinblick auf Luftqualität und Lärm."
       },
       {
         title: "Immissions- und Lärmauswirkungen von Projekten",
         href: "/sluzby/imisni-dopady",
-        text: "Verknüpfung von Luft- und Lärmstudien für ein Projekt oder eine betriebliche Änderung."
+        text: "Wir betrachten Luftqualität und Lärm für denselben Projektstand, damit sich die Ergebnisse gemeinsam nutzen lassen."
       }
     ]
   },
@@ -103,22 +103,22 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Gutachten",
         href: "/sluzby/odborne-posudky",
-        text: "Stellungnahmen nach dem Luftschutzgesetz, Technikänderungen, Kommunikation mit Behörden."
+        text: "Wir erstellen Gutachten nach dem tschechischen Luftschutzgesetz für neue Quellen und geänderte Anlagen."
       },
       {
         title: "Betriebsregeln",
         href: "/sluzby/provozni-rady",
-        text: "Aktualisierung und Vorbereitung der Betriebsvorschriften für Luftverschmutzungsquellen."
+        text: "Wir erstellen Betriebsordnungen für Emissionsquellen und passen bestehende Ordnungen an den tatsächlichen Betrieb an."
       },
       {
         title: "Quelle Betriebserlaubnis",
         href: "/sluzby/povoleni-provozu",
-        text: "Antrag, fachliche Unterlagen und Einreichung für eine neue oder geänderte Betriebsgenehmigung einer stationären Quelle."
+        text: "Wir erstellen den Antrag und die Fachunterlagen für eine neue oder geänderte Betriebsgenehmigung und können sie für Sie einreichen."
       },
       {
         title: "IPPC- und Genehmigungsänderungen",
         href: "/sluzby/ippc-integrovana-povoleni",
-        text: "Antrag auf eine integrierte Genehmigung oder deren Änderung, fachliche Anlagen und Einreichung im Auftrag des Kunden."
+        text: "Wir erstellen den Antrag auf eine integrierte Genehmigung oder deren Änderung, bereiten die Anlagen vor und können den Antrag für Sie einreichen."
       }
     ]
   },
@@ -131,17 +131,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "UVP und Projektmeldung",
         href: "/sluzby/eia-oznameni-zameru",
-        text: "Erstellung von Meldungen und technischen Anhängen für Projekte mit Umweltauswirkungen."
+        text: "Wir erstellen die Vorhabenanzeige für die tschechische UVP und stimmen die Fachanlagen ab."
       },
       {
         title: "UVP-Scoping",
         href: "/sluzby/zjistovaci-rizeni-eia",
-        text: "Fachliche unterstützende Dokumentation und Koordinierung der Eingaben für die Scoping-Phase."
+        text: "Wir liefern Fachbeiträge für die Vorprüfung im tschechischen UVP-Verfahren."
       },
       {
         title: "Technische Anhänge für Anleger",
         href: "/sluzby/technicke-prilohy",
-        text: "Ausbreitung, Lärm, Transport, Emissionen und Bezug zum tatsächlichen Projektbetrieb."
+        text: "Wir erstellen Fachanlagen zu Ausbreitung, Lärm, Verkehr und Emissionen anhand der vorgesehenen Nutzung."
       }
     ]
   },
@@ -154,17 +154,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "ISPOP und integrierte Aufzeichnungen zur Verschmutzungsberichterstattung",
         href: "/sluzby/ispop",
-        text: "Prüfung der Betriebsdaten, Erstellung der Meldung und bevollmächtigte Einreichung in ISPOP für den Betreiber."
+        text: "Wir prüfen Ihre Betriebsdaten und erstellen die Meldung. Mit Vollmacht reichen wir sie in ISPOP für Sie ein."
       },
       {
         title: "THG und Treibhausgase",
         href: "/sluzby/ghg-overovani",
-        text: "Überprüfung der Emissionsdaten, unterstützende Dokumentation für die Treibhausgas-Berichterstattung."
+        text: "Wir berechnen Treibhausgasemissionen, prüfen Eingangsdaten und erstellen Berichtsunterlagen."
       },
       {
         title: "Chemische Stoffe im Betrieb",
         href: "/sluzby/chemicke-latky",
-        text: "Lagerung, Sicherheitsdatenblätter, Kennzeichnung und Betriebsregeln für Chemikalien in der Produktion."
+        text: "Wir prüfen Lagerung, Kennzeichnung und Sicherheitsdatenblätter der Stoffe, die Sie in der Produktion verwenden."
       }
     ]
   },
@@ -177,12 +177,12 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Schulung zum Chemikalienrecht",
         href: "/sluzby/skoleni-chemicke-legislativy",
-        text: "Praxisnahe Schulung für Unternehmen, die mit chemischen Stoffen und Gemischen umgehen."
+        text: "Wir erklären die Vorschriften anhand der Stoffe und Gemische, mit denen Ihre Beschäftigten arbeiten."
       },
       {
         title: "Sicherheitsdatenblätter und Kennzeichnung",
         href: "/sluzby/bezpecnostni-listy",
-        text: "Erstellung neuer Sicherheitsdatenblätter, Überarbeitung bestehender Blätter und Prüfung der Kennzeichnungsangaben."
+        text: "Wir erstellen neue Sicherheitsdatenblätter, überarbeiten vorhandene und prüfen die Angaben zur Kennzeichnung."
       }
     ]
   }

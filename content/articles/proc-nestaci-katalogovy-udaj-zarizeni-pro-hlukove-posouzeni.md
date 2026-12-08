@@ -1,4 +1,5 @@
 ---
+headingIds: {"Co se porovnává s hygienickým limitem":"kapitola-jake-povinnosti-plati","Porovnání nabídek a noční režim":"kapitola-bezne-otazky-pri-nakupu-technologie"}
 headingAliases: {"kapitola-proc-je-katalogovy-udaj-jen-zacatek":"kapitola-akusticky-vykon-a-tlak","kapitola-akusticky-tlak-vs-akusticky-vykon":"kapitola-akusticky-vykon-a-tlak","kapitola-vzdalenost-mereni-1-metr-neni-hranice-pozemku":"kapitola-akusticky-vykon-a-tlak","kapitola-smerovost-zdroje":"kapitola-co-ovlivni-skutecny-dopad","kapitola-provozni-rezim-minimum-maximum-nebo-nocni-chod":"kapitola-co-ovlivni-skutecny-dopad","kapitola-nejistota-a-bezpecnostni-rezerva":"kapitola-co-ovlivni-skutecny-dopad","kapitola-nocni-provoz-nejcastejsi-problem-technickych-zarizeni":"kapitola-bezne-otazky-pri-nakupu-technologie","kapitola-proc-je-dulezite-frekvencni-spektrum":"kapitola-jake-povinnosti-plati","kapitola-co-ma-projektant-nebo-investor-dodat-pro-hlukove-posouzeni":"kapitola-kdy-vyuzit-odborne-posouzeni","kapitola-nejcastejsi-chyby-pri-pouziti-katalogovych-hodnot":"kapitola-bezne-otazky-pri-nakupu-technologie","kapitola-kdy-katalogovy-udaj-muze-stacit-a-kdy-ne":"kapitola-kdy-vyuzit-odborne-posouzeni","kapitola-shrnuti":"kapitola-kdy-vyuzit-odborne-posouzeni","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/katalogovy-hluk.webp"
 title: "Údaje o hluku zařízení: jak je číst"
@@ -30,13 +31,13 @@ Hlučnost se může měnit s výkonem a provozním stupněm. U zařízení pracu
 
 Při porovnání dvou ventilátorů si nechte od obou dodavatelů potvrdit údaje pro stejný pracovní bod. Jeden list může uvádět akustický výkon na výtlaku, druhý hladinu tlaku v určité vzdálenosti od skříně. Jde o různé informace. Pro návrh například potřebujete odlišit hluk vyzařovaný skříní u fasády od zvuku, který se potrubím přenáší k venkovnímu ústí.
 
-## Jaké povinnosti platí
+## Co se porovnává s hygienickým limitem
 
 Zákon č. 258/2000 Sb. ukládá provozovateli zajistit dodržování příslušných hygienických limitů. Nařízení vlády č. 272/2011 Sb. stanoví pravidla pro jednotlivé prostory a zdroje.
 
 Katalogový parametr proto nelze přímo označit za výsledek posouzení u okolní chráněné stavby. U pracovní expozice zaměstnanců se zase zohledňuje konkrétní práce a její trvání.
 
-## Běžné otázky při nákupu technologie
+## Porovnání nabídek a noční režim
 
 **Dodavatelé uvádějí různá čísla.** Při porovnání je vhodné ověřit stejnou veličinu a srovnatelný provozní režim. K rozhodnutí mohou být potřebné úplné technické listy.
 
@@ -44,7 +45,7 @@ Katalogový parametr proto nelze přímo označit za výsledek posouzení u okol
 
 **Plánujeme více stejných jednotek.** Posuzuje se jejich relevantní společný provoz a další zdroje v místě.
 
-**Původní model už není dostupný.** Záměnu je vhodné ověřit vůči předchozí studii. Podobný elektrický výkon neznamená stejné akustické vlastnosti. K posouzení hluku: [Tepelná čerpadla a VZT: hluk před kolaudací](/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/).
+**Původní model už není dostupný.** Záměnu je vhodné ověřit vůči předchozí studii. Podobný elektrický výkon neznamená stejné akustické vlastnosti. U [tepelného čerpadla a VZT](/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/) prověřte změnu modelu dřív, než bude zařízení součástí dokončené stavby.
 
 ## Kdy využít odborné posouzení
 

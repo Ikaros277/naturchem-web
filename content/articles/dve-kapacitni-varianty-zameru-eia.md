@@ -29,7 +29,7 @@ Při předběžném výběru varianty přiložte popis praktických omezení. M�
 
 ## Vymezení před zadáním příloh
 
-Zařazení záměru a požadavky na oznámení se posuzují podle účinného znění [zákona č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100) včetně příloh a případných přechodných ustanovení. Zvažované varianty a odůvodnění volby se uvádějí podle použitelného režimu. Při záměru s možným vlivem na lokality Natura 2000 si nechte ověřit zvláštní požadavky. Rozdíl mezi dvěma provozními scénáři je potřeba popsat, i když ještě není rozhodnuto o přesném zadání posouzení. K navazujícímu povolování: [Oznámení záměru EIA: kdy je potřeba](/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/). Příklady zveřejněných oznámení lze vyhledat v [Informačním systému EIA](https://portal.cenia.cz/eiasea/view/eia100_cr).
+Zařazení záměru a požadavky na oznámení se posuzují podle účinného znění [zákona č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100) včetně příloh a případných přechodných ustanovení. Zvažované varianty a odůvodnění volby se uvádějí podle použitelného režimu. Při záměru s možným vlivem na lokality Natura 2000 si nechte ověřit zvláštní požadavky. Rozdíl mezi dvěma provozními scénáři je potřeba popsat, i když ještě není rozhodnuto o přesném zadání posouzení. Podle zařazení záměru potom zjistíte, zda budete připravovat [oznámení EIA](/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/). Příklady zveřejněných oznámení lze vyhledat v [Informačním systému EIA](https://portal.cenia.cz/eiasea/view/eia100_cr).
 
 Na základě jedné srovnávací tabulky zkontrolujte, že projektant, ekolog a zpracovatelé studií používají stejné vstupy. Změní-li se druhá varianta, označte, kterých výpočtů a výkresů se úprava týká.
 

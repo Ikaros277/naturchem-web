@@ -1,4 +1,5 @@
 ---
+headingIds: {"Odsávání, změna materiálu a prašný úklid":"kapitola-bezne-situace-ktere-je-vhodne-resit"}
 headingAliases: {"kapitola-proc-se-prach-na-pracovisti-musi-hodnotit-odborne":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-celkovy-prach-neznamena-cele-riziko":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-respirabilni-frakce-jemny-prach-ktery-pronika-hluboko-do-plic":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-krystalicky-oxid-kremicity-proc-je-sio2-zasadni":"kapitola-krystalicky-oxid-kremicity","kapitola-proc-nestaci-prasnost-okem":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-kdy-merit-celkovy-prach-a-kdy-respirabilni-frakci":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-typicke-provozy-kde-se-prach-resi":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-priklad-rezani-stavebnich-tvarnic":"kapitola-povinnosti-zamestnavatele","kapitola-priklad-recyklace-stavebnich-odpadu":"kapitola-povinnosti-zamestnavatele","kapitola-jak-se-mereni-prachu-pripravuje":"kapitola-proc-se-rozlisuji-jednotlive-druhy-prachu","kapitola-nejcastejsi-chyby-pri-hodnoceni-prasnosti":"kapitola-bezne-situace-ktere-je-vhodne-resit","kapitola-jak-muze-mereni-pomoci-provozovateli":"kapitola-co-vam-mereni-poskytne","kapitola-shrnuti":"kapitola-co-vam-mereni-poskytne","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/prach-frakce.webp"
 title: "Prach na pracovišti: rizika a měření"
@@ -35,7 +36,7 @@ Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné ex
 
 Technická opatření mohou zahrnovat zakrytování, účinné místní odsávání nebo vhodné zvlhčování. Výběr ochrany dýchacích cest se odvíjí od konkrétního rizika. Součástí řešení je také údržba zařízení a způsob úklidu.
 
-## Běžné situace, které je vhodné řešit
+## Odsávání, změna materiálu a prašný úklid
 
 **Odsávání je instalované, ale prach se šíří k pracovníkovi.** Je vhodné prověřit záchyt přímo u operace, stav filtrů a uspořádání pracoviště. Měření může pomoci vyhodnotit dopad na expozici. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 

@@ -11,7 +11,7 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
       "Für welche Betriebe wir Messungen, Studien und Unterlagen lösen — von Kesselanlagen und Lackierereien über Biogas bis zu Recycling oder HLK.",
     introHeading: "Fertigung, Energie, Landwirtschaft und andere Sektoren",
     introParagraphs: [
-      "Wir arbeiten branchenübergreifend – von der Fertigung und Energie über Abfall und Recycling bis hin zu landwirtschaftlichen Betrieben, Lebensmittelverarbeitung und Standorttechnologien. Für jeden Anlagentyp befassen wir uns mit Messungen, Studien und behördlicher Dokumentation im Kontext der spezifischen Technologie und nicht nur mit einer allgemeinen Serviceliste."
+      "Wir arbeiten für Fertigungsbetriebe, Energie- und Abfallanlagen, Landwirtschaft und Lebensmittelverarbeitung. Welche Messungen, Studien und Behördenunterlagen wir vorbereiten, richtet sich nach Ihrer Anlage und ihrer Betriebsweise."
     ],
     introMuted:
       "Finden Sie die Branche in Ihrer Nähe – auf jeder Einrichtungsseite sehen Sie typische Situationen, zugehörige Dienstleistungen und den üblichen Ablauf eines Projekts.",
@@ -347,7 +347,7 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
     title: "Biogas und Biomethan",
     slug: "bioplyn-biometan",
     intro:
-      "Bereiten Sie Biogas oder Biomethan vor und müssen Ausbreitung, Lärm und UVP aufeinander abgestimmt werden? Wir erstellen Dokumentationen auf der Grundlage aktueller Technologie und nicht nur nach Stellungnahmen von Behörden.",
+      "Für Biogas- und Biomethanprojekte erstellen wir Ausbreitungs- und Lärmstudien sowie UVP-Unterlagen. Den Berechnungen legen wir dieselbe Anlagenplanung und dieselben Betriebsdaten zugrunde.",
     typicalProblems: [
       "verzögerte Ausbreitungs- und Lärmarbeiten bis nach Stellungnahme der Behörden",
       "unvollständige Eingaben zu den Betriebsarten der Technik",

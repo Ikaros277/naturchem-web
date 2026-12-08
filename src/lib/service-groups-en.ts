@@ -22,37 +22,37 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Workplace environment measurements",
         href: "/sluzby/pracovni-prostredi",
-        text: "Dust, chemical substances, noise, microclimate, lighting, vibration. Job categorisation, regional hygiene station."
+        text: "We measure dust, chemical exposure, noise, microclimate, lighting and vibration for work categorisation or the Czech public health authority (KHS)."
       },
       {
         title: "Heat and cold stress measurement",
         href: "/sluzby/mereni-tepelna-chladova-zatez",
-        text: "Microclimatic parameters, work class and permissible exposure times. Documentation for regional hygiene station and job categorisation."
+        text: "We assess heat or cold exposure in relation to the work and the time workers spend in those conditions."
       },
       {
         title: "Diisocyanate measurement (MDI, TDI, HDI)",
         href: "/sluzby/mereni-diisokyanatu",
-        text: "Isocyanate exposure in PUR, painting and bonding. Personal and stationary sampling for regional hygiene station."
+        text: "We assess exposure when people work with polyurethane foams, coatings and adhesives, using personal or stationary samples as appropriate."
       },
       {
         title: "Noise measurement and acoustics",
         href: "/sluzby/mereni-hluku",
-        text: "Field noise measurements, assessment of impact on surroundings, operations and technologies."
+        text: "We measure noise from equipment, at workstations and around industrial sites."
       },
       {
         title: "Emission measurements from stationary sources",
         href: "/sluzby/mereni-emisi",
-        text: "Boiler plants, paint shops, cogeneration units, process exhaust stacks. NOx, CO, TOC/VOC, PM."
+        text: "We measure emissions from boilers, paint shops, cogeneration units and process exhausts. The substances measured depend on the source."
       },
       {
         title: "Vibration measurements",
         href: "/sluzby/mereni-vibraci",
-        text: "Hand-arm and whole-body vibration. Job categorisation and occupational health and safety."
+        text: "We measure vibration from hand tools and vehicles. The results can support work categorisation and occupational safety decisions."
       },
       {
         title: "Lighting measurements",
         href: "/sluzby/mereni-osvetleni",
-        text: "Workplace and outdoor artificial lighting for the regional hygiene station, job categorisation and occupancy approval."
+        text: "We measure indoor and outdoor workplace lighting and provide reports for the relevant Czech approval or assessment."
       },
       {
         title: "Microclimate measurements",
@@ -70,27 +70,27 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        text: "Immission contributions from sources, operating variants, capacity changes, supporting documentation for authorities."
+        text: "We calculate how a new or altered source will affect air quality nearby and can compare operating scenarios."
       },
       {
         title: "Noise studies",
         href: "/sluzby/hlukove-studie",
-        text: "Computational noise assessment of technologies, sites, transport and construction projects."
+        text: "We predict how noise from equipment, industrial sites or traffic will affect the surroundings."
       },
       {
         title: "Acoustic reports",
         href: "/sluzby/akusticke-posudky",
-        text: "Statements on noise from technologies, plant rooms and operational sources in buildings."
+        text: "We assess noise from plant rooms and equipment within buildings and recommend measures where the assessment calls for them."
       },
       {
         title: "Modelling calculations",
         href: "/sluzby/modelove-vypocty",
-        text: "Immission and noise modelling for projects and operating variants."
+        text: "We model how the location of equipment and different operating scenarios affect air quality and noise."
       },
       {
         title: "Immission and noise impacts of projects",
         href: "/sluzby/imisni-dopady",
-        text: "Linking air and noise studies for a project or operational change."
+        text: "We assess air quality and noise for the same project scenario so the findings can be considered together."
       }
     ]
   },
@@ -103,22 +103,22 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Expert reports",
         href: "/sluzby/odborne-posudky",
-        text: "Statements under the Air Protection Act, technology changes, communication with authorities."
+        text: "We prepare expert reports under the Czech Air Protection Act for new sources and changes to existing equipment."
       },
       {
         title: "Operating rules",
         href: "/sluzby/provozni-rady",
-        text: "Update and preparation of operating rules for air pollution sources."
+        text: "We draft operating rules for air pollution sources or update existing rules to reflect how the site now works."
       },
       {
         title: "Source operating permit",
         href: "/sluzby/povoleni-provozu",
-        text: "Application preparation, supporting documents and submission for a new or amended stationary source operating permit."
+        text: "We prepare the application and supporting documents for a new or amended operating permit and can submit them on your behalf."
       },
       {
         title: "IPPC and permit changes",
         href: "/sluzby/ippc-integrovana-povoleni",
-        text: "Application for an integrated permit or permit change, technical appendices and submission on the client's behalf."
+        text: "We prepare the application and technical appendices for an integrated permit or amendment and can file them on your behalf."
       }
     ]
   },
@@ -131,17 +131,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "EIA and project notification",
         href: "/sluzby/eia-oznameni-zameru",
-        text: "Preparation of notification and technical appendices for projects with environmental impacts."
+        text: "We prepare the Czech EIA project notification and coordinate the technical appendices."
       },
       {
         title: "EIA scoping",
         href: "/sluzby/zjistovaci-rizeni-eia",
-        text: "Specialist supporting documentation and coordination of inputs for the scoping phase."
+        text: "We prepare the technical assessments that the EIA consultant needs during the initial procedure."
       },
       {
         title: "Technical appendices for investors",
         href: "/sluzby/technicke-prilohy",
-        text: "Dispersion, noise, transport, emissions and link to actual project operation."
+        text: "We prepare appendices on dispersion, noise, traffic and emissions using the operating plans for the project."
       }
     ]
   },
@@ -154,17 +154,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "ISPOP and integrated pollution reporting records",
         href: "/sluzby/ispop",
-        text: "Record checks, report preparation and ISPOP submission on the operator's behalf with authorisation."
+        text: "We check operating records and compile the report. With your authorisation, we can file it in ISPOP."
       },
       {
         title: "GHG and greenhouse gases",
         href: "/sluzby/ghg-overovani",
-        text: "Verification of emission data, supporting documentation for greenhouse gas reporting."
+        text: "We check emissions data and prepare the calculations and documentation needed for greenhouse gas reporting."
       },
       {
         title: "Chemical substances in operations",
         href: "/sluzby/chemicke-latky",
-        text: "Storage, safety data sheets, labelling and operating rules for chemicals in production."
+        text: "We review storage, labelling and safety data sheets for chemicals you use in production."
       }
     ]
   },
@@ -177,12 +177,12 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Chemical legislation training",
         href: "/sluzby/skoleni-chemicke-legislativy",
-        text: "Practical training for companies handling chemical substances and mixtures."
+        text: "Training uses the substances and mixtures your staff handles to explain the rules that apply to their work."
       },
       {
         title: "Safety data sheets and labelling",
         href: "/sluzby/bezpecnostni-listy",
-        text: "Preparation of new safety data sheets, revision of existing sheets and checks of labelling information."
+        text: "We write new safety data sheets, revise existing ones and check what information belongs on the label."
       }
     ]
   }

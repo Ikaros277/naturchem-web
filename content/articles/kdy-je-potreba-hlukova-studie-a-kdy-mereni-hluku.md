@@ -1,4 +1,5 @@
 ---
+headingIds: {"Hygienické limity a podmínky kolaudace":"kapitola-jake-povinnosti-plati","Výběr zařízení a změny projektu":"kapitola-bezne-otazky-investoru"}
 headingAliases: {"kapitola-hlukova-studie-a-mereni-hluku-nejsou-totez":"kapitola-kdy-se-pouziva-studie","kapitola-zakladni-rozdil-mezi-vypoctem-a-merenim":"kapitola-kdy-se-pouziva-mereni","kapitola-kdy-je-potreba-hlukova-studie":"kapitola-kdy-se-pouziva-studie","kapitola-kdy-je-potreba-mereni-hluku":"kapitola-kdy-se-pouziva-mereni","kapitola-kolaudace-studie-nestaci-vzdy":"kapitola-kdy-se-pouziva-studie","kapitola-stiznosti-na-hluk":"kapitola-kdy-se-pouziva-mereni","kapitola-tepelna-cerpadla":"kapitola-kdy-se-pouziva-mereni","kapitola-vzt-jednotky-a-technologicke-zdroje-na-strechach":"kapitola-kdy-se-pouziva-mereni","kapitola-provozovny-a-prumyslove-arealy":"kapitola-jake-povinnosti-plati","kapitola-doprava-jako-zdroj-hluku":"kapitola-jake-povinnosti-plati","kapitola-proc-nestaci-katalogovy-udaj-vyrobce":"kapitola-jake-povinnosti-plati","kapitola-mereni-a-hodnoceni-podle-metod-a-norem":"kapitola-kdy-se-pouziva-mereni","kapitola-jake-podklady-je-vhodne-poslat":"kapitola-jake-povinnosti-plati","kapitola-prakticke-rozhodnuti-studie-mereni-nebo-oboji":"kapitola-kdy-se-pouziva-studie","kapitola-shrnuti":"kapitola-bezne-otazky-investoru"}
 heroImage: "/hero/generated-2026-09/studie-nebo-mereni-hluku.webp"
 title: "Hluková studie, nebo měření hluku?"
@@ -30,21 +31,19 @@ Měření se uplatňuje při ověření dokončeného zařízení, kontrole podm
 | Řešíte existující rušení sousedů | Odborné posouzení a podle potřeby měření |
 | Navrhujete opatření ve stávajícím areálu | Kombinace diagnostiky, výpočtu a ověření |
 
-## Jaké povinnosti platí
+## Hygienické limity a podmínky kolaudace
 
 Provozovatel musí podle § 30 zákona č. 258/2000 Sb. zajistit dodržování příslušných hygienických limitů. Podrobnosti stanoví nařízení vlády č. 272/2011 Sb. Druh zdroje, chráněný prostor a denní či noční režim ovlivňují použité požadavky.
 
-Při kolaudaci rozhoduje také konkrétní podmínka nebo požadavek příslušného orgánu. Studii nelze automaticky vydávat za ověření skutečného stavu po realizaci. K posouzení hluku: [Jak číst hlukovou studii a protokol](/poradna/jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota/).
+Při kolaudaci vycházejte z konkrétní podmínky nebo požadavku úřadu. Závěr studie se týká posuzovaného návrhu; skutečný stav po realizaci ověřuje měření. Rozdíly při čtení obou výstupů vysvětlujeme v článku o [hlukové studii a protokolu](/poradna/jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota/).
 
-## Běžné otázky investorů
+## Výběr zařízení a změny projektu
 
-**Zařízení ještě není vybrané.** Studie může porovnat varianty nebo určit požadavky pro výběr dodavatele. Při změně modelu je potřeba ověřit použitelnost závěru.
+Pokud teprve vybíráte zařízení, zadejte studii jako porovnání variant nebo podklad pro dodavatele. Výrobcem uvedený údaj o hlučnosti použijeme spolu s polohou zařízení a údaji o zdrojích, které poběží současně. Výpočet ukáže, jaký hluk lze očekávat u chráněných míst v okolí.
 
-**Máme údaj o hlučnosti výrobce.** Je jedním ze vstupů. Dopad u sousední stavby ovlivňuje i umístění, okolí a souběh dalších zařízení.
+Když po dokončení studie vyměníte model, posunete zařízení nebo změníte provozní dobu, předejte zpracovateli nové údaje. Posoudí, zda závěry stále platí, nebo je třeba výpočet aktualizovat.
 
-**Studie je příznivá, ale změnil se projekt.** Nová poloha, počet jednotek nebo provozní doba mohou vyžadovat aktualizaci.
-
-**Potřebujeme i kategorizaci zaměstnanců.** [Hluk na pracovišti](/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/) se hodnotí samostatně podle expozice pracovníků. Jde o jinou otázku než dopad na okolí.
+Pro kategorizaci prací se [hluk na pracovišti](/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/) hodnotí samostatně podle expozice pracovníků.
 
 Při instalaci nového chlazení může nejdřív pomoci studie, která porovná dvě polohy jednotky. Po zprovoznění se případné měření naplánuje pro režim, pro který byl výstup požadován. Předem proto ověřte, kdy bude možné jednotku zkoušet při běžné zátěži a které starší zdroje hluku mají běžet současně. Oba výstupy pak navazují na stejné zadání.
 

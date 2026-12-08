@@ -12,7 +12,7 @@ updatedAt: "2026-11-19"
 
 ## Součást návrhu nové technologie
 
-U nové kotelny, lakovny nebo odsávání výroby je vhodné zjistit už v projektu, jak se budou emise kontrolovat. Pokud bude zdroj podléhat měření, potřebuje výduch vhodné měřicí místo a bezpečný přístup. Podrobněji k emisím: [Měřicí místo: problémy na výduchu](/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
+U nové kotelny, lakovny nebo odsávání výroby je vhodné zjistit už v projektu, jak se budou emise kontrolovat. Pokud bude zdroj podléhat měření, potřebuje výduch vhodné měřicí místo a bezpečný přístup. Při prohlídce stávajícího výduchu Vám pomůže přehled [závad měřicího místa](/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/), které se po montáži opravují obtížněji.
 
 Pro investora jde o součást provozuschopnosti zařízení. Dodatečné zásahy do hotového potrubí, střechy nebo nosné konstrukce mohou ovlivnit náklady i termín uvedení do provozu.
 

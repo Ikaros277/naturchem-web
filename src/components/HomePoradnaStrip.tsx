@@ -41,7 +41,7 @@ export async function HomePoradnaStrip({ locale }: { locale: Locale }) {
               <div className={styles.articleBody}>
                 <time dateTime={article.publishedAt}>{formatArticleDate(article.publishedAt, locale)}</time>
                 <h3>{homeArticleTitle(article, locale)}</h3>
-                <span className={styles.articleCta}>{messages.common.readMore} <span aria-hidden="true"> ↗</span></span>
+                <span className={styles.articleCta}>{messages.common.readMore}</span>
               </div>
             </a>
             );

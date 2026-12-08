@@ -1,5 +1,5 @@
 ---
-headingIds: {"Protokol, kategorizace a ochranná opatření":"kapitola-co-nasleduje-po-mereni"}
+headingIds: {"Protokol, kategorizace a ochranná opatření":"kapitola-co-nasleduje-po-mereni","Starší protokol a lhůta ve výzvě KHS":"kapitola-bezne-otazky-zamestnavatelu"}
 headingAliases: {"kapitola-proc-se-mereni-pracovniho-prostredi-provadi":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-jake-faktory-se-nejcasteji-meri":"kapitola-kdy-se-pozadavek-objevuje","kapitola-chemicke-faktory":"kapitola-kdy-se-pozadavek-objevuje","kapitola-prach-na-pracovisti":"kapitola-co-se-muze-merit","kapitola-hluk-na-pracovisti":"kapitola-co-se-muze-merit","kapitola-vibrace":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-mikroklima":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-osvetleni":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-mereni-jako-podklad-pro-kategorizaci-praci":"kapitola-co-nasleduje-po-mereni","kapitola-co-ma-zamestnavatel-pripravit":"kapitola-bezne-otazky-zamestnavatelu","kapitola-proc-mereni-neodkladat":"kapitola-proc-se-hodnoti-konkretni-prace","kapitola-shrnuti":"kapitola-co-nasleduje-po-mereni"}
 heroImage: "/hero/generated-2026-09/khs-pracovni-prostredi.webp"
 title: "Pracovní prostředí: kdy KHS žádá měření"
@@ -37,7 +37,7 @@ Kategorizace se vztahuje k práci a její expozici. Ve stejné hale může mít 
 
 Měření pro zařazení práce do druhé až čtvrté kategorie musí splňovat podmínky § 38 zákona č. 258/2000 Sb. Zvolený subjekt musí mít příslušné oprávnění pro daný obor.
 
-## Běžné otázky zaměstnavatelů
+## Starší protokol a lhůta ve výzvě KHS
 
 **Máme protokol z minulých let.** Jeho použitelnost se posoudí podle současné technologie, materiálů a režimu. Změna může vyžadovat doplnění jen části faktorů.
 

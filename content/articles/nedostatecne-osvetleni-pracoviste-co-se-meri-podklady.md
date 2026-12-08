@@ -1,4 +1,5 @@
 ---
+headingIds: {"Stíny, odlesky a nerovnoměrné osvětlení":"kapitola-bezne-situace"}
 headingAliases: {"kapitola-kdy-je-nedostatecne-osvetleni-skutecny-problem":"kapitola-co-se-u-osvetleni-hodnoti","kapitola-co-se-pri-mereni-osvetleni-hodnoti":"kapitola-co-se-u-osvetleni-hodnoti","kapitola-kdy-ma-zamestnavatel-zpozornet":"kapitola-co-se-u-osvetleni-hodnoti","kapitola-merit-soucasny-stav-nebo-az-po-uprave-osvetleni":"kapitola-merit-soucasny-stav-nebo-stav-po-uprave","kapitola-jake-podklady-pripravit-pred-merenim":"kapitola-bezne-situace","kapitola-nejcastejsi-chyby-z-praxe":"kapitola-merit-soucasny-stav-nebo-stav-po-uprave","kapitola-jaky-vystup-dostane-klient":"kapitola-merit-soucasny-stav-nebo-stav-po-uprave","kapitola-co-nam-muzete-poslat-k-posouzeni":"kapitola-merit-soucasny-stav-nebo-stav-po-uprave","kapitola-kratke-shrnuti":"kapitola-co-lze-zjistit-z-protokolu","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 title: "Nedostatečné osvětlení: jak řešit pracoviště"
 slug: "nedostatecne-osvetleni-pracoviste-co-se-meri-podklady"
@@ -18,7 +19,7 @@ Osvětlenost vyjadřuje množství světla dopadajícího na posuzovanou plochu 
 
 Právní rámec tvoří zejména § 45 až § 45c nařízení vlády č. 361/2007 Sb. Předpis odkazuje na technické normy pro jednotlivé požadavky a ověření. Konkrétní hodnotu proto nelze zvolit pouze podle obecného označení „hala“.
 
-## Běžné situace
+## Stíny, odlesky a nerovnoměrné osvětlení
 
 | Projev | Možná souvislost |
 | --- | --- |

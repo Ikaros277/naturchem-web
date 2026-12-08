@@ -14,9 +14,9 @@ export const aboutPageContent = {
   ],
   hero: {
     eyebrow: "Akreditovaná měřicí a poradenská firma",
-    title: "O NATURCHEM",
+    title: "O společnosti NATURCHEM",
     lead:
-      "Jsme tým měřicích a environmentálních specialistů pod odbornou garancí Ing. Františka Heziny. Zajistíme měření, studie i povolovací podklady — pro průmysl, investory, projektanty i veřejnou správu."
+      "Měříme ve výrobních provozech, zpracováváme studie a připravujeme podklady pro povolení. Zakázky odborně vede Ing. František Hezina."
   },
   trustBandHeading: "Naše odborná oprávnění",
   statsAriaLabel: "Zkušenosti v číslech",
@@ -24,11 +24,11 @@ export const aboutPageContent = {
     title: "Kdo jsme",
     paragraphs: [
       "Jsme akreditovaná měřicí a poradenská firma. Z Havlíčkova Brodu, Českých Budějovic a Prahy zajišťujeme zakázky po celé České republice.",
-      "Zakázky vedeme pod odbornou garancí Ing. Františka Heziny, od návrhu měření či studie po předání výsledků. Pracujeme pro průmyslové provozy, investory, projektanty i veřejnou správu.",
-      "V jednom týmu zajišťujeme měření, výpočty, studie i dokumentaci pro úřady. Koordinaci jednotlivých odborných podkladů převezmeme za Vás."
+      "Pracujeme pro průmyslové provozy, investory, projektanty i veřejnou správu. Předem s Vámi dohodneme, co změříme nebo posoudíme a v jaké podobě výsledky předáme.",
+      "Když zakázka vyžaduje měření, výpočty i podklady pro úřady, sladíme je v jednom týmu."
     ],
     relatedLinksIntro:
-      "Prohlédněte si naše služby, zkušenosti a reference:",
+      "Podrobnosti o službách a příklady naší práce:",
     relatedLinks: [
       { label: "Služby", href: "/sluzby" },
       { label: "Provozy a technologie", href: "/provozy-a-technologie" },

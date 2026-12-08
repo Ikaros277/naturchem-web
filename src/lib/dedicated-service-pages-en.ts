@@ -7,7 +7,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Noise studies for KHS, building authorities and EIA: sites, HVAC, heat pumps and transport. We advise when a study is enough and when a noise measurement is needed.",
     intro:
-      "Has the hygiene station (**KHS**) or the building authority requested a **noise study**, or are you unsure whether a study is enough or a measurement is needed? We calculate noise from technologies, the site, transport, HVAC or heat pumps and recommend an approach according to the authority's requirement.",
+      "We model how noise from your site, traffic or equipment will affect the surrounding area. If the regional public health authority (**KHS**) or the building authority has sent you a request, we can help establish whether it calls for a **noise study** or measurements.",
     contactService: "Hlukové studie",
     faqCategoryId: "hluk",
     scope: [
@@ -73,7 +73,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Expert assessments under the Air Protection Act for sources, technologies, operational changes and permitting procedures.",
     intro:
-      "Has the regional authority requested an **expert assessment** for a source or technology change? We prepare assessments under the Air Protection Act — in connection with emission measurements and **operating permits**.",
+      "We prepare **air protection expert assessments** for new stationary sources and changes to existing equipment. We take account of available emission measurements and the applicable operating permit.",
     contactService: "Odborné posudky",
     faqCategoryId: "eia",
     scope: [
@@ -129,7 +129,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Preparation and updates of operating manuals for stationary air pollution sources for operators and regional authorities.",
     intro:
-      "Does the **operating manual** no longer reflect actual operation after a filtration, fuel or capacity change? We prepare a new manual or revision — aligned with the **permit** and **emission measurements**.",
+      "We prepare source-specific **operating rules** and update them after changes such as a new filter, fuel or capacity. We check the text against the installation, permit and emission measurement requirements.",
     contactService: "Provozní řády",
     faqCategoryId: "eia",
     scope: [
@@ -185,7 +185,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Supporting documentation for integrated permits, IPPC changes and expert coordination of measurements, studies and operating documentation.",
     intro:
-      "Are you changing a facility with an **integrated permit**? We consolidate measurements, studies and operating inputs for **IPPC** proceedings or a permit change.",
+      "We prepare applications for new or amended **integrated permits (IPPC)** and can submit them on your behalf. We bring together the required studies, measurements and operating data.",
     contactService: "IPPC a integrovaná povolení",
     faqCategoryId: "eia",
     scope: [
@@ -241,7 +241,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "EIA project notification, expert appendices and coordination of documentation for screening proceedings and follow-on permitting.",
     intro:
-      "Are you preparing a project with environmental impacts? We prepare **EIA** notification and align documentation for **air quality**, noise and transport in one document.",
+      "We prepare your project notification for **environmental impact assessment (EIA)**. The documentation on air quality, noise and traffic reflects the same project design and operating assumptions.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -297,7 +297,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "ISPOP, consolidated operating records and annual reporting for source operators in connection with emission measurements and operating permits.",
     intro:
-      "Is annual **ISPOP** reporting approaching or is an authority inspection due? We check **consolidated records** against **emission measurements**, permits and actual operation.",
+      "We compile your **annual operating records** and can submit them on your behalf through **ISPOP**, the Czech reporting system. We reconcile the figures with emission measurements, permits and operating data.",
     contactService: "ISPOP",
     faqCategoryId: "ispop",
     scope: [
@@ -416,7 +416,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Review of safety data sheets, labelling of chemical substances and mixtures, labels, internal containers and links to occupational health and safety.",
     intro:
-      "**Safety data sheets** must match storage and handling of substances on site. We review documentation, **labelling** and propose revisions where gaps exist.",
+      "We draft new **safety data sheets** and review existing ones. We also check labelling and how the information applies to the substances you handle at your site.",
     contactService: "Bezpečnostní listy",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -472,7 +472,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Practical support for handling chemical substances in operation, storage, labelling, rules for employees and links to occupational health and safety.",
     intro:
-      "We assess **chemical substances** at the point of storage, decanting and use. We prepare rules for shift supervisors based on actual **handling**, not just inventory tables.",
+      "We look at where your staff store, transfer and use **chemicals**. We use that information to draw up workplace instructions that shift supervisors can apply.",
     contactService: "Chemické látky v provozu",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -528,7 +528,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Accredited vibration measurement at workplaces for job categorisation, occupational health and safety and KHS requirements. Hand tools, machinery, transport equipment.",
     intro:
-      "**Job categorisation** or a **KHS** request regarding vibrations? We measure exposure at tools and machinery based on actual operations — report for KHS and **OHS**.",
+      "We measure **hand-arm and whole-body vibration** during normal work. The report documents exposure for job categorisation, occupational health and safety, or a request from the regional public health authority (**KHS**).",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -584,7 +584,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Artificial and daylight lighting measurement at workplaces and outdoors. Documentation for KHS, job categorisation, occupational health and safety, and outdoor artificial lighting checks.",
     intro:
-      "Occupancy approval, **KHS** request or a new workplace? We measure artificial and daylight lighting indoors and **outdoor artificial lighting** — output for KHS, **job categorisation** and occupational health and safety.",
+      "We measure indoor daylight and artificial lighting, as well as artificial lighting outdoors. The report records the measurement conditions and explains the results for workplace assessment or occupancy approval in the Czech Republic.",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -644,7 +644,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Measurement of microclimatic conditions at workplaces: temperature, humidity, air movement. Documentation for KHS and job categorisation.",
     intro:
-      "**Thermal load**, **KHS** request or ventilation change? We measure temperature, humidity and air movement in actual operation — report for KHS and **job categorisation**.",
+      "We measure temperature, humidity and air movement while your staff are working. Depending on the purpose, you can use the report for job categorisation, occupational health and safety, or the regional public health authority (**KHS**).",
     contactService: "Měření pracovního prostředí",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -705,7 +705,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Authorised measurement of heat and cold stress at workplaces: microclimatic parameters, work class and permissible exposure times. Documentation for regional hygiene station and job categorisation.",
     intro:
-      "Does the **regional hygiene station** require assessment of **heat or cold stress**? We measure microclimatic parameters in actual operation — report with **work class** and permissible exposure time recommendations.",
+      "To assess **heat or cold stress**, we look at workplace conditions, the physical demands of the job and how long staff spend there. The report supports the assessment of work class and permissible exposure times.",
     contactService: "Měření tepelné a chladové zátěže",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -827,7 +827,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Acoustic assessments and expert statements on noise from technologies, plant rooms and building modifications with process operation. Documentation for building permitting and KHS.",
     intro:
-      "Do you need an **acoustic assessment** for a plant room or technology within a building? We assess noise for **building permitting** and **KHS** — a different scope than a neighbourhood noise study for a project.",
+      "We assess noise from plant rooms and equipment inside buildings, for example for a building permit or the regional public health authority (**KHS**). If the question is how a project will affect its surroundings, we can prepare a noise study for that purpose.",
     contactService: "Měření hluku a akustika",
     faqCategoryId: "hluk",
     scope: [
@@ -883,7 +883,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Immission and noise modelling calculations for projects, operational changes and technology variants. Documentation for dispersion and noise studies.",
     intro:
-      "Do you need to quickly compare stack, plant room or transport variants? We perform **immission** and **noise** modelling calculations — documentation for a study, **EIA** or authority consultation.",
+      "We model **ambient pollutant concentrations** and **noise** to compare options such as different stack positions, plant layouts or transport routes. We prepare the calculations for the project, an environmental study or discussions with the authority.",
     contactService: "Rozptylové studie",
     faqCategoryId: "studie",
     scope: [
@@ -939,7 +939,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Integrated immission and noise assessment for investment projects, operational changes and EIA. Dispersion, noise and variants in one process.",
     intro:
-      "Does a project affect both **air quality** and **noise**? We prepare an integrated assessment using the same data — consistent documentation for **EIA**, the regional authority and KHS.",
+      "We assess **air quality** and **noise** using the same operating, capacity and traffic data. We prepare the findings for your project, the **EIA** process or the relevant authorities.",
     contactService: "Rozptylové studie",
     faqCategoryId: "studie",
     scope: [
@@ -995,7 +995,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Documentation for issuing or changing an operating permit for a stationary source. Measurements, assessments, operating manuals and authority liaison.",
     intro:
-      "Are you addressing issuance or change of a source **operating permit**? We propose the scope of **emission measurements**, assessment and **operating manual** according to technology type and regional authority requirements.",
+      "We prepare applications for a new stationary source **operating permit** or an amendment to an existing one. We establish which measurements and supporting documents the installation needs and can submit the application on your behalf.",
     contactService: "Odborné posudky",
     faqCategoryId: "eia",
     scope: [
@@ -1051,7 +1051,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Expert documentation for EIA screening proceedings. Technical inputs, coordination of measurements and studies for the investor and EIA practitioner.",
     intro:
-      "Is a project entering **EIA screening** proceedings? We deliver technical inputs from **measurements** and **studies** on time — in a form usable by the EIA practitioner.",
+      "We provide **measurement and study results** to the practitioner preparing a project notification for **EIA screening**. We agree the scope based on the project and the impacts the notification needs to address.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -1107,7 +1107,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Technical appendices for investors and designers: dispersion, noise, emissions, transport and links to permitting and EIA.",
     intro:
-      "Are you deciding on technology location before submission to authorities? We prepare **technical appendices** on **immissions**, **noise** and transport for the investor and designer.",
+      "We prepare technical documentation on **air quality, noise and traffic** for investors and designers. We use one project brief to align the studies, measurements and operating data.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -1163,7 +1163,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     description:
       "Practical training on chemical legislation, safety data sheets, labelling, storage and handling of chemical substances for operations, stores, production and laboratories.",
     intro:
-      "Practical **chemical legislation** training for operations handling substances and mixtures. We cover obligations, **safety data sheets** and rules for **storage** and handling.",
+      "We train staff on their duties when storing and handling **chemical substances and mixtures**. We show them where to find the information they need in safety data sheets.",
     contactService: "Školení chemického zákona / chemické legislativy",
     heroPanelTitle: "Typical reasons for enquiry",
     scope: [

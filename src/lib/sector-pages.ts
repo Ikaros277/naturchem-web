@@ -40,20 +40,19 @@ export const sectorPages: Record<string, SectorPageData> = {
     metadataDescription:
       "Přehled provozů a technologií, pro které NATURCHEM zajišťuje měření emisí, hluku, pracovního prostředí, rozptylové a hlukové studie, odborné posudky, EIA/JES, provozní řády a ISPOP.",
     eyebrow: "Podle typu provozu",
-    heroTitle: "Provozy a technologie — měření, studie a podklady pro úřad",
+    heroTitle: "Měření a studie podle typu provozu",
     heroLead:
       "Měříme a zpracováváme studie pro kotelny, lakovny, bioplynové stanice, recyklační provozy, VZT i další technologie.",
     introHeading: "Najděte svůj typ provozu",
     introParagraphs: [
-      "Pro Váš provoz zajistíme měření emisí, pracovního prostředí a hluku, odborné studie i povolovací dokumentaci.",
-      "Vyberte typ provozu. Najdete příslušné služby a příklady zakázek."
+      "V lakovně se měří jiné látky než v kotelně. Při posouzení nového areálu může být zase důležitý hluk z dopravy. Vyberte typ provozu a podívejte se, které služby se Vás týkají."
     ],
     introMuted:
-      "U jednotlivých provozů uvádíme, co měříme, jaké podklady potřebujeme a co Vám předáme.",
-    assessmentHeading: "Posoudíme Váš provoz",
+      "U jednotlivých provozů najdete podklady pro nabídku, výstupy i příklady situací, které řešíme.",
+    assessmentHeading: "Podklady pro posouzení provozu",
     assessmentIntro:
       "Pošlete nám popis technologie, požadavek úřadu nebo projekt. Navrhneme potřebná měření, studie a dokumentaci.",
-    assessmentSubheading: "Co nám poslat",
+    assessmentSubheading: "Co k poptávce přiložit",
     assessmentItems: [
       "stručný popis provozu, technologie nebo záměru",
       "účel zakázky: měření, studie, EIA, posudek, provozní řád nebo požadavek úřadu",
@@ -70,7 +69,7 @@ export const sectorPages: Record<string, SectorPageData> = {
     title: "Lakovny",
     slug: "lakovny",
     intro:
-      "Na lakovací lince jde současně o VOC do ovzduší i expozici na pracovišti. Změříme obojí a propojíme výsledky s provozním řádem a požadavky úřadu.",
+      "V lakovně měříme emise z výduchů a podle zadání také expozici zaměstnanců při práci. Rozsah stanovíme podle technologie, provozního řádu a požadavku úřadu.",
     typicalProblems: [
       "kolísání emisí podle režimu nanášení a vytvrzování",
       "nedostatečné nebo nerovnoměrné odsávání",
@@ -110,8 +109,8 @@ export const sectorPages: Record<string, SectorPageData> = {
         a: "Nejčastěji při plnění podmínek provozního řádu, změně technologie nebo požadavku úřadu."
       },
       {
-        q: "Je potřeba řešit i pracovní prostředí?",
-        a: "Ano, lakovny často vyžadují kombinaci emisního měření a posouzení expozice zaměstnanců."
+        q: "Co zjistí měření v pracovním prostředí lakovny?",
+        a: "Posoudíme, jakým látkám jsou zaměstnanci při práci vystaveni. Emisní měření na výduchu popisuje, co odchází z provozu do venkovního ovzduší."
       }
     ]
   },

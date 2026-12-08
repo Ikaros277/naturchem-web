@@ -35,7 +35,7 @@ In the equipment contract, assign responsibility for a suitable measurement sect
 
 ## When equipment changes
 
-A new filter, fan or connected production line can alter the suitability of the original measuring location. Its continued use should be reviewed with the changed installation. Related guidance: [An unsuitable emission measurement point](/en/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
+A new filter, fan or connected production line can alter the suitability of the original measuring location. Its continued use should be reviewed with the changed installation. For an existing exhaust duct, see the [problems that can make a measurement point unsuitable](/en/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/).
 
 We coordinate measurement requirements with your project and prepare the relevant air protection documents. The objective is a practical, safe arrangement that provides usable evidence for the specific source.
 

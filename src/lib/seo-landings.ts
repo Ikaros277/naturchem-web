@@ -314,7 +314,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření emisí TZL z odsávání a filtrů, kotlů na biomasu a sušáren v pilách a truhlárnách. Protokol pro povolení provozu a úřady. Pošlete popis provozu.",
     h1: "Měření emisí dřevozpracujících provozů",
     intro:
-      "Měříme tuhé znečišťující látky (TZL) z odsávání a filtrů a emise z kotlů na biomasu a ze sušáren v pilách, truhlárnách i při výrobě štěpek a pelet. Rozsah vychází z technologie, paliva a povolení provozu, ne z obecné šablony.",
+      "V pilách, truhlárnách a při výrobě štěpek či pelet měříme tuhé znečišťující látky (TZL) na výduších odsávání. Měříme také emise z kotlů na biomasu a ze sušáren. Rozsah určíme podle použité technologie, paliva a povolení provozu.",
     sections: [
       {
         heading: "Co ve dřevozpracujícím provozu měříme",
@@ -564,7 +564,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření pro kategorizaci prací: hluk, prašnost, chemické látky, mikroklima, osvětlení a vibrace v reálném provozu. Akreditovaná laboratoř č. 1599, podklady pro KHS.",
     h1: "Měření pracovního prostředí pro kategorizaci prací",
     intro:
-      "Ve výrobních a provozních halách měříme faktory pracovního prostředí pro kategorizaci prací, dokumentaci BOZP a jednání s hygienickou stanicí. Měření provádíme v reálném provozu a výsledky předáme jako protokoly s doporučením opatření.",
+      "Ve výrobních halách měříme pracovní prostředí pro kategorizaci prací, BOZP a požadavky krajské hygienické stanice. V protokolu popíšeme podmínky na pracovištích, výsledky a doporučená opatření.",
     sections: [
       {
         heading: "Kdy měření potřebujete",
@@ -1369,7 +1369,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření hluku v Českých Budějovicích pro provozy, pracoviště, KHS a kolaudace. Laboratoř na Rudolfovské 119/57; navrhneme vhodný rozsah.",
     h1: "Měření hluku České Budějovice",
     intro:
-      "Potřebujete doložit hluk z provozu, na pracovišti nebo pro kolaudaci? Zvolíme vhodný režim měření a připravíme protokol podle účelu. Naše laboratoř je na Rudolfovské 119/57 v Českých Budějovicích.",
+      "V Českých Budějovicích a v Jihočeském kraji měříme hluk provozů, pracovišť i technologií pro kolaudaci. Rozsah protokolu dohodneme podle účelu měření. Naše laboratoř sídlí na Rudolfovské 119/57 v Českých Budějovicích.",
     sections: [
       {
         heading: "Kdy měření hluku využijete",
@@ -1605,7 +1605,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření hluku ke kolaudaci technologií, VZT a tepelných čerpadel. Poradíme, zda stačí hluková studie, nebo je nutné měření. Pošlete požadavek stavebního úřadu či KHS.",
     h1: "Měření hluku ke kolaudaci",
     intro:
-      "Stavební úřad nebo KHS požaduje doložit hluk technologie, vzduchotechniky či tepelného čerpadla? Poradíme, zda stačí hluková studie, nebo je potřeba měření v provozu, a zajistíme měření pro příslušný chráněný prostor.",
+      "Pro kolaudaci měříme hluk vzduchotechniky, tepelných čerpadel a dalších zařízení v příslušném chráněném prostoru. Máte-li požadavek stavebního úřadu nebo krajské hygienické stanice, pomůžeme Vám rozlišit, zda žádá měření, nebo hlukovou studii.",
     sections: [
       {
         heading: "Měření, nebo hluková studie",

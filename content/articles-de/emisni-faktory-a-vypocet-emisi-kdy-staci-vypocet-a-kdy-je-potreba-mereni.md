@@ -20,7 +20,7 @@ Für Jahresemissionen werden häufig Brennstoff-, Produktions- oder Betriebszeit
 
 ## Wann eine Berechnung anwendbar ist
 
-Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechnerischen Ermittlung. Quelleneinstufung, Brennstoff, Feuerungswärmeleistung und die konkrete Vorschrift entscheiden über eine Ausnahme von der Messpflicht. Weitere Hinweise: [ARAMIS: Forschung zur Luftreinhaltung](/de/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
+Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechnerischen Ermittlung. Quelleneinstufung, Brennstoff, Feuerungswärmeleistung und die konkrete Vorschrift entscheiden über eine Ausnahme von der Messpflicht. Das [Forschungsprojekt ARAMIS](/de/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/) gibt Einblick in die Ermittlung von Emissionsfaktoren.
 
 Ein Faktor aus einer anderen Technologie oder einem älteren Forschungsbericht ist nicht automatisch für die eigene Anlage zulässig.
 

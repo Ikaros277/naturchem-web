@@ -14,9 +14,9 @@ Baustoffrecycling beeinflusst die Umgebung durch Brechen, Sieben, Umschlag und V
 
 ## Genehmigungen in Tschechien
 
-Das Abfallgesetz verlangt grundsätzlich eine Genehmigung der Regionalbehörde, soweit keine gesetzliche Ausnahme greift. Betriebsbedingungen und Betriebsvorschrift gehören dazu. Weitere Hinweise: [Abfallanlagen: Betriebspflichten](/de/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/).
+Das Abfallgesetz verlangt grundsätzlich eine Genehmigung der Regionalbehörde, soweit keine gesetzliche Ausnahme greift. Betriebsbedingungen und Betriebsvorschrift gehören dazu. Die Übersicht zu [Genehmigungen für Abfallanlagen](/de/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/) erläutert die zugehörigen Unterlagen.
 
-Recyclinglinien für Baustoffe ab **25 m³ Auslegungsleistung täglich** sind unter Luftquellencode 5.11 gelistet. Die tatsächliche Technik bestimmt die Einstufung. Weitere Hinweise: [Schüttgutumschlag: Quellencode 12.1](/de/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
+Recyclinglinien für Baustoffe ab **25 m³ Auslegungsleistung täglich** sind unter Luftquellencode 5.11 gelistet. Die tatsächliche Technik bestimmt die Einstufung. Ist im Areal auch eine Lagerfläche vorgesehen, kommt die gesonderte Einordnung des [Schüttgutumschlags](/de/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/) hinzu.
 
 UVP-Anforderungen folgen Kategorie, Kapazität und weiteren gesetzlichen Voraussetzungen. Prüfen Sie bei mobilen Anlagen, welche Genehmigung den Einsatz am geplanten Standort erfasst.
 
@@ -33,7 +33,7 @@ Eine Lärmstudie kann Standortvarianten vergleichen. Eine Ausbreitungsstudie unt
 
 ## Betriebserweiterung
 
-Zweite Linie, mehr Material oder längere Zeiten können vorhandene Unterlagen überschreiten. Zu prüfen sind Bescheid und Gesamtbetrieb. Weitere Hinweise: [Baustellenstaub: Pflichten und Maßnahmen](/de/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
+Zweite Linie, mehr Material oder längere Zeiten können vorhandene Unterlagen überschreiten. Zu prüfen sind Bescheid und Gesamtbetrieb. Für vorübergehende Bauarbeiten finden Sie gesonderte Hinweise zur [Vermeidung von Baustellenstaub](/de/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
 
 Wegepflege, geeignete Staubbindung und angepasster Umschlag können Belastungen mindern.
 

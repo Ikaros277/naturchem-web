@@ -1,4 +1,5 @@
 ---
+headingIds: {"Když řád přestane odpovídat provozu":"kapitola-bezne-problemy-starsich-dokumentu"}
 headingAliases: {"kapitola-kdo-provozni-rad-schvaluje":"kapitola-kdy-je-provozni-rad-povinny","kapitola-kdo-muze-provozni-rad-zpracovat":"kapitola-kdy-je-provozni-rad-povinny","kapitola-co-musi-provozni-rad-obsahovat":"kapitola-kdy-je-provozni-rad-povinny","kapitola-popis-zdroje-musi-odpovidat-skutecnemu-provedeni":"kapitola-jak-souvisi-s-povolenim-a-evidenci","kapitola-provozni-parametry-zarizeni-ke-snizovani-emisi":"kapitola-kdy-je-provozni-rad-povinny","kapitola-poruchy-zavady-a-havarijni-stavy":"kapitola-co-z-nej-potrebuje-provozovatel-znat","kapitola-opatreni-proti-prasnosti-a-zapachu":"kapitola-kdy-je-potreba-aktualizace","kapitola-kdy-je-potreba-provozni-rad-aktualizovat":"kapitola-kdy-je-provozni-rad-povinny","kapitola-provozni-rad-povoleni-a-provozni-evidence":"kapitola-kdy-je-provozni-rad-povinny","kapitola-kontrola-dodrzovani-provozniho-radu":"kapitola-kdy-je-provozni-rad-povinny","kapitola-rizika-provozu-podle-neaktualniho-dokumentu":"kapitola-kdy-je-provozni-rad-povinny","kapitola-co-nam-muzete-poslat-a-co-overime":"kapitola-zpracovani-a-aktualizace","kapitola-souvisejici-pravni-predpisy":"kapitola-pravni-podklady"}
 heroImage: "/hero/generated-2026-09/provozni-rad-clanek.webp"
 title: "Provozní řád zdroje: povinnost a aktualizace"
@@ -41,7 +42,7 @@ Změnu dokumentace je vhodné řešit při výměně nebo rozšíření technolo
 
 Pokud změna zasahuje závazné podmínky, řeší se odpovídající změna povolení. Samotná úprava interního dokumentu nemění rozhodnutí úřadu.
 
-## Běžné problémy starších dokumentů
+## Když řád přestane odpovídat provozu
 
 Časem může přestat souhlasit označení výduchů, seznam zařízení nebo způsob údržby. Takový nesoulad komplikuje práci obsluhy i porovnání měření s povolením.
 

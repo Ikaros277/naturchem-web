@@ -14,7 +14,7 @@ Z faktury za plyn lze získat spotřebu za odběrné místo. Pro výpočet emis�
 
 [ERÚ vysvětluje](https://eru.gov.cz/jak-se-orientovat-v-radnem-vyuctovani-za-plyn), proč se objem plynu z měřidla přepočítává na energii pro vyúčtování. Pro evidenci si z dokladu opište odběrné místo, období a odebranou energii. Je-li k dispozici objem a způsob přepočtu, uchovejte také tyto údaje. Zúčtovací období od března do února před použitím rozdělte podle podkladů ke skutečným odečtům nebo jinému doloženému rozpisu. Záloha není doklad o odebrané energii.
 
-Prověřte, co všechno je za měřidlem. Jestliže jeden plynoměr napájí kotelnu a technologickou pec, celkovou spotřebu nemůžete bez podkladu přidělit každému zařízení zvlášť. Pomohou podružná měřidla nebo doložený způsob rozdělení, pokud je pro daný účel přípustný. Podrobněji k emisím: [Plynová kotelna: povolení při stavbě a výměně](/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/).
+Prověřte, co všechno je za měřidlem. Jestliže jeden plynoměr napájí kotelnu a technologickou pec, celkovou spotřebu nemůžete bez podkladu přidělit každému zařízení zvlášť. Pomohou podružná měřidla nebo doložený způsob rozdělení, pokud je pro daný účel přípustný. U společného měřidla zohledněte také [příkony a povolené podmínky plynové kotelny](/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/), aby přiřazení údajů odpovídalo jednotlivým zdrojům.
 
 Pro uzávěrku si zapište, které faktury představují navazující období a který odečet provádí přímo provoz. Když například dodavatel po ročním vyúčtování opraví odhad spotřeby, uchovejte obě verze a poznamenejte rozdíl v roční evidenci. Výpočet pak lze reprodukovat bez přístupu k cenám nebo platebním údajům.
 

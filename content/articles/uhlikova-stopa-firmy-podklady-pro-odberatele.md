@@ -1,4 +1,5 @@
 ---
+headingIds: {"Faktury, dotazníky a srovnání mezi roky":"kapitola-bezne-otazky-vyrobnich-firem"}
 headingAliases: {"kapitola-pozadavek-odberatele":"kapitola-co-uhlikova-stopa-vyjadruje","kapitola-hranice-vypoctu":"kapitola-co-uhlikova-stopa-vyjadruje","kapitola-energie-paliva-a-dalsi-vstupy":"kapitola-kdy-jde-o-povinnost","kapitola-chybejici-udaje-a-odhady":"kapitola-co-znamenaji-scope-1-2-a-3","kapitola-dokumentace-vypoctu":"kapitola-co-znamenaji-scope-1-2-a-3","kapitola-muzete-pouzit-vypocet-z-minuleho-roku":"kapitola-bezne-otazky-vyrobnich-firem","kapitola-co-poptat-u-naturchemu":"kapitola-jak-vysledek-vyuzit"}
 title: "Uhlíková stopa firmy: kdy ji potřebujete"
 slug: "uhlikova-stopa-firmy-podklady-pro-odberatele"
@@ -49,11 +50,13 @@ U pronajatých zařízení a sdílených provozů záleží na vymezení organiz
 
 *Příklad: zákazník chce číslo k součástce, kterou od Vás nakupuje.* Celkový údaj za podnik mu neřekne, jaké emise připadají na dodávaný díl. Pošlete k posouzení zadání, označení součástky a informaci, které údaje o výrobě už máte. Pokud část dat chybí, předem si vyjasněte, které odhady bude odběratel akceptovat a jak budou označené.
 
-## Běžné otázky výrobních firem
+## Faktury, dotazníky a srovnání mezi roky
 
-- **K dispozici jsou pouze faktury za energie.** Ty mohou být důležitým výchozím podkladem pro firemní výpočet. Potřeba doplnit materiály, dopravu nebo další položky vyplyne z požadovaného rozsahu. Dostupnost údajů ovlivňuje přesnost výsledku; případné odhady mají být ve výstupu rozpoznatelné.
-- **Odběratelé vyžadují různé údaje.** Jeden udržovaný přehled emisí může sloužit pro více obchodních požadavků. Při jeho použití je však nutné respektovat odlišná období a rozsahy. Údaj za celý podnik například potřebuje další zpracování, má-li se vztahovat ke konkrétnímu výrobku.
-- **Celkové emise po modernizaci vzrostly.** Výsledek ovlivňuje i objem výroby, sortiment a změny v rozsahu společnosti. Pro řízení podniku může být užitečné sledovat celkové emise i vhodný ukazatel vztažený k produkci. Meziroční porovnání potřebuje srovnatelné metodické podmínky.
+Z faktur za energie lze zjistit spotřebu za sledované období. Jaké údaje bude potřeba doplnit k materiálům, dopravě či dalším položkám, závisí na požadovaném rozsahu. Pokud některý údaj odhadujete, ve výstupu ho tak označte.
+
+Jeden dobře vedený přehled emisí poslouží i pro více zákaznických dotazníků. U každého si ale vyjasněte období a rozsah. Celkový údaj za podnik například potřebuje další zpracování, pokud odběratel chce údaj o konkrétním výrobku.
+
+Po modernizaci mohou celkové emise vzrůst, pokud firma současně zvýšila výrobu nebo změnila sortiment. Sledujte proto vedle celkového množství i vhodný ukazatel na jednotku produkce. Mezi roky porovnávejte hodnoty počítané ve stejném rozsahu a podle srovnatelné metodiky.
 
 ## Jak výsledek využít
 

@@ -36,7 +36,7 @@ The operator does not need to design sampling or calculate the laboratory result
 
 In Czechia, the operator notifies the test through ISPOP with the statutory advance period. The authorised person has a separate duty to report results. Representation for administrative actions must be agreed.
 
-The protocol describes the measured conditions. It supports compliance assessment and related records, while annual emissions may also need appropriate operating data. Related guidance: [When a source needs emission measurements](/en/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
+The protocol describes the measured conditions. It supports compliance assessment and related records, while annual emissions may also need appropriate operating data. If you are still establishing the testing regime, see [when a source requires emission measurement](/en/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/).
 
 We arrange authorised emission measurements and explain the findings and any relevant further requirements.
 

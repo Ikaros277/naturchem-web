@@ -22,7 +22,7 @@ Die Ermittlung richtet sich nach Quellentyp und festgelegtem Bereich. Sie sollte
 
 Die Vorschriften gelten für bestimmte Standort- und Planungssituationen. Das Gesetz enthält Ausnahmen und Voraussetzungen für eine begründete Nichtanwendung.
 
-Die Änderung einer bestehenden Betriebsgenehmigung wird anders behandelt als die Ansiedlung einer neuen Quelle. Bei der Genehmigungsänderung findet die gesetzliche Mindestabstandsregel keine Anwendung; andere Luftreinhaltepflichten bleiben bestehen. Weitere Hinweise: [Schüttgutumschlag: Quellencode 12.1](/de/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
+Die Änderung einer bestehenden Betriebsgenehmigung wird anders behandelt als die Ansiedlung einer neuen Quelle. Bei der Genehmigungsänderung findet die gesetzliche Mindestabstandsregel keine Anwendung; andere Luftreinhaltepflichten bleiben bestehen. Für Lagerplätze erläutern wir die Einordnung des [Schüttgutumschlags nach Code 12.1](/de/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).
 
 Bei Erweiterungen ist daher zwischen einer Bestandsänderung und einer neuen Quelle zu unterscheiden.
 
@@ -35,7 +35,7 @@ Bei Erweiterungen ist daher zwischen einer Bestandsänderung und einer neuen Que
 | Betriebserweiterung | Bestehende oder neue Quelle |
 | Schutzmaßnahmen | Eigenständige Emissions- und Geruchsanforderungen |
 
-Abstandsvorgaben und Emissionsgrenzwerte erfüllen unterschiedliche Aufgaben. Eine fachliche Prüfung klärt das anwendbare Regime und die erforderlichen Unterlagen. Weitere Hinweise: [Geruch aus dem Betrieb: Lösungen](/de/poradna/zapach-z-provozovny-stiznost-pachove-latky/).
+Abstandsvorgaben und Emissionsgrenzwerte erfüllen unterschiedliche Aufgaben. Eine fachliche Prüfung klärt das anwendbare Regime und die erforderlichen Unterlagen. Bei [Beschwerden über Geruch](/de/poradna/zapach-z-provozovny-stiznost-pachove-latky/) helfen Angaben zu Betriebszeiten und Umgebung, den möglichen Ursprung einzugrenzen.
 
 Wir erstellen Luftreinhaltegutachten und Ausbreitungsstudien für Ihr Vorhaben.
 

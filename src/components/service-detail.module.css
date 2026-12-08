@@ -113,11 +113,10 @@
 .related a { color: #365d4d; display: flex; justify-content: space-between; align-items: baseline; gap: 14px; min-height: 44px; padding-block: 10px; font-size: 15px; line-height: 1.4; }
 .related a span { flex-shrink: 0; }
 .related > ul li { display: flex; }
-.related > ul a { display: grid; grid-template-columns: 44px minmax(0, 1fr) 24px; align-items: center; width: 100%; min-height: 100px; padding: 18px; gap: 12px; border: 1px solid var(--detail-border); border-radius: var(--radius-sharp); background: #fff; color: #183246; text-decoration: none; }
+.related > ul a { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; width: 100%; min-height: 100px; padding: 18px; gap: 12px; border: 1px solid var(--detail-border); border-radius: var(--radius-sharp); background: #fff; color: #183246; text-decoration: none; }
 .related > ul a:hover { background: var(--detail-soft); border-color: var(--detail-accent); }
 .related .relatedIcon { display: grid; place-items: center; width: 44px; height: 44px; padding: 10px; color: var(--detail-accent); background: var(--detail-soft); border-radius: 9px; }
 .related .relatedTitle { min-width: 0; font-size: 17px; line-height: 1.35; font-weight: 650; text-decoration: underline; text-underline-offset: 4px; }
-.related .relatedArrow { color: var(--detail-accent); font-size: 22px; text-align: right; }
 .moreRelated { margin-top: 12px; }
 .moreRelated summary { min-height: 44px; padding-block: 12px; color: #365d4d; cursor: pointer; font-size: 15px; }
 .inquiryPanel .requestTiming { margin-top: -8px; margin-bottom: 18px; color: #c0d5dc; font-size: 14px; }

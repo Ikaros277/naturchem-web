@@ -2,6 +2,20 @@
 
 > Interní provozní dokument. Aktualizovat podle živého webu, GSC a GA4. Starší projektové roadmapy mohou být neaktuální.
 
+## Jemně podbarvené dlaždice na homepage — 9. 12. 2026
+
+Starší lokální vzhled ze 2. 12. (zadavatel vybral „Podbarvené dlaždice“) přenesen na aktuální základ `71785dd`. Tři původní cesty mají stejně zarovnané karty, vlastní jemnou barvu, ostré rohy a na mobilu kompaktní vodorovné rozložení ikony, popisku a šipky. Zachovány současné texty, pořadí, adresy a měření prokliků. Bez nových obrázků, klientského skriptu a změny formuláře či prioritních testů u hlukových studií a emisí.
+
+Hypotéza: zákazník snáze pozná, která ze tří cest řeší jeho situaci. Výchozí předpoklad je dnešní produkční podoba s tmavými kartami; odezva na nový vzhled zatím nezměřena. Porovnat až po nasazení stejně dlouhá dokončená období se stávajícím označením kliknutí `home_situation_paths` a s doručenými kvalifikovanými poptávkami. Samotné kliknutí není poptávka.
+
+## Měření diisokyanátů: podklady a zadání — 9. 12. 2026
+
+Audit na konkrétní službě našel pět obecných otázek o pracovním prostředí. Nové znění nahrazuje obecný blok třemi odpověďmi o bezpečnostních listech, osobním a stacionárním odběru a podkladech pro cenovou nabídku. Zachovává anonymní referenci z lakovny a rozsah služby. Zadavatel potvrdil, že Ing. Hezina ověřil přesné znění kandidáta `bd283a0`, a schválil ostré vydání dokončených úprav. Text služby i test přeneseny beze změny. Nové limity, ceny, povinnosti ani tvrzení o oprávnění nepřibývají.
+
+Výchozí stav (odečet 9. 12.): [Search Console, přesná česká stránka](https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Anaturchem.cz&page=!https%3A%2F%2Fwww.naturchem.cz%2Fsluzby%2Fmereni-diisokyanatu%2F&breakdown=query), 8. 9.–7. 12. 2026 podle grafu, Web, všechny země: 73 zobrazení, 9 prokliků. Průměrná pozice 3,9 je agregát ze směsi dotazů, ne pozice pro „měření diisokyanátů“. Poptávky z této stránky samostatně neověřeny. [HSE HSG173](https://www.hse.gov.uk/pubns/priced/hsg173.pdf#page=18) slouží pouze k ověření obecného rozdílu mezi oběma druhy odběru, nikoli výkladu českého práva.
+
+Stávající dvě tlačítka předají zadání „Poptávám měření diisokyanátů“ pod dosavadní kategorií „Měření pracovního prostředí“. Nepřibývá formulář, analytická událost ani indexovatelná adresa. Porovnat stejně dlouhá dokončená 28/56denní okna podle českých vstupů a potvrzených B2B poptávek; nevyvozovat konverzní efekt z několika prokliků a oddělit plánovaný článek o expozičních limitech. EIA se nevydává bez ověření prodloužení autorizace a odborného posouzení finálního znění. Pozorování u emisí a hlukových studií pokračují nezměněná.
+
 ## Autorizované měření emisí: rozpoznatelná služba — 9. 12. 2026
 
 Samostatný kandidát nad produkcí `5c714ca`. Česká služba `/sluzby/mereni-emisi/` má na produkci obecný titulek „Měření emisí“. Stránka je indexovaná a Google zvolil její vlastní kanonickou adresu. Pro přesný dotaz „autorizované měření emisí“ za 7. 9.–6. 12. 2026 vykázala doména v Česku 92 zobrazení a 1 proklik (průměrná pozice 17,2). Rozpad Web / všechny země: samotná služba 14 zobrazení a 1 proklik, nejčastěji zobrazovaný článek Poradny 28 zobrazení a 0 prokliků. Počty po stránkách se nesčítají na údaj domény.

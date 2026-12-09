@@ -383,7 +383,22 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     evidence: permitEvidence
   },
   "mereni-diisokyanatu": {
-    evidence: practiceNote("diisocyanates")
+    evidence: practiceNote("diisocyanates"),
+    contactMessage: "Poptávám měření diisokyanátů. Místo, používané přípravky a pracovní činnosti: ",
+    faqItems: [
+      {
+        q: "Jaké bezpečnostní listy potřebujete k měření diisokyanátů?",
+        paragraphs: ["Pošlete bezpečnostní listy používaných směsí a uveďte, při kterých činnostech s nimi pracovníci zacházejí. U dvousložkového systému přiložte listy obou složek, pokud je máte."]
+      },
+      {
+        q: "Jaký je rozdíl mezi osobním a stacionárním odběrem?",
+        paragraphs: ["Při osobním odběru sledujeme koncentraci diisokyanátů v dýchací zóně pracovníka během jeho práce. Stacionární odběr ukazuje koncentraci v určeném místě pracoviště. Typ odběru volíme podle účelu měření a průběhu směny."]
+      },
+      {
+        q: "Jak zjistíte cenu měření diisokyanátů?",
+        paragraphs: ["Cenu upřesníme podle rozsahu měření. Pro nabídku uveďte místo měření, počet pracovišť, používané přípravky a dobu práce s nimi. Pokud máte požadavek KHS, přiložte ho."]
+      }
+    ]
   },
   "pracovni-prostredi": {
     evidence: practiceNote("diisocyanates")

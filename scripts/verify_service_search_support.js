@@ -47,6 +47,10 @@ async function main() {
         for (const link of item.links ?? []) assert.ok(body.includes('href="' + escape(localizeHref(link.href, "cs")) + '"'), "FAQ links must be visible, not lost in the data: " + slug);
       }
     }
+    if (slug === "mereni-diisokyanatu") {
+      assert.doesNotMatch(body, /Kdo může provádět měření pro kategorizaci prací\?|Co je riziková práce\?/);
+      assert.ok(body.includes("bezpečnostní listy potřebujete k měření diisokyanátů?"));
+    }
     for (const item of schemas.find(schema => schema["@type"] === "BreadcrumbList").itemListElement) {
       assert.ok(!new URL(item.item).pathname.includes("//"), "Canonical breadcrumb paths");
     }
@@ -58,6 +62,7 @@ async function main() {
       assert.ok(prefill.initialServices.length, "Valid existing form option");
       assert.equal(url.hash, "#poptavkovy-formular");
       if (slug === "mereni-osvetleni") assert.deepEqual(prefill.initialServices, ["Měření osvětlení"]);
+      if (slug === "mereni-diisokyanatu") assert.deepEqual(prefill.initialServices, ["Měření pracovního prostředí"], "Use the existing form service and precise request text");
       if (support.contactMessage) assert.equal(prefill.initialMessage, support.contactMessage.trim());
     }
     assert.equal(body.includes("data-service-evidence"), Boolean(support.evidence));
@@ -73,8 +78,15 @@ async function main() {
       assert.ok(!localizedHtml.includes("data-service-evidence"), "Do not leak untranslated cases");
       assert.ok(!localizedHtml.includes("Z naší praxe"));
       if (support.faqItems) assert.ok(!localizedHtml.includes(escape(support.faqItems[0].q)));
+      if (slug === "mereni-diisokyanatu") {
+        assert.ok(!localizedHtml.includes(encodeURIComponent(support.contactMessage)), "Do not leak Czech inquiry text into localized pages");
+        assert.ok(localizedHtml.includes('"@type":"FAQPage"'), "Existing localized FAQ stays available");
+      }
     }
   }
+  const { getFaqTeaserItemsForLocale } = load(path.join(root, "src/lib/i18n/faq-helpers.ts"));
+  const workplaceFaq = await getFaqTeaserItemsForLocale("pracovni-prostredi", "cs", 5);
+  assert.ok(workplaceFaq.some(item => item.q === "Co je riziková práce?"), "Preserve the general FAQ for other users");
   assert.ok(czechServiceSearchSupport["ghg-overovani"].faqItems[2].paragraphs[0].includes("neposkytujeme nezávislé akreditované ověření"));
   assert.ok(czechServiceSearchSupport["bezpecnostni-listy"].faqItems[0].paragraphs[0].includes("nové bezpečnostní listy"));
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/team.ts"), "utf8").includes("ověřování emisí skleníkových"), "Do not imply an unconfirmed GHG authorization in the team profile");

@@ -60,7 +60,6 @@ const targets = {
     ".studyGraphic",
     ".situation",
     ".partnerRow",
-    ".needsNav .situation",
     ".articlePhoto"
   ],
   "src/components/service-detail.module.css": [
@@ -129,7 +128,6 @@ const preserved = {
     ".service-category-nav .service-category-nav-arrow": "50%"
   },
   "src/components/homepage.module.css": {
-    ".needsNav .situationArrow": "50%",
     ".heroLinks a": "5px"
   },
   "src/components/service-detail.module.css": {

@@ -221,6 +221,12 @@ async function main() {
     assert.ok(!demand.includes('id="home-needs-heading"'), "Move existing paths, do not duplicate them");
     assert.ok(situations.includes('<h2 id="home-needs-heading">'), "Standalone situation navigation needs a level-two heading");
     assert.equal((situations.match(/<a\b/g) || []).length, 3, "Keep all three commercial demand paths");
+    assert.deepEqual([...situations.matchAll(/href="([^"]+)"/g)].map((match) => match[1]), [
+      prefix + "/mereni-pro-kolaudaci/",
+      prefix + "/mereni-pracovniho-prostredi-kategorizace-praci/",
+      prefix + "/pro-stavebni-firmy/"
+    ], "A visual change must retain the order and targets of the original three paths");
+    assert.equal((situations.match(/class="situationDescription"/g) || []).length, 3, "Each tile gives one short description of the destination");
     assert.equal((situations.match(/data-service-placement="home_situation_paths"/g) || []).length, 1, "One delegated placement identifies all three situation links without duplicated markup");
     assert.ok(homepageSource.indexOf("<HomeHeroSection") < homepageSource.indexOf("<HomeSituationPaths"), "The headline remains the first orientation point");
     assert.ok(homepageSource.indexOf("<HomeSituationPaths") < homepageSource.indexOf("className={styles.stats}"), "Put the three customer paths before counters and client links in reading order");

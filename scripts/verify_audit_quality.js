@@ -30,9 +30,9 @@ const { GeneratedIllustration } = load(path.join(root, "src/components/Generated
 const { ContactQuickLinks } = load(path.join(root, "src/components/ContactQuickLinks.tsx"));
 const { company } = load(path.join(root, "src/lib/site.ts"));
 const catalogCss = require("postcss").parse(fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8"));
-function declarations(selector) {
+function declarations(selector, stylesheet = catalogCss) {
   const values = {};
-  catalogCss.walkRules(rule => {
+  stylesheet.walkRules(rule => {
     if (rule.selectors.includes(selector)) rule.walkDecls(decl => { values[decl.prop] = decl.value; });
   });
   return values;
@@ -176,16 +176,23 @@ for (const locale of ["", "/en", "/de"]) {
 const telemetry = fs.readFileSync(path.join(root, "src/components/OutboundLinkTelemetry.tsx"), "utf8");
 assert.ok(telemetry.includes('closest<HTMLElement>("[data-service-placement]")'), "Support a shared navigation placement as well as existing anchor placements");
 assert.ok(telemetry.includes('!consent.statistics'), "Keep situation clicks behind existing statistical consent");
-const homeCss = fs.readFileSync(path.join(root, "src/components/homepage.module.css"), "utf8");
-const relativeLuminance = hex => {
-  const rgb = [1, 3, 5].map(offset => parseInt(hex.slice(offset, offset + 2), 16) / 255)
-    .map(v => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
-  return rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722;
-};
-const situationColors = [...homeCss.matchAll(/--need-(?:background|hover):\s*(#[a-f\d]{6})/g)].map(match => match[1]);
-assert.equal(situationColors.length, 6, "Three card themes, each with a hover/focus color");
-for (const color of situationColors) assert.ok(1.05 / (relativeLuminance(color) + 0.05) >= 4.5, "White text must retain AA contrast in every state: " + color);
-for (const color of ["#1d3b4d", "#2b5063"]) assert.ok(1.05 / (relativeLuminance(color) + 0.05) >= 4.5, "Direct contact links must retain AA contrast: " + color);
+const homeCss = require("postcss").parse(fs.readFileSync(path.join(root, "src/components/homepage.module.css"), "utf8"));
+const tileTitle = declarations(".page", homeCss)["--home-ink"];
+const tileDescription = declarations(".situationDescription", homeCss).color;
+const tileThemes = [".situation", ".situationGrid li:nth-child(2) .situation", ".situationGrid li:nth-child(3) .situation"].map(selector => declarations(selector, homeCss));
+assert.equal(new Set(tileThemes.map(theme => theme["--situation-fill"])).size, 3, "All three tiles keep a distinct fill");
+for (const theme of tileThemes) {
+  const fill = theme["--situation-fill"];
+  const hover = theme["--situation-hover"];
+  const icon = theme["--situation-icon"];
+  const accent = theme["--situation-accent"];
+  for (const color of [tileTitle, tileDescription, fill, hover, icon, accent]) assert.match(color ?? "", /^#[a-f\d]{6}$/i);
+  for (const surface of [fill, hover]) {
+    for (const paint of [tileTitle, tileDescription, accent]) assert.ok(contrast(rgb(paint), rgb(surface)) >= 4.5, "Tile text and arrow contrast in both states: " + surface);
+  }
+  assert.ok(contrast(rgb(accent), rgb(icon)) >= 4.5, "Icon remains distinct against its badge");
+}
+for (const color of ["#1d3b4d", "#2b5063"]) assert.ok(contrast(rgb("#fff"), rgb(color)) >= 4.5, "Direct contact links must retain AA contrast: " + color);
 const globalCss = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
 assert.match(globalCss, /@media \(min-width: 768px\) and \(max-width: 1023px\)\s*\{\s*\.page-hero-band > \.hero-photo-frame::after\s*\{[^}]*background: rgba\(7, 24, 39, 0\.82\)/, "Protect full-width tablet titles from bright photographs without changing mobile/desktop crops");
 const contactPage = fs.readFileSync(path.join(root, "src/app/[locale]/kontakt/page.tsx"), "utf8");

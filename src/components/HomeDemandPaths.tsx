@@ -75,7 +75,7 @@ export function HomeSituationPaths({ locale }: { locale: Locale }) {
             {content.items.map(([title, description], index) => (
               <li key={campaignPaths[index]}>
                 <a href={localizeHref(campaignPaths[index], locale)} className={styles.situation}>
-                  <span className={styles.situationIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "contact-building" : index === 1 ? "pracovni-prostredi" : "posudek"} size={38} /></span>
+                  <span className={styles.situationIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "contact-building" : index === 1 ? "pracovni-prostredi" : "posudek"} size={22} variant="plain" /></span>
                   <div className={styles.situationBody}>
                     <strong>{title}</strong>
                     <span className={styles.situationDescription}>{description}</span>

@@ -196,6 +196,29 @@ async function main() {
   }
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/page-content-revisions.ts"), "utf8").includes("Date.now"));
   if (process.argv.includes("--rendered")) {
+    const emissionsTitles = { cs: "Autorizované měření emisí", en: "Emission measurements", de: "Emissionsmessungen" };
+    const emissionsPath = "/sluzby/mereni-emisi";
+    for (const [locale, title] of Object.entries(emissionsTitles)) {
+      const html = fs.readFileSync(path.join(root, ".next/server/app", locale, "sluzby/mereni-emisi.html"), "utf8");
+      assert.equal(html.match(/<h1\b[^>]*>([^<]+)<\/h1>/)?.[1], title);
+      assert.equal(html.match(/<title>([^<]+)<\/title>/)?.[1], title + " | NATURCHEM");
+      assert.ok(html.includes('rel="canonical" href="https://www.naturchem.cz' + localizeHref(emissionsPath, locale) + '"'));
+      assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/);
+      assert.deepEqual([...html.matchAll(/<link[^>]*rel="alternate"[^>]*hrefLang="([^"]+)"[^>]*href="([^"]+)"[^>]*>/gi)].map(match => match.slice(1)), [
+        ...["cs", "en", "de"].map(lang => [lang, "https://www.naturchem.cz" + localizeHref(emissionsPath, lang)]),
+        ["x-default", "https://www.naturchem.cz" + localizeHref(emissionsPath, "cs")],
+      ]);
+      if (locale === "cs") {
+        assert.match(html, /<meta name="description" content="Provádíme jednorázové měření emisí z kotelen, lakoven a dalších stacionárních zdrojů\. Předáme protokol s výsledky a vyhodnocením\."/);
+        const panel = html.match(/<aside[^>]*id="podklady"[^>]*>[\s\S]*?<\/aside>/)?.[0];
+        assert.ok(panel, "The Czech emissions service retains its inquiry panel");
+        const [inquiry] = formLinks(panel);
+        assert.equal(formLinks(panel).length, 1);
+        const url = new URL(inquiry, "https://www.naturchem.cz");
+        assert.equal(url.pathname, localizeHref("/kontakt", locale));
+        assert.deepEqual(readContactUrlPrefill(url.search).initialServices, ["Měření emisí"]);
+      }
+    }
     for (const locale of ["cs", "en", "de"]) {
       const comparison = fs.readFileSync(path.join(root, ".next/server/app", locale, "poradna", noiseComparisonSlug + ".html"), "utf8");
       const article = comparison.match(/<article\b[^>]*>[\s\S]*?<\/article>/)?.[0];

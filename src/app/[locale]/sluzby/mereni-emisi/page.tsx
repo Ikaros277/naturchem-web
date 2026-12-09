@@ -5,9 +5,9 @@ const czech = {
   slug: "sluzby/mereni-emisi",
   detailPresentation: "emissions-editorial" as const,
   faqCategoryId: "emise",
-  title: "Měření emisí",
+  title: "Autorizované měření emisí",
   intro:
-    "Výzva úřadu nebo termín kontrolního měření? Změříme **emise ze stacionárních zdrojů** a předáme akreditovaný **protokol** pro **povolení provozu**, ČIŽP, krajský úřad nebo ISPOP.",
+    "Provádíme **jednorázové měření emisí** z kotelen, lakoven a dalších stacionárních zdrojů. Předáme **protokol** s výsledky a vyhodnocením.",
   scope: [
     "Změříme NOx, CO, SO₂, O₂, TOC/VOC, TZL, HCl, kovy a další složky dle **povolení provozu** a zadání",
     "Posoudíme měřicí místo, výduch a soulad s provozním řádem",

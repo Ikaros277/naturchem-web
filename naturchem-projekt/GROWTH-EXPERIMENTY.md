@@ -2,11 +2,23 @@
 
 > Interní provozní dokument. Aktualizovat podle živého webu, GSC a GA4. Starší projektové roadmapy mohou být neaktuální.
 
+## Autorizované měření emisí: rozpoznatelná služba — 9. 12. 2026
+
+Samostatný kandidát nad produkcí `5c714ca`. Česká služba `/sluzby/mereni-emisi/` má na produkci obecný titulek „Měření emisí“. Stránka je indexovaná a Google zvolil její vlastní kanonickou adresu. Pro přesný dotaz „autorizované měření emisí“ za 7. 9.–6. 12. 2026 vykázala doména v Česku 92 zobrazení a 1 proklik (průměrná pozice 17,2). Rozpad Web / všechny země: samotná služba 14 zobrazení a 1 proklik, nejčastěji zobrazovaný článek Poradny 28 zobrazení a 0 prokliků. Počty po stránkách se nesčítají na údaj domény.
+
+Pouze česká služba dostane přesnější titulek, nadpis a stručný úvod, který uvádí výslovně jednorázové měření a výstup v podobě protokolu. [Registr MŽP](https://apps.mzp.cz/www/air-protections-persons.nsf/person.xsp?PID=MZEE8A01MF92) 9. 12. potvrdil NATURCHEM, IČO 27504379, oprávnění k jednorázovému měření a rozhodnutí MZP/2021/780/1387. Rozsah služby, odkazy, formulář, URL, kanonické adresy, jazykové varianty, sitemap datum, EIA, Poradna a vydaná úprava hlukových studií zůstávají. Před publikací zkontrolovat finální znění s odpovědným odborníkem a získat samostatný souhlas s nasazením.
+
+Hypotéza: provozovatel hledající dodavatele snáze rozpozná rozdíl mezi nabídkou měření a vysvětlujícím článkem. V dokončených stejně dlouhých 28denních, při nízkém počtu 56denních oknech vyhodnocovat české prokliky a zobrazení přesného dotazu a souvisejících variant na službu. Zohlednit pozici, sezónnost a výběr titulku Googlem. Hlavní přínos hodnotit podle potvrzených kvalifikovaných poptávek na měření emisí, ne pouze podle analytické události.
+
+Naplánovaný článek o kontinuálním měření z 9. 12. je samostatný vliv; odlišit vstupy do Poradny od vstupů na službu.
+
 ## Hlukové studie: orientační cena u nabídky — 8. 12. 2026
 
 Výchozí produkce `d545261`, česká stránka `/sluzby/hlukove-studie/`. Cenový průvodce je veřejný, z panelu podkladů k nabídce na něj ale nevede odkaz. Search Console (Web, Česko, 7. 9.–6. 12.): „hluková studie“ 113 zobrazení / 0 kliknutí, „zpracování hlukové studie“ 51 / 0, „hluková studie cena“ 132 / 1. Jde o výsledky dotazů za doménu, ne pořadí ani konverze jednotlivé URL.
 
 Kandidát A přidává jeden přímý odkaz na existující cenový průvodce vedle poptávky. Stávající tlačítka, stránky, metadata, ceny, přesměrování a měření zůstávají. Hypotéza: zájemce si udělá představu o rozpočtu a snáze zašle konkrétní zadání; odkaz sám o sobě nedokládá vyšší pozici. Ověřit po samostatném vydání za 28 dokončených dní proti stejně dlouhému období; při malém vzorku počkat 56 dní. Sledovat české vstupy na službu a cenový průvodce a kvalifikované doručené poptávky na hlukové studie, nevyvozovat vliv z několika analytických událostí. Nevydávat zároveň úpravu titulku této služby ani další zásah do její cesty k poptávce.
+
+Vydáno 9. 12. 2026 jako `5c714ca`; ostrý odkaz a předvyplněná cesta k poptávce ověřeny. Nový kandidát měření emisí do tohoto experimentu nezasahuje.
 
 ## Čitelnost zákaznických textů — 8. 12. 2026, pouze lokálně
 

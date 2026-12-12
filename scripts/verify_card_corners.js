@@ -127,9 +127,6 @@ const preserved = {
     ".service-situation-arrow": "50%",
     ".service-category-nav .service-category-nav-arrow": "50%"
   },
-  "src/components/homepage.module.css": {
-    ".heroLinks a": "5px"
-  },
   "src/components/service-detail.module.css": {
     ".seal": "50%",
     ".disclosures summary::after": "50%",

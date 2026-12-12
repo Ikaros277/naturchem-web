@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/Schema";
 import { referenceClients } from "@/lib/client-logos";
 import styles from "@/components/homepage.module.css";
 import { HomePoradnaStrip } from "@/components/HomePoradnaStrip";
-import { HomeDemandPaths, HomeSituationPaths } from "@/components/HomeDemandPaths";
+import { HomeDemandPaths } from "@/components/HomeDemandPaths";
 import { getCompanyStatsContent } from "@/lib/i18n/company-stats-i18n";
 import { getHomeHeroPillars } from "@/lib/i18n/content";
 import { getMessages } from "@/lib/i18n/get-messages";
@@ -60,14 +60,11 @@ export default async function Home({ params }: Props) {
       <HomeHeroSection
         title={messages.home.heroTitle}
         lead={messages.home.heroLead}
-        pillars={heroPillars}
+        theme={heroPillars[0].theme}
         ariaLabel={messages.homeHero.ariaLabel}
-        pillarsAriaLabel={messages.homeHero.pillarsAria}
         locale={locale}
         credential={`${trustItems[0]} (${trustItems[1]})`}
       />
-
-      <HomeSituationPaths locale={locale} />
 
       <section
         className={styles.stats}
@@ -109,6 +106,11 @@ export default async function Home({ params }: Props) {
               {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"} <span aria-hidden="true">→</span>
             </a>
           </header>
+          <nav className={styles.catalogNav} aria-label={messages.homeHero.pillarsAria}>
+            {heroPillars.map((pillar) => (
+              <a href={link(pillar.href)} key={pillar.id}>{pillar.label}</a>
+            ))}
+          </nav>
           <HomeServiceIndex locale={locale} />
           {locale === "cs" ? (
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">

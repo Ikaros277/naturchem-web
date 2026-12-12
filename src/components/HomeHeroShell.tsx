@@ -1,21 +1,21 @@
 import type { ReactNode } from "react";
-import type { HomeHeroPillar } from "@/lib/home-hero-pillars";
+import { HomeSituationPaths } from "@/components/HomeDemandPaths";
+import { getAuthenticPhoto } from "@/lib/authentic-photos";
+import type { HeroTheme } from "@/lib/hero-images";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
 import styles from "./homepage.module.css";
-import { getAuthenticPhoto } from "@/lib/authentic-photos";
 
 /** Stable server-rendered hero: native links need no per-link hydration or prefetch. */
-export function HomeHeroShell({ initialPhoto, children, pillars, ariaLabel, pillarsAriaLabel, locale, credential }: {
+export function HomeHeroShell({ initialPhoto, children, theme, ariaLabel, locale, credential }: {
   initialPhoto: ReactNode;
   children: ReactNode;
-  pillars: HomeHeroPillar[];
+  theme: HeroTheme;
   ariaLabel: string;
-  pillarsAriaLabel: string;
   locale: Locale;
   credential: string;
 }) {
-  const photo = getAuthenticPhoto(pillars[0]?.theme ?? "");
+  const photo = getAuthenticPhoto(theme);
   return (
     <section className={styles.hero} aria-label={ariaLabel}>
       <div className={`${styles.container} ${styles.heroGrid}`}>
@@ -24,14 +24,8 @@ export function HomeHeroShell({ initialPhoto, children, pillars, ariaLabel, pill
             <span aria-hidden="true">✓</span><span>{credential}</span>
           </a>
           {children}
-          <nav className={styles.heroLinks} aria-label={pillarsAriaLabel}>
-            {pillars.map((pillar) => (
-              <a key={pillar.id} href={localizeHref(pillar.href, locale)}>
-                {pillar.label}
-              </a>
-            ))}
-          </nav>
         </div>
+        <HomeSituationPaths locale={locale} />
         <figure className={styles.heroMedia}>
           {initialPhoto}
           {photo ? <figcaption className={styles.photoCaption}>{photo.caption[locale]}</figcaption> : null}

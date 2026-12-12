@@ -179,18 +179,29 @@ assert.ok(telemetry.includes('!consent.statistics'), "Keep situation clicks behi
 const homeCss = require("postcss").parse(fs.readFileSync(path.join(root, "src/components/homepage.module.css"), "utf8"));
 const tileTitle = declarations(".page", homeCss)["--home-ink"];
 const tileDescription = declarations(".situationDescription", homeCss).color;
+const tileBody = declarations(".situationBody", homeCss);
+const photoPanel = declarations(".situationMedia", homeCss);
+const photoImage = declarations(".situationMedia img", homeCss);
+const tileArrow = declarations(".situationArrow", homeCss);
+const activeArrow = declarations(".situation:focus-visible .situationArrow", homeCss);
+assert.equal(tileBody["grid-area"], "body", "Keep text on the opaque, tinted surface");
+assert.equal(photoPanel["grid-area"], "media", "Don't extend photography behind the text");
+assert.match(photoPanel["mask-image"], /linear-gradient\(/, "Fade the photograph into the tile");
+assert.equal(photoImage.filter, "grayscale(1)", "Keep the thumbnails monochrome");
+assert.match(tileArrow["background-color"], /^#[a-f\d]{6}$/i, "Keep a fully opaque arrow surface over photography");
+assert.equal(activeArrow["background-color"], "var(--situation-accent)", "The active arrow sits on its category colour");
 const tileThemes = [".situation", ".situationGrid li:nth-child(2) .situation", ".situationGrid li:nth-child(3) .situation"].map(selector => declarations(selector, homeCss));
 assert.equal(new Set(tileThemes.map(theme => theme["--situation-fill"])).size, 3, "All three tiles keep a distinct fill");
 for (const theme of tileThemes) {
   const fill = theme["--situation-fill"];
   const hover = theme["--situation-hover"];
-  const icon = theme["--situation-icon"];
   const accent = theme["--situation-accent"];
-  for (const color of [tileTitle, tileDescription, fill, hover, icon, accent]) assert.match(color ?? "", /^#[a-f\d]{6}$/i);
+  for (const color of [tileTitle, tileDescription, fill, hover, accent]) assert.match(color ?? "", /^#[a-f\d]{6}$/i);
   for (const surface of [fill, hover]) {
     for (const paint of [tileTitle, tileDescription, accent]) assert.ok(contrast(rgb(paint), rgb(surface)) >= 4.5, "Tile text and arrow contrast in both states: " + surface);
   }
-  assert.ok(contrast(rgb(accent), rgb(icon)) >= 4.5, "Icon remains distinct against its badge");
+  assert.ok(contrast(rgb(accent), rgb(tileArrow["background-color"])) >= 4.5, "The arrow remains distinct on its opaque surface");
+  assert.ok(contrast(rgb(activeArrow.color), rgb(accent)) >= 4.5, "The active arrow remains legible");
 }
 for (const color of ["#1d3b4d", "#2b5063"]) assert.ok(contrast(rgb("#fff"), rgb(color)) >= 4.5, "Direct contact links must retain AA contrast: " + color);
 const globalCss = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");

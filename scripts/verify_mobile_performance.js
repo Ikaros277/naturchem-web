@@ -44,6 +44,12 @@ if (process.argv.includes("--rendered")) {
     assert.ok(Buffer.byteLength(html) < htmlBudget, "Keep homepage HTML below its matching consent baseline: " + locale);
     assert.equal((html.match(/data-service-placement="home_service_index"/g) || []).length, 6);
     assert.equal((html.match(/data-service-placement="home_situation_paths"/g) || []).length, 1);
+    const taskLinks = html.indexOf('data-service-placement="home_situation_paths"');
+    assert.ok(html.indexOf("<h1>") < taskLinks && taskLinks < html.indexOf("<figure"), "Read the three choices before the hero photo");
+    const catalogIndex = html.indexOf('id="home-offer-heading"');
+    for (const anchor of ["mericke-sluzby", "studie-vypocty", "povolovaci-podklady"]) {
+      assert.ok(html.indexOf(`/sluzby/#${anchor}"`, catalogIndex) > catalogIndex, "Catalog shortcuts remain crawlable: " + anchor);
+    }
     assert.equal((html.match(/data-b2b-audience="environmental_partner"/g) || []).length, 1);
     assert.ok(html.includes('id="home-demand-paths-heading"') && html.includes('id="home-poradna-heading"'));
     assert.match(html, /<h1>[^<]+<\/h1>/);

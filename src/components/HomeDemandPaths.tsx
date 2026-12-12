@@ -4,7 +4,21 @@ import { localizeHref } from "@/lib/i18n/navigation";
 import type { Locale } from "@/lib/i18n/locales";
 import styles from "./homepage.module.css";
 
-const campaignPaths = ["/mereni-pro-kolaudaci", "/mereni-pracovniho-prostredi-kategorizace-praci", "/pro-stavebni-firmy"];
+const situationPaths = [
+  {
+    href: "/mereni-pro-kolaudaci", photo: "/hero/authentic-2026-10/prumyslova-hala-card-384.webp",
+    smallPhoto: "/hero/authentic-2026-10/prumyslova-hala-card-192.webp", width: 384, height: 216, position: "58% center"
+  },
+  {
+    href: "/mereni-pracovniho-prostredi-kategorizace-praci", photo: "/hero/authentic-2026-10-06/rucni-bruska-card-384.webp",
+    smallPhoto: "/hero/authentic-2026-10-06/rucni-bruska-card-192.webp", width: 384, height: 216, position: "65% 42%"
+  },
+  {
+    href: "/pro-stavebni-firmy", photo: "/hero/service-cards-2026-10/eia-oznameni-zameru-320.webp",
+    smallPhoto: null, width: 320, height: 180, position: "48% 65%"
+  }
+] as const;
+const situationPhotoSizes = "(max-width: 359px) 90px, (max-width: 599px) 130px, (max-width: 767px) 240px, (max-width: 1023px) 100px, 153px";
 const copy = {
   cs: { title: "Pro podniky, projektanty a ekology", kicker: "Spolupráce", needsTitle: "Měření a podklady podle situace", audiences: [
     "Podniky a specialisté EHS / BOZP",
@@ -63,30 +77,47 @@ export function HomeDemandPaths({ locale }: { locale: Locale }) {
   );
 }
 
-/** Existing situation links, placed before the service catalog rather than repeated. */
+/** Keep the three entry points ahead of the photo in reading and mobile order. */
 export function HomeSituationPaths({ locale }: { locale: Locale }) {
   const content = copy[locale];
   return (
-    <section className={`${styles.section} ${styles.needsSection}`} aria-labelledby="home-needs-heading">
-      <div className={styles.container}>
-        <nav className={styles.needsNav} aria-labelledby="home-needs-heading" data-service-placement="home_situation_paths">
-          <h2 id="home-needs-heading">{content.needsTitle}</h2>
-          <ul className={styles.situationGrid}>
-            {content.items.map(([title, description], index) => (
-              <li key={campaignPaths[index]}>
-                <a href={localizeHref(campaignPaths[index], locale)} className={styles.situation}>
-                  <span className={styles.situationIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "contact-building" : index === 1 ? "pracovni-prostredi" : "posudek"} size={22} variant="plain" /></span>
-                  <div className={styles.situationBody}>
-                    <strong>{title}</strong>
-                    <span className={styles.situationDescription}>{description}</span>
-                  </div>
-                  <span className={styles.situationArrow} aria-hidden="true">→</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-      </div>
-    </section>
+    <nav className={styles.needsNav} aria-labelledby="home-needs-heading" data-service-placement="home_situation_paths">
+      <h2 id="home-needs-heading">{content.needsTitle}</h2>
+      <ul className={styles.situationGrid}>
+        {content.items.map(([title, description], index) => {
+          const entry = situationPaths[index];
+          return (
+            <li key={entry.href}>
+              <a href={localizeHref(entry.href, locale)} className={styles.situation}>
+                <span className={styles.situationBody}>
+                  <strong>{title}</strong>
+                  <span className={styles.situationDescription}>{description}</span>
+                </span>
+                <span className={styles.situationMedia} aria-hidden="true">
+                  {/* eslint-disable-next-line @next/next/no-img-element -- Pre-sized static WebP, with no runtime transformations. */}
+                  <img
+                    src={entry.photo}
+                    srcSet={entry.smallPhoto ? `${entry.smallPhoto} 192w, ${entry.photo} 384w` : undefined}
+                    sizes={entry.smallPhoto ? situationPhotoSizes : undefined}
+                    alt=""
+                    width={entry.width}
+                    height={entry.height}
+                    loading="lazy"
+                    decoding="async"
+                    fetchPriority="low"
+                    style={{ objectPosition: entry.position }}
+                  />
+                </span>
+                <span className={styles.situationArrow} aria-hidden="true">
+                  <svg width="19" height="19" viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M4.5 12h14m-5.5-5.5 5.5 5.5-5.5 5.5" />
+                  </svg>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
   );
 }

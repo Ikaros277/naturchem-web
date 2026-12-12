@@ -219,7 +219,7 @@ async function main() {
     assert.ok(!demand.includes("b2bCredential"), "Do not repeat hero accreditation in the B2B panel");
     const situations = renderToStaticMarkup(React.createElement(HomeSituationPaths, { locale }));
     assert.ok(!demand.includes('id="home-needs-heading"'), "Move existing paths, do not duplicate them");
-    assert.ok(situations.includes('<h2 id="home-needs-heading">'), "Standalone situation navigation needs a level-two heading");
+    assert.ok(situations.includes('<h2 id="home-needs-heading">'), "Situation navigation keeps its linkable level-two heading");
     assert.equal((situations.match(/<a\b/g) || []).length, 3, "Keep all three commercial demand paths");
     assert.deepEqual([...situations.matchAll(/href="([^"]+)"/g)].map((match) => match[1]), [
       prefix + "/mereni-pro-kolaudaci/",
@@ -227,10 +227,30 @@ async function main() {
       prefix + "/pro-stavebni-firmy/"
     ], "A visual change must retain the order and targets of the original three paths");
     assert.equal((situations.match(/class="situationDescription"/g) || []).length, 3, "Each tile gives one short description of the destination");
+    const tileImages = [...situations.matchAll(/class="situationMedia" aria-hidden="true"><img\b([^>]+)>/g)].map(([, image]) => image);
+    assert.equal(tileImages.length, 3, "Each situation has one decorative image");
+    const tileSources = tileImages.map(image => {
+      assert.match(image, /\balt=""/, "Don't duplicate a tile's accessible name");
+      assert.match(image, /\bloading="lazy"/);
+      assert.match(image, /\bfetchPriority="low"/, "Don't compete with the hero LCP photo");
+      const src = image.match(/\bsrc="([^"]+)"/)?.[1];
+      assert.match(src ?? "", /^\/hero\/.+-(?:320|384)\.webp$/, "Use a pre-sized static thumbnail");
+      return src;
+    });
+    assert.equal(new Set(tileSources).size, 3, "No repeated image across the three situations");
+    assert.ok(tileSources.reduce((sum, src) => sum + fs.statSync(path.join(root, "public", src)).size, 0) <= 33_000, "Bound the total thumbnail transfer");
     assert.equal((situations.match(/data-service-placement="home_situation_paths"/g) || []).length, 1, "One delegated placement identifies all three situation links without duplicated markup");
-    assert.ok(homepageSource.indexOf("<HomeHeroSection") < homepageSource.indexOf("<HomeSituationPaths"), "The headline remains the first orientation point");
-    assert.ok(homepageSource.indexOf("<HomeSituationPaths") < homepageSource.indexOf("className={styles.stats}"), "Put the three customer paths before counters and client links in reading order");
-    assert.ok(homepageSource.indexOf("<HomeSituationPaths") < homepageSource.indexOf("<HomeServiceIndex"), "Situation paths must precede the service catalog");
+    const hero = renderToStaticMarkup(React.createElement(HomeHeroShell, {
+      locale, credential: "Fixture", ariaLabel: "Hero",
+      theme: "homepage-mereni", initialPhoto: null
+    }, React.createElement("h1", null, "Fixture")));
+    assert.ok(hero.includes(situations), "Render all three task entries in the initial hero HTML");
+    assert.ok(hero.indexOf("<h1>") < hero.indexOf(situations), "The headline remains the first orientation point");
+    assert.ok(hero.indexOf(situations) < hero.indexOf("<figure"), "Read the task choices before the photo, as on mobile");
+    assert.ok(!hero.includes("/sluzby/#"), "The hero has one set of choices rather than a second catalog navigation");
+    assert.ok(!/role="tab|tabindex="-1"/.test(hero));
+    assert.ok(homepageSource.indexOf("<HomeHeroSection") < homepageSource.indexOf("className={styles.stats}"), "Put the three customer paths before counters and client links");
+    assert.ok(homepageSource.indexOf("<HomeHeroSection") < homepageSource.indexOf("<HomeServiceIndex"), "Situation paths must precede the service catalog");
     assert.equal((index.match(/data-service-placement="home_service_index"/g) || []).length, 6);
     for (const match of (demand + situations).matchAll(/href="([^"]+)"/g)) {
       const pathname = stripLocaleFromPathname(new URL(match[1], "https://www.naturchem.cz").pathname);
@@ -271,13 +291,6 @@ async function main() {
     assert.ok(homeArticleTitle({ slug, title: "Full original article title" }, "cs").length < 60, "Readable homepage labels, not altered article titles");
     assert.equal(homeArticleTitle({ slug, title: "Full original article title" }, "en"), "Full original article title");
   }
-  const hero = renderToStaticMarkup(React.createElement(HomeHeroShell, {
-    locale: "cs", credential: "Fixture", ariaLabel: "Hero", pillarsAriaLabel: "Services",
-    pillars: [{ id: "noise", label: "Noise", href: "/sluzby/mereni-hluku" }],
-    initialPhoto: null
-  }, React.createElement("h1", null, "Fixture")));
-  assert.ok(hero.includes("/sluzby/mereni-hluku/"));
-  assert.ok(!/role="tab|tabindex="-1"/.test(hero));
   const count = renderToStaticMarkup(React.createElement(CountUpStatValue, { value: "14 000+" }));
   assert.ok(count.includes('class="sr-only">14 000+</span>'));
   assert.ok(count.includes('class="reserve" aria-hidden="true"'));

@@ -2,25 +2,22 @@ import { preload } from "react-dom";
 
 import { HomeHeroShell } from "@/components/HomeHeroShell";
 import { HomeLcpPhoto } from "@/components/HomeLcpPhoto";
-import { getHeroLcpSources } from "@/lib/hero-images";
-import type { HomeHeroPillar } from "@/lib/home-hero-pillars";
+import { getHeroLcpSources, type HeroTheme } from "@/lib/hero-images";
 import type { Locale } from "@/lib/i18n/locales";
 import styles from "./homepage.module.css";
 
 type Props = {
   title: string;
   lead: string;
-  pillars: HomeHeroPillar[];
+  theme: HeroTheme;
   ariaLabel: string;
-  pillarsAriaLabel: string;
   locale: Locale;
   credential: string;
 };
 
 /** Server komponenta — H1, lead a LCP fotka v prvním HTML bez čekání na JS. */
-export function HomeHeroSection({ title, lead, pillars, ariaLabel, pillarsAriaLabel, locale, credential }: Props) {
-  const initialPillar = pillars[0];
-  const { src, avifSrc, mobileAvifSrc } = getHeroLcpSources(initialPillar.theme);
+export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credential }: Props) {
+  const { src, avifSrc, mobileAvifSrc } = getHeroLcpSources(theme);
   if (avifSrc && mobileAvifSrc) {
     preload(mobileAvifSrc, {
       as: "image",
@@ -40,12 +37,11 @@ export function HomeHeroSection({ title, lead, pillars, ariaLabel, pillarsAriaLa
 
   return (
     <HomeHeroShell
-      pillars={pillars}
+      theme={theme}
       locale={locale}
       credential={credential}
       ariaLabel={ariaLabel}
-      pillarsAriaLabel={pillarsAriaLabel}
-      initialPhoto={<HomeLcpPhoto theme={initialPillar.theme} />}
+      initialPhoto={<HomeLcpPhoto theme={theme} />}
     >
       <h1>{title}</h1>
       <p className={styles.heroLead}>{lead}</p>

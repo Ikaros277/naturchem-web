@@ -53,6 +53,34 @@ function formLinks(markup) {
   return [...markup.matchAll(/href="([^"]*\/kontakt\/[^"]*#poptavkovy-formular)"/g)].map(match => match[1].replaceAll("&amp;", "&"));
 }
 
+const workplaceLandingSlug = "mereni-pracovniho-prostredi-kategorizace-praci";
+const contextualServiceLinks = {
+  [workplaceLandingSlug]: {
+    note: "workplace-factors",
+    links: [["/sluzby/mereni-mikroklimatu/", "měření mikroklimatu"], ["/sluzby/mereni-vibraci/", "měření vibrací"]]
+  },
+  "sluzby/povoleni-provozu": {
+    note: "dispersion",
+    links: [["/sluzby/rozptylove-studie/", "rozptylovou studii"]]
+  }
+};
+
+function assertContextualServiceLinks(html, route, locale) {
+  const { note, links } = contextualServiceLinks[route];
+  const main = html.match(/<main\b[^>]*>[\s\S]*?<\/main>/)?.[0];
+  assert.ok(main, route + " main content");
+  if (locale !== "cs") {
+    assert.ok(!main.includes("data-service-context"), "Keep English and German offers unchanged");
+    return;
+  }
+  const offer = main.match(/<section\b[^>]*aria-labelledby="service-overview-heading"[^>]*>[\s\S]*?<\/section>/)?.[0];
+  assert.ok(offer && !offer.includes("<details"), "The links belong in the visible offer");
+  const paragraph = offer.match(new RegExp('<p\\b[^>]*data-service-context="' + note + '"[^>]*>([\\s\\S]*?)<\\/p>'))?.[1];
+  assert.ok(paragraph, "The links belong within the explanatory paragraph");
+  assert.deepEqual([...paragraph.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(match => match.slice(1)), links);
+  assert.equal(formLinks(main).length, 2, "Retain the two existing ways to submit an inquiry");
+}
+
 async function main() {
   for (const locale of ["cs", "en", "de"]) {
     const occupancy = await getLocalizedLanding(occupancyNoiseSlug, locale);
@@ -244,6 +272,12 @@ async function main() {
       assert.ok(related, "Approval article retains the related-services region");
       assert.equal(related.match(/href="([^"]+)"/)?.[1], (locale === "cs" ? "" : "/" + locale) + "/mereni-pro-kolaudaci/", "Rendered first link matches the complete approval service");
       assert.ok(related.includes('href="' + (locale === "cs" ? "" : "/" + locale) + '/sluzby/mereni-osvetleni/"'));
+    }
+    for (const locale of ["cs", "en", "de"]) for (const route of Object.keys(contextualServiceLinks)) {
+      const html = fs.readFileSync(path.join(root, ".next/server/app", locale, route + ".html"), "utf8");
+      assertContextualServiceLinks(html, route, locale);
+      assert.ok(html.includes('rel="canonical" href="https://www.naturchem.cz' + localizeHref("/" + route, locale) + '"'));
+      assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/);
     }
     let renderedProducts = 0;
     for (const locale of ["cs", "en", "de"]) for (const product of pcfElettronicaProducts) {

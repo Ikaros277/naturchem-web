@@ -109,6 +109,10 @@
 .situation:hover .situationArrow, .situation:focus-visible .situationArrow { color: #fff; background-color: var(--situation-accent); border-color: var(--situation-accent); }
 .situation:hover strong, .situation:focus-visible strong { text-decoration: underline; text-underline-offset: 4px; }
 .hero .situation:focus-visible { outline: 3px solid #f4cb69; outline-offset: 3px; }
+.situation:focus-visible .situationMedia img { filter: grayscale(0); opacity: 1; }
+@media (hover: hover) and (pointer: fine) {
+  .situation:hover .situationMedia img { filter: grayscale(0); opacity: 1; }
+}
 .b2bSection { background: #f3f6f5; border-block: 1px solid var(--home-line); }
 .b2bIntro { min-width: 0; margin-bottom: 26px; }
 .b2bKicker { display: block; color: var(--home-green); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
@@ -265,6 +269,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .situation, .situationArrow { transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease; }
   .situationArrow svg { transition: transform 180ms ease; }
+  .situationMedia img { transition: filter 240ms ease-out, opacity 240ms ease-out; }
   @media (hover: hover) and (pointer: fine) {
     .serviceCard, .article { transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease; }
     .serviceCard:hover, .article:hover { transform: translateY(-2px); }

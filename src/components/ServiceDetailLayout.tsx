@@ -54,6 +54,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const evidencePhoto = referencePhotographs.find(item => item.exampleId === evidence?.photographId);
   const evidenceSources = evidencePhoto ? getReferencePhotographSources(evidencePhoto) : undefined;
   const workplace = locale === "cs" && content.slug === "sluzby/pracovni-prostredi";
+  const permit = locale === "cs" && content.slug === "sluzby/povoleni-provozu";
   const decisionFirst = workplace || (locale === "cs" && content.slug === "sluzby/mereni-mikroklimatu");
   const overview = commercialIntent ?? (locale === "cs" ? getServiceOverview(content.slug) : undefined);
   const features = overview ? overview.features.map((feature, index) => ({
@@ -112,7 +113,11 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 <div className={styles.feature}><ServiceIcon icon="process-vystup" variant="plain" size={26} /><div className={styles.featureList}><h3>{copy.outputsHeading}</h3><DetailList items={content.outputs} /></div></div>
               </> : features.filter(item => item.text).map(item => <div className={styles.feature} key={item.title}>
                 <ServiceIcon icon={item.icon} variant="plain" size={26} />
-                <div><h3>{item.title}</h3><p><InlineEmphasis text={item.text} /></p></div>
+                <div><h3>{item.title}</h3><p><InlineEmphasis text={item.text} /></p>
+                  {permit && item.title === "Odborné podklady" ? <p className={styles.contextNote} data-service-context="dispersion">
+                    Pokud potřebujete posoudit vliv zdroje na kvalitu ovzduší v okolí, zpracujeme <a href={href("/sluzby/rozptylove-studie")}>rozptylovou studii</a>.
+                  </p> : null}
+                </div>
               </div>)}
             </div>
             {content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>

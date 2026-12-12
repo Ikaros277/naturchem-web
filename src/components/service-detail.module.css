@@ -39,6 +39,8 @@
 .feature > :first-child { color: #2f7a61; margin-top: 3px; }
 .feature h3 { margin: 0 0 5px; font-size: 20px; line-height: 1.25; }
 .feature p { margin: 0; color: #526373; font-size: 17px; line-height: 1.5; max-width: 48ch; }
+.feature .contextNote { margin-top: 7px; }
+.contextNote a { color: var(--detail-accent); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 .featureList ul { padding-left: 19px; margin: 8px 0 0; color: #465b68; font-size: 16px; line-height: 1.55; }
 .featureList li + li { margin-top: 7px; }
 .situations { margin: 24px 0 0; border-top: 1px solid #dfe8e2; padding-top: 16px; color: #58695f; font-size: 14px; line-height: 1.7; }

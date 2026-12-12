@@ -187,7 +187,16 @@ const activeArrow = declarations(".situation:focus-visible .situationArrow", hom
 assert.equal(tileBody["grid-area"], "body", "Keep text on the opaque, tinted surface");
 assert.equal(photoPanel["grid-area"], "media", "Don't extend photography behind the text");
 assert.match(photoPanel["mask-image"], /linear-gradient\(/, "Fade the photograph into the tile");
-assert.equal(photoImage.filter, "grayscale(1)", "Keep the thumbnails monochrome");
+assert.equal(photoImage.filter, "grayscale(1)", "Keep the thumbnails monochrome at rest");
+assert.equal(declarations(".situation:focus-visible .situationMedia img", homeCss).filter, "grayscale(0)", "Keyboard focus reveals the same colours as hover");
+homeCss.walkRules(".situation:hover .situationMedia img", rule => {
+  assert.equal(rule.parent.params, "(hover: hover) and (pointer: fine)", "Do not leave a sticky colour hover after a touch");
+});
+assert.equal(declarations(".situation:hover .situationMedia img", homeCss).filter, "grayscale(0)", "Mouse hover reveals the original colours");
+homeCss.walkRules(".situationMedia img", rule => rule.walkDecls("transition", decl => {
+  assert.equal(rule.parent.params, "(prefers-reduced-motion: no-preference)");
+  assert.match(decl.value, /^filter 240ms/);
+}));
 assert.match(tileArrow["background-color"], /^#[a-f\d]{6}$/i, "Keep a fully opaque arrow surface over photography");
 assert.equal(activeArrow["background-color"], "var(--situation-accent)", "The active arrow sits on its category colour");
 const tileThemes = [".situation", ".situationGrid li:nth-child(2) .situation", ".situationGrid li:nth-child(3) .situation"].map(selector => declarations(selector, homeCss));

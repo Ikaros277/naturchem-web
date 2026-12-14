@@ -13,9 +13,10 @@
 .body h3 { margin: 0 0 14px; color: var(--navy); font-size: clamp(1.2rem, 1.8vw, 1.45rem); line-height: 1.3; overflow-wrap: anywhere; }
 .context { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 9px; width: fit-content; max-width: 100%; margin: 0 0 16px; padding: 7px 10px; border-left: 3px solid var(--forest); background: var(--forest-tint); color: var(--forest-dark); font-size: .85rem; font-weight: 650; line-height: 1.4; }
 .description { margin: 0 0 16px; color: var(--muted); font-size: 1rem; line-height: 1.55; }
-.shortcuts { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 20px; }
-.shortcuts a { min-height: 44px; display: inline-flex; align-items: center; color: var(--forest-dark); text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
-.details { margin-top: 12px; font-size: 15px; color: var(--muted); }
+.shortcuts { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.shortcuts a { background: #e6f2ec; padding: 8px 15px; font-weight: 650; min-height: 44px; display: inline-flex; align-items: center; color: var(--forest-dark); text-decoration: none; font-size: 15px; }
+.shortcuts a:is(:hover, :focus-visible) { color: white; background: #235d4a; }
+.details { margin-top: auto; border-block: 1px solid #d5e1dd; font-size: 15px; color: var(--muted); }
 .details summary { min-height: 44px; padding-block: 12px; cursor: pointer; color: var(--forest-dark); font-weight: 600; }
 .details p { line-height: 1.55; margin-block: 8px; }
 .more { margin-top: 24px; scroll-margin-top: calc(var(--site-header-offset) + 24px); }
@@ -25,7 +26,7 @@
 .output { margin-top: auto; padding: 15px 18px; border-left: 3px solid var(--forest); background: var(--forest-tint); border-radius: var(--radius-sharp); }
 .output span { display: block; color: var(--forest-dark); font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .output p { margin: 5px 0 0; color: var(--navy); font-size: .94rem; line-height: 1.5; }
-.actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px; padding-top: 20px; }
+.actions { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 16px; padding-top: 8px; }
 .service, .inquiry { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; font-weight: 700; text-underline-offset: 4px; }
 .service { color: var(--muted); text-decoration: underline; }
 .inquiry { gap: 10px; color: var(--forest-dark); text-decoration: none; }
@@ -38,7 +39,7 @@
   .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
   .body { padding: 22px; }
   .body h3 { font-size: 1.25rem; }
-  .actions { align-items: start; flex-direction: column; gap: 0; }
+
 }
 @media (max-width: 767px) {
   .heading { align-items: start; flex-direction: column; gap: 8px; margin-bottom: 18px; }
@@ -61,6 +62,29 @@
   contain-intrinsic-block-size: auto 700px;
 }
 
+.card .body { gap: 0; }
+.card .description { color: #2b4654; margin-bottom: 14px; }
+.card .context { border: 0; background: none; padding: 0; margin-bottom: 10px; }
+@media (min-width: 768px) {
+  .grid.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .featured .card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; background: #f0f6f4; border: 0; }
+  .featured .card:first-child .body { padding: clamp(24px, 3vw, 46px); justify-content: center; }
+  .featured .card:first-child h3 { font-size: clamp(1.6rem, 2.45vw, 2.2rem); line-height: 1.12; }
+  .featured .card:first-child .figure { background: #102e3d; display: flex; flex-direction: column; justify-content: center; }
+  .featured .card:first-child .figure picture { aspect-ratio: 3 / 2; }
+  .featured .card:first-child .figure figcaption { background: #102e3d; color: #fff; border: 0; min-height: auto; }
+  .featured .card:first-child .details { margin-top: 0; }
+}
+@media (max-width: 767px) {
+  .shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .shortcuts a { padding-inline: 8px; justify-content: center; text-align: center; line-height: 1.2; }
+  .shortcuts a:last-child { grid-column: 1 / -1; }
+  .heading { gap: 0; margin-bottom: 8px; }
+  .figure figcaption { font-size: .86rem; padding: 8px 16px; }
+  .card .body { padding: 16px; }
+  .card .actions { padding-top: 4px; flex-direction: row; }
+  .card .actions .inquiry { gap: 4px; }
+}
 @media print {
   .card { content-visibility: visible; contain-intrinsic-block-size: none; }
 }

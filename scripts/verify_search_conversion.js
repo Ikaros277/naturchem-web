@@ -140,6 +140,8 @@ async function main() {
     const landing = getSeoLanding(slug);
     for (const locale of ["cs", "en", "de"]) {
       const body = renderToStaticMarkup(await DemandLandingLayout({ landing, locale, schemas: null, contactHref: contactUrl(landing.contactService), faq: landing.faq }));
+      const approvalPilot = locale === "cs" && slug === "mereni-pro-kolaudaci";
+      assert.equal(body.includes('data-approval-pilot="schematic"'), approvalPilot, "Pilot applies to just the Czech approval page");
       const panel = body.match(/<aside[^>]*id="podklady"[^>]*>([\s\S]*?)<\/aside>/)?.[1];
       assert.ok(panel, slug + " inquiry panel");
       if (locale === "cs") {
@@ -148,9 +150,23 @@ async function main() {
         assert.equal((checklist.match(/<li>/g) || []).length, 3);
         assert.match(panel, /Chybějící podklady s Vámi upřesníme/);
         const beforeInquiry = body.slice(0, body.indexOf('id="podklady"'));
-        const nextStepHrefs = [...beforeInquiry.matchAll(/data-landing-next-step="([^"]+)"/g)].map(match => match[1]);
-        assert.deepEqual(nextStepHrefs, slug === "mereni-pro-kolaudaci" ? approvalNextSteps.map(link => link.href) : [], "Offer contextual routes without replacing the inquiry");
+        const nextStepHrefs = [...body.matchAll(/data-landing-next-step="([^"]+)"/g)].map(match => match[1]);
+        assert.deepEqual(nextStepHrefs, approvalPilot ? approvalNextSteps.map(link => link.href) : [], "Keep contextual routes within the corresponding technical sections");
         if (slug === "mereni-pro-kolaudaci") assert.match(panel, /Pokud požadavek úřadu ještě nemáte/);
+        if (approvalPilot) {
+          assert.match(body, /<h1 id="service-title">Měření pro kolaudaci<\/h1>/);
+          assert.match(beforeInquiry, /Výsledky předáme v protokolech z měření/);
+          const diagram = beforeInquiry.match(/<figure\b[^>]*data-approval-diagram[^>]*>[\s\S]*?<\/figure>/)?.[0];
+          assert.ok(diagram, "Show one illustration of the scope before the inquiry");
+          assert.deepEqual([...diagram.matchAll(/data-area="([^"]+)"/g)].map(match => match[1]), ["noise", "light", "work"]);
+          assert.match(diagram, /Ilustrační schéma/);
+          assert.ok(!beforeInquiry.includes("data-landing-next-step"), "Do not repeat full technical link labels before the inquiry");
+          assert.ok(beforeInquiry.includes('id="kolaudace-reference-title"'), "Scope and verified outcome appear before the request for documents");
+          const inquiryLinks = [...body.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)]
+            .map(match => new URL(match[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"))
+            .filter(url => url.pathname.replace(/\/$/, "") === "/kontakt" && url.hash === "#poptavkovy-formular");
+          assert.equal(inquiryLinks.length, 2, "No extra inquiry CTA");
+        }
         assert.ok(panel.includes('href="' + escape(contactUrl(landing.contactService)) + '"'), "Same inquiry URL and selected service");
         assert.equal(body.includes('href="/reference/#reference-hala-pp"'), slug === "mereni-nove-haly");
       } else {

@@ -7,6 +7,7 @@ import { HeroPhoto } from "@/components/HeroPhoto";
 import { InlineEmphasis } from "./InlineEmphasis";
 import { FaqAccordionList, type FaqAccordionUiLabels } from "./FaqAccordionList";
 import { ServiceIcon } from "./ServiceIcon";
+import { ServiceDrawing } from "./ServiceDrawing";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { getServiceCopy } from "@/lib/i18n/service-copy-i18n";
 import { getServiceDetailCopy } from "@/lib/i18n/service-detail-copy";
@@ -57,17 +58,14 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const permit = locale === "cs" && content.slug === "sluzby/povoleni-provozu";
   const decisionFirst = workplace || (locale === "cs" && content.slug === "sluzby/mereni-mikroklimatu");
   const overview = commercialIntent ?? (locale === "cs" ? getServiceOverview(content.slug) : undefined);
-  const features = overview ? overview.features.map((feature, index) => ({
-    ...feature,
-    icon: (["process-rozsah", "process-posouzeni", "process-vystup"] as const)[index % 3],
-  })) : emissions ? [
-    { title: "Měření u Vašeho zdroje", text: "Rozsah podle povolení provozu a zadání. Předem posoudíme měřicí místo a přípravu provozu.", icon: "process-rozsah" as const },
-    { title: "Vyhodnocení vůči limitům", text: "Výsledky porovnáme s limity, povolením provozu a případným požadavkem úřadu.", icon: "process-posouzeni" as const },
-    { title: "Protokol a další postup", text: "Předáme protokol z měření, shrnutí výsledků a doporučení navazujících kroků.", icon: "process-vystup" as const },
+  const features = overview ? overview.features : emissions ? [
+    { title: "Měření u Vašeho zdroje", text: "Rozsah podle povolení provozu a zadání. Předem posoudíme měřicí místo a přípravu provozu." },
+    { title: "Vyhodnocení vůči limitům", text: "Výsledky porovnáme s limity, povolením provozu a případným požadavkem úřadu." },
+    { title: "Protokol a další postup", text: "Předáme protokol z měření, shrnutí výsledků a doporučení navazujících kroků." },
   ] : [
-    { title: content.scopeHeading ?? copy.scopeHeading, text: content.scope.slice(0, 2).join(". "), icon: "process-rozsah" as const },
-    { title: copy.whenNeededHeading, text: content.whenNeeded[0], icon: "process-posouzeni" as const },
-    { title: copy.outputsHeading, text: content.outputs.slice(0, 2).join("; "), icon: "process-vystup" as const },
+    { title: content.scopeHeading ?? copy.scopeHeading, text: content.scope.slice(0, 2).join(". ") },
+    { title: copy.whenNeededHeading, text: content.whenNeeded[0] },
+    { title: copy.outputsHeading, text: content.outputs.slice(0, 2).join("; ") },
   ];
   return (
     <main className={styles.page} data-service-layout="compact" data-category={category} data-service-presentation={decisionFirst ? "decision-first" : undefined}>
@@ -90,7 +88,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
           </div>
           <div className={styles.photo} aria-hidden={photo ? undefined : true}>
             <HeroPhoto theme={getServiceHeroTheme(content.slug)} priority />
-            <span className={styles.photoCaption}>{photo?.caption[locale] ?? content.title}</span>
+            {photo ? <span className={styles.photoCaption}>{photo.caption[locale]}</span> : null}
           </div>
         </div>
       </section>
@@ -105,14 +103,13 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         {workplace ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření a odběry" /> : null}
         <section className={styles.overview} aria-labelledby="service-overview-heading">
           <div className={styles.offer}>
-            <p className={styles.eyebrow}>{categoryLabel}</p>
             <h2 id="service-overview-heading">{decisionFirst ? "Měření a výstupy pro Váš provoz" : overview?.heading ?? (emissions ? "Měření, vyhodnocení a protokol." : copy.overviewHeading)}</h2>
             <div className={styles.features}>
               {decisionFirst ? <>
-                <div className={styles.feature}><ServiceIcon icon="process-rozsah" variant="plain" size={26} /><div className={styles.featureList}><h3>{content.scopeHeading ?? copy.scopeHeading}</h3><DetailList items={content.scope} /></div></div>
-                <div className={styles.feature}><ServiceIcon icon="process-vystup" variant="plain" size={26} /><div className={styles.featureList}><h3>{copy.outputsHeading}</h3><DetailList items={content.outputs} /></div></div>
-              </> : features.filter(item => item.text).map(item => <div className={styles.feature} key={item.title}>
-                <ServiceIcon icon={item.icon} variant="plain" size={26} />
+                <div className={styles.feature}><ServiceDrawing slug={content.slug} category={category} index={0} /><div className={styles.featureList}><h3>{content.scopeHeading ?? copy.scopeHeading}</h3><DetailList items={content.scope} /></div></div>
+                <div className={styles.feature}><ServiceDrawing slug={content.slug} category={category} index={1} /><div className={styles.featureList}><h3>{copy.outputsHeading}</h3><DetailList items={content.outputs} /></div></div>
+              </> : features.filter(item => item.text).map((item, index) => <div className={styles.feature} key={item.title}>
+                <ServiceDrawing slug={content.slug} category={category} index={index} />
                 <div><h3>{item.title}</h3><p><InlineEmphasis text={item.text} /></p>
                   {permit && item.title === "Odborné podklady" ? <p className={styles.contextNote} data-service-context="dispersion">
                     Pokud potřebujete posoudit vliv zdroje na kvalitu ovzduší v okolí, zpracujeme <a href={href("/sluzby/rozptylove-studie")}>rozptylovou studii</a>.
@@ -123,7 +120,8 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             {content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>
               <strong>{ui.noiseHint}</strong><a href={href("/sluzby/hlukove-studie")}>{ui.noiseLink} →</a>
             </p> : null}
-            {evidence && !editorialEmissions ? <aside className={styles.evidence} aria-label="Ukázka realizace" data-service-evidence>
+          </div>
+          {evidence && !editorialEmissions ? <aside className={styles.evidence} aria-label="Ukázka realizace" data-service-evidence>
               {evidencePhoto && evidenceSources ? <figure className={styles.evidenceFigure} data-service-reference-photo={evidencePhoto.exampleId}>
                 <picture>
                   <source type="image/avif" srcSet={evidenceSources.avifSrcSet} sizes="(max-width: 720px) calc(100vw - 84px), (max-width: 1100px) 44vw, 560px" />
@@ -132,25 +130,30 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 </picture>
                 <figcaption>{evidencePhoto.caption}</figcaption>
               </figure> : null}
+              <div className={styles.evidenceCopy}>
               <p className={styles.eyebrow}>Z naší praxe</p>
               {locale === "cs" && evidencePhoto?.region ? <p className={styles.evidenceContext} data-reference-context={evidencePhoto.exampleId}><span>{evidencePhoto.region}</span><span aria-hidden="true">·</span><span>{evidencePhoto.year}</span></p> : null}
               <h3>{evidence.title}</h3>
               <p>{evidence.summary}</p>
               <p className={styles.evidenceOutput}><strong>Výstup:</strong> {evidence.output}</p>
               {evidence.referenceHref ? <a className={styles.textLink} href={href(evidence.referenceHref)}>Naše realizace <span aria-hidden="true">→</span></a> : null}
-            </aside> : null}
-          </div>
+              </div>
+          </aside> : null}
           <aside className={styles.inquiryPanel} id="podklady" aria-labelledby="service-docs-heading">
-            <div className={styles.panelHeading}>
-              <ServiceIcon icon="process-vystup" variant="plain" size={30} />
-              <h2 id="service-docs-heading">{ui.docs}</h2>
+            <div className={styles.panelText}>
+              <div className={styles.panelHeading}>
+                <ServiceIcon icon="process-vystup" variant="plain" size={30} />
+                <h2 id="service-docs-heading">{ui.docs}</h2>
+              </div>
+              <DetailList items={editorialEmissions || decisionFirst ? content.docs : content.docs.slice(0, 3)} />
+              {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
             </div>
-            <DetailList items={editorialEmissions || decisionFirst ? content.docs : content.docs.slice(0, 3)} />
-            {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
-            {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
-            {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
-            <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">→</span></a>
-            <p className={styles.response}>{ui.responseFull}</p>
+            <div className={styles.panelAction}>
+              {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
+              {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
+              <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">→</span></a>
+              <p className={styles.response}>{ui.responseFull}</p>
+            </div>
           </aside>
         </section>
         {editorialEmissions ? <EmissionsServiceDetails whenNeeded={content.whenNeeded} evidence={evidence} faqItems={faqItems} faqUiLabels={faqUiLabels} /> : <section className={styles.detailsSection} aria-labelledby="service-details-heading">

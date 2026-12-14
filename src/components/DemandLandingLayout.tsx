@@ -3,7 +3,9 @@ import { Breadcrumbs } from "./Breadcrumbs";
 import { HeroPhoto } from "./HeroPhoto";
 import { FaqAccordionList } from "./FaqAccordionList";
 import { ServiceIcon } from "./ServiceIcon";
+import { ServiceDrawing } from "./ServiceDrawing";
 import { AccreditedMeasurementScope } from "./AccreditedMeasurementScope";
+import { ApprovalMeasurementDiagram } from "./ApprovalMeasurementDiagram";
 import { WorkProcessTimeline } from "./WorkProcessTimeline";
 import { getAuthenticPhoto } from "@/lib/authentic-photos";
 import { getLandingBlocks, getLandingTopic } from "@/lib/landing-blocks";
@@ -43,7 +45,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const hall = locale === "cs" && landing.slug === "mereni-nove-haly";
   const title = kolaudace ? "Měření pro kolaudaci"
     : hall ? "Měření nové výrobní haly" : landing.h1;
-  const intro = kolaudace ? "Změříme hluk, osvětlení nebo pracovní prostředí v rozsahu podle Vašeho projektu a požadavku úřadu."
+  const intro = kolaudace ? "Podle zadání změříme hluk, osvětlení nebo podmínky na pracovišti. Výsledky předáme v protokolech z měření."
     : hall ? "Pro novou výrobní halu navrhneme rozsah měření podle technologie, pracovišť a požadavku KHS."
     : splitLeadSentence(landing.intro)?.lead ?? stripRichText(landing.intro);
   const contactLabel = localNoise ? "Poptat měření hluku"
@@ -52,7 +54,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     : service?.contactCta ?? ui.inquiry;
   const categoryLabel = category === "measurement" ? ui.measurement : category === "studies" ? ui.studies : ui.docsCategory;
 
-  return <main className={`${styles.page} seo-demand-page`} data-service-layout="compact" data-category={category}>
+  return <main className={`${styles.page} seo-demand-page${kolaudace ? " " + styles.approvalPilot : ""}`} data-service-layout="compact" data-category={category} data-approval-pilot={kolaudace ? "schematic" : undefined}>
     {schemas}
     <section className={styles.hero} aria-labelledby="service-title">
       <div className={`container ${styles.heroInner}`}>
@@ -66,9 +68,9 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             <a href="#podklady" className={styles.textLink}>{ui.docs} <span aria-hidden="true">↓</span></a>
           </div>
           {localNoise ? <a href={href("/sluzby/hlukove-studie")} className={styles.textLink} data-regional-study-link>Hlukové studie pro plánovaný provoz</a> : null}
-          {landing.highlights?.length ? <ul className={styles.highlights}>{landing.highlights.map(item => <li key={item}>{item}</li>)}</ul> : null}
+          {!kolaudace && landing.highlights?.length ? <ul className={styles.highlights}>{landing.highlights.map(item => <li key={item}>{item}</li>)}</ul> : null}
         </div>
-        <div className={styles.photo}><HeroPhoto theme={theme} priority /><span className={styles.photoCaption}>{photo?.caption[locale] ?? title}</span></div>
+        <div className={styles.photo}><HeroPhoto theme={theme} priority />{photo ? <span className={styles.photoCaption}>{photo.caption[locale]}</span> : null}</div>
       </div>
     </section>
     <div className={styles.credentials}><div className={`container ${styles.credentialInner}`}>
@@ -76,37 +78,46 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
       <a href={href("/akreditace-autorizace-dokumenty")}>{blocks.credentials.link}</a>
     </div></div>
     <div className={`container ${styles.body}`}>
-      <section className={styles.overview} aria-labelledby="service-overview-heading">
+      <section className={styles.overview} aria-labelledby="service-overview-heading" id={kolaudace ? "rozsah-mereni" : undefined}>
         <div className={styles.offer}>
-          <p className={styles.eyebrow}>{categoryLabel}</p><h2 id="service-overview-heading">{landing.overviewHeading ?? title}</h2>
-          <div className={styles.features}>{overview.map((section, index) => <div className={styles.feature} key={section.heading ?? index}>
-            <ServiceIcon icon={index === 0 ? "process-rozsah" : "process-vystup"} variant="plain" size={26} />
+          <h2 id="service-overview-heading">{kolaudace ? "Co při kolaudaci měříme" : landing.overviewHeading ?? title}</h2>
+          {kolaudace ? <ApprovalMeasurementDiagram /> : <div className={styles.features}>{overview.map((section, index) => <div className={styles.feature} key={section.heading ?? index}>
+            <ServiceDrawing slug={landing.slug} category={category} index={index} />
             <div><h3>{section.heading}</h3><p>{splitLeadSentence(section.paragraphs[0] ?? "")?.lead ?? stripRichText(section.paragraphs[0] ?? "")}</p>
               {categorisation && index === 0 ? <p className={styles.contextNote} data-service-context="workplace-factors">
                 Podle činností na pracovišti navrhneme i rozsah <a href={href("/sluzby/mereni-mikroklimatu")}>měření mikroklimatu</a> a <a href={href("/sluzby/mereni-vibraci")}>měření vibrací</a>.
               </p> : null}
               {locale === "cs" && section.nextStep ? <a href={href(section.nextStep.href)} className={styles.textLink} data-landing-next-step={section.nextStep.href}>{section.nextStep.label}</a> : null}
             </div>
-          </div>)}</div>
-          <a href={href(landing.serviceHref)} className={styles.textLink}>{service?.title ?? copy.generalServicePage}</a>
+          </div>)}</div>}
+          {!kolaudace ? <a href={href(landing.serviceHref)} className={styles.textLink}>{service?.title ?? copy.generalServicePage}</a> : null}
           {hall ? <p className={styles.situations}>
             <a className={styles.textLink} href={href("/reference#reference-hala-pp")} data-landing-case-link="hala-pp">
               Ukázka měření ve výrobním provozu
             </a>
           </p> : null}
-          {kolaudace ? <section className={styles.evidence} aria-labelledby="kolaudace-reference-title">
-            <p className={styles.eyebrow}>Jihočeský kraj, 2015</p>
-            <h3 id="kolaudace-reference-title">Měření osvětlení pro kolaudaci výrobní haly</h3>
-            <p>V nové výrobní hale jsme před uvedením do provozu změřili umělé osvětlení. Zpracovali jsme protokol jako podklad ke kolaudaci.</p>
-          </section> : null}
         </div>
+        {kolaudace ? <section className={styles.approvalCase} aria-labelledby="kolaudace-reference-title">
+          <div>
+            <p className={styles.eyebrow}>Realizace v Jihočeském kraji, 2015</p>
+            <h3 id="kolaudace-reference-title">Výrobní hala před kolaudací</h3>
+          </div>
+          <div className={styles.approvalCaseOutput}>
+            <ServiceIcon icon="posudek" size={34} variant="plain" />
+            <span><small>Výstup zakázky</small><strong>Protokol z měření osvětlení</strong></span>
+          </div>
+        </section> : null}
         <aside className={styles.inquiryPanel} id="podklady" aria-labelledby="service-docs-heading">
-          <ServiceIcon icon="process-vystup" variant="plain" size={30} /><h2 id="service-docs-heading">{ui.docs}</h2>
-          {docsSection && docsChecklist ? <>
-            <ul data-landing-docs-checklist>{docsSection.paragraphs.map(text => <li key={text}>{renderRichText(text)}</li>)}</ul>
-            <p>{docsChecklist.note}</p>
-          </> : docsSection ? docsSection.paragraphs.map(text => <p className={styles.docsParagraph} key={text}>{renderRichText(text)}</p>) : topic ? <p>{blocks.send[topic]}</p> : <p>{landing.intro}</p>}
-          <a href={contactHref} className={styles.panelCta}>{contactLabel}</a><p className={styles.response}>{ui.responseFull}</p>
+          <div className={styles.panelText}>
+            <div className={styles.panelHeading}><ServiceIcon icon="process-vystup" variant="plain" size={30} /><h2 id="service-docs-heading">{ui.docs}</h2></div>
+            {docsSection && docsChecklist ? <>
+              <ul data-landing-docs-checklist>{docsSection.paragraphs.map(text => <li key={text}>{renderRichText(text)}</li>)}</ul>
+              <p>{docsChecklist.note}</p>
+            </> : docsSection ? docsSection.paragraphs.map(text => <p className={styles.docsParagraph} key={text}>{renderRichText(text)}</p>) : topic ? <p>{blocks.send[topic]}</p> : <p>{landing.intro}</p>}
+          </div>
+          <div className={styles.panelAction}>
+            <a href={contactHref} className={styles.panelCta}>{contactLabel}</a><p className={styles.response}>{ui.responseFull}</p>
+          </div>
         </aside>
       </section>
       {categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
@@ -115,10 +126,15 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         <div className={faq.length ? styles.detailsGrid : styles.detailsGridSolo}>
         <div className={styles.disclosures}>
           {landing.sections.filter(section => section !== docsSection).map((section, index) => <details key={section.heading ?? index}>
-            <summary><ServiceIcon icon={index === 0 ? "process-rozsah" : "process-posouzeni"} size={22} className={styles.disclosureIcon} /><span>{section.heading ?? title}</span></summary><div className={styles.detailBody}>{section.paragraphs.map(text => <p key={text}>{renderRichText(text)}</p>)}</div>
+            <summary><ServiceIcon icon={index === 0 ? "process-rozsah" : "process-posouzeni"} size={22} className={styles.disclosureIcon} /><span>{section.heading ?? title}</span></summary>
+            <div className={styles.detailBody}>
+              {section.paragraphs.map(text => <p key={text}>{renderRichText(text)}</p>)}
+              {kolaudace && section.nextStep ? <a href={href(section.nextStep.href)} className={styles.textLink} data-landing-next-step={section.nextStep.href}>{section.nextStep.label}</a> : null}
+            </div>
           </details>)}
           <details><summary><ServiceIcon icon="process-vystup" size={22} className={styles.disclosureIcon} /><span>{ui.scopeAndOutputs}</span></summary><div className={styles.detailBody}>
             <p>{renderRichText(landing.intro)}</p>
+            {kolaudace ? <p><a href={href(landing.serviceHref)}>Rozsah měření pracovního prostředí</a></p> : null}
             {topic && topic !== "studie" && category === "measurement" ? <><h3>{blocks.measured.title}</h3><p>{blocks.measured[topic]}</p></> : null}
             {topic === "emise" && category === "measurement" ? <p>{blocks.breadth.text} <a href={href("/provozy-a-technologie")}>{blocks.breadth.linkLabel}</a>.</p> : null}
           </div></details>

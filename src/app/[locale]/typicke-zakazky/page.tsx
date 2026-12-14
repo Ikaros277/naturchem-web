@@ -88,13 +88,7 @@ export default async function TypickeZakazkyPage({ params }: Props) {
         </header>
       </PageHeroBand>
 
-      <section className="section content-block container page-first-section typicke-zakazky-process">
-        <h2>{content.typickeZakazkyProcessHeading}</h2>
-        <p className="muted section-intro">{workProcess.intro}</p>
-        <WorkProcessTimeline steps={workProcess.steps} processAria={messages.common.cooperationProcess} />
-      </section>
-
-      <section className="section content-block container" aria-labelledby="case-studies-heading">
+      <section className="section content-block container page-first-section" aria-labelledby="case-studies-heading">
         <h2 id="case-studies-heading">{content.typickeZakazkyCasesHeading}</h2>
         <details className="case-category-guide">
           <summary>{locale === "cs" ? "Přehled zakázek podle služby" : locale === "de" ? "Projekte nach Leistung" : "Projects by service"}</summary>
@@ -110,6 +104,14 @@ export default async function TypickeZakazkyPage({ params }: Props) {
             serviceTitles={siteServices.map((service) => ({ href: service.href, title: service.title }))}
           />
         </ScopedMessagesProvider>
+      </section>
+
+      <section className="section content-block container typicke-zakazky-process">
+        <details className="case-category-guide">
+          <summary>{content.typickeZakazkyProcessHeading}</summary>
+          <p className="muted section-intro">{workProcess.intro}</p>
+          <WorkProcessTimeline steps={workProcess.steps} processAria={messages.common.cooperationProcess} />
+        </details>
       </section>
 
       <section className="section content-block container typicke-zakazky-cta">

@@ -5,6 +5,29 @@
   gap: 1rem;
 }
 
+.case-studies-grid .case-study-hub-tile[hidden] { display: none; }
+.case-category-select { display: none; }
+.case-detail-label { color: #205949; text-decoration: underline; text-underline-offset: .24em; font-weight: 650; margin-top: auto; font-size: .95rem; }
+.case-studies-grid .case-study-hub-tile { scroll-margin-block: 145px 25px; }
+.case-studies-hub .case-studies-more { align-self: center; min-height: 48px; }
+.case-studies-hub .case-studies-filter-chip { border-radius: var(--radius-sharp); min-height: 44px; font-size: 15px; }
+.case-studies-hub .case-studies-filter-chip:focus-visible { outline: 3px solid #a36926; outline-offset: 3px; }
+.case-studies-grid .case-study-tile-thumb-overlay { background: none; }
+.case-studies-grid .case-study-hub-tile-title { font-size: 1.3rem; line-height: 1.2; color: #102f42; font-weight: 700; }
+@media (min-width: 1000px) {
+  .case-studies-hub .case-studies-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+}
+@media (max-width: 650px) {
+  .case-studies-hub .case-studies-filter-row { display: none; }
+  .case-category-select { display: block; width: 100%; padding: 10px 12px; min-height: 48px; color: #102f42; border: 1px solid #749e91; border-radius: 0; background: #f2f8f6; font: inherit; font-weight: 650; }
+  .case-category-select:focus-visible { outline: 3px solid #a36926; outline-offset: 3px; }
+  .case-studies-grid .case-study-hub-tile { display: grid; grid-template-columns: 29% 1fr; scroll-margin-block-start: 82px; }
+  .case-studies-grid .case-study-tile-thumb { height: 100%; aspect-ratio: auto; }
+  .case-studies-grid .case-study-hub-tile-body { padding: 14px; gap: .45rem; }
+  .case-studies-grid .case-study-hub-tile-title { font-size: 1.1rem; }
+  .case-studies-grid .case-study-hub-perex { display: none; }
+}
+
 .case-studies-search {
   display: flex;
   flex-direction: column;
@@ -132,9 +155,9 @@
   transform: scale(1.04);
 }
 
-.case-study-hub-tile:hover .card-inline-link,
-.case-study-hub-tile:focus-visible .card-inline-link {
-  text-decoration: none;
+.case-study-hub-tile:hover .case-detail-label,
+.case-study-hub-tile:focus-visible .case-detail-label {
+  text-decoration-thickness: 2px;
 }
 
 .case-study-hub-tile:focus-visible {
@@ -219,10 +242,6 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   margin-top: auto;
-}
-
-.case-study-hub-tile .card-inline-link {
-  margin-top: 0.15rem;
 }
 
 .case-study-hub-modal-portal {

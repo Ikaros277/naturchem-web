@@ -15,6 +15,12 @@ import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
 
 type ServiceTitle = { href: string; title: string };
+const batchSize = 6;
+const caseLabels = {
+  cs: { more: "Další zakázky", count: "Zobrazeno" },
+  en: { more: "More projects", count: "Showing" },
+  de: { more: "Weitere Projekte", count: "Angezeigt" },
+};
 
 type Props = {
   locale: Locale;
@@ -27,6 +33,12 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
   const common = useTranslations("common");
   const caseStudiesUi = useTranslations("caseStudies");
   const [categoryFilter, setCategoryFilter] = useState<string>("all");
+  const [limit, setLimit] = useState(batchSize);
+  const opener = useRef<HTMLButtonElement>(null);
+  const showCategory = (category: string) => {
+    setCategoryFilter(category);
+    setLimit(batchSize);
+  };
   const [openId, setOpenId] = useState<string | null>(null);
   const [activeStudy, setActiveStudy] = useState<CaseStudy | null>(null);
   const [detailLoading, setDetailLoading] = useState(false);
@@ -56,6 +68,7 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
     setActiveStudy(null);
     const url = window.location.pathname + window.location.search;
     window.history.replaceState(null, "", url);
+    opener.current?.focus({ preventScroll: true });
   }, []);
 
   const openFromHash = useCallback(() => {
@@ -109,7 +122,8 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
     };
   }, [openId, close]);
 
-  const handleOpen = (id: string) => {
+  const handleOpen = (id: string, trigger: HTMLButtonElement) => {
+    opener.current = trigger;
     setOpenId(id);
     window.history.replaceState(null, "", `#${id}`);
   };
@@ -124,12 +138,17 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
   return (
     <div className="case-studies-hub">
       <div className="case-studies-filters" role="group" aria-label={caseStudiesUi.filterCategoryAria}>
-        <p className="mini-label">{caseStudiesUi.filterCategory}</p>
+        <p id="case-category-label" className="mini-label">{caseStudiesUi.filterCategory}</p>
+        <select className="case-category-select" aria-labelledby="case-category-label"
+          value={categoryFilter} onChange={(event) => showCategory(event.currentTarget.value)}>
+          <option value="all">{caseStudiesUi.filterAll}</option>
+          {categoryFilters.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
+        </select>
         <div className="case-studies-filter-row">
           <button
             type="button"
             className={`case-studies-filter-chip${categoryFilter === "all" ? " is-active" : ""}`}
-            onClick={() => setCategoryFilter("all")}
+            onClick={() => showCategory("all")}
             aria-pressed={categoryFilter === "all"}
           >
             {caseStudiesUi.filterAll}
@@ -139,7 +158,7 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
               key={item.id}
               type="button"
               className={`case-studies-filter-chip${categoryFilter === item.id ? " is-active" : ""}`}
-              onClick={() => setCategoryFilter(item.id)}
+              onClick={() => showCategory(item.id)}
               aria-pressed={categoryFilter === item.id}
             >
               {item.label}
@@ -149,11 +168,11 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
       </div>
 
       <p className="muted case-studies-filter-count" aria-live="polite">
-        {caseStudiesUi.resultCount.replace("{count}", String(filtered.length))}
+        {caseLabels[locale].count}: {Math.min(limit, filtered.length)} / {filtered.length}
       </p>
 
-      <div className="case-studies-grid">
-        {filtered.map((study) => {
+      <div className="case-studies-grid" id="case-results">
+        {filtered.map((study, index) => {
           const category = getServiceCategoryFromCaseStudyCategoryId(study.categoryId);
 
           return (
@@ -163,32 +182,33 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
             type="button"
             className="card case-study-hub-tile"
             data-category={category ?? undefined}
-            onClick={() => handleOpen(study.id)}
+            hidden={index >= limit}
+            onClick={event => handleOpen(study.id, event.currentTarget)}
             aria-haspopup="dialog"
           >
             <CaseStudyTileThumb study={study} />
             <span className="case-study-hub-tile-body">
               <span className="case-study-hub-tags">
                 <span className="case-study-tag case-study-tag--category">{study.category}</span>
-                <span className="case-study-tag">{study.facilityType}</span>
               </span>
               <span className="case-study-hub-tile-title">{study.title}</span>
               <span className="muted case-study-hub-perex">{study.shortDescription}</span>
-              {study.relatedServices.length > 0 ? (
-                <span className="case-study-service-tags" aria-hidden="true">
-                  {study.relatedServices.map((service) => (
-                    <span key={service} className="case-study-service-tag">
-                      {service}
-                    </span>
-                  ))}
-                </span>
-              ) : null}
-              <span className="card-inline-link">{caseStudiesUi.showDetail}</span>
+              <span className="case-detail-label">{caseStudiesUi.showDetail}</span>
             </span>
           </button>
           );
         })}
       </div>
+
+      {filtered.length > limit ? (
+        <button type="button" className="button case-studies-more" aria-controls="case-results" onClick={() => {
+          const next = filtered[limit].id;
+          setLimit(limit + batchSize);
+          requestAnimationFrame(() => document.getElementById(next)?.focus());
+        }}>
+          {caseLabels[locale].more} (+{Math.min(batchSize, filtered.length - limit)})
+        </button>
+      ) : null}
 
       {openId && activeListing ? (
         <div className="case-study-modal-portal case-study-hub-modal-portal">

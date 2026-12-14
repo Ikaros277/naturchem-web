@@ -83,116 +83,75 @@
   text-underline-offset: 2px;
 }
 
-@media (max-width: 1023px) {
-  .article-card--mobile-row.card-link.semantic-card {
-    display: grid;
-    grid-template-columns: 88px minmax(0, 1fr);
-    grid-template-rows: auto auto auto auto;
-    column-gap: 0.9rem;
-    row-gap: 0.3rem;
-    align-items: start;
-    padding: 0.85rem 0.9rem;
-  }
+/* Lead article, then a scannable list. The whole title/photo row is a link. */
+.poradna-page .article-list-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(20px, 3.2vw, 46px); }
+.poradna-page .article-list-grid .article-list-card.semantic-card {
+  display: grid;
+  grid-template: "photo meta" auto "photo title" auto / 148px minmax(0,1fr);
+  gap: 7px 20px;
+  padding: 22px 0;
+  border: 0;
+  border-bottom: 1px solid #c9d9d6;
+  background: transparent;
+  box-shadow: none;
+  align-content: center;
+  transform: none;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .article-card-thumb {
-    grid-column: 1;
-    grid-row: 1 / 3;
-    width: 88px;
-    height: 88px;
-    margin: 0;
-    aspect-ratio: 1;
-    min-height: 5.25rem;
-    align-self: start;
-    border-radius: var(--radius-sharp);
-  }
+.poradna-page .article-list-card .article-card-thumb {
+  grid-area: photo;
+  width: 100%; aspect-ratio: 1.36; margin: 0;
+  align-self: center; border: 0; border-radius: 0;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .article-card-meta {
-    grid-column: 2;
-    grid-row: 1;
-    gap: 0.35rem 0.5rem;
-    font-size: 0.78rem;
-    margin-bottom: 0.1rem;
-  }
+.poradna-page .article-list-grid .article-card-thumb-overlay { display: none; }
+.poradna-page .article-list-card .article-card-meta {
+  grid-area: meta; display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: start; padding: 0;
+  align-self: end; font-size: .88rem;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .article-card-date {
-    font-size: 0.78rem;
-  }
+.poradna-page .article-list-card .index-card-head {
+  grid-area: title; min-width: 0; padding: 0; margin: 0; display: block; align-self: start;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .tag {
-    font-size: 0.68rem;
-    padding: 0.12rem 0.45rem;
-  }
+.poradna-page .article-list-card .index-card-heading {
+  font-size: clamp(1.16rem,1.56vw,1.35rem);
+  line-height: 1.26; color: #102d40; overflow-wrap: anywhere;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .index-card-head {
-    grid-column: 2;
-    grid-row: 2;
-    gap: 0;
-    margin: 0;
-  }
+.poradna-page .article-list-grid .article-list-card .card-inline-link,
+.poradna-page .article-list-card .index-card-head > :not(.index-card-heading),
+.poradna-page .article-list-card .article-card-excerpt { display: none; }
+.poradna-page .article-list-grid .article-list-card:first-child {
+  grid-column: 1 / -1;
+  grid-template: "photo meta" 1fr "photo title" auto "photo intro" 1fr / 44% minmax(0,1fr);
+  background: #e8f2ef; padding: 0; margin-bottom: 8px; border-bottom: 0;
+  gap: 12px clamp(22px, 3.5vw, 52px);
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .index-card-head .card-symbol {
-    display: none;
-  }
+.poradna-page .article-list-card:first-child .article-card-thumb { height: 100%; min-height: 270px; aspect-ratio: 1.62; }
+.poradna-page .article-list-card:first-child .article-card-meta { padding: 26px 26px 0 0; }
+.poradna-page .article-list-card:first-child .index-card-heading {
+  font-size: clamp(1.55rem,2.5vw,2.3rem); color: #0c2b3c;
+  line-height: 1.12; letter-spacing: -.025em; padding-right: 22px; text-wrap: balance;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .index-card-heading {
-    font-size: 1.05rem;
-    line-height: 1.28;
-    font-weight: 650;
-    color: var(--navy);
-  }
+.poradna-page .article-list-card:first-child .article-card-excerpt {
+  display: block; grid-area: intro; padding: 0 28px 26px 0; color: #294453;
+  font-size: 1.05rem; line-height: 1.5; max-height: none; overflow: visible;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .article-card-excerpt {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    margin: 0;
-    font-size: 0.94rem;
-    -webkit-line-clamp: 2;
-  }
+.poradna-page .article-list-card:is(:hover, :focus-visible) .index-card-heading {
+  text-decoration: underline; text-underline-offset: .15em; color: #1b604d;
 }
-
-@media (max-width: 1023px) {
-
-  .article-card--mobile-row .card-inline-link {
-    grid-column: 1 / -1;
-    grid-row: 4;
-    margin-top: 0.5rem;
-    padding: 0.55rem 0 0;
-    width: 100%;
-    font-size: 0.85rem;
-    border-top: 1px solid rgba(13, 54, 130, 0.1);
-    background: transparent;
-  }
+@media (max-width: 960px) {
+  .poradna-page .article-list-grid { grid-template-columns: minmax(0, 1fr); }
 }
-
-@media (max-width: 1023px) {
-
-  .poradna-page .article-list-grid {
-    gap: 0.75rem;
+@media (max-width: 659px) {
+  .poradna-page .article-list-grid .article-list-card.semantic-card {
+    grid-template-columns: clamp(68px,22vw,88px) minmax(0,1fr);
+    gap: 6px 13px; padding-block: 15px;
   }
+  .poradna-page .article-list-card .index-card-heading { font-size: 1.1rem; }
+  .poradna-page .article-list-card .article-card-thumb { aspect-ratio: 1; }
+  .poradna-page .article-list-card .article-card-meta { font-size: .81rem; }
+  .poradna-page .article-list-grid .article-list-card:first-child { display: flex; flex-direction: column; align-items: stretch; gap: 9px; padding: 0; }
+  .poradna-page .article-list-card:first-child .article-card-thumb { height: auto; min-height: 0; aspect-ratio: 2.1; }
+  .poradna-page .article-list-card:first-child .article-card-meta { align-self: start; padding: 5px 16px 0; }
+  .poradna-page .article-list-card:first-child .index-card-heading { padding: 0 16px 18px; font-size: 1.53rem; }
+  .poradna-page .article-list-card:first-child .article-card-excerpt { display: none; }
 }
 
 .poradna-topic-select { display: none; }

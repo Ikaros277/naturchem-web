@@ -68,6 +68,19 @@
 .contact-quick-links .contact-quick-arrow { margin-left: auto; padding-left: 4px; }
 .contact-quick-links a:hover { background: #2b5063; color: #fff; border-color: #fff; }
 .contact-quick-links a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.contact-page .contact-hero a.contact-form-jump {
+  display: inline-flex; gap: 14px; align-items: center; min-height: 44px;
+  margin-top: 8px; color: #b7f4db; font-size: 1.08rem; font-weight: 700;
+  text-decoration: underline; text-underline-offset: .26em;
+}
+.contact-page .contact-hero a.contact-form-jump:is(:hover, :focus-visible) { color: white; }
+.contact-page .contact-form-panel.contact-page-card {
+  border: 0; border-top: 4px solid #2f705e; box-shadow: none;
+}
+.contact-page .contact-form-panel .contact-form-title {
+  font-size: clamp(1.7rem,3vw,2.1rem); letter-spacing: -.025em;
+}
+.contact-page .contact-form-panel .contact-form-lead { color: #354d5c; font-size: 1rem; }
 
 @media (max-width: 480px) {
   .contact-quick-links { display: grid; }

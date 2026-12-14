@@ -6,10 +6,12 @@ const root = path.resolve(__dirname, "..");
 const sourceFile = path.join(root, "src/app/globals.css");
 const outputFile = path.join(root, "src/app/runtime.generated.css");
 const serviceOutputFile = path.join(root, "src/app/services.generated.css");
-const families = ["home", "services", "contact", "references", "faq", "articles", "company", "sectors", "cases", "sales", "other"];
+const families = ["home", "catalogue", "services", "contact", "references", "faq", "articles", "company", "sectors", "cases", "sales", "other"];
 function familyForRoute(route) {
   const clean = route.replace(/\\/g, "/").replace(/\.html$/, "").replace(/^(?:cs|en|de)(?:\/|$)/, "");
   if (!clean) return "home";
+  // The full service catalogue is only rendered on the index, not on service details.
+  if (clean === "sluzby" || clean === "sluzby/") return "catalogue";
   const first = clean.split("/")[0];
   return ({ sluzby: "services", kontakt: "contact", reference: "references", faq: "faq",
     poradna: "articles", "provozy-a-technologie": "sectors", "typicke-zakazky": "cases",

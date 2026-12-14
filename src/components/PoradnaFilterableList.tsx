@@ -147,7 +147,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
             </button>
           </p>
         ) : (
-          visible.map(article => {
+          visible.map((article, index) => {
             const articleRef = { slug: article.slug, title: article.title, topic: article.topic };
             const topic = resolveArticleTopic(articleRef);
             const iconKey = poradnaTopicIconKey(articleRef);
@@ -157,7 +157,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
               <IndexCard
                 key={article.href}
                 href={localizeHref(article.href, locale)}
-                  title={homeArticleTitle({ slug: article.href.replace(/^\/poradna\//, "").replace(/\/$/, ""), title: article.title }, locale)}
+                title={homeArticleTitle({ slug: article.href.replace(/^\/poradna\//, "").replace(/\/$/, ""), title: article.title }, locale)}
                 headingLevel={2}
                 className="article-list-card article-card article-card--with-thumb article-card--mobile-row"
                 cta={common.readMore}
@@ -168,6 +168,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
                     <ArticleCardThumb
                       theme={heroThemeForArticle(articleRef)}
                       src={article.heroImage}
+                      sizes={index === 0 ? "(max-width: 659px) 92vw, (max-width: 1280px) 44vw, 536px" : "(max-width: 659px) 88px, 148px"}
                     />
                     <div className="article-card-meta">
                       {article.displayDate ? (

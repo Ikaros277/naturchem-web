@@ -126,28 +126,25 @@ export default async function ONaturchemPage({ params }: Props) {
       </section>
 
       <section className="section content-block">
-        <div className="container">
-          <h2>{content.whoWeAre.title}</h2>
-          <div className="about-prose">
-            {content.whoWeAre.paragraphs.map((paragraph) => (
-              <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-            ))}
-            <p className="about-related-links muted">
-              {content.whoWeAre.relatedLinksIntro}{" "}
-              {content.whoWeAre.relatedLinks.map((item, index) => (
-                <span key={item.href}>
-                  {index > 0 ? ", " : null}
-                  <Link href={link(item.href)}>{item.label}</Link>
-                  {index < content.whoWeAre.relatedLinks.length - 1 ? "" : "."}
-                </span>
+        <div className="container about-introduction">
+          <div>
+            <h2>{content.whoWeAre.title}</h2>
+            <div className="about-prose">
+              {content.whoWeAre.paragraphs.map((paragraph) => (
+                <p key={paragraph.slice(0, 48)}>{paragraph}</p>
               ))}
-            </p>
+              <p className="about-related-links muted">
+                {content.whoWeAre.relatedLinksIntro}{" "}
+                {content.whoWeAre.relatedLinks.map((item, index) => (
+                  <span key={item.href}>
+                    {index > 0 ? ", " : null}
+                    <Link href={link(item.href)}>{item.label}</Link>
+                    {index < content.whoWeAre.relatedLinks.length - 1 ? "" : "."}
+                  </span>
+                ))}
+              </p>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section className="section section-surface content-block">
-        <div className="container">
           <article className="card guarantee-panel">
             <h2>{content.guarantee.title}</h2>
             <p>{guaranteeIntro}</p>

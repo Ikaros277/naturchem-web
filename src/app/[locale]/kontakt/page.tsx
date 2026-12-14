@@ -76,6 +76,9 @@ export default async function Page({ params }: PageProps) {
               <h1>{messages.contact.title}</h1>
               <p className="page-lead">{messages.contact.lead}</p>
               <ContactQuickLinks phoneLabel={messages.contact.phone} emailLabel={messages.contact.email} />
+              <a className="contact-form-jump" href="#poptavkovy-formular">
+                {messages.contactForm.formTitle} <span aria-hidden="true">↓</span>
+              </a>
             </div>
           </header>
           <ScopedMessagesProvider messages={{ contact: messages.contact }}>

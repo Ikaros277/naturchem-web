@@ -9,7 +9,8 @@ const moreId = "dalsi-fotograficke-reference";
 
 function ReferencePhotoCard({ photo, example }: { photo: (typeof referencePhotographs)[number]; example: ReferenceExample }) {
   const sources = getReferencePhotographSources(photo);
-  const sizes = "(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc((100vw - 72px) / 2), 371px";
+  const sizes = "(max-width: 767px) calc(100vw - 40px), " +
+    (featuredIds.includes(example.id) ? "(max-width: 1260px) 48vw, 600px" : "(max-width: 1023px) calc((100vw - 72px) / 2), 371px");
   return <article id={"reference-" + example.id} className={styles.card} data-photographic-reference={example.id}>
     <figure className={styles.figure} data-photo-relationship={photo.relationship}>
       <picture><source type="image/avif" srcSet={sources.avifSrcSet} sizes={sizes} />
@@ -22,8 +23,12 @@ function ReferencePhotoCard({ photo, example }: { photo: (typeof referencePhotog
       <h3>{example.title}</h3>
       {photo.region ? <p className={styles.context} data-reference-context={example.id}><span>{photo.region}</span><span aria-hidden="true">·</span><span>{photo.year}</span></p> : null}
       <p className={styles.description}>{example.scope}</p>
-      <div className={styles.output}><span>Výstup zakázky</span><p>{example.output}</p></div>
-      <details className={styles.details}><summary>Podrobnosti realizace</summary><p>{example.text}</p><p><strong>Provoz:</strong> {example.operationType}</p></details>
+      <details className={styles.details}>
+        <summary>Průběh a výstup zakázky</summary>
+        <p>{example.text}</p>
+        <p><strong>Provoz:</strong> {example.operationType}</p>
+        <div className={styles.output}><span>Výstup zakázky</span><p>{example.output}</p></div>
+      </details>
       <div className={styles.actions}>
         <a href={example.href} className={styles.service}>O službě</a>
         <a href={contactUrl(example.contactService)} className={styles.inquiry} aria-label={"Poptat podobnou zakázku: " + example.title}>Poptat podobnou zakázku <span aria-hidden="true">→</span></a>
@@ -43,11 +48,11 @@ export function ReferencePhotoShowcase({ examplesById }: { examplesById: Map<str
   };
   return <section className="section content-block container" id="fotograficke-reference" aria-labelledby="reference-photo-heading">
     <ReferenceHashTarget groupIds={[moreId]} />
-    <div className={styles.heading}><div><p className="eyebrow">Fotografie z realizací</p><h2 id="reference-photo-heading">Fotografické reference</h2></div>
+    <div className={styles.heading}><h2 id="reference-photo-heading">Fotografické reference</h2>
       <a href="#priklady" className={styles.overview}>Další reference <span aria-hidden="true">↓</span></a>
     </div>
     <nav className={styles.shortcuts} aria-label="Výběr fotografických referencí"><a href="#reference-hala-pp">Pracovní prostředí</a><a href="#reference-tcp-hluk">Hluk v okolí</a><a href="#reference-kovovyroba-vibrace">Vibrace</a><a href="#reference-lak-automotive-emise">Emise</a><a href={"#" + moreId}>Všechny fotografické reference ({referencePhotographs.length})</a></nav>
-    <div className={styles.grid}>{featured.map(render)}</div>
+    <div className={`${styles.grid} ${styles.featured}`}>{featured.map(render)}</div>
     <details id={moreId} className={styles.more}>
       <summary>Další fotografické reference <span>{remaining.length} zakázek</span></summary>
       <div className={styles.grid}>{remaining.map(render)}</div>

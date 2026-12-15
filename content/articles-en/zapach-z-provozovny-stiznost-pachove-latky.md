@@ -30,6 +30,8 @@ Neighbour relations also involve Civil Code Section 1013, which distinguishes ge
 
 Operating records can help connect reported events with actual activities.
 
+> **Illustrative example** Odour is reported at six, an hour before production starts. Record deliveries, warehouse door openings and wind direction alongside production hours.
+
 ## Measurement and control
 
 Olfactometric testing characterises odour concentration in an exhaust-gas sample. Effects at homes also depend on release conditions, terrain and weather. For a proposed source, check the separate rules on [minimum distances](/en/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).

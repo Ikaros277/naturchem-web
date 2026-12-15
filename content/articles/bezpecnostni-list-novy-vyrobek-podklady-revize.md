@@ -21,6 +21,8 @@ U dodávek široké veřejnosti má REACH zvláštní pravidlo: jestliže jsou u
 
 Při dodávání na český trh se poskytuje česká verze. Rozsah a strukturu dokumentu stanoví příloha II REACH. List má 16 oddílů.
 
+> **Modelový příklad** Velkoobchod prodává čistič v původním balení a vedle něj vlastní směs připravenou ze dvou koncentrátů. U druhého výrobku by zákazník z listu jednoho koncentrátu nezjistil složení výsledné směsi. K posouzení proto připravte recepturu a listy obou složek.
+
 ## Vlastní směs a přeprodej výrobku
 
 | Situace firmy | Co je podstatné |

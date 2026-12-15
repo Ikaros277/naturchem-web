@@ -18,6 +18,8 @@ Electrical output differs from thermal input. The applicable air-source category
 
 A standby purpose does not remove every permitting duty. Specific exemptions depend on all their statutory conditions.
 
+> **Illustrative example** A standby unit sits behind a wall, but the exhaust ends above it. Mark the outlet height and direction towards nearby windows for the noise review.
+
 ## Noise and placement
 
 | Feature | Possible effect |

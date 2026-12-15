@@ -26,7 +26,7 @@ const lightingEvidence: ServiceEvidence = {
 const microclimateEvidence = photographicEvidence("hala-pp");
 const studyEvidence: ServiceEvidence = {
   title: "Hlukové a imisní posouzení terénních úprav",
-  summary: "Pro jeden záměr jsme zpracovali hlukovou a rozptylovou studii. Zahrnuly související dopravu, mechanizaci a manipulaci s materiálem.",
+  summary: practiceNote("earthworks").summary,
   output: "Dvě odborné studie se společným projektovým zadáním."
 };
 const permitEvidence: ServiceEvidence = {

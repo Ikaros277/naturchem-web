@@ -23,6 +23,8 @@ Vibrace při broušení, práci s kladivem nebo řízení pracovního stroje moh
 
 Při kombinované práci mohou být relevantní oba druhy vibrací. Hodnotí se odděleně podle příslušných pravidel.
 
+> **Modelový příklad** Údržbář část směny používá rázový utahovák a zbytek rozváží díly vozíkem. U utahováku zaznamenejte dobu práce se spuštěným nástrojem, u vozíku dobu jízdy a povrch trasy. Technik dostane podklady pro dva různé druhy vibrací.
+
 ## Povinnosti zaměstnavatele
 
 Hodnocení rizika, limity a opatření upravuje nařízení vlády č. 272/2011 Sb. Zaměstnavatel vychází z údajů o zařízení a skutečných podmínek používání. Podle situace se provádí měření. Katalogový údaj pomáhá při posouzení, ale popisuje podmínky, za kterých byl stanoven.

@@ -18,6 +18,8 @@ Die Lärmverordnung bestimmt Erkennung und Behandlung im jeweiligen Fall. Bei ei
 
 Ob eine Tonkorrektur gilt, ergibt sich aus der fachlichen Beurteilung anhand der maßgeblichen Kriterien.
 
+> **Fallbeispiel (fiktiv)** Ein Ventilator pfeift nur bei niedriger Drehzahl. Notieren Sie die Reglereinstellung beim Pfeifen, damit genau dieser Zustand untersucht werden kann.
+
 ## Mögliche Quellen
 
 | Anlage | Möglicher Einfluss |

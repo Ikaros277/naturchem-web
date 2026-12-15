@@ -26,6 +26,8 @@ Die Änderung einer bestehenden Betriebsgenehmigung wird anders behandelt als di
 
 Bei Erweiterungen ist daher zwischen einer Bestandsänderung und einer neuen Quelle zu unterscheiden.
 
+> **Fallbeispiel (fiktiv)** Im Lageplan fehlt das Freilager am Grundstücksrand. Tragen Sie dessen Umriss und die Nachbarbebauung für die Abstandsprüfung ein.
+
 ## Bedeutung für Investoren
 
 | Entscheidung | Relevanter Aspekt |

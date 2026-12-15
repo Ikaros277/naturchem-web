@@ -26,6 +26,8 @@ Meeting an exposure criterion does not remove all additional duties associated w
 
 When dust is raised during both machining and clean-up, tell the laboratory what materials are cut and how the work area is normally cleaned. A report should identify the material, dust fraction and activities covered. Use it to decide whether to review extraction, cleaning or organisation of the work. For a different material or process, check whether the original report still applies.
 
+> **Illustrative example** A worker grinds natural stone and engineered slabs. Provide material composition and time on each job so the laboratory can select the dust components to assess.
+
 ## Common operational situations
 
 | Task | What may be relevant |

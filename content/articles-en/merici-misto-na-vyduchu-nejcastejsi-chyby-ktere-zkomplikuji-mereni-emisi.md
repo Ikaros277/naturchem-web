@@ -31,6 +31,8 @@ The laboratory assesses whether the available point is suitable and specifies th
 
 *After a fan replacement or duct alteration,* send the laboratory the current drawing, access photographs and the last report. A previously usable port may no longer fit the flow or safe access conditions. Resolve the technical question with the designer and measurement provider before confirming an appointment.
 
+> **Illustrative example** A flange is visible in the front photo, but a new pipe crosses in front of it. Add a side view with clearance dimensions so the technician can check probe access.
+
 ## Existing equipment
 
 When a problem is found, the appropriate response may be a duct modification, access improvement or assessment of an alternative solution under the applicable rules.

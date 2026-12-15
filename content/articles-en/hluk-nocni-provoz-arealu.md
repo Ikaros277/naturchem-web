@@ -31,6 +31,8 @@ For the ordinary stationary noise covered by [Section 12(1) of Czech Government 
 
 The combined effect of relevant equipment matters. A quiet individual unit may still contribute to the total site noise.
 
+> **Illustrative example** Production ends at 10 pm but the rooftop chiller runs until midnight. Give the assessor the chiller schedule separately from the shift rota.
+
 ## Before changing working hours
 
 Existing studies and permits may assume daytime operation only. Extending production or dispatch therefore calls for a review of the assessed scenario and applicable conditions.

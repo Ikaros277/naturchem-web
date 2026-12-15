@@ -18,6 +18,8 @@ Das Fachgutachten untersucht Technik, Quelleneinstufung, Schadstoffe und Betrieb
 
 Gesetzliche Ausnahmen sind zu berücksichtigen. Für Genehmigungsänderungen ohne erhöhte Auslegungsleistung, Kapazität oder Emissionen gelten andere Anforderungen als bei deren Erhöhung.
 
+> **Fallbeispiel (fiktiv)** Der neue Trockner hat dieselbe Kapazität, nutzt aber einen anderen Schornstein. Legen Sie für die Prüfung beide Abgaspläne vor.
+
 ## Relevante Änderungen
 
 | Vorhaben | Mögliche Folge |

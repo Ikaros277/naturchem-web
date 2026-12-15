@@ -28,6 +28,8 @@ NCO označuje isokyanátové funkční skupiny. Výsledek vyjádřený jako hmot
 
 U staršího protokolu se proto vyplatí nechat ověřit, zda jeho forma a rozsah umožňují hodnocení pro současný provoz. Rozhoduje také to, co se na pracovišti od měření změnilo.
 
+> **Modelový příklad** Ve starším protokolu je výsledek uvedený pro HDI, v novém zadání se pracuje s NCO. Pošlete laboratoři celou tabulku včetně jednotek a seznam používaných tvrdidel. Zjistí, zda lze výsledky porovnat a které údaje případně chybějí.
+
 ## Které práce potřebují pozornost
 
 | Situace v provozu | Co prověřit |

@@ -18,6 +18,8 @@ The employer assesses hazardous properties, exposure and the effectiveness of co
 
 Monitoring can support risk assessment, job categorisation or a KHS requirement. Czech exposure limits and their assessment rules apply; values copied from a foreign safety data sheet may have a different legal status.
 
+> **Illustrative example** Parts are degreased in a closed washer. Record who tops it up and cleans the open tank so the assessment also covers those short tasks.
+
 ## What the result describes
 
 | Issue | Meaning |

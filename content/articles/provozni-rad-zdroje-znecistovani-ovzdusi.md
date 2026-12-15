@@ -18,6 +18,8 @@ Provozní řád ochrany ovzduší je závaznou součástí povolení u vyjmenova
 
 Dokument popisuje provoz zařízení, kontrolu emisí, údržbu a řešení nestandardních stavů. Slouží obsluze i pracovníkům odpovědným za plnění podmínek povolení.
 
+> **Modelový příklad** Po výměně filtru obsluha sleduje údaje na novém displeji. V provozním řádu je stále popsán původní manometr. Vyznačte rozdíl včetně jednotek a místa odečtu a ověřte, jak změnu promítnout do schválených podkladů.
+
 ## Jak souvisí s povolením a evidencí
 
 | Dokument | Účel |

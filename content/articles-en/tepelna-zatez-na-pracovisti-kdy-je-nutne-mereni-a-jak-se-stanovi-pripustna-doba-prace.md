@@ -32,6 +32,8 @@ Professional assessment identifies the relevant measurements and permissible wor
 
 *Compare hot weather in a dispatch area with radiant heat at an oven that runs all year.* The assessor needs representative outdoor or production conditions, the physical workload and time in each area. Check work-rest arrangements and acclimatisation for new staff under the applicable rules. Where protective drinks are required, the employer provides them free of charge under [Section 104 of the Czech Labour Code](https://ppropo.mpsv.cz/zakon_262_2006).
 
+> **Illustrative example** One worker prepares loads away from a furnace; another unloads at the open door. Record the frequency and duration of each task separately when assessing heat exposure.
+
 ## Practical measures
 
 Ventilation, shielding, suitable work organisation and access to the required protective drinks can form part of the response. The exact duties and quantities depend on the applicable provisions.

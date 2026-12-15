@@ -32,6 +32,8 @@ A dispersion study is a separate document assessing effects on ambient air. One 
 
 The report should correspond to the technology and operating scenario for which permission is sought.
 
+> **Illustrative example** Two extraction designs differ in air recirculation. Send both flow diagrams and identify the design used in the permit application.
+
 ## Existing facilities
 
 Replacement equipment, different raw materials or higher capacity may affect an earlier report. Existing permits and studies help determine which parts remain applicable. For the related permitting steps: [Air reports and studies: costs](/en/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).

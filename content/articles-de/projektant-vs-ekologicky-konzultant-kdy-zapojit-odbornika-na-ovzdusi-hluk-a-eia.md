@@ -23,6 +23,8 @@ Der Projektplaner koordiniert Bau und Technik. Fachleute beurteilen relevante An
 | Produktionskapazität | Genehmigungsregime |
 | Verkehrsanordnung | Wirkung auf geschützte Bereiche |
 
+> **Fallbeispiel (fiktiv)** Die Anlieferung wechselt auf die andere Hallenseite. Verteilen Sie einen datierten Plan mit der neuen Strecke vom Tor bis zur Rampe, damit die Gutachten denselben Stand verwenden.
+
 ## Geeigneter Zeitpunkt
 
 Bei Anlagenwahl und Standortanordnung lassen sich praktikable Varianten vergleichen. Das kann für Lackierereien, Kesselanlagen oder Hallen nahe Wohnbebauung wichtig sein.

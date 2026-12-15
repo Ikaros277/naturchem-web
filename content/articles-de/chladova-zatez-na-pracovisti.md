@@ -18,6 +18,8 @@ Die Regierungsverordnung Nr. 361/2007 regelt den Schutz bei Kälte, einschließl
 
 Die Arbeitsschwere beschreibt den Energieumsatz. Die gesetzliche Einstufung der Arbeiten bewertet Gesundheitsrisiken; beide Begriffe haben unterschiedliche Funktionen.
 
+> **Fallbeispiel (fiktiv)** Zwei Personen arbeiten im selben Kühlraum. Eine bringt jede Bestellung zum beheizten Packplatz, die andere bleibt zur Inventur im Raum. Erfassen Sie für beide auch die längste zusammenhängende Aufenthaltsdauer.
+
 ## Relevante Schutzmaßnahmen
 
 | Thema | Grundlage der Beurteilung |

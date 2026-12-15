@@ -30,6 +30,8 @@ Při opracování materiálů obsahujících například křemen může vznikat 
 
 U kamenické výroby, stavebních prací a drcení minerálních materiálů je proto důležité znát složení materiálu. Rozsah potřebného měření stanoví laboratoř podle skutečné činnosti.
 
+> **Modelový příklad** Brusič během směny střídá přírodní kámen a umělý kompozit. K zadání přidejte složení obou materiálů a dobu opracování každého z nich. Označení „brusírna“ samo o sobě laboratoři k výběru sledovaných složek nepomůže.
+
 ## Povinnosti zaměstnavatele
 
 Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné expoziční limity a ochranná opatření. Zaměstnavatel vyhodnocuje expozici, omezuje rizika a zajišťuje ochranu zaměstnanců. Na výsledky navazuje kategorizace prací podle zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Zvláštní situaci při souběhu svařování s broušením nebo jinou činností popisuje přehled [expozice ve svařovně](/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).

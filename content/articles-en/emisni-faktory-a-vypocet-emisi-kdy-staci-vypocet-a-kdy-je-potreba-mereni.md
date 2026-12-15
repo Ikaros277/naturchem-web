@@ -18,6 +18,8 @@ A measurement establishes emission characteristics under documented operating co
 
 Annual emission quantities commonly require information about fuel, production or operating time even when a one-off measurement is available.
 
+> **Illustrative example** The fuel invoice covers a dryer and a boiler. If the dryer has a separate meter, reconcile its readings with the billing period before assigning the remainder to the boiler.
+
 ## When a calculation is applicable
 
 The Air Protection Act and Decree No. 415/2012 define cases where emissions are established by calculation. Source classification, fuel, thermal input and the particular provision determine whether an exception from measurement applies. The [ARAMIS research overview](/en/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/) explains how emission factors are developed for air protection work.

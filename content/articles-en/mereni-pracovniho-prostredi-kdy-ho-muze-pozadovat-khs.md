@@ -25,6 +25,8 @@ Dust, chemicals, noise, vibration and thermal conditions may need assessment acc
 
 There is no automatic requirement to measure every factor at every workplace.
 
+> **Illustrative example** KHS asks about the saw operator. The available report covers noise outside a home across the road. Check the measurement locations and prepare the operator’s shift pattern for the workplace enquiry.
+
 ## Employer responsibilities
 
 The employer assesses risks and maintains the relevant categorisation and protective arrangements. A measurement is evidence for this work, rather than a replacement for the employer's ongoing duties.

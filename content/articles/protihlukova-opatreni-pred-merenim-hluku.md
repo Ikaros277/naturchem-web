@@ -31,6 +31,8 @@ Cílem je zlepšení v posuzovaném místě a při relevantním provozu. Údaj o
 
 Konkrétní návrh musí zohlednit frekvenční charakter hluku, prostor a související bezpečnostní či technologické požadavky.
 
+> **Modelový příklad** Firma zvažuje clonu u ventilátoru. Při prohlídce se ukáže, že soused nejvíce slyší výdech na střeše nad plánovanou clonou. Před objednávkou nechte porovnat účinek clony s úpravou přímo na výdechu.
+
 ## Kdy měřit před úpravou
 
 Diagnostické měření může určit význam jednotlivých zdrojů a poskytnout výchozí stav. U složitějšího provozu pomůže výpočtové posouzení vybrat variantu a zaměřit investici.

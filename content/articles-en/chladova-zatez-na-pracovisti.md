@@ -18,6 +18,8 @@ Government Regulation No. 361/2007 sets requirements for cold work, including pr
 
 Physical workload classification describes energy expenditure. Statutory job categorisation assesses health risks; these are different classifications.
 
+> **Illustrative example** Two employees enter the same cold store. One takes orders back to a heated packing room; the other stays for stocktaking. Record the longest uninterrupted stay for each job alongside the total time inside.
+
 ## Measures relevant to the employer
 
 | Issue | What the assessment considers |

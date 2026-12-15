@@ -19,6 +19,8 @@ EIA posuzuje vlivy vymezených záměrů na životní prostředí a veřejné zd
 
 Investor se může setkat s oběma postupy při nové stavbě nebo změně průmyslového, energetického či odpadového provozu.
 
+> **Modelový příklad** Po posouzení záměru investor přesunul vjezd blíž k obytné ulici. V situačním výkresu vyznačte původní i novou trasu. Při přípravě JES tak lze dohledat, které závěry EIA vycházely ze starého dopravního řešení.
+
 ## Kdy se mohou spojit
 
 Podle úpravy účinné v roce 2026 lze vydat stanovisko EIA současně jako JES za stanovených podmínek. Podstatná je žádost oznamovatele a odpovídající náležitosti dokumentace. Existují také zvláštní zákonné režimy.

@@ -1,0 +1,58 @@
+/* The card is the trigger; illustrations elsewhere stay still. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(a, button):is(:hover, :focus-visible) .drawing [data-motif="plume"] { animation: plume 1.24s ease-in-out 2; }
+  :is(a, button):is(:hover, :focus-visible) .drawing [data-motif="rotor"] {
+    transform-origin: 56px 46px; animation: spinFan 1.85s cubic-bezier(.36,.06,.22,1);
+  }
+  :is(a, button):is(:hover, :focus-visible) .drawing [data-motif="hum"] { animation: hum .78s ease-in-out 3; }
+  :is(a, button):is(:hover, :focus-visible) .drawing [data-motif="bubble"] { animation-name: fizz; animation-duration: 1.08s; animation-timing-function: ease-in; animation-iteration-count: 2; }
+  .drawing [data-motif="bubble"][cx="52"] { animation-delay: .32s; --rise: -16px; }
+  .drawing [data-motif="bubble"][cx="65"] { animation-delay: .55s; --rise: -26px; }
+  .drawing [data-motif="bubble"][cx="105"] { animation-delay: .14s; --rise: -31px; }
+
+  button:is(:hover, :focus-visible) .drawing [data-motif="temperature"] {
+    transform-origin: 47px 63px;
+    animation: temperature 1.65s ease-in-out;
+  }
+  button:is(:hover, :focus-visible) .drawing [data-motif="breeze"] {
+    animation: breeze 1.4s ease-in-out;
+  }
+  button:is(:hover, :focus-visible) .drawing :is([data-motif="core"], [data-motif="contour"]) {
+    transform-origin: 69px 43px;
+    animation: spread 1.55s ease-in-out;
+  }
+  button:is(:hover, :focus-visible) .drawing [data-motif="contour"] { animation-delay: .16s; }
+  button:is(:hover, :focus-visible) .drawing [data-motif="gate"] {
+    transform-origin: 58px 46px;
+    animation: openGate 1.85s ease-in-out;
+  }
+}
+
+@keyframes plume {
+  0%, 100% { opacity: 1; }
+  65% { opacity: 0; transform: translate(18px,-5px); }
+  66% { opacity: 0; transform: translate(-2px,2px); }
+}
+@keyframes spinFan { to { transform: rotate(540deg); } }
+@keyframes hum { 50% { transform: translateX(5px); opacity: .38; } }
+@keyframes fizz {
+  0%, 100% { opacity: 0; }
+  25% { opacity: 1; }
+  86% { opacity: .85; transform: translate(2px,var(--rise,-18px)); }
+  100% { transform: translate(-1px,var(--rise,-18px)); }
+}
+
+@keyframes temperature {
+  45%, 58% { transform: scaleY(1.55); }
+}
+@keyframes breeze {
+  30% { opacity: .46; transform: translateX(-3px); }
+  65% { opacity: 1; transform: translateX(6px); }
+}
+@keyframes spread {
+  20% { transform: scale(.86); }
+  60% { transform: scale(1.1); }
+}
+@keyframes openGate {
+  40%, 65% { transform: scaleY(.26); }
+}

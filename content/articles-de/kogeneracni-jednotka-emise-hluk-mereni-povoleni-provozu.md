@@ -29,6 +29,8 @@ Motor, Kühlung und Lüftung tragen zum Standortlärm bei. Dauer- oder Nachtbetr
 | Abgasführung | Emissionen, Ausbreitung und Messzugang |
 | Mehrere Einheiten | Gemeinsame Kapazität und Geräuschwirkung |
 
+> **Fallbeispiel (fiktiv)** Das BHKW liefert im Sommer Warmwasser und läuft im Winter parallel zu den Kesseln. Dokumentieren Sie für beide Fälle Abgaswege und Laufzeiten des Kühlers.
+
 ## Änderungen und Betrieb
 
 Andere Brennstoffe, längere Laufzeiten oder zusätzliche Aggregate können Genehmigung und frühere Studien betreffen. Betreiber müssen Betriebsbedingungen und Aufzeichnungen kennen.

@@ -18,6 +18,8 @@ Government Regulation No. 361/2007 sets workplace microclimate requirements. The
 
 Workload classes describe energy expenditure. They should not be confused with health-risk job categories.
 
+> **Illustrative example** The packing bench is draughty during morning deliveries and hot under a skylight in the afternoon. Mark the bench and both times on the plan. A noon visit could miss both conditions.
+
 ## What an assessment considers
 
 | Condition | Why it matters |

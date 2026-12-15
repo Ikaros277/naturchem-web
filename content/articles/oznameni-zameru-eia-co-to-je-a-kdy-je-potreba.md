@@ -18,6 +18,8 @@ Oznámení je odborný podklad popisující připravovanou stavbu nebo změnu pr
 
 **Oznámení samo nepovoluje stavbu ani provoz.** Slouží k postupu podle zákona o posuzování vlivů na životní prostředí, označovanému EIA.
 
+> **Modelový příklad** Investor plánuje dvě etapy rozšíření výroby se společným skladem a vjezdem. Do podkladů pro posouzení EIA uveďte kapacitu každé etapy i konečný stav. Vyznačte, která zařízení budou obě etapy využívat společně.
+
 ## Kdy téma řešit
 
 Základní zařazení vychází z § 4 a přílohy č. 1 zákona č. 100/2001 Sb. Význam má druh záměru, kapacita, lokalita a rozsah změny.

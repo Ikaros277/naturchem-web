@@ -18,6 +18,8 @@ Classification under the Air Protection Act considers the actual treatment activ
 
 Larger installations may fall under integrated permitting. Air protection and IPPC thresholds serve different purposes and must be checked separately.
 
+> **Illustrative example** An operator leans across a bath to load parts. The exhaust report covers extracted air. For the workplace assessment, describe the operator’s position relative to the extraction slot and time spent loading.
+
 ## Workplace risks
 
 The employer assesses substances actually used and generated in the process. Relevant exposure can involve acids, alkalis, metals or other components. Safety data sheets, operating temperature and the method of handling help define appropriate monitoring.

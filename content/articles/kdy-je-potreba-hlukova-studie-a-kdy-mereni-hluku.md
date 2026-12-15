@@ -19,6 +19,8 @@ Studie pomáhá při přípravě stavby, rozšíření výroby nebo změně prov
 
 Je užitečná například při umístění chlazení, ventilace, kompresoru nebo nakládací rampy. U složitějšího areálu se hodnotí relevantní souběh technologií a dopravy. Konkrétní požadavek na doložení může vyplývat z povolovacího procesu nebo stanoviska úřadu.
 
+> **Modelový příklad** Pro chladič zatím existuje jen nabídka a dvě varianty umístění. Ve studii můžete porovnat obě polohy ještě před objednávkou. Po montáži už lze měřením ověřit, jak se vybraná varianta projevuje u sousedního domu.
+
 ## Kdy se používá měření
 
 Měření se uplatňuje při ověření dokončeného zařízení, kontrole podmínek provozu, stížnosti nebo posouzení účinku opatření. Výsledek se vztahuje k posouzeným místům, době a provoznímu stavu.

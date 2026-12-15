@@ -31,6 +31,8 @@ Právní rámec tvoří zejména § 45 až § 45c nařízení vlády č. 361/200
 
 Příčinu je vhodné odlišit před rozhodnutím o plošné výměně svítidel.
 
+> **Modelový příklad** Pracovnice při čtení šarže naklání lesklý obal. Když se postaví vedle stolu, údaj je čitelný. Při prohlídce použijte skutečný obal a běžnou polohu očí. Ukáže se, odkud se světlo odráží.
+
 ## Měřit současný stav, nebo stav po úpravě?
 
 Současné podmínky se měří například při řešení stížností, hodnocení pracoviště nebo kontrolním požadavku. Výsledek poskytne podklad pro výběr a zaměření nápravy.

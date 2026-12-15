@@ -37,6 +37,8 @@ Beschädigte Gebinde, offene Handhabung oder arbeitsplatznahe Lagerung können E
 | Neuer Arbeitsplatz neben einem Bodenablauf | Ablaufweg und Rückhaltung klären. Bei größerem Umfang oder erhöhter Gefahr können nach [§ 39 des Wassergesetzes](https://e-sbirka.gov.cz/sb/2001/254) ein Notfallplan und zusätzliche Pflichten gelten. |
 | Höhere Bestände | Höchstmengen relevanter gefährlicher Stoffe im gesamten abgegrenzten Betriebsbereich nach [Gesetz Nr. 224/2015](https://e-sbirka.gov.cz/sb/2015/224) prüfen, einschließlich einschlägiger Produktions- und Lagermengen. |
 
+> **Fallbeispiel (fiktiv)** Von 100 Litern Reiniger steht ein Teil in kleinen Behältern an der Linie. Erfassen Sie die Mengen je Ort und prüfen Sie die Kennzeichnung auch am Arbeitsplatz.
+
 ## Fachliche Beurteilung
 
 Eine Prüfung klärt Dokumentationsbedarf, Abweichungen und gegebenenfalls gezielte Luftmessungen. Luftwerte bewerten nicht sämtliche Lager- oder Hautkontaktrisiken.

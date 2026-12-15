@@ -22,6 +22,8 @@ Emissionen sind Schadstofffreisetzungen einer Quelle. Immissionen beschreiben di
 
 Emissions- und Immissionsgrenzwerte betreffen unterschiedliche Beurteilungsebenen. Die Einhaltung eines Kriteriums weist das andere nicht automatisch nach.
 
+> **Fallbeispiel (fiktiv)** Trotz Messung am Filterauslass melden Anwohner Staub auf Fensterbänken bei der Lkw-Ausfahrt. Markieren Sie Fahrwege und Windrichtung, um die Quelle einzugrenzen.
+
 ## Bedeutung des Standorts
 
 Dieselbe Emissionsmenge kann je nach Austrittshöhe, Gebäuden, Gelände und Wetter unterschiedlich wirken. Benachbarte Wohnungen und die vorhandene Hintergrundbelastung sind ebenfalls relevant.

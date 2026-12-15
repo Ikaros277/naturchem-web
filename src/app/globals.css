@@ -1277,9 +1277,6 @@ main ol {
   flex-shrink: 0;
 }
 
-.nav-cta-mobile {
-  display: none;
-}
 
 .nav-toggle:hover {
   border-color: #89b4f5;
@@ -6421,7 +6418,7 @@ main.services-index-page:has(> .page-hero-band) {
     margin-inline: auto;
   }
 
-  .button.nav-cta-mobile {
+  .button.nav-cta-main {
     padding-inline: 0.7rem;
     font-size: 0.8rem;
   }
@@ -6802,7 +6799,7 @@ main.services-index-page:has(> .page-hero-band) {
   cursor: default;
 }
 
-.nav-cta-desktop {
+.nav-cta-main {
   display: none;
   align-self: center;
   min-height: 50px;
@@ -6811,7 +6808,6 @@ main.services-index-page:has(> .page-hero-band) {
   white-space: nowrap;
 }
 
-.nav-cta-mobile,
 .nav-toggle {
   display: none;
 }
@@ -8429,7 +8425,7 @@ main.home-page + .site-footer {
     align-items: center;
   }
 
-  .nav-cta-desktop {
+  .nav-cta-main {
     display: inline-flex;
     padding-inline: 1rem;
     font-size: 0.88rem;
@@ -8446,7 +8442,7 @@ main.home-page + .site-footer {
     gap: 1rem;
   }
 
-  .nav-cta-desktop {
+  .nav-cta-main {
     padding-inline: 1.35rem;
     font-size: inherit;
   }
@@ -8566,12 +8562,12 @@ main.home-page + .site-footer {
     display: none;
   }
 
-  .nav-cta-mobile,
+  .nav-cta-main,
   .nav-toggle {
     display: inline-flex;
   }
 
-  .button.nav-cta-mobile,
+  .button.nav-cta-main,
   .nav-toggle {
     height: 2.75rem;
     min-height: 2.75rem;
@@ -8580,7 +8576,7 @@ main.home-page + .site-footer {
     align-self: center;
   }
 
-  .button.nav-cta-mobile {
+  .button.nav-cta-main {
     padding: 0 0.55rem;
     font-size: 0.82rem;
     font-weight: 700;
@@ -8591,7 +8587,7 @@ main.home-page + .site-footer {
   }
 
   @media (max-width: 480px) {
-    .button.nav-cta-mobile {
+    .button.nav-cta-main {
       padding-inline: 0.45rem;
       font-size: 0.8rem;
     }
@@ -10188,3 +10184,22 @@ body:has(.live-chat-whatsapp) .tawk-min-container {
   .services-index-page .service-card-grid .index-card-heading { font-size: 1.1rem; }
   .services-index-page .service-card-grid .service-index-card .service-index-card-lead { display: none; }
 }
+
+.document-shortcuts {
+  display: grid;
+  margin-top: 1rem;
+  font-size: .91rem;
+}
+.document-shortcuts a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 2.5rem;
+  padding: .35rem 0;
+  color: inherit;
+  border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  line-height: 1.35;
+}
+.document-shortcuts a:hover span, .document-shortcuts a:focus-visible span { text-decoration: underline; }
+.document-shortcuts small { font-size: .7rem; font-weight: 700; letter-spacing: .05em; }

@@ -24,6 +24,8 @@ Ein Industrievorhaben kann Anforderungen aus Baurecht, Luftreinhaltung, Gesundhe
 
 Der Umfang richtet sich nach dem Vorhaben. Die Übersicht bedeutet nicht, dass jede Anlage sämtliche Unterlagen benötigt.
 
+> **Fallbeispiel (fiktiv)** Ein Mieter plant Schweißarbeiten in einem Lager. Ergänzen Sie den Bestandsplan um Schweißplätze, geplante Absaugung und Betriebszeiten.
+
 ## Studien und Genehmigungen
 
 Luftreinhaltegutachten und Ausbreitungsstudie erfüllen unterschiedliche Aufgaben. Ihre Erforderlichkeit wird gesondert beurteilt.

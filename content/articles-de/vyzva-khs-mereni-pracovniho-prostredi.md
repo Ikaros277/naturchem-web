@@ -25,6 +25,8 @@ Arbeitseinstufung, Betriebsänderung, neue Arbeitsplätze oder Kontrollen könne
 
 Fordert die KHS etwa einen Nachweis zur Kältebelastung an der Verladung, müssen die Bedingungen repräsentativ sein. Liegen sie vor Fristablauf nicht vor, informieren Sie die zuständige Behörde frühzeitig über vorhandene Nachweise und den möglichen Termin. Für Messungen zur Einstufung ist die einschlägige Akkreditierung oder Autorisierung nach § 38 des tschechischen Gesundheitsschutzgesetzes zu beachten. Der Messauftrag verlängert die Behördenfrist nicht.
 
+> **Fallbeispiel (fiktiv)** Die KHS fragt nach der Nachtschicht an der Verpackungslinie. Der Bericht erfasst die Frühschicht. Vergleichen Sie laufende Maschinen und Aufgaben, bevor Sie die Übertragbarkeit klären.
+
 ## Angemessener Umfang
 
 Eine Anforderung bedeutet nicht automatisch die Messung sämtlicher Faktoren. Maßgeblich sind Arbeit und Behördenfrage.

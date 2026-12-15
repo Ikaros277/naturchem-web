@@ -23,6 +23,8 @@ The designer coordinates the construction and technical solution. Specialists as
 | Production capacity | Applicable permitting regime |
 | Traffic layout | Effects on nearby protected spaces |
 
+> **Illustrative example** The loading bay moves to the opposite wall, but the study still uses the old gate. Circulate a dated plan showing the full revised route to the bay.
+
 ## When to involve a specialist
 
 The equipment-selection and site-layout stage provides an opportunity to compare practical alternatives. This can be relevant for a paint shop, boiler plant or hall near housing.

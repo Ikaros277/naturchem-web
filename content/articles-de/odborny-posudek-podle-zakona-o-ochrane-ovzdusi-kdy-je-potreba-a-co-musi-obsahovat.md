@@ -32,6 +32,8 @@ Eine Ausbreitungsstudie beurteilt gesondert die Auswirkungen auf die Umgebungslu
 
 Das Gutachten muss zur Technik und zum beantragten Betriebszustand passen.
 
+> **Fallbeispiel (fiktiv)** Zwei Absaugvarianten unterscheiden sich im Umluftanteil. Legen Sie beide Luftschemata vor und markieren Sie die Variante im Antrag.
+
 ## Bestehende Anlagen
 
 Andere Geräte, Rohstoffe oder höhere Kapazitäten können frühere Bewertungen verändern. Bescheide und Studien zeigen, welche Teile weiterverwendbar sind. Zum weiteren Genehmigungsverfahren: [Luftgutachten und Studien: Kosten](/de/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).

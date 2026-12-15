@@ -26,6 +26,8 @@ A solvent balance supports the relevant annual assessment and reporting. Purchas
 
 Workplace monitoring assesses inhalation exposure during actual tasks. Spraying, mixing, cleaning and manual application can create different conditions. Skin contact needs separate consideration. Our guide to [solvent exposure at work](/en/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/) explains why the sampling scope follows the tasks the staff perform.
 
+> **Illustrative example** A paint shop switches to waterborne coatings but still uses thinner to clean spray guns. Track cleaning products separately when comparing solvent use before and after the switch.
+
 ## Changes affecting existing evidence
 
 | Change | Possible consequence |

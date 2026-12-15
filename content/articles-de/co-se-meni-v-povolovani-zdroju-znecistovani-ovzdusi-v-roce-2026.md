@@ -22,6 +22,8 @@ Eine andere Frist, der 1. März 2027, betrifft Änderungsanträge für Genehmigu
 
 **Planen Sie die Terminmeldung getrennt von der Bescheidänderung.** Seit 2026 meldet der Betreiber den Termin der gesetzlichen Einzelmessung über ISPOP, die autorisierte Messstelle meldet die Ergebnisse. Fehlen wegen der Novelle von 2025 erforderliche Angaben im Bescheid, prüfen Sie die Frist **1. März 2027** und die tatsächlich betroffenen Auflagen. Für ein neues Vorhaben 2027 beachten Sie Verfahren und Übergang nach [Art. LXVIII und LXIX des Gesetzes Nr. 215/2026](https://e-sbirka.gov.cz/sb/2026/215).
 
+> **Fallbeispiel (fiktiv)** Eine Lackiererei erhält einen geänderten Bescheid. Im Messkalender stehen noch die alten Auslässe. Ordnen Sie jeder Position im Bescheid den aktuellen Auslass und den letzten Messbericht zu.
+
 ## Mögliche Auswirkungen
 
 | Thema | Mögliche Folge |

@@ -22,6 +22,8 @@ Do vybraných skupin patří například některá odpadová zařízení, kompos
 
 Rozhodující je přesné zařazení a kapacita zdroje. Při přípravě investice je proto vhodné posoudit konkrétní technologii a lokalitu společně.
 
+> **Modelový příklad** Součástí záměru je otevřená skládka materiálu u kraje pozemku. V předběžné situaci je zakreslena jen hala. Doplňte skutečný obrys skladovací plochy i okolní zástavbu, aby bylo zřejmé, mezi kterými místy se vzdálenost posuzuje.
+
 ## Proč je důležitý územní plán
 
 Vzdálenost se posuzuje vůči stanoveným plochám v územním plánu, například plochám bydlení. Vliv tedy může mít také plocha určená k budoucí zástavbě.

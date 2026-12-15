@@ -26,6 +26,8 @@ The opinion can address matters such as air protection, water, agricultural land
 
 Specially protected areas can also involve separate nature-conservation decisions.
 
+> **Illustrative example** A hall extension fits on paved land, but a new utility line crosses another plot. Include that route and construction access in the JES site plan.
+
 ## Information relevant to the investor
 
 | Project feature | Possible significance |

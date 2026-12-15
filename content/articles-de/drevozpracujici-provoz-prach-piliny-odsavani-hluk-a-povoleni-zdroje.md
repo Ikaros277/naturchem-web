@@ -18,6 +18,8 @@ Die Beurteilung hängt von Holzart, Verfahren und Tätigkeitsdauer ab. Holzstaub
 
 Absaugleistung, Reinigung und Wartung beeinflussen die Belastung. Andere Materialien oder geänderte Schleifarbeiten können eine Überprüfung älterer Messungen erforderlich machen. Achten Sie bei älteren Berichten darauf, [welcher Anteil des Arbeitsplatzstaubs](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/) untersucht wurde.
 
+> **Fallbeispiel (fiktiv)** In einer Tischlerei staubt es beim Entleeren des Auffangsacks. Die Abluftmessung erfasst einen anderen Ort. Halten Sie für die Arbeitsplatzbeurteilung fest, wer den Sack wo und wie oft leert.
+
 ## Emissionen nach außen
 
 Holzverarbeitende Tätigkeiten können nach tschechischem Luftreinhalterecht zu den gelisteten Quellen gehören. Code 7.7 verwendet einen Auslegungsholzverbrauch von **150 m³ jährlich** als Schwelle. Tätigkeit und einschlägige Zusammenrechnungsregeln bleiben zu berücksichtigen.

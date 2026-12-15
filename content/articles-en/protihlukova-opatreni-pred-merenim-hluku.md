@@ -29,6 +29,8 @@ A study can compare proposed measures for a defined operating scenario. Measurem
 
 Under Czech requirements, workplace exposure and environmental noise use different criteria. A measure for neighbouring homes may have a different purpose from hearing protection inside the hall.
 
+> **Illustrative example** A proposed screen ends below the roof outlet facing nearby homes. Compare its predicted effect with treatment at the outlet before ordering.
+
 ## Avoiding ineffective work
 
 If several sources operate together, reducing a minor contributor may have little effect on the overall level. Identifying the dominant sources helps target the investment.

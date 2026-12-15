@@ -25,7 +25,8 @@ const { serviceOverviews } = load(path.join(root, "src/lib/service-overviews.ts"
 const { ServicePage } = load(path.join(root, "src/components/ServicePage.tsx"));
 const { ServiceGroupsIndex } = load(path.join(root, "src/components/ServiceGroupsIndex.tsx"));
 const { getDedicatedService } = load(path.join(root, "src/lib/i18n/service-pages.ts"));
-const { getServiceGroups } = load(path.join(root, "src/lib/i18n/content.ts"));
+const { getCaseStudies, getSectors, getServiceGroups } = load(path.join(root, "src/lib/i18n/content.ts"));
+const { siteUrl } = load(path.join(root, "src/lib/site.ts"));
 const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
 const { getSeoLanding } = load(path.join(root, "src/lib/seo-landings.ts"));
 const { stripInlineMarkdown } = load(path.join(root, "src/lib/plain-text.ts"));
@@ -63,6 +64,21 @@ async function main() {
       "Měřicí protokoly pro kolaudaci stavby.",
       "Pracovní podmínky a kategorizace prací v nové hale."
     ] : [], "Distinguish the existing situation links on small screens without adding translated replacements");
+
+    const workplace = locale === "cs"
+      ? load(path.join(root, "src/app/[locale]/sluzby/pracovni-prostredi/page.tsx")).default()
+      : load(path.join(root, "src/lib/inline-service-pages-" + locale + ".ts")).inlineServicePagesEn["pracovni-prostredi"];
+    const page = renderToStaticMarkup(await ServicePage({ ...workplace, locale }));
+    const lab = (await getSectors(locale)).find(sector => sector.id === "laboratore");
+    const example = (await getCaseStudies(locale)).find(item => item.id === "laborator-cisty-prostor");
+    assert.ok(lab && example?.sectorId === lab.id, "The laboratory example must exist in " + locale);
+    const target = localizeHref("/typicke-zakazky/#" + example.id, locale);
+    assert.ok(!page.includes('href="' + localizeHref("/" + workplace.slug, locale) + '"'), "Avoid workplace self-links in " + locale);
+    assert.ok(page.includes('href="' + target + '">' + lab.title), "Link directly to the localized example: " + locale);
+    const lists = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map(match => JSON.parse(match[1])).filter(data => data["@type"] === "ItemList");
+    assert.ok(lists.some(list => list.itemListElement.some(item => item.name === lab.title && item.url === siteUrl + target)),
+      "Keep the exact example fragment in structured data: " + locale);
   }
   currentLocale = "cs";
   assert.equal(Object.keys(serviceOverviews).length, 8);

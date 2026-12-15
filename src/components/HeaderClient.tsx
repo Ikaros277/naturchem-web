@@ -389,8 +389,7 @@ export function HeaderClient({
             </LocaleLink>
           </nav>
 
-          <HeaderInquiryCta className="button nav-cta-desktop" labels={t} />
-          <HeaderInquiryCta className="button nav-cta-mobile" labels={t} />
+          <HeaderInquiryCta className="button nav-cta-main" labels={t} />
             <button
               ref={mobileToggleRef}
               type="button"

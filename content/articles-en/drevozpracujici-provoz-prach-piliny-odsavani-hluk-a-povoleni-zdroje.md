@@ -18,6 +18,8 @@ The assessment depends on the wood species, processes and time spent on each tas
 
 Extraction performance, cleaning and maintenance influence exposure. A change to materials or sanding operations can make older measurements less representative.
 
+> **Illustrative example** In a joinery shop, dust escapes when staff empty the collector bag. The stack report describes a different location. For a workplace assessment, record who empties the bag, where and how often.
+
 ## Releases outside the building
 
 Under Czech air protection legislation, wood-processing activities may fall within listed source categories. Code 7.7 uses a design wood consumption threshold of **150 m³ per year**. Classification must also consider the actual activity and applicable aggregation rules.

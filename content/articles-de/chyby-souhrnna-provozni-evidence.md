@@ -27,6 +27,8 @@ Betreiber gelisteter stationärer Quellen reichen in Tschechien [zusammenfassend
 
 Die Meldung beschreibt die tatsächliche Tätigkeit. Eine Abweichung der Anlage von ihrer Genehmigung ist gesondert im einschlägigen Verfahren zu behandeln.
 
+> **Fallbeispiel (fiktiv)** Nach dem Umbau heißt derselbe Auslass im Messbericht V2 und im neuen Plan E04. Ordnen Sie die Bezeichnungen mit Änderungsdatum einander zu, bevor Sie die Jahresmengen addieren.
+
 ## Messung und Jahresemissionen
 
 Eine Einzelmessung beschreibt bestimmte Betriebsbedingungen. Für die Jahresemissionen werden zusätzlich Betriebsdaten und ein zulässiges Ermittlungsverfahren benötigt. Konzentration, Massenstrom und Jahrestonnage haben unterschiedliche Bedeutungen.

@@ -22,6 +22,8 @@ Erfasste Anlagen benötigen die einschlägige Genehmigung und einen genehmigten 
 
 Im tschechischen System sind Emissionsbericht und Prüfunterlagen dem MŽP bis **15. März des Folgejahres** vorzulegen. Die gegebenenfalls erforderliche Abgabe von Berechtigungen erfolgt bis **30. September**. Für bestimmte Anlagen zur Verbrennung von Siedlungsabfällen besteht ein gesondertes Überwachungs-, Berichts- und Prüfregime.
 
+> **Fallbeispiel (fiktiv)** Nach einem Zählerwechsel im Juli fehlt im Export das erste Halbjahr. Ergänzen Sie anhand des Wechselprotokolls den Endstand des alten und den Anfangsstand des neuen Zählers.
+
 ## Änderungen und Kundenanforderungen
 
 Ein neuer Kessel, Brennstoffwechsel oder geänderte Verbrauchserfassung kann den Überwachungsplan betreffen. Konsistente Verbrauchsaufzeichnungen unterstützen Jahresbericht und Prüfung.

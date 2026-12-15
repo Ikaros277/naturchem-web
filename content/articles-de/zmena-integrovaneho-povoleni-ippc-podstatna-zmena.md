@@ -18,6 +18,8 @@ Die Behörde prüft Genehmigungsbedarf und Wesentlichkeit. Auch eine nicht wesen
 
 Nach § 45 des Gesetzes zur integrierten Vermeidung darf eine genehmigungsänderungspflichtige Änderung erst nach Rechtskraft der entsprechenden Entscheidung umgesetzt werden.
 
+> **Fallbeispiel (fiktiv)** Die Produktion bleibt gleich, doch ein Waschschritt kommt hinzu. Vergleichen Sie Wasserbedarf und Abwasserweg mit der integrierten Genehmigung.
+
 ## Relevante Änderungen
 
 | Änderung | Mögliche Frage |

@@ -140,7 +140,7 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
               <small className="service-situation-description">{item.text}</small>
               <small className="service-situation-short">{copy.shortDescriptions[item.href] ?? item.text}</small>
             </span>
-            <span className="service-situation-arrow" aria-hidden="true">↗</span>
+            <span className="service-situation-arrow" aria-hidden="true">→</span>
           </a>)}</div>
         </section> : null}
         <nav className="service-category-nav" aria-label={navigation.label}>

@@ -31,6 +31,8 @@ EIA requirements follow the project's category, capacity and other statutory con
 
 A noise study can compare layout and operating options. A dispersion study addresses effects on ambient air where required. For work outside the permanent site, check the separate guidance on [construction dust and control measures](/en/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).
 
+> **Illustrative example** A crusher moves within the yard, routing loaders past housing. Compare travel distances and the new transfer point as well as the crusher locations.
+
 ## Expanding an existing site
 
 A second line, more material or longer hours may exceed the scope of current documents. Review should include the permit and cumulative site operation.

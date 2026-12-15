@@ -16,22 +16,28 @@ export const referenceExampleGroups: ReferenceExampleGroup[] = [
     exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise"]
   },
   {
+    id: "osvetleni",
+    title: "Osvětlení a kolaudace",
+    intro: "Kde jsme měřili před instalací strojů, při vybavování prodejen a v provozu se sklady.",
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady"]
+  },
+  {
     id: "pracovni-prostredi",
     title: "Měření pracovního prostředí",
     intro: "Výrobní haly, svařovny a expozice na pracovištích — podklady pro KHS a kategorizaci prací.",
-    exampleIds: ["hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
   },
   {
     id: "hluk-akustika",
     title: "Hluk a akustika",
     intro: "Venkovní jednotky, VZT a technologie v okolí zástavby — měření i hlukové studie.",
-    exampleIds: ["tcp-hluk", "vzt-hluk-studie"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie"]
   },
   {
     id: "studie-posudky",
     title: "Studie a odborné posudky",
     intro: "Rozptyl, hluk a kombinované posouzení záměrů před povolovacím řízením.",
-    exampleIds: ["rozptyl-recyklace", "rozptyl-kotelna", "kompost-studie"]
+    exampleIds: ["rozptyl-recyklace", "terenni-upravy-studie", "rozptyl-kotelna", "kompost-studie"]
   },
   {
     id: "eia-povolovani",

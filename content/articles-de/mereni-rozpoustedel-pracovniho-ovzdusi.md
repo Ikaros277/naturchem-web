@@ -18,6 +18,8 @@ Der Arbeitgeber beurteilt chemische Risiken und setzt geeignete Schutzmaßnahmen
 
 Auch geruchsarme oder wasserbasierte Produkte können relevante Gefahrstoffe enthalten.
 
+> **Fallbeispiel (fiktiv)** Eine Beschichtungslinie verarbeitet ein bestimmtes Produkt nur mittwochs. Stimmen Sie den Messtermin anhand des Chargenplans ab.
+
 ## Aussage der Messung
 
 Arbeitsplatzmessungen beurteilen die inhalative Exposition unter dokumentierten Bedingungen. Stoffauswahl und Kriterien folgen Verfahren und tschechischen Arbeitsplatzanforderungen.

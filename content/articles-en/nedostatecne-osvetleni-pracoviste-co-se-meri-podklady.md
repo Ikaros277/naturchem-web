@@ -31,6 +31,8 @@ Adding more luminaires may be one option, but maintenance, positioning or local 
 
 A report on illuminance and uniformity describes the quantity and distribution of light. If the complaint concerns glare from a display or flicker, describe that problem in the brief, since it needs separate consideration. Emergency lighting has its own purpose and evidence. For occupancy, see the [Czech verification requirements and exceptions](/en/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
 
+> **Illustrative example** A packer tilts shiny packaging to read the batch code. Inspect the actual package from the normal working position to locate reflections.
+
 ## When measurement helps
 
 A measurement can establish current conditions and assess an improvement. The workplace should represent its intended use, including actual task areas.

@@ -29,6 +29,8 @@ The number of sources, pollutants, outlets and operating scenarios matters. A la
 
 The availability of current information also affects the work. An existing study may remain usable, while changed capacity or outlet arrangements may require an update. Any necessary site visit or measurement should be included in the agreed scope.
 
+> **Illustrative example** A quote covers a new spray booth only. The designer also needs the existing booth assessed in simultaneous operation. Agree whether both scenarios are included before comparing prices.
+
 ## Comparing offers
 
 A useful quotation identifies the deliverables, assessed operating state, purpose and information needed from the client. It should clarify whether alternative designs, measurements or communication with the authority are included.

@@ -24,6 +24,8 @@ heroImage: "/uploads/chatgpt-image-jun-14-2026-08_02_34-pm.webp"
 
 Die Anforderungen gelten nicht einheitlich für jeden Betrieb.
 
+> **Fallbeispiel (fiktiv)** An einem Standort wurde eine Entstaubung eingebaut, am anderen der Brennstoff gewechselt. Ordnen Sie Bescheid und Quellenliste vor der Prüfung dem jeweiligen Standort zu.
+
 ## Übergangsfristen
 
 Für bestehende, neu gelistete Quellen endete die Antragsfrist am **1. März 2026**. Die separate Frist **1. März 2027** betrifft bestimmte Ergänzungen von Genehmigungsinhalten. Im Überblick zu den [Änderungen bei Betriebsgenehmigungen](/de/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/) finden Sie die Abgrenzung für bestehende Anlagen.

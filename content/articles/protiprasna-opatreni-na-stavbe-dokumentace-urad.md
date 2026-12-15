@@ -18,6 +18,8 @@ Významná bývá při bourání, nakládce, přesypech a jízdách po suchých 
 
 Vedle dopadu na sousedy se samostatně posuzuje ochrana pracovníků. U starších konstrukcí je důležité také složení materiálu a případný výskyt nebezpečných látek; například práce s azbestem má zvláštní požadavky.
 
+> **Modelový příklad** Při výjezdu ze stavby zůstává na veřejné silnici bláto, které odpoledne vysychá. Pokud se práší až při průjezdu dalších vozidel, zařaďte do kontroly i úsek za bránou a dobu úklidu.
+
 ## Co vyplývá z povolení
 
 Konkrétní opatření mohou být obsažena v podmínkách povolení záměru, navazujících rozhodnutí nebo ve schválené dokumentaci. U některých staveb se vliv výstavby posuzuje také v EIA.

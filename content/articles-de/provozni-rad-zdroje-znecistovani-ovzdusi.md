@@ -20,6 +20,8 @@ Die Betriebsvorschrift gehört zur jeweiligen Genehmigungsregelung. Sie ist nich
 
 **Spalte C in Anhang 2** des tschechischen Luftreinhaltegesetzes kennzeichnet die Pflicht zu einer Betriebsvorschrift. Die Inhalte ergeben sich aus Anhang 12 der Verordnung Nr. 415/2012. Bei einem neuen Filter können Warnwerte, Wartung oder Verhalten bei Ausfall betroffen sein. Prüfen Sie die genehmigte Vorschrift und den Bescheid; eine neue Schichtanweisung ändert den Bescheid nicht.
 
+> **Fallbeispiel (fiktiv)** Eine Anzeige ersetzt das im Betriebsreglement genannte Manometer. Dokumentieren Sie Einheit und Ablesestelle und klären Sie den Anpassungsbedarf.
+
 ## Bedeutung im Alltag
 
 | Bereich | Praktischer Bezug |

@@ -30,6 +30,8 @@ A new machine, changed raw material or relocated outlet can make earlier documen
 
 An inspection is a useful point to distinguish a missing record from a technical or permitting problem. Each calls for a different response.
 
+> **Illustrative example** An inspector asks about V3. Operators call it “small booth” in the log. Put both names on the diagram to connect log entries to the test report.
+
 ## An exceedance or malfunction
 
 An unfavourable measurement or failure of emission control may trigger specific duties under the law and permit. The response should address the cause and applicable notifications. A general article cannot set one universal response deadline for every incident.

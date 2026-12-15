@@ -18,6 +18,8 @@ The expert report examines the technology, source classification, pollutants and
 
 The statutory exceptions matter. Permit amendments without increased design output, capacity or emissions have a different expert-report requirement from changes that increase those parameters.
 
+> **Illustrative example** A replacement dryer has the same capacity but uses a different stack. Include both flue layouts when asking whether an expert report is needed.
+
 ## Changes relevant to the operator
 
 | Planned change | Possible effect |

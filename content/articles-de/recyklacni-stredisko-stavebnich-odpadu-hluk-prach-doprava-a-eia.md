@@ -31,6 +31,8 @@ UVP-Anforderungen folgen Kategorie, Kapazität und weiteren gesetzlichen Vorauss
 
 Eine Lärmstudie kann Standortvarianten vergleichen. Eine Ausbreitungsstudie untersucht erforderlichenfalls die Umgebungsluft.
 
+> **Fallbeispiel (fiktiv)** Nach dem Versetzen des Brechers fahren Radlader an Wohnhäusern vorbei. Vergleichen Sie auch Weglängen und Lage der Übergabestelle.
+
 ## Betriebserweiterung
 
 Zweite Linie, mehr Material oder längere Zeiten können vorhandene Unterlagen überschreiten. Zu prüfen sind Bescheid und Gesamtbetrieb. Für vorübergehende Bauarbeiten finden Sie gesonderte Hinweise zur [Vermeidung von Baustellenstaub](/de/poradna/protiprasna-opatreni-na-stavbe-dokumentace-urad/).

@@ -29,6 +29,8 @@ The engine, cooling and ventilation can contribute to site noise. Continuous or 
 | Exhaust outlet | Emissions, dispersion and safe measurement access |
 | Several units | Combined capacity and noise |
 
+> **Illustrative example** A CHP unit heats water in summer and runs alongside boilers in winter. Show the flue connections and cooler schedule for both modes.
+
 ## Changes and ongoing operation
 
 A different fuel, increased operating hours or another unit can affect the permit and earlier studies. The operator should know the applicable operating conditions and required records.

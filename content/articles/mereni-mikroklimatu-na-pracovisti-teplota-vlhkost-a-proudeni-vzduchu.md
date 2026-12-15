@@ -18,6 +18,8 @@ Mikroklimatické podmínky tvoří zejména teplota, vlhkost, proudění vzduchu
 
 Podmínky se mohou lišit i uvnitř jedné místnosti. Význam má vzdálenost od okna, vyústky vzduchotechniky, vrat nebo horké technologie.
 
+> **Modelový příklad** Ráno je u balicího stolu chladno při otevření vrat, odpoledne na něj svítí přes světlík. Uveďte časy obou potíží a zakreslete stůl do plánku. Při jediné návštěvě v poledne by obě situace mohly uniknout.
+
 ## Jaké povinnosti má zaměstnavatel
 
 Požadavky na pracovní prostředí a hodnocení tepelné či [chladové zátěže](/poradna/chladova-zatez-na-pracovisti/) upravuje nařízení vlády č. 361/2007 Sb. Posouzení zohledňuje typ pracoviště, třídu práce a konkrétní režim. Kancelář, technologicky chlazený sklad a venkovní pracoviště se hodnotí podle příslušných pravidel.

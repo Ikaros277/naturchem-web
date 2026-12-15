@@ -25,6 +25,8 @@ Množství spotřebované barvy a množství rozpouštědel jsou odlišné údaj
 
 Vyjmenovaný zdroj potřebuje povolení provozu. To určuje konkrétní emisní, technické a evidenční podmínky.
 
+> **Modelový příklad** Lakovna přešla na vodou ředitelný nátěr, k čištění pistolí používá původní ředidlo. Při porovnání spotřeby před změnou a po ní veďte čisticí prostředky samostatně. V evidenci samotných barev by se tato spotřeba ztratila.
+
 ## Měření a bilance mají různý účel
 
 | Podklad | Co provozovateli objasní |

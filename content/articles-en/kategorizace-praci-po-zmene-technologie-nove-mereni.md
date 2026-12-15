@@ -24,6 +24,8 @@ A new line, adhesive or shift pattern can change employees' exposure. The employ
 
 A change may reduce exposure as well as increase it. Improved enclosure or extraction can justify reassessment when supported by suitable evidence.
 
+> **Illustrative example** An automatic feeder replaces manual loading. Operators now clear jams and clean a hopper. Compare these tasks with those recorded in the previous assessment.
+
 ## The employer's duty in Czechia
 
 Where changed conditions affect assignment to hazardous category 2, category 3 or category 4, the employer submits the relevant application to the public health authority without delay. Category 2 also has its applicable assignment and notification procedure.

@@ -24,6 +24,8 @@ Eine Lärmstudie prognostiziert die Wirkung eines definierten Betriebs an bestim
 
 Die maßgebliche Kenngröße hängt von der Situation ab. Arbeitsplatzexposition und Umgebungslärm stationärer Quellen haben unterschiedliche Kriterien.
 
+> **Fallbeispiel (fiktiv)** Die Studie setzt ein geschlossenes Hallentor voraus. Laut Messprotokoll stand es beim Entladen offen. Klären Sie vor dem Zahlenvergleich, welcher Zustand für den Betrieb maßgeblich ist.
+
 ## Bedingungen der Aussage
 
 Die Studie sollte Anlagen, Betriebszeiten, relevante Gleichzeitigkeit und Immissionsorte erkennen lassen. Eine Aussage zum Tagesbetrieb deckt Nachtbetrieb nicht automatisch ab.

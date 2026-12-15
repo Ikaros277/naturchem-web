@@ -31,6 +31,8 @@ Užitečná je informace o době a opakování potíží. Například pravideln�
 | Hluk se vrací po úpravě | Uschovejte popis změny a dobu jejího provedení. Pomůže při porovnání původního a nového stavu. |
 | Obdržíte formální výzvu KHS | Zjistěte požadovaný výstup, místo a lhůtu. Při objednání odborného měření předejte úplné znění výzvy a informaci, kdy lze problém posoudit za odpovídajícího provozu. |
 
+> **Modelový příklad** Obyvatel sousedního domu popisuje pravidelné buzení kolem půl páté. V tu dobu se ve skladu spouští větrání a přijíždí první dodávka. Záznam z rána bez závozu pomůže tyto dvě možnosti rozlišit.
+
 ## Kdy se provádí měření
 
 Měření slouží k objektivnímu ověření skutečného stavu. Musí se vztahovat k relevantnímu zdroji, chráněnému prostoru a provozním podmínkám. Při hodnocení se uplatňuje také nejistota a pravidla oddělení hluku pozadí.

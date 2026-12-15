@@ -29,6 +29,8 @@ Relevant sind Anzahl der Quellen, Schadstoffe, Abluftstellen und Betriebszustän
 
 Auch die verfügbaren Unterlagen bestimmen den Aufwand. Eine vorhandene Studie kann weiterhin verwendbar sein; geänderte Kapazitäten oder Abluftführungen können eine Aktualisierung erfordern. Notwendige Besichtigungen oder Messungen sollten im Leistungsumfang enthalten sein.
 
+> **Fallbeispiel (fiktiv)** Das Angebot umfasst die neue Kabine. Der Planer braucht auch den Parallelbetrieb mit der vorhandenen Kabine. Klären Sie vor dem Preisvergleich, welche Varianten enthalten sind.
+
 ## Angebote vergleichen
 
 Ein nachvollziehbares Angebot benennt Leistungen, untersuchten Betriebszustand, Verwendungszweck und benötigte Mitwirkung. Es sollte auch klären, ob Varianten, Messungen oder die Abstimmung mit der Behörde eingeschlossen sind.

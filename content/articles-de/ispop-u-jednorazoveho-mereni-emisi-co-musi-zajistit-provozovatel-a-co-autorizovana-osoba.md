@@ -24,6 +24,8 @@ Die autorisierte Person misst im Umfang ihrer Befugnis und erstellt das Protokol
 
 Der Betreiber benötigt den Bericht außerdem für seine Aufzeichnungen und die Bewertung der Ergebnisse.
 
+> **Fallbeispiel (fiktiv)** Im Ordner liegt die Terminankündigung. Legen Sie den Messbericht und den Nachweis der Ergebnisübermittlung getrennt davon ab.
+
 ## Vertretung und Terminänderung
 
 | Vereinbarung | Zu klärender Punkt |

@@ -59,6 +59,21 @@ export function HomeServiceIndex({ locale }: { locale: Locale }) {
                     fetchPriority="low"
                     style={{ objectPosition: photo?.cardPosition ?? photo?.position }}
                   />
+                  <span className={styles.measureBadge} aria-hidden="true">
+                    <svg viewBox="0 0 152 90">
+                      <use href={`/graphics/home-symbols-20261215.svg#${["plant", "sound", "lab"][index]}`} />
+                      {index === 0 ? <path data-motif="plume" d="M57 13c6-10 14 2 23-5m5 14c10-8 18 4 30-7" fill="none" stroke="currentColor" strokeWidth="2.3"/> :
+                       index === 1 ? <>
+                         <use data-motif="rotor" href="/graphics/home-symbols-20261215.svg#rotor"/>
+                         <path data-motif="hum" d="M105 34q12 11 0 22m9-30q20 19 0 38m8-47q30 28 0 56" fill="none" stroke="currentColor" strokeWidth="3" />
+                       </> : <g fill="#fff">
+                         <circle data-motif="bubble" cx="105" cy="63" r="3" opacity="0"/>
+                         <circle data-motif="bubble" cx="52" cy="64" r="3.5"/>
+                         <circle data-motif="bubble" cx="65" cy="59" r="2"/>
+                         <circle data-motif="bubble" cx="85" cy="34" r="4" fill="#ffc568" stroke="#173d4d"/>
+                       </g>}
+                    </svg>
+                  </span>
                 </div>
               ) : (
                 <div className={styles.studyGraphic}>

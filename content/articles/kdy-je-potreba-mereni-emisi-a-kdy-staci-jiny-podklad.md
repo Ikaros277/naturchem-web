@@ -40,6 +40,8 @@ Pod pojem jednorázové měření spadá i měření pravidelně opakované. Ozn
 
 Posudek nebo studie mohou být potřebné při přípravě záměru. Nenahrazují automaticky předepsané měření provozovaného zdroje.
 
+> **Modelový příklad** Novému správci areálu zůstal v archivu protokol z kotelny. Mezitím se změnil jeden kotel i odvod spalin. Než převezmete termín z kalendáře, porovnejte označení zařízení a výduchu v protokolu s platným povolením a skutečným zapojením.
+
 ## Kdy lze použít výpočet
 
 Právní úprava vymezuje případy zjišťování emisí výpočtem. Může jít také o údaje pro evidenci a roční vykazování. Použitelnost se posuzuje pro konkrétní zdroj a účel; existence emisního faktoru sama neruší povinnost měření, pokud je stanovena. Pokud pro Váš zdroj vychází povinnost měřit, pokračujte k [přípravě měření a ohlášení termínu](/poradna/priprava-na-mereni-emisi/).

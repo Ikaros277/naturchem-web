@@ -17,6 +17,8 @@ Galvanické pokovování, moření a další chemické úpravy povrchů mohou uv
 
 Provozovatel řeší současně **ochranu zaměstnanců na pracovišti a emise do venkovního ovzduší**. Každá oblast má vlastní požadavky a způsob hodnocení.
 
+> **Modelový příklad** Při zavěšování dílů se obsluha naklání nad okraj vany. Měření na výduchu popisuje vzduch odvedený odsáváním. Pro posouzení práce u vany uveďte i dobu zavěšování a polohu pracovníka vůči odsávací štěrbině.
+
 ## Kdy se řeší povolení provozu
 
 Příloha č. 2 zákona o ochraně ovzduší zahrnuje pod kódem 4.12 příslušné povrchové úpravy s celkovou projektovanou kapacitou objemu lázní **od 1 m³**, bez oplachu, a uvedené procesy bez lázní. Přesné zařazení se určí podle konkrétní činnosti.

@@ -18,6 +18,8 @@ Die Einstufung nach dem Luftreinhaltegesetz berücksichtigt Tätigkeit und Badvo
 
 Größere Anlagen können eine integrierte Genehmigung benötigen. Luftreinhalte- und IPPC-Schwellen erfüllen unterschiedliche Zwecke und sind getrennt zu prüfen.
 
+> **Fallbeispiel (fiktiv)** Beim Einhängen der Teile beugt sich die Bedienperson über das Bad. Der Abluftbericht beschreibt die abgesaugte Luft. Ergänzen Sie für den Arbeitsplatz die Position zur Absaugöffnung und die Dauer des Einhängens.
+
 ## Belastungen am Arbeitsplatz
 
 Der Arbeitgeber beurteilt tatsächlich eingesetzte und im Verfahren entstehende Stoffe. Relevant können Säuren, Laugen, Metalle oder andere Bestandteile sein. Sicherheitsdatenblätter, Betriebstemperatur und Handhabung helfen bei der Festlegung des Messumfangs. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).

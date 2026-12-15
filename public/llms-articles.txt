@@ -1,6 +1,6 @@
 # NATURCHEM — odborné články (poradna)
 
-> 88 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
+> 90 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
 
 ## Index
 
@@ -46,6 +46,7 @@
 - Změna zdroje emisí: kdy potřebujete posudek: https://www.naturchem.cz/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/
 - Kogenerační jednotka: emise, hluk a povolení: https://www.naturchem.cz/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/
 - Kolaudace haly: potřebná měření: https://www.naturchem.cz/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/
+- Kontinuální měření emisí: hlášení do ISKO: https://www.naturchem.cz/poradna/kontinualni-mereni-emisi-hlaseni-isko-2028/
 - Kontrola ČIŽP: ochrana ovzduší v provozu: https://www.naturchem.cz/poradna/kontrola-cizp-ovzdusi/
 - Plynová kotelna: kdy se měří CO a NOx: https://www.naturchem.cz/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/
 - Lakovna: emise VOC a povolení: https://www.naturchem.cz/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/
@@ -70,6 +71,7 @@
 - Poplatky za ovzduší: povinnosti provozovatele: https://www.naturchem.cz/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/
 - Prach na pracovišti: rizika a měření: https://www.naturchem.cz/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/
 - Prášková lakovna: povolení, emise a filtrace: https://www.naturchem.cz/poradna/praskova-lakovna-povoleni/
+- Překročení emisního limitu: náprava: https://www.naturchem.cz/poradna/prekroceni-emisniho-limitu-dalsi-postup/
 - Měření emisí: povinnosti provozovatele: https://www.naturchem.cz/poradna/priprava-na-mereni-emisi/
 - Údaje o hluku zařízení: jak je číst: https://www.naturchem.cz/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/
 - ARAMIS: co přinášejí nové podklady o emisích: https://www.naturchem.cz/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/

@@ -18,6 +18,8 @@ Ein allgemeiner Staubwert beschreibt möglicherweise nicht alle relevanten Metal
 
 Arbeitsplatznahe Absaugung, ihr Zustand und die Hallenanordnung beeinflussen die Belastung. Auch benachbarte Beschäftigte können betroffen sein. Für benachbarte Tätigkeiten kann relevant sein, [welche Staubfraktionen und Stoffe](/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/) in die Bewertung einzubeziehen sind.
 
+> **Fallbeispiel (fiktiv)** Am Messtag steht nur Baustahl auf dem Plan. Teilen Sie dem Labor vorab mit, wie oft auch Edelstahl geschweißt wird und welche Zusatzwerkstoffe dabei zum Einsatz kommen.
+
 ## Luftreinhaltepflichten in Tschechien
 
 Schweißbetriebe können nach den einschlägigen Tätigkeits- und elektrischen Leistungsbedingungen gelistete Quellen sein. Einstufung und mögliche Zusammenrechnung sind für die Anlage zu prüfen.

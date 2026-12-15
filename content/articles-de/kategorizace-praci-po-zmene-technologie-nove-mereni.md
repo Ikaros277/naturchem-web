@@ -24,6 +24,8 @@ Eine neue Linie, ein anderer Klebstoff oder längere Schichten können die Besch
 
 Eine Änderung kann die Belastung erhöhen oder senken. Verbesserte Einhausung oder Absaugung kann bei geeigneten Nachweisen eine Neubewertung unterstützen.
 
+> **Fallbeispiel (fiktiv)** Nach Einbau einer automatischen Zuführung beseitigt das Personal Störungen und reinigt den Trichter. Vergleichen Sie diese Aufgaben mit den Tätigkeiten im bisherigen Bericht.
+
 ## Arbeitgeberpflichten in Tschechien
 
 Beeinflussen geänderte Bedingungen die risikobehaftete Kategorie 2 oder Kategorien 3 und 4, legt der Arbeitgeber der Gesundheitsbehörde unverzüglich den einschlägigen Antrag vor. Für Kategorie 2 gelten ebenfalls Zuordnungs- und Meldeverfahren. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).

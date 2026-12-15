@@ -20,6 +20,8 @@ A commercial name or a quiet production year does not by itself establish the le
 
 Read the Czech Annex 2 against the actual activity and design capacity. **Column A** refers to a dispersion study, **B** to offset measures and **C** to operating rules. Check each requirement under the relevant provision and exceptions. If an existing source's status remains doubtful, the regional authority decides under [Section 19](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-18668). When it finds an operating source listed through this procedure, the permit application is due within **90 days** of the decision becoming final.
 
+> **Illustrative example** A new workshop operated for only two months last year. Supply the design capacity alongside actual consumption so the reviewer can apply the appropriate classification criterion.
+
 ## Duties that may follow
 
 | Area | Relevant requirement |

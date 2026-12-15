@@ -18,6 +18,8 @@ Der Arbeitgeber beurteilt Gefahren, Exposition und Wirksamkeit der Schutzmaßnah
 
 Messungen können Gefährdungsbeurteilung, Arbeitseinstufung oder eine KHS-Anforderung unterstützen. Maßgeblich sind tschechische Expositionsgrenzen und Beurteilungsregeln, nicht automatisch ausländische Werte aus einem Sicherheitsdatenblatt.
 
+> **Fallbeispiel (fiktiv)** Teile werden in einer geschlossenen Anlage entfettet. Wer füllt sie nach und reinigt den offenen Behälter? Nehmen Sie diese kurzen Arbeiten in die Tätigkeitsbeschreibung auf.
+
 ## Aussage der Ergebnisse
 
 | Thema | Bedeutung |

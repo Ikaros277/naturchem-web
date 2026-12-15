@@ -9,7 +9,7 @@ const originalPerformance = global.performance;
 function fixture(value, { reduced = false, observe = true, startAt = 0 } = {}) {
   let effect, time = startAt, id = 0, refIndex = 0;
   const observers = [];
-  const frames = new Map(), element = {}, visible = { textContent: value };
+  const frames = new Map(), element = {}, visible = { dataset: { number: value } };
   class Observer {
     constructor(callback) { this.callback = callback; this.disconnected = false; observers.push(this); }
     observe(actual) { assert.equal(actual, element); }
@@ -38,16 +38,16 @@ function fixture(value, { reduced = false, observe = true, startAt = 0 } = {}) {
       time = now;
       const pending = [...frames.values()]; frames.clear();
       for (const callback of pending) callback(now);
-      return visible.textContent;
+      return visible.dataset.number;
     }
   };
 }
 
 try {
   const f = fixture("14 000+");
-  assert.equal(f.visible.textContent, "14 000+", "Final value remains readable before visibility is observed");
+  assert.equal(f.visible.dataset.number, "14 000+", "Final value remains readable before visibility is observed");
   f.enter();
-  assert.equal(f.visible.textContent, "0+");
+  assert.equal(f.visible.dataset.number, "0+");
   assert.equal(f.observer.disconnected, true);
   const numeric = text => Number(text.replace(/\D/g, ""));
   const first = numeric(f.frame(375)), second = numeric(f.frame(750)), third = numeric(f.frame(1125));
@@ -75,11 +75,11 @@ try {
     counter.cleanup();
   }
   const reduced = fixture("36 let", { reduced: true });
-  assert.equal(reduced.visible.textContent, "36 let");
+  assert.equal(reduced.visible.dataset.number, "36 let");
   assert.equal(reduced.frames.size, 0);
   assert.equal(reduced.observer, undefined);
   const fallback = fixture("200+", { observe: false });
-  assert.equal(fallback.visible.textContent, "0+");
+  assert.equal(fallback.visible.dataset.number, "0+");
   assert.equal(fallback.frame(1500), "200+");
   fallback.cleanup();
   const unmounted = fixture("14 000+"); unmounted.enter(); unmounted.cleanup();
@@ -87,7 +87,7 @@ try {
   assert.equal(unmounted.observer.disconnected, true);
   for (const value of ["bez čísla", "0+"]) {
     const counter = fixture(value);
-    assert.equal(counter.visible.textContent, value);
+    assert.equal(counter.visible.dataset.number, value);
     assert.equal(counter.frames.size, 0);
   }
   console.log("PASS count-up: 1500ms ease-out, slower final increments, exact endpoints including small values, grouping/suffixes, reduced motion, visibility/fallback and cleanup; no network");

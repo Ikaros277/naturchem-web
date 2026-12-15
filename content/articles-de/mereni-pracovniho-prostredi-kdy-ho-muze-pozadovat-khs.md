@@ -25,6 +25,8 @@ Staub, Chemikalien, Lärm, Vibrationen und thermische Bedingungen können je nac
 
 Eine allgemeine Pflicht, jeden Faktor überall zu messen, besteht nicht.
 
+> **Fallbeispiel (fiktiv)** Die KHS fragt nach dem Sägepersonal. Der vorhandene Bericht betrifft ein Wohnhaus gegenüber. Prüfen Sie die Messorte und stellen Sie den Schichtablauf an der Säge zusammen.
+
 ## Verantwortung des Arbeitgebers
 
 Der Arbeitgeber beurteilt Risiken und gewährleistet Einstufung sowie Schutzmaßnahmen. Messungen liefern dafür Grundlagen; laufende Pflichten bleiben bestehen. Liegt bereits eine [Aufforderung der Hygienebehörde](/de/poradna/vyzva-khs-mereni-pracovniho-prostredi/) vor, verwenden Sie sie als Grundlage für die Abstimmung des Messumfangs.

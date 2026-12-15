@@ -20,6 +20,8 @@ Zu Schalldruckangaben gehören deshalb Entfernung und Bedingungen. Keine der Gr�
 
 Fragen Sie beim Einkauf nach dem A-bewerteten **Schallleistungspegel (LWA)** für die vorgesehenen Betriebsarten. Bei einem **A-bewerteten Schalldruckpegel (LpA)** benötigen Sie auch Abstand, Position und Messbedingungen. Dieselbe Zahl in dB(A) kann in zwei Datenblättern eine andere Größe oder Betriebsart bezeichnen.
 
+> **Fallbeispiel (fiktiv)** Ein Datenblatt nennt den Schallleistungspegel, das andere den Schalldruckpegel in drei Metern Abstand. Fordern Sie dieselbe Größe beim geplanten Volumenstrom an.
+
 ## Einfluss auf das Standortergebnis
 
 | Merkmal | Bedeutung |

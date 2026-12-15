@@ -24,6 +24,8 @@ Der Betreiber meldet den Termin über ISPOP mindestens **fünf Arbeitstage vorhe
 
 Die autorisierte Person übermittelt Ergebnisse und Protokoll innerhalb von **60 Tagen nach der Messung** über das maßgebliche elektronische Verfahren. Die MŽP-Hinweise erläutern die inzwischen abgeschlossene Übergangsphase.
 
+> **Fallbeispiel (fiktiv)** Eine Stilllegung fällt auf den Messtermin. Vereinbaren Sie mit dem Messinstitut einen Tag mit typischem Betrieb und klären Sie, wer die Messankündigung aktualisiert.
+
 ## Bedeutung für die Terminplanung
 
 Der Termin muss die Ankündigungsfrist und einen repräsentativen Anlagenbetrieb ermöglichen. Bei einer Verschiebung oder ausgefallenen Messung ist der Meldestatus nach dem einschlägigen Verfahren zu klären.

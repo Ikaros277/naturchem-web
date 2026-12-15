@@ -24,6 +24,8 @@ A noise study predicts the effect of a defined operation on specified receiving 
 
 The assessment metric depends on the situation. Workplace exposure, stationary-source environmental noise and other noise types use different criteria.
 
+> **Illustrative example** The study assumes a closed loading door. The measurement log records it open throughout unloading. Check whether both documents describe the same operating conditions before comparing figures.
+
 ## The conditions behind the conclusion
 
 The study should identify the assessed equipment, operating hours, relevant simultaneous activity and receiving points. A conclusion for daytime operation may not cover night-time operation.

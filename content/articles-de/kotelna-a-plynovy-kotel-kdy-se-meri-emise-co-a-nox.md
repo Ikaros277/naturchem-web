@@ -26,6 +26,8 @@ Kohlenmonoxid und Stickoxide können relevante Schadstoffe sein. Grenzwerte und 
 
 *Zwei Gaskessel mit je 200 kW Feuerungswärmeleistung nutzen einen gemeinsamen Schornstein.* Greift § 4b zur Zusammenrechnung, beträgt die Gesamtfeuerungswärmeleistung **400 kW**. Damit kann die Anlage gelistet sein, obwohl jeder Kessel für sich unter 0,3 MW liegt. Prüfen Sie danach gesondert, ob Messung oder Berechnung vorgeschrieben ist. Halten Sie Kesseldaten und Abgasschema bereit.
 
+> **Fallbeispiel (fiktiv)** Das Angebot nennt die Wärmeleistung auf der Wasserseite. Fragen Sie auch nach der Feuerungswärmeleistung. Bei zwei Kesseln helfen beide Datenblätter und ein Abgasschema.
+
 ## Typische Fragen
 
 | Situation | Prüfbereich |

@@ -880,6 +880,17 @@
       "width": 1200,
       "height": 675
     },
+    "/uploads/poradna-2026/emisni-limit.webp": {
+      "base": "/hero/responsive-2026-10/image-d1ae2ee02186",
+      "widths": [
+        192,
+        384,
+        640,
+        960
+      ],
+      "width": 1280,
+      "height": 721
+    },
     "/uploads/poradna-2026/hlukova-studie-cena.webp": {
       "base": "/hero/responsive-2026-10/image-f73556f9d159",
       "widths": [
@@ -890,6 +901,17 @@
       ],
       "width": 1280,
       "height": 720
+    },
+    "/uploads/poradna-2026/kontinualni-emise-isko.webp": {
+      "base": "/hero/responsive-2026-10/image-d4bf382e216d",
+      "widths": [
+        192,
+        384,
+        640,
+        960
+      ],
+      "width": 1200,
+      "height": 675
     },
     "/uploads/poradna-2026/osvetleni-skladu.webp": {
       "base": "/hero/responsive-2026-10/image-d1f1c778310f",
@@ -2005,6 +2027,15 @@
       "width": 1200,
       "height": 675
     },
+    "/uploads/poradna-2026/emisni-limit.webp": {
+      "base": "/hero/responsive-2026-10/image-d1ae2ee02186",
+      "widths": [
+        640,
+        1280
+      ],
+      "width": 1280,
+      "height": 721
+    },
     "/uploads/poradna-2026/hlukova-studie-cena.webp": {
       "base": "/hero/responsive-2026-10/image-f73556f9d159",
       "widths": [
@@ -2013,6 +2044,15 @@
       ],
       "width": 1280,
       "height": 720
+    },
+    "/uploads/poradna-2026/kontinualni-emise-isko.webp": {
+      "base": "/hero/responsive-2026-10/image-d4bf382e216d",
+      "widths": [
+        640,
+        1200
+      ],
+      "width": 1200,
+      "height": 675
     },
     "/uploads/poradna-2026/osvetleni-skladu.webp": {
       "base": "/hero/responsive-2026-10/image-d1f1c778310f",

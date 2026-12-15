@@ -32,6 +32,8 @@ Limit se určuje podle druhu zdroje, chráněného prostoru a charakteru hluku. 
 
 Hodnotí se relevantní souběh zdrojů. Splnění požadavku jednotlivým zařízením v jiných podmínkách nemusí popisovat výsledek celého provozu.
 
+> **Modelový příklad** Výroba končí ve 22 hodin, chladicí jednotka na střeše dobíhá do půlnoci. Do zadání uveďte čas vypnutí chlazení zvlášť. Z rozpisu směn by se tento zdroj po odchodu obsluhy ztratil.
+
 ## Studie před změnou, měření skutečného stavu
 
 Před zavedením noční směny umožní hluková studie prověřit zamýšlený režim a porovnat varianty umístění či opatření. Výpočet potřebuje odpovídat činnostem, které budou skutečně povoleny a provozovány.

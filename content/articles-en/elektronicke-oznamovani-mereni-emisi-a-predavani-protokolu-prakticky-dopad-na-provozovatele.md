@@ -24,6 +24,8 @@ The operator [notifies the measurement date](/en/poradna/ispop-u-jednorazoveho-m
 
 The authorised person submits the results and protocol within **60 days of the measurement**, using the applicable electronic reporting procedure. MŽP's guidance explains the transition to electronic submissions; the relevant transitional period has already ended.
 
+> **Illustrative example** A planned shutdown now falls on the test date. Agree a representative operating day with the laboratory and confirm who will update the measurement notification.
+
 ## What this means for scheduling
 
 The measurement date must allow for notification and representative operation of the equipment. If the date changes or a notified test does not take place, the reporting position needs to be resolved under the applicable procedure.

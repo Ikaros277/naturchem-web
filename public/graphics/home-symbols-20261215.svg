@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+  <g id="base" stroke="none" fill="currentColor" opacity=".095">
+    <circle cx="76" cy="45" r="44"/>
+  </g>
+  <g id="plant" fill="none" stroke="#173d4d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#base"/>
+    <path d="M17 79h112m5 0h8M34 84h62" stroke="currentColor" opacity=".36" stroke-width="1.5"/>
+    <path d="m40 51 3-37h10l4 37M66 54l3-32h10l3 32" fill="#fff"/>
+    <path d="M42 25h12m14 7h12" stroke="#df9138" stroke-width="6"/>
+    <path d="M25 74V46h55l25-13v13l24-13v41Z" fill="currentColor"/>
+    <path d="M25 48h45v26H25z" fill="white"/>
+    <path d="M36 74V57h23v17" fill="#9cc5ca"/>
+    <path d="M80 56h9m7 0h9m7 0h9" stroke="white" stroke-width="6"/>
+  </g>
+  <g id="sound" fill="none" stroke="#173d4d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#base"/>
+    <path d="M17 79h112m5 0h8M34 84h62" stroke="currentColor" opacity=".36" stroke-width="1.5"/>
+    <rect x="28" y="21" width="56" height="51" fill="#fff" />
+    <path d="M84 21h14v51H84zM23 76h80" fill="currentColor"/>
+    <circle cx="56" cy="46" r="20" fill="#d0e6e5"/>
+  </g>
+  <g id="lab" fill="none" stroke="#173d4d" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#base"/>
+    <path d="M17 79h112m5 0h8M34 84h62" stroke="currentColor" opacity=".36" stroke-width="1.5"/>
+    <path d="M46 14h30M51 14v25L28 69q-3 7 6 7h55q8 0 5-7L71 39V14" fill="#fff"/>
+    <path d="M43 54q8-6 18-1t18-1l14 18q3 6-5 6H34q-8 0-5-6Z" fill="currentColor"/>
+    <path d="M94 23h21m-17 0v44a7 7 0 0 0 14 0V23Z" fill="white"/>
+    <path d="M98 45h14v22a7 7 0 0 1-14 0Z" fill="#ffc568"/>
+    <path d="M52 24h7m-7 7h4m-4 7h7"/>
+  </g>
+  <g id="rotor" fill="currentColor">
+    <path transform="rotate(0 56 46)" d="M56 46q-11-17 1-16c11 1 1 8-1 16"/>
+    <path transform="rotate(90 56 46)" d="M56 46q-11-17 1-16c11 1 1 8-1 16"/>
+    <path transform="rotate(180 56 46)" d="M56 46q-11-17 1-16c11 1 1 8-1 16"/>
+    <path transform="rotate(270 56 46)" d="M56 46q-11-17 1-16c11 1 1 8-1 16"/>
+    <circle cx="56" cy="46" r="4" fill="#ffc568" stroke="#173d4d" stroke-width="2.3"/>
+  </g>
+  <g id="grid">
+      <g stroke="currentColor" stroke-width="1" opacity=".12">
+        <path d="M0 25H240M0 55H240M0 85H240M30 0V110M60 0V110M90 0V110M120 0V110M150 0V110M180 0V110M210 0V110" />
+      </g>
+  </g>
+  <g id="map">
+    <circle cx="112" cy="72" r="63" stroke-dasharray="2 5" />
+    <circle cx="112" cy="72" r="48" opacity=".5" />
+    <path d="M0 49 62 76l43 28 83 21m-4-125-30 52-37 18-40 46-22 24M35 0l44 46 12 49 31 45M41 83l38-37 18-46m44 113 24-48 54-18M161 72l59 34" opacity=".4" />
+    <path d="M0 115Q32 86 69 98t85-14 66 8" stroke-width="6" stroke="#82c7ca"/>
+    <ellipse cx="112" cy="90" rx="16" ry="5" fill="#287761" stroke="none" opacity=".2" />
+  </g>
+  </defs>
+</svg>

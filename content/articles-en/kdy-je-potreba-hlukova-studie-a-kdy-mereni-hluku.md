@@ -18,6 +18,8 @@ A study can compare equipment locations, operating hours and proposed noise cont
 
 The assessment requires suitable source information and a clear scenario. Its conclusion applies to the equipment and operating conditions considered.
 
+> **Illustrative example** Two chiller locations are still on the drawing board. Compare them in a study before ordering. Once installed, the chosen unit can be measured at the neighbouring house.
+
 ## During operation
 
 Measurement can support an approval requirement, investigate a complaint or verify the effect of a noise-control measure. It should represent the conditions relevant to the assessment.

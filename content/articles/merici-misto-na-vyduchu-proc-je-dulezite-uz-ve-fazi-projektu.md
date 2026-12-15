@@ -16,6 +16,8 @@ U nové kotelny, lakovny nebo odsávání výroby je vhodné zjistit už v proje
 
 Pro investora jde o součást provozuschopnosti zařízení. Dodatečné zásahy do hotového potrubí, střechy nebo nosné konstrukce mohou ovlivnit náklady i termín uvedení do provozu.
 
+> **Modelový příklad** Dodavatel navrhl plošinu u svislého potrubí. Projektant později doplnil protihlukový kryt. Před výrobou překryjte oba výkresy a zkontrolujte přístup k měřicím otvorům po uzavření krytu.
+
 ## Jaké povinnosti má investor znát
 
 Způsob zjišťování emisí se odvíjí od zařazení zdroje, zákona o ochraně ovzduší, prováděcí vyhlášky a případného povolení provozu. U některých zdrojů se emise zjišťují měřením, u jiných výpočtem. **Požadavky je potřeba určit pro konkrétní technologii.**

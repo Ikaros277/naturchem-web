@@ -20,6 +20,8 @@ Hranice tedy zahrnuje i výrobek s obsahem přesně 0,1 %. Rozhoduje obsah vymez
 
 Rozsah školení musí odpovídat práci, včetně činností, jako je čištění zařízení nebo manipulace s nevytvrzenými zbytky. Zaměstnavatel nebo OSVČ doloží úspěšné absolvování a zajistí obnovu školení **nejméně jednou za pět let** podle bodu 8 položky 74. Při změně tvrdidla si vyžádejte aktuální bezpečnostní list, zkontrolujte podmínky použití a ověřte, že dosavadní školení pokrývá nový způsob práce.
 
+> **Modelový příklad** Montér používá lepidlo z kartuše, kolega stejný výrobek rozprašuje. Když předáváte podklady školiteli, uveďte oba způsoby použití. Samotný obchodní název výrobku rozdíl mezi pracemi neukáže.
+
 ## Proč je důležitý způsob aplikace
 
 | Činnost | Co může ovlivnit expozici |

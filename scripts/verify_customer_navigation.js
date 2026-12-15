@@ -38,6 +38,14 @@ async function main() {
     assert.match(career, /image\/avif[^>]*prumyslove-mereni-640\.avif/, "Career uses the prepared company photograph");
     assert.equal([...career.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 3, "All recruitment mail links opt out of inquiry telemetry");
     const sitemap = fs.readFileSync(path.join(app, "sitemap.xml.body"), "utf8");
+    for (const slug of ["pruvodce", "pruvodce-stacionarnim-zdrojem", "pruvodce-plynovou-kotelnou"]) {
+      const guide = fs.readFileSync(path.join(app, "cs", "nastroje", slug + ".html"), "utf8");
+      assert.doesNotMatch(guide, /href="\/(?:en|de)\/nastroje\//, "No missing translations: " + slug);
+      for (const lang of ["en", "de"]) {
+        assert.ok(guide.includes('href="/' + lang + '/sluzby/"'), "Localized guide fallback: " + lang);
+      }
+      assert.equal(sitemap.includes("<loc>https://www.naturchem.cz/nastroje/" + slug + "/</loc>"), slug === "pruvodce");
+    }
     assert.equal([...sitemap.matchAll(/<loc>https:\/\/www\.naturchem\.cz\/kariera\/<\/loc>/g)].length, 1, "Exactly one canonical career URL");
     assert.doesNotMatch(sitemap, /<loc>https:\/\/www\.naturchem\.cz\/(?:en|de)\/kariera\//);
     console.log("PASS rendered customer navigation: " + files.length + " localized HTML documents, career, preserved topic and pagination paths");

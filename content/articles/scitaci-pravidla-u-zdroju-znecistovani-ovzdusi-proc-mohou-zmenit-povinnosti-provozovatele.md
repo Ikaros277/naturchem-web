@@ -16,6 +16,8 @@ Při rozšiřování výroby se může změnit zařazení zdrojů znečišťová
 
 **Sčítací pravidla se posuzují před zařazením zdrojů a při změně technologií.** Výsledek závisí na druhu zařízení a uspořádání provozovny.
 
+> **Modelový příklad** K dvojici kotlů přibude záložní jednotka. Do jednoho schématu vyznačte příkony všech tří, propojení spalinových cest i možné souběhy. Na tomto podkladu lze prověřit, které jednotky se pro daný účel posuzují společně.
+
 ## Co se při posouzení zohledňuje
 
 Pro technologické zdroje podle **§ 4b odst. 1** je podstatný stejný typový kód, stejná provozovna a společný odvod emisí nebo jeho technická možnost. Zda je společný odvod technicky možný, se posoudí podle uspořádání zařízení. Zákon upravuje také výjimky.

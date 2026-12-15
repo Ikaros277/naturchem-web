@@ -26,6 +26,8 @@ Amending an existing operating permit is treated differently from siting a new s
 
 An expansion therefore needs to distinguish a change to an existing source from installation of a new one.
 
+> **Illustrative example** The drawing shows a hall but omits an outdoor stockpile near the boundary. Add the storage footprint and nearby buildings before assessing separation distances.
+
 ## What this means for an investor
 
 | Decision | Relevant consideration |

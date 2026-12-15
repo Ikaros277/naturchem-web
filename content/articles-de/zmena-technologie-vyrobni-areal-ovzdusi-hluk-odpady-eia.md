@@ -22,6 +22,8 @@ Neue Linien, Materialien oder Schichten können Bescheide und Beschäftigtenexpo
 | Nachtbetrieb | Umgebungslärm und Verkehr |
 | Neue Tätigkeit | Exposition und Arbeitseinstufung |
 
+> **Fallbeispiel (fiktiv)** Eine zusätzliche Schicht verlagert Lieferungen in die Nacht. Aktualisieren Sie neben den Anlagenlaufzeiten auch die Lieferzeiten für die Prüfung.
+
 ## Luft und Gesundheit
 
 Genehmigungen gelisteter Quellen gelten für bestimmte Bedingungen. Gutachten-, Studien- und Messbedarf hängen von Änderung und Ausnahmen ab.

@@ -31,6 +31,8 @@ Bei gewöhnlichem Anlagenlärm nach [§ 12 Abs. 1 der tschechischen Regierungsve
 
 Die gemeinsame Wirkung der relevanten Anlagen ist entscheidend. Auch eine einzeln leise Einheit kann zum Gesamtpegel beitragen.
 
+> **Fallbeispiel (fiktiv)** Die Schicht endet um 22 Uhr, der Dachkühler läuft bis Mitternacht. Geben Sie die Laufzeit der Kühlung getrennt vom Schichtplan an.
+
 ## Vor geänderten Betriebszeiten
 
 Vorhandene Studien und Bescheide können ausschließlich Tagesbetrieb voraussetzen. Eine verlängerte Produktion oder Expedition erfordert deshalb die Prüfung des untersuchten Szenarios.

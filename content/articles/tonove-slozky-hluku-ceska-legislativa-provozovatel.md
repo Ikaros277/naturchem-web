@@ -19,6 +19,8 @@ Jde o výraznou frekvenční složku zvuku. Právní definici a pravidla hodnoce
 
 U hluku s tónovými složkami se v příslušných případech uplatňuje korekce hygienického limitu −5 dB. Předpis stanoví rozsah i výjimky. Provozovatel proto potřebuje znát výsledek pro konkrétní zdroj a chráněný prostor.
 
+> **Modelový příklad** Pískání se ozývá jen při snížených otáčkách ventilátoru. Při plném výkonu slyší obsluha jen šum. Zaznamenejte nastavení regulátoru při pískání, aby technik mohl posoudit právě tento režim.
+
 ## Kdy bývá téma důležité
 
 | Zařízení nebo situace | Co může být příčinou |

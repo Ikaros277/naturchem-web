@@ -2,6 +2,7 @@ import "@/app/company.generated.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExperienceStats } from "@/components/ExperienceStats";
+import { DocumentShortcuts } from "@/components/DocumentShortcuts";
 import { PageCtaStrip } from "@/components/PageCtaStrip";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { JsonLd } from "@/components/Schema";
@@ -150,6 +151,7 @@ export default async function ONaturchemPage({ params }: Props) {
             <p>{guaranteeIntro}</p>
             <p>{content.guaranteeCredentials}</p>
             <ContextualPageLinks locale={locale} topic="company" />
+            <DocumentShortcuts locale={locale} />
           </article>
         </div>
       </section>

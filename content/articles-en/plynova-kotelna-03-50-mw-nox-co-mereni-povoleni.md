@@ -24,6 +24,8 @@ Specified gas- and liquid-fuel combustion sources up to 1 MW fall within a calcu
 
 The applicability of an exception depends on the precise equipment category and conditions. Natural-gas use does not create one universal exemption for every boiler plant.
 
+> **Illustrative example** The new boiler is connected before the old one is removed. State whether both can operate together during the changeover and when the old unit will be disconnected.
+
 ## A new or expanded plant
 
 | Change | Relevant question |

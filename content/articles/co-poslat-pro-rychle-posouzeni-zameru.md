@@ -25,6 +25,8 @@ Rozsah vychází z technologie, kapacity a umístění provozu. Záleží také 
 
 Technická zpráva, jednoduchá situace a stručný popis plánované změny obvykle umožní domluvit další postup. Podrobná data pro jednotlivé studie lze doplnit později podle dohodnutého rozsahu.
 
+> **Modelový příklad** Investor vybírá mezi dvěma sušárnami. Jedna má vlastní hořák, druhá využívá teplo z kotelny. Ke každé nabídce přiložte schéma vytápění a odvodu vzduchu. Zpracovatel pak pozná, které části stávajícího provozu do posouzení zahrnout.
+
 ## Když ještě nemáte vybranou technologii
 
 V přípravné fázi lze pracovat s variantami. Užitečné je znát předpokládanou kapacitu, prostorové možnosti a zamýšlenou pracovní dobu. Dodavatel zařízení následně doplní technické parametry potřebné pro posouzení konkrétního návrhu.

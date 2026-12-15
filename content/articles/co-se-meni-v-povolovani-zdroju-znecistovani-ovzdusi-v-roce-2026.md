@@ -27,6 +27,8 @@ V roce 2026 se uplatňují změny zákona o ochraně ovzduší a emisní vyhlá�
 
 Dřívější lhůta do **1. března 2026** se týkala žádosti o povolení stávajících zdrojů nově zařazených do přílohy č. 2. Pozdější lhůta pro změnu existujícího rozhodnutí tuto povinnost neposouvá.
 
+> **Modelový příklad** Po modernizaci lakovny má firma nové rozhodnutí, ale kalendář měření stále vychází z původního seznamu výduchů. Ke každému bodu nového rozhodnutí přiřaďte výduch a poslední protokol. Hned uvidíte, kde v kalendáři chybí podklad.
+
 ## Měření emisí se ohlašuje přes ISPOP
 
 U jednorázového měření emisí ohlašuje provozovatel termín prostřednictvím ISPOP nejméně **5 pracovních dnů předem**. Údaje o výsledku a protokol předává autorizovaná osoba ve lhůtě stanovené zákonem.

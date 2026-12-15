@@ -18,6 +18,8 @@ REACH Annex XVII, entry 74, requires successful safety training before industria
 
 The training content must correspond to the use. Spraying or hot processing may require different coverage from closed-system handling.
 
+> **Illustrative example** One installer dispenses adhesive from a cartridge, another sprays the same product. List both tasks for the trainer rather than sending only a product name.
+
 ## Other employer duties
 
 Training accompanies the workplace risk assessment and protective measures. The safety data sheet helps identify composition and recommended controls.

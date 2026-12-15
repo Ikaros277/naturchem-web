@@ -30,6 +30,8 @@ Nachbarrechte betreffen außerdem § 1013 des Bürgerlichen Gesetzbuchs. Dieser 
 
 Betriebsdaten helfen bei der Zuordnung gemeldeter Ereignisse.
 
+> **Fallbeispiel (fiktiv)** Geruch tritt um sechs Uhr auf, eine Stunde vor Produktionsbeginn. Erfassen Sie Anlieferungen, Öffnungszeiten der Lagertore und Windrichtung im selben Zeitprotokoll.
+
 ## Messung und Maßnahmen
 
 Olfaktometrie charakterisiert die Geruchskonzentration einer Abluftprobe. Wirkungen an Wohnhäusern hängen auch von Gelände, Wetter und Freisetzung ab. Bei geplanten Quellen stellt sich zusätzlich die Frage nach den [gesetzlichen Mindestabständen](/de/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).

@@ -34,6 +34,8 @@ Souhrnný údaj o VOC může sloužit k jinému účelu než posouzení jednotli
 
 Při delších směnách nebo odlišné fyzické zátěži se zohledňují příslušná pravidla hodnocení. Výpočty provede zpracovatel protokolu.
 
+> **Modelový příklad** Lakýrník střídá lakování v kabině s ručním mytím pistolí v menší místnosti. K oběma činnostem uveďte používané výrobky, dobu práce a způsob větrání. Laboratoř tak může navrhnout, jak zachytit i krátké čištění.
+
 ## Které běžné situace mění expozici
 
 **Přechod z ručního nanášení na nástřik.** Mění se způsob uvolňování látek a může vznikat aerosol. Je vhodné přezkoumat větrání a ochranu pracovníků.

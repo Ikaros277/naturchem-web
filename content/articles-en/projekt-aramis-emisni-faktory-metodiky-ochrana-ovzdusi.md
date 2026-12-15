@@ -18,6 +18,8 @@ Project results may include technical knowledge, datasets or methods relevant to
 
 For an operator, the practical distinction is between research information, official methodological guidance and binding legal requirements.
 
+> **Illustrative example** A recycling yard compares paving a road with enclosing a transfer point. List traffic on the road and throughput at the transfer separately to compare what each measure could change.
+
 ## Emission factors and compliance
 
 A research [emission factor](/en/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/) is not automatically an accepted substitute for a required measurement. Its suitability depends on the legal purpose, source type and applicable official method.

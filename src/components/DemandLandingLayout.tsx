@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { PracticeCases } from "./PracticeCases";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { HeroPhoto } from "./HeroPhoto";
 import { FaqAccordionList } from "./FaqAccordionList";
@@ -8,6 +9,7 @@ import { AccreditedMeasurementScope } from "./AccreditedMeasurementScope";
 import { ApprovalMeasurementDiagram } from "./ApprovalMeasurementDiagram";
 import { WorkProcessTimeline } from "./WorkProcessTimeline";
 import { getAuthenticPhoto } from "@/lib/authentic-photos";
+import { archivedPractice } from "@/lib/archived-practice";
 import { getLandingBlocks, getLandingTopic } from "@/lib/landing-blocks";
 import { getServiceCategoryFromHref } from "@/lib/service-categories";
 import { getServiceHeroTheme } from "@/lib/hero-images";
@@ -27,9 +29,10 @@ type Props = { landing: SeoLanding; locale: Locale; schemas: ReactNode; contactH
 export async function DemandLandingLayout({ landing, locale, schemas, contactHref, faq }: Props) {
   const ui = getServiceDetailCopy(locale);
   const copy = getSeoLandingCopy(locale);
-  const blocks = getLandingBlocks(locale);
   const process = getWorkProcessCopy(locale);
   const topic = getLandingTopic(landing.slug);
+  const blocks = getLandingBlocks(locale, topic);
+  const sourceTest = topic === "emise" && !["ispop-rocni-hlaseni-emise", "podklady-pro-cizp"].includes(landing.slug);
   const services = await getSiteServices(locale);
   const service = services.find(item => item.href === landing.serviceHref);
   const category = getServiceCategoryFromHref(landing.serviceHref) ?? "docs";
@@ -47,6 +50,8 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     : hall ? "Měření nové výrobní haly" : landing.h1;
   const intro = kolaudace ? "Podle zadání změříme hluk, osvětlení nebo podmínky na pracovišti. Výsledky předáme v protokolech z měření."
     : hall ? "Pro novou výrobní halu navrhneme rozsah měření podle technologie, pracovišť a požadavku KHS."
+    : landing.slug === "autorizovana-osoba-mereni-emisi" && locale === "cs"
+      ? "Pošlete nám povolení provozu a poslední protokol. Ověříme, které látky a výduchy má měření zahrnout."
     : splitLeadSentence(landing.intro)?.lead ?? stripRichText(landing.intro);
   const contactLabel = localNoise ? "Poptat měření hluku"
     : kolaudace ? "Poptat měření pro kolaudaci"
@@ -80,7 +85,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     <div className={`container ${styles.body}`}>
       <section className={styles.overview} aria-labelledby="service-overview-heading" id={kolaudace ? "rozsah-mereni" : undefined}>
         <div className={styles.offer}>
-          <h2 id="service-overview-heading">{kolaudace ? "Co při kolaudaci měříme" : landing.overviewHeading ?? title}</h2>
+          <h2 id="service-overview-heading" className={!kolaudace && (!landing.overviewHeading || landing.overviewHeading === title) ? "sr-only" : undefined}>{kolaudace ? "Co při kolaudaci měříme" : landing.overviewHeading ?? title}</h2>
           {kolaudace ? <ApprovalMeasurementDiagram /> : <div className={styles.features}>{overview.map((section, index) => <div className={styles.feature} key={section.heading ?? index}>
             <ServiceDrawing slug={landing.slug} category={category} index={index} />
             <div><h3>{section.heading}</h3><p>{splitLeadSentence(section.paragraphs[0] ?? "")?.lead ?? stripRichText(section.paragraphs[0] ?? "")}</p>
@@ -99,12 +104,16 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         </div>
         {kolaudace ? <section className={styles.approvalCase} aria-labelledby="kolaudace-reference-title">
           <div>
-            <p className={styles.eyebrow}>Realizace v Jihočeském kraji, 2015</p>
-            <h3 id="kolaudace-reference-title">Výrobní hala před kolaudací</h3>
+            <p className={styles.eyebrow}>{archivedPractice.hallLighting.operationType}</p>
+            <h3 id="kolaudace-reference-title">{archivedPractice.hallLighting.title}</h3>
+          </div>
+          <div className={styles.approvalStory}>
+            <p>{archivedPractice.hallLighting.summary}</p>
+            <p>V místech budoucích pracovišť jsme měřili ve výšce 85 cm, na průchozích trasách u podlahy. Výsledky popisují <strong>osvětlení ze svítidel haly</strong>. Vlastní osvětlení strojů v nich ještě není zahrnuto.</p>
           </div>
           <div className={styles.approvalCaseOutput}>
             <ServiceIcon icon="posudek" size={34} variant="plain" />
-            <span><small>Výstup zakázky</small><strong>Protokol z měření osvětlení</strong></span>
+            <span><small>Výstup zakázky</small><strong>{archivedPractice.hallLighting.output}</strong></span>
           </div>
         </section> : null}
         <aside className={styles.inquiryPanel} id="podklady" aria-labelledby="service-docs-heading">
@@ -120,9 +129,10 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
           </div>
         </aside>
       </section>
+      {locale === "cs" && <PracticeCases slug={landing.slug} />}
       {categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
       <section className={styles.detailsSection} aria-labelledby="service-details-heading">
-        <div className={styles.sectionHeading}><h2 id="service-details-heading">{ui.details}</h2></div>
+        <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
         <div className={faq.length ? styles.detailsGrid : styles.detailsGridSolo}>
         <div className={styles.disclosures}>
           {landing.sections.filter(section => section !== docsSection).map((section, index) => <details key={section.heading ?? index}>
@@ -138,7 +148,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             {topic && topic !== "studie" && category === "measurement" ? <><h3>{blocks.measured.title}</h3><p>{blocks.measured[topic]}</p></> : null}
             {topic === "emise" && category === "measurement" ? <p>{blocks.breadth.text} <a href={href("/provozy-a-technologie")}>{blocks.breadth.linkLabel}</a>.</p> : null}
           </div></details>
-          {category === "measurement" ? <details><summary><ServiceIcon icon="posudek" size={22} className={styles.disclosureIcon} /><span>{blocks.termsTitle}</span></summary><div className={styles.detailColumns}>{[blocks.price, blocks.timing, blocks.scope].map(item => <div key={item.title}><h3>{item.title}</h3><p>{item.text}</p></div>)}</div></details> : null}
+          {category === "measurement" && (sourceTest || topic === "hluk" || topic === "pracovni") ? <details><summary><ServiceIcon icon="posudek" size={22} className={styles.disclosureIcon} /><span>{blocks.termsTitle}</span></summary><div className={styles.detailColumns}>{[blocks.price, blocks.timing, blocks.scope].map(item => <div key={item.title}><h3>{item.title}</h3><p>{item.text}</p></div>)}</div></details> : null}
           <details><summary><ServiceIcon icon="process-posouzeni" size={22} className={styles.disclosureIcon} /><span>{process.heading}</span></summary><div className={styles.detailBody}><WorkProcessTimeline steps={process.steps} processAria={process.heading} /></div></details>
         </div>
         {faq.length ? <div className={styles.faq}><h3><ServiceIcon icon="faq" size={24} className={styles.faqIcon} />{ui.faq}</h3><FaqAccordionList locale={locale} items={faq.map(item => ({ q: item.question, paragraphs: [item.answer] }))} /></div> : null}

@@ -18,6 +18,8 @@ Das Luftreinhaltegesetz erfasst bestimmte Tätigkeiten mit Schüttgütern unter 
 
 Die überarbeitete MŽP-Auslegung vom Februar 2026 unterscheidet relevante Umschlagflächen von anderen Standortteilen. Sie behandelt außerdem Bauarbeiten und bestehende, neu genehmigungspflichtige Anlagen.
 
+> **Fallbeispiel (fiktiv)** Trotz ruhender Halde meldet ein Nachbar Staub. Lkw fahren an der Waage über feines Material. Prüfen Sie Fahrbahn und Windrichtung, bevor Sie über Maßnahmen an der Halde entscheiden.
+
 ## Wichtige Fragen für Betreiber
 
 | Situation | Zu klärender Punkt |

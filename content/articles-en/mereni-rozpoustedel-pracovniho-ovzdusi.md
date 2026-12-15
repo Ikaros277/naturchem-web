@@ -18,6 +18,8 @@ The employer assesses chemical risks and implements suitable controls. Safety da
 
 A product described as low-odour or water-based may still contain relevant hazardous substances.
 
+> **Illustrative example** A coating line runs a particular batch only on Wednesdays. Share the batch schedule with the laboratory before fixing a test date.
+
 ## What monitoring answers
 
 Workplace measurements assess inhalation exposure under documented conditions. The relevant substances and assessment criteria follow the process and Czech workplace requirements.

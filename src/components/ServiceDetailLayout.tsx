@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { PracticeCases } from "./PracticeCases";
 import { ContextualPageLinks } from "@/components/ContextualPageLinks";
 import type { ServicePageProps } from "./ServicePage";
 import type { FaqItem } from "@/lib/faq";
@@ -156,8 +157,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             </div>
           </aside>
         </section>
+        {locale === "cs" && <PracticeCases slug={content.slug} />}
         {editorialEmissions ? <EmissionsServiceDetails whenNeeded={content.whenNeeded} evidence={evidence} faqItems={faqItems} faqUiLabels={faqUiLabels} /> : <section className={styles.detailsSection} aria-labelledby="service-details-heading">
-          <div className={styles.sectionHeading}><h2 id="service-details-heading">{ui.details}</h2></div>
+          <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
           <div className={faqItems.length ? styles.detailsGrid : styles.detailsGridSolo}>
           <div className={styles.disclosures}>
             {!decisionFirst ? <details><summary><ServiceIcon icon="process-rozsah" size={22} className={styles.disclosureIcon} /><span>{ui.scopeAndOutputs}</span></summary><div className={styles.detailColumns}>

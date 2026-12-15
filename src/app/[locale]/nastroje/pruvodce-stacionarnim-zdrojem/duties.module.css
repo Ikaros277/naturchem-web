@@ -1,0 +1,11 @@
+.catalogControl { max-width: 100%; min-width: 0; margin: .7rem 0 .8rem; }
+.catalogControl label, .catalogControl select { width: 100%; min-width: 0; }
+.catalogChoice { background: #eef4f6; border-left: 3px solid #48788f; padding: .75rem 1rem; overflow-wrap: anywhere; }
+.permitWorksheet { background: #f3f7f8; border: 1px solid #d3dfe3; margin-top: 1rem; padding: .8rem 1rem; }
+.permitWorksheet summary { color: #17624f; cursor: pointer; font-weight: 700; display: list-item; padding: .4rem 0; }
+.permitWorksheet > p { margin: .65rem 0; }
+.permitFields { display: grid; gap: .7rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.permitEntries { padding-inline-start: 0; list-style: none; margin-bottom: 0; }
+.permitEntries > li { display: flex; align-items: center; justify-content: space-between; gap: .6rem; border-top: 1px solid #d3dfe3; padding: .65rem 0; }
+.permitEntries > li > div { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 38rem) { .permitFields { grid-template-columns: minmax(0, 1fr); } }

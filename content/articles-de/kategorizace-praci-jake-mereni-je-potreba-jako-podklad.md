@@ -37,6 +37,8 @@ Rechtfertigt eine Änderung die gewöhnliche Kategorie 2, beginnt die 30-Tage-Fr
 
 Beleuchtungsanforderungen und die Bewertung visueller Belastung sind miteinander verbunden, aber unterschiedlich. Beleuchtung ist kein automatisch eigenständiger Einstufungsfaktor.
 
+> **Fallbeispiel (fiktiv)** Zwei Beschäftigte heißen im Stellenplan „Produktionsmitarbeiter“. Einer schleift Schweißnähte, der andere verpackt Teile. Beschreiben Sie die Schichten getrennt, damit Lärm, Staub und Vibrationen passend beurteilt werden.
+
 ## Messungen und Änderungen
 
 Das Gesundheitsschutzgesetz bestimmt Anforderungen an Akkreditierung oder Autorisierung der einschlägigen Messungen. Bei manchen Faktoren ist eine andere fachliche Bewertung erforderlich. Bei einer [Anforderung der Hygienebehörde KHS](/de/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/) richtet sich die Auswahl der Daten nach der jeweiligen Fragestellung.

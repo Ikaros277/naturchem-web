@@ -24,6 +24,8 @@ An industrial project can involve building, air protection, public health and wa
 
 The required scope is specific to the project. This overview does not mean every installation needs every document.
 
+> **Illustrative example** A tenant plans welding in a former warehouse. Add welding bays, proposed extraction and hours to the landlord’s drawing so the designer can identify what must change.
+
 ## Studies and permits
 
 An air protection expert report and a dispersion study serve different purposes. Their legal requirement is assessed separately.

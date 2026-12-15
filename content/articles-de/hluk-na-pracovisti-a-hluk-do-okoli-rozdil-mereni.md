@@ -21,6 +21,8 @@ Lärm in einer Fertigungshalle und Lärm an benachbarten Wohnhäusern werden fü
 
 Die tschechische Lärmverordnung legt dafür unterschiedliche Anforderungen fest. Eine Arbeitsplatzmessung weist die Einhaltung an Wohnhäusern nicht nach.
 
+> **Fallbeispiel (fiktiv)** Geschlossene Hallentore mindern den Lärm am Wohnhaus. Die Bedienperson steht weiterhin direkt an der Presse. Beurteilen Sie die Wirkung am Arbeitsplatz und am Wohnhaus getrennt.
+
 ## Für Arbeitgeber
 
 Die Belastung kann mit dem Wechsel zwischen Maschinen und Aufgaben variieren. Die Beurteilung berücksichtigt deshalb den Arbeitsablauf und die Geräuschart.

@@ -32,6 +32,8 @@ Die Fachbeurteilung bestimmt Messumfang und einschlägiges Arbeitsregime. Betrei
 
 *Unterscheiden Sie sommerliche Hitze im Versand von der ganzjährigen Wärmestrahlung am Ofen.* Die Beurteilung braucht repräsentative Witterungs- oder Produktionsbedingungen, Arbeitsschwere und Aufenthaltszeiten. Prüfen Sie Pausen und die Akklimatisierung neuer Beschäftigter nach den einschlägigen Regeln. Vorgeschriebene Schutzgetränke stellt der Arbeitgeber nach [§ 104 des tschechischen Arbeitsgesetzbuchs](https://ppropo.mpsv.cz/zakon_262_2006) kostenlos bereit.
 
+> **Fallbeispiel (fiktiv)** Eine Person bereitet die Charge abseits vor, die andere entlädt am offenen Ofen. Erfassen Sie für beide Tätigkeiten Dauer und Häufigkeit getrennt.
+
 ## Praktische Maßnahmen
 
 Lüftung, Abschirmung, Organisation und erforderliche Schutzgetränke können dazugehören. Konkrete Pflichten richten sich nach den einschlägigen Bestimmungen.

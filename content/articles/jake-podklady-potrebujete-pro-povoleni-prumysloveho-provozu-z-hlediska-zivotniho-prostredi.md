@@ -26,6 +26,8 @@ Při přípravě průmyslového provozu se mohou potkat požadavky stavebního p
 
 **Tento přehled neznamená, že každý provoz potřebuje všechny uvedené dokumenty.** Rozsah se určuje podle konkrétní činnosti, jejího umístění a zákonných podmínek.
 
+> **Modelový příklad** Nájemce plánuje sváření v původním skladu. V podkladech od pronajímatele je jen větrání skladu. Přidejte polohu svářečských míst, návrh odsávání a provozní dobu. Projektant tak rozliší stávající vybavení od požadavků nové výroby.
+
 ## Ovzduší a hluk v projektu
 
 U zdrojů uvedených v příloze č. 2 zákona o ochraně ovzduší se řeší povolení provozu. Odborný posudek a rozptylová studie mají odlišnou funkci a jejich potřebnost se posuzuje samostatně.

@@ -24,6 +24,8 @@ Autorizovaná osoba provede měření v rozsahu svého oprávnění a vypracuje 
 
 Provozovatel potřebuje protokol také pro vlastní evidenci. Důležitý je závěr o výsledcích a podmínky, ke kterým se vztahuje.
 
+> **Modelový příklad** Ekolog má potvrzení o ohlášení termínu měření a v archivu chybí výsledný protokol. Při předání agendy oddělte záznam o plánovaném termínu od dokladů o provedeném měření a předání výsledků.
+
 ## Co může zajistit zmocněnec
 
 Řádně zmocněná osoba může za provozovatele provést dohodnuté podání. Potřebuje odpovídající zastoupení a oprávnění pro danou agendu. Vztah zmocněnce a povinného subjektu je odlišný od role autorizované měřicí osoby.

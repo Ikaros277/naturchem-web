@@ -25,6 +25,8 @@ Pokud rozsah nebo termín vyžaduje vysvětlení, je vhodné požádat KHS o up�
 3. **Domluvte termín za odpovídajících podmínek.** Pokud výzva žádá zimní měření, ale lhůta končí dříve, projednejte postup s KHS. Objednání měření samo nemění stanovenou lhůtu.
 4. **Doložte výsledek pro daný účel.** Rozlište požadavek na předání protokolu, podklady ke kategorizaci a navazující opatření.
 
+> **Modelový příklad** Výzva se týká noční směny na balicí lince. Ve starším protokolu je uvedená pouze ranní směna. Sepište, které stroje běží v noci a jak se liší práce obsluhy. S laboratoří pak můžete ověřit použitelnost původního protokolu.
+
 ## Jaké povinnosti zůstávají zaměstnavateli
 
 Zaměstnavatel odpovídá za hodnocení rizik, správné podklady ke kategorizaci a plnění uložených požadavků. Zákon č. 258/2000 Sb. rozlišuje zařazování a oznamování druhé kategorie a rozhodování o třetí či čtvrté kategorii. Podrobnosti jednotlivých faktorů stanoví vyhláška č. 432/2003 Sb.

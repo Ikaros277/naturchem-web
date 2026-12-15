@@ -20,6 +20,8 @@ Several piles within one activity do not necessarily form separate sources. Conv
 
 *If only part of the aggregate yard is occupied today,* identify the full area designated for active bulk-material handling and storage, including areas in seasonal use. Separately identify any area used exclusively for materials in containers. Where the project file cannot establish the designated area, the [MŽP guidance](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) discusses using other evidence such as mapping or permitted capacity.
 
+> **Illustrative example** Only one corner of the storage yard is occupied in winter. Show the planned storage boundary on a scaled drawing rather than relying on a winter photograph.
+
 ## Existing operations and deadlines
 
 For existing installations newly included among listed sources, the transitional permit-application deadline was 1 March 2026. Operators still lacking the required permit need to resolve their position.

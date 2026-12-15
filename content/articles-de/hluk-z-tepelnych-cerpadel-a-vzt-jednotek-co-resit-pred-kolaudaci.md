@@ -31,6 +31,8 @@ Die Beurteilung in Tschechien richtet sich nach der Lärmverordnung und dem betr
 
 *Schlägt der Lieferant ein anderes Außengerät vor,* vergleichen Sie Schallleistung im vorgesehenen Betrieb, Aufstellort und Befestigung mit der Planungsgrundlage. Wand- oder Dachmontage kann zur Übertragung von Körperschall führen. Klären Sie, ob die Studie den Austausch abdeckt und welche Nachweise die tschechische Nutzungsfreigabe (*kolaudace*) verlangt. Die vertragliche Abnahme hat einen anderen Zweck.
 
+> **Fallbeispiel (fiktiv)** Bei der Abnahme läuft die Wärmepumpe im Flüstermodus. Nachts schaltet sie höher. Zeigen Sie dem Messteam vorab das Zeitprogramm.
+
 ## Abnahme und spätere Änderungen
 
 Eine Studie unterstützt die Beurteilung der Planung. Nach Installation kann eine Messung behördlich verlangt werden oder den tatsächlichen Zustand überprüfen.

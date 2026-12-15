@@ -18,6 +18,8 @@ Eine Studie kann Standorte, Betriebszeiten und Schutzmaßnahmen vergleichen. Sie
 
 Erforderlich sind passende Quelldaten und ein klares Szenario. Das Ergebnis gilt für die untersuchten Anlagen und Bedingungen.
 
+> **Fallbeispiel (fiktiv)** Für einen Kühler stehen zwei Standorte zur Wahl. Eine Studie vergleicht sie vor der Bestellung. Nach dem Einbau lässt sich die gewählte Variante am Nachbarhaus messtechnisch prüfen.
+
 ## Während des Betriebs
 
 Messungen können Abnahmeanforderungen erfüllen, Beschwerden untersuchen oder Maßnahmen überprüfen. Sie müssen die für den Zweck relevanten Betriebsbedingungen abbilden.

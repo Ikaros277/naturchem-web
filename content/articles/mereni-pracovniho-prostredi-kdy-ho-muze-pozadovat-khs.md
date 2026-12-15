@@ -19,6 +19,8 @@ Důvodem může být nový provoz, změna technologie, neúplné podklady ke kat
 
 Právní rámec tvoří zákon č. 258/2000 Sb. a příslušné prováděcí předpisy. Konkrétní požadavek vychází z posuzované situace a dokumentu KHS. Povinnost zaměstnavatele hodnotit rizika přitom existuje průběžně, i před případnou kontrolou.
 
+> **Modelový příklad** KHS žádá doložit hluk u obsluhy pily. Podnik má protokol s měřením před obytným domem za plotem. V záhlaví a plánku ověřte, kde technik měřil. Pro dotaz na obsluhu připravte i rozpis práce u pily během směny.
+
 ## Co se může měřit
 
 | Faktor | Příklad souvislosti |

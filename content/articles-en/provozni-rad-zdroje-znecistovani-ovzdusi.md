@@ -20,6 +20,8 @@ Operating rules become part of the relevant permitting arrangements. They are no
 
 The Czech source list identifies a mandatory operating rule in **column C of Annex 2** to the Air Protection Act. The content follows Annex 12 to Decree No. 415/2012. A new filter may affect alarms, maintenance or failure procedures. Compare the proposed change against the approved rules and permit; revising a shift handout does not amend the permit.
 
+> **Illustrative example** A digital display replaces a gauge named in the operating rules. Note the units and reading point, then check which approved documents need updating.
+
 ## What matters in daily operation
 
 | Area | Operational relevance |

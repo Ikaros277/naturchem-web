@@ -1,4 +1,4 @@
 /** Jednotný text odborné garance (Kontakt, O NATURCHEM, případně další stránky). */
 
 export const guaranteeIntroParagraph =
-  "Pro zakázku stanovíme metodiku, zkontrolujeme podklady a odborně vyhodnotíme výsledky. Závěry vysvětlíme a připravíme pro využití v provozu nebo při jednání s úřady.";
+  "Pokud Vám úřad poslal výzvu, přiložte ji k poptávce. Projdeme s Vámi jednotlivé požadavky a vysvětlíme, které z nich pokrývají Vaše stávající protokoly a co je potřeba doplnit.";

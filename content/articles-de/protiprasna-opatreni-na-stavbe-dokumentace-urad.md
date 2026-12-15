@@ -18,6 +18,8 @@ Trockene Materialien, offene Flächen und Fahrverkehr können relevant sein. Aus
 
 Die Zusammensetzung ist ebenfalls wichtig. Für Asbest und andere gefährliche Bestandteile gelten eigene Anforderungen.
 
+> **Fallbeispiel (fiktiv)** Ausgetragenes Erdreich trocknet nachmittags auf der Straße. Prüfen Sie auch den Abschnitt hinter dem Tor und den Zeitpunkt der Reinigung.
+
 ## Verbindliche Pflichten und Empfehlungen
 
 Bescheid und genehmigte Unterlagen können Maßnahmen festlegen. Bei größeren Vorhaben werden Bauauswirkungen gegebenenfalls in der UVP betrachtet.

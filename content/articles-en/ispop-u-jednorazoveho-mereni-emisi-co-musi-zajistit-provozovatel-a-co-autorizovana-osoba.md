@@ -24,6 +24,8 @@ The authorised person measures within its authorisation and prepares the report.
 
 The operator also needs the report for its own records and to understand the results and operating conditions assessed.
 
+> **Illustrative example** The file contains the notice of a planned test, but no report. Keep the scheduling notice, signed report and confirmation of results submission as separate records.
+
 ## Representation and changes
 
 | Arrangement | What to agree |

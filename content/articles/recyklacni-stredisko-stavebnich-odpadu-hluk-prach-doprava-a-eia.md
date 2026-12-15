@@ -32,6 +32,8 @@ U EIA se porovnává celý záměr s přílohou č. 1 zákona č. 100/2001 Sb. O
 
 Hluková studie hodnotí předpokládaný provoz a umožňuje vybrat vhodné umístění techniky nebo protihlukové opatření. Rozptylová studie posuzuje dopad emisí na kvalitu ovzduší. Její potřebnost se odvíjí od příslušného řízení a podmínek zákona, nikoli automaticky od každého použití drtiče.
 
+> **Modelový příklad** Drtič se přesouvá jen v rámci areálu, nakladač ale nově jezdí kolem obytné zástavby. Do srovnání obou variant zahrňte i délku jízd a novou polohu přesypu.
+
 ## Rozšíření provozu, povolení a prašnost
 
 Přidání druhé linky, větší množství materiálu nebo delší provozní doba mohou změnit dopad střediska na okolí. Stávající povolení má určitý rozsah; před změnou je vhodné ověřit, zda plánovanou činnost pokrývá a jaké úpravy podmínek budou potřeba. Samostatně rozebíráme [posouzení zařízení pro manipulaci se sypkými materiály](/poradna/manipulace-se-sypkymi-materialy-kod-12-1-deponie-povoleni/).

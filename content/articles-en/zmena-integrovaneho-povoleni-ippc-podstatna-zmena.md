@@ -18,6 +18,8 @@ The authority assesses whether the permit needs amendment and whether the change
 
 Under Section 45 of the Integrated Prevention Act, a change requiring an amended permit may be implemented only after the relevant decision becomes final.
 
+> **Illustrative example** A factory adds a washing stage without changing output. Compare the projected water use and wastewater route with the conditions in the integrated permit.
+
 ## Changes that can matter
 
 | Change | Possible issue |

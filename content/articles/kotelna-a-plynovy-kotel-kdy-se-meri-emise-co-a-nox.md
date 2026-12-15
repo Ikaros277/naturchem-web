@@ -22,6 +22,8 @@ Pro právní zařazení se používá **jmenovitý tepelný příkon v palivu**,
 
 Příloha č. 2 zákona o ochraně ovzduší zahrnuje kotle od celkového jmenovitého tepelného příkonu **0,3 MW**. Zařazení mezi vyjmenované zdroje znamená povinnost řešit povolení provozu a příslušné provozní podmínky.
 
+> **Modelový příklad** Majitel v nabídce kotle našel jen výkon předávaný do vody. Pro ověření povinností potřebuje z technického listu také jmenovitý tepelný příkon v palivu. U dvou kotlů přiložte list ke každému zvlášť a schéma spalinových cest.
+
 ## Kdy měření a kdy výpočet
 
 **Vyjmenovaný zdroj nemusí mít v každé situaci stejný režim měření.** Vyhláška č. 415/2012 Sb. stanoví případy, kdy se namísto měření použije výpočet. Patří mezi ně spalovací zdroje podle § 13 na plynná nebo kapalná paliva do celkového jmenovitého tepelného příkonu 1 MW.

@@ -24,6 +24,8 @@ Der geeignete Weg hängt vom Planungsstand und den verfügbaren Angaben für die
 
 Bei ab diesem Datum eingeleiteten Prüfungen kann die UVP-Stellungnahme nach § 9a Abs. 1 letzter Satz die im Gesetz genannten Zustimmungen zum Eingriff in ein bedeutsames Landschaftselement oder zur Beeinträchtigung des Landschaftsbilds ersetzen, soweit sie erforderlich sind. Klären Sie die übrigen Umweltunterlagen und Genehmigungen getrennt.
 
+> **Fallbeispiel (fiktiv)** Nach der UVP rückt die Zufahrt näher an Wohnhäuser. Zeigen Sie beide Trassen in einem Plan, um Aussagen zur bisherigen Verkehrsführung zu erkennen.
+
 ## Wichtige Entscheidungen für Investoren
 
 | Situation | Relevanter Punkt |

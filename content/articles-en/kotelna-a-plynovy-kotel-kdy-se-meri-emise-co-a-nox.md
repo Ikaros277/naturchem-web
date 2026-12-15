@@ -26,6 +26,8 @@ CO and nitrogen oxides can be relevant pollutants. Applicable limits and assessm
 
 *Two gas boilers with 200 kW rated thermal input each use a common chimney.* If the aggregation rules in Section 4b apply, their combined input is **400 kW**. A boiler plant may therefore be listed even when each boiler is below the 0.3 MW threshold. Check separately whether the rules for the installation require testing or permit calculation. Gather the boiler ratings and flue layout before requesting an assessment. Use the overview of [gas boiler plants and operating permits](/en/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/) to identify the relevant information in the permit.
 
+> **Illustrative example** The quotation lists heat delivered to water. Ask the supplier for rated thermal input as well. If there are two boilers, include both data sheets and a flue diagram.
+
 ## Common operating questions
 
 | Situation | What may need review |

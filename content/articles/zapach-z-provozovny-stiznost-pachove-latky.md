@@ -33,6 +33,8 @@ Pachové látky mohou unikat hlavním výduchem i netěsnostmi, vraty nebo ze sk
 
 Pokud se stížnosti opakují, porovnejte jejich čas a místo s provozními záznamy. Hledejte shodu s konkrétním úkonem, například s příjmem surovin při otevřených vratech, a zkontrolujte, zda ve stejné době běželo odsávání. Opakovaná časová shoda je vodítko k prověření. Sama neurčuje původ zápachu; pro rozlišení více zdrojů může být potřeba další odborné posouzení.
 
+> **Modelový příklad** Zápach se objevuje krátce po šesté ráno, linka se přitom spouští až v sedm. Ve stejnou dobu se otevírají vrata skladu a vykládají suroviny. Zahrňte proto do časového přehledu i příjem materiálu a směr větru.
+
 ## Co může objasnit měření
 
 Olfaktometrické stanovení charakterizuje koncentraci pachových látek ve vzorku odpadního plynu. Vhodně zvolené měření může sloužit například k porovnání emisí před a po úpravě technologie.

@@ -71,6 +71,14 @@ function isCompactComparison(node: Element | undefined) {
 function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<string, readonly string[]>): Components {
   const legacyAnchors = (id?: string) => (id ? aliases().get(id) ?? [] : []).map(alias => <span key={alias} id={alias} aria-hidden="true" className="article-legacy-anchor" />);
   return {
+    blockquote({ node, children }) {
+      const first = firstContent(childElements(node, "p")[0]?.children ?? []);
+      if (first?.type === "element" && first.tagName === "strong"
+        && ["Modelový příklad", "Illustrative example", "Fallbeispiel (fiktiv)"].includes(textContent(first).trim())) {
+        return <div className="article-example" role="note">{children}</div>;
+      }
+      return <blockquote>{children}</blockquote>;
+    },
     h1({ children, id }) {
       return <h2 id={id} tabIndex={-1}>{legacyAnchors(id)}{children}</h2>;
     },

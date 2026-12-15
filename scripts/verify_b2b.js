@@ -157,7 +157,7 @@ async function main() {
     const evidence = renderToStaticMarkup(await ServiceEvidence({ locale, slug: "sluzby/pracovni-prostredi" }));
     assert.ok(evidence.includes(prefix + "/reference/#pracovni-prostredi"));
     const labels = require(path.join(root, "messages", locale + ".json")).header;
-    for (const className of ["button nav-cta-desktop", "button nav-cta-mobile", "button nav-mobile-cta"]) {
+    for (const className of ["button nav-cta-main", "button nav-mobile-cta"]) {
       const cta = renderToStaticMarkup(React.createElement(HeaderInquiryCta, { labels, className }));
       assert.equal((cta.match(/<a /g) || []).length, 1, "Keep one inquiry link per header variant");
       // LocaleLink is mocked as an anchor, without URL localization or normalization.
@@ -192,7 +192,14 @@ async function main() {
     const index = renderToStaticMarkup(React.createElement(HomeServiceIndex, { locale }));
     assert.equal((index.match(/<h3>/g) || []).length, 6);
     assert.equal((index.match(/<img\b/g) || []).length, 3, "Three measurement photos must remain visible");
-    assert.equal((index.match(/<svg\b/g) || []).length, 3, "Three study graphics must remain visible");
+    const cards = [...index.matchAll(/<li>(.*?)<\/li>/gs)].map(match => match[1]);
+    assert.equal(cards.length, 6);
+    const motifs = ["plume", "rotor", "bubble", "wave", "dust", "factory"];
+    cards.forEach((card, i) => {
+      assert.equal((card.match(/<svg\b/g) || []).length, 1, "One illustration per service card");
+      assert.equal(card.includes("<img"), i < 3, "Only measurement cards have a photo");
+      assert.ok(card.includes('data-motif="' + motifs[i] + '"'), "Missing service motif: " + motifs[i]);
+    });
     assert.ok(!index.includes("/_next/image"), "Homepage media must use static assets");
     for (const image of index.matchAll(/<img\b[^>]*src="([^"]+)"/g)) {
       assert.ok(fs.existsSync(path.join(root, "public", image[1])), "Missing measurement image: " + image[1]);
@@ -292,8 +299,13 @@ async function main() {
     assert.equal(homeArticleTitle({ slug, title: "Full original article title" }, "en"), "Full original article title");
   }
   const count = renderToStaticMarkup(React.createElement(CountUpStatValue, { value: "14 000+" }));
-  assert.ok(count.includes('class="sr-only">14 000+</span>'));
-  assert.ok(count.includes('class="reserve" aria-hidden="true"'));
+  assert.ok(count.includes('class="reserve">14 000+</span>'));
+  assert.ok(count.includes('data-nosnippet="" aria-hidden="true"'));
+  assert.equal(count.split("14 000+").length, 2, "One final value, even in SSR attributes");
+  const header = fs.readFileSync(path.join(root, "src/components/HeaderClient.tsx"), "utf8");
+  assert.equal((header.match(/<HeaderInquiryCta\b/g) || []).length, 2, "One shared header link and one inside the open drawer");
+  assert.ok(!header.includes("nav-cta-desktop") && !header.includes("nav-cta-mobile"));
+  assert.equal(count.replace(/<[^>]*>/g, ""), "14 000+", "One stable, accessible text value per stat");
 
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "naturchem-immutable-test-"));
   try {

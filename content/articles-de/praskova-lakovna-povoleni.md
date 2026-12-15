@@ -20,6 +20,8 @@ Im einschlägigen Regime ab 10 Tonnen Auslegungspulververbrauch jährlich nennt 
 
 Das Auftragen von Kunststoffpulver nach **Code 9.11** in Anhang 2 des tschechischen Luftreinhaltegesetzes hat für die Einstufung keine untere Verbrauchsschwelle. Die oben genannten **10 Tonnen pro Jahr** betreffen den Grenzwert für Aushärtung und Kühlung, nicht die Betriebsgenehmigung der Pulverbeschichtungsanlage. Ordnen Sie in den Unterlagen Kabine und Öfen den jeweiligen Ableitungen zu.
 
+> **Fallbeispiel (fiktiv)** Die Kabine hat einen Patronenfilter, der Einbrennofen einen Gasbrenner. Legen Sie beide Datenblätter vor und zeichnen Sie Abluft- und Abgasweg getrennt ein.
+
 ## Bereiche unterscheiden
 
 | Anlagenteil | Relevantes Thema |

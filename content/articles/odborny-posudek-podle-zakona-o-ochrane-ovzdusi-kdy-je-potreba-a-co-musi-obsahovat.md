@@ -30,6 +30,8 @@ Při posouzení spalovacího zdroje zjistěte **tepelný příkon**, nikoli elek
 
 Pro investora je důležité zjistit požadovaný rozsah příloh při přípravě záměru, aby podklady odpovídaly řízení, které bude vedeno.
 
+> **Modelový příklad** Dodavatel nabízí dvě varianty odsávání. Jedna vrací část vzduchu do haly, druhá odvádí vše ven. V žádosti o nabídku posudku uveďte obě schémata a označte, která varianta je v projektu.
+
 ## Posudek, studie a měření
 
 | Podklad | Jakou otázku řeší |

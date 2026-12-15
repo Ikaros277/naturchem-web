@@ -27,6 +27,8 @@ Aby bylo porovnání užitečné, sestavte pro obě varianty jeden výchozí pod
 
 Při předběžném výběru varianty přiložte popis praktických omezení. Může například chybět prostor pro novou odpočinkovou zónu nákladních aut nebo limitovat zásobování jedna použitelná brána. Podle těchto údajů lze v přílohách prověřit, jestli určitý dopad vyvolává samotné navýšení výroby, nebo její nové uspořádání. Pokud jde o postupnou výstavbu obou etap, popište i společný výsledný stav. Varianta, která se již nebude realizovat, má být v přehledu označená stejně ve všech přílohách.
 
+> **Modelový příklad** Menší varianta rozšíří denní směnu o druhou linku, větší přidá i noční expedici. U obou propočtěte zvlášť, kolik aut přijede k rampě ve dne a kolik v noci. Rozdíl mezi variantami pak bude patrný i pro obyvatele v okolí příjezdové cesty.
+
 ## Vymezení před zadáním příloh
 
 Zařazení záměru a požadavky na oznámení se posuzují podle účinného znění [zákona č. 100/2001 Sb.](https://e-sbirka.gov.cz/sb/2001/100) včetně příloh a případných přechodných ustanovení. Zvažované varianty a odůvodnění volby se uvádějí podle použitelného režimu. Při záměru s možným vlivem na lokality Natura 2000 si nechte ověřit zvláštní požadavky. Rozdíl mezi dvěma provozními scénáři je potřeba popsat, i když ještě není rozhodnuto o přesném zadání posouzení. Podle zařazení záměru potom zjistíte, zda budete připravovat [oznámení EIA](/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/). Příklady zveřejněných oznámení lze vyhledat v [Informačním systému EIA](https://portal.cenia.cz/eiasea/view/eia100_cr).

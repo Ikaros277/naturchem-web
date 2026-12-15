@@ -16,6 +16,8 @@ U otevřených deponií vzniká prašnost při nakládce, přesypech, pojezdech 
 
 Provozovatel potřebuje znát povolený rozsah činnosti a vhodná opatření pro konkrétní lokalitu. Samostatně se posuzuje, zda je materiál odpadem a jaké předpisy se na nakládání vztahují.
 
+> **Modelový příklad** Soused hlásí prašnost, i když se na hromadě právě nepracuje. V době stížnosti projíždějí auta přes nános jemného materiálu u váhy. Zaznamenejte stav vozovky a směr větru. První opatření pak můžete vyzkoušet přímo na této trase.
+
 ## Kdy prověřit stávající povolení
 
 Přesun deponie, změna materiálu nebo zvětšení plochy mohou ovlivnit podmínky ochrany ovzduší. Podobně může mít význam intenzivnější doprava či doplnění drcení a třídění.

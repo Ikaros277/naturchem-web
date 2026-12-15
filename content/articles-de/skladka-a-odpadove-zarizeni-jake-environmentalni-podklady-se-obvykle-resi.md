@@ -18,6 +18,8 @@ Das Abfallgesetz verlangt grundsätzlich die Genehmigung der Regionalbehörde f�
 
 Annahme, Kapazität und Behandlung müssen zur tatsächlichen Tätigkeit passen.
 
+> **Fallbeispiel (fiktiv)** Bisher wurde Abfall nur gelagert. Ergänzen Sie die geplante Zerkleinerung samt Standort und Kapazität im Fließbild und vergleichen Sie den Ablauf mit der Genehmigung.
+
 ## Weitere Anforderungen
 
 | Bereich | Möglicher Bezug |

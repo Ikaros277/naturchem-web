@@ -32,6 +32,8 @@ Může se týkat nové výrobní haly, rozšíření technologie, skladu, energe
 
 JES nahrazuje **konkrétní správní úkony**, jejichž výčet je součástí stanoviska. Stavební povolení, samostatné provozní povolení zdroje ovzduší nebo integrované povolení mají vlastní účel a režim. Také stanovisko KHS k ochraně veřejného zdraví se řeší podle příslušných předpisů.
 
+> **Modelový příklad** Přístavba haly se vejde na zpevněnou plochu, nová přípojka ale vede přes sousední parcelu. Do situace pro posouzení JES vyznačte i trasu přípojky a přístup pro stavbu.
+
 ## Proč je důležitý skutečný provoz
 
 U výrobní stavby záleží na technologii, kapacitě, používaných látkách, dopravě a provozní době. Tyto informace určují potřebnost odborných studií a případných opatření.

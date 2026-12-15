@@ -29,6 +29,8 @@ Kontrola se může týkat používané technologie a surovin, emisí, funkce fil
 
 Dokumenty musí umožnit jednoznačné přiřazení ke zdroji a výduchu. U většího areálu je užitečné jednotné označení technologie v rozhodnutích, protokolech i evidenci.
 
+> **Modelový příklad** Inspektor se ptá na výduch označený V3. V provozním deníku obsluha píše „malá kabina“. Přidejte do schématu obě označení, aby bylo možné spojit konkrétní záznam o provozu s protokolem z měření.
+
 ## Kde vznikají nesoulady
 
 Při postupné modernizaci se může změnit filtr, surovina nebo kapacita, zatímco starší povolení popisuje původní zařízení. Podobně mohou chybět návazné změny [provozního řádu](/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/) a rozsahu měření.

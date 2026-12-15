@@ -22,6 +22,8 @@ U nové investice se nejprve ověří zařazení podle přílohy č. 1 zákona �
 
 Při nejasném rozsahu lze využít předběžnou informaci příslušného úřadu. Ta pomůže upřesnit potřebné náležitosti pro konkrétní záměr.
 
+> **Modelový příklad** Výrobce rozšiřuje povrchovou úpravu dílů. V projektu už je nová vana, v bilanci vody ale zůstala jen původní linka. Před předáním žádosti porovnejte označení van ve výkresu se seznamem odběrů a s odtoky do čistírny.
+
 ## Jaké oblasti se hodnotí
 
 | Oblast | Význam pro budoucí provoz |

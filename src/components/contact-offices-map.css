@@ -286,10 +286,37 @@
   background: #e8eef4;
 }
 
+.contact-hero-map:has(.contact-offices-map-placeholder) { height: auto; }
 .contact-hero-map .contact-offices-map-placeholder {
-  height: 100%;
+  min-height: 420px;
+  gap: .55rem;
   align-content: center;
+  background: linear-gradient(130deg, #f8fbfb, #e6f0ef);
 }
+.contact-hero-map .office-overview {
+  width: 100%;
+  height: 112px;
+  color: #133e46;
+}
+.contact-hero-map .contact-offices-map-placeholder-list { gap: 0; }
+.contact-hero-map .contact-offices-map-placeholder-list li {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 7rem);
+  grid-template-areas: "office link" "address link";
+  gap: 0 .65rem;
+  padding-block: .35rem;
+  border-top: 1px solid #cbdcdb;
+}
+.contact-hero-map .contact-offices-map-placeholder-list strong { grid-area: office; }
+.contact-hero-map .contact-offices-map-placeholder-list span { grid-area: address; }
+.contact-hero-map .contact-offices-map-placeholder-list a {
+  grid-area: link;
+  align-self: center;
+  justify-self: end;
+  text-align: right;
+  font-size: .83rem;
+  color: #15574b;
+}
+
 
 .page-hero-band .contact-hero-map .contact-offices-map-placeholder-manage {
   color: #174f42;
@@ -304,6 +331,7 @@
   }
 
   .contact-hero-map {
+    min-height: 0;
     height: auto;
   }
 

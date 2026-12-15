@@ -16,6 +16,55 @@ type ArchivedPractice = ServiceEvidence & {
  * A prepared application is not an authority's approval; historic documents are not current guidance.
  */
 export const archivedPractice = {
+  hallLighting: {
+    id: "osvetleni-hala-kolaudace", slug: "mereni-osvetleni",
+    title: "Výrobní hala před instalací strojů",
+    summary: "Před kolaudací nové haly jsme měřili umělé osvětlení v době, kdy uvnitř ještě nestály svářečské stroje. Podle projektu a po domluvě s vedoucím provozu jsme určili, kde bude stát obsluha.",
+    output: "Protokol o měření umělého osvětlení jako podklad ke kolaudaci.",
+    operationType: "Jihočeský kraj, 2015", tags: ["Osvětlení", "Kolaudace"], contactService: "Měření osvětlení"
+  },
+  newsstand: {
+    id: "osvetleni-prodejna-tisku", slug: "mereni-osvetleni",
+    title: "Prodejna tisku s obslužným pultem",
+    summary: "Před kolaudací prodejny tisku jsme zvlášť posoudili osvětlení pracovišť a průchodů. U obsluhy jsme měřili ve výšce pracovní plochy, v průchodech těsně nad podlahou.",
+    output: "Protokol s rozlišením pracovních míst a průchodů.",
+    operationType: "Jihočeský kraj, 2024", tags: ["Osvětlení", "Prodejna"], contactService: "Měření osvětlení"
+  },
+  grocery: {
+    id: "osvetleni-samoobsluha", slug: "mereni-osvetleni",
+    title: "Samoobsluha při rozmísťování regálů",
+    summary: "Pro kolaudaci prodejny potravin potřeboval zákazník posoudit osvětlení prodejní plochy. Svítidla už byla v provozu, regály ještě neměly konečné rozmístění. Po setmění jsme změřili osvětlení ve 101 bodech.",
+    output: "Protokol s hodnocením prodejní plochy v době měření.",
+    operationType: "Kraj Vysočina, 2026", tags: ["Osvětlení", "Kolaudace"], contactService: "Měření osvětlení"
+  },
+  productionLighting: {
+    id: "osvetleni-vyroba-sklady", slug: "mereni-osvetleni",
+    title: "Kontrola osvětlení ve výrobě a ve skladu",
+    summary: "Ve čtyřech výrobních a skladovacích halách jsme po západu slunce ověřili intenzitu a rovnoměrnost osvětlení. Během měření se provoz omezil, aby lidé ani manipulační technika nestínili v místech měření.",
+    output: "Protokol s hodnocením osvětlení jednotlivých prostor.",
+    operationType: "Výroba a skladování, 2025", tags: ["Osvětlení", "Sklady"], contactService: "Měření osvětlení"
+  },
+  forestry: {
+    id: "lesni-provoz-hluk-vibrace", slug: "mereni-vibraci",
+    title: "Hluk a vibrace při těžbě a manipulaci se dřevem",
+    summary: "U dřevorubce jsme měřili vibrace přenášené na ruce při práci s motorovou pilou, u strojníka celkové vibrace na sedadle kolového nakladače. U obou profesí jsme měřili také hluk při běžné práci.",
+    output: "Samostatné protokoly o hluku na pracovištích a o vibracích.",
+    operationType: "Jihočeský kraj, 2026", tags: ["Kategorizace prací", "Vibrace", "Hluk"], contactService: "Měření vibrací"
+  },
+  stationNoise: {
+    id: "hluk-cerpaci-stanice", slug: "mereni-hluku",
+    title: "Hluk čerpací stanice u rušné silnice",
+    summary: "Čerpací stanice sousedila s rušnou silnicí. Abychom odlišili hluk vzduchotechniky od dopravy, měřili jsme na osmi místech po obvodu pozemku ve dne i v noci, vždy se zapnutou a vypnutou vzduchotechnikou.",
+    output: "Protokol s výsledky pro jednotlivá místa a oba režimy vzduchotechniky.",
+    operationType: "Čerpací stanice, 2025", tags: ["Hluk v okolí", "Vzduchotechnika"], contactService: "Měření hluku a akustika"
+  },
+  earthworks: {
+    id: "terenni-upravy-studie", slug: "hlukove-studie",
+    title: "Hluk a prašnost při navážení materiálu",
+    summary: "U plánovaných terénních úprav jsme do výpočtu hluku zahrnuli nákladní dopravu, rozhrnování i hutnění materiálu. V rozptylové studii jsme porovnali prašnost při běžném a maximálním provozu.",
+    output: "Hluková a rozptylová studie pro jeden záměr.",
+    operationType: "Terénní úpravy, 2026", tags: ["Hluková studie", "Rozptylová studie"], contactService: "Hlukové studie"
+  },
   recyclingDispersion: {
     id: "rozptyl-recyklace", slug: "rozptylove-studie",
     title: "Recyklační středisko — Jihočeský kraj, 2025",

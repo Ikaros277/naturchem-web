@@ -21,6 +21,8 @@ U konkrétní provozovny se posoudí, zda vzniká povinnost a zda lze využít z
 
 **Zjednodušené ohlášení stále znamená podat SPE.** Pro vykazovaný rok 2026 je jednou z uvedených možností provozovna s příslušnými kotli kódu 1.1 na plynná nebo kapalná paliva do **5 MW včetně**, pokud její složení splňuje podmínky pro tento rozsah. Další způsobilé zdroje uvádí [datový standard F_OVZ_SPE pro rok 2026](https://www.ispop.cz/wp-content/uploads/Popis_F_OVZ_SPE_2026_1.pdf) a příloha č. 11 vyhlášky. Pokud v provozovně přibude jiný vyjmenovaný zdroj, znovu ověřte, zda lze zjednodušené ohlášení použít.
 
+> **Modelový příklad** V září se měnil provozní čítač. Nový ukazuje jen hodiny od výměny. K ročnímu součtu dohledávejte také stav původního čítače na začátku roku a v den výměny.
+
 ## Kdy se údaje ohlašují
 
 Řádný termín je 31. března za předchozí kalendářní rok.

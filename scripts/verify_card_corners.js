@@ -59,7 +59,7 @@ const targets = {
     ".servicePhoto",
     ".studyGraphic",
     ".situation",
-    ".partnerRow",
+    ".audienceLink",
     ".articlePhoto"
   ],
   "src/components/service-detail.module.css": [
@@ -84,7 +84,7 @@ const targets = {
   "src/components/article-reading.module.css": [
     ".reading",
     ".summary",
-    ".reading :global(.article-body) blockquote",
+    ".reading :global(.article-body) :is(blockquote, :global(.article-example))",
     ".outlineDisclosure",
     ".outlineDisclosure summary:focus-visible"
   ],

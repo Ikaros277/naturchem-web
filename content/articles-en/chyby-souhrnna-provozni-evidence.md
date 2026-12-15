@@ -27,6 +27,8 @@ Under Czech air protection legislation, operators of listed stationary sources s
 
 The annual report describes actual activity. Any mismatch between the installation and its permit requires separate attention under the relevant procedure.
 
+> **Illustrative example** After a rebuild, the same outlet appears as V2 in a test report and E04 in the new drawing. Record the date of the change and cross-reference both names before adding up annual emissions.
+
 ## Measurement and annual emission quantities
 
 A one-off emission test describes particular operating conditions. Annual emission quantities also require operating information and an applicable determination method. Concentration, mass flow and annual tonnage have different meanings.

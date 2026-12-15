@@ -25,6 +25,8 @@ A written KHS request identifies what the Czech public health authority needs cl
 
 For example, KHS may ask for cold exposure at a loading point, while the relevant conditions are not available before the stated deadline. Contact the regional authority early with the existing evidence and the earliest suitable date. For job categorisation, check the measurement provider's relevant accreditation or authorisation under Section 38 of the Czech Public Health Protection Act. Commissioning a test does not extend an authority deadline.
 
+> **Illustrative example** KHS asks about night packing, but the report covers mornings. Document differences in running machinery and tasks before discussing whether the report applies.
+
 ## Appropriate scope
 
 A request for workplace evidence does not necessarily require every possible factor to be measured. The scope follows the actual tasks and the authority's requirements.

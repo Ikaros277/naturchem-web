@@ -18,6 +18,8 @@ The noise regulation defines how tonal noise is identified and treated in the re
 
 A tone should be established under the professional method. A subjective description alone does not determine the legal correction.
 
+> **Illustrative example** A fan whistles at low speed but not at full load. Record the controller setting when the whistle occurs so the technician can assess that mode.
+
 ## Common sources
 
 | Equipment | Possible operating influence |

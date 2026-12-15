@@ -20,6 +20,8 @@ U technologicky chlazeného prostoru je nízká teplota součástí výroby nebo
 
 Třída práce vyjadřuje energetickou náročnost činnosti. Kategorizace práce hodnotí její zdravotní rizika. Jde o rozdílné pojmy, které se při posouzení mohou uplatnit současně.
 
+> **Modelový příklad** Dva skladníci pracují ve stejné chladírně. Jeden po každém vychystání přechází do vytápěné expedice, druhý uvnitř provádí inventuru. Pro posouzení chladu zaznamenejte u každého i nejdelší souvislý pobyt uvnitř.
+
 ## Jaká opatření se řeší
 
 | Oblast | Co musí hodnocení zohlednit |

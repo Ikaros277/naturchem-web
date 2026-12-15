@@ -20,29 +20,38 @@ const situationPaths = [
 ] as const;
 const situationPhotoSizes = "(max-width: 359px) 90px, (max-width: 599px) 130px, (max-width: 767px) 240px, (max-width: 1023px) 100px, 153px";
 const copy = {
-  cs: { title: "Pro podniky, projektanty a ekology", kicker: "Spolupráce", needsTitle: "Měření a podklady podle situace", audiences: [
-    "Podniky a specialisté EHS / BOZP",
-    "Externí ekologové a environmentální firmy",
-    "Projektanti, investoři a veřejná správa"
-  ], partnerTitle: "Měření a podklady pro Vaše klienty", partnerLink: "Projednat spolupráci", partnerMessage: "Poptávka spolupráce pro klienta externího ekologa / environmentální firmy.\nPožadovaný rozsah a termín: ", items: [
+  cs: { kicker: "Spolupráce", needsTitle: "Měření a podklady podle situace", audiences: ["Podniky a BOZP","Externí ekologové","Projektanti a investoři"],
+    summaries: [
+      "Vyberte typ provozu a zjistěte, jaká měření připadají v úvahu.",
+      "Pro Vaše klienty zajistíme měření a připravíme podklady pro jednání s úřady.",
+      "Pro návrh stavby zpracujeme hlukovou či rozptylovou studii a podklady pro EIA."
+    ],
+    actions: ["Vybrat provoz","Podklady ke stavbě"],
+    partnerLink: "Projednat spolupráci", partnerMessage: "Poptávka spolupráce pro klienta externího ekologa / environmentální firmy.\nPožadovaný rozsah a termín: ", items: [
     ["Měření pro kolaudaci", "Protokoly podle projektu nebo požadavku úřadu."],
     ["Kategorizace prací", "Měření hluku, prachu a dalších faktorů práce."],
     ["Dokumentace k projektu", "Studie, posudky a EIA pro povolovací řízení."]
   ]},
-  en: { title: "For businesses, designers and environmental consultants", kicker: "Working with us", needsTitle: "Measurements and documents for your project", audiences: [
-    "Businesses and EHS specialists",
-    "Environmental consultants and service providers",
-    "Designers, investors and public authorities"
-  ], partnerTitle: "Measurements and documents for your clients", partnerLink: "Discuss cooperation", partnerMessage: "Cooperation inquiry for a client of an environmental consultant / service provider.\nRequired scope and deadline: ", items: [
+  en: { kicker: "Working with us", needsTitle: "Measurements and documents for your project", audiences: ["Businesses and EHS teams","Environmental consultants","Designers and investors"],
+    summaries: [
+      "Find measurements relevant to your type of operation.",
+      "We measure on your clients’ sites and prepare reports for the authorities.",
+      "We prepare noise and dispersion studies and EIA documentation for your project."
+    ],
+    actions: ["Explore industries","Project documentation"],
+    partnerLink: "Discuss cooperation", partnerMessage: "Cooperation inquiry for a client of an environmental consultant / service provider.\nRequired scope and deadline: ", items: [
     ["Building approval measurements", "Reports for your project or the authority's requirements."],
     ["Work categorisation", "Measurements of noise, dust and other workplace factors."],
     ["Project documentation", "Studies, expert reports and EIA for permitting."]
   ]},
-  de: { title: "Für Unternehmen, Planer und Umweltberater", kicker: "Zusammenarbeit", needsTitle: "Messungen und Unterlagen für Ihr Vorhaben", audiences: [
-    "Unternehmen und EHS-Fachkräfte",
-    "Externe Umweltberater und Umweltdienstleister",
-    "Planer, Investoren und öffentliche Verwaltung"
-  ], partnerTitle: "Messungen und Unterlagen für Ihre Kunden", partnerLink: "Zusammenarbeit besprechen", partnerMessage: "Anfrage zur Zusammenarbeit für einen Kunden eines Umweltberaters / Umweltdienstleisters.\nGewünschter Umfang und Termin: ", items: [
+  de: { kicker: "Zusammenarbeit", needsTitle: "Messungen und Unterlagen für Ihr Vorhaben", audiences: ["Betriebe und Arbeitsschutz","Externe Umweltberater","Planer und Investoren"],
+    summaries: [
+      "Welche Messungen passen zu Ihrem Betrieb? Wählen Sie Ihre Branche.",
+      "Wir messen bei Ihren Kunden vor Ort und erstellen Unterlagen für die Behörden.",
+      "Für Ihr Bauvorhaben erstellen wir Lärm- und Ausbreitungsstudien sowie UVP-Unterlagen."
+    ],
+    actions: ["Branche wählen","Bauunterlagen ansehen"],
+    partnerLink: "Zusammenarbeit besprechen", partnerMessage: "Anfrage zur Zusammenarbeit für einen Kunden eines Umweltberaters / Umweltdienstleisters.\nGewünschter Umfang und Termin: ", items: [
     ["Messungen zur Bauabnahme", "Protokolle nach Projekt oder Behördenvorgabe."],
     ["Arbeitskategorisierung", "Messungen von Lärm, Staub und weiteren Arbeitsplatzfaktoren."],
     ["Projektunterlagen", "Studien, Gutachten und UVP für Genehmigungen."]
@@ -54,24 +63,24 @@ export function HomeDemandPaths({ locale }: { locale: Locale }) {
   return (
     <section className={`${styles.section} ${styles.b2bSection}`} aria-labelledby="home-demand-paths-heading">
       <div className={styles.container}>
-        <header className={styles.b2bIntro}>
-          <span className={styles.b2bKicker}>{content.kicker}</span>
-          <h2 id="home-demand-paths-heading">{content.title}</h2>
-        </header>
+        <h2 className={styles.cooperationTitle} id="home-demand-paths-heading">{content.kicker}</h2>
         <ul className={styles.audienceList}>
-          {content.audiences.map((title, index) => (
-            <li key={title} className={styles.audienceItem} data-b2b-role={index === 0 ? "business_ehs" : index === 1 ? "environmental_partner" : "project_public_sector"}>
-              <span className={styles.audienceIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "audience-prumysl" : index === 1 ? "posudek" : "audience-investor"} size={30} /></span>
-              <strong className={styles.audienceTitle}>{title}</strong>
-            </li>
-          ))}
+          {content.audiences.map((title, index) => {
+            const partner = index === 1;
+            const target = partner ? contactCategoryUrl("nevim", content.partnerMessage)
+              : index === 0 ? "/provozy-a-technologie" : "/pro-stavebni-firmy";
+            return (
+              <li key={title} className={styles.audienceItem} data-b2b-role={index === 0 ? "business_ehs" : partner ? "environmental_partner" : "project_public_sector"}>
+                <a className={styles.audienceLink} href={localizeHref(target, locale)} data-b2b-audience={partner ? "environmental_partner" : undefined}>
+                  <span className={styles.audienceIcon} aria-hidden="true"><ServiceIcon icon={index === 0 ? "audience-prumysl" : partner ? "posudek" : "audience-investor"} size={38} /></span>
+                  <strong className={styles.audienceTitle}>{title}</strong>
+                  <span className={styles.audienceSummary}>{content.summaries[index]}</span>
+                  <span className={styles.audienceAction}>{partner ? content.partnerLink : content.actions[index === 0 ? 0 : 1]}</span>
+                </a>
+              </li>
+            );
+          })}
         </ul>
-        <div className={styles.partnerRow}>
-          <span>{content.partnerTitle}</span>
-          <a className={styles.partnerLink} href={localizeHref(contactCategoryUrl("nevim", content.partnerMessage), locale)} data-b2b-audience="environmental_partner">
-            {content.partnerLink}
-          </a>
-        </div>
       </div>
     </section>
   );

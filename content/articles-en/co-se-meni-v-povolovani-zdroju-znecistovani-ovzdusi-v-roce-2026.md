@@ -22,6 +22,8 @@ A separate transitional deadline, 1 March 2027, concerns applications to amend p
 
 **Add the testing notice to your operating calendar.** Since 2026 the operator files the date of the statutory one-off test through ISPOP. The authorised tester reports the results. Separately, where the 2025 amendment requires a permit-content update, check the **1 March 2027** deadline and which conditions actually need amendment. For a new development in 2027, review the procedure and transition under [Articles LXVIII and LXIX of Act No. 215/2026](https://e-sbirka.gov.cz/sb/2026/215).
 
+> **Illustrative example** A paint shop receives a revised permit but its testing calendar still lists the old outlets. Match the permit entries to the current outlets and latest reports to spot gaps in the calendar.
+
 ## What may affect your operation
 
 | Issue | Potential consequence |

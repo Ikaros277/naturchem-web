@@ -39,6 +39,8 @@ Some sources qualify for calculation instead. The existence of an emission facto
 
 If there is no permit, first determine whether the source is listed under Czech law. The design capacity, process and exhaust arrangement help establish that. A test does not substitute for a permit that the law requires.
 
+> **Illustrative example** The last report predates a boiler and flue replacement. Match the equipment and outlet identifiers to the current permit and installation before reusing the old test schedule.
+
 ## Common operational questions
 
 A new filter or changed fuel may affect the required evidence. Backup installations have specific conditions that need separate assessment.

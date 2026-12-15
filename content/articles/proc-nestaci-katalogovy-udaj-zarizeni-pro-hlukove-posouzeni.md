@@ -23,6 +23,8 @@ Při výběru ventilátoru, chlazení nebo kompresoru je hlučnost důležitým 
 
 Výrobce může uvádět tlak v určité vzdálenosti, výkon celého zařízení nebo údaj pro jednotlivou část. Provozovatel potřebuje znát význam údaje při porovnání nabídek. Jeho odborné použití ve studii řeší zpracovatel.
 
+> **Modelový příklad** U prvního ventilátoru dodavatel uvádí hladinu akustického výkonu, u druhého hladinu akustického tlaku ve třech metrech. Pro srovnání si vyžádejte od obou výrobců stejnou veličinu při požadovaném průtoku.
+
 ## Co ovlivní skutečný dopad
 
 Poloha u fasády, střešní umístění nebo uzavřený dvůr mohou měnit šíření hluku. Důležité jsou okolní stavby, směrovost zařízení a souběh dalších zdrojů.

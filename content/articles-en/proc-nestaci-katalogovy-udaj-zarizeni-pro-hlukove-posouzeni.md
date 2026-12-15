@@ -20,6 +20,8 @@ A pressure value should therefore include the relevant distance and conditions. 
 
 For procurement, ask for the A-weighted **sound power level (LWA)** in each proposed operating mode. If the supplier provides **A-weighted sound pressure (LpA)**, ask at which distance, position and conditions it was determined. An identical value in dB(A) can describe a different quantity or operating condition, so compare like with like before selecting equipment.
 
+> **Illustrative example** One fan sheet lists sound power, the other sound pressure three metres away. Ask both suppliers for the same quantity at the design airflow.
+
 ## What affects the site result
 
 | Feature | Why it matters |

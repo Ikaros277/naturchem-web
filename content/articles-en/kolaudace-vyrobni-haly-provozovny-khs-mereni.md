@@ -26,6 +26,8 @@ Before a production hall or workplace is brought into use, the investor may need
 
 There is no universal set of measurements for every hall.
 
+> **Illustrative example** Approval depends on noise from night dispatch. A daytime visit finds closed doors and no trucks. Agree how the test can cover arrivals, loading and departures.
+
 ## Suitable timing
 
 Lighting can generally be assessed once the system and workplaces are complete. Czech workplace rules also contain a conditional exemption from verifying artificial lighting by measurement; its applicability depends on the design calculation and correspondence with the installation. The [workplace lighting guide](/en/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) explains which details to compare when the lighting design and installation are ready.

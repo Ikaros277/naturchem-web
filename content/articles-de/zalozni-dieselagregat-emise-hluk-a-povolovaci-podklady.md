@@ -18,6 +18,8 @@ Elektrische Leistung und Feuerungswärmeleistung unterscheiden sich. Quellencode
 
 Reservezweck beseitigt nicht sämtliche Genehmigungspflichten. Ausnahmen setzen die Erfüllung aller einschlägigen Bedingungen voraus.
 
+> **Fallbeispiel (fiktiv)** Das Notstromaggregat steht hinter einer Mauer, der Auspuff endet darüber. Tragen Sie für die Lärmprüfung Höhe und Ausrichtung zu den Fenstern ein.
+
 ## Lärm und Standort
 
 | Merkmal | Mögliche Wirkung |

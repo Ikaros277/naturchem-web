@@ -18,6 +18,8 @@ A general dust result may not describe every relevant metal or process-generated
 
 Extraction near the task, its condition and the surrounding work layout influence exposure. Nearby employees may also be affected.
 
+> **Illustrative example** A welder alternates between mild and stainless steel. Only mild steel is scheduled on the proposed test day. Share the stainless job frequency and consumables with the laboratory in advance.
+
 ## Air-source duties in Czechia
 
 Welding operations can fall within a listed-source category according to the applicable electrical-input and activity conditions. Source classification and any aggregation must be checked for the installation.

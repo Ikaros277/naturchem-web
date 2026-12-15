@@ -24,6 +24,8 @@ Changes to the Czech Air Protection Act and implementing rules affect some sourc
 
 The duties do not apply uniformly to every plant.
 
+> **Illustrative example** One site installed dust extraction, another changed fuel. Match the current permit and source list to each address before reviewing amendments.
+
 ## Transitional dates
 
 For existing installations newly brought into listed-source regulation, the transitional permit-application deadline was **1 March 2026**. A separate **1 March 2027** deadline applies to specified permit-content amendments. The overview of [changes to air permitting](/en/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/) explains which route applies to existing plants.

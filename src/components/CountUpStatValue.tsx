@@ -52,7 +52,7 @@ export function CountUpStatValue({ value }: Props) {
     const visible = visibleRef.current;
 
     if (!element || !visible || !parsed || parsed.target <= 0) return;
-    visible.textContent = value;
+    visible.dataset.number = value;
 
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
@@ -66,7 +66,7 @@ export function CountUpStatValue({ value }: Props) {
 
       hasStarted = true;
       const duration = 1500;
-      visible.textContent = formatValue(0, parsed);
+      visible.dataset.number = formatValue(0, parsed);
 
       const startedAt = performance.now();
       let lastPaint = 0;
@@ -79,7 +79,7 @@ export function CountUpStatValue({ value }: Props) {
         // Flooring also keeps small values (e.g. 36) counting until the end.
         if (now - lastPaint >= 32 || progress === 1) {
           const text = progress === 1 ? value : formatValue(parsed.target * easedProgress, parsed);
-          if (visible.textContent !== text) visible.textContent = text;
+          if (visible.dataset.number !== text) visible.dataset.number = text;
           lastPaint = now;
         }
 
@@ -118,13 +118,8 @@ export function CountUpStatValue({ value }: Props) {
 
   return (
     <span ref={elementRef} className={`stat-value ${styles.value}`}>
-      <span className={styles.reserve} aria-hidden="true">
-        {value}
-      </span>
-      <span ref={visibleRef} className={styles.visible} aria-hidden="true">
-        {value}
-      </span>
-      <span className="sr-only">{value}</span>
+      <span className={styles.reserve}>{value}</span>
+      <span ref={visibleRef} className={styles.visible} data-nosnippet="" aria-hidden="true" />
     </span>
   );
 }

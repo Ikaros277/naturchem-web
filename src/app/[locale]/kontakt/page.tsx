@@ -34,6 +34,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 const companyOffices = getCompanyOffices();
+const localNoisePages: Record<string, string> = {
+  "České Budějovice": "/mereni-hluku-ceske-budejovice/",
+  "Havlíčkův Brod": "/mereni-hluku-havlickuv-brod/",
+  "Praha 5": "/mereni-hluku-praha/"
+};
 const primaryPhoneHref = `tel:${company.phones[0].replaceAll(" ", "")}`;
 
 export default async function Page({ params }: PageProps) {
@@ -149,6 +154,11 @@ export default async function Page({ params }: PageProps) {
                     <span>
                       {office.street}, {office.postalCode} {office.city}
                     </span>
+                    {locale === "cs" && localNoisePages[office.city] && (
+                      <a href={localNoisePages[office.city]}>
+                        Měření hluku – {office.city === "Praha 5" ? "Praha" : office.city}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>

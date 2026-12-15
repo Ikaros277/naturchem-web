@@ -25,6 +25,8 @@ The relevant source and pollutants determine the measurement requirements. The d
 
 Detailed dimensions and sampling arrangements belong to the professional design and measurement method, rather than a generic operator checklist.
 
+> **Illustrative example** A noise enclosure is added after the stack platform is designed. Overlay the drawings before fabrication to check access to the sampling ports with the enclosure fitted.
+
 ## Permit and commissioning
 
 Czech air legislation and the permit determine whether and when authorised measurement is required. The test needs a suitable operating state after installation.

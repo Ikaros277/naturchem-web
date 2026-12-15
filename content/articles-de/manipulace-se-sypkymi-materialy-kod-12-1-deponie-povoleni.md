@@ -20,6 +20,8 @@ Entscheidend ist der für dieselbe Tätigkeit vorgesehene Bereich. Klären Sie b
 
 *Ist heute nur ein Teil des Schüttgutplatzes belegt,* ermitteln Sie die gesamte für aktive Handhabung und Lagerung vorgesehene Fläche einschließlich saisonal genutzter Teile. Flächen ausschließlich für Material in Behältern sind getrennt zu betrachten. Ist die Auslegung in den Projektunterlagen nicht bestimmbar, nennt der [MŽP-Hinweis](https://mzp.gov.cz/system/files/2026-03/OOO_sdeleni_12_1_20260206.pdf) andere Unterlagen wie Karten oder die genehmigte Kapazität.
 
+> **Fallbeispiel (fiktiv)** Im Winter ist nur eine Ecke des Lagerplatzes belegt. Kennzeichnen Sie die geplante Lagerfläche im maßstäblichen Plan, statt sie aus einem Winterfoto abzuleiten.
+
 ## Bestehende Betriebe und Fristen
 
 Für bestehende, neu gelistete Quellen endete die Übergangsfrist für den Genehmigungsantrag am 1. März 2026. Eine noch ungeklärte Genehmigungslage ist zu bearbeiten. Zum weiteren Genehmigungsverfahren: [Materiallager: Luft und Genehmigung](/de/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).

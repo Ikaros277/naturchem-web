@@ -31,6 +31,8 @@ In Czechia, the assessment follows the noise regulation and the protected space 
 
 *If the supplier proposes a different outdoor unit,* compare sound power for the intended modes, location and mounting against the design basis. Wall or roof mounting can introduce a structure-borne path. Confirm whether the noise study covers the substitution and what evidence is required for Czech occupancy approval (*kolaudace*). Contractual handover is a separate matter. For equipment with a distinct tone, see how to interpret [tonal noise in a Czech assessment](/en/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/).
 
+> **Illustrative example** The heat pump is quiet during handover but switches to a higher output overnight. Share the timer settings before the test so the technician can identify the relevant operating mode.
+
 ## Approval and later changes
 
 A study supports assessment of the design. Measurement after installation can be required by the authority or used to check the actual condition.

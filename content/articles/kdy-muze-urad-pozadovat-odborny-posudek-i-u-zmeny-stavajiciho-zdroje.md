@@ -16,6 +16,8 @@ Při rozšíření výroby nebo modernizaci technologie je potřeba posoudit vzt
 
 [Odborný posudek](/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/) hodnotí změnu z hlediska ochrany ovzduší. Jeho potřeba se odvíjí od zákonných pravidel a charakteru konkrétního řízení.
 
+> **Modelový příklad** Při výměně sušárny zůstane kapacita stejná, ale spaliny nově půjdou do jiného komína. Pošlete k posouzení obě schémata odvodu spalin. Z pouhého srovnání výkonů by tato změna nebyla patrná.
+
 ## Kdy se uplatní výjimka
 
 Podle § 11 odst. 7 zákona o ochraně ovzduší existuje výjimka pro změny povolení, při kterých nedochází k navýšení projektovaného výkonu či kapacity ani ke zvýšení emisí. **Výjimka se nevztahuje na stanovení technické podmínky provozu nahrazující specifický emisní limit.**

@@ -22,6 +22,8 @@ Emissions describe pollutants released by a source. Ambient-air concentrations d
 
 An emission limit and an ambient-air limit protect different aspects of air quality. Meeting one criterion does not establish the other automatically.
 
+> **Illustrative example** A filter outlet has been tested, yet residents report dust on windowsills when trucks leave. Map vehicle routes and wind direction before deciding where to investigate the dust.
+
 ## Why location matters
 
 The same emission quantity can affect surroundings differently depending on outlet height, buildings, terrain and weather. Nearby housing and existing background pollution also influence assessment of a proposed installation.

@@ -30,7 +30,7 @@ async function main() {
   assert.deepEqual(referencePhotographs.map(photo => photo.exampleId), expectedCases, "Only individually reviewed photo/case pairs, not thematic substitutions");
   assert.equal(new Set(referencePhotographs.map(photo => photo.exampleId)).size, count);
   assert.equal(new Set(referencePhotographs.map(photo => getReferencePhotographSources(photo).src)).size, count, "Different photographs of the described cases");
-  assert.equal(referenceExamples.length, 26, "The approved recycling project adds one case with two outputs; three plant protocols are still one client case");
+  assert.equal(referenceExamples.length, 33, "One case per project, including seven text-only additions");
   const ids = referencePhotographs.map(photo => photo.exampleId);
   const examplesById = getReferenceExamplesById();
   const regionalCases = new Map([["hala-pp", 2026], ["kovovyroba-vibrace", 2025]]);
@@ -113,10 +113,16 @@ async function main() {
   assert.ok(recycling.documented && overview.includes(recycling.title) && overview.includes(recycling.output));
   assert.ok(!ids.includes(recycling.id), "Do not attach an unrelated photograph to the approved text-only study case");
   assert.ok(overview.indexOf(recycling.title) < overview.indexOf(examplesById.get("rozptyl-kotelna").title), "The service-to-group link reveals the new matching case first");
-  const measuringSlugs = ["/sluzby/mereni-emisi", "/sluzby/pracovni-prostredi", "/sluzby/mereni-hluku", "/sluzby/mereni-vibraci", "/sluzby/mereni-diisokyanatu"];
-  const measuringCases = referenceExamples.filter(example => measuringSlugs.includes(example.href));
+  const textOnly = ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "lesni-provoz-hluk-vibrace", "hluk-cerpaci-stanice", "terenni-upravy-studie"];
+  for (const id of textOnly) {
+    const item = examplesById.get(id);
+    assert.ok(item?.documented && overview.includes(item.title) && overview.includes(item.output), id);
+    assert.ok(!ids.includes(id), "No unapproved photograph for " + id);
+  }
+  const measuringSlugs = ["/sluzby/mereni-osvetleni", "/sluzby/mereni-emisi", "/sluzby/pracovni-prostredi", "/sluzby/mereni-hluku", "/sluzby/mereni-vibraci", "/sluzby/mereni-diisokyanatu"];
+  const measuringCases = referenceExamples.filter(example => measuringSlugs.includes(example.href) && !textOnly.includes(example.id));
   assert.equal(measuringCases.length, count);
-  for (const example of measuringCases) assert.ok(ids.includes(example.id), "Every listed measuring case must have its reviewed representative photo");
+  for (const example of measuringCases) assert.ok(ids.includes(example.id), "Every featured measurement must have its reviewed representative photo");
   assert.ok(!examplesById.get("lak-automotive-emise").scope.includes("TZL"), "Do not add a particulate measurement not documented by the selected TOC case");
   assert.ok(examplesById.get("bps-serie-emise").scope.includes("v jedné"), "Two units at one site, not a fabricated multi-site series");
   assert.ok(examplesById.get("plyn-kotelna-emise").scope.includes("biomasu"), "Legacy stable ID is not evidence of gas fuel; use the actual biomass case");
@@ -149,6 +155,6 @@ async function main() {
   assert.ok(!source.includes("page-below-fold"), "Native deep links need stable layout, not one estimated-height giant gallery");
   const globalStyles = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8");
   assert.ok(globalStyles.includes(".reference-example-group .service-group-summary-title-row { padding-inline-end: 52px; }"), "Narrow mobile category titles reserve space for the disclosure toggle");
-  console.log("PASS photographic references: all 9 listed measuring cases have unique reviewed photographs, 17 compact study/document cases, no illustrative substitutions or unused exports; metadata-free responsive assets and contextual inquiries; " + bytes + " B storage");
+  console.log("PASS photographic references: 9 featured measuring cases have unique reviewed photographs, 24 compact text cases, no illustrative substitutions or unused exports; metadata-free responsive assets and contextual inquiries; " + bytes + " B storage");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

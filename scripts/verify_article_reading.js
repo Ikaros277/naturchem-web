@@ -45,6 +45,12 @@ for (const body of [
   'Text #poptavkovy-formular bez odkazu.',
 ]) assert.equal(renderArticleMarkdown(body).hasInquiry, false);
 assert.deepEqual(parsed.headings.map(h=>h.id),['kapitola-uvod','kapitola-caste-dotazy-s-odkazem-a-kodem','kapitola-caste-dotazy-s-odkazem-a-kodem-2','kapitola-dalsi-kapitola']);
+for (const [locale, label] of [['cs','Modelový příklad'], ['en','Illustrative example'], ['de','Fallbeispiel (fiktiv)']]) {
+  const example = renderToStaticMarkup(renderArticleMarkdown('> **' + label + '** Text.', locale).content);
+  assert.match(example, /class="article-example" role="note"/);
+  assert.ok(example.includes('<strong>' + label + '</strong> Text.'));
+}
+assert.match(renderToStaticMarkup(renderArticleMarkdown('> **Citace** Text.').content), /<blockquote>/);
 const rendered = renderToStaticMarkup(parsed.content);
 assert.doesNotMatch(rendered, /<h1\b/);
 assert.match(rendered, /class="article-inquiry-callout"/);

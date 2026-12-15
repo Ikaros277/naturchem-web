@@ -18,6 +18,8 @@ Aktueller Bescheid, Quellencode und Schadstoffe legen die relevanten Anforderung
 
 Technische Methode und Beurteilungsbedingungen bestimmt die autorisierte Messorganisation.
 
+> **Fallbeispiel (fiktiv)** Die Linie fährt nur freitags eine Charge. Geben Sie Beginn, Dauer und erwartete Auslastung an, damit das Messteam den Einsatz passend planen kann.
+
 ## Mitwirkung vor der Messung
 
 | Thema | Bedeutung |

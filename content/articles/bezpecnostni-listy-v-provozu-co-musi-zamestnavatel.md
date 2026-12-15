@@ -20,6 +20,8 @@ Povinnosti dodavatele při poskytování bezpečnostních listů upravuje člán
 
 Současně musí hodnotit zdravotní rizika práce. Podle nařízení vlády č. 361/2007 Sb. se u chemických látek posuzují jejich nebezpečné vlastnosti, úroveň a trvání expozice i účinnost ochranných opatření. Rozhodující je konkrétní práce: ruční nanášení, nástřik a zahřívání stejného výrobku mohou vytvářet rozdílné podmínky.
 
+> **Modelový příklad** Ve skladu mají list k odmašťovači, na lince se však používá varianta se stejnou značkou a dodatkem „Plus“. Porovnejte označení na kanystru s oddílem 1 listu. Při neshodě si od dodavatele vyžádejte list ke konkrétní variantě.
+
 ## Co z listu potřebujete pro provoz
 
 | Řešená situace | Užitečné části listu |

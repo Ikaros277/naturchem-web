@@ -24,6 +24,8 @@ U chemické povrchové úpravy připravte schéma linky a objemy technologickýc
 
 Pro zařazení je důležité vymezit zařízení včetně přímo spojených činností a posoudit příslušná pravidla sčítání.
 
+> **Modelový příklad** Galvanovna zvažuje další linku. Dodavatel uvádí jeden celkový objem všech van včetně oplachů. Vyžádejte si rozpis objemů podle funkce a připojte údaje za původní linku. Zpracovatel pak může určit, které vany do posouzení zahrnout.
+
 ## Co integrované povolení upravuje
 
 Povolení stanoví závazné podmínky ochrany životního prostředí pro zařízení jako celek. Nahrazuje příslušné složkové správní akty v rozsahu, který zákon a rozhodnutí vymezují.

@@ -18,6 +18,8 @@ REACH regelt die Bereitstellung von Sicherheitsdatenblättern durch Lieferanten 
 
 Die Gefährdungsbeurteilung berücksichtigt Stoffeigenschaften, Expositionsdauer und Schutzmaßnahmen. Spritzen, Streichen und Erwärmen desselben Produkts können unterschiedliche Belastungen verursachen. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
+> **Fallbeispiel (fiktiv)** In der Werkstatt steht ein Reiniger mit dem Zusatz „Plus“. Im Büro liegt das Blatt für die Standardversion. Vergleichen Sie vor der Unterweisung die Kennzeichnung am Kanister mit Abschnitt 1 des Sicherheitsdatenblatts.
+
 ## Informationen für den Betriebsalltag
 
 | Thema | Relevante Angaben |

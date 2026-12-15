@@ -37,6 +37,8 @@ Damaged containers, open handling or storage beside a work area can change expos
 | The new station is near a floor drain | Identify where it leads and review containment. Under [Section 39 of the Water Act](https://e-sbirka.gov.cz/sb/2001/254), larger-scale or higher-risk handling can trigger an emergency plan and further duties. |
 | Stock levels increase | Review the maximum inventory of relevant dangerous substances for the whole defined establishment under [Act No. 224/2015](https://e-sbirka.gov.cz/sb/2015/224), including applicable process and storage quantities. |
 
+> **Illustrative example** The stock list records 100 litres of cleaner, some in small containers at the line. Split quantities by location and check the labels at the point of use as well.
+
 ## What an assessment can clarify
 
 A review can identify relevant documentation, inconsistencies and the need for targeted workplace monitoring. Monitoring air alone does not evaluate every storage or skin-contact risk.

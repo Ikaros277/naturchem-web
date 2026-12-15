@@ -18,6 +18,8 @@ Source-code interpretations can be revised. For bulk-material activities under c
 
 Guidance written for a specific source type should not be applied automatically to unrelated equipment.
 
+> **Illustrative example** A quarry permit lists a crusher. A separate handling yard has been in use for years. Mark its intended use and design dimensions on the site plan for classification review.
+
 ## Main situations for operators
 
 | Situation | What needs clarification |

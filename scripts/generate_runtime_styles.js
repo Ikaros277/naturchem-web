@@ -87,8 +87,10 @@ function collectUsage(kind = "home") {
 function keepSelector(selector, usage) {
   // Negation and selector lists inside functions cannot be treated as simple
   // required classes. Escaped names and third-party runtime classes are retained.
-  if (/:not\(|:is\(|:where\(|:has\(|\\/.test(selector)) return true;
-  const classes = [...selector.matchAll(/\.([A-Za-z_][A-Za-z0-9_-]*)/g)].map(match => match[1]);
+  if (selector.includes("\\")) return true;
+  // Only test mandatory classes before the first function, never its arguments.
+  const required = selector.split(/:[\w-]+\(/, 1)[0];
+  const classes = [...required.matchAll(/\.([A-Za-z_][A-Za-z0-9_-]*)/g)].map(match => match[1]);
   return classes.every(name => usage.tokens.has(name)
     || usage.prefixes.some(prefix => name.startsWith(prefix))
     || /^(?:is-|tawk|leaflet-)/.test(name));

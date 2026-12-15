@@ -26,6 +26,8 @@ Tato lhůta není univerzální lhůtou pro každé překročení. Zařízení p
 
 **Potřebné oznámení, ochranné opatření ani omezení provozu se neodkládá až na výsledek opakovaného měření.** Konkrétní postup musí odpovídat danému zdroji a povolení. Související povinnosti: [Kontrola ČIŽP: ochrana ovzduší v provozu](/poradna/kontrola-cizp-ovzdusi/).
 
+> **Modelový příklad** V protokolu se nevyhovující výsledek týká druhé ze tří linek. V deníku údržby je ve stejnou dobu zaznamenaná porucha čištění filtru. Časovou shodu předejte při řešení příčiny jako podnět k prověření. Sama poruchu jako příčinu neprokazuje.
+
 ## Jak se vybírá náprava
 
 | Možná příčina | Zaměření řešení |

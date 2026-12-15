@@ -37,6 +37,8 @@ If a change warrants ordinary category 2, the 30 calendar days run from that cha
 
 Lighting requirements and assessment of visual strain are related but distinct. Lighting is not automatically a separate categorisation factor.
 
+> **Illustrative example** Two employees share the title “production worker”. One grinds welds, the other packs parts. Describe their shifts separately so the assessment can distinguish noise, dust and vibration exposure.
+
 ## Measurements and changes
 
 The Public Health Protection Act sets accreditation or authorisation requirements for measurements supporting the specified categories and changes. Some factors require other professional assessment. Before reusing an existing report, check what [the change in equipment or working arrangements](/en/poradna/kategorizace-praci-po-zmene-technologie-nove-mereni/) means for the categorisation.

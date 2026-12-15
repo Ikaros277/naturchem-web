@@ -30,6 +30,8 @@ Neue Maschinen, andere Rohstoffe oder versetzte Abluftstellen können Unterlagen
 
 Fehlende Aufzeichnungen, technische Mängel und Genehmigungsfragen benötigen unterschiedliche Lösungen.
 
+> **Fallbeispiel (fiktiv)** Die Inspektion fragt nach V3, im Betriebsbuch steht „kleine Kabine“. Beide Namen im Plan verbinden den Eintrag mit dem Messbericht.
+
 ## Überschreitung oder Störung
 
 Ungünstige Messergebnisse oder Ausfälle der Abgasreinigung können besondere Pflichten auslösen. Ursache, Bescheid und einschlägige Meldepflichten bestimmen die Reaktion. Eine allgemeine Frist für sämtliche Störungen wäre unzutreffend.

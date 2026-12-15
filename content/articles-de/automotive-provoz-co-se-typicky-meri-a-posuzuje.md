@@ -25,6 +25,8 @@ Der Arbeitgeber beurteilt die Exposition und beschafft die erforderlichen Unterl
 
 Sicherheitsdatenblätter informieren über Produktgefahren. Berücksichtigt werden außerdem Stoffe, die erst bei der Verarbeitung oder Erwärmung entstehen.
 
+> **Fallbeispiel (fiktiv)** Ein Zulieferer wechselt den Kleber an derselben Montagelinie. Vergleichen Sie beide Sicherheitsdatenblätter und halten Sie fest, wo Beschäftigte den Kleber mischen, auftragen und entfernen. Im Anlagenplan bleibt diese Änderung unsichtbar.
+
 ## Emissionen und Nachbarschaft
 
 Bei schadstofffreisetzenden Verfahren ist die Einstufung nach tschechischem Luftreinhalterecht zu prüfen. Gelistete stationäre Quellen benötigen eine Betriebsgenehmigung und müssen deren Bedingungen erfüllen. Maßgeblich sind Tätigkeit, Auslegungskapazität und einschlägige Zusammenrechnungsregeln.

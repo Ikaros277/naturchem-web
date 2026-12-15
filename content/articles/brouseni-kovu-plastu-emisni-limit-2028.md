@@ -18,6 +18,8 @@ Kód **4.13** označuje broušení kovů nebo plastů s celkovým **elektrickým
 
 Při kombinaci suchého a mokrého broušení popište jednotlivé technologie zvlášť. Samostatně posuďte také jiné činnosti, například tryskání nebo svařování. Každá může mít jiné zařazení a podmínky provozu.
 
+> **Modelový příklad** V dílně se brousí hliníkové odlitky a plastové díly. Odsávání vede do společného filtru. Pro posouzení zakreslete obě pracoviště, u každého uveďte materiál a způsob broušení. Ze štítku filtru tyto rozdíly nevyčtete.
+
 ## Emisní limit do a od roku 2028
 
 | Období | Limit TZL při suchém broušení |

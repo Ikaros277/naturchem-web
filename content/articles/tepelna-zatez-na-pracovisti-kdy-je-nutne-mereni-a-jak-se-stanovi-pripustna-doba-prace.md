@@ -30,6 +30,8 @@ Požadavky stanoví nařízení vlády č. 361/2007 Sb. Rozlišuje typy pracovi�
 
 Ochranné nápoje podle § 8 nařízení představují konkrétní ochranu před zátěží teplem. Jejich druh a množství se odvozují od stanovených podmínek. Zákoník práce ukládá zaměstnavateli poskytovat je bezplatně v rozsahu stanoveném prováděcím předpisem.
 
+> **Modelový příklad** U pece se střídají dva lidé. První vsázku připravuje opodál, druhý při odběru stojí u otevřených dvířek. Zapište délku a četnost jednotlivých cyklů pro každého zvlášť. Průměrná teplota haly rozdíl mezi jejich úkoly nevystihuje.
+
 ## Kdy potřebujete měření
 
 Měření může být potřebné pro hodnocení rizik, kategorizaci, stanovení pracovního režimu nebo doložení požadavku KHS. Smysl má i před investicí do chlazení: pomůže odlišit vliv sálání, teplého vzduchu a nedostatečné výměny vzduchu.

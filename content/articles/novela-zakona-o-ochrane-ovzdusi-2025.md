@@ -17,6 +17,8 @@ Novela č. 42/2025 Sb. změnila zákon o ochraně ovzduší a řadu povinností 
 
 Základem je **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Rozhodují technické parametry a projektovaná kapacita, u některých zařízení také pravidla sčítání. Od zařazení se odvíjí povolení provozu i navazující povinnosti.
 
+> **Modelový příklad** Podnik spravuje tři provozovny. U jedné přibylo odprášení, druhá změnila palivo a třetí je beze změny. Ke každé přiřaďte aktuální rozhodnutí a vlastní soupis zdrojů. Dotčené podmínky pak ověříte pro správnou adresu.
+
 ## Co se změnilo v povoleních
 
 Povolení vymezuje povolenou technologii, její kapacitu a závazné podmínky. Starší rozhodnutí je potřeba porovnat s novými požadavky a skutečným provozem, zejména po rozšíření výroby nebo změně filtrace.

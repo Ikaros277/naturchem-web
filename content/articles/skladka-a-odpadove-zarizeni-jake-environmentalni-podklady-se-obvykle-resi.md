@@ -19,6 +19,8 @@ Zákon č. 541/2020 Sb. stanoví pro zařízení ke skladování, sběru, úprav
 
 Pro běžný provoz jsou důležité zejména povolené druhy odpadů, kapacita, technologie a podmínky přijímání a nakládání s odpady. Záznamy o provozu umožňují doložit, že skutečná činnost těmto podmínkám odpovídá.
 
+> **Modelový příklad** Zařízení dosud přijatý odpad jen shromažďovalo. Nově ho má před odvozem drtit. Vyznačte v popisu toku materiálu nový krok, jeho kapacitu a místo. Podle toho lze porovnat zamýšlenou činnost s povoleným rozsahem.
+
 ## Které další oblasti se posuzují
 
 | Oblast | Význam pro provozovatele |

@@ -30,6 +30,8 @@ Zařízení pro větrání a vytápění se posuzují také v příslušných si
 
 Údaj výrobce je důležitým vstupem. Jeho význam závisí na tom, jaká veličina byla uvedena a pro jaké podmínky platí.
 
+> **Modelový příklad** Při přejímce běží tepelné čerpadlo v tichém režimu. Časový program ho ale během noci přepíná na vyšší výkon. Před měřením předejte technikovi i časový program, aby s Vámi vybral odpovídající režim.
+
 ## Před instalací pomůže studie
 
 Hluková studie může porovnat polohy jednotky, vhodné modely a účinek opatření. Je užitečná zejména při blízkosti obytné zástavby, více jednotkách nebo nočním chodu. Její potřebu může upřesnit také požadavek příslušného úřadu.

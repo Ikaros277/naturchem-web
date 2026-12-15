@@ -18,6 +18,8 @@ The Waste Act generally requires regional-authority permission for the specified
 
 Waste acceptance, capacity and permitted treatment must correspond to the actual activity.
 
+> **Illustrative example** A site plans to crush waste it previously only stored. Add the crusher, location and capacity to the flow diagram and compare the revised operation with the permit.
+
 ## Related requirements
 
 | Area | Possible relevance |

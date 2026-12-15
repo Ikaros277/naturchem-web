@@ -22,6 +22,8 @@ A new line, material or shift pattern can affect both permits and employee expos
 | Night working | Environmental noise and transport |
 | New task | Exposure and job categorisation |
 
+> **Illustrative example** An extra shift leaves equipment unchanged but extends deliveries into the night. Update the transport schedule as well as line operating hours when reviewing the change.
+
 ## Air protection and health
 
 Listed-source permits cover defined conditions. The need for expert reports, dispersion studies or measurements depends on the actual modification and applicable exceptions.

@@ -246,8 +246,26 @@ const de: Blocks = {
 
 const blocks: Record<Locale, Blocks> = { cs, en, de };
 
-export function getLandingBlocks(locale: Locale): Blocks {
-  return blocks[locale];
+const measurementTerms = {
+  cs: {
+    hluk: ["Cenu ovlivňuje počet měřicích míst a to, zda měříme ve dne, v noci nebo v obou obdobích.", "Popište, odkud hluk přichází, kdy je slyšet a koho ruší. Podle toho s Vámi vybereme místa a dobu měření."],
+    pracovni: ["Nabídku připravíme podle počtu pracovišť, směn a faktorů, které potřebujete posoudit.", "Uveďte, jaké činnosti lidé na pracovištích vykonávají a jak dlouho. Máte-li zadání od úřadu, přiložte ho k poptávce."]
+  },
+  en: {
+    hluk: ["The quote depends on the number of measurement points and whether testing is needed during the day, at night or both.", "Tell us where the noise comes from, when it occurs and who hears it. We will agree on suitable locations and times with you."],
+    pracovni: ["We base our quote on the workstations, shifts and factors to be assessed.", "Describe the tasks at each workstation and how long they take. Include any instructions from the authority."]
+  },
+  de: {
+    hluk: ["Der Preis hängt von der Anzahl der Messorte und davon ab, ob wir tagsüber, nachts oder in beiden Zeiträumen messen.", "Woher kommt der Lärm, wann tritt er auf und wen stört er? Danach wählen wir mit Ihnen Messorte und Messzeiten aus."],
+    pracovni: ["Wir kalkulieren das Angebot anhand der Arbeitsplätze, Schichten und zu untersuchenden Faktoren.", "Beschreiben Sie die Tätigkeiten und ihre Dauer je Arbeitsplatz. Fügen Sie gegebenenfalls die Vorgaben der Behörde bei."]
+  }
+} as const;
+
+export function getLandingBlocks(locale: Locale, topic?: LandingTopic): Blocks {
+  const base = blocks[locale];
+  if (topic !== "hluk" && topic !== "pracovni") return base;
+  const [price, scope] = measurementTerms[locale][topic];
+  return { ...base, price: { ...base.price, text: price }, scope: { ...base.scope, text: scope } };
 }
 
 export function getLandingTopic(slug: string): LandingTopic | undefined {

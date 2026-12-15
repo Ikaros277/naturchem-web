@@ -28,6 +28,8 @@ Zákonné vykazování udržitelnosti má vlastní pravidla pro okruh povinných
 
 Samostatným režimem je EU ETS pro činnosti zahrnuté do obchodování s emisními povolenkami. Firemní uhlíková stopa pro zákazníka a emisní výkaz zařízení v EU ETS mají odlišný účel i pravidla.
 
+> **Modelový příklad** Odběratel chce údaj na tisíc výlisků. Závod zná roční spotřebu elektřiny za dvě haly, ve kterých vyrábí různé díly. Ujasněte si s odběratelem, které fáze výroby zahrnout. Pro přiřazení spotřeby konkrétnímu dílu pak můžete využít záznamy o výrobních dávkách a podružné měření.
+
 ## Co znamenají Scope 1, 2 a 3
 
 Metodiky [GHG Protocol](https://ghgprotocol.org/corporate-standard) rozlišují tyto oblasti:

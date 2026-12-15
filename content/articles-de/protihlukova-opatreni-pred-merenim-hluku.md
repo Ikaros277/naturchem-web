@@ -29,6 +29,8 @@ Eine Studie kann Maßnahmen für definierte Betriebszustände vergleichen. Messu
 
 Arbeitsplatz- und Umgebungslärm haben in Tschechien unterschiedliche Kriterien. Nachbarschaftsschutz und Gehörschutz in der Halle verfolgen deshalb nicht dieselbe Aufgabe.
 
+> **Fallbeispiel (fiktiv)** Die geplante Wand endet unterhalb des Dachauslasses. Vergleichen Sie vor der Bestellung ihre Wirkung mit einer Maßnahme direkt am Auslass.
+
 ## Investitionen gezielt einsetzen
 
 Bei mehreren Quellen kann die Minderung eines unbedeutenden Beitrags den Gesamtpegel kaum verändern. Die Ermittlung maßgeblicher Quellen hilft bei der Auswahl.

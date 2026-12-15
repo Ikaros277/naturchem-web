@@ -24,6 +24,8 @@ The appropriate route depends on the project stage and whether the information r
 
 For assessments begun on or after that date, the revised last sentence of Section 9a(1) allows the EIA opinion to replace the specific nature-conservation consents for an intervention in a significant landscape feature or a change to landscape character, where required. Identify other permits and supporting documents separately with the project team.
 
+> **Illustrative example** After the EIA, the entrance moves closer to housing. Show both routes on one plan to identify conclusions that relied on the original traffic layout.
+
 ## The investor's main decisions
 
 | Situation | What matters |

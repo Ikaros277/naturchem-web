@@ -1,4 +1,5 @@
 import { preload } from "react-dom";
+import { dutyGuidePath } from "@/lib/duty-guide-path";
 
 import { HomeHeroShell } from "@/components/HomeHeroShell";
 import { HomeLcpPhoto } from "@/components/HomeLcpPhoto";
@@ -45,6 +46,18 @@ export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credent
     >
       <h1>{title}</h1>
       <p className={styles.heroLead}>{lead}</p>
+      {locale === "cs" ? (
+        <a className={styles.guideLink} href={dutyGuidePath}>
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m17 7-3 7-7 3 3-7Z" strokeLinejoin="round"/><path d="m10 10 4 4"/>
+          </svg>
+          Zjistit své povinnosti
+          <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <path d="M2 10h15m-6-6 6 6-6 6" />
+          </svg>
+        </a>
+      ) : null}
     </HomeHeroShell>
   );
 }

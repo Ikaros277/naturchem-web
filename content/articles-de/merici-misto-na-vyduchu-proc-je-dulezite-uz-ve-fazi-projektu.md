@@ -25,6 +25,8 @@ Quelle und Schadstoffe bestimmen die Messanforderungen. Projektplaner und Messor
 
 Detaillierte Abmessungen gehören zur Fachplanung und Messmethode. Sie lassen sich nicht für sämtliche Anlagen in einer allgemeinen Checkliste festlegen.
 
+> **Fallbeispiel (fiktiv)** Nach der Messbühne wird eine Schallschutzhaube geplant. Legen Sie beide Zeichnungen vor der Fertigung übereinander und prüfen Sie den Zugang zu den Messöffnungen.
+
 ## Genehmigung und Inbetriebnahme
 
 Tschechisches Luftreinhalterecht und Bescheid bestimmen, ob und wann autorisierte Messungen erforderlich sind. Nach der Installation wird ein geeigneter Betriebszustand benötigt.

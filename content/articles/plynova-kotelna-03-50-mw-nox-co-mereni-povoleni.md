@@ -22,6 +22,8 @@ Rozhodnutí stanoví povolený zdroj a závazné podmínky, například palivo, 
 
 Rozsah odborných příloh závisí na příkonu, palivu a druhu řízení. Například u spalovacích zdrojů výlučně na zemní plyn do 5 MW včetně zákon obsahuje výjimku z povinnosti předložit odborný posudek. Potřebu dalších příloh je potřeba posoudit samostatně.
 
+> **Modelový příklad** Nový kotel se má zapojit ještě před demontáží starého. Uveďte, zda v přechodném období poběží oba, a přiložte termín odpojení původního kotle. Přechodné zapojení se může lišit od konečného projektu.
+
 ## Co se mění při rekonstrukci
 
 | Připravovaná změna | Co je vhodné vyjasnit před realizací |

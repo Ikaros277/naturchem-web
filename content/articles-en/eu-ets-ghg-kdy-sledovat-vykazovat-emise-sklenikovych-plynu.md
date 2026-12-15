@@ -22,6 +22,8 @@ A covered installation needs the relevant permit and an approved monitoring plan
 
 In the Czech regime, the emissions report and verification evidence are submitted to MŽP by **15 March of the following year**. Operators subject to allowance surrender fulfil that obligation by **30 September**. Certain municipal-waste combustion installations have a monitoring, reporting and verification regime distinct from full allowance surrender.
 
+> **Illustrative example** A July meter replacement leaves six months missing from the annual export. Recover the old meter’s final reading and the new meter’s initial reading from the handover record and reconcile both series.
+
 ## Changes and customer requests
 
 A new boiler, fuel change or revised metering arrangement can affect the monitoring plan. Maintaining consistent consumption records helps the annual reporting and verification process.

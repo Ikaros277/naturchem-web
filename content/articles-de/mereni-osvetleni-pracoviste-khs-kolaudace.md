@@ -18,6 +18,8 @@ Eine Lichtberechnung beschreibt die vorgesehene Anordnung. Leuchtentypen, Positi
 
 Unterschiedliche Tätigkeiten können verschiedene Bedingungen benötigen. Ein Hallenmittelwert beschreibt nicht jeden Prüfplatz oder Maschinenstandort.
 
+> **Fallbeispiel (fiktiv)** Beim Einbau wird eine andere Leuchte verwendet. Halten Sie Typ und tatsächliche Anordnung für die Beurteilung vor Ort fest.
+
 ## Wann eine Überprüfung relevant ist
 
 Nach § 45a Abs. 4 der tschechischen Regierungsverordnung Nr. 361/2007 wird die elektrische Beleuchtung nach der Ausführung grundsätzlich durch Messung geprüft. Von dieser Messung kann abgesehen werden, wenn **beide** Voraussetzungen vorliegen:

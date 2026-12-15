@@ -7,7 +7,7 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 
 // Static navigation does not need a hydrated router instance for each card.
 for (const file of [
-  "src/app/[locale]/page.tsx", "src/components/HomeHeroShell.tsx",
+  "src/app/[locale]/page.tsx", "src/components/HomeHeroShell.tsx", "src/components/HomeHeroSection.tsx",
   "src/components/HomeServiceIndex.tsx", "src/components/HomeDemandPaths.tsx",
   "src/components/HomePoradnaStrip.tsx", "src/components/Footer.tsx",
   "src/components/ServiceDetailLayout.tsx", "src/components/FaqAccordionList.tsx"
@@ -27,7 +27,7 @@ assert.match(css, /contain-intrinsic-block-size:\s*auto/);
 assert.doesNotMatch(css, /\.hero\s*\{[^}]*content-visibility/, "Do not delay the LCP hero");
 assert.match(css, /\.stat\s*\{[^}]*contain:\s*layout style/, "Keep counter layout work local");
 assert.match(read("src/components/HomeServiceIndex.tsx"), /data-service-placement="home_service_index"/);
-assert.match(read("src/components/HomeDemandPaths.tsx"), /data-b2b-audience="environmental_partner"/);
+assert.match(read("src/components/HomeDemandPaths.tsx"), /data-b2b-audience=\{partner \? "environmental_partner" : undefined\}/);
 assert.match(read("src/components/OutboundLinkTelemetry.tsx"), /document\.addEventListener\("click", onClick, true\)/, "Delegated tracking also handles native links");
 
 if (process.argv.includes("--rendered")) {
@@ -47,9 +47,13 @@ if (process.argv.includes("--rendered")) {
     const taskLinks = html.indexOf('data-service-placement="home_situation_paths"');
     assert.ok(html.indexOf("<h1>") < taskLinks && taskLinks < html.indexOf("<figure"), "Read the three choices before the hero photo");
     const catalogIndex = html.indexOf('id="home-offer-heading"');
-    for (const anchor of ["mericke-sluzby", "studie-vypocty", "povolovaci-podklady"]) {
-      assert.ok(html.indexOf(`/sluzby/#${anchor}"`, catalogIndex) > catalogIndex, "Catalog shortcuts remain crawlable: " + anchor);
+    const catalog = html.slice(catalogIndex, html.indexOf('id="home-demand-paths-heading"', catalogIndex));
+    const prefix = locale === "cs" ? "" : "/" + locale;
+    assert.ok(catalogIndex > 0 && catalog.includes('href="' + prefix + '/sluzby/"'), "A single full catalogue link follows the service tiles");
+    for (const slug of ["mereni-emisi", "hlukove-studie", "eia-posudky-poradenstvi"]) {
+      assert.ok(catalog.includes('href="' + prefix + '/sluzby/' + slug + '/"'), "Direct links to all three service areas: " + slug);
     }
+    assert.equal(html.includes('href="/nastroje/pruvodce/"'), locale === "cs");
     assert.equal((html.match(/data-b2b-audience="environmental_partner"/g) || []).length, 1);
     assert.ok(html.includes('id="home-demand-paths-heading"') && html.includes('id="home-poradna-heading"'));
     assert.match(html, /<h1>[^<]+<\/h1>/);

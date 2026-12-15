@@ -20,6 +20,8 @@ For the applicable regime at design powder consumption of at least 10 tonnes per
 
 Powder application under **code 9.11** of Annex 2 to the Czech Air Protection Act has no lower consumption threshold for listing. The **10 tonnes/year** threshold above concerns the specified limit for curing and cooling; it does not determine whether the powder coating line needs an operating permit. Check the booth and ovens separately in the technical documentation.
 
+> **Illustrative example** The booth has a cartridge filter and the curing oven a gas burner. Include both data sheets and mark the separate exhaust paths on the drawing.
+
 ## What the operator needs to distinguish
 
 | Part of the operation | Relevant issue |

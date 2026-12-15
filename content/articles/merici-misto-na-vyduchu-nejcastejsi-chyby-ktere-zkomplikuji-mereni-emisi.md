@@ -28,6 +28,8 @@ Měřicí místo je část výduchu, ve které měřicí skupina zjišťuje emis
 
 Vhodnost místa posuzuje měřicí skupina podle měřených látek, proudění a použité metody. O konkrétních úpravách potrubí se proto rozhoduje až po odborném posouzení.
 
+> **Modelový příklad** Na fotografii výduchu je vidět příruba. Po montáži potrubí ale přímo před ní stojí jiný rozvod. Pošlete i boční pohled s volnou vzdáleností, aby technik ověřil, zda má prostor pro sondu.
+
 ## Kdy znovu prověřit stávající výduch
 
 Výměna filtru, přeložení potrubí, napojení dalšího stroje nebo změna odsávání může ovlivnit podmínky měření. Předchozí protokol popisuje stav v době svého vzniku; použitelnost místa po rekonstrukci je potřeba ověřit.

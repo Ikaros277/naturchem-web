@@ -18,6 +18,8 @@ Air pollution fees are linked to the relevant pollutants and annual emission qua
 
 A business may have a duty to submit operating records even where a fee exemption applies. The position must be assessed for the relevant source and reporting year.
 
+> **Illustrative example** The finance team lists one total for two sites. Split the underlying emissions by site and reporting year before reviewing which figures belong in each fee calculation.
+
 ## What affects the amount
 
 | Input | Why it matters |

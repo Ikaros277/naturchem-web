@@ -18,6 +18,8 @@ The current permit, source category and pollutants determine the relevant legal 
 
 The authorised organisation chooses the technical method and assessment conditions.
 
+> **Illustrative example** A production line runs only one batch each Friday. Share the start time, duration and expected load so the testing team can plan around the batch.
+
 ## Cooperation before the test
 
 | Issue | Why it matters |

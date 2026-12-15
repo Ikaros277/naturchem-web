@@ -1,5 +1,6 @@
 ﻿import type { ReactNode } from "react";
 import { FooterLegalBar } from "@/components/FooterLegalBar";
+import { DocumentShortcuts } from "@/components/DocumentShortcuts";
 import { getFooterNav } from "@/lib/i18n/nav-content";
 import { getMessages } from "@/lib/i18n/get-messages";
 import { localizeHref } from "@/lib/i18n/navigation";
@@ -88,6 +89,7 @@ export async function Footer({ locale }: Props) {
           </FooterColumn>
           <FooterColumn title={t.services} ariaLabel={t.servicesAria} className="footer-zone--services">
             <FooterLinkList links={footerServiceLinks} locale={locale} />
+            <DocumentShortcuts locale={locale} />
           </FooterColumn>
           <FooterColumn title={t.contact} ariaLabel={t.contactAria} className="footer-zone--contact">
             <p className="footer-contact-meta">{footerLocationLine}</p>

@@ -25,6 +25,8 @@ Technik, Kapazität, Standort, Betriebszeiten und benachbarte Wohnbebauung beein
 
 Eine Kurzbeschreibung, ein Lageplan und vorhandene technische Angaben ermöglichen meist die Abstimmung des weiteren Umfangs. Detaillierte Eingaben für einzelne Studien können anschließend ergänzt werden.
 
+> **Fallbeispiel (fiktiv)** Zwei Trockner leisten gleich viel. Einer hat einen Brenner, der andere nutzt das Kesselhaus. Eine Skizze der Wärmeversorgung und Abluftwege zeigt, welche Anlagenteile je Variante zu prüfen sind.
+
 ## Vor der Anlagenauswahl
 
 In der frühen Planung lassen sich unterschiedliche Anordnungen und Betriebsvarianten vergleichen. Das hilft bei der Positionierung lärmintensiver Technik, der Abluftführung und den Verkehrswegen.

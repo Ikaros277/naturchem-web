@@ -21,6 +21,8 @@ Noise inside a factory and noise reaching nearby homes are assessed for differen
 
 The Czech noise regulation sets different assessment requirements for these situations. A workplace measurement does not establish compliance at neighbouring homes.
 
+> **Illustrative example** Closing the loading doors reduces noise at nearby homes. The press operator still stands beside the same machine. Keep neighbourhood and workplace results separate when reviewing the change.
+
 ## For the employer
 
 Exposure can vary as employees move between machines or perform different tasks. Assessment therefore considers the working day and the relevant type of noise.

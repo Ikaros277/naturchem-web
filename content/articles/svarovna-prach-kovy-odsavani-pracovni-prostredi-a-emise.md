@@ -17,6 +17,8 @@ Svářečské dýmy obsahují jemné částice a látky, jejichž složení záv
 
 Zaměstnavatel má hodnotit rizika podle skutečných činností. Patří sem také broušení, opravy a manipulace, kterým se pracovník během směny věnuje.
 
+> **Modelový příklad** Svářeč střídá běžnou ocel s nerezí. Na den měření jsou naplánované jen díly z běžné oceli. Sdělte laboratoři předem, jak často se svařuje nerez a jaký přídavný materiál se při tom používá.
+
 ## Jaké povinnosti se vztahují k pracovnímu prostředí
 
 Zaměstnavatel musí chránit zdraví pracovníků, omezovat expozici a zajistit podklady pro příslušnou kategorizaci prací. U chemických látek a prachu se vychází z nařízení vlády č. 361/2007 Sb. a z vlastností konkrétních materiálů. Pro posouzení expozice se hodí rozlišit [vdechovatelnou a respirabilní frakci prachu](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).

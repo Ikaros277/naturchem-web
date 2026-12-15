@@ -28,6 +28,8 @@ Podmínky pro skládku se vztahují k ukládání odpadu. Pokud v areálu provoz
 
 Sledování aktivních etap slouží k prevenci zahoření. Povinnost používat termokameru nebo obdobný prostředek proto odvozujte od toho, jaký odpad ukládáte. Vyhláška umožňuje i jiné technické řešení, pokud plní stanovený účel.
 
+> **Modelový příklad** Na jedné části skládky končí ukládání a vedle se otevírá další etapa. Do aktuální situace zapište datum přechodu a novou trasu vozidel. Při kontrole záznamů pak bude zřejmé, ke které ploše a období se vztahují.
+
 ## Kontrola prašnosti a sledování aktivních etap
 
 U prašnosti začněte na místech, kde se odpad vykládá, přesouvá nebo kde vozidla vyjíždějí z aktivní části skládky. Při revizi provozního řádu zkontrolujte, zda odpovídá dostupnému vybavení a skutečnému způsobu úklidu a skrápění.

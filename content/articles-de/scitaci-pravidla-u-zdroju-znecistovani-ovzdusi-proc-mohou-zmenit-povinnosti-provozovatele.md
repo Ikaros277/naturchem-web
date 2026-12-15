@@ -20,6 +20,8 @@ Lösemitteltätigkeiten und Feuerungsanlagen haben eigene Vorschriften. Eine all
 
 Bei technologischen Quellen nach § 4b Abs. 1 sind gleicher Quellencodetyp, dieselbe Betriebsstätte und eine vorhandene oder technisch mögliche gemeinsame Ableitung die Ausgangspunkte. Für bestimmte Tätigkeiten gilt § 4b Abs. 4. Lösemittelverbräuche desselben Codes in derselben Betriebsstätte werden **auch bei getrennten Abluftkanälen** zusammen berücksichtigt. Bei zwei Kabinen des Codes 9.8 mit 350 und 300 kg Auslegungsverbrauch pro Jahr ergeben sich **650 kg** gegenüber der Schwelle von **0,6 t pro Jahr**. Für Feuerungen gelten eigene Regeln. Nach der Einstufung richten sich die [Betriebspflichten für gelistete Quellen](/de/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/).
 
+> **Fallbeispiel (fiktiv)** Zu zwei Kesseln kommt ein Reservekessel. Tragen Sie Feuerungswärmeleistungen, Abgaswege und möglichen Parallelbetrieb in einen Plan für die Prüfung der Zusammenfassung ein.
+
 ## Praktische Fälle
 
 | Situation | Prüfbereich |

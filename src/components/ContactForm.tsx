@@ -167,6 +167,14 @@ export function ContactForm({
         </h2>
         <p className="contact-form-lead">{t.formLead}</p>
       </header>
+      {turnstileSiteKey && (
+        <noscript>
+          <div className="contact-form-feedback" data-nosnippet="">
+            {t.noScriptIntro} <a href={`mailto:${company.email}`}>{company.email}</a>{" "}
+            {t.fallbackOr} <a href={`tel:${company.phones[0].replace(/\s+/g, "")}`}>{company.phones[0]}</a>.
+          </div>
+        </noscript>
+      )}
       {selectedServices.length > 0 ? (
         <p className="contact-selected-services" aria-live="polite">
           <strong>{t.selectedServices}</strong>{" "}
@@ -174,12 +182,12 @@ export function ContactForm({
         </p>
       ) : null}
 
-      <p className="contact-form-honeypot" aria-hidden="true">
+      <div className="contact-form-honeypot" hidden aria-hidden="true" data-nosnippet="">
         <label>
           Website
           <input type="text" name="website" tabIndex={-1} autoComplete="off" />
         </label>
-      </p>
+      </div>
 
       <input type="hidden" name="inquiryCategory" value={inquiryCategory} />
 
@@ -298,6 +306,18 @@ export function ContactForm({
               </span>
             ) : null}
           </p>
+          {attachmentError && (
+            <button type="button" className="contact-replace-files" onClick={(event) => {
+              const form = event.currentTarget.form;
+              const files = form?.querySelector<HTMLInputElement>("#contact-attachments-input");
+              if (!files) return;
+              files.value = "";
+              setAttachmentError("");
+              const message = form?.querySelector<HTMLTextAreaElement>("textarea[name=message]");
+              message?.focus();
+              if (message) message.setSelectionRange(message.value.length, message.value.length);
+            }}>{t.replaceAttachments}</button>
+          )}
           <details className="contact-form-details contact-attachment-help" open={attachmentError === t.attachmentsTooLarge || undefined}>
             <summary id="contact-attachments-help">{t.largeAttachmentsTitle}</summary>
             <p>{t.largeAttachmentsHelp} <a href={`mailto:${company.email}`}>{company.email}</a>.</p>
@@ -374,20 +394,7 @@ export function ContactForm({
       </p>
 
       {turnstileSiteKey ? (
-        <>
-          <TurnstileField
-            key={turnstileResetKey}
-            siteKey={turnstileSiteKey}
-            locale={locale}
-          />
-          <noscript>
-            <p className="contact-form-feedback contact-form-feedback-error">
-              {t.fallbackIntro} <a href={`mailto:${company.email}`}>{company.email}</a>{" "}
-              {t.fallbackOr} <a href={`tel:${company.phones[0].replace(/\s+/g, "")}`}>{company.phones[0]}</a>{" "}
-              {t.fallbackSuffix}
-            </p>
-          </noscript>
-        </>
+        <TurnstileField key={turnstileResetKey} siteKey={turnstileSiteKey} locale={locale} />
       ) : null}
 
       <button type="submit" className="button contact-form-submit" disabled={status === "loading"}>

@@ -18,6 +18,8 @@ The Air Protection Act lists certain activities involving bulk materials under c
 
 MŽP's revised interpretation of February 2026 distinguishes relevant handling areas from unrelated parts of a site. It also addresses construction activities and existing installations newly subject to permits.
 
+> **Illustrative example** A neighbour reports dust while the stockpile is idle. Lorries are driving through fines near the weighbridge. Record road conditions and wind direction to decide whether to test cleaning that stretch first.
+
 ## What matters to the operator
 
 | Situation | Relevant question |

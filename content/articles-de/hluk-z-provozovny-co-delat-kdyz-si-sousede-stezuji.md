@@ -26,6 +26,8 @@ Eine Lärmmessung beschreibt reale Bedingungen. Eine Studie kann erwartete Auswi
 
 Eine Aufnahme oder Smartphone-Anwendung kann ein Ereignis veranschaulichen, liefert jedoch nicht dieselbe Grundlage wie eine geeignete Fachmessung.
 
+> **Fallbeispiel (fiktiv)** Um 4.30 Uhr startet die Lüftung und der erste Lieferwagen trifft ein. Ein Vergleich mit einem Morgen ohne Lieferung hilft, die Lärmquelle einzugrenzen.
+
 ## Mögliche betriebliche Lösungen
 
 | Wahrscheinliche Quelle | Zu prüfende Maßnahmen |

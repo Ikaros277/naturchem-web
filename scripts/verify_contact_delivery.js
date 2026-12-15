@@ -255,6 +255,18 @@ async function main() {
   assert.deepEqual(blockedUpload.focus, ["#contact-attachments-input"]);
   assert.ok(blockedUpload.states.some((s) => typeof s.value === "string" && s.value.includes("4 MB")));
   assert.equal(blockedUpload.supplements.open, true, "Open optional documents before focusing their validation error");
+  const replace = descendants(blockedUpload.render()).find(node => node.props?.className === "contact-replace-files");
+  assert.equal(replace.props.type, "button");
+  const fileInput = { value: "podklady.pdf" };
+  const draft = { value: "Prosím o nabídku.", focus() { this.focused = true; }, setSelectionRange(start, end) { this.range = [start, end]; } };
+  replace.props.onClick({ currentTarget: { form: { querySelector: selector =>
+    ({ "#contact-attachments-input": fileInput, "textarea[name=message]": draft })[selector] } } });
+  assert.equal(fileInput.value, "");
+  assert.equal(draft.value, "Prosím o nabídku.");
+  assert.equal(draft.focused, true);
+  assert.deepEqual(draft.range, [draft.value.length, draft.value.length]);
+  assert.ok(!descendants(blockedUpload.render()).some(node => node.props?.id === "contact-attachments-error"));
+  assert.equal(blockedUpload.requests.length, 0);
   assert.equal(descendants(blockedUpload.render()).find(node => node.props?.className === "contact-form-details contact-form-supplements").props.open, undefined, "React must not close the native disclosure again when a corrected attachment clears the error");
   const noContact = client(data({ email: "", phone: "" }));
   await noContact.submit();

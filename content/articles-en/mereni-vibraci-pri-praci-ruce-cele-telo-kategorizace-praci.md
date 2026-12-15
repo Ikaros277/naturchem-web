@@ -21,6 +21,8 @@ Vibration can affect employees using powered tools, machinery or vehicles. Emplo
 
 The work performed, equipment condition, surfaces and exposure duration influence the result. A catalogue value can support an initial assessment but may not describe actual use.
 
+> **Illustrative example** A fitter uses an impact wrench and drives a forklift. Record trigger time for the wrench and driving time and surface for the truck. These describe two distinct vibration exposures.
+
 ## Employer duties in Czechia
 
 The noise and vibration regulation sets exposure requirements. Results can support risk assessment and statutory [job categorisation](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).

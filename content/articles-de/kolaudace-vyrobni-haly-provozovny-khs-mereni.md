@@ -26,6 +26,8 @@ Vor Nutzung einer Produktionshalle können Nachweise zur Erfüllung gesundheitli
 
 Ein allgemeingültiges Messpaket für jede Halle gibt es nicht.
 
+> **Fallbeispiel (fiktiv)** Für die Abnahme zählt der nächtliche Versand. Tagsüber sind die Tore geschlossen. Stimmen Sie einen Termin ab, der Anfahrt, Beladung und Abfahrt erfasst.
+
 ## Geeigneter Zeitpunkt
 
 Beleuchtung lässt sich meist nach Fertigstellung der Anlage und Arbeitsplätze beurteilen. Tschechische Regeln enthalten auch eine bedingte Ausnahme von der messtechnischen Prüfung künstlicher Beleuchtung. Voraussetzung sind geeignete Planung und Übereinstimmung der Installation.

@@ -23,6 +23,8 @@ Projektant koordinuje stavební a technické řešení. Specialista na ovzduší
 | Kapacita výroby | Určení příslušného povolovacího režimu |
 | Doprava a manipulace | Posouzení zatížení okolí, zejména při nočním provozu |
 
+> **Modelový příklad** Projektant přesune zásobování na opačnou stranu haly. Ve studii přitom zůstane stará vjezdová brána. Ke změně připojte výřez situace s datem a vyznačenou trasou až k rampě, aby všichni pracovali se stejnou verzí.
+
 ## Kdy má konzultace největší význam
 
 Vhodná je ve fázi výběru technologie a uspořádání areálu. Tehdy lze porovnat varianty umístění zařízení a navrhnout opatření jako součást projektu.

@@ -16,6 +16,8 @@ Změna zákona může zařadit dosud nevyjmenovanou činnost mezi zdroje, které
 
 **Rozhodující je aktuální zařazení činnosti a rozsah již vydaného povolení.** Dlouhodobý provoz zařízení sám o sobě neurčuje, jaké povinnosti se na ně dnes vztahují.
 
+> **Modelový příklad** V povolení kamenolomu je uveden drtič. Vedle něj firma několik let provozuje samostatnou plochu pro manipulaci s materiálem. Pro ověření aktuálního zařazení vyznačte plochu v situaci a doplňte způsob využití i projektované rozměry.
+
 ## Nové povolení, nebo změna rozhodnutí
 
 | Stav provozu | Co je potřeba vyjasnit |

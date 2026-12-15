@@ -21,6 +21,8 @@ Vibrationen können bei Werkzeugen, Maschinen und Fahrzeugen auf Beschäftigte e
 
 Tätigkeit, Gerätezustand, Untergrund und Dauer beeinflussen das Ergebnis. Katalogwerte können eine erste Grundlage bieten, beschreiben aber nicht zwangsläufig die reale Anwendung.
 
+> **Fallbeispiel (fiktiv)** Ein Monteur nutzt einen Schlagschrauber und fährt Stapler. Erfassen Sie die Laufzeit des Werkzeugs sowie Fahrdauer und Fahrbahn getrennt für Hand-Arm- und Ganzkörpervibrationen.
+
 ## Pflichten in Tschechien
 
 Die Lärm- und Vibrationsverordnung regelt die Expositionsanforderungen. Ergebnisse unterstützen Gefährdungsbeurteilung und gesetzliche Arbeitseinstufung. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).

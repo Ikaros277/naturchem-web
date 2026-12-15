@@ -22,7 +22,7 @@ function ReferencePhotoCard({ photo, example }: { photo: (typeof referencePhotog
       <p className={styles.category}>{example.tags.slice(0, 2).join(" · ")}{!photo.region ? <span className={styles.year}>{photo.year}</span> : null}</p>
       <h3>{example.title}</h3>
       {photo.region ? <p className={styles.context} data-reference-context={example.id}><span>{photo.region}</span><span aria-hidden="true">·</span><span>{photo.year}</span></p> : null}
-      <p className={styles.description}>{example.scope}</p>
+      <p className={styles.description}>{example.scope.charAt(0).toUpperCase() + example.scope.slice(1)}</p>
       <details className={styles.details}>
         <summary>Průběh a výstup zakázky</summary>
         <p>{example.text}</p>
@@ -40,7 +40,9 @@ function ReferencePhotoCard({ photo, example }: { photo: (typeof referencePhotog
 /** All nine evidenced cases remain in HTML; deeper reading is optional, not a client gallery. */
 export function ReferencePhotoShowcase({ examplesById }: { examplesById: Map<string, ReferenceExample> }) {
   const featured = featuredIds.map(id => referencePhotographs.find(photo => photo.exampleId === id)!);
-  const remaining = referencePhotographs.filter(photo => !featuredIds.includes(photo.exampleId));
+  const remaining = referencePhotographs
+    .filter(photo => !featuredIds.includes(photo.exampleId))
+    .sort((a, b) => b.year - a.year);
   const render = (photo: (typeof referencePhotographs)[number]) => {
     const example = examplesById.get(photo.exampleId);
     if (!example) throw new Error("Missing photographed reference: " + photo.exampleId);

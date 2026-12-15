@@ -31,6 +31,8 @@ Zusätzliche Leuchten sind eine Möglichkeit. Wartung, andere Positionen oder ö
 
 Ein Bericht über Beleuchtungsstärke und Gleichmäßigkeit beschreibt Menge und Verteilung des Lichts. Geht es um Bildschirmblendung oder Flimmern, nennen Sie dies im Auftrag; dafür ist eine gesonderte Beurteilung nötig. Sicherheitsbeleuchtung hat einen eigenen Zweck. Für die Nutzungsfreigabe gelten die [tschechischen Nachweisregeln und Ausnahmen](/de/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/).
 
+> **Fallbeispiel (fiktiv)** Die Chargennummer ist nur auf der gekippten Folie lesbar. Prüfen Sie die Originalverpackung aus der üblichen Blickrichtung auf Reflexionen.
+
 ## Wann eine Messung hilft
 
 Eine Messung erfasst den Zustand und kann Verbesserungen überprüfen. Der Arbeitsplatz sollte seiner vorgesehenen Nutzung entsprechen.

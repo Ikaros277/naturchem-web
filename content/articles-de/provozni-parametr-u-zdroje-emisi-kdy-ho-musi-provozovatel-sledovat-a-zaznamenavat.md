@@ -18,6 +18,8 @@ Vergleichen Sie **Quellencode, Emissionsminderungstechnik und den regelmäßig d
 
 Der Genehmigungsbescheid legt fest, was kontinuierlich zu überwachen und aufzuzeichnen ist. Prüfen Sie bei einem älteren Bescheid, ob er angepasst werden muss. Ist kein geeigneter Parameter bestimmbar, kann die Kreisbehörde nach § 6 Abs. 4 eine technische Betriebsbedingung festlegen.
 
+> **Fallbeispiel (fiktiv)** Im Filterprotokoll steht ein Differenzdruck von null. Prüfen Sie anhand der Ventilatorlaufzeiten, ob die Anlage zu diesem Zeitpunkt überhaupt lief.
+
 ## Was Betreiber kennen müssen
 
 | Thema | Praktische Bedeutung |

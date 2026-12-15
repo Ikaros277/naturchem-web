@@ -162,6 +162,10 @@ async function main() {
           assert.match(diagram, /Ilustrační schéma/);
           assert.ok(!beforeInquiry.includes("data-landing-next-step"), "Do not repeat full technical link labels before the inquiry");
           assert.ok(beforeInquiry.includes('id="kolaudace-reference-title"'), "Scope and verified outcome appear before the request for documents");
+          assert.match(beforeInquiry, /85 cm/);
+          assert.match(beforeInquiry, /Vlastní osvětlení strojů/);
+          assert.deepEqual([...body.matchAll(/<details\b[^>]*data-practice-case="([^"]+)"/g)].map(match => match[1]),
+            ["osvetleni-prodejna-tisku", "osvetleni-samoobsluha"], "Keep both shop examples accessible below the hall case");
           const inquiryLinks = [...body.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)]
             .map(match => new URL(match[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"))
             .filter(url => url.pathname.replace(/\/$/, "") === "/kontakt" && url.hash === "#poptavkovy-formular");
@@ -171,6 +175,7 @@ async function main() {
         assert.equal(body.includes('href="/reference/#reference-hala-pp"'), slug === "mereni-nove-haly");
       } else {
         assert.ok(!body.includes("data-landing-docs-checklist") && !body.includes("data-landing-case-link") && !body.includes("data-landing-next-step"), "Keep EN/DE unchanged");
+        assert.ok(!body.includes("data-practice-case"), "No Czech examples on translated landing pages");
       }
     }
   }

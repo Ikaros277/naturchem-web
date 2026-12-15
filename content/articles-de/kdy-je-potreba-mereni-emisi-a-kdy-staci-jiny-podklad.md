@@ -39,6 +39,8 @@ Bei bestimmten Quellen ist eine rechnerische Ermittlung vorgesehen. Ein vorhande
 
 Liegt kein Bescheid vor, prüfen Sie zuerst anhand von Auslegungskapazität, Verfahren und Abluftführung, ob es sich um eine gelistete Quelle handelt. Eine Messung ersetzt keine erforderliche Genehmigung.
 
+> **Fallbeispiel (fiktiv)** Kessel und Abgasführung wurden nach der letzten Messung geändert. Vergleichen Sie vor Übernahme des Termins die Kennzeichen im Bericht mit Bescheid und Bestand.
+
 ## Typische Betriebsfragen
 
 Neue Filter oder andere Brennstoffe können den Nachweisbedarf verändern. Reserveanlagen haben besondere Voraussetzungen.

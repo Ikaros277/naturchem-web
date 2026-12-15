@@ -31,6 +31,8 @@ U zařízení zahrnutého do příslušného režimu se řeší povolení k emis
 
 U zařízení na spalování komunálního odpadu nad příslušnou hranicí zákon upravuje zvláštní režim monitorování, vykazování a ověřování. Je potřeba jej odlišit od plné povinnosti vyřazovat povolenky.
 
+> **Modelový příklad** V červenci dodavatel vyměnil plynoměr. Při roční uzávěrce chybí spotřeba za první pololetí, protože export obsahuje jen nové měřidlo. Podle předávacího protokolu spojte konečný stav původního měřidla a počáteční stav nového s oběma řadami odečtů.
+
 ## Běžné provozní otázky
 
 Emise se u řady zařízení určují výpočtem z paliv a materiálových toků. Provozovatel proto potřebuje průkaznou evidenci spotřeb a podklady odpovídající monitorovacímu plánu.

@@ -18,6 +18,8 @@ Handling dry material, exposed surfaces and vehicle movement can be significant.
 
 The material's composition also matters. Asbestos and other hazardous constituents require their own specialist requirements rather than ordinary dust suppression alone.
 
+> **Illustrative example** Mud tracked beyond the gate dries in the afternoon and passing traffic raises dust. Include the public road outside the exit and cleaning times in site checks.
+
 ## Binding duties and guidance
 
 Permit conditions and approved documents can specify measures. Larger projects may also address construction effects through EIA.

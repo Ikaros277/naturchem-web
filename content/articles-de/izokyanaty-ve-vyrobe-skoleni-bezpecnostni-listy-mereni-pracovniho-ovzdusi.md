@@ -18,6 +18,8 @@ Anhang XVII, Eintrag 74 von REACH verlangt unter den dortigen Voraussetzungen ei
 
 Der Inhalt muss zur Tätigkeit passen. Spritzen oder Heißverarbeitung kann andere Inhalte erfordern als die Handhabung in geschlossenen Systemen.
 
+> **Fallbeispiel (fiktiv)** Eine Person trägt den Klebstoff aus der Kartusche auf, eine andere versprüht ihn. Geben Sie dem Schulungsanbieter beide Tätigkeiten an.
+
 ## Weitere Arbeitgeberpflichten
 
 Die Schulung ergänzt Gefährdungsbeurteilung und Schutzmaßnahmen. Das Sicherheitsdatenblatt unterstützt die Bewertung von Zusammensetzung und Schutzmöglichkeiten. Was den Messumfang bestimmt, erklären wir unter [Gefahrstoffe am Arbeitsplatz](/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).

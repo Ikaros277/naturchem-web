@@ -18,6 +18,8 @@ REACH governs suppliers' duties to provide safety data sheets and employers' dut
 
 Workplace risk assessment considers hazardous properties, exposure duration and protective measures. Spraying, brushing and heating the same product can create different exposure conditions. See what determines the [scope of workplace chemical measurements](/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
+> **Illustrative example** The workshop uses the “Plus” version of a cleaner. The office holds the sheet for the standard version. Match the identifier on the container to section 1 before using the sheet to brief staff.
+
 ## Information relevant to daily operation
 
 | Issue | Useful information in the sheet |

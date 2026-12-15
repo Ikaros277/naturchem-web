@@ -18,6 +18,8 @@ Die Regierungsverordnung Nr. 361/2007 legt Anforderungen an das Arbeitsplatzklim
 
 Arbeitsschwereklassen beschreiben den Energieumsatz. Sie sind von gesundheitlichen Risikokategorien der Arbeit zu unterscheiden.
 
+> **Fallbeispiel (fiktiv)** Am Packtisch zieht es morgens bei der Anlieferung, nachmittags scheint die Sonne durch das Oberlicht. Geben Sie Ort und Uhrzeiten an. Mittags können beide Effekte fehlen.
+
 ## Was beurteilt wird
 
 | Bedingung | Bedeutung |

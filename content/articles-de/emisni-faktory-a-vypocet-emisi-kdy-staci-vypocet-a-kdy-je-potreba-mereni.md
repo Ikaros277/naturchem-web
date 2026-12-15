@@ -18,6 +18,8 @@ Eine Messung beschreibt Emissionen unter dokumentierten Betriebsbedingungen. Ein
 
 Für Jahresemissionen werden häufig Brennstoff-, Produktions- oder Betriebszeitdaten benötigt, auch wenn eine Einzelmessung vorliegt.
 
+> **Fallbeispiel (fiktiv)** Die Gasrechnung umfasst Trockner und Kessel. Gleichen Sie zuerst den Ablesezeitraum des Trocknerzählers mit der Rechnung ab, bevor Sie die Restmenge dem Kessel zuordnen.
+
 ## Wann eine Berechnung anwendbar ist
 
 Luftreinhaltegesetz und Verordnung Nr. 415/2012 bestimmen die Fälle der rechnerischen Ermittlung. Quelleneinstufung, Brennstoff, Feuerungswärmeleistung und die konkrete Vorschrift entscheiden über eine Ausnahme von der Messpflicht. Das [Forschungsprojekt ARAMIS](/de/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/) gibt Einblick in die Ermittlung von Emissionsfaktoren.

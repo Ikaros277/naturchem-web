@@ -18,6 +18,8 @@ Projektresultate können technische Erkenntnisse, Daten oder Methoden zu bestimm
 
 Für Betreiber ist zwischen Forschungsergebnis, amtlicher Methodik und verbindlicher Rechtsanforderung zu unterscheiden.
 
+> **Fallbeispiel (fiktiv)** Ein Betrieb vergleicht eine befestigte Fahrbahn mit der Einhausung einer Übergabe. Erfassen Sie Fahrten und Materialdurchsatz getrennt, um die Wirkung beider Maßnahmen zu vergleichen.
+
 ## Emissionsfaktoren und Pflichten
 
 Ein Forschungsfaktor ersetzt nicht automatisch eine vorgeschriebene Messung. Seine Eignung hängt von Rechtszweck, Quelle und zulässiger amtlicher Methode ab. Die Übersicht [Messung oder Berechnung von Emissionen](/de/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/) erläutert, wann eine rechnerische Ermittlung in Betracht kommt.

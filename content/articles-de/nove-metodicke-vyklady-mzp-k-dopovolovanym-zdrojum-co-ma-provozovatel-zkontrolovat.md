@@ -18,6 +18,8 @@ Auslegungen können überarbeitet werden. Für Schüttguttätigkeiten nach Code 
 
 Hinweise zu einem Quellentyp sind nicht automatisch auf andere Technik übertragbar.
 
+> **Fallbeispiel (fiktiv)** Im Bescheid steht der Brecher. Für die Prüfung des separat genutzten Umschlagplatzes ergänzen Sie Nutzung und geplante Abmessungen im Lageplan.
+
 ## Relevante Situationen
 
 | Situation | Klärungsbedarf |

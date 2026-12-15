@@ -1,3 +1,8 @@
 .value { display: inline-grid; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .reserve, .visible { grid-area: 1 / 1; }
-.reserve { visibility: hidden; }
+.value:has(.visible[data-number]) .reserve { opacity: 0; }
+.value:has(.visible[data-number]) .visible::before { content: attr(data-number); }
+@media print, (prefers-reduced-motion: reduce) {
+  .value:has(.visible[data-number]) .reserve { opacity: 1; }
+  .visible { display: none; }
+}

@@ -26,6 +26,8 @@ Eine Lösemittelbilanz unterstützt die einschlägige Jahresbewertung und Meldun
 
 Arbeitsplatzmessungen beurteilen die inhalative Exposition. Spritzen, Mischen, Reinigen und manuelles Auftragen können unterschiedliche Bedingungen erzeugen. Hautkontakt ist gesondert zu betrachten.
 
+> **Fallbeispiel (fiktiv)** Die Lackiererei stellt auf Wasserlack um, reinigt Pistolen aber weiter mit Verdünner. Erfassen Sie Reinigungsmittel beim Verbrauchsvergleich gesondert.
+
 ## Änderungen im Betrieb
 
 | Änderung | Mögliche Folge |

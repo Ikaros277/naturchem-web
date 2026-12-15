@@ -18,6 +18,8 @@ A lighting calculation describes the proposed arrangement. The installed luminai
 
 Different tasks can require different conditions. A hall-wide average does not by itself describe every inspection bench or machine position.
 
+> **Illustrative example** The electrician substitutes a different fitting during installation. Keep the exact model and final layout so the lighting assessment reflects what was installed.
+
 ## When verification matters
 
 Section 45a(4) of Czech Government Regulation No. 361/2007 normally requires measurement after installation to verify electric lighting. It allows that measurement to be omitted if **both** conditions are met:

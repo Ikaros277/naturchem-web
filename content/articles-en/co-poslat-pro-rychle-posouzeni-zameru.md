@@ -25,6 +25,8 @@ Technology, capacity, location, operating hours and nearby housing influence the
 
 A short description, site plan and available technical information usually allow the next work to be defined. Detailed study inputs can follow once the scope is agreed.
 
+> **Illustrative example** Two dryers offer the same output. One has a burner, the other uses heat from the boiler house. Include a sketch of heat supply and exhaust routes with each option so the assessor can identify affected plant.
+
 ## Before equipment has been selected
 
 Alternative layouts and operating scenarios can be considered during early planning. This can inform the position of noisy equipment, outlet arrangements and vehicle routes before construction fixes them in place.

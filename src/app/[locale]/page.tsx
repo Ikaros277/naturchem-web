@@ -100,26 +100,29 @@ export default async function Home({ params }: Props) {
         aria-labelledby="home-offer-heading"
       >
         <div className={styles.container}>
-          <header className={styles.sectionHeader}>
-            <h2 id="home-offer-heading">{messages.home.offerTitle}</h2>
-            <a href={link("/sluzby")} className={styles.textLink}>
-              {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"} <span aria-hidden="true">→</span>
-            </a>
-          </header>
-          <nav className={styles.catalogNav} aria-label={messages.homeHero.pillarsAria}>
-            {heroPillars.map((pillar) => (
-              <a href={link(pillar.href)} key={pillar.id}>{pillar.label}</a>
-            ))}
-          </nav>
+          <h2 className={styles.offerHeading} id="home-offer-heading">{messages.home.offerTitle}</h2>
           <HomeServiceIndex locale={locale} />
+          <a href={link("/sluzby")} className={styles.catalogLink}>
+            {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
+          </a>
           {locale === "cs" ? (
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
                 <h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji</h3>
-                <p>{`Měříme a zpracováváme studie v celém kraji. Laboratoř najdete na adrese ${company.labAddress.street}, ${company.labAddress.city}.`}</p>
+                <p>Měříme a zpracováváme studie v celém kraji. Za měřením vyjíždíme i do dalších regionů ČR.</p>
+                <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>Měření hluku v Českých Budějovicích</a>
               </div>
-              <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>
-                Měření hluku v Českých Budějovicích
+              <a className={styles.labLocation} href={link("/kontakt")}>
+                <svg aria-hidden="true" viewBox="0 0 220 140" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
+                  <use href="/graphics/home-symbols-20261215.svg#map" />
+                  <g data-motif="pin">
+                    <path d="M112 90Q86 62 86 48a26 26 0 1 1 52 0q0 14-26 42Z" fill="#12604f" stroke="white" strokeWidth="3" />
+                    <circle cx="112" cy="48" r="9" fill="white" stroke="none" />
+                  </g>
+                </svg>
+                <span><strong>{`${company.labAddress.street}, ${company.labAddress.city}`}</strong>
+                  <span className={styles.mapLabel}>Mapa a kontakty</span>
+                </span>
               </a>
             </aside>
           ) : null}

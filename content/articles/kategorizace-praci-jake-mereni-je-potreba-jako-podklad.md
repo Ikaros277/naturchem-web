@@ -36,6 +36,8 @@ Podle skutečné práce mohou být relevantní chemické látky, prach, hluk, vi
 
 Osvětlení souvisí s podmínkami pracoviště a posouzením zrakové zátěže. Není vhodné je zaměňovat za automaticky samostatnou kategorii „osvětlení“. Každý faktor má vlastní kritéria.
 
+> **Modelový příklad** Dva zaměstnanci mají ve smlouvě „dělník ve výrobě“. Jeden brousí svary, druhý kompletuje a balí díly. Pro kategorizaci rozepište jejich směny zvlášť. Získáte dvě různá zadání pro posouzení hluku, prachu i vibrací.
+
 ## Kdy se používá měření
 
 Měření objektivně určuje úroveň relevantních faktorů a expozici. Pro účely zařazení práce do druhé až čtvrté kategorie nebo změny takového zařazení stanoví § 38 podmínky akreditace či autorizace. U některých faktorů se uplatňuje odborné hodnocení podle příslušných pravidel.

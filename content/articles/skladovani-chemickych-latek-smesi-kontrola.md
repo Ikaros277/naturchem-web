@@ -35,6 +35,8 @@ Označení originálních obalů podléhá pravidlům CLP. U pracovních nádob 
 
 U akutně toxických látek a směsí kategorie 1 nebo 2 stanoví § 44a zákona č. 258/2000 Sb. zvláštní režim. Patří sem zabezpečení přístupu, odborné zajištění nakládání a další požadavky podle tohoto ustanovení.
 
+> **Modelový příklad** V evidenci je sto litrů čističe. Část zásoby je ale přímo u linky v menších nádobách. Když připravujete přehled pro kontrolu skladu, rozdělte množství podle míst a zkontrolujte označení nádob i u obsluhy.
+
 ## Ochrana před únikem do vody
 
 Podle § 39 vodního zákona musí každý, kdo zachází se závadnými látkami, přijmout přiměřená opatření proti jejich vniknutí do povrchových nebo podzemních vod. Konkrétní rozsah povinností závisí na charakteru a rozsahu nakládání.

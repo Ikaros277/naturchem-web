@@ -67,7 +67,6 @@ export default async function ReferencePage({ params }: Props) {
         ]}
       >
         <header className="premium-page-hero page-hero--photo">
-          <p className="eyebrow">{reference.referenceEyebrow}</p>
           <h1>{messages.reference.pageTitle}</h1>
           <p className="page-lead">{reference.referenceIntro}</p>
         </header>

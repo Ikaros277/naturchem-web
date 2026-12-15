@@ -26,6 +26,8 @@ Die Einhaltung eines Expositionskriteriums beseitigt nicht sämtliche zusätzlic
 
 Entsteht Staub bei der Bearbeitung und beim Reinigen, nennen Sie der Messstelle die bearbeiteten Stoffe und die übliche Reinigung. Der Bericht soll Material, Staubfraktion und erfasste Tätigkeiten erkennen lassen. Damit können Sie gezielt Absaugung, Reinigung oder Arbeitsorganisation prüfen. Bei anderem Material oder Verfahren prüfen Sie die Übertragbarkeit des Berichts. Beim [Schweißen](/de/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/) bestimmen unter anderem Werkstoffe und Verfahren, welche Stoffe zu untersuchen sind.
 
+> **Fallbeispiel (fiktiv)** Ein Beschäftigter schleift Naturstein und Verbundplatten. Geben Sie Zusammensetzung und Bearbeitungsdauer je Material an, damit das Labor die relevanten Staubbestandteile auswählen kann.
+
 ## Typische Tätigkeiten
 
 | Tätigkeit | Möglicher Prüfbereich |

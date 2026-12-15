@@ -20,6 +20,8 @@ Solvent activities and combustion sources have their own provisions. One general
 
 For non-combustion sources under Section 4b(1), the starting points are the same source-code type, the same establishment and a common exhaust or a technical possibility of one. Section 4b(4) treats designated activities differently. For solvent coating under the same code at the same establishment, design consumption can be aggregated **despite separate exhausts**. Two code 9.8 booths designed for 350 and 300 kg of solvents per year together reach **650 kg**, above the **0.6 t/year** threshold. Combustion follows separate aggregation rules.
 
+> **Illustrative example** A standby boiler joins two existing units. Show rated inputs, flue connections and possible simultaneous operation so the assessor can check the aggregation rules.
+
 ## Practical situations
 
 | Situation | What needs assessment |

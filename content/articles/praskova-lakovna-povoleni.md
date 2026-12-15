@@ -17,6 +17,8 @@ Nanášení práškových plastů je v příloze č. 2 zákona o ochraně ovzdu�
 
 Provozovatel potřebuje povolení provozu. Protože je zdroj označen ve sloupci C, součástí povolení je také provozní řád. Jeho podmínky musí odpovídat skutečné lakovací lince. Pro linku, která zároveň používá kapalné nátěry, prověřte i podmínky [lakování s organickými rozpouštědly](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
+> **Modelový příklad** Kabina má vlastní filtr, vytvrzovací pec samostatný plynový hořák. K dokumentaci kabiny přiložte i technický list pece a vyznačte obě cesty odvodu vzduchu a spalin.
+
 ## Jaké emise vznikají
 
 Při nanášení vznikají částice práškové barvy. Zachycují se v odsávacím a filtračním systému, případně se část vrací do procesu.

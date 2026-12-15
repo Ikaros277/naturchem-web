@@ -24,6 +24,8 @@ Bestimmte gas- und flüssigbrennstoffbetriebene Quellen bis 1 MW fallen unter ei
 
 Die Ausnahme hängt von genauer Kategorie und Voraussetzungen ab. Erdgas begründet keine allgemeine Befreiung für sämtliche Kesselanlagen.
 
+> **Fallbeispiel (fiktiv)** Der neue Kessel geht vor dem Ausbau des alten ans Netz. Geben Sie an, ob beide zeitweise gleichzeitig laufen und wann der alte abgetrennt wird.
+
 ## Neue oder erweiterte Anlagen
 
 | Änderung | Relevante Frage |

@@ -28,6 +28,8 @@ Výrobní hala se svařováním má jiné požadavky než sklad nebo montážní
 | Pracovní ovzduší | Prach, svařovací aerosoly, rozpouštědla a další látky podle výroby |
 | Mikroklima a vibrace | Tepelně zatížená pracoviště, nářadí, stroje a vozidla |
 
+> **Modelový příklad** Podmínka pro kolaudaci se týká hluku noční expedice. Při denní prohlídce ještě nejezdí kamiony a vrata zůstávají zavřená. S technikem proto domluvte, jak při ověření zachytit příjezd, nakládku i odjezd.
+
 ## Měření podle fáze projektu
 
 Osvětlení lze zpravidla hodnotit po dokončení osvětlovací soustavy a vymezení pracovních míst. Požadavky na ověření upravuje nařízení vlády č. 361/2007 Sb.; obsahuje také podmíněnou výjimku z ověřování umělého osvětlení měřením. Její použitelnost závisí na souladu realizace s návrhem a parametrech výpočtu, proto se posuzuje konkrétně.

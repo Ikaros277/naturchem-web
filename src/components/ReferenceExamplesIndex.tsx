@@ -11,6 +11,7 @@ import { getServiceCategoryFromHref, type ServiceCategory } from "@/lib/service-
 
 const groupIcons: Record<string, ServiceIconKey> = {
   "mereni-emisi": "pillar-mereni",
+  "osvetleni": "osvetleni",
   "pracovni-prostredi": "pracovni-prostredi",
   "hluk-akustika": "hluk",
   "studie-posudky": "pillar-studie",
@@ -20,6 +21,7 @@ const groupIcons: Record<string, ServiceIconKey> = {
 
 const groupCategories: Record<string, ServiceCategory> = {
   "mereni-emisi": "measurement",
+  "osvetleni": "measurement",
   "pracovni-prostredi": "measurement",
   "hluk-akustika": "measurement",
   "studie-posudky": "studies",

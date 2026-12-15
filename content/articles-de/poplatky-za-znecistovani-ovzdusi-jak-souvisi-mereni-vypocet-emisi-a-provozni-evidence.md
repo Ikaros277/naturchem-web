@@ -18,6 +18,8 @@ Die Betriebsdatenmeldung beschreibt Quelle und Jahresbetrieb. Die Abgabenerklär
 
 Betriebsdaten können auch dann meldepflichtig sein, wenn eine Abgabenbefreiung greift. Der jeweilige Betrieb und das Berichtsjahr sind maßgeblich.
 
+> **Fallbeispiel (fiktiv)** Die Buchhaltung nennt eine Summe für zwei Standorte. Ordnen Sie die Emissionsmengen zuerst nach Betriebsstätte und Berichtsjahr, um die Berechnungen prüfen zu können.
+
 ## Was den Betrag beeinflusst
 
 | Grundlage | Bedeutung |

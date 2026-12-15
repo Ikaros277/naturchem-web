@@ -26,6 +26,8 @@ A noise measurement documents actual conditions. A study can assess expected eff
 
 A short recording or phone application can help describe an event, but it does not provide the same evidence as a suitably conducted professional measurement.
 
+> **Illustrative example** A resident wakes at 4:30 am when ventilation starts and the first van arrives. Compare a morning without a delivery to separate the two possible sources.
+
 ## Possible operational responses
 
 | Likely source | Measures to consider |

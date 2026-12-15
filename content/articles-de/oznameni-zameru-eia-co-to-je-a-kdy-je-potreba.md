@@ -22,6 +22,8 @@ Auch bestimmte Änderungen bestehender Vorhaben sind erfasst. Maßgeblich sind T
 
 **Lief das Screening schon bei der Änderung des Schwellenwerts?** Nach Art. XLVI Nr. 4 des Gesetzes Nr. 215/2026 beendet die zuständige Behörde betroffene laufende Verfahren, wenn das neue Recht sie nicht mehr verlangt. Klären Sie den Stand anhand von Aktenzeichen und aktueller Auslegungskapazität, bevor Sie den Zeitplan für weitere Genehmigungen ändern.
 
+> **Fallbeispiel (fiktiv)** Zwei Ausbaustufen nutzen Lager und Zufahrt gemeinsam. Geben Sie die Kapazitäten je Stufe und im Endausbau an und markieren Sie die gemeinsamen Anlagen.
+
 ## Anzeige und vollständige Dokumentation
 
 Die Anzeige folgt Anhang 3. Die vollständige UVP-Dokumentation hat einen anderen Umfang nach Anhang 4. Screening-Ergebnis und abschließende UVP-Stellungnahme sind verschiedene Dokumente.

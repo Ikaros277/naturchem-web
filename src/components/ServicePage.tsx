@@ -98,7 +98,7 @@ export async function ServicePage(props: ServicePageProps) {
       sectionLabel: undefined as string | undefined
     })),
     ...sectorCrossLinks.map((s) => {
-      const sector = sectorMetaByHref.get(s.href);
+      const sector = s.sectorId ? sectors.find(item => item.id === s.sectorId) : sectorMetaByHref.get(s.href);
       return {
         href: s.href,
         title: sector?.title ?? s.title,
@@ -152,7 +152,7 @@ export async function ServicePage(props: ServicePageProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.title,
-      url: `${siteUrl}${link(item.href)}/`.replace(/([^:]\/)\/+/g, "$1")
+      url: new URL(link(item.href), siteUrl).href
     }))
   };
 

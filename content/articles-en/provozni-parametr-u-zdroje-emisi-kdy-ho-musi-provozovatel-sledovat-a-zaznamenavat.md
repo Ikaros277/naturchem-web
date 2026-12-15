@@ -18,6 +18,8 @@ Check the combination of **source code, emission-control technology and pollutan
 
 The **operating permit** specifies the continuous monitoring and recording requirements. If an older permit has no such condition, check whether it needs updating. If a suitable parameter cannot be defined, the regional authority can set a technical operating condition under Section 6(4) of the Act.
 
+> **Illustrative example** A filter log records a pressure drop of zero. Compare it with fan running times before interpreting the reading: the line may have been idle.
+
 ## What the operator needs to know
 
 | Issue | Practical meaning |

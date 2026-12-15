@@ -34,6 +34,8 @@ for (const selector of [".mega-menu-column--docs", ".is-open", ".leaflet-control
   assert.ok(keepSelector(selector, usage), "Preserve dynamic/negative selector: " + selector);
 }
 const fixtureUsage = { tokens: new Set(["button", "nav"]), prefixes: ["nav--"] };
+assert.ok(keepSelector(".button:has(.future)", fixtureUsage));
+assert.ok(!keepSelector(".unused:not(.button)", fixtureUsage));
 const fixture = compactStyles(".button,.obsolete {color:red}.nav:hover{color:blue}@media(max-width:600px){.nav--open{display:block}.unused{display:none}}", fixtureUsage);
 assert.ok(!fixture.includes(".obsolete") && !fixture.includes(".unused"));
 assert.ok(fixture.includes(".button") && fixture.includes(".nav--open"));

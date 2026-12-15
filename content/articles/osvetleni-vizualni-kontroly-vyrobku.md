@@ -26,6 +26,8 @@ Na jednom stole se kontrolují matné plastové díly a lesklé kryty. Stížnos
 
 Provozní kontrolu výrobku a ověření osvětlení pracoviště veďte odděleně. Zkouška s dílem a zkušenost pracovníka upřesní zadání; nenahrazují vyhodnocení konkrétního světelného řešení. Při přejímce si dejte vedle sebe zrakový úkol z návrhu, polohu skutečného pracoviště a podmínky protokolu. Pokud soustava dobře funguje při denním světle, ověřte, jak se mění situace při večerní směně nebo po zapnutí jiné kombinace svítidel.
 
+> **Modelový příklad** Na matném dílu je jemný vryp vidět z běžného místa obsluhy, na lakovaném dílu až po natočení. Při ověřování nového svítidla proto porovnejte stejnou vadu na obou površích přímo v přípravku.
+
 ## Požadavek vychází ze zrakového úkolu
 
 [Nařízení vlády č. 361/2007 Sb.](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627) odkazuje při hodnocení osvětlení na technické požadavky pro konkrétní činnost. Proto nemá smysl vybírat jedinou hodnotu osvětlenosti pro všechna kontrolní místa. U účelu měření uveďte i to, zda ověřujete přejímku, hygienické podmínky nebo vadný pracovní režim. Určení rozsahu a konkrétního kritéria patří do odborného zadání. Pro vnitřní pracoviště je v katalogu ČAS dostupná [anotace ČSN EN 12464-1](https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=514798).

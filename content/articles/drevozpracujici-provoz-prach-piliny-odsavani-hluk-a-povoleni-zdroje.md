@@ -16,6 +16,8 @@ Při řezání, broušení a dalším opracování dřeva vznikají piliny a jem
 
 Provozovatel proto řeší **expozici zaměstnanců, ochranu venkovního ovzduší a hluk v okolí**. Podmínky se určují pro každou oblast samostatně.
 
+> **Modelový příklad** V truhlárně se práší hlavně při vysypávání sběrného vaku. V protokolu k výduchu filtru o této práci nic nenajdete. Pro posouzení obsluhy uveďte, kdo vak mění, kde a kolikrát za směnu.
+
 ## Dřevní prach na pracovišti
 
 Zaměstnavatel má hodnotit rizika a zajistit odpovídající ochranu zaměstnanců. U dřevního prachu je důležité, jaký materiál se opracovává a při jakých činnostech vzniká expozice. Při volbě rozsahu měření pomůže přehled [druhů prachu a jejich frakcí](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).

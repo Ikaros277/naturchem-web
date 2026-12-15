@@ -26,6 +26,8 @@ Je nach gesetzlichem Umfang können Luftreinhaltung, Wasser, Landwirtschaftsflä
 
 In besonders geschützten Gebieten können gesonderte naturschutzrechtliche Entscheidungen erforderlich sein.
 
+> **Fallbeispiel (fiktiv)** Der Hallenanbau liegt auf befestigter Fläche, die neue Leitung quert jedoch ein Nachbargrundstück. Zeichnen Sie Leitung und Baustellenzufahrt für die JES-Prüfung ein.
+
 ## Relevante Projektinformationen
 
 | Merkmal | Mögliche Bedeutung |

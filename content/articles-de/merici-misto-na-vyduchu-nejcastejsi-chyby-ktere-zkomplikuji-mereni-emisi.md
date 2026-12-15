@@ -31,6 +31,8 @@ Das Labor beurteilt die Eignung und benennt die notwendige Mitwirkung. Arbeitssi
 
 *Nach dem Austausch eines Ventilators oder einem Umbau der Abluft* übermitteln Sie der Messstelle aktuelles Schema, Fotos des Zugangs und den letzten Bericht. Ein früher geeigneter Messanschluss kann unter den neuen Strömungs- oder Zugangsbedingungen ungeeignet sein. Klären Sie die technische Frage mit Planung und Messstelle vor dem Termin.
 
+> **Fallbeispiel (fiktiv)** Auf dem Foto ist der Messstutzen sichtbar. Davor verläuft inzwischen eine Leitung. Eine Seitenansicht mit freiem Abstand zeigt, ob die Sonde Platz hat.
+
 ## Bestehende Anlagen
 
 Mögliche Lösungen sind Kanalumbau, verbesserter Zugang oder die Prüfung einer anderen zulässigen Lösung.

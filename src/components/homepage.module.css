@@ -49,6 +49,10 @@
   font-size: 18px; font-weight: 720; line-height: 1.35;
 }
 .guideLink svg:last-child { margin-left: 12px; }
+@media (max-width: 359px) {
+  .hero .guideLink { gap: 7px; padding-inline: 11px; font-size: 17px; }
+  .guideLink svg:last-child { margin-left: 0; }
+}
 .hero .guideLink:is(:hover, :focus-visible) { background: #ffdf9f; }
 .hero .guideLink:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 @media (prefers-reduced-motion: no-preference) {

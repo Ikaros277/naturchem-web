@@ -5,15 +5,39 @@ import { useEffect, useRef, useSyncExternalStore } from "react";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { resolveGuide } from "./period";
+import { choiceGroups } from "./choices";
 import { airGuidePath } from "./questions";
 import { checklists, helpFor, results, readGuidePath, relatedQuestion } from "./journey";
-import { enquiryLink, getService, sources, type Guidance } from "./results";
+import { enquiryLink, getService, sourceHref, sources, type Guidance } from "./results";
 import styles from "./guide.module.css";
 
 const art: Record<string, [string, number]> = {
   emise: ["mereni-emisi", 0],
   rocni: ["ispop", 1],
   prace: ["mereni-mikroklimatu", 0],
+  teplo: ["mereni-mikroklimatu", 0],
+  horko: ["mereni-mikroklimatu", 0],
+  chlad: ["mereni-mikroklimatu", 0],
+  hlukPrace: ["mereni-hluku", 0],
+  vibrace: ["mereni-vibraci", 0],
+  telo: ["mereni-vibraci", 1],
+  svetlo: ["mereni-osvetleni", 0],
+  svetloVenku: ["mereni-osvetleni", 0],
+  kolaudaceSvetlo: ["mereni-osvetleni", 0],
+  kolaudacePrace: ["mereni-hluku", 1],
+  kolaudaceHluk: ["mereni-hluku", 0],
+  kolaudaceKlima: ["mereni-mikroklimatu", 0],
+  ovzdusi: ["pracovni-prostredi", 0],
+  hlukProjekt: ["hlukove-studie", 0],
+  subHluk: ["hlukove-studie", 0],
+  rozptyl: ["rozptylove-studie", 0],
+  subRozptyl: ["rozptylove-studie", 0],
+  dopady: ["rozptylove-studie", 1],
+  parametrZdroje: ["mereni-emisi", 1],
+  terminZdroje: ["mereni-nove-haly", 1],
+  limitVyduchu: ["mereni-emisi", 2],
+  mereni: ["mereni-emisi", 0],
+  hlaseni: ["ispop", 0],
   hluk: ["mereni-hluku", 0],
   projekt: ["rozptylove-studie", 1],
   stavba: ["mereni-nove-haly", 0],
@@ -44,20 +68,25 @@ const requests = {
   chemie: "Probrat práci s chemikáliemi", skoleni: "Poptat školení", list: "Poptat bezpečnostní list"
 } satisfies Record<NonNullable<Guidance["service"]>, string>;
 
-function Summary({ result }: { result: Guidance }) {
+function Summary({ result, preview2027 }: { result: Guidance; preview2027: boolean }) {
   const service = result.service && getService(result.service);
   const showContact = Boolean(service || result.enquiry);
   return (
     <div className={styles.summary}>
-      <article>
-        {result.context && (
-          <section className={styles.duties}>
-            <h2>Pro Vaši situaci</h2>
-            <dl>{result.context.map(([label, text]) => (
-              <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
-            ))}</dl>
-          </section>
-        )}
+      <article className={styles.nextStep}>
+        <section className={styles.advice}>
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" /><path d="m8 16 2-6 6-2-2 6z" />
+          </svg>
+          <div>
+            <h2>Jak postupovat</h2>
+            <p>{result.action}</p>
+            {result.context?.map(([label, text]) => (
+              <p className={styles.context} key={label}><strong>{label}</strong> {text}</p>
+            ))}
+            {result.airGuide && <Link prefetch={false} className={styles.deep} href={airGuidePath}>Prověřit povinnosti podle zdroje <Arrow /></Link>}
+          </div>
+        </section>
         {result.duties && (
           <section className={styles.duties}>
             <h2>{result.dutiesTitle ?? "Vaše povinnosti"}</h2>
@@ -66,16 +95,16 @@ function Summary({ result }: { result: Guidance }) {
             ))}</dl>
           </section>
         )}
-        <section className={styles.advice}>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-            <circle cx="12" cy="12" r="9.5" /><path d="m8 16 2-6 6-2-2 6z" />
-          </svg>
-          <div>
-            <h2>Jak postupovat</h2>
-            <p>{result.action}</p>
-            {result.airGuide && <Link prefetch={false} className={styles.deep} href={airGuidePath}>Prověřit povinnosti podle zdroje <Arrow /></Link>}
-          </div>
-        </section>
+      </article>
+      <aside className={showContact ? styles.offer : styles.tip}>
+        <h2>{showContact ? "Co pro Vás zajistíme" : "Naše doporučení"}</h2>
+        <p>{result.offer}</p>
+        {showContact && <Link prefetch={false} className={styles.cta} href={enquiryLink(result)}>
+          {result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} <Arrow />
+        </Link>}
+        {service && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
+      </aside>
+      <div className={styles.documents}>
         <section className={styles.advice}>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <path d="M8 5H4v16h16V5h-4M8 3h8v4H8zM8 12h8M8 16h6" />
@@ -85,18 +114,10 @@ function Summary({ result }: { result: Guidance }) {
         {result.sources.length > 0 && (
           <details className={styles.sources}>
             <summary>Předpisy a další zdroje</summary>
-            {result.sources.map(key => <a key={key} href={sources[key].href} target="_blank" rel="noreferrer">{sources[key].label}</a>)}
+            {result.sources.map(key => <a key={key} href={sourceHref(key, preview2027)} target="_blank" rel="noreferrer">{sources[key].label}</a>)}
           </details>
         )}
-      </article>
-      <aside className={showContact ? styles.offer : styles.tip}>
-        <h2>{showContact ? "S čím Vám pomůžeme" : "Naše doporučení"}</h2>
-        <p>{result.offer}</p>
-        {showContact && <Link prefetch={false} className={styles.cta} href={enquiryLink(result)}>
-          {result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} <Arrow />
-        </Link>}
-        {service && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
-      </aside>
+      </div>
     </div>
   );
 }
@@ -164,10 +185,12 @@ export function DutyGuide() {
   const showTrail = !limited || !preparationOnly;
   const checklist = result && checklists[current];
   const related = result && !preparationOnly && relatedQuestion(current);
-  const area = path.slice().reverse().find(id => Object.hasOwn(art, id));
-  const drawing = art[area ?? "pomoc"];
+  const showRelated = related && !path.includes(related[1].split("/").at(-1)!);
+  const area = path.find(id => Object.hasOwn(art, id) && id !== "pomoc") ?? path[0];
+  const drawing = art[path.slice().reverse().find(id => Object.hasOwn(art, id)) ?? "pomoc"];
   const start = current === "start";
-  const compact = Boolean(result) || path.length >= 3;
+  const groups = choiceGroups(current, question?.options.filter(item => !start || item.next !== "rocni") ?? []);
+  const compact = !start;
   const choice = (i: number) => questions[path[i - 1] ?? "start"].options.find(item => item.next === path[i]);
   const trail = !start && (
     <div className={styles.trail} aria-label="Změnit odpověď">
@@ -208,7 +231,9 @@ export function DutyGuide() {
         )}
         {year2027 && !invalid && !path.includes("rocni") && (
           <p role="status" className={styles.notice}>
-            {canPlan ? "Plánování roku 2027" : "Rok 2027"} – stav k 15. 12. 2026. Emisní limity a intervaly měření pro konkrétní zdroj posoudíme individuálně.
+            {canPlan ? "Plánování roku 2027" : "Rok 2027"} – stav k 15. 12. 2026.
+            {path.some(key => ["emise", "zdrojRok", "vyzvaOvzdusi", "povoleni", "mereni"].includes(key)) &&
+              " Emisní limity a intervaly měření pro konkrétní zdroj posoudíme individuálně."}
           </p>
         )}
         {invalid ? (
@@ -238,9 +263,8 @@ export function DutyGuide() {
                 <h1 ref={title} tabIndex={-1}>{question?.title}</h1>
                 {start && <p className={styles.intro}>{limited
                   ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
-                  : "Vyberte svou situaci. Ukážeme Vám, které povinnosti je třeba prověřit, co si připravit a kdy má smysl objednat měření nebo studii."}</p>}
+                  : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
                 {question?.help && <p className={styles.intro}>{question.help}</p>}
-                {!compact && trail}
               </header>
             )}
             {result ? (
@@ -259,7 +283,7 @@ export function DutyGuide() {
                     </div>
                   </section>
                 )}
-                <Summary key={hash} result={result} />
+                <Summary key={hash} result={result} preview2027={canPlan && year2027 && !annualResult} />
                 {origin && <div className={styles.related}>
                   <button type="button" onClick={() => go(["soubeh", origin])}><Arrow back /> Prověřit další oblast</button>
                 </div>}
@@ -267,36 +291,40 @@ export function DutyGuide() {
             ) : (
               <div className={start ? styles.overview : styles.questionLayout}>
                 <div className={start ? styles.topics : styles.choices}>
-                  {question?.options.map(({ label, note, icon, next }) => {
-                    if (start && next === "rocni") return null;
-                    if (next === "zdroj" && !airAvailable) return (
-                      <Link key={next} prefetch={false} href="/sluzby/povoleni-provozu/" className={styles.option}>
-                        <span className={styles.words}><strong>Zařazení zdroje a povolení</strong>
-                          <span>Podklady ke konzultaci bez výpočtu limitů</span>
-                        </span><span className={styles.arrow}><Arrow /></span>
-                      </Link>
-                    );
-                    const drawing = start && !icon && art[next];
-                    const contents = (
-                      <>
-                        {drawing && <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>}
-                        {icon && <span className={styles.icon}><ServiceIcon icon={icon} variant="plain" size={27} /></span>}
-                        <span className={styles.words}><strong>{label}</strong>{note && <span>{note}</span>}</span>
-                        <span className={styles.arrow}><Arrow /></span>
-                      </>
-                    );
-                    return next === "zdroj" ? (
-                      <Link prefetch={false} key={next} href={airGuidePath} className={styles.option}>{contents}</Link>
-                    ) : (
-                      <button type="button" key={next} data-area={next} onClick={() => go([...path, next])}
-                        className={start && icon ? styles.help : styles.option}>{contents}</button>
-                    );
-                  })}
+                  {groups.map(({ title, items }) => (
+                    <div className={styles.group} key={title} role="group" aria-label={title || question?.title}>
+                      {title && <h2>{title}</h2>}
+                      {items.map(({ label, note, icon, next }) => {
+                        if (next === "zdroj" && !airAvailable) return (
+                          <Link key={next} prefetch={false} href="/sluzby/povoleni-provozu/" className={styles.option}>
+                            <span className={styles.words}><strong>Zařazení zdroje a povolení</strong>
+                              <span>Podklady ke konzultaci bez výpočtu limitů</span>
+                            </span><span className={styles.arrow}><Arrow /></span>
+                          </Link>
+                        );
+                        const drawing = start && !icon && art[next];
+                        const contents = (
+                          <>
+                            {drawing && <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>}
+                            {icon && <span className={styles.icon}><ServiceIcon icon={icon} variant="plain" size={27} /></span>}
+                            <span className={styles.words}><strong>{label}</strong>{note && <span>{note}</span>}</span>
+                            <span className={styles.arrow}><Arrow /></span>
+                          </>
+                        );
+                        return next === "zdroj" ? (
+                          <Link prefetch={false} key={next} href={airGuidePath} className={styles.option}>{contents}</Link>
+                        ) : (
+                          <button type="button" key={next} data-area={next} onClick={() => go([...path, next])}
+                            className={start && icon ? styles.help : styles.option}>{contents}</button>
+                        );
+                      })}
+                    </div>
+                  ))}
                 </div>
                 {!start && (
                   <aside className={styles.rescue}>
                     <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>
-                    <h2>Nejste si jistí odpovědí?</h2>
+                    <h2>Jak vybrat odpověď</h2>
                     <p>{helpFor(path)}</p>
                     <Link prefetch={false} href={enquiryLink(path[0] === "pomoc" ? results.konzultace : { ...results.konzultace, enquiry: choice(0)?.label })}>
                       Upřesnit zadání s námi <Arrow />
@@ -309,7 +337,7 @@ export function DutyGuide() {
             <noscript><p>Pro otázky je potřeba povolit JavaScript. Případně <Link prefetch={false} href="/sluzby/">vyberte službu z přehledu</Link>.</p></noscript>
           </>
         )}
-        {related && <div className={styles.related}>
+        {showRelated && related && <div className={styles.related}>
           <button type="button" onClick={() => go(readGuidePath(related[1]))}>{related[0]} <Arrow /></button>
         </div>}
         <footer className={styles.footer}>

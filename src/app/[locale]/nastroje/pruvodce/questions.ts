@@ -88,15 +88,14 @@ export const questions: Record<string, Question> = {
     ]
   },
   kategorie: {
-    title: "Který faktor práce posuzujete?",
-    help: "Pokud se na jedné pozici střídá několik rizik, vyberte společné posouzení.",
+    title: "Řešíte celou práci, nebo konkrétní faktor?",
     options: [
       option("horko", "Zátěž teplem"),
       option("chlad", "Zátěž chladem"),
       option("hlukPrace", "Hluk ve směně"),
       option("vibrace", "Vibrace"),
       option("ovzdusi", "Prach a chemické látky"),
-      option("kategorieVic", "Nová práce, změna nebo více rizik", "Také když už znáte výslednou kategorii a řešíte podání na hygienu"),
+      option("kategorieVic", "Zařazení práce a podání na hygienu", "Nová práce, změna, více rizik i známá kategorie"),
       option("kategorieJine", "Jiný faktor, například fyzická zátěž nebo pracovní poloha")
     ]
   },

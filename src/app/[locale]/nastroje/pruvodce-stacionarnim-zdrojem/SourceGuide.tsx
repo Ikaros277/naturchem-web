@@ -62,6 +62,9 @@ function Decision({ decision, onDuties, onCatalogue }: { decision: SourceResult;
           </div>}
         </>
       )}
+      {decision.kind !== "listed" && <p className={styles.hint}>
+        Popište nám, co v provozu vyrábíte nebo zpracováváte a jakou má zařízení kapacitu. Prověříme, která položka se na Vaši činnost vztahuje.
+      </p>}
       <div className={styles.resultLinks}>
         {decision.kind === "listed" ? (
           <button type="button" className={styles.primary} onClick={() => onDuties({

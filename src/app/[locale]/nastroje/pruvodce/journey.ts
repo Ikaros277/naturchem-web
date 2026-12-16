@@ -132,10 +132,27 @@ for (const key of [
   const sources: Guidance["sources"] = [
     ...new Set<keyof typeof sourceList>([...original[key].sources, "category", "factors", "risk"]),
   ];
+  const knownReport = key === "teploProtokol" || key === "teploVenkovniProtokol";
+  const noReport = ["teploBez", "teploTeplomer", "teploVenku"].includes(key);
+  const checkReport: Partial<Guidance> = {
+    answer: "Ověřte, zda protokol odpovídá dnešní směně",
+    dutiesTitle: "Porovnání s původním měřením",
+    duties: [
+      ["Rozsah měření", "Porovnejte měřené činnosti, délku expozice, zařízení a používané materiály se současným stavem."],
+      ["Termín kontroly", "Máte-li rozhodnutí hygieny, vyhledejte v něm podmínky pro danou práci. Samotné datum protokolu další termín neurčuje."]
+    ],
+    docs: "Poslední protokol bez osobních údajů, případné rozhodnutí hygieny a přehled změn od měření.",
+    offer: "Porovnáme výsledky s dnešním provozem. Pokud některá činnost v protokolu chybí, navrhneme cílené doplnění.",
+    contactLabel: "Probrat stávající protokol",
+    sources
+  };
+  const reportOption: Branch[] = noReport || knownReport ? [] : [
+    ["protokol", "Máme protokol a chceme ověřit, zda ještě odpovídá provozu", checkReport]
+  ];
   refine(
     key,
     "V jaké fázi je tato práce?",
-    "Pokud znáte výsledek pro jediný faktor, nemusíte ještě znát kategorii celé práce. Vyberte, zda práci zavádíte, měníte nebo prověřujete současný stav.",
+    "Výsledek měření jednoho faktoru se může lišit od kategorie celé práce.",
     [
       [
         "nova",
@@ -149,19 +166,22 @@ for (const key of [
         {
           duties: change,
           dutiesTitle: "Kdy změnu řešit s hygienou",
+          offer: "Projdeme s Vámi, co se na pracovišti změnilo. Navrhneme, která měření doplnit a které dosavadní výsledky lze využít.",
+          contactLabel: "Posoudit změnu pracoviště",
           sources: [...sources, "categoryChange"],
         },
       ],
-      ["hotovo", "Známe výslednou kategorii nové práce", "vysledekPrace"],
+      ["hotovo", "Máme výsledky pro novou práci", "vysledekPrace"],
+      ...reportOption,
       [
         "kontrola",
-        "Práce už běží, chceme prověřit současný stav",
-        {
+        knownReport ? "Potřebujeme prověřit současný stav podle protokolu" : "Práce už běží a potřebujeme posoudit současné podmínky",
+        knownReport ? checkReport : {
           dutiesTitle: "Kontrola stávajícího pracoviště",
           duties: [
-            ["Co porovnat", "Sepište činnosti a dobu expozice. Pokud už máte protokol, porovnejte s ním dnešní směnu, vybavení a používané materiály."],
+            ["Průběh směny", "U jednotlivých činností uveďte dobu expozice, používané vybavení a materiály."],
             ["Kde hledat termín", "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci. Z data protokolu samotného další termín neurčíme."],
-            ["Co se změnilo", "Rozdíly popište u jednotlivých profesí. Při změně podmínek prověřte dopad na zařazení práce."]
+            ["Změny v provozu", "Při změně podmínek prověřte dopad na zařazení práce."]
           ],
           sources,
           contactLabel: "Probrat stávající pracoviště"
@@ -271,7 +291,7 @@ refine(
 refine(
   "mereni",
   "V jaké fázi je měření emisí?",
-  "Termín měření, předání výsledku a roční hlášení jsou tři různé věci.",
+  "",
   [
     [
       "potreba",
@@ -281,14 +301,16 @@ refine(
     ],
     [
       "plan",
-      "Potřebujeme naplánovat povinné jednorázové měření",
+      "Jak ohlásit termín povinného měření?",
       {
         answer: "Termín ohlaste nejméně 5 pracovních dní před měřením",
+        rule: "Jako provozovatel hlásíte termín přes ISPOP. Provozovna musí být před podáním registrovaná v CRŽP.",
+        airGuide: false,
         dutiesTitle: "Kdo co hlásí",
         duties: [
           [
             "Provozovatel",
-            "V ISPOP použijte formulář F_OVZ_TERM_JME. Samotná objednávka měření ohlášení nenahradí.",
+            "Podejte formulář F_OVZ_TERM_JME. Samotná objednávka měření ohlášení nenahradí.",
           ],
           [
             "Autorizovaná osoba",
@@ -296,35 +318,53 @@ refine(
           ],
         ],
         action:
-          "Domluvte s měřicí skupinou den, kdy zařízení poběží v požadovaném režimu. Předem určete, kdo za provozovatele hlášení podá, a ověřte jeho stav v ISPOP.",
-        sources: ["measurement", "period", "terms", "ispopJme", "protocol"],
+          "Vyberte den, kdy zařízení poběží v požadovaném režimu. Dohodněte, kdo za Vaši firmu hlášení podá, a zkontrolujte stav podání v ISPOP.",
+        docs: "Identifikátor provozovny, zdroj, výduchy, měřené látky, údaje o autorizované osobě a navržený termín.",
+        offer: "Domluvíme s Vámi termín podle plánu výroby, upřesníme údaje pro hlášení a provedeme autorizované měření emisí.",
+        contactLabel: "Domluvit měření emisí",
+        sources: ["measurement", "ispopJme", "ispopTerm", "protocol"],
       },
     ],
     [
       "posun",
-      "Už ohlášený termín se mění nebo ruší",
+      "Předem víme o změně nebo zrušení termínu",
       {
         title: "Změna termínu jednorázového měření",
-        answer: "Změnu řešte také v ISPOP",
-        dutiesTitle: "Jak rozlišit situace",
+        answer: "V ISPOP nejprve zrušte původní termín",
+        dutiesTitle: "Postup v ISPOP",
         rule: "Při předem předvídatelné změně nebo zrušení ohlaste jako provozovatel změnu přes ISPOP nejméně 1 pracovní den před původním termínem.",
         duties: [
           [
-            "Nový termín",
-            "U nového termínu dodržte předstih nejméně 5 pracovních dní. Jednodenní lhůta se týká původního termínu.",
+            "Původní termín",
+            "K původnímu podání F_OVZ_TERM_JME odešlete doplněné hlášení se zrušením termínu.",
           ],
           [
-            "Náhlá porucha",
-            "Zaznamenejte čas a důvod výpadku. Neprodleně kontaktujte měřicí skupinu a ověřte s inspekcí postup pro nepředvídanou změnu.",
+            "Náhradní termín",
+            "Pro nový den podejte samostatné řádné hlášení nejméně 5 pracovních dní před měřením.",
           ],
         ],
         action:
-          "Vyhledejte původní podání F_OVZ_TERM_JME a podle změny upravte plán výjezdu i ohlášení. Uschovejte potvrzení.",
+          "Pokud máte měření objednané u nás, dejte nám o změně vědět hned, abychom upravili plán výjezdu. V ISPOP si uschovejte potvrzení o podání.",
         docs: "Číslo podání, zdroj, původní termín, důvod změny a případný náhradní den.",
         offer: "Domluvíme s Vámi náhradní měření s ohledem na režim zdroje a čas pro ohlášení.",
         contactLabel: "Probrat náhradní termín",
         airGuide: false,
-        sources: ["measurement", "ispopJme"],
+        sources: ["measurement", "ispopJme", "ispopTerm"],
+      },
+    ],
+    [
+      "porucha",
+      "Náhlá porucha znemožnila měření",
+      {
+        title: "Neplánovaná odstávka před měřením",
+        answer: "Zaznamenejte čas a důvod výpadku",
+        rule: "Lhůta jednoho pracovního dne se vztahuje na předvídatelné změny. U náhlé poruchy si bez odkladu ověřte postup u České inspekce životního prostředí.",
+        action: "Informujte ihned toho, kdo má měření provést. Připravte původní hlášení a záznam o poruše. Nový termín ohlaste přes ISPOP nejméně 5 pracovních dní před měřením.",
+        docs: "Číslo původního hlášení, čas odstávky, postižené zařízení a předpokládané obnovení provozu.",
+        offer: "Pokud máte výjezd domluvený s námi, zavolejte nám. Náhradní termín zvolíme podle obnovení výroby a času potřebného k ohlášení.",
+        contactLabel: "Probrat náhradní měření",
+        airGuide: false,
+        sources: ["measurement", "ispopJme", "ispopTerm"],
       },
     ],
     [
@@ -335,7 +375,7 @@ refine(
         answer: "Údaje z protokolu hlásí autorizovaná osoba",
         rule: "U povinného jednorázového měření hlásí autorizovaná osoba údaje z protokolu přes ISPOP formulářem F_OVZ_JME do 60 dnů od měření. Tato lhůta neurčuje, kdy Vám má dodat protokol.",
         action:
-          "Vyžádejte si protokol od měřicí skupiny. Projděte výsledky pro jednotlivé látky a výduchy a zkontrolujte, zda máte splnit i další podmínky rozhodnutí úřadu.",
+          "S osobou, která měření provedla, si potvrďte termín předání protokolu. Pokud už protokol máte, porovnejte seznam výduchů a látek se zadáním.",
         docs: "Datum měření, identifikace zdroje, ohlášení termínu a dostupné výsledky.",
         offer: "Pokud jsme u Vás měřili my, projdeme s Vámi výsledky a jejich využití pro provozní evidenci.",
         contactLabel: "Probrat výsledky měření",
@@ -343,6 +383,17 @@ refine(
         sources: ["protocol", "ispopJme", "operator"],
       },
     ],
+    ["vysledky", "Máme protokol a potřebujeme vysvětlit výsledky", {
+      title: "Vyhodnocení protokolu o emisích",
+      answer: "Porovnejte výsledky pro každý výduch zvlášť",
+      rule: "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. U dvou výduchů stejné linky se podmínky mohou lišit.",
+      action: "Označte konkrétní řádek protokolu a odpovídající podmínku rozhodnutí, pokud ji máte. Při nejasnostech si nechte vysvětlit způsob vyhodnocení od zpracovatele protokolu.",
+      docs: "Protokol s výsledky, popis provozu během měření a případné rozhodnutí včetně změn.",
+      offer: "Vysvětlíme Vám vyhodnocení našeho protokolu a ukážeme, které údaje využijete v provozní evidenci.",
+      contactLabel: "Probrat výsledky měření",
+      airGuide: false,
+      sources: ["operator", "terms", "decree"]
+    }],
     ["evidence", "Potřebujeme roční hlášení provozní evidence", "evidence"],
   ],
 );
@@ -683,10 +734,11 @@ export function readJourney(hash: string, graph = questions) {
 }
 
 const tips: Record<string, string> = {
+  zdrojRok: "U povoleného zdroje vyberte konkrétní požadavek. Pokud provoz běží bez povolení, vyberte tuto možnost i v případě, že znáte kód zdroje.",
   vyzva: "V dopise vyhledejte, jaký doklad úřad žádá, pro které místo a do kdy. Stačí nám popsat příslušnou část požadavku.",
   vyzvaHluk: "Hledejte v dopise slova „protokol z měření“ nebo „hluková studie“. Rozlišují skutečný provoz a výpočet předpokládaného hluku.",
   povoleni: "Zjistěte, zda se dokument týká stavby, nebo provozu zařízení. Pomůže název rozhodnutí, vydávající úřad a popis technologie.",
-  mereni: "Rozlište datum plánovaného měření, datum uskutečněného měření a rok, za který zpracováváte evidenci.",
+  mereni: "Pokud už máte domluvený den měření, vyberte ohlášení termínu. Jestli hledáte technika pro konkrétní provoz, vyberte poptávku měření.",
   studie: "Určete, jestli zadání řeší hluk u domů, znečištění ovzduší nebo obě témata současně.",
   vibrace: "Všímejte si, zda se pracovník dotýká vibrující rukojeti, sedí na vibrující sedačce, nebo obě činnosti střídá.",
   horko: "Popište práci u zdroje tepla, délku jednotlivých úkonů a odpočinku a případné střídání stanovišť.",
@@ -702,6 +754,8 @@ const tips: Record<string, string> = {
 };
 
 export function helpFor(path: string[]) {
+  if (path.at(-1) === "zdrojRok" && path.includes("kontrolaPovoleni"))
+    return "V rozhodnutí najděte označení zdroje, výduchu a látky. Pokud jedna podmínka odkazuje na přílohu, připravte i tuto část rozhodnutí.";
   const topic = path.slice().reverse().find(id => Object.hasOwn(tips, id));
   return topic ? tips[topic] : "Popište nám místo, situaci a termín. Společně upřesníme, jaký podklad Vám pomůže.";
 }
@@ -786,7 +840,7 @@ extendSituations(questions, results);
 
 // Related questions start a separate, valid path. Back returns to the previous advice.
 export function relatedQuestion(id: string): [string, string] | undefined {
-  if (id.startsWith("mereni-")) return ["Musím hlásit i roční provozní evidenci?", "emise/hlaseni/evidence"];
+  if (id === "mereni-protokol" || id === "mereni-vysledky") return ["Musím hlásit i roční provozní evidenci?", "emise/hlaseni/evidence"];
   if (id === "spe26") return ["Ověřit také poplatkové přiznání", "emise/hlaseni/rocni/podani/obe"];
   if (id.startsWith("poplatek-")) return ["Posoudit oba formuláře společně", "emise/hlaseni/rocni/podani/obe"];
   if (id === "spe") return ["Jak ohlásím jednorázové měření?", "emise/mereni"];

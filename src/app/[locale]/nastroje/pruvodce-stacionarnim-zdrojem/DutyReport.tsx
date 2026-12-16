@@ -207,10 +207,14 @@ export function DutyReport({ input, answers, date, editAnswers, onEditAnswer, on
     {hasReport && permit === "reviewed" &&
       <PermitWorksheet hasStatutoryContinuous={Boolean(lead?.statutoryContinuous)} />}
     <footer className={ui.reportFooter}>
-      <div><strong>{permit === "absent" ? "Potřebujete podklady k povolení?" : "Potřebujete ověřit konkrétní podmínky?"}</strong>
-        <p>{permit === "absent" ? "Připravte si popis technologie a její projektované parametry." : "Kód " + input.code + " do formuláře doplníme. Stačí uvést technologii, místo provozu a Vaši otázku."}</p></div>
+      <div><strong>{permit === "absent" ? "Zařazení zdroje a žádost o povolení" : "Posouzení zdroje " + input.code}</strong>
+        <p>{permit === "absent"
+          ? "Podle popisu technologie a projektované kapacity prověříme zařazení zdroje. Pokud potřebujete povolení, připravíme pro Vás žádost."
+          : permit === "reviewed" && hasReport
+            ? "Porovnáme podmínky rozhodnutí s provozem jednotlivých výduchů a podle potřeby domluvíme měření emisí. Kód zdroje už ve formuláři najdete."
+            : "Popište nám technologii, místo provozu a nejasný bod. Prověříme zařazení a rozsah potřebných podkladů. Kód zdroje už ve formuláři najdete."}</p></div>
       <Link href={permit === "absent" ? "/sluzby/povoleni-provozu/" : airEnquiryLink(input.code)} prefetch={false} className={styles.primary}>
-        {permit === "absent" ? "Poradenství k povolení provozu" : "Probrat zdroj s NATURCHEMem"} <GuideIcon name="arrow" /></Link>
+        {permit === "absent" ? "Jak Vám připravíme žádost" : "Probrat podmínky zdroje"} <GuideIcon name="arrow" /></Link>
       <button type="button" className={ui.textButton} onClick={onRestart}>Posoudit jiný zdroj</button>
     </footer>
     <p className={ui.versionLine}>Použité znění: zákon od {formatAirDate(airRegulationVersion.lawEffectiveFrom)}, vyhláška od {formatAirDate(airRegulationVersion.decreeEffectiveFrom)}.</p>

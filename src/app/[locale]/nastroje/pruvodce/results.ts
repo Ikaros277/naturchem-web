@@ -71,9 +71,12 @@ export const sources = {
   documentation: law("100/2001", "Dokumentace EIA, § 8", "par_8"),
   building: law("283/2021", "Žádost o kolaudaci, § 232", "par_232"),
   ispopJme: { label: "ISPOP: formuláře pro termín a výsledek měření", href: "https://www.ispop.cz/nasazeni-formularu-jednorazoveho-mereni-emisi-f_ovz_term_jme-a-f_ovz_jme/" },
+  ispopTerm: { label: "ISPOP: postup při změně a zrušení termínu (PDF)", href: "https://www.ispop.cz/wp-content/uploads/ISPOP_Manual_F_OVZ_TERM_JME.pdf#page=13" },
   air: law("201/2012", "Vyjmenované zdroje, příloha č. 2", "pril_2"),
   classification: law("201/2012", "Zařazení a sčítání zdrojů, § 4a a 4b", "par_4a"),
   decree: { label: "Vyhláška o přípustné úrovni znečišťování (415/2012 Sb.)", href: "https://e-sbirka.gov.cz/sb/2012/415" },
+  parametr: law("415/2012", "Sledování provozního parametru, příloha č. 19", "pril_19"),
+  parametrMZP: { label: "MŽP: kdy a jak sledovat provozní parametr (PDF)", href: "https://mzp.gov.cz/system/files/2026-03/OOO-FAQ_provozni_parametr-20260319.pdf" },
   permits: law("201/2012", "Povolování zdrojů, posudek a studie, § 11", "par_11"),
   terms: law("201/2012", "Obsah povolení, § 12", "par_12"),
   operator: law("201/2012", "Povinnosti provozovatele, § 17", "par_17"),
@@ -92,6 +95,15 @@ export const sources = {
   reach: { label: "REACH, čl. 31 – bezpečnostní listy", href: "https://eur-lex.europa.eu/eli/reg/2006/1907" },
   ets: { label: "Portál veřejné správy: povolení k emisím skleníkových plynů", href: "https://portal.gov.cz/sluzby-vs/vydavani-povoleni-k-emisim-sklenikovych-plynu-S7863" }
 };
+
+// In the preview the default e-Sbírka links still open this year's legislation.
+// In the year itself keep the current wording, including any later amendments.
+export function sourceHref(key: keyof typeof sources, preview2027: boolean) {
+  const { href } = sources[key];
+  return preview2027
+    ? href.replace(/^(https:\/\/e-sbirka\.gov\.cz\/sb\/2012\/(?:201|415))(?=#|$)/, "$1/2027-01-01")
+    : href;
+}
 
 type Service = keyof typeof routing;
 export type Guidance = {
@@ -136,7 +148,7 @@ export const results: Record<string, Guidance> = {
     rule: "Pokud Vás ruší hovory, televize nebo kroky od sousedů, porovnání s limitem pro hluk strojů Vám zpravidla nepomůže. Jiný postup má smysl například u hlučného ventilátoru.",
     action: "Zkuste se sousedem domluvit, případně se obraťte na správce domu. Při probíhajícím rušení nočního klidu můžete kontaktovat obecní policii nebo Policii ČR.",
     docs: "Poznamenejte si dny, časy, délku rušení a místnost, kde zvuk slyšíte.",
-    offer: "Pokud se hluk objevil po výměně podlahy, může jít o zvukovou izolaci. Vraťte se o krok zpět a vyberte možnost po stavební úpravě.",
+    offer: "Pokud se hluk objevil po výměně podlahy, ověřte se správcem domu, zda úprava nezměnila zvukovou izolaci.",
     sources: ["neighbour", "equipment", "civil"]
   },
   hoste: {
@@ -649,17 +661,18 @@ export const results: Record<string, Guidance> = {
     offer: "Zpracujeme hlukovou studii pro dohodnuté varianty projektu, včetně denního a nočního provozu podle zadání.",
     title: "Hluková studie jako subdodávka",
     rule: "Potřebné vstupy se liší podle toho, zda posuzujete stavbu, běžný provoz, dopravu nebo jejich kombinaci. U každé varianty záleží také na denním a nočním režimu.",
-    action: "Domluvte s projektantem, které zdroje mohou běžet současně a kde jsou nejbližší chráněné prostory. U dodavatelů ověřte, k jakému provoznímu stavu patří akustické údaje.",
+    action: "Do výkresu zakreslete polohu zdrojů a nejbližší zástavbu. Rozlište denní a noční chod zařízení. U dodavatelů ověřte, pro jaký výkon stroje platí uvedené akustické údaje.",
     docs: "Situace a řezy, výšky a umístění zdrojů, technické listy, provozní časy a doprava.",
     service: "studie", sources: ["noise","eia"]
   },
   dopady: {
-    answer: "Obě studie založte na stejných variantách projektu",
-    offer: "Pro stejné varianty posoudíme hluk i dopady emisí v okolí záměru.",
-    title: "Společné zadání pro hluk a ovzduší",
-    rule: "Hluk a znečištění ovzduší se hodnotí samostatně. Pro porovnání variant potřebujete v obou výpočtech shodnou kapacitu, trasování dopravy a rozmístění technologií.",
-    action: "Připravte společný seznam variant. Denní a noční počty jízd odlište od ročního objemu dopravy a uveďte místa nakládky i čekání vozidel.",
-    docs: "Situace, varianty, výduchy a hlučná zařízení, doby provozu, emise a průjezdy.",
+    title: "Hluková a rozptylová studie",
+    answer: "Obě studie můžete zadat společně",
+    rule: "Každá studie má vlastní výpočet. Pro oba použijeme stejný výkres, kapacitu provozu a trasy dopravy.",
+    action: "Do výkresu vyznačte výduchy, hlučná zařízení a místa nakládky. Uveďte počet jízd ve dne, v noci a celkem za rok.",
+    docs: "Pro první konzultaci stačí situační výkres, účel studií a termín. U předběžných údajů označte, co se ještě může změnit.",
+    offer: "Pošlete nám jeden soubor podkladů. Projdeme s Vámi chybějící údaje a zpracujeme hlukovou i rozptylovou studii.",
+    enquiry: "Hluková a rozptylová studie pro společný projekt",
     service: "dopady", sources: ["noise","permits","eia"]
   },
   priprava: {
@@ -760,10 +773,11 @@ export const results: Record<string, Guidance> = {
   },
   kolaudaceNevim: {
     answer: "Požadovaná měření hledejte v povolení a stanoviscích",
-    offer: "Pošlete nám příslušnou část rozhodnutí nebo stanoviska. Navrhneme rozsah měření i vhodný termín.",
+    offer: "Popište nám stavbu a plánovaný provoz. Připravíme seznam otázek pro úřad a po upřesnění podmínek navrhneme rozsah měření.",
+    contactLabel: "Upřesnit měření ke kolaudaci",
     title: "Jak zjistit rozsah měření ke kolaudaci",
     rule: building,
-    action: "Vyhledejte v rozhodnutí a stanoviscích požadavky na doložení výsledků před užíváním stavby. Nejasný rozsah potvrďte s úřadem ještě před objednávkou měření.",
+    action: "Pokud podklady nemáte, vyžádejte si je od stavebníka nebo projektanta. Před objednáním si s úřadem potvrďte, které výsledky chce doložit a při jakém provozu.",
     docs: "Účel stavby, dostupná rozhodnutí, stanoviska a popis zařízení.",
     service: "kolaudace", sources: ["building"]
   },

@@ -162,6 +162,8 @@ export function extendSituations(questions: Record<string, Question>, results: R
   insert("hlaseni", "zadani", ["pristupIspop", "Přístup do ISPOP nebo zastoupení firmy"], ["overeniEts", "Nezávislé akreditované ověření EU ETS"]);
   insert("projekt", "priprava", ["stavbaHluk", "Hluk během plánované výstavby"]);
   insert("projekt", "priprava", ["ghg", "Uhlíková stopa pro odběratele"]);
+  insert("projekt", "rozptyl", ["dopady", "Hluková i rozptylová studie pro jeden projekt"]);
+  insert("hlukProjekt", "hlukPlan", ["subHluk", "Máme zadání hlukové studie a hledáme zpracovatele"]);
   insert("hluk", "hlukNejasny", ["akustika", "Přenos zvuku technologie mezi místnostmi"], ["stavbaHluk", "Plánujeme hlučné stavební práce"]);
   insert("stavba", "projekt", ["stavbaHluk", "Hluk při stavbě před zahájením prací"]);
   insert("kolaudace", "kolaudaceMereni",
@@ -172,9 +174,9 @@ export function extendSituations(questions: Record<string, Question>, results: R
   rename("kolaudace", "kolaudaceSvetlo", "Osvětlení vnitřních pracovišť s trvalou prací");
   insert("prace", "posouzeni", ["svetloVenku", "Osvětlení venkovních pracovišť"], ["protokolPrace", "Hygiena žádá doplnění protokolu"]);
   rename("prace", "svetlo", "Osvětlení pracoviště uvnitř budovy");
-  insert("kategorie", "kategorieJine", ["svetlo", "Osvětlení a zraková zátěž"]);
+  insert("kategorie", "kategorieJine", ["svetlo", "Osvětlení pracovního místa"]);
   rename("kategorie", "kategorieJine", "Fyzická zátěž nebo pracovní poloha");
-  insert("kategorie", "kategorieJine", ["jinyFaktor", "Další faktor, například zraková zátěž"]);
+  insert("kategorie", "kategorieJine", ["jinyFaktor", "Zraková zátěž nebo jiný faktor"]);
   insert("kategorie", "kategorieVic", ["rizikovaDva", "Práce ve druhé rizikové kategorii (2R)"]);
   for (const id of ["kategorieVic", "zaverTeplo", "vysledekPrace"]) {
     rename(id, "kategorieDva", "Druhá kategorie nové práce bez rizikového režimu");

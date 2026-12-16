@@ -135,6 +135,9 @@ function GuideResult({ result, assessedOn, headingRef, onDuties }: {
           </div>
         </>
       )}
+      {result.kind !== "listed" && <p className={styles.hint}>
+        Pošlete nám údaje ze štítků kotlů a popište, jak jsou napojené na komín. Prověříme zařazení kotelny a upřesníme, zda potřebujete měření.
+      </p>}
       <div className={styles.resultLinks}>
         {result.kind === "listed"
           ? <button className={styles.primary} type="button" onClick={onDuties}>Pokračovat k povinnostem kotelny <span aria-hidden="true">→</span></button>

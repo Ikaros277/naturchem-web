@@ -5,11 +5,45 @@ const path = require("node:path");
 const load = require("./lib/load-typescript.js")();
 const folder = path.resolve(__dirname, "../src/app/[locale]/nastroje/pruvodce");
 const { airGuidePath } = load(path.join(folder, "questions.ts"));
-const { sources, getService, routing, enquiryLink } = load(path.join(folder, "results.ts"));
+const { sources, getService, routing, enquiryLink, sourceHref } = load(path.join(folder, "results.ts"));
+assert.equal(sourceHref("measurement", true), "https://e-sbirka.gov.cz/sb/2012/201/2027-01-01#par_6");
+assert.equal(sourceHref("decree", true), "https://e-sbirka.gov.cz/sb/2012/415/2027-01-01");
+assert.equal(sourceHref("parametr", true), "https://e-sbirka.gov.cz/sb/2012/415/2027-01-01#pril_19");
+assert.equal(sourceHref("period", false), sources.period.href);
+assert.equal(sourceHref("parametrMZP", true), sources.parametrMZP.href);
 const { checklists, helpFor, readJourney, questions, readGuidePath, results, relatedQuestion } = load(path.join(folder, "journey.ts"));
 const { serviceGroups } = load(path.resolve(__dirname, "../src/lib/service-groups.ts"));
 const { isValidContactService } = load(path.resolve(__dirname, "../src/lib/contact-services.ts"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
+const { choiceGroups } = load(path.join(folder, "choices.ts"));
+function visibleOptions(key, options) {
+  const cards = options.filter(item => key !== "start" || item.next !== "rocni");
+  const groups = choiceGroups(key, cards);
+  const shown = groups.flatMap(group => group.items);
+  assert.deepEqual(shown.map(o => o.next).sort(), cards.map(o => o.next).sort(), key);
+  assert.equal(groups.some(group => group.title === "Další možnosti"), false, key);
+  return [...shown, ...options.filter(item => key === "start" && item.next === "rocni")];
+}
+assert.deepEqual(visibleOptions("start", questions.start.options).slice(0, 3).map(o => o.next), ["prace", "stavba", "emise"]);
+for (const date of ["2026-12-16", "2027-01-01"]) {
+  const read = hash => resolveGuide(hash, date).result;
+  assert.match(read("emise/mereni/mereni-porucha").rule, /inspekce/);
+  assert.match(read("emise/mereni/mereni-posun").duties[0][1], /doplněné/);
+  assert.match(read("emise/mereni/mereni-vysledky").action, /řádek protokolu/);
+  assert.match(read("emise/povoleni/kontrolaPovoleni/mereni/mereniDruh/kotel").offer, /Vašeho povolení/);
+  assert.doesNotMatch(read("emise/mereni/mereniDruh/kotel").offer, /Vašeho povolení/);
+  assert.match(read("vyzva/vyzvaProjekt/rozptyl/subRozptyl").offer, /výzvy/);
+  assert.match(read("projekt/eia/studie/subHluk").action, /zpracovatelem EIA/);
+  assert.doesNotMatch(read("projekt/hlukProjekt/subHluk").action, /zpracovatelem EIA/);
+  assert.match(read("hluk/provozovna/hlukObcan/hlukObcan-vlastni").action, /nakládka/);
+  assert.equal(read("projekt/dopady").service, "dopady");
+  assert.match(read("soubeh/studie/dopady").answer, /společně/);
+  assert.match(read("vyzva/vyzvaProjekt/dopady").offer, /výzvu/);
+  assert.match(read("projekt/eia/studie/dopady").contactLabel, /EIA/);
+  assert.match(read("prace/hlukPrace/hlukPrace-protokol").contactLabel, /protokol/);
+  assert.match(read("prace/hlukPrace/hlukPrace-zmena").offer, /změnilo/);
+  assert.ok(!resolveGuide("prace/teplo/horko/uvnitr/teploBez", date).question.options.some(o => o.next.endsWith("-protokol")));
+}
 const annualPath = "emise/hlaseni/rocni/";
 assert.deepEqual(resolveGuide("#rocni", "2026-12-14").path, ["rocni"]);
 assert.equal(resolveGuide("#2027/rocni", "2026-12-14").question.title, questions.rocni.title);
@@ -74,7 +108,7 @@ function walk(hash, date, path = []) {
   }
   assert.ok(state.question?.options.length > 1, hash);
   let total = 0;
-  for (const { next } of state.question.options) {
+  for (const { next } of visibleOptions(path.at(-1) ?? "start", state.question.options)) {
     assert.ok(!path.includes(next) && next !== "zdroj", hash);
     total += walk(hash + (hash === "#" ? "" : "/") + next, date, [...path, next]);
   }
@@ -147,6 +181,21 @@ for (const date of ["2026-12-15", "2027-01-01", "2027-04-01", "2027-12-31"]) {
   assert.match(resolveGuide("stavba/kolaudace/svetloVenku", date).result.duties.flat().join(" "), /kolaudaci/);
 }
 const permitPath = "emise/povoleni/kontrolaPovoleni/zdrojRok";
+for (const [option, service, pattern] of [
+  ["limitVyduchu", "emise", /výduch/],
+  ["terminZdroje", "emise", /termín/],
+  ["parametrZdroje", "povoleni", /odlučovač/]
+]) {
+  const hash = permitPath + "/" + option;
+  const actual = resolveGuide(hash, "2027-01-01").result;
+  assert.equal(actual.service, service);
+  assert.match(actual.action + actual.offer, pattern);
+  assert.deepEqual(actual, resolveGuide("2027/" + hash, "2026-12-16").result);
+  assert.ok(!actual.airGuide);
+  assert.ok(resolveGuide(hash, "2026-12-16").invalid);
+  const outsideReview = resolveGuide(hash, "2028-01-01");
+  assert.ok(outsideReview.invalid && !outsideReview.result);
+}
 const permitOptions = resolveGuide(permitPath, "2027-01-01").question.options;
 assert.ok(permitOptions.some(option => option.next === "provozniPodminky"));
 for (const key of ["bezPovoleni", "novyZdroj"]) {
@@ -173,6 +222,7 @@ function visit(key, steps) {
   if (key !== "start" && questions[key]) assert.ok(helpFor(steps).length > 20);
   if (questions[key]) {
     const { options } = questions[key];
+    visibleOptions(key, options);
     assert.ok(options.length > 1, key);
     assert.equal(options.length, new Set(options.map(o => o.next)).size);
     for (const option of options) visit(option.next, [...steps, option.next]);

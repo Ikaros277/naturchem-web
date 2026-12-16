@@ -52,7 +52,7 @@ export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credent
             <circle cx="12" cy="12" r="10" />
             <path d="m17 7-3 7-7 3 3-7Z" strokeLinejoin="round"/><path d="m10 10 4 4"/>
           </svg>
-          Zjistit své povinnosti
+          Určit rozsah měření/studií
           <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <path d="M2 10h15m-6-6 6 6-6 6" />
           </svg>

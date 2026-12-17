@@ -1,11 +1,13 @@
 ---
-title: "Svařování při odstávce ve fungující hale"
-slug: "svareni-pri-odstavce-ve-fungujici-hale"
-excerpt: "Co si předat při dočasném svařování v sousedství běžící výroby: práce, čas, zasažené osoby a ochranná opatření."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-11-22"
-topic: "Pracovní prostředí"
+title: Svařování při odstávce ve fungující hale
+slug: svareni-pri-odstavce-ve-fungujici-hale
+excerpt: >-
+  Co si předat při dočasném svařování v sousedství běžící výroby: práce, čas,
+  zasažené osoby a ochranná opatření.
+author: NATURCHEM
+status: published
+publishedAt: '2027-11-29'
+topic: Pracovní prostředí
 ---
 
 Při odstávce jednoho stroje často běží vedlejší výroba dál. Dočasné svařování proto může ovlivnit i lidi mimo údržbářský tým. Předem vyznačte prostor práce, sousední stanoviště a dobu překryvu. Týmy pak vědí, který režim musí posoudit a koordinovat.

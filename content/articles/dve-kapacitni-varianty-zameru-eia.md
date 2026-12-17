@@ -1,11 +1,13 @@
 ---
-title: "Dvě kapacitní varianty záměru pro EIA"
-slug: "dve-kapacitni-varianty-zameru-eia"
-excerpt: "Jak připravit srovnatelné provozní podklady pro dvě varianty záměru před posouzením vlivů a objednáním studií."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-08-30"
-topic: "EIA a povolování"
+title: Dvě kapacitní varianty záměru pro EIA
+slug: dve-kapacitni-varianty-zameru-eia
+excerpt: >-
+  Jak připravit srovnatelné provozní podklady pro dvě varianty záměru před
+  posouzením vlivů a objednáním studií.
+author: NATURCHEM
+status: published
+publishedAt: '2027-09-16'
+topic: EIA a povolování
 ---
 
 Pokud zvažujete menší provoz nebo větší variantu s další linkou, zachyťte obě jako konkrétní scénáře. Zpracovatel oznámení potřebuje vědět, co se mění na ploše, v době provozu, dopravě a technologiích. Pouhý rozdíl v tunách výroby často nevysvětlí rozdíl ve vlivech na okolí.
@@ -26,8 +28,6 @@ Jde o model bez údajů vedoucích k právnímu závěru. Vlastní tabulku dopl�
 Aby bylo porovnání užitečné, sestavte pro obě varianty jeden výchozí podklad k území. Do stejné mapy přidejte rozsah staveb, expediční trasu a polohu zařízení. Tam, kde větší kapacita vyžaduje jinou komunikaci, delší provoz nebo změnu výduchu, zapište konkrétní rozdíl. Tím se oddělí změna technologie od změn ve využití území.
 
 Při předběžném výběru varianty přiložte popis praktických omezení. Může například chybět prostor pro novou odpočinkovou zónu nákladních aut nebo limitovat zásobování jedna použitelná brána. Podle těchto údajů lze v přílohách prověřit, jestli určitý dopad vyvolává samotné navýšení výroby, nebo její nové uspořádání. Pokud jde o postupnou výstavbu obou etap, popište i společný výsledný stav. Varianta, která se již nebude realizovat, má být v přehledu označená stejně ve všech přílohách.
-
-> **Modelový příklad** Menší varianta rozšíří denní směnu o druhou linku, větší přidá i noční expedici. U obou propočtěte zvlášť, kolik aut přijede k rampě ve dne a kolik v noci. Rozdíl mezi variantami pak bude patrný i pro obyvatele v okolí příjezdové cesty.
 
 ## Vymezení před zadáním příloh
 

@@ -1,11 +1,15 @@
 ---
-title: "Akustické podmínky při přejímce technologie"
-slug: "akusticke-podminky-prejimka-technologie"
-excerpt: "Co si s dodavatelem dohodnout před nákupem stroje: hlukový údaj, provozní režim, ověření a podklady k přejímce."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-05-03"
-topic: "Hluk"
+title: Akustické podmínky při přejímce technologie
+slug: akusticke-podminky-prejimka-technologie
+excerpt: >-
+  Co si s dodavatelem dohodnout před nákupem stroje: hlukový údaj, provozní
+  režim, ověření a podklady k přejímce.
+author: NATURCHEM
+status: published
+publishedAt: '2027-05-04'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Pokud má nový kompresor, ventilátor nebo výrobní stroj splnit akustický požadavek, domluvte si s dodavatelem jeho ověření už před objednávkou. Číslo v decibelech je užitečné, když u něj znáte veličinu, provozní stav a místo, ke kterému se vztahuje.

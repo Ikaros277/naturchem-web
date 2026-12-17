@@ -1,11 +1,13 @@
 ---
-title: "Osvětlení venkovního areálu při noční práci"
-slug: "osvetleni-venkovniho-arealu-nocni-prace"
-excerpt: "Jak připravit zadání osvětlení nakládacích ploch, pěších tras a venkovních pracovišť před podzimními směnami."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-06-14"
-topic: "Pracovní prostředí"
+title: Osvětlení venkovního areálu při noční práci
+slug: osvetleni-venkovniho-arealu-nocni-prace
+excerpt: >-
+  Jak připravit zadání osvětlení nakládacích ploch, pěších tras a venkovních
+  pracovišť před podzimními směnami.
+author: NATURCHEM
+status: published
+publishedAt: '2027-07-05'
+topic: Pracovní prostředí
 ---
 
 Při noční nakládce lidé kontrolují štítky a pohybují se mezi vozidly. Přístupová cesta, vjezd a manipulační místo tedy nemají stejný zrakový úkol. Zakreslete do plánu trasy a místa, kde se skutečně pracuje. V létě stihnete připravit zadání před delším obdobím nočních podmínek.

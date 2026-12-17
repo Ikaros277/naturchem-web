@@ -1,6 +1,6 @@
 # NATURCHEM — odborné články (poradna)
 
-> 90 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
+> 91 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
 
 ## Index
 
@@ -19,6 +19,7 @@
 - Posouzení provozu: co potřebujeme vědět: https://www.naturchem.cz/poradna/co-poslat-pro-rychle-posouzeni-zameru/
 - Ochrana ovzduší 2026: nové povinnosti: https://www.naturchem.cz/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/
 - Deponie v areálu: prašnost a změny provozu: https://www.naturchem.cz/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/
+- Diisokyanáty: nové limity od dubna 2026: https://www.naturchem.cz/poradna/diisokyanaty-expozicni-limity-duben-2026/
 - Dřevozpracující provoz: prach, emise a hluk: https://www.naturchem.cz/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/
 - Měření emisí v roce 2026: elektronické hlášení: https://www.naturchem.cz/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/
 - Emise a imise: co znamenají pro provozovatele: https://www.naturchem.cz/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/

@@ -1,11 +1,13 @@
 ---
-title: "Mikroklima v hale pod světlíky"
-slug: "mikroklima-v-hale-pod-svetliky"
-excerpt: "Jak popsat letní tepelnou zátěž pod světlíkem a připravit měření podle práce, stínění a provozních podmínek."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-05-17"
-topic: "Pracovní prostředí"
+title: Mikroklima v hale pod světlíky
+slug: mikroklima-v-hale-pod-svetliky
+excerpt: >-
+  Jak popsat letní tepelnou zátěž pod světlíkem a připravit měření podle práce,
+  stínění a provozních podmínek.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-07'
+topic: Pracovní prostředí
 ---
 
 Jestliže je odpoledne u jednoho stolu pod světlíkem výrazně tepleji, popište problém po stanovištích a časech. Čidlo na stěně může zobrazovat podobnou teplotu vzduchu v celé hale. Pracovníka přímo pod prosvětlenou částí ale může navíc zatěžovat sálavé teplo.

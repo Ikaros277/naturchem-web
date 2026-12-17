@@ -1,11 +1,16 @@
 ---
-title: "Jak číst imisní pozadí na mapě ČHMÚ"
-slug: "jak-cist-imisni-pozadi-mapa-chmu"
-excerpt: "Jak ve veřejné mapě najít správné pětiletí, látku a polohu v Jihočeském kraji a připravit údaje pro rozptylovou studii."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-07-12"
-topic: "Rozptylové studie"
+title: Jak číst imisní pozadí na mapě ČHMÚ
+slug: jak-cist-imisni-pozadi-mapa-chmu
+excerpt: >-
+  Jak ve veřejné mapě najít správné pětiletí, látku a polohu v Jihočeském kraji
+  a připravit údaje pro rozptylovou studii.
+author: NATURCHEM
+status: published
+publishedAt: '2027-08-02'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
+  - Emise
 ---
 
 [Imisní pozadí](/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/) popisuje stávající koncentrace látek ve venkovním ovzduší. K prvotní orientaci můžete použít [mapy klouzavých pětiletých průměrných koncentrací ČHMÚ](https://www.chmi.cz/kvalita-ovzdusi/imise-informacni-system-hodnoceni-kvality-ovzdusi/mapy-klouzavych-petiletych-prumernych-koncentraci). Tyto údaje mají jiný význam než emise z výduchu nebo okamžitý údaj podle dnešního počasí.

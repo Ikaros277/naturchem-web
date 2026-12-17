@@ -1,11 +1,16 @@
 ---
-title: "ISPOP po převzetí provozovny ovzduší"
-slug: "ispop-prevzeti-provozovny-ovzdusi"
-excerpt: "Kdo podává SPE při změně provozovatele během roku, jak zkontrolovat změnu v CRŽP a jaké podklady předat."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-02-01"
-topic: "Legislativa"
+title: ISPOP po převzetí provozovny ovzduší
+slug: ispop-prevzeti-provozovny-ovzdusi
+excerpt: >-
+  Kdo podává SPE při změně provozovatele během roku, jak zkontrolovat změnu v
+  CRŽP a jaké podklady předat.
+author: NATURCHEM
+status: published
+publishedAt: '2027-03-08'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Po převzetí stacionárního zdroje si vyžádejte jeho provozní evidenci i za dobu před převzetím. Pro souhrnnou provozní evidenci (SPE) v systému ISPOP může nový provozovatel potřebovat údaje za celý kalendářní rok, i když výrobu převzal až na podzim.

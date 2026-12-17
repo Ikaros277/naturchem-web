@@ -47,6 +47,11 @@ export const oNasMegaGroups: readonly ONasMegaMenuGroup[] = [
         description: "Legislativa, měření a provoz v praxi"
       },
       {
+        href: "/nastroje",
+        label: "Nástroje",
+        description: "Průvodci, přepočet O₂, sčítání hladin hluku a čtení protokolu"
+      },
+      {
         href: "/faq",
         label: "Časté dotazy",
         description: "Nejčastější dotazy k měřením a povolením"

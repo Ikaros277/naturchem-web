@@ -14,6 +14,7 @@ import { poradnaPageCount, poradnaPagePath } from "@/lib/poradna-pagination";
 import { getPageContentRevision } from "@/lib/page-content-revisions";
 import { careerPagePath } from "@/lib/careers";
 import { dutyGuidePath } from "@/lib/duty-guide-path";
+import { sitemapNastrojePaths } from "@/lib/nastroje/catalog";
 
 /** CMS publishing redeploys the site, so the sitemap remains static between deploys. */
 export const revalidate = false;
@@ -199,6 +200,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
       alternates: { languages: buildLocaleAlternatesLanguages(dutyGuidePath, ["cs"]) }
     },
+    ...sitemapNastrojePaths().map((route) => ({
+      url: localizedCanonical(route, "cs"),
+      lastModified: latestRevision(CONTENT_REFRESH),
+      changeFrequency: "monthly" as const,
+      priority: route === "/nastroje" ? 0.7 : 0.65,
+      alternates: { languages: buildLocaleAlternatesLanguages(route, ["cs"]) }
+    })),
     {
       url: localizedCanonical(careerPagePath, "cs"),
       changeFrequency: "monthly",

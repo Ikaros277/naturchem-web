@@ -1,14 +1,24 @@
 ---
-headingAliases: {"kapitola-stavajici-a-navrhovany-stav":"kapitola-co-rozsireni-o-biometan-meni","kapitola-kapacity-a-materialove-toky":"kapitola-co-rozsireni-o-biometan-meni","kapitola-hlukove-podklady":"kapitola-ktere-oblasti-se-posuzuji","kapitola-emisni-zdroje-a-povoleni":"kapitola-hluk-a-nepretrzity-provoz","kapitola-povolovaci-postup-a-eia":"kapitola-kdy-muze-zmena-souviset-s-eia","kapitola-termin-zpracovani-studii":"kapitola-kdy-muze-zmena-souviset-s-eia","kapitola-podklady-pro-objednavku":"kapitola-priprava-investice"}
-title: "Biometan: rozšíření bioplynové stanice"
-slug: "rozsireni-bioplynove-stanice-biometan-podklady"
-excerpt: "Jak výroba biometanu mění posouzení provozu bioplynové stanice a které oblasti má investor řešit před rozšířením."
-author: "NATURCHEM"
-status: "published"
-publishedAt: "2026-12-28"
-topic: "EIA a povolování"
-heroImage: "/uploads/poradna-2026/bioplyn-biometan.webp"
+headingAliases:
+  kapitola-stavajici-a-navrhovany-stav: kapitola-co-rozsireni-o-biometan-meni
+  kapitola-kapacity-a-materialove-toky: kapitola-co-rozsireni-o-biometan-meni
+  kapitola-hlukove-podklady: kapitola-ktere-oblasti-se-posuzuji
+  kapitola-emisni-zdroje-a-povoleni: kapitola-hluk-a-nepretrzity-provoz
+  kapitola-povolovaci-postup-a-eia: kapitola-kdy-muze-zmena-souviset-s-eia
+  kapitola-termin-zpracovani-studii: kapitola-kdy-muze-zmena-souviset-s-eia
+  kapitola-podklady-pro-objednavku: kapitola-priprava-investice
+title: 'Biometan: rozšíření bioplynové stanice'
+slug: rozsireni-bioplynove-stanice-biometan-podklady
+excerpt: >-
+  Jak výroba biometanu mění posouzení provozu bioplynové stanice a které oblasti
+  má investor řešit před rozšířením.
+author: NATURCHEM
+status: published
+publishedAt: '2027-02-14'
+topic: EIA a povolování
+heroImage: /uploads/poradna-2026/bioplyn-biometan.webp
 ---
+
 
 ## Co rozšíření o biometan mění
 

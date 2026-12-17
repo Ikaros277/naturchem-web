@@ -1,11 +1,13 @@
 ---
-title: "Kapacita v povolení a skutečná výroba"
-slug: "kapacita-v-povoleni-a-skutecna-vyroba"
-excerpt: "Jak odlišit povolenou kapacitu, vlastnosti instalované technologie a skutečnou výrobu při plánování rozšíření."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-11-15"
-topic: "EIA a povolování"
+title: Kapacita v povolení a skutečná výroba
+slug: kapacita-v-povoleni-a-skutecna-vyroba
+excerpt: >-
+  Jak odlišit povolenou kapacitu, vlastnosti instalované technologie a skutečnou
+  výrobu při plánování rozšíření.
+author: NATURCHEM
+status: published
+publishedAt: '2027-11-23'
+topic: EIA a povolování
 ---
 
 Před rozšířením provozu porovnejte tři údaje: co je povoleno, co dokáže instalovaná technologie a kolik skutečně vyrábíte. Odlišná čísla mohou být správná, protože popisují odlišné věci. Pro posouzení plánované změny je potřeba uvést i budoucí stav.

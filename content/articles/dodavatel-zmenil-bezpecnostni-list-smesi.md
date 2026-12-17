@@ -1,11 +1,13 @@
 ---
-title: "Dodavatel změnil bezpečnostní list směsi"
-slug: "dodavatel-zmenil-bezpecnostni-list-smesi"
-excerpt: "Jak porovnat dvě verze bezpečnostního listu a rozpoznat změny, které mají dopad na práci se směsí."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-06-21"
-topic: "Chemická legislativa"
+title: Dodavatel změnil bezpečnostní list směsi
+slug: dodavatel-zmenil-bezpecnostni-list-smesi
+excerpt: >-
+  Jak porovnat dvě verze bezpečnostního listu a rozpoznat změny, které mají
+  dopad na práci se směsí.
+author: NATURCHEM
+status: published
+publishedAt: '2027-07-16'
+topic: Chemická legislativa
 ---
 
 Nový [bezpečnostní list](/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) nejprve přiřaďte ke konkrétnímu výrobku, který máte na pracovišti. Ověřte identitu směsi, datum a nahrazovanou verzi. Potom zjistěte, zda se změnily údaje, které ovlivňují posouzení rizik, skladování nebo ochranu zaměstnanců.

@@ -1,11 +1,13 @@
 ---
-title: "Jak přiřadit protokol emisí k výduchu"
-slug: "protokol-emisi-oznaceni-vyduchu"
-excerpt: "Vzor soupisu zdrojů, výduchů a protokolů pro provoz, jehož povolení, plány a měření používají různá označení."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-03-29"
-topic: "Emise"
+title: Jak přiřadit protokol emisí k výduchu
+slug: protokol-emisi-oznaceni-vyduchu
+excerpt: >-
+  Vzor soupisu zdrojů, výduchů a protokolů pro provoz, jehož povolení, plány a
+  měření používají různá označení.
+author: NATURCHEM
+status: published
+publishedAt: '2027-04-28'
+topic: Emise
 ---
 
 Ve starém protokolu je „komín K1“, ve výkresu „V-03“ a v povolení „zdroj 101“. Čísla mohou označovat odlišné věci. Připravte převodní soupis, který propojí zdroj podle rozhodnutí, fyzický výduch a skutečné místo měření.

@@ -1,11 +1,13 @@
 ---
-title: "Příprava měření emisí v kotelně s více kotli"
-slug: "mereni-emisi-kotelna-vice-kotlu"
-excerpt: "Jak popsat kombinace kotlů, zatížení a sezónní provoz před objednáním jednorázového měření emisí."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-10-04"
-topic: "Emise"
+title: Příprava měření emisí v kotelně s více kotli
+slug: mereni-emisi-kotelna-vice-kotlu
+excerpt: >-
+  Jak popsat kombinace kotlů, zatížení a sezónní provoz před objednáním
+  jednorázového měření emisí.
+author: NATURCHEM
+status: published
+publishedAt: '2027-10-15'
+topic: Emise
 ---
 
 V kotelně s několika kotli uveďte u objednávky měření, které jednotky běžně pracují, kdy se zapínají společně a kam odvádějí spaliny. Domluvte termín podle režimu, který má být ověřen. Po začátku topné sezóny se zpravidla snáze najde reálný odběr tepla než během čistě servisního běhu; konkrétní termín musí respektovat závazné podmínky.

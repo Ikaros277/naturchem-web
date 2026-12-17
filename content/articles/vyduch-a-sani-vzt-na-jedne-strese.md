@@ -1,11 +1,16 @@
 ---
-title: "Výduch a sání vzduchu na jedné střeše"
-slug: "vyduch-a-sani-vzt-na-jedne-strese"
-excerpt: "Údaje pro projektanta, když je odtah technologie poblíž sání čerstvého vzduchu. Co zakreslit před montáží."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-04-19"
-topic: "Rozptylové studie"
+title: Výduch a sání vzduchu na jedné střeše
+slug: vyduch-a-sani-vzt-na-jedne-strese
+excerpt: >-
+  Údaje pro projektanta, když je odtah technologie poblíž sání čerstvého
+  vzduchu. Co zakreslit před montáží.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-01'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
+  - Emise
 ---
 
 Výduch výrobní technologie a sání čerstvého vzduchu zakreslete do jednoho půdorysu i řezu. Samotná vzdálenost na střeše nevystihuje, kam vzduch proudí. Pro posouzení jsou důležité výšky zakončení, okolní překážky, charakter odváděného vzduchu a situace, kdy zařízení pracují současně.

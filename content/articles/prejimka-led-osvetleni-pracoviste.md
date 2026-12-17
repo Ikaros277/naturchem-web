@@ -1,11 +1,13 @@
 ---
-title: "Přejímka nového LED osvětlení pracoviště"
-slug: "prejimka-led-osvetleni-pracoviste"
-excerpt: "Kontrolní seznam pro investora: skutečně osazená svítidla, pracovní plochy, provozní režim a doklad při přejímce."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-04-05"
-topic: "Pracovní prostředí"
+title: Přejímka nového LED osvětlení pracoviště
+slug: prejimka-led-osvetleni-pracoviste
+excerpt: >-
+  Kontrolní seznam pro investora: skutečně osazená svítidla, pracovní plochy,
+  provozní režim a doklad při přejímce.
+author: NATURCHEM
+status: published
+publishedAt: '2027-05-09'
+topic: Pracovní prostředí
 ---
 
 Při přejímce LED osvětlení porovnejte projekt se skutečně osazenými svítidly a ověřte, jaké světlo mají lidé při práci. Úspora energie a počet vyměněných kusů říkají, co se změnilo v instalaci. Pro užívání pracoviště je podstatný výsledek na ploše, kde člověk vykonává svůj zrakový úkol.

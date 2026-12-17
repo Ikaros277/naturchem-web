@@ -1,11 +1,13 @@
 ---
-title: "Spotřeba plynu v MWh a výpočet emisí"
-slug: "spotreba-plynu-mwh-a-vypocet-emisi"
-excerpt: "Jak zkontrolovat období, jednotku a energetickou bázi fakturovaného plynu před použitím emisního faktoru."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-02-15"
-topic: "Emise"
+title: Spotřeba plynu v MWh a výpočet emisí
+slug: spotreba-plynu-mwh-a-vypocet-emisi
+excerpt: >-
+  Jak zkontrolovat období, jednotku a energetickou bázi fakturovaného plynu před
+  použitím emisního faktoru.
+author: NATURCHEM
+status: published
+publishedAt: '2027-03-19'
+topic: Emise
 ---
 
 Z faktury za plyn lze získat spotřebu za odběrné místo. Pro výpočet emisí je potřeba vědět, kolik paliva přísluší posuzovanému zdroji a jakou jednotku požaduje zvolený emisní faktor. MWh na faktuře a GJ v metodice mohou mít i odlišný základ: spalné teplo, nebo výhřevnost.

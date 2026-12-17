@@ -1,11 +1,13 @@
 ---
-title: "Změna skladu na výrobní provoz"
-slug: "sklad-zmena-uzivani-na-vyrobu"
-excerpt: "Co ověřit před podpisem nájmu: povolený účel stavby, připravovanou technologii, vlivy výroby a role vlastníka a nájemce."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-07-19"
-topic: "EIA a povolování"
+title: Změna skladu na výrobní provoz
+slug: sklad-zmena-uzivani-na-vyrobu
+excerpt: >-
+  Co ověřit před podpisem nájmu: povolený účel stavby, připravovanou
+  technologii, vlivy výroby a role vlastníka a nájemce.
+author: NATURCHEM
+status: published
+publishedAt: '2027-08-08'
+topic: EIA a povolování
 ---
 
 Vhodná plocha a dostatečný elektrický příkon jsou dvě z podmínek pro umístění výroby do skladu. Před podpisem nájmu si nechte od vlastníka ukázat doklady o povoleném způsobu užívání a porovnejte je s plánovanými úlohami. Jiné podmínky má skladování zboží a jiné například řezání, broušení nebo nanášení nátěrů.

@@ -1,11 +1,13 @@
 ---
-title: "Lze měřit novou halu před instalací strojů?"
-slug: "mereni-nove-haly-pred-instalaci-stroju"
-excerpt: "Přehled toho, co lze ověřit v dokončené prázdné hale a co závisí na instalované technologii a běžné práci."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-05-24"
-topic: "Pracovní prostředí"
+title: Lze měřit novou halu před instalací strojů?
+slug: mereni-nove-haly-pred-instalaci-stroju
+excerpt: >-
+  Přehled toho, co lze ověřit v dokončené prázdné hale a co závisí na
+  instalované technologii a běžné práci.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-12'
+topic: Pracovní prostředí
 ---
 
 Před montáží strojů lze ověřit některé hotové části haly. Výsledky však popisují stav v době ověření. U pracovního hluku, prachu či vibrací závisí podstatná část zátěže na strojích, materiálu a skutečných úlohách. Rozdělte si podklady podle toho, jaké rozhodnutí mají podpořit a kdy budou podmínky reprezentativní.

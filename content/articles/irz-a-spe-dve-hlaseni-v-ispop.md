@@ -1,11 +1,16 @@
 ---
-title: "IRZ a SPE: dvě různá hlášení v ISPOP"
-slug: "irz-a-spe-dve-hlaseni-v-ispop"
-excerpt: "V čem se liší F_IRZ a F_OVZ_SPE za rok 2026 a které údaje má smysl připravit z jednoho společného podkladu."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-02-22"
-topic: "Legislativa"
+title: 'IRZ a SPE: dvě různá hlášení v ISPOP'
+slug: irz-a-spe-dve-hlaseni-v-ispop
+excerpt: >-
+  V čem se liší F_IRZ a F_OVZ_SPE za rok 2026 a které údaje má smysl připravit z
+  jednoho společného podkladu.
+author: NATURCHEM
+status: published
+publishedAt: '2027-03-25'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Stejný podnik může v systému ISPOP narazit na formulář **F_OVZ_SPE** i **F_IRZ**. První slouží k ohlášení [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) stacionárních zdrojů. Druhým se ohlašují údaje do Integrovaného registru znečišťování (IRZ). Povinnost u každého formuláře ověřte samostatně, i když obě hlášení vycházejí ze stejných provozních záznamů.

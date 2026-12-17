@@ -1,11 +1,16 @@
 ---
-title: "Jednotný soupis zdrojů pro rozptylovou studii"
-slug: "soupis-zdroju-pro-rozptylovou-studii"
-excerpt: "Jak přehledně propojit výkres, povolení, emisní podklad a varianty u projektu s více zdroji nebo výduchy."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-11-01"
-topic: "Rozptylové studie"
+title: Jednotný soupis zdrojů pro rozptylovou studii
+slug: soupis-zdroju-pro-rozptylovou-studii
+excerpt: >-
+  Jak přehledně propojit výkres, povolení, emisní podklad a varianty u projektu
+  s více zdroji nebo výduchy.
+author: NATURCHEM
+status: published
+publishedAt: '2027-11-12'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
+  - Provozní praxe pro ekology
 ---
 
 Při rozšíření areálu s několika výduchy vytvořte jeden společný soupis pro projektanta a zpracovatele studie. Každý zdroj, výduch a související podklad by měl mít jednoznačné označení. Soupis ušetří dohledávání, zda číslo ve výpočtu patří ke zdroji v projektu, nebo k již nahrazené variantě.

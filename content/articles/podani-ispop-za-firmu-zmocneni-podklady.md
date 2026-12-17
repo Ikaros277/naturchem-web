@@ -1,15 +1,30 @@
 ---
-headingIds: {"Změna provozu, předání agendy a kontrola podání":"kapitola-bezne-problemy-a-jejich-reseni","Podklady k převzetí hlášení":"kapitola-jak-vam-pomuzeme"}
-headingAliases: {"kapitola-rozsah-sluzby":"kapitola-kdy-firme-vznika-povinnost","kapitola-vstupni-podklady":"kapitola-kdy-firme-vznika-povinnost","kapitola-zastoupeni-v-crzp":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-kontrola-udaju":"kapitola-jak-funguje-zastupovani","kapitola-kontrola-doruceni-a-stavu-hlaseni":"kapitola-jak-funguje-zastupovani","kapitola-zmena-zpracovatele":"kapitola-co-lze-predat-externimu-zpracovateli","kapitola-podklady-pro-objednavku":"kapitola-jak-vam-pomuzeme"}
-title: "Hlášení ISPOP: povinnosti a externí zpracování"
-slug: "podani-ispop-za-firmu-zmocneni-podklady"
-excerpt: "Kterých firem se ISPOP týká, jak funguje zastupování a co znamená odpovědnost za údaje při externím zpracování hlášení."
-author: "NATURCHEM"
-status: "published"
-publishedAt: "2026-12-21"
-topic: "Legislativa"
-heroImage: "/uploads/poradna-2026/podani-ispop.webp"
+headingIds:
+  'Změna provozu, předání agendy a kontrola podání': kapitola-bezne-problemy-a-jejich-reseni
+  Podklady k převzetí hlášení: kapitola-jak-vam-pomuzeme
+headingAliases:
+  kapitola-rozsah-sluzby: kapitola-kdy-firme-vznika-povinnost
+  kapitola-vstupni-podklady: kapitola-kdy-firme-vznika-povinnost
+  kapitola-zastoupeni-v-crzp: kapitola-co-lze-predat-externimu-zpracovateli
+  kapitola-kontrola-udaju: kapitola-jak-funguje-zastupovani
+  kapitola-kontrola-doruceni-a-stavu-hlaseni: kapitola-jak-funguje-zastupovani
+  kapitola-zmena-zpracovatele: kapitola-co-lze-predat-externimu-zpracovateli
+  kapitola-podklady-pro-objednavku: kapitola-jak-vam-pomuzeme
+title: 'Hlášení ISPOP: povinnosti a externí zpracování'
+slug: podani-ispop-za-firmu-zmocneni-podklady
+excerpt: >-
+  Kterých firem se ISPOP týká, jak funguje zastupování a co znamená odpovědnost
+  za údaje při externím zpracování hlášení.
+author: NATURCHEM
+status: published
+publishedAt: '2027-01-22'
+topic: Provozní praxe pro ekology
+heroImage: /uploads/poradna-2026/podani-ispop.webp
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
+
 
 ISPOP slouží k plnění vybraných ohlašovacích povinností v životním prostředí. Firma přes něj může podávat například hlášení související s ovzduším, odpady nebo vodami. To, zda má konkrétní hlášení podat, určuje příslušný předpis a její činnost.
 

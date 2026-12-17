@@ -1,11 +1,15 @@
 ---
-title: "Přerušovaný provoz v rozptylové studii"
-slug: "prerusovany-provoz-vstupy-rozptylove-studie"
-excerpt: "Jak připravit časový profil výroby, když zdroj pracuje jen v některých hodinách, dnech nebo technologických cyklech."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-06-07"
-topic: "Rozptylové studie"
+title: Přerušovaný provoz v rozptylové studii
+slug: prerusovany-provoz-vstupy-rozptylove-studie
+excerpt: >-
+  Jak připravit časový profil výroby, když zdroj pracuje jen v některých
+  hodinách, dnech nebo technologických cyklech.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-29'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
 ---
 
 Jestliže linka běží jen v dávkách, popište její skutečný cyklus a plánované provozní maximum. Roční počet hodin je dobrý výchozí podklad. Pro posouzení může být důležité i to, zda jsou hodiny soustředěné do několika měsíců, zda běží více zdrojů současně a jak se mění emise mezi režimy.

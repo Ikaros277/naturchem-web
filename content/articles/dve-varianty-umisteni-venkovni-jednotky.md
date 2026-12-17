@@ -1,11 +1,15 @@
 ---
-title: "Dvě varianty umístění venkovní jednotky"
-slug: "dve-varianty-umisteni-venkovni-jednotky"
-excerpt: "Jak popsat dvě polohy venkovní jednotky pro hlukovou studii: umístění, provoz, překážky a chráněná místa."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-06-28"
-topic: "Hluk"
+title: Dvě varianty umístění venkovní jednotky
+slug: dve-varianty-umisteni-venkovni-jednotky
+excerpt: >-
+  Jak popsat dvě polohy venkovní jednotky pro hlukovou studii: umístění, provoz,
+  překážky a chráněná místa.
+author: NATURCHEM
+status: published
+publishedAt: '2027-07-22'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Pokud vybíráte mezi střechou a dvorem, připravte obě varianty ještě před objednávkou [venkovní jednotky](/poradna/hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci/). Vyšší umístění může změnit šíření hluku k okolním budovám, zatímco ve dvoře mohou být podstatné překážky a odrazy. Výhodnější polohu určete podle konkrétní geometrie a běžných provozních režimů.

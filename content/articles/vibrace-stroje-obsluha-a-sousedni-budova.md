@@ -1,11 +1,13 @@
 ---
-title: "Vibrace stroje: obsluha a sousední budova"
-slug: "vibrace-stroje-obsluha-a-sousedni-budova"
-excerpt: "Jak rozlišit posouzení vibrací při práci, ochranu lidí uvnitř jiné stavby a dotaz na stav konstrukce."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-09-13"
-topic: "Pracovní prostředí"
+title: 'Vibrace stroje: obsluha a sousední budova'
+slug: vibrace-stroje-obsluha-a-sousedni-budova
+excerpt: >-
+  Jak rozlišit posouzení vibrací při práci, ochranu lidí uvnitř jiné stavby a
+  dotaz na stav konstrukce.
+author: NATURCHEM
+status: published
+publishedAt: '2027-09-28'
+topic: Pracovní prostředí
 ---
 
 Jeden stroj může vzbuzovat dotaz na vibrace u obsluhy a současně na otřesy v sousední budově. V poptávce obě otázky popište odděleně. Místo, doba, způsob přenosu a použitelné kritérium se mohou lišit, i když jde o stejný zdroj.

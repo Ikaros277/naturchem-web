@@ -1,11 +1,13 @@
 ---
-title: "Osvětlení vizuální kontroly výrobků"
-slug: "osvetleni-vizualni-kontroly-vyrobku"
-excerpt: "Jak zadat kontrolu osvětlení tam, kde obsluha zjišťuje jemné vady, čte štítky nebo pracuje s lesklými povrchy."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-10-18"
-topic: "Pracovní prostředí"
+title: Osvětlení vizuální kontroly výrobků
+slug: osvetleni-vizualni-kontroly-vyrobku
+excerpt: >-
+  Jak zadat kontrolu osvětlení tam, kde obsluha zjišťuje jemné vady, čte štítky
+  nebo pracuje s lesklými povrchy.
+author: NATURCHEM
+status: published
+publishedAt: '2027-10-31'
+topic: Pracovní prostředí
 ---
 
 Pro pracoviště vizuální kontroly popište, jaký detail má obsluha vidět, na čem a kde. Dobře osvětlený průchod může ležet vedle plochy, na níž reflektor vytváří odlesk právě v místě kontrolované vady. Snímek pracoviště a typický výrobek pomáhají posoudit, kde problém vzniká.
@@ -25,8 +27,6 @@ V modelu obsluha odpoledne při šikmém dopadu světla vidí na lesklém krytu 
 Na jednom stole se kontrolují matné plastové díly a lesklé kryty. Stížnost na viditelnost vady se objevuje jen u lesklých dílů, a to při určitém naklopení pod místním svítidlem. Zapište, při jakém úhlu obsluha problém pozoruje a zda musí díl natáčet, aby vadu uviděla. Zkouška s jinou polohou svítidla pomůže projektantovi posoudit, jestli je příčinou odraz nebo nedostatek světla v posuzované ploše.
 
 Provozní kontrolu výrobku a ověření osvětlení pracoviště veďte odděleně. Zkouška s dílem a zkušenost pracovníka upřesní zadání; nenahrazují vyhodnocení konkrétního světelného řešení. Při přejímce si dejte vedle sebe zrakový úkol z návrhu, polohu skutečného pracoviště a podmínky protokolu. Pokud soustava dobře funguje při denním světle, ověřte, jak se mění situace při večerní směně nebo po zapnutí jiné kombinace svítidel.
-
-> **Modelový příklad** Na matném dílu je jemný vryp vidět z běžného místa obsluhy, na lakovaném dílu až po natočení. Při ověřování nového svítidla proto porovnejte stejnou vadu na obou površích přímo v přípravku.
 
 ## Požadavek vychází ze zrakového úkolu
 

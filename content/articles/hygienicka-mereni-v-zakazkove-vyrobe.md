@@ -1,11 +1,13 @@
 ---
-title: "Hygienická měření v zakázkové výrobě"
-slug: "hygienicka-mereni-v-zakazkove-vyrobe"
-excerpt: "Jak popsat charakteristickou směnu, když se ve výrobě střídají materiály a úkony. Praktický přehled pro zadání měření."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-03-22"
-topic: "Pracovní prostředí"
+title: Hygienická měření v zakázkové výrobě
+slug: hygienicka-mereni-v-zakazkove-vyrobe
+excerpt: >-
+  Jak popsat charakteristickou směnu, když se ve výrobě střídají materiály a
+  úkony. Praktický přehled pro zadání měření.
+author: NATURCHEM
+status: published
+publishedAt: '2027-04-22'
+topic: Pracovní prostředí
 ---
 
 V zakázkové výrobě může jedna obsluha v pondělí řezat plech, v úterý brousit a ve středu převážně kompletovat. Před měřením připravte snímek práce za několik dní, který ukáže, co se skutečně opakuje. Měřicí den pak vyberete s odborníkem podle účelu posouzení a rozhodujících faktorů.

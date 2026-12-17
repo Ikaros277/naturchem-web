@@ -1,11 +1,15 @@
 ---
-title: "Hluk při přechodu na dvanáctihodinové směny"
-slug: "hluk-pri-prechodu-na-dvanactihodinove-smeny"
-excerpt: "Co porovnat při změně směn: skutečné úlohy, doba expozice, souběh technologií a použitelnost starších protokolů."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-08-09"
-topic: "Hluk"
+title: Hluk při přechodu na dvanáctihodinové směny
+slug: hluk-pri-prechodu-na-dvanactihodinove-smeny
+excerpt: >-
+  Co porovnat při změně směn: skutečné úlohy, doba expozice, souběh technologií
+  a použitelnost starších protokolů.
+author: NATURCHEM
+status: published
+publishedAt: '2027-08-25'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Při přechodu na dvanáctihodinový provoz se podívejte, jak se mění doba jednotlivých hlučných činností. Delší přítomnost v závodě ještě neříká, o kolik se mění osobní expozice. Potřebujete původní a nový rozpis práce pro stejnou skupinu zaměstnanců.

@@ -107,7 +107,9 @@ export function isArticlePublic(article: Pick<Article, "status" | "publishedAt">
   if (article.status === "draft") return false;
   const publishedMs = new Date(article.publishedAt).getTime();
   if (Number.isNaN(publishedMs)) return false;
-  return publishedMs <= now;
+  if (publishedMs <= now) return true;
+  // Local `next dev` preview: open scheduled articles by URL without changing publishedAt.
+  return process.env.NODE_ENV === "development";
 }
 
 async function readArticleFiles(locale: Locale = defaultLocale): Promise<string[]> {

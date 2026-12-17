@@ -1,11 +1,17 @@
 ---
-title: "Prach u přesypu mezi dvěma zařízeními"
-slug: "prach-presyp-mezi-zarizenimi"
-excerpt: "Jak popsat prašný přesyp, jeho odsávání a přítomnost obsluhy. Podklady pro práci v hale i pro posouzení emisí."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-08-02"
-topic: "Pracovní prostředí"
+title: Prach u přesypu mezi dvěma zařízeními
+slug: prach-presyp-mezi-zarizenimi
+excerpt: >-
+  Jak popsat prašný přesyp, jeho odsávání a přítomnost obsluhy. Podklady pro
+  práci v hale i pro posouzení emisí.
+author: NATURCHEM
+status: published
+publishedAt: '2027-08-19'
+topic: Prašnost a deponie
+topics:
+  - Prašnost a deponie
+  - Pracovní prostředí
+  - Emise
 ---
 
 Viditelný oblak u přesypu napoví, kde začít s kontrolou. Do nákresu zakreslete tok materiálu, místa úniku a polohu obsluhy. Připojte informaci, co se děje s odváděným vzduchem. Teprve podle účelu posouzení se volí podklady o pracovním ovzduší nebo emisích do okolí.

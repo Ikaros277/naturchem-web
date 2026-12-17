@@ -1,11 +1,15 @@
 ---
-title: "Přemístili jsme kompresor: ověření hluku"
-slug: "premisteni-kompresoru-overeni-hluku"
-excerpt: "Jak porovnat hluk před a po přesunu kompresoru, když se změnilo uložení, potrubí nebo poloha vůči zástavbě."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-10-11"
-topic: "Hluk"
+title: 'Přemístili jsme kompresor: ověření hluku'
+slug: premisteni-kompresoru-overeni-hluku
+excerpt: >-
+  Jak porovnat hluk před a po přesunu kompresoru, když se změnilo uložení,
+  potrubí nebo poloha vůči zástavbě.
+author: NATURCHEM
+status: published
+publishedAt: '2027-10-26'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Po přesunu kompresoru zkontrolujte i způsob uložení, potrubí a větrání kompresorovny. Původní místo mohlo ovlivňovat výrobní halu, nové může být blíže oknu sousedního objektu. Smyslem ověření je zjistit, jak se změnily podmínky v relevantním místě.
@@ -17,8 +21,6 @@ Po přesunu kompresoru zkontrolujte i způsob uložení, potrubí a větrání k
 **Vně budovy.** Uveďte vzdálenost, výšku, směr vyústění a současné okolní zdroje. Přiložte provozní čas a informaci, zda zařízení běží i v noci. Pokud polohu kompresoru nelze změnit, má smysl porovnat vhodná [opatření proti hluku](/poradna/protihlukova-opatreni-pred-merenim-hluku/) pro danou cestu šíření.
 
 **V provozním režimu.** Pokud byl spolu s přemístěním změněn způsob regulace, zapište ho. Rozdíl ve výsledku se jinak může omylem přičíst samotné poloze.
-
-> **Modelový příklad** Po přesunu kompresoru do uzavřené místnosti ustoupil hluk v dílně. V sousední kanceláři se ale objevilo hučení. Do plánku doplňte, kde je potrubí nově uchyceno ve společné stěně, a poznamenejte si, zda hučení při vypnutí ustane.
 
 ## Když se změnil zdroj, ale i cesta šíření
 

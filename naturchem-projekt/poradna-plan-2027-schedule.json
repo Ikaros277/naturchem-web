@@ -1,0 +1,614 @@
+[
+  {
+    "date": "2026-12-19",
+    "slug": "hierarchie-uradu-khs-cizp-kraj-mzp",
+    "title": "KHS, ČIŽP a krajský úřad: kdo co řeší",
+    "topic": "KHS, ČIŽP a úřady",
+    "topics": [
+      "KHS, ČIŽP a úřady",
+      "Legislativa",
+      "Provozní praxe pro ekology"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "lhuta-1-brezna-2027-zmena-povoleni-ovzdusi",
+    "title": "Lhůta 1. 3. 2027: změna povolení provozu",
+    "topic": "Legislativa",
+    "topics": [
+      "Legislativa",
+      "Emise",
+      "EIA a povolování"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2026-12-30",
+    "slug": "kalendar-povinnosti-podnikoveho-ekologa",
+    "title": "Kalendář povinností podnikového ekologa",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-01-05",
+    "slug": "souhrnna-provozni-evidence-ispop-prvni-podani",
+    "title": "ISPOP: první podání SPE",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-01-11",
+    "slug": "co-resit-v-ochrane-ovzdusi-v-roce-2027",
+    "title": "Ochrana ovzduší v roce 2027: co sledovat",
+    "topic": "Legislativa",
+    "topics": [
+      "Legislativa",
+      "Provozní praxe pro ekology",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-01-16",
+    "slug": "priprava-na-kontrolu-khs-checklist",
+    "title": "Příprava na kontrolu KHS: praktický checklist",
+    "topic": "KHS, ČIŽP a úřady",
+    "topics": [
+      "KHS, ČIŽP a úřady",
+      "Pracovní prostředí"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-01-22",
+    "slug": "podani-ispop-za-firmu-zmocneni-podklady",
+    "title": "Hlášení ISPOP: povinnosti a externí zpracování",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-01-28",
+    "slug": "evidence-protiprasnych-opatreni-v-provozu",
+    "title": "Evidence protiprašných opatření v provozu",
+    "topic": "Prašnost a deponie",
+    "topics": [
+      "Prašnost a deponie",
+      "Provozní praxe pro ekology",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-02-02",
+    "slug": "rozptylova-studie-vs-odborny-posudek",
+    "title": "Rozptylová studie vs. odborný posudek",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "EIA a povolování"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-02-08",
+    "slug": "spe-a-poplatky-jedna-evidence-dva-vystupy",
+    "title": "SPE a poplatky: jedna evidence, dva výstupy",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-02-14",
+    "slug": "rozsireni-bioplynove-stanice-biometan-podklady",
+    "title": "Biometan: rozšíření bioplynové stanice",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-02-19",
+    "slug": "mikroklima-vyrobni-pracoviste-realna-zakazka",
+    "title": "Mikroklima při práci u vyhřívané technologie",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-02-25",
+    "slug": "kolaudace-prvni-casti-vyrobni-haly",
+    "title": "Kolaudace první části výrobní haly",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-03-02",
+    "slug": "rocni-emise-vypocet-hmotnostni-tok",
+    "title": "Roční emise: přepočet z hmotnostního toku",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-03-08",
+    "slug": "ispop-prevzeti-provozovny-ovzdusi",
+    "title": "ISPOP po převzetí provozovny ovzduší",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-03-14",
+    "slug": "dva-zamestnavatele-jedna-hala-hygiena",
+    "title": "Dva zaměstnavatelé v jedné hale",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-03-19",
+    "slug": "spotreba-plynu-mwh-a-vypocet-emisi",
+    "title": "Spotřeba plynu v MWh a výpočet emisí",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-03-25",
+    "slug": "irz-a-spe-dve-hlaseni-v-ispop",
+    "title": "IRZ a SPE: dvě různá hlášení v ISPOP",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-03-31",
+    "slug": "skrapeni-uklid-komunikaci-prasnost-arealu",
+    "title": "Skrápění a úklid komunikací: kdy nestačí",
+    "topic": "Prašnost a deponie",
+    "topics": [
+      "Prašnost a deponie",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-04-05",
+    "slug": "ispop-spe-vraceno-k-doplneni",
+    "title": "ISPOP vrátil SPE k doplnění",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-04-11",
+    "slug": "prujezdy-vozidel-pro-hlukovou-studii",
+    "title": "Jak spočítat průjezdy pro hlukovou studii",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-04-17",
+    "slug": "kontrola-spe-a-poplatkoveho-priznani",
+    "title": "Kontrola SPE a poplatkového přiznání",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-04-22",
+    "slug": "hygienicka-mereni-v-zakazkove-vyrobe",
+    "title": "Hygienická měření v zakázkové výrobě",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-04-28",
+    "slug": "protokol-emisi-oznaceni-vyduchu",
+    "title": "Jak přiřadit protokol emisí k výduchu",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-05-04",
+    "slug": "akusticke-podminky-prejimka-technologie",
+    "title": "Akustické podmínky při přejímce technologie",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-05-09",
+    "slug": "prejimka-led-osvetleni-pracoviste",
+    "title": "Přejímka nového LED osvětlení pracoviště",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-05-15",
+    "slug": "vibrace-vice-nastroju-v-jedne-smene",
+    "title": "Vibrace od více nástrojů v jedné směně",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-05-21",
+    "slug": "kdy-urad-zada-rozptylovou-studii-u-zmeny",
+    "title": "Rozptylová studie u změny stávajícího zdroje",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "EIA a povolování",
+      "KHS, ČIŽP a úřady"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-05-26",
+    "slug": "rozptylova-studie-areal-v-udoli",
+    "title": "Rozptylová studie pro areál v údolí",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-06-01",
+    "slug": "vyduch-a-sani-vzt-na-jedne-strese",
+    "title": "Výduch a sání vzduchu na jedné střeše",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "Emise"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-06-07",
+    "slug": "mikroklima-v-hale-pod-svetliky",
+    "title": "Mikroklima v hale pod světlíky",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-06-12",
+    "slug": "mereni-nove-haly-pred-instalaci-stroju",
+    "title": "Lze měřit novou halu před instalací strojů?",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-06-18",
+    "slug": "prasnost-prace-na-vice-stanovistich",
+    "title": "Prašnost při práci na více stanovištích",
+    "topic": "Prašnost a deponie",
+    "topics": [
+      "Prašnost a deponie",
+      "Pracovní prostředí"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-06-24",
+    "slug": "vymena-filtru-jiny-typ-podklady",
+    "title": "Výměna filtru za jiný typ: provozní podklady",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-06-29",
+    "slug": "prerusovany-provoz-vstupy-rozptylove-studie",
+    "title": "Přerušovaný provoz v rozptylové studii",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-07-05",
+    "slug": "osvetleni-venkovniho-arealu-nocni-prace",
+    "title": "Osvětlení venkovního areálu při noční práci",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-07-10",
+    "slug": "jak-cist-protokol-kontroly-cizp",
+    "title": "Jak číst protokol kontroly ČIŽP",
+    "topic": "KHS, ČIŽP a úřady",
+    "topics": [
+      "KHS, ČIŽP a úřady",
+      "Legislativa",
+      "Provozní praxe pro ekology"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-07-16",
+    "slug": "dodavatel-zmenil-bezpecnostni-list-smesi",
+    "title": "Dodavatel změnil bezpečnostní list směsi",
+    "topic": "Chemická legislativa",
+    "isNew": false
+  },
+  {
+    "date": "2027-07-22",
+    "slug": "dve-varianty-umisteni-venkovni-jednotky",
+    "title": "Dvě varianty umístění venkovní jednotky",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-07-27",
+    "slug": "kratke-razy-a-udery-mereni-hluku",
+    "title": "Krátké rázy a údery při měření hluku",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-08-02",
+    "slug": "jak-cist-imisni-pozadi-mapa-chmu",
+    "title": "Jak číst imisní pozadí na mapě ČHMÚ",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "Emise"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-08-08",
+    "slug": "sklad-zmena-uzivani-na-vyrobu",
+    "title": "Změna skladu na výrobní provoz",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-08-13",
+    "slug": "stridani-smesi-v-lakovne-pracovni-ovzdusi",
+    "title": "Střídání směsí během práce v lakovně",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-08-19",
+    "slug": "prach-presyp-mezi-zarizenimi",
+    "title": "Prach u přesypu mezi dvěma zařízeními",
+    "topic": "Prašnost a deponie",
+    "topics": [
+      "Prašnost a deponie",
+      "Pracovní prostředí",
+      "Emise"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-08-25",
+    "slug": "hluk-pri-prechodu-na-dvanactihodinove-smeny",
+    "title": "Hluk při přechodu na dvanáctihodinové směny",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-08-30",
+    "slug": "jak-cist-zaver-rozptylove-studie",
+    "title": "Jak číst závěr rozptylové studie",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-09-05",
+    "slug": "odsavani-po-prestavbe-vyroby",
+    "title": "Odsávání po přestavbě výroby",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-09-11",
+    "slug": "hluk-dva-sousedni-provozy",
+    "title": "Hluk ze dvou sousedních provozů",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-09-16",
+    "slug": "dve-kapacitni-varianty-zameru-eia",
+    "title": "Dvě kapacitní varianty záměru pro EIA",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-09-22",
+    "slug": "doprava-v-arealu-v-rozptylove-studii",
+    "title": "Doprava uvnitř areálu v rozptylové studii",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "Emise"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-09-28",
+    "slug": "vibrace-stroje-obsluha-a-sousedni-budova",
+    "title": "Vibrace stroje: obsluha a sousední budova",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-10-03",
+    "slug": "znovuspusteni-odstaveneho-zdroje-ovzdusi",
+    "title": "Znovuspuštění dlouhodobě odstaveného zdroje",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-10-09",
+    "slug": "mereni-po-premisteni-pracoviste",
+    "title": "Měření po přemístění pracoviště v hale",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-10-15",
+    "slug": "mereni-emisi-kotelna-vice-kotlu",
+    "title": "Příprava měření emisí v kotelně s více kotli",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-10-20",
+    "slug": "role-ekologa-pri-jednorazovem-mereni-emisi",
+    "title": "Role ekologa při jednorázovém měření emisí",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Emise"
+    ],
+    "isNew": true
+  },
+  {
+    "date": "2027-10-26",
+    "slug": "premisteni-kompresoru-overeni-hluku",
+    "title": "Přemístili jsme kompresor: ověření hluku",
+    "topic": "Hluk a vibrace",
+    "topics": [
+      "Hluk a vibrace"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-10-31",
+    "slug": "osvetleni-vizualni-kontroly-vyrobku",
+    "title": "Osvětlení vizuální kontroly výrobků",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-11-06",
+    "slug": "chlad-u-vrat-a-nakladacich-ramp",
+    "title": "Chlad u vrat a nakládacích ramp",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-11-12",
+    "slug": "soupis-zdroju-pro-rozptylovou-studii",
+    "title": "Jednotný soupis zdrojů pro rozptylovou studii",
+    "topic": "Rozptylové studie",
+    "topics": [
+      "Rozptylové studie",
+      "Provozní praxe pro ekology"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-11-17",
+    "slug": "vibrace-voziku-pojezd-dva-povrchy",
+    "title": "Vibrace VZV před a po opravě povrchu",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-11-23",
+    "slug": "kapacita-v-povoleni-a-skutecna-vyroba",
+    "title": "Kapacita v povolení a skutečná výroba",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-11-29",
+    "slug": "svareni-pri-odstavce-ve-fungujici-hale",
+    "title": "Svařování při odstávce ve fungující hale",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  },
+  {
+    "date": "2027-12-04",
+    "slug": "ippc-podminky-a-doklady-v-evidenci",
+    "title": "Podmínky IPPC: kde hledat doklady",
+    "topic": "EIA a povolování",
+    "isNew": false
+  },
+  {
+    "date": "2027-12-10",
+    "slug": "portal-prumyslovych-emisi-udaje-2027",
+    "title": "Portál průmyslových emisí: údaje za rok 2027",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-12-16",
+    "slug": "rozdeleni-spotreby-elektriny-dve-vyroby",
+    "title": "Rozdělení spotřeby elektřiny mezi dvě výroby",
+    "topic": "Emise",
+    "isNew": false
+  },
+  {
+    "date": "2027-12-21",
+    "slug": "predani-rocni-evidence-zmena-ekologa",
+    "title": "Předání roční evidence při změně ekologa",
+    "topic": "Provozní praxe pro ekology",
+    "topics": [
+      "Provozní praxe pro ekology",
+      "Legislativa"
+    ],
+    "isNew": false
+  },
+  {
+    "date": "2027-12-27",
+    "slug": "plan-mereni-a-studii-rok-2028",
+    "title": "Plán měření a studií na rok 2028",
+    "topic": "Pracovní prostředí",
+    "isNew": false
+  }
+]

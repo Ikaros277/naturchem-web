@@ -1,11 +1,16 @@
 ---
-title: "Kontrola SPE a poplatkového přiznání"
-slug: "kontrola-spe-a-poplatkoveho-priznani"
-excerpt: "Porovnání podkladů k F_OVZ_SPE a F_OVZ_POPL: jak najít rozdíly v množství emise, jednotce, období a rozsahu."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-03-15"
-topic: "Legislativa"
+title: Kontrola SPE a poplatkového přiznání
+slug: kontrola-spe-a-poplatkoveho-priznani
+excerpt: >-
+  Porovnání podkladů k F_OVZ_SPE a F_OVZ_POPL: jak najít rozdíly v množství
+  emise, jednotce, období a rozsahu.
+author: NATURCHEM
+status: published
+publishedAt: '2027-04-17'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Pokud připravujete souhrnnou provozní evidenci i [poplatkové přiznání](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/), prověřte společné emisní údaje ještě před odesláním. Porovnejte je po provozovnách, zdrojích, látkách a letech. Neshoda v součtu může vzniknout převodem jednotek nebo tím, že každý formulář pracuje s jiným rozsahem.

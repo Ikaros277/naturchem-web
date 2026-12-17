@@ -1,11 +1,13 @@
 ---
-title: "Dva zaměstnavatelé v jedné hale"
-slug: "dva-zamestnavatele-jedna-hala-hygiena"
-excerpt: "Jak si dva zaměstnavatelé předají podklady o práci, větrání, hluku a prachu a vymezí zadání hygienického měření."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-02-08"
-topic: "Pracovní prostředí"
+title: Dva zaměstnavatelé v jedné hale
+slug: dva-zamestnavatele-jedna-hala-hygiena
+excerpt: >-
+  Jak si dva zaměstnavatelé předají podklady o práci, větrání, hluku a prachu a
+  vymezí zadání hygienického měření.
+author: NATURCHEM
+status: published
+publishedAt: '2027-03-14'
+topic: Pracovní prostředí
 ---
 
 Pokud v jedné hale pracují lidé ze dvou firem, zakreslete jejich činnosti do jednoho půdorysu. U každé uveďte, odkud může přicházet hluk, prach nebo látky ze sousední výroby. Výkres pomůže dohodnout, kdo dodá údaje a kdy je obvyklé, že se práce překrývají.

@@ -1,11 +1,15 @@
 ---
-title: "Krátké rázy a údery při měření hluku"
-slug: "kratke-razy-a-udery-mereni-hluku"
-excerpt: "Jak zaznamenat rázy lisu nebo manipulace s kovem a odlišit pracovní expozici od vlivu hluku mimo areál."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-07-05"
-topic: "Hluk"
+title: Krátké rázy a údery při měření hluku
+slug: kratke-razy-a-udery-mereni-hluku
+excerpt: >-
+  Jak zaznamenat rázy lisu nebo manipulace s kovem a odlišit pracovní expozici
+  od vlivu hluku mimo areál.
+author: NATURCHEM
+status: published
+publishedAt: '2027-07-27'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Pokud se u lisu nebo při manipulaci s kovem ozývají výrazné krátké údery, popište je už při objednání měření. Důležité je, co je vyvolává, kdy a jak často se opakují a kde se lidé při těchto událostech pohybují. To pomůže vybrat dobu a režim, které problém skutečně zachytí.

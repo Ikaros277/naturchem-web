@@ -1,11 +1,13 @@
 ---
-title: "Odsávání po přestavbě výroby"
-slug: "odsavani-po-prestavbe-vyroby"
-excerpt: "Kontrola po přesunu strojů: vazba na odtahy, souběh výroby a podklady pro ověření pracovního ovzduší."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-08-16"
-topic: "Pracovní prostředí"
+title: Odsávání po přestavbě výroby
+slug: odsavani-po-prestavbe-vyroby
+excerpt: >-
+  Kontrola po přesunu strojů: vazba na odtahy, souběh výroby a podklady pro
+  ověření pracovního ovzduší.
+author: NATURCHEM
+status: published
+publishedAt: '2027-09-05'
+topic: Pracovní prostředí
 ---
 
 Při stěhování linky nebo připojení nové větve odsávání porovnejte původní a nový stav. Jednoduché schéma pomůže odhalit, že se současně s polohou stroje změnil přívod vzduchu, místo práce obsluhy nebo počet zařízení připojených ke stejnému odtahu.

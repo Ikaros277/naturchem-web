@@ -1,11 +1,13 @@
 ---
-title: "Roční emise: přepočet z hmotnostního toku"
-slug: "rocni-emise-vypocet-hmotnostni-tok"
-excerpt: "Modelový výpočet roční hmotnosti emise ve dvou režimech. Jak pracovat s g/h, provozními hodinami a jednotkami pro evidenci."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-01-25"
-topic: "Emise"
+title: 'Roční emise: přepočet z hmotnostního toku'
+slug: rocni-emise-vypocet-hmotnostni-tok
+excerpt: >-
+  Modelový výpočet roční hmotnosti emise ve dvou režimech. Jak pracovat s g/h,
+  provozními hodinami a jednotkami pro evidenci.
+author: NATURCHEM
+status: published
+publishedAt: '2027-03-02'
+topic: Emise
 ---
 
 Hmotnostní tok v gramech za hodinu (g/h) vyjadřuje, kolik látky ze zdroje odchází za jednotku času v daném režimu. Pokud je tok pro režim reprezentativní a znáte jeho trvání, součin toku a doby představuje hmotnost emise za tuto dobu. Při střídání režimů počítejte každý zvlášť.

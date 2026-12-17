@@ -192,6 +192,7 @@ const pageThemeMap: Record<string, string> = {
   "/prodej": "prodej",
   "/poradna": "poradna",
   "/faq": "faq",
+  "/nastroje": "dokumentace",
   "/dotaznik-spokojenosti": "reference",
   "/sluzby": "sluzby",
   "/mereni-pro-kolaudaci": "mereni-pro-kolaudaci",

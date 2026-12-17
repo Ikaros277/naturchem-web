@@ -1,11 +1,13 @@
 ---
-title: "Chlad u vrat a nakládacích ramp"
-slug: "chlad-u-vrat-a-nakladacich-ramp"
-excerpt: "Jak popsat práci v chladu při výjezdech k rampě a opakovaném otevírání vrat. Podklady pro zimní posouzení."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-10-25"
-topic: "Pracovní prostředí"
+title: Chlad u vrat a nakládacích ramp
+slug: chlad-u-vrat-a-nakladacich-ramp
+excerpt: >-
+  Jak popsat práci v chladu při výjezdech k rampě a opakovaném otevírání vrat.
+  Podklady pro zimní posouzení.
+author: NATURCHEM
+status: published
+publishedAt: '2027-11-06'
+topic: Pracovní prostředí
 ---
 
 Při práci u vrat a nakládacích ramp se podmínky mění s počasím, dobou otevření a pohybem zaměstnanců. Zapište, které úkoly lidé vykonávají ve vytápěném prostoru, u otevřených vrat a přímo na rampě. Pro posouzení je užitečné znát dobu těchto činností i jejich četnost.

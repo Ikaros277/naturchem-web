@@ -1,11 +1,15 @@
 ---
-title: "Jak spočítat průjezdy pro hlukovou studii"
-slug: "prujezdy-vozidel-pro-hlukovou-studii"
-excerpt: "Jednoduchý dopravní deník pro firemní areál: rozdíl mezi dodávkou, průjezdem a pohybem na jednotlivých trasách."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-03-08"
-topic: "Hluk"
+title: Jak spočítat průjezdy pro hlukovou studii
+slug: prujezdy-vozidel-pro-hlukovou-studii
+excerpt: >-
+  Jednoduchý dopravní deník pro firemní areál: rozdíl mezi dodávkou, průjezdem a
+  pohybem na jednotlivých trasách.
+author: NATURCHEM
+status: published
+publishedAt: '2027-04-11'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Dopravu pro hlukovou studii popište po trasách a směrech. Jedna návštěva nákladního auta obvykle znamená příjezd a odjezd. Kolikrát vozidlo projede kolem konkrétního domu, brány nebo nakládky, už závisí na trase. K souhrnné tabulce přiložte jednoduchý plánek.

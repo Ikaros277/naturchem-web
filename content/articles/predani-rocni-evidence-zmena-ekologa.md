@@ -1,11 +1,16 @@
 ---
-title: "Předání roční evidence při změně ekologa"
-slug: "predani-rocni-evidence-zmena-ekologa"
-excerpt: "Předávací seznam pro provoz: původní doklady, vazba na hlášení, otevřená doplnění a odpovědnosti před uzávěrkou."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-12-20"
-topic: "Legislativa"
+title: Předání roční evidence při změně ekologa
+slug: predani-rocni-evidence-zmena-ekologa
+excerpt: >-
+  Předávací seznam pro provoz: původní doklady, vazba na hlášení, otevřená
+  doplnění a odpovědnosti před uzávěrkou.
+author: NATURCHEM
+status: published
+publishedAt: '2027-12-21'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Při změně podnikového nebo externího ekologa předejte vedle hotových hlášení také soubory, z nichž vznikla. Nástupce musí být schopen dohledat roční součet, identifikovat otevřenou opravu nebo zjistit, kdo z provozu potvrdí chybějící údaje. Ke konci roku se vyplatí zapsat především neuzavřené věci.

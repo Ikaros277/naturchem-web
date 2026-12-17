@@ -1,11 +1,13 @@
 ---
-title: "Střídání směsí během práce v lakovně"
-slug: "stridani-smesi-v-lakovne-pracovni-ovzdusi"
-excerpt: "Příklad pracovního záznamu pro střídání nátěrů, ředidel a čisticích směsí. Podklady pro posouzení expozice obsluhy."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-07-26"
-topic: "Pracovní prostředí"
+title: Střídání směsí během práce v lakovně
+slug: stridani-smesi-v-lakovne-pracovni-ovzdusi
+excerpt: >-
+  Příklad pracovního záznamu pro střídání nátěrů, ředidel a čisticích směsí.
+  Podklady pro posouzení expozice obsluhy.
+author: NATURCHEM
+status: published
+publishedAt: '2027-08-13'
+topic: Pracovní prostředí
 ---
 
 Jestliže se v lakovně střídají nátěry, ředidla a přípravky na čištění, uveďte jejich použití v denním přehledu. Jedna průvodka k hlavní barvě sama nevystihne směnu, při které obsluha střídavě míchá směsi, nanáší nátěr a čistí nářadí.

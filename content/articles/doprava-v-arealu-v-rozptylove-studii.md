@@ -1,11 +1,16 @@
 ---
-title: "Doprava uvnitř areálu v rozptylové studii"
-slug: "doprava-v-arealu-v-rozptylove-studii"
-excerpt: "Jak pro studii rozlišit emise vozidel a prach z povrchu komunikace. Přehled úseků, vozidel a provozních režimů."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-09-06"
-topic: "Rozptylové studie"
+title: Doprava uvnitř areálu v rozptylové studii
+slug: doprava-v-arealu-v-rozptylove-studii
+excerpt: >-
+  Jak pro studii rozlišit emise vozidel a prach z povrchu komunikace. Přehled
+  úseků, vozidel a provozních režimů.
+author: NATURCHEM
+status: published
+publishedAt: '2027-09-22'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
+  - Emise
 ---
 
 Když se při jízdě nákladních aut práší, vyznačte ve výkresu konkrétní úseky areálu. Zpracovatel rozptylové studie může potřebovat odlišit emise z motorů od prachu opětovně zvířeného z povrchu vozovky. Údaj o počtu aut u brány k popisu těchto úseků není dostatečný.

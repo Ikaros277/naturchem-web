@@ -1,11 +1,13 @@
 ---
-title: "Kolaudace první části výrobní haly"
-slug: "kolaudace-prvni-casti-vyrobni-haly"
-excerpt: "Jak vymezit samostatně užívanou část haly, popsat její provoz a připravit podklady pro měření první etapy."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-01-18"
-topic: "EIA a povolování"
+title: Kolaudace první části výrobní haly
+slug: kolaudace-prvni-casti-vyrobni-haly
+excerpt: >-
+  Jak vymezit samostatně užívanou část haly, popsat její provoz a připravit
+  podklady pro měření první etapy.
+author: NATURCHEM
+status: published
+publishedAt: '2027-02-25'
+topic: EIA a povolování
 ---
 
 Pokud má začít výroba v jedné části haly a vedle pokračují stavební práce, zakreslete hranici první etapy a popište její samostatný provoz. K rozsahu měření je užitečné přiložit výkres, který ukáže i zařízení mimo tuto část, pokud ji ovlivňují.

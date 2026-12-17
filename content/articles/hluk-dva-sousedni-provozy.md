@@ -1,11 +1,15 @@
 ---
-title: "Hluk ze dvou sousedních provozů"
-slug: "hluk-dva-sousedni-provozy"
-excerpt: "Jak připravit záznam, když se u nejbližší zástavby potkává zvuk ze dvou areálů nebo více současných zdrojů."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-08-23"
-topic: "Hluk"
+title: Hluk ze dvou sousedních provozů
+slug: hluk-dva-sousedni-provozy
+excerpt: >-
+  Jak připravit záznam, když se u nejbližší zástavby potkává zvuk ze dvou areálů
+  nebo více současných zdrojů.
+author: NATURCHEM
+status: published
+publishedAt: '2027-09-11'
+topic: Hluk a vibrace
+topics:
+  - Hluk a vibrace
 ---
 
 Přichází-li hluk k sousední zástavbě z více areálů, začněte časovým záznamem událostí. Poznamenejte, kdy a kde se zvuk projevuje a co ve Vašem provozu běželo. Tím lze rozlišit situace k měření, aniž byste předem přisuzovali hluk některému podniku.

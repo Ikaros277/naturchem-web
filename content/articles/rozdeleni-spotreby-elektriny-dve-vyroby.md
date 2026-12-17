@@ -1,11 +1,13 @@
 ---
-title: "Rozdělení spotřeby elektřiny mezi dvě výroby"
-slug: "rozdeleni-spotreby-elektriny-dve-vyroby"
-excerpt: "Modelový přehled pro uhlíkovou stopu: podružné měření, zbylá spotřeba a doložený klíč rozdělení."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-12-13"
-topic: "Emise"
+title: Rozdělení spotřeby elektřiny mezi dvě výroby
+slug: rozdeleni-spotreby-elektriny-dve-vyroby
+excerpt: >-
+  Modelový přehled pro uhlíkovou stopu: podružné měření, zbylá spotřeba a
+  doložený klíč rozdělení.
+author: NATURCHEM
+status: published
+publishedAt: '2027-12-16'
+topic: Emise
 ---
 
 Pokud dvě výroby využívají jeden hlavní elektroměr, začněte podružnými odečty a součtem za stejné období. U zbytku spotřeby nejprve zjistěte, jaká zařízení jej tvoří. Část může patřit společnému osvětlení, vzduchotechnice nebo jiné činnosti mimo obě výroby.

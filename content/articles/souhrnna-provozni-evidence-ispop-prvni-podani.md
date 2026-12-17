@@ -1,11 +1,16 @@
 ---
-title: "ISPOP: první podání SPE"
-slug: "souhrnna-provozni-evidence-ispop-prvni-podani"
-excerpt: "Jak podat souhrnnou provozní evidenci za rok 2026: podklady pro F_OVZ_SPE, výběr provozovny, kontrola údajů a ověření podání v ISPOP."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-01-11"
-topic: "Legislativa"
+title: 'ISPOP: první podání SPE'
+slug: souhrnna-provozni-evidence-ispop-prvni-podani
+excerpt: >-
+  Jak podat souhrnnou provozní evidenci za rok 2026: podklady pro F_OVZ_SPE,
+  výběr provozovny, kontrola údajů a ověření podání v ISPOP.
+author: NATURCHEM
+status: published
+publishedAt: '2027-01-05'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Souhrnnou provozní evidenci ohlašujete formulářem **F_OVZ_SPE**. Při prvním podání si připravte identifikaci provozovny, aktuální povolení a provozní evidenci za celý ohlašovaný rok. Za rok 2026 vybíráte ve formuláři rok **2026**, i když hlášení posíláte v roce 2027.

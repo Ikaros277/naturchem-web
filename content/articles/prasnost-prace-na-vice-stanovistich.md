@@ -1,11 +1,16 @@
 ---
-title: "Prašnost při práci na více stanovištích"
-slug: "prasnost-prace-na-vice-stanovistich"
-excerpt: "Jak připravit časový snímek pohybu pracovníka pro posouzení prašnosti v míchárně, u balení a při úklidu."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-04-26"
-topic: "Pracovní prostředí"
+title: Prašnost při práci na více stanovištích
+slug: prasnost-prace-na-vice-stanovistich
+excerpt: >-
+  Jak připravit časový snímek pohybu pracovníka pro posouzení prašnosti v
+  míchárně, u balení a při úklidu.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-18'
+topic: Prašnost a deponie
+topics:
+  - Prašnost a deponie
+  - Pracovní prostředí
 ---
 
 Chodí-li zaměstnanec během směny mezi mícháním, balením a skladem, zakreslete jeho trasu a uveďte dobu v jednotlivých místech. Údaj o prachu u jednoho stroje pomůže pochopit stav v daném místě. Pro posouzení práce je důležité, jakým činnostem je člověk skutečně vystaven.

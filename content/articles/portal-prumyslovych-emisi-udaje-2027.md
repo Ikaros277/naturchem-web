@@ -1,11 +1,16 @@
 ---
-title: "Portál průmyslových emisí: údaje za rok 2027"
-slug: "portal-prumyslovych-emisi-udaje-2027"
-excerpt: "Koho se týká přechod na evropský Portál průmyslových emisí, jak rozlišit roky 2026 a 2027 a co uzavřít v evidenci."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-12-06"
-topic: "Legislativa"
+title: 'Portál průmyslových emisí: údaje za rok 2027'
+slug: portal-prumyslovych-emisi-udaje-2027
+excerpt: >-
+  Koho se týká přechod na evropský Portál průmyslových emisí, jak rozlišit roky
+  2026 a 2027 a co uzavřít v evidenci.
+author: NATURCHEM
+status: published
+publishedAt: '2027-12-10'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 Pokud ohlašujete údaje do Integrovaného registru znečišťování (IRZ), zkontrolujte při uzavírání roku 2027 také rozsah dat pro nový evropský Portál průmyslových emisí. Aktuální české pokyny a formulář určují praktický způsob předání. Při shromažďování podkladů je už teď podstatné správně vymezit zařízení a příslušné údaje.

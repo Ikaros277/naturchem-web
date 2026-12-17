@@ -1,11 +1,15 @@
 ---
-title: "Rozptylová studie pro areál v údolí"
-slug: "rozptylova-studie-areal-v-udoli"
-excerpt: "Podklady k rozptylové studii v členitém terénu: výšky terénu a výduchů, mapa zástavby a varianty polohy zdroje."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-05-10"
-topic: "Rozptylové studie"
+title: Rozptylová studie pro areál v údolí
+slug: rozptylova-studie-areal-v-udoli
+excerpt: >-
+  Podklady k rozptylové studii v členitém terénu: výšky terénu a výduchů, mapa
+  zástavby a varianty polohy zdroje.
+author: NATURCHEM
+status: published
+publishedAt: '2027-05-26'
+topic: Rozptylové studie
+topics:
+  - Rozptylové studie
 ---
 
 Při přípravě záměru v údolí dodejte k situaci také výškové údaje. Stavba vzdálená jen několik set metrů může stát na svahu vysoko nad terénem u výduchu. Vodorovná vzdálenost sama o sobě tak nestačí k popisu polohy záměru a bodů, kde se jeho vliv posuzuje.

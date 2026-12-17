@@ -86,7 +86,7 @@
 .progress li { display: flex; align-items: center; gap: .4rem; min-width: 0; padding: .48rem .42rem; color: var(--air-note); background: #f3f6f7; border-block-end: 2px solid var(--air-line); font-size: .84rem; line-height: 1.2; font-weight: 680; }
 .progress li[aria-current="step"] { background: var(--air-mint); color: #14523f; border-color: #287660; }
 .progress li[data-complete="true"] { background: #f0f7f3; color: #2a6152; border-color: #83b19d; }
-.progressNumber { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; flex: none; font-size: .78rem; font-variant-numeric: tabular-nums; font-weight: 750; border-radius: 50%; background: #e4ecee; }
+.progressNumber { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; flex: none; font-size: .78rem; font-variant-numeric: tabular-nums; font-weight: 750; border-radius: 0; background: #e4ecee; }
 .progressNumber svg { width: .9rem; height: .9rem; }
 .progress li[aria-current="step"] .progressNumber { background: var(--air-green); color: #fff; }
 .progress li[data-complete="true"] .progressNumber { background: #dceee4; }

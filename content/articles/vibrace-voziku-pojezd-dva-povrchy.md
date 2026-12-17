@@ -1,11 +1,13 @@
 ---
-title: "Vibrace VZV před a po opravě povrchu"
-slug: "vibrace-voziku-pojezd-dva-povrchy"
-excerpt: "Jak zadat kontrolu účinku opravy dvora při jízdě VZV: společná trasa, doba jízdy, stav vozíku a srovnatelné podmínky."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-11-08"
-topic: "Pracovní prostředí"
+title: Vibrace VZV před a po opravě povrchu
+slug: vibrace-voziku-pojezd-dva-povrchy
+excerpt: >-
+  Jak zadat kontrolu účinku opravy dvora při jízdě VZV: společná trasa, doba
+  jízdy, stav vozíku a srovnatelné podmínky.
+author: NATURCHEM
+status: published
+publishedAt: '2027-11-17'
+topic: Pracovní prostředí
 ---
 
 Pokud opravujete nerovný dvůr kvůli otřesům při jízdě vysokozdvižného vozíku (VZV), pořiďte si podklad o původním stavu před stavebním zásahem. Po opravě pak můžete porovnat účinek změny na stejné trase. Pro samostatné hodnocení práce řidiče je důležitá i skladba celé směny.

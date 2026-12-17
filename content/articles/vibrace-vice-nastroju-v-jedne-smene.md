@@ -1,11 +1,13 @@
 ---
-title: "Vibrace od více nástrojů v jedné směně"
-slug: "vibrace-vice-nastroju-v-jedne-smene"
-excerpt: "Směnový výkaz pro brusky, rázové nářadí i další úkony. Proč zaznamenat skutečný čas práce s každým nástrojem."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-04-12"
-topic: "Pracovní prostředí"
+title: Vibrace od více nástrojů v jedné směně
+slug: vibrace-vice-nastroju-v-jedne-smene
+excerpt: >-
+  Směnový výkaz pro brusky, rázové nářadí i další úkony. Proč zaznamenat
+  skutečný čas práce s každým nástrojem.
+author: NATURCHEM
+status: published
+publishedAt: '2027-05-15'
+topic: Pracovní prostředí
 ---
 
 Pracovník brousí, vrtá a část směny montuje bez vibrujícího nářadí. Pro posouzení [vibrací přenášených na ruce](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) je potřeba rozlišit jednotlivé nástroje a dobu, kdy člověka skutečně zatěžují. Celá doba pobytu na dílně bývá jiný údaj než doba používání nářadí.

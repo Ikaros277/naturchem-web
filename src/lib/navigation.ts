@@ -22,6 +22,8 @@ export const oSpolecnostiNav = {
 /** @deprecated Použijte oSpolecnostiNav */
 export const oNaturchemNav = oSpolecnostiNav;
 
+export const toolsNav = { href: "/nastroje", label: "Nástroje" } as const;
+
 export const kontaktNav = { href: contactPageHref, label: "Kontakt" } as const;
 
 export const typickeZakazkyNav = {
@@ -83,6 +85,7 @@ export const oNasNav = {
     accreditationNav,
     pristrojoveVybaveniNav,
     articlesNav,
+    toolsNav,
     faqNav
   ]
 } as const;

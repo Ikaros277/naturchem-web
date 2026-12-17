@@ -1,11 +1,16 @@
 ---
-title: "ISPOP vrátil SPE k doplnění"
-slug: "ispop-spe-vraceno-k-doplneni"
-excerpt: "Jak rozlišit vrácené a nezpracovatelné hlášení, dohledat evidenční číslo a podat úplné doplněné SPE."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-03-01"
-topic: "Legislativa"
+title: ISPOP vrátil SPE k doplnění
+slug: ispop-spe-vraceno-k-doplneni
+excerpt: >-
+  Jak rozlišit vrácené a nezpracovatelné hlášení, dohledat evidenční číslo a
+  podat úplné doplněné SPE.
+author: NATURCHEM
+status: published
+publishedAt: '2027-04-05'
+topic: Provozní praxe pro ekology
+topics:
+  - Provozní praxe pro ekology
+  - Legislativa
 ---
 
 V přehledu ISPOP máte u souhrnné provozní evidence hlášení „Vráceno k doplnění“. Otevřete původní podání a výzvu ověřovatele. Podle [nápovědy ISPOP](https://www.ispop.cz/casto-kladene-dotazy-faq/) se u doplnění odesílá celé opravené hlášení a uvádí se evidenční číslo prvního řádného podání.

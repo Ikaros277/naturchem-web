@@ -1,11 +1,13 @@
 ---
-title: "Výměna filtru za jiný typ: provozní podklady"
-slug: "vymena-filtru-jiny-typ-podklady"
-excerpt: "Jak při výměně odlučovače porovnat projekt, povolení a provozní parametry. Praktický seznam pro plánovanou odstávku."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-05-31"
-topic: "Emise"
+title: 'Výměna filtru za jiný typ: provozní podklady'
+slug: vymena-filtru-jiny-typ-podklady
+excerpt: >-
+  Jak při výměně odlučovače porovnat projekt, povolení a provozní parametry.
+  Praktický seznam pro plánovanou odstávku.
+author: NATURCHEM
+status: published
+publishedAt: '2027-06-24'
+topic: Emise
 ---
 
 Při výměně filtru porovnejte nový a původní odlučovač s tím, co je uvedeno v povolení a provozním řádu. Výměna stejného spotřebního prvku při údržbě a změna principu filtrace nebo odtahu mohou mít odlišné důsledky. Posouzení si nechte pokud možno udělat ještě před nákupem.

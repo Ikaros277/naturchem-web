@@ -1,11 +1,13 @@
 ---
-title: "Znovuspuštění dlouhodobě odstaveného zdroje"
-slug: "znovuspusteni-odstaveneho-zdroje-ovzdusi"
-excerpt: "Kontrola povolení, skutečné konfigurace a podkladů k měření před obnovením provozu stacionárního zdroje."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-09-20"
-topic: "EIA a povolování"
+title: Znovuspuštění dlouhodobě odstaveného zdroje
+slug: znovuspusteni-odstaveneho-zdroje-ovzdusi
+excerpt: >-
+  Kontrola povolení, skutečné konfigurace a podkladů k měření před obnovením
+  provozu stacionárního zdroje.
+author: NATURCHEM
+status: published
+publishedAt: '2027-10-03'
+topic: EIA a povolování
 ---
 
 Před opětovným spuštěním dlouhodobě odstaveného zdroje zkontrolujte povolení, historii odstávky a aktuální technický stav. Délka odstávky je užitečný údaj, ale sama nedává odpověď, zda povolení zůstalo použitelné ani kdy budete dokládat měření.

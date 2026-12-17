@@ -1,11 +1,13 @@
 ---
-title: "Měření po přemístění pracoviště v hale"
-slug: "mereni-po-premisteni-pracoviste"
-excerpt: "Jak ověřit, zda jsou výsledky měření použitelné po přesunu stolu, linky nebo obsluhy na jiné místo v hale."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-09-27"
-topic: "Pracovní prostředí"
+title: Měření po přemístění pracoviště v hale
+slug: mereni-po-premisteni-pracoviste
+excerpt: >-
+  Jak ověřit, zda jsou výsledky měření použitelné po přesunu stolu, linky nebo
+  obsluhy na jiné místo v hale.
+author: NATURCHEM
+status: published
+publishedAt: '2027-10-09'
+topic: Pracovní prostředí
 ---
 
 Přemístili jste pracovní stůl a lidé dělají stejnou práci. Změnilo se okolí: vedle je hlučnější linka, regál zastiňuje pracovní plochu nebo se pracovník dostal blíž k vratům. Nejdříve porovnejte skutečné podmínky obou míst a pak posuďte, zda staré podklady ještě odpovídají.

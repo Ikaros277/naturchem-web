@@ -1,11 +1,13 @@
 ---
-title: "Plán měření a studií na rok 2028"
-slug: "plan-mereni-a-studii-rok-2028"
-excerpt: "Vzor kalendáře pro provoz: kde najít závazné lhůty, kdy potřebujete vhodný provozní režim a jak plánovat podklady."
-author: "NATURCHEM"
-status: "draft"
-publishedAt: "2027-12-27"
-topic: "Pracovní prostředí"
+title: Plán měření a studií na rok 2028
+slug: plan-mereni-a-studii-rok-2028
+excerpt: >-
+  Vzor kalendáře pro provoz: kde najít závazné lhůty, kdy potřebujete vhodný
+  provozní režim a jak plánovat podklady.
+author: NATURCHEM
+status: published
+publishedAt: '2027-12-27'
+topic: Pracovní prostředí
 ---
 
 Roční plán sestavte podle platných rozhodnutí, pravidel pro Vaši činnost a chystaných změn výroby. Zaznamenejte si, kdy poběží linka v potřebném režimu, kdy nastanou vhodné sezónní podmínky a kdy dostanete výkresy pro studii. U každé zakázky připojte také datum, do kterého potřebujete výsledek.

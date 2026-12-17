@@ -1,15 +1,25 @@
 ---
-headingIds: {"Doba pobytu u technologie a vliv oděvu":"kapitola-bezne-otazky-pri-udrzbe"}
-headingAliases: {"kapitola-zadani-zakazky":"kapitola-co-vytvari-tepelnou-zatez","kapitola-merici-mista":"kapitola-co-vytvari-tepelnou-zatez","kapitola-co-jsme-merili":"kapitola-povinnosti-zamestnavatele","kapitola-casovy-snimek-prace":"kapitola-bezne-otazky-pri-udrzbe","kapitola-vystup-zakazky":"kapitola-bezne-otazky-pri-udrzbe","kapitola-podklady-pro-objednavku":"kapitola-jake-opatreni-muze-pomoci"}
-title: "Mikroklima při práci u vyhřívané technologie"
-slug: "mikroklima-vyrobni-pracoviste-realna-zakazka"
-excerpt: "Co řešit, když zaměstnanec střídá práci u horké technologie a v dílně. Jak se posuzuje tepelná zátěž a možnosti ochrany."
-author: "NATURCHEM"
-status: "published"
-publishedAt: "2027-01-04"
-topic: "Pracovní prostředí"
-heroImage: "/uploads/poradna-2026/mikroklima-realizace.webp"
+headingIds:
+  Doba pobytu u technologie a vliv oděvu: kapitola-bezne-otazky-pri-udrzbe
+headingAliases:
+  kapitola-zadani-zakazky: kapitola-co-vytvari-tepelnou-zatez
+  kapitola-merici-mista: kapitola-co-vytvari-tepelnou-zatez
+  kapitola-co-jsme-merili: kapitola-povinnosti-zamestnavatele
+  kapitola-casovy-snimek-prace: kapitola-bezne-otazky-pri-udrzbe
+  kapitola-vystup-zakazky: kapitola-bezne-otazky-pri-udrzbe
+  kapitola-podklady-pro-objednavku: kapitola-jake-opatreni-muze-pomoci
+title: Mikroklima při práci u vyhřívané technologie
+slug: mikroklima-vyrobni-pracoviste-realna-zakazka
+excerpt: >-
+  Co řešit, když zaměstnanec střídá práci u horké technologie a v dílně. Jak se
+  posuzuje tepelná zátěž a možnosti ochrany.
+author: NATURCHEM
+status: published
+publishedAt: '2027-02-19'
+topic: Pracovní prostředí
+heroImage: /uploads/poradna-2026/mikroklima-realizace.webp
 ---
+
 
 Při údržbě lisů, pecí nebo forem může pracovník během směny střídat pobyt u horké technologie a práci v běžné dílně. Tepelné podmínky se pak výrazně mění. Pro ochranu zaměstnance je podstatná celá pracovní činnost a doba pobytu v jednotlivých prostředích.
 

@@ -57,7 +57,7 @@ export async function NastrojShell({
       </PageHeroBand>
       <section className="nastroj-tool-section">
         <div className="container page-first-section nastroj-layout">
-          <NastrojDisclaimer />
+          <NastrojDisclaimer compact />
           {children}
           <p className="nastroj-back">
             <a href={link("/nastroje")} className="button nastroj-btn nastroj-btn--ghost">

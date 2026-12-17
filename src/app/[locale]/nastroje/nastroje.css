@@ -8,6 +8,32 @@
   --nastroj-accent-border: var(--service-measurement-border, var(--sage));
 }
 
+/* Tools need room below the fold — keep the photo band shorter than service pages. */
+@media (min-width: 768px) {
+  .nastroje-page .page-hero-band--standard {
+    height: clamp(200px, 22vh, 250px);
+  }
+
+  .nastroje-page .page-hero--photo h1 {
+    font-size: clamp(1.65rem, 2.1vw, 1.95rem);
+  }
+
+  .nastroje-page .page-hero--photo .page-lead {
+    margin-top: 0.3rem;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+}
+
+.nastroje-page .page-hero-band {
+  margin-bottom: 0;
+}
+
+.nastroje-page .nastroj-tool-section > .container.page-first-section,
+.nastroje-page .nastroj-hub-section > .container.page-first-section {
+  margin-top: clamp(0.75rem, 1.6vw, 1.15rem);
+}
+
 /* Colorful animated buttons */
 .nastroje-page .nastroj-btn,
 .nastroje-page button.button,
@@ -180,7 +206,7 @@
 .nastroj-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: clamp(1.1rem, 2.4vw, 1.75rem);
+  gap: clamp(0.7rem, 1.5vw, 1.1rem);
 }
 
 .nastroj-back {
@@ -863,7 +889,7 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-hub-section,
 .nastroj-tool-section {
-  padding-block: clamp(1.6rem, 3.5vw, 2.75rem);
+  padding-block: clamp(0.75rem, 1.6vw, 1.2rem);
   background:
     linear-gradient(rgba(47, 111, 94, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(47, 111, 94, 0.035) 1px, transparent 1px),
@@ -876,28 +902,41 @@ button.nastroj-chip:focus-visible::before {
   padding-top: 0;
 }
 
+.nastroje-page--hub .page-first-section {
+  padding-top: clamp(0.75rem, 1.5vw, 1.1rem);
+  padding-bottom: 0;
+}
+
+.nastroje-page--hub .nastroj-disclaimer--compact {
+  margin-bottom: 0.85rem;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
 .nastroj-hub-header {
   display: grid;
-  gap: 0.45rem;
-  margin: 0.35rem 0 clamp(1rem, 2.4vw, 1.5rem);
+  gap: 0.2rem;
+  margin: 0 0 0.75rem;
 }
 
 .nastroj-hub-header--spaced {
-  margin-top: clamp(1.75rem, 3.5vw, 2.5rem);
+  margin-top: clamp(1.1rem, 2.2vw, 1.5rem);
 }
 
 .nastroj-hub-header h2 {
   margin: 0;
-  max-width: 22ch;
+  max-width: 28ch;
   color: var(--navy);
+  font-size: clamp(1.2rem, 1.6vw, 1.45rem);
 }
 
 .nastroj-hub-header p {
   margin: 0;
   max-width: 58ch;
   color: var(--muted);
-  font-size: 1.02rem;
-  line-height: 1.55;
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .nastroj-hub-grid {
@@ -907,8 +946,8 @@ button.nastroj-chip:focus-visible::before {
   margin: 0;
   padding: 0;
   list-style: none;
-  gap: clamp(0.85rem, 2vw, 1.25rem);
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .nastroj-hub-grid li {
@@ -926,13 +965,13 @@ button.nastroj-chip:focus-visible::before {
   isolation: isolate;
   overflow: hidden;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 42px;
+  grid-template-columns: minmax(0, 1fr) 34px;
   grid-template-rows: auto auto auto 1fr;
-  gap: 0.35rem 0.75rem;
+  gap: 0.2rem 0.55rem;
   align-items: start;
-  min-height: 220px;
+  min-height: 0;
   height: 100%;
-  padding: 0.85rem 1rem 1.15rem;
+  padding: 0.65rem 0.75rem 0.8rem;
   border: 1px solid var(--nastroj-card-border);
   border-radius: var(--radius-sharp);
   background:
@@ -940,7 +979,7 @@ button.nastroj-chip:focus-visible::before {
     var(--nastroj-card-soft);
   color: var(--navy);
   text-decoration: none;
-  box-shadow: 0 10px 24px rgba(11, 31, 53, 0.05);
+  box-shadow: 0 8px 18px rgba(11, 31, 53, 0.045);
   transition:
     background 0.2s ease,
     border-color 0.2s ease,
@@ -970,8 +1009,8 @@ button.nastroj-chip:focus-visible::before {
     linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, transparent 48%),
     var(--nastroj-card-lift);
   border-color: color-mix(in srgb, var(--nastroj-card-ink) 38%, var(--nastroj-card-border));
-  transform: translateY(-4px);
-  box-shadow: 0 18px 36px rgba(11, 31, 53, 0.12);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(11, 31, 53, 0.1);
 }
 
 .nastroj-card:focus-visible {
@@ -983,9 +1022,9 @@ button.nastroj-chip:focus-visible::before {
   grid-column: 1 / -1;
   grid-row: 1;
   display: block;
-  height: 96px;
-  margin: 0 0 0.35rem;
-  padding: 0 10px;
+  height: 64px;
+  margin: 0 0 0.15rem;
+  padding: 0 4px;
   color: var(--nastroj-card-ink);
   overflow: hidden;
   border-radius: var(--radius-sharp);
@@ -993,8 +1032,8 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-card-motif-svg {
   display: block;
-  width: min(100%, 240px);
-  height: 96px;
+  width: min(100%, 200px);
+  height: 64px;
   margin-left: auto;
 }
 
@@ -1003,9 +1042,9 @@ button.nastroj-chip:focus-visible::before {
   grid-row: 2;
   margin: 0;
   color: var(--nastroj-card-ink);
-  font-size: 0.74rem;
+  font-size: 0.68rem;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -1015,7 +1054,7 @@ button.nastroj-chip:focus-visible::before {
   display: block;
   margin: 0;
   color: var(--navy);
-  font-size: clamp(1.12rem, 2.1vw, 1.32rem);
+  font-size: clamp(0.98rem, 1.15vw, 1.08rem);
   font-weight: 750;
   line-height: 1.25;
   letter-spacing: -0.02em;
@@ -1026,18 +1065,21 @@ button.nastroj-chip:focus-visible::before {
 .nastroj-card:hover .nastroj-card-title,
 .nastroj-card:focus-visible .nastroj-card-title {
   text-decoration: underline;
-  text-underline-offset: 5px;
+  text-underline-offset: 4px;
   text-decoration-thickness: 1.5px;
 }
 
 .nastroj-card-excerpt {
   grid-column: 1;
   grid-row: 4;
-  display: block;
-  margin: 0.15rem 0 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin: 0.1rem 0 0;
   color: var(--muted, #536273);
-  font-size: 0.95rem;
-  line-height: 1.45;
+  font-size: 0.84rem;
+  line-height: 1.35;
   font-weight: 500;
 }
 
@@ -1048,13 +1090,13 @@ button.nastroj-chip:focus-visible::before {
   justify-self: end;
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: 32px;
+  height: 32px;
   border: 1px solid color-mix(in srgb, var(--nastroj-card-ink) 35%, transparent);
   border-radius: var(--radius-sharp);
   background: rgba(255, 255, 255, 0.55);
   color: var(--nastroj-card-ink);
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   line-height: 1;
   transition:
     background 0.18s ease,
@@ -1547,34 +1589,106 @@ button.nastroj-chip:focus-visible::before {
 
 /* ---------- Applet ---------- */
 
+.nastroj-applet {
+  gap: 0.45rem;
+  padding: clamp(0.65rem, 1.3vw, 0.95rem);
+}
+
+.nastroj-applet > .nastroj-disclaimer--strong {
+  padding: 0.4rem 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.35;
+  box-shadow: none;
+  border-top-width: 3px;
+}
+
+.nastroj-applet > .nastroj-disclaimer--strong ul {
+  margin-top: 0.2rem;
+  gap: 0.05rem 1.25rem;
+  padding-left: 0.95rem;
+}
+
+@media (min-width: 1100px) {
+  .nastroj-applet > .nastroj-disclaimer--strong ul {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 .nastroj-applet-toolbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem 1.25rem;
+  gap: 0.4rem 0.85rem;
 }
 
 .nastroj-applet-hint {
-  margin: -0.4rem 0 0;
-  font-size: 0.88rem;
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.3;
   color: var(--muted, #536273);
+}
+
+.nastroj-applet-main {
+  display: grid;
+  gap: 0.65rem;
+  align-items: start;
+}
+
+@media (min-width: 1100px) {
+  .nastroj-applet-main {
+    grid-template-columns: minmax(0, 1.7fr) minmax(15rem, 0.85fr);
+    gap: 0.75rem 1rem;
+    align-items: start;
+  }
+
+  .nastroj-applet-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .nastroj-applet-summary > .nastroj-applet-legend-wrap {
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sharp);
+    background: var(--bg, #f4f6f8);
+  }
+
+  .nastroj-applet-summary .nastroj-applet-legend {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.15rem 0.5rem;
+  }
 }
 
 .nastroj-applet-stage {
   display: grid;
-  gap: 0.6rem;
+  gap: 0;
+  justify-items: stretch;
+  min-width: 0;
 }
 
 .nastroj-applet-svg {
   display: block;
-  width: 100%;
+  /* Middle ground: readable plan, not the old ~700 px nor the tiny 320 px */
+  width: min(100%, calc(min(42vh, 430px) * 8 / 5));
+  max-height: min(42vh, 430px);
   height: auto;
   border: 1px solid var(--border);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--surface-muted, #eef2f5);
   user-select: none;
   -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
+}
+
+@media (min-width: 1100px) {
+  .nastroj-applet-svg {
+    /* After base rule on purpose: fill plan column width, keep 8:5 aspect */
+    width: 100%;
+    max-height: none;
+    height: auto;
+  }
 }
 
 .nastroj-applet-svg.is-placing {
@@ -1784,11 +1898,11 @@ button.nastroj-chip:focus-visible::before {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem 0.8rem;
+  gap: 0.2rem 0.55rem;
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   color: var(--muted, #536273);
   font-variant-numeric: tabular-nums;
 }
@@ -1812,12 +1926,12 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-applet-legend-wrap {
   display: grid;
-  gap: 0.3rem;
+  gap: 0.15rem;
 }
 
 .nastroj-applet-legend-title {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: var(--navy);
 }
@@ -1842,23 +1956,33 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-applet-summary {
   display: grid;
-  gap: 0.9rem;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 0.65rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 1099px) {
+  .nastroj-applet-summary {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+
+  .nastroj-applet-summary > .nastroj-applet-legend-wrap {
+    grid-column: 1 / -1;
+  }
 }
 
 .nastroj-applet-controls {
   display: grid;
-  gap: clamp(0.9rem, 2vw, 1.4rem);
+  gap: clamp(0.7rem, 1.6vw, 1.1rem);
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   align-items: start;
 }
 
 .nastroj-applet-card {
   display: grid;
-  gap: 0.75rem;
-  padding: 1rem 1.1rem;
+  gap: 0.55rem;
+  padding: 0.75rem 0.9rem;
   border: 1px solid var(--border);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--bg, #f4f6f8);
 }
 
@@ -2001,7 +2125,13 @@ button.nastroj-chip:focus-visible::before {
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1100px) {
+@media (max-width: 1199px) {
+  .nastroj-hub-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
   .nastroj-hub-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2019,9 +2149,20 @@ button.nastroj-chip:focus-visible::before {
   }
 
   .nastroj-card {
-    grid-template-columns: minmax(0, 1fr) 38px;
-    min-height: 200px;
-    padding: 0.8rem 0.9rem 1rem;
+    grid-template-columns: minmax(0, 1fr) 34px;
+    padding: 0.7rem 0.8rem 0.85rem;
+  }
+
+  .nastroj-card-motif {
+    height: 72px;
+  }
+
+  .nastroj-card-motif-svg {
+    height: 72px;
+  }
+
+  .nastroj-card-excerpt {
+    -webkit-line-clamp: 3;
   }
 
   .nastroj-grid,

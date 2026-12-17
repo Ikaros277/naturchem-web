@@ -412,17 +412,11 @@ export function NoiseAttenuationApplet() {
     <div className="nastroj-panel nastroj-applet">
       <aside className="nastroj-disclaimer nastroj-disclaimer--strong" role="note">
         <p>
-          <strong>Zjednodušený model pro rychlou představu o vlivu vzdálenosti a bariéry.</strong>
+          <strong>Zjednodušený model</strong> — bodové zdroje a Maekawa pro jednu frekvenci, bez terénu, odrazů ani
+          pozadí. Pro KHS nebo stavební úřad zpracujeme{" "}
+          <Link href="/sluzby/hlukove-studie/">hlukovou studii</Link> nebo hluk{" "}
+          <Link href="/sluzby/mereni-hluku/">změříme</Link>.
         </p>
-        <ul>
-          <li>Bodové zdroje ve volném poli, hladina klesá geometrickým šířením.</li>
-          <li>Bariéru počítáme zjednodušeně podle Maekawy pro jednu frekvenci, bez ohybu kolem konců a bez odrazů.</li>
-          <li>Model nezahrnuje útlum zemí a vzduchem, terén, vegetaci, okolní budovy, počasí ani hluk pozadí.</li>
-          <li>
-            Pro KHS nebo stavební úřad zpracujeme <Link href="/sluzby/hlukove-studie/">hlukovou studii</Link> nebo hluk{" "}
-            <Link href="/sluzby/mereni-hluku/">změříme</Link>.
-          </li>
-        </ul>
       </aside>
 
       <div className="nastroj-applet-toolbar">
@@ -462,6 +456,7 @@ export function NoiseAttenuationApplet() {
         {modeHints[mode]}
       </p>
 
+      <div className="nastroj-applet-main">
       <div className="nastroj-applet-stage">
         <svg
           className={`nastroj-applet-svg${mode !== "move" ? " is-placing" : ""}${dragging ? " is-dragging" : ""}`}
@@ -650,28 +645,6 @@ export function NoiseAttenuationApplet() {
             ) : null}
           </g>
         </svg>
-
-        {showHeat ? (
-          <div className="nastroj-applet-legend-wrap">
-            <p className="nastroj-applet-legend-title">
-              Mapa hladin ve výšce měřicího místa {formatPlain(receiver.heightM, 2)} m
-              {barrier.enabled ? ", s bariérou" : ""}
-            </p>
-            <ul className="nastroj-applet-legend" aria-label="Legenda mapy hladin">
-              <li>
-                <span className="is-empty" aria-hidden="true" />
-                pod 35
-              </li>
-              {HEAT_BANDS.map((band, i) => (
-                <li key={band.min}>
-                  <span style={{ background: band.color }} aria-hidden="true" />
-                  {i === HEAT_BANDS.length - 1 ? `≥ ${band.min}` : `${band.min}–${band.min + 5}`}
-                </li>
-              ))}
-              <li className="nastroj-applet-legend-unit">dB</li>
-            </ul>
-          </div>
-        ) : null}
       </div>
 
       <div className="nastroj-applet-summary" aria-live="off">
@@ -722,6 +695,29 @@ export function NoiseAttenuationApplet() {
             </div>
           </>
         )}
+
+        {showHeat ? (
+          <div className="nastroj-applet-legend-wrap">
+            <p className="nastroj-applet-legend-title">
+              Mapa hladin ve výšce měřicího místa {formatPlain(receiver.heightM, 2)} m
+              {barrier.enabled ? ", s bariérou" : ""}
+            </p>
+            <ul className="nastroj-applet-legend" aria-label="Legenda mapy hladin">
+              <li>
+                <span className="is-empty" aria-hidden="true" />
+                pod 35
+              </li>
+              {HEAT_BANDS.map((band, i) => (
+                <li key={band.min}>
+                  <span style={{ background: band.color }} aria-hidden="true" />
+                  {i === HEAT_BANDS.length - 1 ? `≥ ${band.min}` : `${band.min}–${band.min + 5}`}
+                </li>
+              ))}
+              <li className="nastroj-applet-legend-unit">dB</li>
+            </ul>
+          </div>
+        ) : null}
+      </div>
       </div>
 
       <div className="nastroj-applet-controls">

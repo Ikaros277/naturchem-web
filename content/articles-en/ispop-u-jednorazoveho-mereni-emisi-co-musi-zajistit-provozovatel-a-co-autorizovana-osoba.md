@@ -6,6 +6,7 @@ excerpt: "The operator and authorised measuring organisation have different resp
 author: "Ing. František Hezina"
 publishedAt: "2026-05-26"
 topic: "Emissions"
+topics: ["Operational practice for environmental managers"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_30_49.webp"
 updatedAt: "2026-11-19"
 ---

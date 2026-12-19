@@ -6,6 +6,7 @@ excerpt: "A new line, adhesive or shift pattern can change employees' exposure. 
 author: "Ing. František Hezina"
 publishedAt: "2026-06-23"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 heroImage: "/uploads/chatgpt-image-23.-6.-2026-12_42_59.webp"
 updatedAt: "2026-11-19"
 ---

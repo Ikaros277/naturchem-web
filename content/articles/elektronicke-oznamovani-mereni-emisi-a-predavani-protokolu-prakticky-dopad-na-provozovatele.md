@@ -8,6 +8,7 @@ excerpt: "Co změnil ISPOP při ohlašování měření emisí. Platné lhůty, 
 author: "Ing. František Hezina"
 publishedAt: "2026-05-16"
 topic: "Emise"
+topics: ["Provozní praxe pro ekology","Legislativa"]
 updatedAt: "2026-11-19"
 ---
 

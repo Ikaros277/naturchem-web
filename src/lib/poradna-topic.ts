@@ -14,6 +14,7 @@ export const PORADNA_TOPICS = [
   "KHS, ČIŽP a úřady",
   "Provozní praxe pro ekology",
   "Legislativa",
+  "Technická knihovna",
   "Chemická legislativa"
 ] as const;
 
@@ -60,7 +61,7 @@ export function topicFromTitle(title: string): PoradnaTopic {
   return "Emise";
 }
 
-type ArticleTopicInput = { title: string; topic?: string | null; slug?: string | null };
+type ArticleTopicInput = { title: string; topic?: string | null; topics?: unknown; slug?: string | null };
 
 // CMS files may contain an older label or a translated label. Resolve these
 // before the Czech-title fallback, which cannot classify translated headlines.
@@ -74,15 +75,37 @@ const topicAliases = new Map<string, PoradnaTopic>([
   ])
 ]);
 
-/** Téma článku — frontmatter `topic` má přednost před heuristikou z titulku. */
-export function resolveArticleTopic(article: ArticleTopicInput): PoradnaTopic {
-  const fromFrontmatter = article.topic?.trim();
-  if (fromFrontmatter) {
-    if (isPoradnaTopic(fromFrontmatter)) return fromFrontmatter;
-    const aliased = topicAliases.get(fromFrontmatter);
-    if (aliased) return aliased;
+/** Keep the primary subject first. Older topic lists may repeat it or use translated labels. */
+export function resolveArticleTopics(article: ArticleTopicInput): PoradnaTopic[] {
+  const topics = new Set<PoradnaTopic>();
+  const extra = Array.isArray(article.topics) ? article.topics : [];
+  for (const raw of [article.topic, ...extra]) {
+    if (typeof raw !== "string") continue;
+    const label = raw.trim();
+    const topic = isPoradnaTopic(label) ? label : topicAliases.get(label);
+    if (topic) topics.add(topic);
   }
-  return topicFromTitle(article.title);
+  return topics.size ? [...topics] : [topicFromTitle(article.title)];
+}
+
+export function resolveArticleTopic(article: ArticleTopicInput): PoradnaTopic {
+  return resolveArticleTopics(article)[0];
+}
+
+type TaggedArticle = { topic: PoradnaTopic; topics?: readonly PoradnaTopic[] };
+
+export function matchesArticleTopics(article: TaggedArticle, active: ReadonlySet<string>): boolean {
+  return !active.size || active.has(article.topic) || !!article.topics?.some(topic => active.has(topic));
+}
+
+export function articleTopicCounts(articles: readonly TaggedArticle[]) {
+  const counts: Partial<Record<PoradnaTopic, number>> = {};
+  for (const article of articles) {
+    for (const topic of new Set([article.topic, ...(article.topics ?? [])])) {
+      counts[topic] = (counts[topic] ?? 0) + 1;
+    }
+  }
+  return counts;
 }
 
 /** @deprecated Použijte resolveArticleTopic */
@@ -104,6 +127,7 @@ const topicToHeroTheme: Record<PoradnaTopic, HeroTheme> = {
   "KHS, ČIŽP a úřady": "dokumentace",
   "Provozní praxe pro ekology": "dokumentace",
   Legislativa: "dokumentace",
+  "Technická knihovna": "dokumentace",
   "Chemická legislativa": "dokumentace"
 };
 

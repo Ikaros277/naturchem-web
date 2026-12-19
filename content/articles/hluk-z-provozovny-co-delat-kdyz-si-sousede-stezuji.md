@@ -7,7 +7,8 @@ slug: "hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji"
 excerpt: "Jak věcně řešit stížnost na hluk, jakou roli má měření a jak zaměřit opatření na skutečný zdroj problému."
 author: "Ing. František Hezina"
 publishedAt: "2025-07-31"
-topic: "Hluk"
+topic: "Hluk a vibrace"
+topics: ["KHS, ČIŽP a úřady"]
 updatedAt: "2026-11-19"
 ---
 

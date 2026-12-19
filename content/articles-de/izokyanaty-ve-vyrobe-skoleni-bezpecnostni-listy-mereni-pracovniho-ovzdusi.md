@@ -6,6 +6,7 @@ excerpt: "Diisocyanate kommen in bestimmten Polyurethanlacken, Klebstoffen, Sch√
 author: "Ing. Franti≈°ek Hezina"
 publishedAt: "2026-07-05"
 topic: "Work environment"
+topics: ["Chemikaliengesetzgebung"]
 heroImage: "/uploads/clipboard_07-06-2026_01.webp"
 updatedAt: "2026-11-19"
 ---

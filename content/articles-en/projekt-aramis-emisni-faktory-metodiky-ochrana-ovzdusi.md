@@ -6,6 +6,7 @@ excerpt: "Research into emissions, air quality and assessment methods can improv
 author: "Ing. František Hezina"
 publishedAt: "2026-06-14"
 topic: "Legislation"
+topics: ["Dust and landfills","Emissions"]
 heroImage: "/uploads/chatgpt-image-16.-6.-2026-12_34_52.webp"
 updatedAt: "2026-11-19"
 ---

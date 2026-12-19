@@ -7,6 +7,7 @@ author: "Ing. František Hezina"
 status: "published"
 publishedAt: "2026-08-27T00:00:00.000Z"
 topic: "Legislativa"
+topics: ["KHS, ČIŽP a úřady","Emise","Provozní praxe pro ekology"]
 heroImage: "/uploads/chatgpt-image-7.-8.-2026-14_46_38.webp"
 updatedAt: "2026-11-19"
 ---

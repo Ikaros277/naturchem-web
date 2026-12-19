@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-06-12'
 topic: Pracovní prostředí
+topics: ["EIA a povolování"]
 ---
 
 Před montáží strojů lze ověřit některé hotové části haly. Výsledky však popisují stav v době ověření. U pracovního hluku, prachu či vibrací závisí podstatná část zátěže na strojích, materiálu a skutečných úlohách. Rozdělte si podklady podle toho, jaké rozhodnutí mají podpořit a kdy budou podmínky reprezentativní.

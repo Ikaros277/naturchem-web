@@ -7,7 +7,7 @@ slug: "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni"
 excerpt: "Jak rozumět hlučnosti v technickém listu a proč při výběru zařízení záleží na umístění, režimu a okolní zástavbě."
 author: "Ing. František Hezina"
 publishedAt: "2026-04-30"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 updatedAt: "2026-11-19"
 ---
 

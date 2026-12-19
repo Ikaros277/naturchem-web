@@ -7,6 +7,7 @@ excerpt: "Beim Schweißen entstehen je nach Verfahren, Grundwerkstoff und Zusatz
 author: "Ing. František Hezina"
 publishedAt: "2026-03-27"
 topic: "Work environment"
+topics: ["Emissionen"]
 updatedAt: "2026-11-19"
 ---
 

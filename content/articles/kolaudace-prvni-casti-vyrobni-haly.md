@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-02-25'
 topic: EIA a povolování
+topics: ["Pracovní prostředí"]
 ---
 
 Pokud má začít výroba v jedné části haly a vedle pokračují stavební práce, zakreslete hranici první etapy a popište její samostatný provoz. K rozsahu měření je užitečné přiložit výkres, který ukáže i zařízení mimo tuto část, pokud ji ovlivňují.

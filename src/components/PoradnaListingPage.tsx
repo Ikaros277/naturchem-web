@@ -12,6 +12,7 @@ import { locales, type Locale } from "@/lib/i18n/locales";
 import { getPoradnaTopicLabels } from "@/lib/i18n/poradna-topic-i18n";
 import { getPageHeroTheme } from "@/lib/hero-images";
 import { getPoradnaArticles } from "@/lib/poradna-articles";
+import { articleTopicCounts } from "@/lib/poradna-topic";
 import { formatArticleDate } from "@/lib/format-date";
 import { PORADNA_PAGE_SIZE, poradnaPageCount, poradnaPagePath, poradnaPaginationLabels } from "@/lib/poradna-pagination";
 import { ScopedMessagesProvider } from "@/lib/i18n/locale-context";
@@ -64,7 +65,11 @@ export async function PoradnaListingPage({ locale, page = 1 }: { locale: Locale;
       </PageHeroBand>
       <div className="container page-first-section">
         <ScopedMessagesProvider messages={{ poradna: messages.poradna }}>
-          <PoradnaFilterableList key={`${locale}/${page}`} articles={articles} locale={locale} topicLabels={getPoradnaTopicLabels(locale)} total={allArticles.length} page={page} pageCount={pageCount} />
+          <PoradnaFilterableList
+            key={`${locale}/${page}`} articles={articles} locale={locale}
+            topicLabels={getPoradnaTopicLabels(locale)} topicCounts={articleTopicCounts(allArticles)}
+            total={allArticles.length} page={page} pageCount={pageCount}
+          />
         </ScopedMessagesProvider>
         <PageCtaStrip {...getPageCtaPresets(locale).poradna} />
       </div>

@@ -9,6 +9,7 @@ author: "Ing. František Hezina"
 status: "published"
 publishedAt: "2026-07-30"
 topic: "Legislativa"
+topics: ["Provozní praxe pro ekology","Emise"]
 updatedAt: "2026-11-19"
 ---
 

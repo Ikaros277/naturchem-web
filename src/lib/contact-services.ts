@@ -137,14 +137,14 @@ export function resolveContactServices(
 
   if (sectorParam) {
     const preset = SECTOR_SERVICE_PRESETS[sectorParam];
-    if (preset) preset.forEach((s) => unique.add(s));
+    if (Array.isArray(preset)) preset.forEach((s) => unique.add(s));
   }
 
   if (serviceParam && isValidContactService(serviceParam)) {
     unique.add(canonical(serviceParam));
   } else if (serviceParam && !sectorParam) {
     const legacyPreset = SECTOR_SERVICE_PRESETS[serviceParam];
-    if (legacyPreset) {
+    if (Array.isArray(legacyPreset)) {
       legacyPreset.forEach((s) => unique.add(s));
     }
   }

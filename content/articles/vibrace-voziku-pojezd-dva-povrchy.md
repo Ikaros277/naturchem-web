@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-11-17'
 topic: Pracovní prostředí
+topics: ["Hluk a vibrace"]
 ---
 
 Pokud opravujete nerovný dvůr kvůli otřesům při jízdě vysokozdvižného vozíku (VZV), pořiďte si podklad o původním stavu před stavebním zásahem. Po opravě pak můžete porovnat účinek změny na stejné trase. Pro samostatné hodnocení práce řidiče je důležitá i skladba celé směny.

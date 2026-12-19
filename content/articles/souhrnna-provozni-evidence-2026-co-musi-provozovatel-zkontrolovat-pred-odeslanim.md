@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-01-23"
 updatedAt: "2026-11-19"
 topic: "Legislativa"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_12_13.webp"
 ---
 

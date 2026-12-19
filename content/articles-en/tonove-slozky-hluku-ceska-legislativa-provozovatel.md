@@ -6,6 +6,7 @@ excerpt: "A distinct tone can make machinery or ventilation noticeable even at a
 author: "NATURCHEM"
 publishedAt: "2026-07-07"
 topic: "Legislation"
+topics: ["Noise and vibration"]
 heroImage: "/uploads/0ee63946-ea53-49b5-9635-170da9c81ee7.webp"
 updatedAt: "2026-11-19"
 ---

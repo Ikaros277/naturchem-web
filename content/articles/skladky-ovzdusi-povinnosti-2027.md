@@ -7,6 +7,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-11-25"
 topic: "Emise"
+topics: ["Prašnost a deponie","Legislativa"]
 heroImage: "/uploads/poradna-2026/skladky-ovzdusi-2027.webp"
 ---
 

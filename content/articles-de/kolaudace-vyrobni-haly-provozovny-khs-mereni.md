@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-09-14"
 updatedAt: "2026-11-20"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 ---
 
 Vor Nutzung einer Produktionshalle können Nachweise zur Erfüllung gesundheitlicher Bedingungen erforderlich sein. **Der Umfang richtet sich nach dem Bescheid, den einschlägigen Gesundheitsschutzanforderungen und dem tatsächlichen Betrieb.**

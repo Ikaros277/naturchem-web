@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<title>Rozdělení 350 kg mezi výduch a fugitivní emise</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7e6ea" stroke-width="1"/></pattern></defs>
+<rect width="720" height="240" fill="#f3f8fa"/><rect width="720" height="240" fill="url(#grid)"/>
+<path d="M45 42h630v60H45zM45 138h630v60H45z" fill="#d57914"/>
+<path d="M45 42h360v60H45zM45 138h450v60H45z" fill="#245891"/>
+<path d="M405 102v96m90-156v96" stroke="#082d46" stroke-dasharray="5 6" stroke-width="2"/>
+</svg>

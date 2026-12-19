@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-06-24'
 topic: Emise
+topics: ["Provozní praxe pro ekology","EIA a povolování"]
 ---
 
 Při výměně filtru porovnejte nový a původní odlučovač s tím, co je uvedeno v povolení a provozním řádu. Výměna stejného spotřebního prvku při údržbě a změna principu filtrace nebo odtahu mohou mít odlišné důsledky. Posouzení si nechte pokud možno udělat ještě před nákupem.

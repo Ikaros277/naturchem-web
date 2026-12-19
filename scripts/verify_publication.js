@@ -7,7 +7,7 @@ const { readCatalog, planPublication, assertSafeDeployment, assertPublicationEna
 const root = path.resolve(__dirname, "..");
 const load = require("./lib/load-typescript.js")();
 const { normalizeArticleDate } = load(path.join(root, "src/lib/format-date.ts"));
-const { buildArticleIndexes } = require("./generate_article_indexes.js");
+const { buildArticleIndexes, listingVersion } = require("./generate_article_indexes.js");
 const commit = "a".repeat(40);
 const old = { locale: "cs", slug: "old", publishedAt: "2026-08-01T00:00:00.000Z" };
 const due = { locale: "cs", slug: "new", publishedAt: normalizeArticleDate("2026-09-02") };
@@ -58,6 +58,7 @@ async function main() {
     assert.ok(before.llms.includes("Complete title across two lines"));
     assert.ok(!before.llms.includes("real-public-slug") && !before.llms.includes("/future/"));
     const after = buildArticleIndexes(catalog, Date.parse(due.publishedAt));
+    assert.notEqual(listingVersion(before.listings), listingVersion(after.listings), "Scheduled release must bust the filter cache");
     assert.ok(after.localeMap["real-public-slug"]);
     assert.ok(after.listings.cs.some(a => a.slug === "real-public-slug"));
     assert.equal(after.listings.en.length, 0, "No future articles in the lazy listing index");

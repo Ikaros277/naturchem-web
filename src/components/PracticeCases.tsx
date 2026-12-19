@@ -10,6 +10,7 @@ const casesByPage: Partial<Record<string, readonly (keyof typeof archivedPractic
   "mereni-pracovniho-prostredi-kategorizace-praci": ["forestry"],
   "sluzby/mereni-osvetleni": ["hallLighting", "productionLighting"],
   "sluzby/mereni-hluku": ["stationNoise"],
+  "mereni-hluku-ceske-budejovice": ["forestry"],
   "sluzby/mereni-vibraci": ["forestry"],
   "sluzby/pracovni-prostredi": ["forestry"],
   "sluzby/rozptylove-studie": ["earthworks"]

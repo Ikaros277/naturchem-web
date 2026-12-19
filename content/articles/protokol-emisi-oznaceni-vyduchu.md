@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-04-28'
 topic: Emise
+topics: ["Provozní praxe pro ekology"]
 ---
 
 Ve starém protokolu je „komín K1“, ve výkresu „V-03“ a v povolení „zdroj 101“. Čísla mohou označovat odlišné věci. Připravte převodní soupis, který propojí zdroj podle rozhodnutí, fyzický výduch a skutečné místo měření.

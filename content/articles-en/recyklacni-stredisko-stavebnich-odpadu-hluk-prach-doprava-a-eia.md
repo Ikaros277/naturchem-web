@@ -7,6 +7,7 @@ excerpt: "Construction-waste recycling can affect its surroundings through crush
 author: "Ing. František Hezina"
 publishedAt: "2026-04-03"
 topic: "Noise"
+topics: ["Dust and landfills","EIA and permitting"]
 updatedAt: "2026-11-19"
 ---
 

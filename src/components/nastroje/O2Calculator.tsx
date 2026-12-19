@@ -14,7 +14,7 @@ import {
 } from "@/lib/nastroje/math";
 
 type Unit = "mg/m³" | "ppm";
-type SubstanceId = "nox" | "co" | "so2" | "custom";
+type SubstanceId = "nox" | "co" | "so2" | "no" | "no2" | "co2" | "o2" | "ch4" | "nh3" | "hcl" | "hf" | "h2s" | "custom";
 
 const DECREE_HREF = "https://e-sbirka.gov.cz/sb/2012/415";
 
@@ -29,10 +29,19 @@ const PRESETS = [
   { value: 17, label: "teplovzdušné přímotopné zdroje" }
 ] as const;
 
-const SUBSTANCES: readonly { id: SubstanceId; label: string; short: string; molarMass: number | null }[] = [
+export const SUBSTANCES: readonly { id: SubstanceId; label: string; short: string; molarMass: number | null }[] = [
   { id: "nox", label: "NOₓ vyjádřené jako NO₂ (46,01 g/mol)", short: "NOₓ jako NO₂", molarMass: 46.0055 },
   { id: "co", label: "CO (28,01 g/mol)", short: "CO", molarMass: 28.0101 },
   { id: "so2", label: "SO₂ (64,06 g/mol)", short: "SO₂", molarMass: 64.0638 },
+  { id: "no", label: "NO – oxid dusnatý", short: "NO", molarMass: 30.006 },
+  { id: "no2", label: "NO₂ – oxid dusičitý", short: "NO₂", molarMass: 46.0055 },
+  { id: "co2", label: "CO₂ – oxid uhličitý", short: "CO₂", molarMass: 44.009 },
+  { id: "o2", label: "O₂ – kyslík", short: "O₂", molarMass: 31.998 },
+  { id: "ch4", label: "CH₄ – methan", short: "CH₄", molarMass: 16.043 },
+  { id: "nh3", label: "NH₃ – amoniak", short: "NH₃", molarMass: 17.031 },
+  { id: "hcl", label: "HCl – chlorovodík", short: "HCl", molarMass: 36.458 },
+  { id: "hf", label: "HF – fluorovodík", short: "HF", molarMass: 20.006 },
+  { id: "h2s", label: "H₂S – sirovodík", short: "H₂S", molarMass: 34.076 },
   { id: "custom", label: "Jiná látka – zadám molární hmotnost", short: "zadaná látka", molarMass: null }
 ];
 
@@ -78,6 +87,7 @@ export function O2Calculator() {
   const measuredO2 = parseDecimalInput(o2m);
   const referenceO2 = parseDecimalInput(o2ref);
   const result = evaluateO2Recalculation({
+    unit,
     measuredConcentration,
     measuredO2,
     referenceO2,
@@ -94,6 +104,7 @@ export function O2Calculator() {
   const direction =
     "error" in result
       ? null
+      : measuredConcentration === 0 ? "Při nulové koncentraci zůstává výsledek nulový."
       : measuredO2 > referenceO2
         ? "Naměřený O₂ je vyšší než referenční: spaliny jsou víc zředěné vzduchem, proto je přepočtená koncentrace vyšší než naměřená."
         : measuredO2 < referenceO2
@@ -105,7 +116,7 @@ export function O2Calculator() {
       <p className="nastroj-guide-lead">Zadejte koncentraci i obsah O₂ pro suchý plyn za stejných podmínek. Referenční O₂ převezměte z podmínek konkrétního emisního limitu.</p>
       <div className="nastroj-grid">
         <form className="nastroj-form" onSubmit={(e) => e.preventDefault()} noValidate>
-          <div className="nastroj-field">
+          <div className="nastroj-field emission-wide">
             <label htmlFor={`${id}-cm`}>
               Naměřená koncentrace c<sub>m</sub>
             </label>
@@ -127,10 +138,10 @@ export function O2Calculator() {
           </div>
 
           {unit === "ppm" ? (
-            <div className="nastroj-field">
+            <div className="nastroj-field emission-wide">
               <label htmlFor={`${id}-substance`}>Látka pro převod ppm na mg/m³</label>
               <select id={`${id}-substance`} value={substanceId} onChange={(e) => setSubstanceId(e.target.value as SubstanceId)}>
-                {SUBSTANCES.map((s) => (
+                {SUBSTANCES.filter(s => s.id !== "o2").map((s) => (
                   <option key={s.id} value={s.id}>
                     {s.label}
                   </option>
@@ -194,6 +205,8 @@ export function O2Calculator() {
               />
               <span className="nastroj-unit">% obj.</span>
             </div>
+          </div>
+          <div className="emission-wide">
             <div className="nastroj-preset-grid" role="group" aria-label="Typický referenční O₂ podle druhu zdroje">
               {PRESETS.map((p) => (
                 <button
@@ -301,9 +314,13 @@ export function O2Calculator() {
                 <p className="nastroj-result-meta">{direction}</p>
               </div>
 
-              {result.o2SensitivityPct >= 2 ? (
+              {result.o2SensitivityPct === null ? (
                 <p className="nastroj-result-warning">
-                  Naměřený O₂ je blízko 21 %. Odchylka měření O₂ o 0,1 % obj. změní výsledek asi o{" "}
+                  O₂ je příliš blízko 21 %. Při zvýšení o 0,1 procentního bodu už přepočet nelze použít. Ověřte vstupy.
+                </p>
+              ) : result.o2SensitivityPct >= 2 && measuredConcentration > 0 ? (
+                <p className="nastroj-result-warning">
+                  Při zvýšení naměřeného O₂ o 0,1 procentního bodu by přepočtená koncentrace vzrostla o{" "}
                   {formatPlain(result.o2SensitivityPct, 1)} %.
                 </p>
               ) : null}

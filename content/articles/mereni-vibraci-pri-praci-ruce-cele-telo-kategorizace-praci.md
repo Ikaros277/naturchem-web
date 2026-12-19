@@ -7,6 +7,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-06-21"
 updatedAt: "2026-11-19"
 topic: "Pracovní prostředí"
+topics: ["Hluk a vibrace"]
 heroImage: "/uploads/chatgpt-image-21.-6.-2026-13_15_45.webp"
 ---
 

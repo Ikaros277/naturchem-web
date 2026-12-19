@@ -48,7 +48,7 @@ Pro úvodní posouzení je užitečné platné povolení a technický popis navr
 
 U výměny jednoho kotle v kaskádě přiložte k technickému listu i přehled ostatních kotlů, jejich příkony a schéma připojení ke komínům. Uveďte, které jednotky poběží souběžně a které mají zůstat jako záloha. Bez těchto údajů lze posoudit samotné zařízení, ale neurčíte správně, jak se změna promítne do podmínek celé kotelny a do evidence.
 
-Pomůžeme Vám s [povolením provozu](/sluzby/povoleni-provozu/) a [měřením emisí](/sluzby/mereni-emisi/). [Napište nám, jakou změnu připravujete](/kontakt/).
+Pomůžeme Vám s [povolením provozu](/sluzby/povoleni-provozu/) a [měřením emisí](/sluzby/mereni-emisi/). [Napište nám, jakou změnu připravujete](/kontakt/?message=Plynov%C3%A1%20kotelna%20%E2%80%93%20m%C3%ADsto%20a%20pl%C3%A1novan%C3%A1%20zm%C4%9Bna%3A#poptavkovy-formular).
 
 ### Právní podklady
 

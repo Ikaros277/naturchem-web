@@ -175,6 +175,7 @@ export function categoryFromPoradnaTopic(topic: string): ServiceCategory | null 
     "KHS, ČIŽP a úřady": "docs",
     "Provozní praxe pro ekology": "docs",
     Legislativa: "docs",
+    "Technická knihovna": "docs",
     "Chemická legislativa": "docs"
   };
   return map[topic] ?? null;

@@ -8,6 +8,7 @@ excerpt: "Jak chránit zaměstnance před svářečskými dýmy a kdy vedle prac
 author: "Ing. František Hezina"
 publishedAt: "2026-03-27"
 topic: "Pracovní prostředí"
+topics: ["Emise"]
 updatedAt: "2026-11-19"
 ---
 

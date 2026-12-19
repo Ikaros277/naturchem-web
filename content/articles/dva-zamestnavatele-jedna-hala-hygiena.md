@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-03-14'
 topic: Pracovní prostředí
+topics: ["Legislativa"]
 ---
 
 Pokud v jedné hale pracují lidé ze dvou firem, zakreslete jejich činnosti do jednoho půdorysu. U každé uveďte, odkud může přicházet hluk, prach nebo látky ze sousední výroby. Výkres pomůže dohodnout, kdo dodá údaje a kdy je obvyklé, že se práce překrývají.

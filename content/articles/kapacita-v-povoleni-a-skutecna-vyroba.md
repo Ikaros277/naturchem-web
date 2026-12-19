@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-11-23'
 topic: EIA a povolování
+topics: ["Provozní praxe pro ekology"]
 ---
 
 Před rozšířením provozu porovnejte tři údaje: co je povoleno, co dokáže instalovaná technologie a kolik skutečně vyrábíte. Odlišná čísla mohou být správná, protože popisují odlišné věci. Pro posouzení plánované změny je potřeba uvést i budoucí stav.

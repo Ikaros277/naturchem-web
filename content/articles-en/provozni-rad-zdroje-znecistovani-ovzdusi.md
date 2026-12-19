@@ -7,6 +7,7 @@ excerpt: "Air-source operating rules describe how a specified installation is op
 author: "Ing. František Hezina"
 publishedAt: "2026-07-30"
 topic: "Legislation"
+topics: ["Operational practice for environmental managers","Emissions"]
 updatedAt: "2026-11-19"
 ---
 

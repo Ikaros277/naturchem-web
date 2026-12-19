@@ -7,6 +7,7 @@ excerpt: "Kdy mohou výzkumné výsledky pomoci při posouzení prašnosti a emi
 author: "Ing. František Hezina"
 publishedAt: "2026-06-14"
 topic: "Legislativa"
+topics: ["Prašnost a deponie","Emise"]
 heroImage: "/uploads/chatgpt-image-16.-6.-2026-12_34_52.webp"
 updatedAt: "2026-11-19"
 ---

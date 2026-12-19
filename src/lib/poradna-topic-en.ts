@@ -10,6 +10,7 @@ export const PORADNA_TOPICS_EN: Record<PoradnaTopic, string> = {
   "KHS, ČIŽP a úřady": "Public health, environment agency and authorities",
   "Provozní praxe pro ekology": "Operational practice for environmental managers",
   Legislativa: "Legislation",
+  "Technická knihovna": "Technical library",
   "Chemická legislativa": "Chemical legislation"
 };
 
@@ -23,5 +24,6 @@ export const PORADNA_TOPICS = [
   "Public health, environment agency and authorities",
   "Operational practice for environmental managers",
   "Legislation",
+  "Technical library",
   "Chemical legislation"
 ] as const;

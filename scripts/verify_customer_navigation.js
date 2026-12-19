@@ -11,6 +11,9 @@ const read = file => fs.readFileSync(path.join(root, file), "utf8");
 async function main() {
   if (process.argv.includes("--rendered")) {
     const app = path.join(root, ".next/server/app");
+    const loadModule = require("./lib/load-typescript.js")();
+    const { articleTopicCounts } = loadModule(path.join(root, "src/lib/poradna-topic.ts"));
+    const { getPoradnaTopicLabels } = loadModule(path.join(root, "src/lib/i18n/poradna-topic-i18n.ts"));
     const files = fs.readdirSync(app, { recursive: true }).filter(file => /^(cs|en|de)(?:\/|\\|\.html)/.test(file) && file.endsWith(".html"));
     assert.ok(files.length > 500, "Inspect the complete localized static website");
     for (const file of files) assert.doesNotMatch(fs.readFileSync(path.join(app, file), "utf8"), searchControl, "Public pages have no text-search controls: " + file);
@@ -19,8 +22,61 @@ async function main() {
       assert.ok(faq.includes('id="faq-topics"') && faq.includes('id="faq-search"'), "Keep topic navigation and the legacy fragment");
       const poradna = fs.readFileSync(path.join(app, locale, "poradna.html"), "utf8");
       assert.ok(poradna.includes('class="poradna-topic-select"') && poradna.includes('class="poradna-pagination"'), "Topics and crawlable pagination remain");
+      const counts = articleTopicCounts(JSON.parse(read("public/search/poradna-listing-" + locale + ".json")));
+      const labels = getPoradnaTopicLabels(locale);
+      const secondPage = fs.readFileSync(path.join(app, locale, "poradna", "strana", "2.html"), "utf8");
+      for (const html of [poradna, secondPage]) {
+        const options = html.match(/<select[^>]*aria-controls="poradna-article-list"[\s\S]*?<\/select>/)?.[0] ?? "";
+        const pills = html.match(/<div class="topic-filter-pills"[\s\S]*?<\/div>/)?.[0] ?? "";
+        for (const [topic, count] of Object.entries(counts)) {
+          const label = labels[topic] + " (" + count + ")";
+          assert.ok(options.includes(label) && pills.includes(label), locale + ": missing or stale filter " + label);
+        }
+      }
     }
+    const { readContactUrlPrefill } = require("./lib/load-typescript.js")()("src/lib/contact-url-prefill.ts");
+    let checked = 0;
+    for (const file of files) {
+      const body = fs.readFileSync(path.join(app, file), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+      for (const [, href] of body.matchAll(/<a\b[^>]*href="([^"]*kontakt[^"]*)"/g)) {
+        const url = new URL(href.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+        const query = url.searchParams;
+        if (!query.has("service") && !query.has("message")) continue;
+        const prefill = readContactUrlPrefill(url.search);
+        if (query.get("service")) assert.ok(prefill.initialServices.length, file + ": unrecognized service " + query.get("service"));
+        if (query.get("message")) assert.equal(prefill.initialMessage, query.get("message").trim(), file + ": lost brief");
+        checked++;
+      }
+    }
+    assert.ok(checked > 300, "Check actual static inquiry links across languages");
+    console.log("Verified " + checked + " rendered inquiry links");
+    const csBody = slug => fs.readFileSync(path.join(app, "cs", slug + ".html"), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+    const auto = csBody("provozy-a-technologie/automotive");
+    for (const target of ["mereni-vibraci", "mereni-mikroklimatu"]) assert.ok(auto.includes('href="/sluzby/' + target + '/"'), target);
+    assert.ok(auto.includes("category=nevim") && !auto.includes("services="), "Do not request the whole sector by default");
+    assert.ok(csBody("mereni-hluku-ceske-budejovice").includes('data-practice-case="lesni-provoz-hluk-vibrace"'));
     const home = fs.readFileSync(path.join(app, "cs.html"), "utf8");
+    const footer = home.match(/<footer\b[^>]*class="site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1] ?? "";
+    assert.match(footer, /<a\b[^>]*href="\/nastroje\/"[^>]*>Kalkulačky a průvodci<\/a>/, "The tools hub must be reachable without opening a JS menu");
+    const tools = fs.readFileSync(path.join(app, "cs", "nastroje.html"), "utf8");
+    const toolLinks = new Set([...tools.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(match => match[1]));
+    const loadCatalog = require("./lib/load-typescript.js")();
+    const { NASTROJE, NASTROJE_GUIDES } = loadCatalog(path.join(root, "src/lib/nastroje/catalog.ts"));
+    for (const { href } of [...NASTROJE, ...NASTROJE_GUIDES]) {
+      assert.ok(toolLinks.has(href + "/"), "Missing static link from tools hub: " + href);
+    }
+    for (const [page, target] of [
+      ["poradna/hluk-nocni-provoz-arealu", "/nastroje/scitani-hladin-hluku/"],
+      ["poradna/prekroceni-emisniho-limitu-dalsi-postup", "/nastroje/prepocet-o2/"],
+      ["nastroje/scitani-hladin-hluku", "/sluzby/hlukove-studie/"],
+      ["nastroje/prepocet-o2", "/sluzby/mereni-emisi/"],
+      ["nastroje/jak-cist-merici-protokol", "/kontakt/#poptavkovy-formular"]
+    ]) {
+      const html = fs.readFileSync(path.join(app, "cs", page + ".html"), "utf8");
+      const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "";
+      const links = [...content.matchAll(/<a\b[^>]*href="([^"]+)"/g)];
+      assert.ok(links.some(match => match[1] === target), "Missing contextual link: " + page + " → " + target);
+    }
     assert.ok([...home.matchAll(/<a\b[^>]*href="\/kariera\/"[^>]*>Kariéra<\/a>/g)].length >= 2, "Career has a direct Czech header and footer link");
     const career = fs.readFileSync(path.join(app, "cs", "kariera.html"), "utf8");
     assert.match(career, /<h1 id="kariera-heading">Volné pracovní pozice<\/h1>/);
@@ -75,6 +131,7 @@ async function main() {
   assert.match(read("src/components/OutboundLinkTelemetry.tsx"), /a\.dataset\.contactContext\s*===\s*"recruitment"\)\s*return;/);
   for (const locale of ["cs", "en", "de"]) {
     assert.equal(getFooterNav(locale).footerCompanyLinks.some(item => item.href === careerPagePath), locale === "cs");
+    assert.equal(getFooterNav(locale).footerCompanyLinks.filter(item => item.href === "/nastroje").length, locale === "cs" ? 1 : 0);
     const messages = require(path.join(root, "messages", locale + ".json"));
     const render = node => renderToStaticMarkup(React.createElement(LocaleProvider, { locale, messages }, node));
     const groups = await getServiceGroups(locale);

@@ -8,6 +8,7 @@ excerpt: "Co znamená vdechovatelný a respirabilní prach, kdy se řeší kryst
 author: "Ing. František Hezina"
 publishedAt: "2026-02-24"
 topic: "Pracovní prostředí"
+topics: ["Prašnost a deponie"]
 updatedAt: "2026-11-19"
 ---
 

@@ -8,6 +8,7 @@ excerpt: "Povolení odpadového zařízení, provozní podmínky a související
 author: "Ing. František Hezina"
 publishedAt: "2026-04-09"
 topic: "Emise"
+topics: ["Prašnost a deponie","EIA a povolování"]
 updatedAt: "2026-11-19"
 ---
 

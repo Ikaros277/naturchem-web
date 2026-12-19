@@ -7,6 +7,7 @@ excerpt: "Bei Industrievorhaben verwenden technische Planung und Umweltbeurteilu
 author: "Ing. František Hezina"
 publishedAt: "2026-04-30"
 topic: "Noise"
+topics: ["Betriebspraxis für Umweltmanager","UVP und Genehmigung"]
 updatedAt: "2026-11-19"
 ---
 

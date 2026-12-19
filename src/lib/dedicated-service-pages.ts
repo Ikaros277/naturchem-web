@@ -25,9 +25,9 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     slug: "sluzby/hlukove-studie",
     title: "Hluková studie pro KHS a stavební úřad",
     description:
-      "Hluková studie pro KHS, stavební úřad a EIA: areály, VZT, tepelná čerpadla i doprava. Poradíme, kdy stačí studie a kdy je nutné měření hluku. Reakce do 24 hodin.",
+      "Zpracujeme hlukovou studii pro projekt stavby, výrobní areál nebo vzduchotechniku. Porovnáme varianty a připravíme podklad pro KHS, stavební úřad či EIA.",
     intro:
-      "V hlukové studii posoudíme dopad hluku z areálu, dopravy nebo technického zařízení na okolí. Pokud máte zadání od KHS nebo stavebního úřadu, ověříme s Vámi, zda požaduje výpočet, nebo měření.",
+      "Pro projektanty a investory zpracujeme hlukovou studii ještě před výstavbou nebo změnou provozu. Posoudíme hluk z technologií, areálu i dopravy. Podle zadání úřadu s Vámi ověříme, zda potřebujete také měření.",
     scopeHeading: "Co hluková studie vyřeší",
     contactService: "Hlukové studie",
     faqCategoryId: "hluk",
@@ -90,7 +90,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
   },
   "odborne-posudky": {
     slug: "sluzby/odborne-posudky",
-    title: "Odborné posudky",
+    title: "Odborné posudky pro ochranu ovzduší",
     description:
       "Odborné posudky podle zákona o ochraně ovzduší pro zdroje, technologie, změny provozu a povolovací řízení.",
     intro:
@@ -500,7 +500,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     description:
       "Praktická podpora pro nakládání s chemickými látkami v provozu, skladování, značení, pravidla pro zaměstnance a návaznost na BOZP.",
     intro:
-      "Prověříme, kde látky skladujete, přeléváte a používáte. Podle skutečné práce s látkami připravíme pravidla pro vedoucí směn.",
+      "Projdeme s Vámi skladování, přelévání a používání chemických látek. Zkontrolujeme označení obalů a připravíme pravidla pro vedoucí směn.",
     contactService: "Chemické látky v provozu",
     faqCategoryId: "pracovni-prostredi",
     scope: [
@@ -691,7 +691,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     description:
       "Měření mikroklimatických podmínek na pracovištích: teplota, vlhkost, proudění vzduchu. Podklady pro KHS a kategorizaci prací.",
     intro:
-      "Teplotu, vlhkost a proudění vzduchu měříme při práci v provozu. Protokol využijete pro kategorizaci prací, BOZP nebo jako podklad pro KHS podle účelu měření.",
+      "U pracovního místa změříme teplotu, vlhkost a proudění vzduchu, například když po úpravě větrání vzniká u linky průvan. Protokol využijete pro kategorizaci prací, BOZP nebo jako podklad pro KHS podle účelu měření.",
     contactService: "Měření mikroklimatu",
     faqCategoryId: "pracovni-prostredi",
     faqItems: [
@@ -950,7 +950,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "Modelové výpočty imisí a hluku pro záměry, změny provozu a varianty technologií. Podklady pro rozptylové a hlukové studie.",
     intro:
       "Porovnáme **imisní a hlukové dopady** variant technologie, jejího umístění nebo provozu. Výpočty připravíme podle zadání projektu či odborné studie.",
-    contactService: "Rozptylové studie",
+    contactService: "Modelové výpočty",
     faqCategoryId: "studie",
     scope: [
       "Zmodelujeme imisní příspěvky zdrojů ovzduší a dopravy v areálu",
@@ -1006,7 +1006,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "Propojené posouzení imisí a hluku pro investiční záměry, změny provozu a EIA. Rozptyl, hluk a varianty v jednom postupu.",
     intro:
       "Při posouzení dopadů na ovzduší i hluku použijeme stejné údaje o provozu, kapacitě a dopravě. Výsledky shrneme pro investora, EIA nebo dotčené úřady podle účelu zakázky.",
-    contactService: "Rozptylové studie",
+    contactService: "Imisní a hlukové dopady záměrů",
     faqCategoryId: "studie",
     scope: [
       "Sjednotíme zadání imisí a hluku pro jeden záměr",
@@ -1062,7 +1062,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "Podklady pro vydání nebo změnu povolení provozu stacionárního zdroje. Měření, posudky, provozní řády a komunikace s úřadem.",
     intro:
       "Připravíme žádost o povolení provozu nového stacionárního zdroje nebo o změnu stávajícího povolení. Zpracujeme potřebné odborné přílohy a podle dohody podáme žádost za Vás.",
-    contactService: "Odborné posudky",
+    contactService: "Povolení provozu zdroje",
     faqCategoryId: "eia",
     scope: [
       "Navrhneme rozsah podkladů před podáním na krajský úřad",
@@ -1119,7 +1119,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     description:
       "Odborné podklady pro zjišťovací řízení EIA. Technické vstupy, měření a studie pro investora nebo zpracovatele oznámení záměru.",
     intro:
-      "Pro zjišťovací řízení EIA dodáme zpracovateli výsledky měření a studií. Rozsah dohodneme podle projektu a toho, které vlivy má oznámení popsat.",
+      "Pro zjišťovací řízení dodáme zpracovateli oznámení EIA výsledky měření a studií. Rozsah dohodneme podle projektu a toho, které vlivy má oznámení popsat.",
     contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
     scope: [
@@ -1176,7 +1176,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "Environmentální podklady pro investory a projektanty. Hlukové a rozptylové studie, měření a koordinace odborných příloh projektu a EIA.",
     intro:
       "Připravíme **environmentální podklady** pro Váš projekt. Sladíme hlukové a rozptylové studie, měření a provozní údaje se společným zadáním.",
-    contactService: "EIA a oznámení záměru",
+    contactService: "Technické přílohy pro investory",
     faqCategoryId: "eia",
     scope: [
       "Připravíme přílohy pro studii proveditelnosti a projektovou přípravu",
@@ -1231,7 +1231,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     description:
       "Praktické školení chemického zákona, bezpečnostních listů, označování, skladování a nakládání s chemickými látkami pro provozy, sklady, výrobu a laboratoře.",
     intro:
-      "Na školení probereme povinnosti při skladování a používání chemických látek a směsí. Ukážeme, které údaje zaměstnanci potřebují najít v bezpečnostních listech.",
+      "Pracovníkům výroby, skladů a laboratoří ukážeme, jak číst bezpečnostní list, zkontrolovat označení obalu a najít pokyny pro skladování konkrétní směsi.",
     contactService: "Školení chemického zákona / chemické legislativy",
     heroPanelTitle: "Typické důvody poptávky",
     scope: [

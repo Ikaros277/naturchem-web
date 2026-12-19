@@ -7,6 +7,7 @@ excerpt: "Eine Lärmbeschwerde kann Maschinen, Lüftung, Anlieferung oder einen 
 author: "Ing. František Hezina"
 publishedAt: "2025-07-31"
 topic: "Noise"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 updatedAt: "2026-11-19"
 ---
 

@@ -42,6 +42,15 @@ function DetailList({ items }: { items: string[] }) {
   return <ul>{items.map(item => <li key={item}><InlineEmphasis text={item} /></li>)}</ul>;
 }
 
+const alternativeAssignments: Record<string, [string, string, string]> = {
+  "sluzby/technicke-prilohy": ["Porovnáváte několik variant projektu?", "/sluzby/modelove-vypocty", "Modelové výpočty hluku a rozptylu"],
+  "sluzby/hlukove-studie": ["Hluk zařízení uvnitř budovy", "/sluzby/akusticke-posudky", "Akustické posudky"],
+  "sluzby/rozptylove-studie": ["Řešíte u stejného záměru také hluk?", "/sluzby/imisni-dopady", "Společné posouzení hluku a imisí"],
+  "sluzby/mereni-osvetleni": ["Předáváte novou halu?", "/mereni-pro-kolaudaci", "Měření pro kolaudaci"],
+  "sluzby/pracovni-prostredi": ["Zavádíte novou práci nebo měníte výrobu?", "/mereni-pracovniho-prostredi-kategorizace-praci", "Podklady pro kategorizaci prací"],
+  "sluzby/mereni-mikroklimatu": ["Práce u pece nebo v chladu", "/sluzby/mereni-tepelna-chladova-zatez", "Tepelná a chladová zátěž"]
+};
+
 /** Shared server-rendered layout with an explicit, service-specific presentation option. */
 export function ServiceDetailLayout({ content, contactHref, contactLabel, faqItems, relatedItems, schemas, evidence, commercialIntent, quoteBasis, quoteGuide, faqUiLabels }: Props) {
   const { locale } = content;
@@ -57,6 +66,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const evidenceSources = evidencePhoto ? getReferencePhotographSources(evidencePhoto) : undefined;
   const workplace = locale === "cs" && content.slug === "sluzby/pracovni-prostredi";
   const permit = locale === "cs" && content.slug === "sluzby/povoleni-provozu";
+  const alternative = locale === "cs" ? alternativeAssignments[content.slug] : undefined;
   const decisionFirst = workplace || (locale === "cs" && content.slug === "sluzby/mereni-mikroklimatu");
   const overview = commercialIntent ?? (locale === "cs" ? getServiceOverview(content.slug) : undefined);
   const features = overview ? overview.features : emissions ? [
@@ -118,6 +128,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 </div>
               </div>)}
             </div>
+            {alternative && <p className={styles.situations}>
+              <strong>{alternative[0]}</strong><a href={href(alternative[1])}>{alternative[2]}</a>
+            </p>}
             {content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>
               <strong>{ui.noiseHint}</strong><a href={href("/sluzby/hlukove-studie")}>{ui.noiseLink} →</a>
             </p> : null}
@@ -137,6 +150,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
               <h3>{evidence.title}</h3>
               <p>{evidence.summary}</p>
               <p className={styles.evidenceOutput}><strong>Výstup:</strong> {evidence.output}</p>
+              {locale === "cs" && content.slug === "sluzby/rozptylove-studie" && (
+                <p>U podobného projektu nám pošlete situační výkres, plánovanou kapacitu linky a počet jízd za den. <a className={styles.textLink} href={href("/akreditace-autorizace-dokumenty")}>Naše oprávnění</a></p>
+              )}
               {evidence.referenceHref ? <a className={styles.textLink} href={href(evidence.referenceHref)}>Naše realizace <span aria-hidden="true">→</span></a> : null}
               </div>
           </aside> : null}

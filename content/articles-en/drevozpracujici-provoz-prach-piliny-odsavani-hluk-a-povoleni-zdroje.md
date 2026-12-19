@@ -7,6 +7,7 @@ excerpt: "Sawing, sanding, extraction and handling residues create different ris
 author: "Ing. František Hezina"
 publishedAt: "2026-04-14"
 topic: "Noise"
+topics: ["Dust and landfills","Emissions"]
 updatedAt: "2026-11-19"
 ---
 

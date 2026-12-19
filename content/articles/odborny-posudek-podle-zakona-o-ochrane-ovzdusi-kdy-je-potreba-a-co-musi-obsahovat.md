@@ -7,6 +7,7 @@ excerpt: "K čemu slouží odborný posudek při povolování technologie, jak s
 author: "NATURCHEM"
 publishedAt: "2025-07-11"
 topic: "EIA a povolování"
+topics: ["Rozptylové studie"]
 updatedAt: "2026-11-19"
 ---
 

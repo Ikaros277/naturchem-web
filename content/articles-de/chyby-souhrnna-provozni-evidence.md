@@ -7,6 +7,7 @@ excerpt: "Wie Genehmigungen, Betriebsdaten und Emissionsberichte bei der tschech
 author: "Ing. František Hezina"
 publishedAt: "2026-08-17"
 topic: "Legislation"
+topics: ["Betriebspraxis für Umweltmanager"]
 updatedAt: "2026-11-19"
 ---
 

@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return toolMetadata(
     locale,
     "utlum-hluku-vzdalenost",
-    "Interaktivní půdorys: útlum hluku se vzdáleností od více zdrojů a zjednodušená bariéra. Orientační nástroj od NATURCHEM, ne model podle ISO 9613-2."
+    "Mapa hluku po metrech pro více zdrojů a bariér. Porovnejte výšku, polohu i materiál stěn. Orientační výpočet, nikoliv model podle ISO 9613-2."
   );
 }
 

@@ -8,6 +8,7 @@ excerpt: "Kdo zařazuje práce do kategorií, kdy se oznamují KHS a jaké podkl
 author: "Ing. František Hezina"
 publishedAt: "2026-02-04"
 topic: "Pracovní prostředí"
+topics: ["KHS, ČIŽP a úřady"]
 updatedAt: "2026-11-19"
 ---
 

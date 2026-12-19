@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-12-16'
 topic: Emise
+topics: ["Provozní praxe pro ekology"]
 ---
 
 Pokud dvě výroby využívají jeden hlavní elektroměr, začněte podružnými odečty a součtem za stejné období. U zbytku spotřeby nejprve zjistěte, jaká zařízení jej tvoří. Část může patřit společnému osvětlení, vzduchotechnice nebo jiné činnosti mimo obě výroby.

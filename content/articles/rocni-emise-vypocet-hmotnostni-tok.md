@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-03-02'
 topic: Emise
+topics: ["Provozní praxe pro ekology"]
 ---
 
 Hmotnostní tok v gramech za hodinu (g/h) vyjadřuje, kolik látky ze zdroje odchází za jednotku času v daném režimu. Pokud je tok pro režim reprezentativní a znáte jeho trvání, součin toku a doby představuje hmotnost emise za tuto dobu. Při střídání režimů počítejte každý zvlášť.

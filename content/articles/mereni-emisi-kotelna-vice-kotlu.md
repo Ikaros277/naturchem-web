@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-10-15'
 topic: Emise
+topics: ["Provozní praxe pro ekology"]
 ---
 
 V kotelně s několika kotli uveďte u objednávky měření, které jednotky běžně pracují, kdy se zapínají společně a kam odvádějí spaliny. Domluvte termín podle režimu, který má být ověřen. Po začátku topné sezóny se zpravidla snáze najde reálný odběr tepla než během čistě servisního běhu; konkrétní termín musí respektovat závazné podmínky.

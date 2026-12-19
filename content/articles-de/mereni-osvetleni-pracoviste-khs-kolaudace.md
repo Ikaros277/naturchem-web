@@ -6,6 +6,7 @@ excerpt: "Beleuchtung beeinflusst Sicherheit, Sehkomfort und Arbeitsausführung.
 author: "Ing. František Hezina"
 publishedAt: "2026-06-13"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-12_14_55.webp"
 updatedAt: "2026-11-19"
 ---

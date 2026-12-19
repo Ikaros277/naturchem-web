@@ -244,6 +244,13 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
       }
     ]
   },
+  "imisni-dopady": {
+    contactMessage: "Potřebujeme společně posoudit hluk a vliv záměru na ovzduší. Místo, kapacita a doprava: ",
+    evidence: studyEvidence
+  },
+  "akusticke-posudky": {
+    contactMessage: "Potřebujeme posoudit hluk v budově. Zařízení, dotčené místnosti a účel posudku: "
+  },
   "modelove-vypocty": {
     contactMessage: "Poptávám modelový výpočet imisí nebo hluku. Záměr, zdroje a posuzované varianty: ",
     evidence: {
@@ -346,6 +353,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "chemicke-latky": {
+    contactMessage: "Potřebujeme poradit s chemickými látkami v provozu. Používané přípravky a způsob práce: ",
     evidence: practiceNote("chemicalReview"),
     faqItems: [
       {
@@ -364,6 +372,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "skoleni-chemicke-legislativy": {
+    contactMessage: "Máme zájem o školení. Počet účastníků, jejich práce a používané látky: ",
     faqItems: [
       {
         q: "Pro koho je školení chemické legislativy určeno?",
@@ -380,6 +389,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "odborne-posudky": {
+    contactMessage: "Poptávám odborný posudek pro ochranu ovzduší. Zdroj, místo a plánovaná změna: ",
     evidence: permitEvidence
   },
   "mereni-diisokyanatu": {

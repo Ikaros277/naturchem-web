@@ -7,6 +7,7 @@ excerpt: "Rozdíl mezi novým povolením a změnou stávajícího rozhodnutí. C
 author: "Ing. František Hezina"
 publishedAt: "2026-05-14"
 topic: "Emise"
+topics: ["Prašnost a deponie","EIA a povolování","Legislativa"]
 updatedAt: "2026-11-19"
 ---
 

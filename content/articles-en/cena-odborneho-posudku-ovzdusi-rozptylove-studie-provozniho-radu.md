@@ -7,6 +7,7 @@ excerpt: "What determines the scope and price of air protection reports, dispers
 author: "Ing. František Hezina"
 publishedAt: "2026-08-06"
 topic: "EIA and permitting"
+topics: ["Dispersion studies"]
 updatedAt: "2026-11-19"
 ---
 

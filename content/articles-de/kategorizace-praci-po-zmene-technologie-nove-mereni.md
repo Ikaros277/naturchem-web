@@ -6,6 +6,7 @@ excerpt: "Eine neue Linie, ein anderer Klebstoff oder längere Schichten können
 author: "Ing. František Hezina"
 publishedAt: "2026-06-23"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 heroImage: "/uploads/chatgpt-image-23.-6.-2026-12_42_59.webp"
 updatedAt: "2026-11-19"
 ---

@@ -16,6 +16,7 @@ import type { Locale } from '@/lib/i18n/locales';
 import { localizeHref } from '@/lib/i18n/navigation';
 import {
   heroThemeForArticle,
+  matchesArticleTopics,
   PORADNA_TOPICS,
   poradnaTopicIconKey,
   resolveArticleTopic
@@ -28,12 +29,13 @@ type Props = {
   articles: PoradnaArticleDisplay[];
   locale?: Locale;
   topicLabels: Record<PoradnaTopic, string>;
+  topicCounts?: Partial<Record<PoradnaTopic, number>>;
   total?: number;
   page?: number;
   pageCount?: number;
 };
 
-export function PoradnaFilterableList({ articles, locale: localeProp, topicLabels, total = articles.length, page = 1, pageCount = 1 }: Props) {
+export function PoradnaFilterableList({ articles, locale: localeProp, topicLabels, topicCounts, total = articles.length, page = 1, pageCount = 1 }: Props) {
   const contextLocale = useLocale();
   const locale = localeProp ?? contextLocale;
   const poradna = useTranslations('poradna');
@@ -42,6 +44,10 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
   const labels = poradnaPaginationLabels[locale];
   const [resultPage, setResultPage] = useState(1);
   const [activeTopics, setActiveTopics] = useState<Set<string>>(new Set());
+  const availableTopics = PORADNA_TOPICS.filter(topic => !topicCounts || topicCounts[topic]);
+  function filterLabel(topic: PoradnaTopic) {
+    return topicCounts ? `${topicLabels[topic]} (${topicCounts[topic]})` : topicLabels[topic];
+  }
 
   function toggleTopic(topic: string) {
     void loadCatalog();
@@ -63,11 +69,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
   }
 
   const filtered = useMemo(() => {
-    return (catalog ?? articles).filter(article => {
-      const matchesTopic =
-        activeTopics.size === 0 || activeTopics.has(article.topic);
-      return matchesTopic;
-    });
+    return (catalog ?? articles).filter(article => matchesArticleTopics(article, activeTopics));
   }, [articles, catalog, activeTopics]);
 
   const hasTopicFilters = activeTopics.size > 0;
@@ -106,7 +108,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
             {activeTopics.size > 1 ? (
               <option value="__multiple" disabled>{[...activeTopics].map(topic => topicLabels[topic as PoradnaTopic]).join(", ")}</option>
             ) : null}
-            {PORADNA_TOPICS.map(topic => <option key={topic} value={topic}>{topicLabels[topic]}</option>)}
+            {availableTopics.map(topic => <option key={topic} value={topic}>{filterLabel(topic)}</option>)}
           </select>
         </label>
         <div className="topic-filter-pills" role="group" aria-label={poradna.topicsAria}>
@@ -118,7 +120,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
           >
             {common.allTopics}
           </button>
-          {PORADNA_TOPICS.map(topic => (
+          {availableTopics.map(topic => (
             <button
               key={topic}
               type="button"
@@ -126,7 +128,7 @@ export function PoradnaFilterableList({ articles, locale: localeProp, topicLabel
               aria-pressed={activeTopics.has(topic)}
               onClick={() => toggleTopic(topic)}
             >
-              {topicLabels[topic]}
+              {filterLabel(topic)}
             </button>
           ))}
         </div>

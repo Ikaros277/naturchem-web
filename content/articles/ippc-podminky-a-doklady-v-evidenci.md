@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-12-04'
 topic: EIA a povolování
+topics: ["Provozní praxe pro ekology"]
 ---
 
 Při přípravě roční zprávy si ke každé podmínce integrovaného povolení přiřaďte doklad a osobu, která jej zná. U velkých rozhodnutí se podmínky mění po částech. K protokolu proto zapište i to, ke kterému rozhodnutí a období patří.

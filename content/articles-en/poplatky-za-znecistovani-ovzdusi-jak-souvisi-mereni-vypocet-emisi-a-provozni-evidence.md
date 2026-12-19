@@ -6,6 +6,7 @@ excerpt: "Air pollution fees are linked to the relevant pollutants and annual em
 author: "Ing. František Hezina"
 publishedAt: "2026-06-15"
 topic: "Legislation"
+topics: ["Operational practice for environmental managers","Emissions"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_57_05.webp"
 updatedAt: "2026-11-19"
 ---

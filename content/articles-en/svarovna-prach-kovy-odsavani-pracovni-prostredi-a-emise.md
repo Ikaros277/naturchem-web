@@ -7,6 +7,7 @@ excerpt: "Welding can generate fumes containing different substances according t
 author: "Ing. František Hezina"
 publishedAt: "2026-03-27"
 topic: "Work environment"
+topics: ["Emissions"]
 updatedAt: "2026-11-19"
 ---
 

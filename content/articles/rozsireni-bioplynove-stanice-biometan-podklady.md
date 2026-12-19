@@ -16,6 +16,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-02-14'
 topic: EIA a povolování
+topics: ["Emise","Hluk a vibrace"]
 heroImage: /uploads/poradna-2026/bioplyn-biometan.webp
 ---
 

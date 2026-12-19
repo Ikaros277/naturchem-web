@@ -6,6 +6,7 @@ excerpt: "Zusammenfassende Betriebsdaten beschreiben relevante Emissionsquellen 
 author: "Ing. František Hezina"
 publishedAt: "2026-01-23"
 topic: "Legislation"
+topics: ["Betriebspraxis für Umweltmanager"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_12_13.webp"
 updatedAt: "2026-11-19"
 ---

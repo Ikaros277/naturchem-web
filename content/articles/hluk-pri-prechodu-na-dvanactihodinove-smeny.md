@@ -10,6 +10,7 @@ publishedAt: '2027-08-25'
 topic: Hluk a vibrace
 topics:
   - Hluk a vibrace
+  - Pracovní prostředí
 ---
 
 Při přechodu na dvanáctihodinový provoz se podívejte, jak se mění doba jednotlivých hlučných činností. Delší přítomnost v závodě ještě neříká, o kolik se mění osobní expozice. Potřebujete původní a nový rozpis práce pro stejnou skupinu zaměstnanců.

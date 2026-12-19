@@ -10,6 +10,7 @@ import {
   formatNumber,
   formatPlain,
   multiSourceLevelAtReceiver,
+  parseDecimalInput,
   segmentIntersectionPoint,
   type BarrierInput,
   type NoiseSourceInput,
@@ -20,12 +21,25 @@ import {
 } from "@/lib/nastroje/math";
 
 /** Plan view extent in metres and SVG units per metre. */
-const WORLD_W = 80;
-const WORLD_H = 50;
-const PX = 10;
+const WORLD_W = 200;
+const WORLD_H = 100;
+const PX = 4;
+const GRID_M = 10;
+const RING_M = 20;
 const LETTERS = "ABCDEF";
 const MAX_SOURCES = LETTERS.length;
-const HEAT_STEP_M = 2.5;
+const HEAT_STEP_M = 1;
+const MAX_WALLS = 6;
+const MATERIALS = [
+  { label: "Pouze ohyb přes hranu", db: undefined },
+  { label: "Překližka 12 mm · TL 20 dB(A)", db: 20 },
+  { label: "Ocel 1,27 mm · TL 25 dB(A)", db: 25 },
+  { label: "Lehký beton 100 mm · TL 36 dB(A)", db: 36 },
+  { label: "Hutný beton 100 mm · TL 40 dB(A)", db: 40 },
+  { label: "Vlastní Rw z technického listu", db: undefined }
+];
+const CUSTOM_RW = MATERIALS.length - 1;
+type Wall = BarrierInput & { id: number; material: number };
 const FREQUENCIES = [63, 125, 250, 500, 1000, 2000, 4000, 8000] as const;
 
 const SOURCE_COLORS = ["#2f8a67", "#c27a1c", "#2a6f97", "#b5483a", "#5f7a3a", "#4c6a7d"];
@@ -53,7 +67,7 @@ type Mode = "move" | "source" | "receiver" | "barrier";
 type DragTarget =
   | { kind: "source"; id: string }
   | { kind: "receiver" }
-  | { kind: "barrier"; end: "a" | "b" };
+  | { kind: "barrier"; id: number; end: "a" | "b" };
 /** The letter is assigned once, so labels and colours stay put when another source is removed. */
 type AppletSource = NoiseSourceInput & { letter: string };
 
@@ -65,7 +79,7 @@ const DEFAULT_SOURCES: AppletSource[] = [
     levelKind: "pressure",
     levelAtRefDb: 85,
     refDistanceM: 1,
-    position: { x: 14, y: 32 },
+    position: { x: 46, y: 68 },
     heightM: 1.5
   },
   {
@@ -75,12 +89,12 @@ const DEFAULT_SOURCES: AppletSource[] = [
     levelKind: "pressure",
     levelAtRefDb: 78,
     refDistanceM: 1,
-    position: { x: 22, y: 12 },
+    position: { x: 62, y: 26 },
     heightM: 3
   }
 ];
-const DEFAULT_RECEIVER: ReceiverInput = { position: { x: 66, y: 26 }, heightM: 1.5 };
-const DEFAULT_BARRIER: BarrierInput = { a: { x: 40, y: 14 }, b: { x: 40, y: 40 }, heightM: 4, enabled: true };
+const DEFAULT_RECEIVER: ReceiverInput = { position: { x: 158, y: 52 }, heightM: 1.5 };
+const DEFAULT_BARRIER: Wall = { id: 1, material: 0, a: { x: 100, y: 24 }, b: { x: 100, y: 80 }, heightM: 4, enabled: true };
 
 function bandColor(level: number): string | null {
   let color: string | null = null;
@@ -135,7 +149,7 @@ function NumField({ label, value, onChange, min, max, unit }: NumFieldProps) {
   const [text, setText] = useState(fmtField(value));
   const [focused, setFocused] = useState(false);
   const shown = focused ? text : fmtField(value);
-  const parsed = Number(text.replace(",", "."));
+  const parsed = parseDecimalInput(text);
   const invalid = focused && (text.trim() === "" || !Number.isFinite(parsed) || parsed < min || parsed > max);
 
   return (
@@ -154,12 +168,13 @@ function NumField({ label, value, onChange, min, max, unit }: NumFieldProps) {
           onChange={(e) => {
             const next = e.target.value;
             setText(next);
-            const n = Number(next.replace(",", "."));
+            const n = parseDecimalInput(next);
             if (next.trim() !== "" && Number.isFinite(n) && n >= min && n <= max) onChange(n);
           }}
         />
         {unit ? <span className="nastroj-unit">{unit}</span> : null}
       </div>
+      {invalid && <small role="alert">Zadejte {fmtField(min)} až {fmtField(max)}. Výpočet zatím používá {fmtField(value)} {unit}.</small>}
     </label>
   );
 }
@@ -176,6 +191,7 @@ function PointFields({
   return (
     <details className="nastroj-more nastroj-coordinates">
       <summary>{label}: X {formatNumber(point.x, 1)} m, Y {formatNumber(point.y, 1)} m</summary>
+      <div className="nastroj-coordinate-pair">
       <NumField
         label={`${label} X`}
         value={point.x}
@@ -192,6 +208,7 @@ function PointFields({
         unit="m"
         onChange={(y) => onChange({ ...point, y })}
       />
+      </div>
     </details>
   );
 }
@@ -199,11 +216,29 @@ function PointFields({
 export function NoiseAttenuationApplet() {
   const baseId = useId();
   const idCounter = useRef(3);
-  const barrierNextEnd = useRef<"a" | "b">("a");
+  const wallCounter = useRef(2);
+  const [start, setStart] = useState<Point2 | null>(null);
 
   const [sources, setSources] = useState<AppletSource[]>(DEFAULT_SOURCES);
   const [receiver, setReceiver] = useState<ReceiverInput>(DEFAULT_RECEIVER);
-  const [barrier, setBarrier] = useState<BarrierInput>(DEFAULT_BARRIER);
+  const [walls, setWalls] = useState<Wall[]>([DEFAULT_BARRIER]);
+  const [showWalls, setShowWalls] = useState(true);
+  const [activeWall, setActiveWall] = useState(1);
+  const wall = walls.find(w => w.id === activeWall) ?? walls[0];
+  const barriers = useMemo(() => showWalls ? walls : [], [showWalls, walls]);
+  const hasWalls = barriers.some(w => w.enabled && w.heightM > 0);
+  function updateWall(id: number, patch: Partial<Wall>) {
+    setWalls(prev => prev.map(w => w.id === id ? { ...w, ...patch } : w));
+  }
+  function addWall(a: Point2, b: Point2) {
+    if (walls.length >= MAX_WALLS || (a.x === b.x && a.y === b.y)) return;
+    const id = wallCounter.current++;
+    setWalls(prev => [...prev, { ...DEFAULT_BARRIER, a, b, id }]);
+    setShowWalls(true);
+    setActiveWall(id);
+    setStart(null);
+    setMode("move");
+  }
   const [frequencyHz, setFrequencyHz] = useState<number>(500);
   const [mode, setMode] = useState<Mode>("move");
   const [selectedId, setSelectedId] = useState<string>("s1");
@@ -212,42 +247,56 @@ export function NoiseAttenuationApplet() {
   const dragging = dragTarget !== null;
 
   const calc = useMemo(
-    () => multiSourceLevelAtReceiver({ sources, receiver, barrier, frequencyHz }),
-    [sources, receiver, barrier, frequencyHz]
+    () => multiSourceLevelAtReceiver({ sources, receiver, barriers, frequencyHz }),
+    [sources, receiver, barriers, frequencyHz]
   );
   const calcOpen = useMemo(
-    () => multiSourceLevelAtReceiver({ sources, receiver, barrier: { ...barrier, enabled: false }, frequencyHz }),
-    [sources, receiver, barrier, frequencyHz]
+    () => multiSourceLevelAtReceiver({ sources, receiver, frequencyHz }),
+    [sources, receiver, frequencyHz]
   );
 
+  // Do not generate the full propagation grid on every pointermove.
+  const pauseHeat = showHeat && !!dragTarget && dragTarget.kind !== "receiver";
   const heat = useMemo(() => {
-    if (!showHeat) return [] as { x: number; y: number; color: string }[];
-    const cells: { x: number; y: number; color: string }[] = [];
+    if (!showHeat || pauseHeat) return [];
+    // Coalesce horizontal runs into one SVG path per colour, not 20,000 DOM nodes.
+    const paths = new Map<string, string>();
     const cols = Math.round(WORLD_W / HEAT_STEP_M);
     const rows = Math.round(WORLD_H / HEAT_STEP_M);
     for (let cy = 0; cy < rows; cy++) {
+      let run = 0;
+      let previous = "";
+      function flush(x: number) {
+        if (!previous) return;
+        const w = (x - run) * PX * HEAT_STEP_M;
+        const d = `M${run * PX * HEAT_STEP_M} ${cy * PX * HEAT_STEP_M}h${w}v${PX * HEAT_STEP_M}h-${w}z`;
+        paths.set(previous, (paths.get(previous) ?? "") + d);
+      }
       for (let cx = 0; cx < cols; cx++) {
         const res = multiSourceLevelAtReceiver({
           sources,
           receiver: { position: { x: (cx + 0.5) * HEAT_STEP_M, y: (cy + 0.5) * HEAT_STEP_M }, heightM: receiver.heightM },
-          barrier,
+          barriers,
           frequencyHz
         });
-        if ("error" in res) continue;
-        const color = bandColor(res.totalDb);
-        if (color) cells.push({ x: cx * HEAT_STEP_M * PX, y: cy * HEAT_STEP_M * PX, color });
+        const color = "error" in res ? "" : bandColor(res.totalDb) || "";
+        if (previous !== color) {
+          flush(cx);
+          run = cx;
+          previous = color;
+        }
       }
+      flush(cols);
     }
-    return cells;
-  }, [showHeat, sources, receiver.heightM, barrier, frequencyHz]);
+    return [...paths.entries()];
+  }, [showHeat, pauseHeat, sources, receiver.heightM, barriers, frequencyHz]);
 
   function toWorld(svg: SVGSVGElement | null, clientX: number, clientY: number): Point2 {
     if (!svg) return { x: 0, y: 0 };
-    const rect = svg.getBoundingClientRect();
-    return clampPoint({
-      x: ((clientX - rect.left) / rect.width) * WORLD_W,
-      y: ((clientY - rect.top) / rect.height) * WORLD_H
-    });
+    const matrix = svg.getScreenCTM();
+    if (!matrix) return { x: 0, y: 0 };
+    const point = new DOMPoint(clientX, clientY).matrixTransform(matrix.inverse());
+    return clampPoint({ x: point.x / PX, y: point.y / PX });
   }
 
   function moveTarget(target: DragTarget, p: Point2) {
@@ -256,14 +305,14 @@ export function NoiseAttenuationApplet() {
     } else if (target.kind === "receiver") {
       setReceiver((prev) => ({ ...prev, position: p }));
     } else {
-      setBarrier((prev) => ({ ...prev, [target.end]: p }));
+      updateWall(target.id, { [target.end]: p });
     }
   }
 
   function currentPoint(target: DragTarget): Point2 {
     if (target.kind === "source") return sources.find((s) => s.id === target.id)?.position ?? { x: 0, y: 0 };
     if (target.kind === "receiver") return receiver.position;
-    return barrier[target.end];
+    return walls.find(w => w.id === target.id)?.[target.end] ?? { x: 0, y: 0 };
   }
 
   function handleProps(target: DragTarget) {
@@ -274,6 +323,7 @@ export function NoiseAttenuationApplet() {
         e.currentTarget.setPointerCapture(e.pointerId);
         setDragTarget(target);
         if (target.kind === "source") setSelectedId(target.id);
+        if (target.kind === "barrier") setActiveWall(target.id);
       },
       onPointerMove: (e: ReactPointerEvent<SVGGElement>) => {
         if (!dragTarget) return;
@@ -287,6 +337,7 @@ export function NoiseAttenuationApplet() {
       onPointerCancel: () => setDragTarget(null),
       onFocus: () => {
         if (target.kind === "source") setSelectedId(target.id);
+        if (target.kind === "barrier") setActiveWall(target.id);
       },
       onKeyDown: (e: KeyboardEvent<SVGGElement>) => {
         const step = e.shiftKey ? 5 : 0.5;
@@ -332,20 +383,8 @@ export function NoiseAttenuationApplet() {
       setReceiver((prev) => ({ ...prev, position: p }));
       setMode("move");
     } else {
-      const end = barrierNextEnd.current;
-      if (end === "a") {
-        setBarrier((prev) => ({
-          ...prev,
-          enabled: true,
-          a: p,
-          b: clampPoint({ x: p.x, y: p.y + 10 > WORLD_H ? p.y - 10 : p.y + 10 })
-        }));
-        barrierNextEnd.current = "b";
-      } else {
-        setBarrier((prev) => ({ ...prev, enabled: true, b: p }));
-        barrierNextEnd.current = "a";
-        setMode("move");
-      }
+      if (!start) setStart(p);
+      else addWall(start, p);
     }
   }
 
@@ -356,7 +395,7 @@ export function NoiseAttenuationApplet() {
   function addSource() {
     if (sources.length >= MAX_SOURCES) return;
     const n = sources.length;
-    const source = createSource(clampPoint({ x: 8 + ((n * 11) % 24), y: 10 + ((n * 17) % 32) }));
+    const source = createSource(clampPoint({ x: 20 + ((n * 23) % 60), y: 20 + ((n * 31) % 60) }));
     setSources((prev) => [...prev, source]);
     setSelectedId(source.id);
   }
@@ -371,12 +410,15 @@ export function NoiseAttenuationApplet() {
   function reset() {
     setSources(DEFAULT_SOURCES);
     setReceiver(DEFAULT_RECEIVER);
-    setBarrier(DEFAULT_BARRIER);
+    setWalls([DEFAULT_BARRIER]);
+    setShowWalls(true);
+    setActiveWall(1);
+    wallCounter.current = 2;
     setFrequencyHz(500);
     setSelectedId("s1");
     setMode("move");
     idCounter.current = 3;
-    barrierNextEnd.current = "a";
+    setStart(null);
   }
 
   const selected = sources.find((s) => s.id === selectedId) ?? sources[0];
@@ -387,6 +429,7 @@ export function NoiseAttenuationApplet() {
     "error" in calc ? [] : calc.contributions.map((c) => [c.id, c] as const)
   );
   const shaded = "error" in calc ? [] : calc.contributions.filter((c) => c.barrierShadow);
+  const multiWallPaths = "error" in calc ? [] : calc.contributions.filter(c => c.crossings > 1);
   const overTop = "error" in calc ? [] : calc.contributions.filter((c) => c.barrierBlocked && !c.barrierShadow);
   const barrierGain = !("error" in calc) && !("error" in calcOpen) ? calcOpen.totalDb - calc.totalDb : null;
   const energyTotal = !("error" in calc) ? calc.contributions.reduce((a, c) => a + 10 ** (c.levelAtReceiverDb / 10), 0) : 1;
@@ -399,38 +442,43 @@ export function NoiseAttenuationApplet() {
     move: "Tažením posouvejte zdroje, měřicí místo a konce bariéry. Šipkami (Shift = větší krok) posunete vybraný bod z klávesnice.",
     source: sources.length >= MAX_SOURCES ? `Dosáhli jste maxima ${MAX_SOURCES} zdrojů.` : "Klikněte do plánu, kam chcete umístit nový zdroj.",
     receiver: "Klikněte do plánu, kam chcete umístit měřicí místo.",
-    barrier: "Klikněte dvakrát: nejprve první a pak druhý konec bariéry."
+    barrier: start ? "Vyberte druhý, odlišný konec bariéry. Režim Přesouvat kreslení zruší." : "Vyberte v plánu první konec nové bariéry."
   };
 
   const modes: [Mode, string][] = [
     ["move", "Přesouvat"],
     ["source", "+ Zdroj"],
     ["receiver", "Měřicí místo"],
-    ["barrier", "Umístit bariéru"]
+    ["barrier", "Nakreslit bariéru"]
   ];
 
   return (
-    <div className="nastroj-panel nastroj-applet">
+    <div className="nastroj-panel nastroj-applet" onKeyDown={e => {
+      if (e.key === "Escape") { setStart(null); setMode("move"); }
+    }}>
       <aside className="nastroj-disclaimer nastroj-disclaimer--strong" role="note">
         <p>
-          <strong>Zjednodušený model</strong> — bodové zdroje a Maekawa pro jednu frekvenci, bez terénu, odrazů ani
+          <strong>Orientační model</strong> — bodové zdroje, ohyb přes horní hrany pro jednu frekvenci. Bez terénu, odrazů a
           pozadí. Pro KHS nebo stavební úřad zpracujeme{" "}
           <Link href="/sluzby/hlukove-studie/">hlukovou studii</Link> nebo hluk{" "}
           <Link href="/sluzby/mereni-hluku/">změříme</Link>.
         </p>
       </aside>
 
+      <div className="nastroj-workspace">
+      <div className="nastroj-applet-plan">
       <div className="nastroj-applet-toolbar">
         <div className="nastroj-mode-tabs" role="group" aria-label="Režim úprav plánu">
           {modes.map(([id, label]) => (
             <button
               key={id}
               type="button"
+              disabled={id === "barrier" && walls.length >= MAX_WALLS}
               aria-pressed={mode === id}
               className={mode === id ? "is-active" : undefined}
               onClick={() => {
                 setMode(id);
-                barrierNextEnd.current = "a";
+                setStart(null);
               }}
             >
               {label}
@@ -444,17 +492,18 @@ export function NoiseAttenuationApplet() {
         <label className="nastroj-toggle">
           <input
             type="checkbox"
-            checked={barrier.enabled}
-            onChange={(e) => setBarrier((prev) => ({ ...prev, enabled: e.target.checked }))}
+            checked={showWalls}
+            disabled={!walls.length}
+            onChange={(e) => setShowWalls(e.target.checked)}
           />
-          <span>Bariéra</span>
+          <span>Bariéry ({walls.length}/{MAX_WALLS})</span>
         </label>
         <button type="button" className="nastroj-link-btn" onClick={reset}>
           Obnovit výchozí
         </button>
       </div>
-      <p className="nastroj-applet-hint" id={`${baseId}-hint`}>
-        {modeHints[mode]}
+      <p className="nastroj-applet-hint" id={`${baseId}-hint`} role="status">
+        <strong>Plán {WORLD_W} × {WORLD_H} m.</strong> {modeHints[mode]}
       </p>
 
       <div className="nastroj-applet-main">
@@ -470,36 +519,32 @@ export function NoiseAttenuationApplet() {
           <rect className="nastroj-applet-bg" x={0} y={0} width={WORLD_W * PX} height={WORLD_H * PX} />
 
           <g className="nastroj-applet-heat" aria-hidden="true">
-            {heat.map((cell) => (
-              <rect
-                key={`${cell.x}-${cell.y}`}
-                x={cell.x}
-                y={cell.y}
-                width={HEAT_STEP_M * PX}
-                height={HEAT_STEP_M * PX}
-                fill={cell.color}
-                shapeRendering="crispEdges"
-              />
-            ))}
+            {heat.map(([color, d]) => <path key={color} fill={color} d={d} shapeRendering="crispEdges" />)}
           </g>
+          <defs>
+            <pattern id={`${baseId}-metre`} width={PX} height={PX} patternUnits="userSpaceOnUse">
+              <path d={`M${PX} 0H0V${PX}`} fill="none" stroke="#183d50" strokeOpacity=".12" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill={`url(#${baseId}-metre)`} pointerEvents="none" />
 
           <g className="nastroj-applet-grid" aria-hidden="true">
-            {Array.from({ length: WORLD_W / 10 + 1 }, (_, i) => (
+            {Array.from({ length: WORLD_W / GRID_M + 1 }, (_, i) => (
               <g key={`gx${i}`}>
-                <line x1={i * 100} y1={0} x2={i * 100} y2={WORLD_H * PX} />
-                {i > 0 && i < WORLD_W / 10 ? (
-                  <text className="nastroj-applet-axis" x={i * 100 + 4} y={WORLD_H * PX - 6}>
-                    {i * 10} m
+                <line x1={i * GRID_M * PX} y1={0} x2={i * GRID_M * PX} y2={WORLD_H * PX} />
+                {i > 0 && i * GRID_M < WORLD_W && i % 2 === 0 ? (
+                  <text className="nastroj-applet-axis" x={i * GRID_M * PX} textAnchor="middle" y={WORLD_H * PX - 6}>
+                    {i * GRID_M} m
                   </text>
                 ) : null}
               </g>
             ))}
-            {Array.from({ length: WORLD_H / 10 + 1 }, (_, i) => (
+            {Array.from({ length: WORLD_H / GRID_M + 1 }, (_, i) => (
               <g key={`gy${i}`}>
-                <line x1={0} y1={i * 100} x2={WORLD_W * PX} y2={i * 100} />
-                {i > 0 && i < WORLD_H / 10 ? (
-                  <text className="nastroj-applet-axis" x={6} y={i * 100 - 4}>
-                    {i * 10} m
+                <line x1={0} y1={i * GRID_M * PX} x2={WORLD_W * PX} y2={i * GRID_M * PX} />
+                {i > 0 && i * GRID_M < WORLD_H && i % 2 === 0 ? (
+                  <text className="nastroj-applet-axis" x={6} y={i * GRID_M * PX - 4}>
+                    {i * GRID_M} m
                   </text>
                 ) : null}
               </g>
@@ -508,8 +553,8 @@ export function NoiseAttenuationApplet() {
 
           {selected ? (
             <g className="nastroj-applet-rings" aria-hidden="true">
-              {Array.from({ length: 8 }, (_, i) => {
-                const r = (i + 1) * 10;
+              {Array.from({ length: Math.floor(Math.hypot(WORLD_W, WORLD_H) / RING_M) }, (_, i) => {
+                const r = (i + 1) * RING_M;
                 return (
                   <g key={r}>
                     <circle cx={selected.position.x * PX} cy={selected.position.y * PX} r={r * PX} />
@@ -526,7 +571,9 @@ export function NoiseAttenuationApplet() {
             </g>
           ) : null}
 
-          <g className="nastroj-applet-barrier" aria-hidden="true">
+          {start && <circle cx={start.x * PX} cy={start.y * PX} r={8} fill="#e99b22" stroke="#132f41" />}
+          {barriers.map(barrier => (
+          <g key={barrier.id} className="nastroj-applet-barrier" aria-hidden="true">
             <line
               className={`nastroj-applet-barrier-line${barrier.enabled ? "" : " is-off"}`}
               x1={barrier.a.x * PX}
@@ -540,19 +587,16 @@ export function NoiseAttenuationApplet() {
                 x={((barrier.a.x + barrier.b.x) / 2) * PX + 12}
                 y={((barrier.a.y + barrier.b.y) / 2) * PX}
               >
-                bariéra h = {formatPlain(barrier.heightM, 2)} m
+                B{barrier.id} · {formatPlain(barrier.heightM, 2)} m
               </text>
             ) : null}
-          </g>
+          </g>))}
 
           <g className="nastroj-applet-rays" aria-hidden="true">
             {sources.map((s) => {
               const c = contributionById.get(s.id);
               const shadow = Boolean(c?.barrierShadow);
               const color = colorOf(s.id);
-              const cross = c?.barrierBlocked
-                ? segmentIntersectionPoint(s.position, receiver.position, barrier.a, barrier.b)
-                : null;
               return (
                 <g key={s.id}>
                   <line
@@ -563,14 +607,13 @@ export function NoiseAttenuationApplet() {
                     y2={receiver.position.y * PX}
                     stroke={color}
                   />
-                  {cross ? (
-                    <circle
+                  {c?.barrierIndices.map(index => {
+                    const b = barriers[index];
+                    const cross = segmentIntersectionPoint(s.position, receiver.position, b.a, b.b);
+                    return cross && <circle key={b.id}
                       className={`nastroj-applet-cross${shadow ? "" : " is-clear"}`}
-                      cx={cross.x * PX}
-                      cy={cross.y * PX}
-                      r={5}
-                    />
-                  ) : null}
+                      cx={cross.x * PX} cy={cross.y * PX} r={5} />;
+                  })}
                   {c ? (
                     <text
                       className="nastroj-applet-raylabel"
@@ -587,22 +630,22 @@ export function NoiseAttenuationApplet() {
             })}
           </g>
 
-          {barrier.enabled
+          {barriers.map(barrier => barrier.enabled
             ? (["a", "b"] as const).map((end) => (
                 <g
-                  key={`barrier-${end}`}
+                  key={`barrier-${barrier.id}-${end}`}
                   className="nastroj-applet-handle nastroj-applet-handle--barrier"
                   tabIndex={0}
                   role="button"
-                  aria-label={`Konec bariéry ${end === "a" ? "1" : "2"}, poloha ${fmtField(barrier[end].x)} m, ${fmtField(barrier[end].y)} m`}
+                  aria-label={`Bariéra B${barrier.id}, konec ${end === "a" ? "1" : "2"}, poloha ${fmtField(barrier[end].x)} m, ${fmtField(barrier[end].y)} m`}
                   transform={`translate(${barrier[end].x * PX} ${barrier[end].y * PX})`}
-                  {...handleProps({ kind: "barrier", end })}
+                  {...handleProps({ kind: "barrier", id: barrier.id, end })}
                 >
                   <circle className="nastroj-applet-hit" r={26} />
                   <rect className="nastroj-applet-barrier-end" x={-9} y={-9} width={18} height={18} rx={3} />
                 </g>
               ))
-            : null}
+            : null)}
 
           {sources.map((s) => {
             const color = colorOf(s.id);
@@ -658,7 +701,7 @@ export function NoiseAttenuationApplet() {
               <p className="nastroj-result-value">{formatDb(calc.totalDb)}</p>
               <p className="nastroj-result-meta">
                 Energetický součet {calc.contributions.length === 1 ? "jednoho zdroje" : `${calc.contributions.length} zdrojů`}
-                {barrier.enabled && barrier.heightM > 0 ? " včetně bariéry" : " bez bariéry"}.
+                {hasWalls ? " se stíněním" : " bez bariér"}.
               </p>
               {dominant && calc.contributions.length > 1 ? (
                 <p className="nastroj-result-meta">
@@ -668,27 +711,30 @@ export function NoiseAttenuationApplet() {
               ) : null}
             </div>
             <div className="nastroj-result nastroj-result--soft">
-              <p className="nastroj-result-label">Přínos bariéry</p>
+              <p className="nastroj-result-label">Přínos bariér</p>
               <p className="nastroj-result-value nastroj-result-value--sm">
-                {!barrier.enabled || barrierGain === null
+                {!hasWalls || barrierGain === null
                   ? "vypnuto"
                   : barrierGain < 0.05
                     ? "0 dB"
                     : `−${formatNumber(barrierGain, 1)} dB`}
               </p>
               <p className="nastroj-result-meta">
-                {!barrier.enabled
-                  ? "Bariéru zapnete přepínačem nad plánem."
-                  : barrier.heightM === 0 ? "Při nulové výšce nemá bariéra žádný účinek."
+                {!hasWalls
+                  ? "Žádná aktivní bariéra s nenulovou výškou."
                   : "totalDb" in calcOpen
-                    ? `Bez bariéry ${formatDb(calcOpen.totalDb)}.`
+                    ? `Bez bariér ${formatDb(calcOpen.totalDb)}.`
                     : null}
               </p>
-              {barrier.enabled && barrier.heightM > 0 ? (
+              {pauseHeat && <p className="nastroj-result-meta">Mapa se přepočítá po uvolnění bodu.</p>}
+              {barriers.some(w => w.enabled && w.material > 0) && (
+                <p className="nastroj-result-meta">Prostup stěnou je hrubý odhad. Rw a tabulkové TL nepopisují přesně zvolené pásmo.</p>
+              )}
+              {hasWalls ? (
                 <p className="nastroj-result-meta">
                   {shaded.length > 0 ? `Ve stínu bariéry: ${shaded.map((c) => c.label).join(", ")}. ` : ""}
                   {overTop.length > 0
-                    ? `Nad horní hranou vede spojnice od: ${overTop.map((c) => c.label).join(", ")}. Pomůže vyšší bariéra.`
+                    ? `Na úrovni horní hrany nebo nad ní vede spojnice od: ${overTop.map((c) => c.label).join(", ")}.`
                     : shaded.length === 0
                       ? "Bariéra nestíní žádný zdroj. Prodlužte ji nebo ji přesuňte mezi zdroje a měřicí místo."
                       : ""}
@@ -702,7 +748,7 @@ export function NoiseAttenuationApplet() {
           <div className="nastroj-applet-legend-wrap">
             <p className="nastroj-applet-legend-title">
               Mapa hladin ve výšce měřicího místa {formatPlain(receiver.heightM, 2)} m
-              {barrier.enabled && barrier.heightM > 0 ? ", s bariérou" : ", bez bariéry"}
+              {hasWalls ? ", s bariérami" : ", bez bariér"} · rastr 1 × 1 m
             </p>
             <ul className="nastroj-applet-legend" aria-label="Legenda mapy hladin">
               <li>
@@ -722,6 +768,7 @@ export function NoiseAttenuationApplet() {
       </div>
       </div>
 
+      </div>
       <div className="nastroj-applet-controls">
         <section className="nastroj-applet-card" aria-label="Zdroje hluku">
           <div className="nastroj-applet-card-head">
@@ -772,10 +819,10 @@ export function NoiseAttenuationApplet() {
                       ×
                     </button>
                   </div>
-                  <div className="nastroj-source-fields" onFocus={() => setSelectedId(s.id)}>
-                    <label className="nastroj-field nastroj-field--compact nastroj-field--wide">
-                      <span>Zadaná hladina</span>
+                    <label className="nastroj-field nastroj-field--compact nastroj-kind">
+                      <span className="sr-only">Zadaná hladina: {s.label}</span>
                       <select
+                        onFocus={() => setSelectedId(s.id)}
                         value={kind}
                         onChange={(e) => updateSource(s.id, { levelKind: e.target.value as SourceLevelKind })}
                       >
@@ -786,6 +833,7 @@ export function NoiseAttenuationApplet() {
                         ))}
                       </select>
                     </label>
+                  <div className="nastroj-source-fields" onFocus={() => setSelectedId(s.id)}>
                     <NumField
                       label={kind === "pressure" ? "Hladina Lp(r₀)" : "Akustický výkon LW"}
                       value={s.levelAtRefDb}
@@ -822,18 +870,21 @@ export function NoiseAttenuationApplet() {
               );
             })}
           </ul>
+          <details className="nastroj-more nastroj-help">
+          <summary>Jak zadat tlak nebo výkon zdroje</summary>
           <p className="nastroj-field-hint">
             Hladinu tlaku L<sub>p</sub> zadejte i se vzdáleností, ve které platí, třeba 65 dB v 1 m. Akustický výkon L
             <sub>W</sub> z technického listu nezávisí na vzdálenosti, proto stačí zvolit, zda zdroj stojí na zemi, nebo
             volně v prostoru.
           </p>
+          </details>
         </section>
 
         <section className="nastroj-applet-card" aria-label="Měřicí místo a bariéra">
           <div className="nastroj-applet-card-head">
             <h3>Měřicí místo</h3>
           </div>
-          <div className="nastroj-source-fields">
+          <div className="nastroj-source-fields nastroj-receiver-fields">
             <NumField
               label="Výška mikrofonu"
               value={receiver.heightM}
@@ -850,20 +901,53 @@ export function NoiseAttenuationApplet() {
           </div>
 
           <div className="nastroj-applet-card-head nastroj-applet-card-head--spaced">
-            <h3>Bariéra</h3>
-            <span className="nastroj-field-hint">{!barrier.enabled ? "Vypnuto nad plánem" : barrier.heightM === 0 ? "Bez účinku (0 m)" : "Zapnuto"}</span>
+            <h3>Bariéry</h3>
+            <button type="button" className="nastroj-link-btn" disabled={walls.length >= MAX_WALLS}
+              onClick={() => {
+                const x = [100, 120, 80, 140, 60, 160].find(x => !walls.some(w => w.a.x === x && w.b.x === x)) ?? 100;
+                addWall({ ...DEFAULT_BARRIER.a, x }, { ...DEFAULT_BARRIER.b, x });
+              }}>+ Přidat podle souřadnic</button>
           </div>
-          <div className="nastroj-source-fields">
-            <NumField
-              label="Výška bariéry"
-              value={barrier.heightM}
-              min={0}
-              max={30}
-              unit="m"
-              onChange={(v) => setBarrier((prev) => ({ ...prev, heightM: v }))}
-            />
+          <div className="nastroj-wall-actions">
+          <div className="nastroj-mode-tabs" role="group" aria-label="Upravit bariéru">
+            {walls.map(w => <button key={w.id} type="button" aria-pressed={wall?.id === w.id}
+              className={wall?.id === w.id ? "is-active" : undefined}
+              onClick={() => setActiveWall(w.id)}>B{w.id}{!w.enabled ? " (vyp.)" : ""}</button>)}
+          </div>
+          {wall && <>
+              <label className="nastroj-toggle"><input type="checkbox" checked={wall.enabled}
+                onChange={e => updateWall(wall.id, { enabled: e.target.checked })} />B{wall.id} zapnuta</label>
+              <button type="button" className="nastroj-link-btn"
+                onClick={() => setWalls(prev => prev.filter(w => w.id !== wall.id))}>Odebrat B{wall.id}</button>
+          </>}
+          </div>
+          {wall && <div key={wall.id} className="nastroj-wall-fields">
+            {!showWalls && <p className="nastroj-field-hint">Nad plánem máte vypnuté všechny bariéry.</p>}
+            <label className="nastroj-field nastroj-field--compact"><span>Materiál bariéry B{wall.id}</span>
+              <select value={wall.material} onChange={e => {
+                const material = Number(e.target.value);
+                updateWall(wall.id, { material, transmissionDb: material === CUSTOM_RW ? 0 : MATERIALS[material].db });
+              }}>
+                {MATERIALS.map((m,i) => <option key={i} value={i}>{m.label}</option>)}
+              </select>
+            </label>
+            <NumField label={`Výška B${wall.id}`} value={wall.heightM}
+              min={0} max={30} unit="m" onChange={heightM => updateWall(wall.id, { heightM })} />
+            {wall.material === CUSTOM_RW && (
+              <NumField label="Vážená neprůzvučnost Rw" value={wall.transmissionDb ?? 0}
+                min={0} max={100} unit="dB" onChange={transmissionDb => updateWall(wall.id, { transmissionDb })} />
+            )}
+            <p className="nastroj-field-hint">{wall.material === CUSTOM_RW
+              ? "Zadejte hodnotu výrobce. Při 0 dB nepřisuzujeme bariéře žádný účinek."
+              : wall.material ? "TL je orientační hodnota pro silniční hluk, nikoli Rw výrobku." : "Počítáme s neprůzvučnou stěnou bez prostupu zvuku."}</p>
+            <div className="nastroj-wall-ends">
+              <PointFields label="Konec 1" point={wall.a} onChange={p => updateWall(wall.id, { a: clampPoint(p) })} />
+              <PointFields label="Konec 2" point={wall.b} onChange={p => updateWall(wall.id, { b: clampPoint(p) })} />
+            </div>
+          </div>}
+          <div className="nastroj-frequency">
             <label className="nastroj-field nastroj-field--compact">
-              <span>Frekvence</span>
+              <span>Frekvence pro celý plán</span>
               <select
                 value={frequencyHz}
                 onChange={(e) => setFrequencyHz(Number(e.target.value))}
@@ -876,15 +960,26 @@ export function NoiseAttenuationApplet() {
                 ))}
               </select>
             </label>
-            <PointFields label="Konec 1" point={barrier.a} onChange={(p) => setBarrier((prev) => ({ ...prev, a: clampPoint(p) }))} />
-            <PointFields label="Konec 2" point={barrier.b} onChange={(p) => setBarrier((prev) => ({ ...prev, b: clampPoint(p) }))} />
-          </div>
           <p className="nastroj-field-hint">
             Nízké frekvence mají delší vlnu a bariéra je tlumí méně. Zkuste porovnat 125 Hz a 2 000 Hz.
           </p>
+          </div>
         </section>
       </div>
+      </div>
 
+      {multiWallPaths.length > 0 && (
+        <ul className="nastroj-wall-paths" aria-label="Dráhy zvuku přes více bariér">
+          {multiWallPaths.map(c => (
+            <li key={c.id}>
+              <strong>{c.label}:</strong> {c.barrierShadow
+                ? "Dráha přes " + c.barrierIndices.map(i => "B" + barriers[i].id).join(" → ") +
+                  " (prodloužení " + formatPlain(c.pathDiffM, 3) + " m)."
+                : "Přímá spojnice vede na úrovni hran nebo nad nimi."}
+            </li>
+          ))}
+        </ul>
+      )}
       <details className="nastroj-more">
         <summary>Příspěvky jednotlivých zdrojů hluku</summary>
         <div className="nastroj-applet-table-wrap">
@@ -924,7 +1019,7 @@ export function NoiseAttenuationApplet() {
                       <td className="num">{formatNumber(c.distanceM, 1)} m</td>
                       <td className="num">{signedLoss(c.geometricLossDb)}</td>
                       <td className="num">
-                        {!barrier.enabled || barrier.heightM === 0 ? (
+                        {!hasWalls ? (
                           "—"
                         ) : !c.barrierBlocked ? (
                           "mimo bariéru"
@@ -932,8 +1027,10 @@ export function NoiseAttenuationApplet() {
                           <>
                             {c.barrierLossDb > 0 ? `−${formatNumber(c.barrierLossDb, 1)} dB` : "0 dB"}
                             <span className="nastroj-table-sub">
-                              {c.barrierShadow ? "stín" : "spojnice nad hranou"}
-                              {c.fresnelN !== null ? `, N = ${formatNumber(c.fresnelN, 2)}` : ""}
+                              {c.barrierIndices.map(i => "B" + barriers[i].id).join(" → ")}
+                              {c.barrierShadow ? ": stín" : ": bez zastínění"}
+                              {c.spanM > 0 && `, mezi hranami ${formatPlain(c.spanM, 2)} m`}
+                              {c.fresnelN !== null && `, N = ${formatNumber(c.fresnelN, 2)}`}
                             </span>
                           </>
                         )}
@@ -993,16 +1090,28 @@ export function NoiseAttenuationApplet() {
           L(r) = L<sub>W</sub> − 10 · log<sub>10</sub>( Ω · r<sup>2</sup> )
         </p>
         <p>
-          Když spojnice zdroje a měřicího místa protne bariéru, připočteme zjednodušený útlum podle Maekawy. Z rozdílu drah přes
-          horní hranu bariéry δ = a + b − d a vlnové délky λ = c / f (c ≈ 340 m/s) vypočteme Fresnelovo číslo N:
+          V řezu od zdroje k měřicímu místu vedeme nejkratší dráhu přes překážky, jako byste přes ně napnuli provázek.
+          Hrany pod touto dráhou ji neprodlužují. Rozdíl délek oproti přímé spojnici označujeme δ, vlnovou délku λ = 340 / f v metrech.
         </p>
         <p className="nastroj-eq" role="math">
-          N = 2δ / λ, IL ≈ 10 · log<sub>10</sub>( 3 + 20 · N )
+          N = 2δ / λ, IL ≈ 10 · log<sub>10</sub>(3 + 20 · N · C″)
         </p>
         <p>
           Když přímá spojnice vede nad horní hranou bariéry, je δ záporné a útlum rychle klesá k nule. Při spojnici přesně po
           hraně vychází 4,8 dB.
         </p>
+        <p>U více účinných hran měříme vzdálenost e po dráze od první k poslední hraně.
+          Je-li e větší než 0,3 m, použijeme korekci C″ = (1 + (5λ/e)²) / (1/3 + (5λ/e)²),
+          jinak C″ = 1 (<a href="https://www.easa.europa.eu/en/downloads/132005/en#page=29">EASA, vztah 44</a>).
+          Při volném výhledu posuzujeme hranu s nejmenší oklikou. Útlum omezujeme na 0 až 25 dB.</p>
+        <p>Jde o orientační porovnání, nikoli normový výpočet. Neřešíme boční hrany, netěsnosti ani odrazy mezi stěnami.
+          Zvlášť u krátkých bariér může model přínos nadhodnotit. Samotný dotyk konce stěny nepočítáme.
+          Ve spoji dvou dílů napříč paprskem bereme menší výšku a slabší neprůzvučnost. U překrývajících se stěn bereme vyšší hranu.</p>
+        <p>Prostup materiálem aproximujeme energeticky: podíl 10^(−T/10) prochází danou stěnou,
+          pro zbývající podíl počítáme ohyb. Další stěny posuzujeme v obou případech. T je orientační TL
+          pro silniční dopravu (<a href="https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm">FHWA, tabulka 3</a>)
+          nebo Vámi zadanou váženou neprůzvučnost Rw. Jde o zjednodušené porovnání variant.
+          Pro návrh stěny potřebujeme pásmové hodnoty R a spektrum zdroje.</p>
         <p>Příspěvky zdrojů se sčítají energeticky:</p>
         <p className="nastroj-eq" role="math">
           L<sub>celk</sub> = 10 · log<sub>10</sub>( Σ 10<sup>L<sub>i</sub>/10</sup> )

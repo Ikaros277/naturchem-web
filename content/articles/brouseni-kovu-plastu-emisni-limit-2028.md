@@ -7,6 +7,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-12-02"
 topic: "Emise"
+topics: ["Prašnost a deponie"]
 heroImage: "/uploads/poradna-2026/brouseni-emise-2028.webp"
 ---
 

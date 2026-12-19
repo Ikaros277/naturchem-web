@@ -17,7 +17,7 @@ import { localizeHref } from "@/lib/i18n/navigation";
 import { getSectorCopy } from "@/lib/i18n/sector-copy-i18n";
 import type { Locale } from "@/lib/i18n/locales";
 import { sectorProcessSteps } from "@/lib/i18n/work-process-i18n";
-import { sectorContactUrl } from "@/lib/contact-url";
+import { contactCategoryUrl, sectorContactUrl } from "@/lib/contact-url";
 import { getSeoLandingsForSector } from "@/lib/seo-landing-service-links";
 import { getPageHeroTheme } from "@/lib/hero-images";
 import { getSectorHeroImageConfig, hasSectorPhoto } from "@/lib/custom-hero-photos";
@@ -25,6 +25,22 @@ import { getServiceCategoryFromHref } from "@/lib/service-categories";
 import { getServiceDetailCopy } from "@/lib/i18n/service-detail-copy";
 import { getSiteServices } from "@/lib/i18n/content";
 import { siteUrl } from "@/lib/site";
+
+/** Relevant follow-ups are separate from the services the customer actually requests. */
+const sectorQuestions: Record<string, { before: string; label: string; href: string }[]> = {
+  automotive: [
+    { before: "Ruční nářadí a vozíky: ", label: "měření vibrací", href: "/sluzby/mereni-vibraci" },
+    { before: "Průvan a teplota u linky: ", label: "měření mikroklimatu", href: "/sluzby/mereni-mikroklimatu" }
+  ],
+  lakovny: [{ before: "Laky a tužidla s diisokyanáty: ", label: "měření expozice při práci", href: "/sluzby/mereni-diisokyanatu" }],
+  drevozpracujici: [{ before: "Prach při řezání a broušení: ", label: "měření prašnosti na pracovišti", href: "/mereni-prasnosti" }],
+  sklarstvi: [{ before: "Práce u pece: ", label: "posouzení tepelné zátěže", href: "/sluzby/mereni-tepelna-chladova-zatez" }],
+  kotelny: [{ before: "Hluk ventilátorů v okolí kotelny: ", label: "měření hluku", href: "/sluzby/mereni-hluku" }],
+  "bioplyn-biometan": [{ before: "Kogenerační jednotka v provozu: ", label: "měření emisí", href: "/mereni-emisi-bioplynovych-stanic" }],
+  "odpady-recyklace": [{ before: "Rozšíření areálu: ", label: "společné posouzení ovzduší a hluku", href: "/sluzby/imisni-dopady" }],
+  "zemedelske-provozy": [{ before: "Sušení plodin: ", label: "měření emisí sušáren", href: "/mereni-emisi-susaren" }],
+  svarovny: [{ before: "Nové pracoviště: ", label: "měření pro kategorizaci prací", href: "/mereni-pracovniho-prostredi-kategorizace-praci" }]
+};
 
 type Props = {
   locale: Locale;
@@ -51,10 +67,9 @@ export async function SectorPage(props: Props) {
   const link = (href: string) => localizeHref(href, locale);
   const sectorPath = `/provozy-a-technologie/${props.slug}`;
   const url = `${siteUrl}${link(sectorPath)}/`.replace(/([^:]\/)\/+/g, "$1");
-  const contactHref = sectorContactUrl(
-    props.title,
-    props.relatedServices.map((s) => s.title)
-  );
+  const contactHref = locale === "cs"
+    ? contactCategoryUrl("nevim", `${props.title} – místo provozu a popis požadavku:`)
+    : sectorContactUrl(props.title, props.relatedServices.map((s) => s.title));
   const heroTheme = getPageHeroTheme(sectorPath);
   const sectorHeroImage = hasSectorPhoto(props.slug)
     ? getSectorHeroImageConfig(props.slug).src
@@ -130,6 +145,9 @@ export async function SectorPage(props: Props) {
                   <ul className="check-list">
                     {props.typicalProblems.map((item) => (
                       <li key={item}>{item}</li>
+                    ))}
+                    {locale === "cs" && sectorQuestions[props.slug]?.map(item => (
+                      <li key={item.href}>{item.before}<a href={link(item.href)}>{item.label}</a></li>
                     ))}
                   </ul>
                 </OverviewGridCell>

@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-07-16'
 topic: Chemická legislativa
+topics: ["Pracovní prostředí"]
 ---
 
 Nový [bezpečnostní list](/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/) nejprve přiřaďte ke konkrétnímu výrobku, který máte na pracovišti. Ověřte identitu směsi, datum a nahrazovanou verzi. Potom zjistěte, zda se změnily údaje, které ovlivňují posouzení rizik, skladování nebo ochranu zaměstnanců.

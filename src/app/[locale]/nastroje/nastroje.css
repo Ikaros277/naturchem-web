@@ -259,6 +259,64 @@
 
 /* ---------- Panel and layout ---------- */
 
+.nastroj-mode-tabs.emission-modes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .55rem;
+  margin-bottom: 1.25rem;
+}
+
+.nastroj-mode-tabs.emission-modes button {
+  white-space: normal;
+  min-height: 3.4rem;
+  justify-content: center;
+}
+
+.nastroj-mode-tabs button:disabled { opacity: .55; cursor: not-allowed; }
+.nastroj-applet-card .nastroj-mode-tabs { flex-wrap: wrap; margin-block: .6rem; }
+.nastroj-panel .nastroj-field, .nastroj-panel .nastroj-field select { min-width: 0; }
+.nastroj-panel .nastroj-result-value { overflow-wrap: anywhere; }
+
+/* Compact measurements; allow space for descriptive choices, not long numbers. */
+.nastroje-page .nastroj-panel input[inputmode="decimal"] {
+  min-width: 0;
+  max-width: 11rem;
+  font-variant-numeric: tabular-nums;
+}
+.nastroje-page .nastroj-applet input[inputmode="decimal"] { max-width: 7rem; }
+.nastroj-panel .nastroj-source-name { max-width: 21rem; }
+.nastroj-panel .nastroj-level-row { max-width: 30rem; }
+.nastroj-panel .nastroj-level-row--timed { max-width: 36rem; }
+.nastroj-panel .nastroj-field select { max-width: 100%; }
+.nastroj-panel .nastroj-form, .nastroj-input-row { min-width: 0; }
+.emission-suite .nastroj-panel { padding: clamp(.85rem, 2vw, 1.4rem); gap: 1rem; }
+.emission-suite .nastroj-form, .emission-suite .nastroj-fieldset,
+.nastroj-panel form.nastroj-form:has(> label.nastroj-field) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 1rem;
+  align-items: end;
+}
+.emission-suite .nastroj-form > :is(.emission-wide, details, .nastroj-preset-grid, p),
+.nastroj-panel form.nastroj-form > p { grid-column: 1 / -1; }
+.emission-suite .nastroj-form .nastroj-field { gap: .25rem; }
+.emission-suite .nastroj-field select { width: min(100%, 16rem); }
+.emission-suite .nastroj-input-row select { width: auto; }
+.emission-suite .emission-wide select { width: min(100%, 25rem); }
+.emission-suite .nastroj-form small { color: #485e6d; line-height: 1.45; }
+.emission-suite .nastroj-result { padding: 1.15rem; }
+.emission-suite .nastroj-result-block { margin-top: .55rem; padding-top: .55rem; }
+.emission-suite .nastroj-result-block:first-child { margin: 0; padding: 0; border: 0; }
+@media (max-width: 760px) {
+  .nastroj-mode-tabs.emission-modes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; }
+  .nastroj-mode-tabs.emission-modes button { min-height: 2.85rem; padding: .4rem; font-size: .88rem; line-height: 1.25; }
+}
+@media (max-width: 520px), (min-width: 761px) and (max-width: 950px) {
+  .emission-suite .nastroj-form, .emission-suite .nastroj-fieldset,
+  .nastroj-panel form.nastroj-form:has(> label.nastroj-field) { grid-template-columns: minmax(0, 1fr); }
+  .emission-suite .nastroj-field input { font-size: 1rem; }
+}
+
+
 .nastroj-panel {
   display: grid;
   gap: clamp(1rem, 2vw, 1.5rem);
@@ -599,11 +657,26 @@ button.nastroj-chip:focus-visible::before {
   line-height: 1.45;
 }
 
+.nastroj-wall-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: .4rem 1rem;
+  margin: 0;
+  padding: .55rem .75rem;
+  list-style: none;
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+  color: #233649;
+  background: #fff6d8;
+  border-left: 3px solid #b67a15;
+}
+
 .nastroj-result--soft .nastroj-result-meta {
   opacity: 0.75;
 }
 
 .nastroj-applet-summary > .nastroj-result-error {
+  grid-column: 1 / -1;
   color: #9b3a2d;
 }
 
@@ -1627,36 +1700,11 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-applet-main {
   display: grid;
-  gap: 0.65rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .5rem;
   align-items: start;
 }
 
-@media (min-width: 1100px) {
-  .nastroj-applet-main {
-    grid-template-columns: minmax(0, 1.7fr) minmax(15rem, 0.85fr);
-    gap: 0.75rem 1rem;
-    align-items: start;
-  }
-
-  .nastroj-applet-summary {
-    display: flex;
-    flex-direction: column;
-    gap: 0.55rem;
-  }
-
-  .nastroj-applet-summary > .nastroj-applet-legend-wrap {
-    padding: 0.5rem 0.6rem;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-sharp);
-    background: var(--bg, #f4f6f8);
-  }
-
-  .nastroj-applet-summary .nastroj-applet-legend {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.15rem 0.5rem;
-  }
-}
 
 .nastroj-applet-stage {
   display: grid;
@@ -1667,9 +1715,7 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-applet-svg {
   display: block;
-  /* Middle ground: readable plan, not the old ~700 px nor the tiny 320 px */
-  width: min(100%, calc(min(42vh, 430px) * 8 / 5));
-  max-height: min(42vh, 430px);
+  width: 100%;
   height: auto;
   border: 1px solid var(--border);
   border-radius: var(--radius-sharp);
@@ -1677,15 +1723,6 @@ button.nastroj-chip:focus-visible::before {
   user-select: none;
   -webkit-user-select: none;
   -webkit-tap-highlight-color: transparent;
-}
-
-@media (min-width: 1100px) {
-  .nastroj-applet-svg {
-    /* After base rule on purpose: fill plan column width, keep 8:5 aspect */
-    width: 100%;
-    max-height: none;
-    height: auto;
-  }
 }
 
 .nastroj-applet-svg.is-placing {
@@ -1953,18 +1990,8 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-applet-summary {
   display: grid;
-  gap: 0.65rem;
-  grid-template-columns: minmax(0, 1fr);
-}
-
-@media (max-width: 1099px) {
-  .nastroj-applet-summary {
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
-  }
-
-  .nastroj-applet-summary > .nastroj-applet-legend-wrap {
-    grid-column: 1 / -1;
-  }
+  gap: .5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .nastroj-applet-controls {
@@ -2159,7 +2186,7 @@ button.nastroj-chip:focus-visible::before {
 
 
 
-@media (max-width: 960px) {
+@media (max-width: 1099px) {
   .nastroj-applet-controls {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -2190,12 +2217,11 @@ button.nastroj-chip:focus-visible::before {
   .nastroj-card .nastroj-card-excerpt { grid-row: 3; grid-column: 1 / -1; padding-right: 2.7rem; }
   .nastroj-card .nastroj-card-arrow { grid-row: 3; }
   .nastroj-hub-grid .nastroj-card { grid-template-columns: minmax(0, 1fr) 32%; grid-template-rows: auto auto 1fr; }
-  .nastroj-applet .nastroj-applet-summary { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .nastroj-applet-summary .nastroj-applet-legend-wrap { grid-column: 1 / -1; }
   .nastroj-applet-summary .nastroj-result { padding: .65rem; }
   .nastroj-applet-summary .nastroj-result-value { font-size: 1.3rem; }
 
   .nastroj-grid,
-  .nastroj-applet-summary,
   .nastroj-term-facts {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -2258,12 +2284,214 @@ button.nastroj-chip:focus-visible::before {
 }
 
 @media (max-width: 480px) {
-  .nastroj-source-fields {
+  .nastroj-receiver-fields {
     grid-template-columns: minmax(0, 1fr);
   }
 
   .nastroj-panel {
     padding: 0.9rem;
+  }
+}
+
+/* Calculator pages: keep the actual calculation close to the page title. */
+.nastroje-page[data-calculator] .nastroj-tool-section {
+  padding-top: .75rem;
+}
+.nastroje-page[data-calculator] .nastroj-tool-section > .nastroj-layout {
+  margin-top: 0;
+  gap: .75rem;
+}
+.nastroje-page[data-calculator] .page-hero-band--standard,
+.nastroje-page[data-calculator] .page-hero-band-inner,
+.nastroje-page[data-calculator] .hero-band-text {
+  min-height: 0;
+  height: auto;
+}
+.nastroje-page[data-calculator] .page-hero-band-inner {
+  padding-block: .85rem;
+}
+.nastroje-page[data-calculator] .hero-band-text,
+.nastroje-page[data-calculator] .page-hero--photo {
+  gap: .25rem;
+}
+.nastroje-page[data-calculator] .hero-band-text :is(nav, h1, .page-lead) {
+  margin-block: 0;
+}
+.nastroje-page[data-calculator] .page-hero--photo h1 {
+  line-height: 1.15;
+  font-size: clamp(1.35rem, 2.1vw, 1.85rem);
+}
+.nastroje-page[data-calculator] .page-lead {
+  line-height: 1.35;
+}
+.emission-suite .emission-wide .nastroj-input-row select {
+  width: auto;
+  min-width: 5.75rem;
+}
+.nastroje-page[data-calculator] .nastroj-panel input[inputmode="decimal"] {
+  max-width: 9rem;
+}
+.nastroje-page[data-calculator] .nastroj-applet input[inputmode="decimal"] {
+  max-width: 5.5rem;
+}
+@media (min-width: 761px) {
+  [data-calculator] .nastroj-panel {
+    padding: 1rem;
+    gap: .75rem;
+  }
+  [data-calculator] .nastroj-panel :is(input:not([type="checkbox"]), select) {
+    padding: .3rem .55rem;
+    min-height: 2.25rem;
+    line-height: 1.3;
+  }
+  [data-calculator] .nastroj-mode-tabs button {
+    min-height: 2.5rem;
+    padding: .45rem .8rem;
+    line-height: 1.25;
+  }
+  [data-calculator] .emission-modes {
+    gap: .4rem;
+    margin-bottom: .65rem;
+  }
+  [data-calculator] .nastroj-form,
+  [data-calculator] .nastroj-fieldset {
+    gap: .55rem 1rem;
+  }
+  [data-calculator] .nastroj-panel .nastroj-guide-lead {
+    margin: 0;
+    line-height: 1.45;
+  }
+  [data-calculator] .nastroj-grid { gap: 1.25rem; }
+  [data-calculator] .nastroj-preset {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: .5rem;
+    padding: .4rem .5rem;
+    min-height: 2.75rem;
+  }
+  [data-calculator] .nastroj-preset-grid {
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  }
+  [data-calculator="scitani-hladin-hluku"] .nastroj-level-row { max-width: 25rem; }
+  [data-calculator="scitani-hladin-hluku"] .nastroj-level-row--timed { max-width: 31rem; }
+  [data-calculator] .nastroj-form .nastroj-add-btn { justify-self: start; }
+  [data-calculator] .nastroj-level-head { margin: 0; }
+}
+@media (min-width: 1220px) {
+  [data-calculator] .emission-modes {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  [data-calculator] .emission-modes button { padding-inline: .35rem; font-size: .9rem; }
+  .emission-suite section.nastroj-panel .nastroj-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+  .emission-suite section.nastroj-panel .nastroj-form { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .emission-suite .nastroj-form > small.emission-wide { grid-column: 1 / -1; }
+  .emission-suite .nastroj-preset-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .emission-suite .nastroj-result:has(> .nastroj-result-block:first-child + .nastroj-result-block + .nastroj-result-block) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    & > .nastroj-result-block:nth-child(2) { border: 0; padding: 0; margin: 0; }
+    & > p { grid-column: 1 / -1; }
+  }
+}
+
+/* Keep the 2:1 plan and the controls for the same scene together. */
+.nastroj-workspace, .nastroj-applet-plan {
+  display: grid;
+  min-width: 0;
+  gap: .65rem;
+  align-content: start;
+}
+.nastroj-applet-plan { gap: .4rem; }
+.nastroj-applet-summary .nastroj-result { overflow-wrap: anywhere; }
+.nastroj-applet-summary > .nastroj-result-error + .nastroj-applet-legend-wrap { grid-column: 1 / -1; }
+.nastroj-coordinate-pair, .nastroj-wall-fields, .nastroj-wall-ends, .nastroj-frequency {
+  display: grid;
+  gap: .4rem .8rem;
+  min-width: 0;
+  align-items: end;
+}
+.nastroj-coordinate-pair { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.nastroj-wall-fields > :is(p, .nastroj-wall-ends) { grid-column: 1 / -1; }
+.nastroj-wall-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; }
+.nastroj-wall-actions .nastroj-mode-tabs { margin: 0; gap: .25rem; width: auto; }
+.nastroj-wall-actions .nastroj-link-btn { margin-left: auto; }
+.nastroj-applet-card .nastroj-coordinate-pair .nastroj-field { margin: 0; }
+.nastroj-applet .nastroj-source-name { min-width: 0; }
+.nastroj-applet-card, .nastroj-applet .nastroj-source { min-width: 0; }
+@media (min-width: 540px) {
+  .nastroj-receiver-fields { grid-template-columns: auto 1fr; align-items: center; }
+  .nastroj-receiver-fields > .nastroj-coordinates,
+  .nastroj-wall-ends > .nastroj-coordinates { grid-column: auto; }
+  .nastroj-receiver-fields > .nastroj-field { display: flex; align-items: center; gap: .5rem; }
+  .nastroj-receiver-fields > .nastroj-field > span { flex: none; }
+  .nastroj-wall-fields { grid-template-columns: minmax(0, 1fr) 7rem; }
+  .nastroj-wall-ends { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; }
+  .nastroj-frequency { grid-template-columns: 10rem 1fr; align-items: center; }
+}
+@media (min-width: 761px) {
+  .nastroj-applet-summary:has(> .nastroj-applet-legend-wrap:nth-child(3)) {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1.15fr);
+    align-items: stretch;
+  }
+  .nastroj-applet .nastroj-applet-legend-wrap {
+    grid-column: auto;
+    border: 1px solid var(--border);
+    background: #f5f8fa;
+    align-content: center;
+    gap: .35rem;
+    padding: .55rem;
+  }
+  .nastroj-applet .nastroj-applet-legend {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: .15rem .3rem;
+  }
+  .nastroj-applet .nastroj-result { padding: .65rem .8rem; gap: .12rem; }
+  .nastroj-applet .nastroj-result-value { font-size: 1.7rem; }
+  .nastroj-applet .nastroj-result-meta, .nastroj-applet .nastroj-field-hint {
+    margin: 0;
+    line-height: 1.35;
+    font-size: .82rem;
+  }
+  .nastroj-applet .nastroj-applet-controls { gap: .55rem; }
+  .nastroj-applet .nastroj-applet-card { padding: .6rem; gap: .45rem; }
+  .nastroj-applet .nastroj-source-list { gap: .45rem; }
+  .nastroj-applet .nastroj-source {
+    padding: .45rem .6rem;
+    grid-template-columns: minmax(0,1fr) minmax(0, 1.3fr);
+    gap: .35rem .65rem;
+  }
+  .nastroj-source > .nastroj-source-fields { grid-column: 1 / -1; gap: .15rem .6rem; align-items: end; }
+  .nastroj-applet .nastroj-source-head { gap: .25rem; }
+  .nastroj-applet .nastroj-applet-card-head--spaced { margin: 0; padding-top: .35rem; }
+  .nastroj-applet .nastroj-applet-card-head h3 { line-height: 1.3; }
+  .nastroj-applet .nastroj-coordinates > summary, .nastroj-applet .nastroj-help > summary {
+    padding-block: .25rem; min-height: 1.8rem; font-size: .85rem; line-height: 1.35;
+  }
+  .nastroj-applet .nastroj-mode-tabs button,
+  .nastroj-applet .nastroj-applet-card .nastroj-add-btn {
+    min-height: 2.15rem; padding: .35rem .65rem; font-size: .9rem;
+  }
+  .nastroj-applet .nastroj-source .nastroj-field { gap: .1rem; }
+  .nastroj-applet .nastroj-applet-toolbar { gap: .4rem .8rem; }
+}
+@media (min-width: 1280px) {
+  [data-calculator="utlum-hluku-vzdalenost"] .nastroj-tool-section > .nastroj-layout {
+    width: min(96%, 104rem);
+    max-width: none;
+  }
+  [data-calculator] .nastroj-panel.nastroj-applet { padding: .7rem; gap: .55rem; }
+  .nastroj-workspace {
+    grid-template-columns: minmax(0,1fr) clamp(29rem, 29vw, 33rem);
+    align-items: start;
+    gap: 1rem;
+  }
+  .nastroj-applet .nastroj-applet-controls { grid-template-columns: minmax(0,1fr); }
+}
+@media (min-width: 1280px) and (min-height: 920px) {
+  .nastroj-applet-plan {
+    position: sticky;
+    top: calc(var(--site-header-offset, 8rem) + .5rem);
   }
 }
 

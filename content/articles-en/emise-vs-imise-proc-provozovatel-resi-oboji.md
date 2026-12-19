@@ -7,6 +7,7 @@ excerpt: "Emissions describe pollutants released by a source. Ambient-air concen
 author: "Ing. František Hezina"
 publishedAt: "2026-05-03"
 topic: "Emissions"
+topics: ["Dispersion studies"]
 updatedAt: "2026-11-19"
 ---
 

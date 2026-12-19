@@ -7,6 +7,7 @@ excerpt: "MŽP publishes interpretations of changes to Czech air protection requ
 author: "Ing. František Hezina"
 publishedAt: "2026-05-14"
 topic: "Emissions"
+topics: ["Dust and landfills","EIA and permitting","Legislation"]
 updatedAt: "2026-11-19"
 ---
 

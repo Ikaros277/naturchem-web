@@ -39,7 +39,8 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const href = (path: string) => localizeHref(path, locale);
   const theme = landing.heroTheme ?? getServiceHeroTheme(landing.slug);
   const photo = getAuthenticPhoto(theme);
-  const docsSection = landing.sections.find(section => /poslat|podklady|send|documents|unterlagen/i.test(section.heading ?? ""));
+  const docsSection = landing.sections.find(section => /poslat|send|unterlagen/i.test(section.heading ?? ""))
+    ?? landing.sections.find(section => /podklady|documents/i.test(section.heading ?? ""));
   const docsChecklist = locale === "cs" ? docsSection?.checklist : undefined;
   const overview = landing.sections.filter(section => section !== docsSection).slice(0, 2);
   const categorisation = locale === "cs" && landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci";

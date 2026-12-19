@@ -6,6 +6,7 @@ excerpt: "Co znamená kód 12.1 pro otevřené deponie, jaká plocha rozhoduje a
 author: "Ing. František Hezina"
 publishedAt: "2026-06-24"
 topic: "Pracovní prostředí"
+topics: ["Prašnost a deponie","Emise","EIA a povolování"]
 heroImage: "/uploads/fcb8f524-381e-4c0a-baf5-3fe088f9d036.webp"
 updatedAt: "2026-11-19"
 ---

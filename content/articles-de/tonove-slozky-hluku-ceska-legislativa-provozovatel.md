@@ -6,6 +6,7 @@ excerpt: "Ein deutlich wahrnehmbarer Ton kann Maschinen oder Lüftungen auch bei
 author: "NATURCHEM"
 publishedAt: "2026-07-07"
 topic: "Legislation"
+topics: ["Lärm und Vibration"]
 heroImage: "/uploads/0ee63946-ea53-49b5-9635-170da9c81ee7.webp"
 updatedAt: "2026-11-19"
 ---

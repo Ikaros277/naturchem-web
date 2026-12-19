@@ -7,6 +7,7 @@ excerpt: "A landfill, collection site or waste-treatment installation has requir
 author: "Ing. František Hezina"
 publishedAt: "2026-04-09"
 topic: "Emissions"
+topics: ["Dust and landfills","EIA and permitting"]
 updatedAt: "2026-11-19"
 ---
 

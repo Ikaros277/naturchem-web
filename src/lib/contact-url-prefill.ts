@@ -21,15 +21,26 @@ function queryParam(value: string | null): string {
   }
 }
 
+// Short labels used in Poradna and in links readers may have saved.
+const articleServiceAliases = new Map<string, ContactServiceOption>([
+  ["Měření hluku", "Měření hluku a akustika"],
+  ["Pracovní prostředí", "Měření pracovního prostředí"],
+  ["Povolení provozu", "Povolení provozu zdroje"]
+]);
+
+function serviceName(value: string) {
+  return articleServiceAliases.get(value) ?? value;
+}
+
 /** Reads contact-form prefill values from a query string on the client. */
 export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
   const raw = search.startsWith("?") ? search.slice(1) : search;
   const params = new URLSearchParams(raw);
-  const serviceParam = queryParam(params.get("service"));
+  const serviceParam = serviceName(queryParam(params.get("service")));
   const sectorParam = queryParam(params.get("sector"));
   const extraParam = queryParam(params.get("services"));
   const extraServices = extraParam
-    ? extraParam.split(",").map((s) => s.trim()).filter(Boolean)
+    ? extraParam.split(",").map((s) => serviceName(s.trim())).filter(Boolean)
     : [];
   const initialServices = resolveContactServices(serviceParam, sectorParam, extraServices);
   const categoryParam = queryParam(params.get("category"));
@@ -38,7 +49,8 @@ export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
     : initialServices.length > 0
       ? resolveInquiryCategory(initialServices)
       : undefined;
-  const messageParam = queryParam(params.get("message")).trim().slice(0, 1000);
+  // URLSearchParams has decoded the message already. Preserve literal "+" and "%".
+  const messageParam = (params.get("message") ?? "").trim().slice(0, 1000);
   const initialMessage = messageParam
     ? messageParam
     : sectorParam

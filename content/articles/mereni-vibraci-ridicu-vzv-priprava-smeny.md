@@ -9,6 +9,7 @@ status: "published"
 publishedAt: "2026-10-19"
 updatedAt: "2026-11-19"
 topic: "Pracovní prostředí"
+topics: ["Hluk a vibrace"]
 heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
 ---
 

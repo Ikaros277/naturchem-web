@@ -7,6 +7,7 @@ excerpt: "Eine Anforderung der tschechischen Gesundheitsbehörde KHS kann Arbeit
 author: "Ing. František Hezina"
 publishedAt: "2026-01-19"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 updatedAt: "2026-11-19"
 ---
 

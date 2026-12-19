@@ -28,7 +28,7 @@ export const NASTROJE_HUB = {
     "Zorientujte se v povinnostech provozovatele, přepočítejte výsledky měření nebo porovnejte vliv zdrojů hluku.",
   metaTitle: "Odborné nástroje pro ekology a technology",
   metaDescription:
-    "Průvodce povinnostmi, přepočet emisí na referenční O₂, sčítání hladin hluku, útlum se vzdáleností a bariérou a čtení měřicího protokolu."
+    "Průvodce povinnostmi, emisní kalkulačky, sčítání hladin hluku, útlum se vzdáleností a bariérami a čtení měřicího protokolu."
 } as const;
 
 /** Existing duty guides already live on production. */
@@ -66,8 +66,8 @@ export const NASTROJE: NastrojCard[] = [
   {
     id: "prepocet-o2",
     href: "/nastroje/prepocet-o2",
-    title: "Přepočet koncentrace na referenční O₂",
-    excerpt: "Suchý plyn, převod ppm na mg/m³, volitelný hmotnostní tok a roční emise.",
+    title: "Emisní kalkulačky",
+    excerpt: "Přepočty O₂, ppm a podmínek A/B/C, průtok, roční emise, bilance VOC a energie paliv.",
     badge: "Emise",
     accent: "measurement",
     icon: "emise",
@@ -99,8 +99,8 @@ export const NASTROJE: NastrojCard[] = [
   {
     id: "utlum-hluku-vzdalenost",
     href: "/nastroje/utlum-hluku-vzdalenost",
-    title: "Útlum hluku: vzdálenost a bariéra",
-    excerpt: "Více zdrojů, měřicí místo a volitelná bariéra v plánu.",
+    title: "Útlum hluku: vzdálenost a bariéry",
+    excerpt: "Porovnejte více zdrojů a bariér v plánu po metrech. Zvolte materiál nebo vlastní Rw.",
     badge: "Model hluku",
     accent: "studies",
     icon: "hlukova-studie",

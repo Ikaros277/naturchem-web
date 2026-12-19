@@ -6,6 +6,7 @@ excerpt: "Demolition, earthworks and site traffic can affect neighbouring proper
 author: "Ing. František Hezina"
 publishedAt: "2026-07-02"
 topic: "Legislation"
+topics: ["Dust and landfills","Public health, environment agency and authorities"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_53_57.webp"
 updatedAt: "2026-11-19"
 ---

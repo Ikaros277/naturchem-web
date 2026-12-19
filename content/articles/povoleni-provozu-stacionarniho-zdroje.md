@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 status: "published"
 publishedAt: "2026-08-06T00:00:00.000Z"
 topic: "EIA a povolování"
+topics: ["Rozptylové studie"]
 heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-2-.webp"
 updatedAt: "2026-11-19"
 ---

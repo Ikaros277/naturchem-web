@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-05-20"
 updatedAt: "2026-11-19"
 topic: "EIA a povolování"
+topics: ["KHS, ČIŽP a úřady"]
 ---
 
 ## Změna zařízení a stávající povolení

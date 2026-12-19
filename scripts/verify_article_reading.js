@@ -15,6 +15,7 @@ const { renderArticleMarkdown } = load(path.join(root, 'src/components/ArticleMa
 const { articleOutlineMode, parseArticleHeadingIds, parseArticleHeadingAliases } = load(path.join(root, 'src/lib/article-reading.ts'));
 const { ArticleReadingLayout } = load(path.join(root, 'src/components/ArticleReadingLayout.tsx'));
 const { getRelatedServicesForArticle } = load(path.join(root, 'src/lib/poradna-service-links.ts'));
+const { readContactUrlPrefill } = load(path.join(root, 'src/lib/contact-url-prefill.ts'));
 for (const file of ['src/components/ArticleMarkdown.tsx','src/components/ArticleReadingLayout.tsx','src/lib/article-reading.ts']) {
   const source = fs.readFileSync(path.join(root,file),'utf8');
   assert.doesNotMatch(source, /["']use client["']|useEffect\(|next\/link|dangerouslySetInnerHTML/, 'Keep the reader entirely server rendered: ' + file);
@@ -142,6 +143,14 @@ for (const [locale, folder] of [['cs','articles'],['en','articles-en'],['de','ar
     assert.equal(text(html),text(original),'Do not change or hide source article text: ' + file);
     const hrefs = value => [...value.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m=>m[1]);
     assert.deepEqual(hrefs(html),hrefs(original),'Preserve all source and service links: ' + file);
+    for (const href of hrefs(html)) {
+      if (!href.includes('kontakt') || !href.includes('service=')) continue;
+      const target = new URL(href.replaceAll('&amp;', '&'), 'https://www.naturchem.cz');
+      if (!['www.naturchem.cz', 'naturchem.cz'].includes(target.hostname) ||
+          !/^\/(?:en\/|de\/)?kontakt\/?$/.test(target.pathname) || !target.searchParams.has('service')) continue;
+      const primary = new URLSearchParams({service: target.searchParams.get('service')});
+      assert.ok(readContactUrlPrefill(primary.toString()).initialServices.length, 'Unknown inquiry service: ' + file + ' ' + href);
+    }
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
     assert.equal(new Set(ids).size,ids.length,'Unique anchors: ' + file);
     for (const heading of result.headings) assert.equal(ids.filter(id=>id===heading.id).length,1);

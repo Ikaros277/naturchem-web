@@ -56,12 +56,8 @@ export async function ServicePage(props: ServicePageProps) {
     .slice(0, 2);
   const contactServiceValue = props.contactService || serviceMeta?.contactService || props.title;
   const contactCta = serviceMeta?.contactCta ?? ctaCopy.contactSubmitCta;
-  const contactPath = contactUrl(contactServiceValue);
   const contactMessage = searchSupport?.contactMessage ?? inquiryIntent?.contactMessage;
-  const contextualContact = contactMessage
-    ? contactPath.replace("#", `&message=${encodeURIComponent(contactMessage)}#`)
-    : contactPath;
-  const quickContactHref = link(contextualContact);
+  const quickContactHref = link(contactUrl(contactServiceValue, contactMessage));
   const sectorMetaByHref = new Map(sectors.map((s) => [s.href, s]));
   const sectorCrossLinks = relatedSectorsForService(bareSlug);
   const seoLandingLinks = await getSeoLandingsForService(`/sluzby/${bareSlug}`, locale, 3);

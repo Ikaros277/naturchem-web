@@ -1,5 +1,5 @@
 import type { Locale } from "@/lib/i18n/locales";
-import { articleContentVersion } from "@/lib/article-content-version";
+import { articleContentVersion, articleListingVersion } from "@/lib/article-content-version";
 
 export type PoradnaSearchIndexEntry = {
   slug: string;
@@ -11,5 +11,5 @@ export function poradnaSearchIndexUrl(locale: Locale): string {
 }
 
 export function poradnaListingIndexUrl(locale: Locale): string {
-  return `/search/poradna-listing-${locale}.json?v=${articleContentVersion}`;
+  return `/search/poradna-listing-${locale}.json?v=${articleListingVersion}`;
 }

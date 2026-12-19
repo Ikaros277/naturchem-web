@@ -16,6 +16,20 @@ import { company } from "@/lib/site";
 import { getAttachmentError } from "@/lib/attachment-validation";
 import { TurnstileField } from "@/components/TurnstileField";
 
+const examples: Partial<Record<ContactServiceOption, string>> = {
+  "Měření hluku a akustika": "Například: Potřebujeme změřit hluk z nové vzduchotechniky v Táboře. V provozu je i v noci.",
+  "Hlukové studie": "Například: Projektujeme výrobní halu poblíž obytné zástavby. Potřebujeme posoudit hluk z dopravy a chlazení.",
+  "Rozptylové studie": "Například: Rozšiřujeme lakovnu a potřebujeme posoudit vliv nového výduchu na okolí.",
+  "Měření vibrací": "Například: Chceme změřit vibrace při práci s bruskou a při jízdě na vysokozdvižném vozíku.",
+  "Měření mikroklimatu": "Například: U montážních stolů je po výměně vzduchotechniky průvan.",
+  "Měření pracovního prostředí": "Například: Zavádíme druhou směnu ve svařovně. Potřebujeme podklady pro kategorizaci prací.",
+  "Kolaudační měření": "Například: V únoru předáváme sklad v Písku. V příloze posílám požadavky na měření.",
+  "Měření nové haly": "Například: Hala je hotová, stroje se teprve montují. Která měření už můžeme objednat?",
+  "Měření emisí": "Například: Potřebujeme změřit emise ze dvou kotlů. Přikládám poslední protokol.",
+  "Povolení provozu zdroje": "Například: Měníme technologii lakovny a potřebujeme připravit změnu povolení.",
+  "Imisní a hlukové dopady záměrů": "Například: Zvyšujeme kapacitu areálu. Potřebujeme posoudit hluk a vliv dopravy na ovzduší."
+};
+
 type Status = "idle" | "loading" | "success" | "error";
 
 type Props = {
@@ -261,7 +275,10 @@ export function ContactForm({
                 required
                 maxLength={10000}
                 defaultValue={initialMessage}
-                placeholder={t.messagePlaceholder}
+                placeholder={locale === "cs"
+                  ? (selectedServices.length === 1 && examples[selectedServices[0]]) ||
+                    "Popište prosím provoz, místo a to, s čím potřebujete pomoci."
+                  : t.messagePlaceholder}
               />
             </label>
           </p>

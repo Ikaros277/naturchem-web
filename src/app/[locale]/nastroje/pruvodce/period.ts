@@ -83,6 +83,7 @@ export function resolveGuide(hash: string, date: string) {
   if (result && !preparationOnly && approvalCases.has(id) && (id !== "svetloVenku" || path.includes("kolaudace")) && (year2027 || date >= "2026-12-01")) {
     result = {
       ...result,
+      sources: id === "svetloVenku" ? [...result.sources, year2027 ? "building2027" : "building"] : result.sources,
       dutiesTitle: result.dutiesTitle ?? "Doklady ke kolaudaci",
       duties: [...(result.duties ?? []), [
         "Kdy doklady předložit",

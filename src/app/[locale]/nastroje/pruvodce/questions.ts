@@ -277,6 +277,7 @@ export const questions: Record<string, Question> = {
   rozptyl: {
     title: "Proč řešíte rozptylovou studii?",
     options: [
+      option("rozptylZadani", "Potřebujeme zpracovat studii pro náš záměr", "Máme zadání nebo potřebujeme upřesnit rozsah"),
       option("subRozptyl", "Jako subdodávku podle zadání projektanta nebo zpracovatele EIA"),
       option("rozptylZakon", "Kvůli povolení nebo změně zdroje"),
       option("priprava", "Pro výběr varianty projektu"),
@@ -302,12 +303,12 @@ export const questions: Record<string, Question> = {
     ]
   },
   kolaudace: {
-    title: "Jaké podklady požaduje úřad?",
+    title: "Co potřebujete doložit ke kolaudaci?",
     options: [
       option("kolaudaceHluk", "Hluk technologie u sousedních domů"),
       option("kolaudaceSvetlo", "Osvětlení pracovišť"),
       option("kolaudaceMereni", "Více měření nebo mám seznam podmínek"),
-      option("kolaudaceNevim", "Žádné zadání zatím nemáme")
+      option("kolaudaceNevim", "Nevíme, která měření jsou potřeba")
     ]
   },
   chemie: {

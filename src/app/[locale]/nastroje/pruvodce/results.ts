@@ -130,8 +130,8 @@ export function getService(key: Service) {
 }
 
 // Do not pass answers, permit status, address or contact data to the form URL.
-export function enquiryLink(result: Guidance) {
-  const base = contactUrl(result.service ? routing[result.service][1] : "Jiný požadavek");
+export function enquiryLink(result: Guidance, selectedService?: ContactServiceOption) {
+  const base = contactUrl(result.service ? routing[result.service][1] : selectedService ?? "Jiný požadavek");
   return localizeHref(base.replace("#", "&from=pruvodce#"), "cs");
 }
 
@@ -265,16 +265,16 @@ export const results: Record<string, Guidance> = {
     title: "Jak využít protokol při kategorizaci",
     rule: commonHeat,
     action: "V protokolu ověřte, jaké činnosti, délky expozice a pracovní režimy zahrnuje. Závěr pro teplo posuďte společně s ostatními faktory práce.",
-    docs: "Protokol, popis profesí, přijatá opatření a současné zařazení práce.",
+    docs: "Protokol, popis profesí, přijatá opatření a případné dosavadní zařazení práce.",
     service: "teplo", offer: "Porovnáme podklady s dnešními podmínkami. Pokud některá část směny chybí, navrhneme cílené doplnění.", sources: ["category","heat","factors"]
   },
   teploZmena: {
-    answer: "Zkontrolujte, zda původní měření stále platí",
-    offer: "Projdeme původní výsledky a zaměříme se na místa, kde se změnila práce nebo zdroje tepla.",
+    answer: "Porovnejte tepelnou zátěž před změnou a po ní",
+    offer: "Projdeme s Vámi změny práce a zdrojů tepla. Podle dostupných podkladů navrhneme, co potřebujete změřit.",
     title: "Přehodnocení po změně práce v horku",
     rule: "Po změně technologie, fyzické náročnosti nebo délky práce u zdroje tepla mohou původní výsledky popisovat jiné podmínky, než jaké mají zaměstnanci dnes.",
     action: "Porovnejte stav před změnou a po ní. Ověřte, zda se změnila expozice a je nutné upravit opatření nebo kategorizaci. Pokud má změna vliv na zařazení do druhé rizikové, třetí nebo čtvrté kategorie, podejte bezodkladně žádost příslušnému orgánu ochrany veřejného zdraví.",
-    docs: "Dosavadní protokol a rozhodnutí, datum změny a nový časový průběh směny.",
+    docs: "Datum změny, původní a nový průběh směny, případné dřívější protokoly a rozhodnutí.",
     service: "teplo", sources: ["category","heat","risk"]
   },
   ochrana: {
@@ -322,8 +322,8 @@ export const results: Record<string, Guidance> = {
     answer: "U každého rizika sledujte dobu, po kterou působí",
     title: "Několik rizik během jedné směny",
     rule: "U každého rozhodujícího faktoru potřebujete znát míru a dobu expozice v charakteristické směně.",
-    action: "Například u broušení zaznamenejte dobu práce s nářadím, pobyt u hlučných strojů i dobu v prašném prostředí. Tyto časy se mohou překrývat. U každého faktoru ověřte, zda stávající protokol odpovídá současnému provozu.",
-    docs: "Přehled činností s délkou trvání, používané stroje a materiály, délka a střídání směn, ochranná opatření a protokoly.",
+    action: "Například u broušení zaznamenejte dobu práce s nářadím, pobyt u hlučných strojů i dobu v prašném prostředí. Tyto časy se mohou překrývat. Pokud už máte protokoly, ověřte, které činnosti zachycují.",
+    docs: "Přehled činností s délkou trvání, používané stroje a materiály, délka a střídání směn, ochranná opatření a případné protokoly.",
     service: "prace", offer: "Navrhneme společný termín pro měření hluku, vibrací nebo prašnosti podle průběhu směny.", sources: ["category","factors"]
   },
   kategorieJine: {
@@ -340,7 +340,7 @@ export const results: Record<string, Guidance> = {
     title: "Rozsah měření pracovního prostředí",
     rule: "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce proto začněte tím, čemu je zaměstnanec vystaven a po jakou část směny.",
     action: "Sestavte přehled profesí a běžných operací. Zahrňte i údržbu, čištění a zásobování, pokud jsou součástí práce. K němu přiřaďte dostupná měření.",
-    docs: "Průběh směny, používané látky a stroje, hygienické podmínky a dosavadní kategorizace.",
+    docs: "Průběh směny, používané látky a stroje, hygienické podmínky a případné dřívější hodnocení.",
     service: "prace", sources: ["risk","category","factors"]
   },
   hlukPrace: {
@@ -403,7 +403,7 @@ export const results: Record<string, Guidance> = {
     title: "Prach, aerosoly a dýmy na pracovišti",
     rule: "Pro posouzení expozice je důležité složení materiálu a způsob, jakým prach nebo dým vzniká. Měření na výduchu popisuje emise ven, nikoli expozici pracovníka.",
     action: "Ke každé operaci přiřaďte materiál, povrchovou úpravu, spotřební materiál a dobu práce s odsáváním i bez něj.",
-    docs: "Druhy materiálů, operace, délka práce, odsávání a dosavadní protokoly.",
+    docs: "Druhy materiálů, operace, délka práce, odsávání a případné protokoly.",
     service: "prace", sources: ["risk","substances","factors"]
   },
   vypary: {
@@ -461,12 +461,12 @@ export const results: Record<string, Guidance> = {
     service: "povoleni", enquiry: "Prověření zařazení zdroje a povolení provozu", airGuide: true, sources: ["air","operator","permits"]
   },
   zmenaZdroje: {
-    answer: "Ještě před úpravou porovnejte nový provoz s povolením",
+    answer: "Před změnou technologie ověřte zařazení zdroje",
     offer: "Porovnáme obě varianty technologie a připravíme podklady pro případnou změnu povolení.",
     title: "Změna technologie nebo kapacity",
     rule: "Změna může zasáhnout do zařazení zdroje, rozsahu povolení i požadavků na rozptylovou studii. Rozhodující je také dopad na emise a napojení výduchů.",
-    action: "Porovnejte povolený, skutečný a navrhovaný stav. Ještě před realizací projednejte potřebnou změnu s příslušným úřadem.",
-    docs: "Platné rozhodnutí, popis změny, kapacity před a po změně, paliva a emise.",
+    action: "Porovnejte současnou a plánovanou kapacitu, paliva, suroviny a výduchy. Pokud máte povolení, vyznačte rozdíly oproti schválenému stavu. S příslušným úřadem si předem vyjasněte, zda je potřeba nové povolení nebo změna stávajícího.",
+    docs: "Popis změny, kapacity před a po změně, paliva, emise a případná rozhodnutí.",
     service: "povoleni", airGuide: true, sources: ["air","permits","terms"]
   },
   mereni: {
@@ -593,12 +593,12 @@ export const results: Record<string, Guidance> = {
     service: "eia", sources: ["scope","annex","eia"]
   },
   eiaZmena: {
-    answer: "Vyčíslete, o kolik se provoz rozroste",
+    answer: "Porovnejte původní záměr s navrhovanou změnou",
     offer: "Porovnáme současný provoz s návrhem a prověříme dopady změny na okolí.",
     title: "Rozšíření provozu nebo změna záměru",
     rule: "U změn zákon rozlišuje například rozsah samotného navýšení, nové technologie a možnost významných negativních vlivů. Dřívější závěr pro původní záměr nemusí pokrýt novou variantu.",
-    action: "Uveďte kapacitu před změnou, přírůstek i výslednou kapacitu. Porovnejte vlivy provozu a dopravy v obou stavech včetně změn umístění.",
-    docs: "Původní rozhodnutí a stanoviska, situace obou stavů a přehled změn.",
+    action: "Uveďte kapacitu před změnou i po ní. Pokud zůstává stejná, popište například změnu technologie, umístění nebo dopravních tras. Porovnejte vlivy obou variant na okolí.",
+    docs: "Situace obou stavů, přehled změn a případná původní rozhodnutí a stanoviska.",
     service: "eia", sources: ["scope","annex"]
   },
   eiaMaly: {
@@ -658,7 +658,7 @@ export const results: Record<string, Guidance> = {
   subHluk: {
     answer: "Určete, která zařízení mohou běžet současně",
     offer: "Zpracujeme hlukovou studii pro dohodnuté varianty projektu, včetně denního a nočního provozu podle zadání.",
-    title: "Hluková studie jako subdodávka",
+    title: "Hluková studie pro projekt",
     rule: "Potřebné vstupy se liší podle toho, zda posuzujete stavbu, běžný provoz, dopravu nebo jejich kombinaci. U každé varianty záleží také na denním a nočním režimu.",
     action: "Do výkresu zakreslete polohu zdrojů a nejbližší zástavbu. Rozlište denní a noční chod zařízení. U dodavatelů ověřte, pro jaký výkon stroje platí uvedené akustické údaje.",
     docs: "Situace a řezy, výšky a umístění zdrojů, technické listy, provozní časy a doprava.",
@@ -689,7 +689,7 @@ export const results: Record<string, Guidance> = {
     title: "Technické přílohy k dokumentaci",
     rule: "Potřebný obsah se liší podle stupně projektu a řízení. Pro oznámení záměru a pro dokumentaci EIA se může lišit i podrobnost hodnocení vlivů.",
     action: "Vyznačte části, které má dodat náš tým. Přiložte zadání hlavního zpracovatele a uveďte, které varianty a podklady už byly odsouhlaseny.",
-    docs: "Osnova dokumentace, výzva úřadu, verze projektu, požadovaný formát a termín.",
+    docs: "Osnova dokumentace, případná výzva úřadu, verze projektu, požadovaný formát a termín.",
     service: "priloha", sources: ["eia","documentation"]
   },
   rozptylZakon: {

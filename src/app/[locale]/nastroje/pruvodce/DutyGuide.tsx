@@ -73,7 +73,7 @@ const requests = {
 } satisfies Record<NonNullable<Guidance["service"]>, string>;
 
 function Request({ result, draft, label, primary = false }: { result: Guidance; draft: GuideDraft; label: string; primary?: boolean }) {
-  return <Link prefetch={false} href={enquiryLink(result)} className={primary ? styles.cta : undefined}
+  return <Link prefetch={false} href={enquiryLink(result, draft.services[0])} className={primary ? styles.cta : undefined}
     onClick={event => {
       if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       leaveGuide(draft);
@@ -402,6 +402,7 @@ export function DutyGuide() {
                 {start && <p className={styles.intro}>{limited
                   ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
                   : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
+                {followUp?.returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
                 {!followUp && question?.help && <p className={styles.intro}>{question.help}</p>}
               </header>
             )}
@@ -456,13 +457,17 @@ export function DutyGuide() {
                           className={start && icon ? styles.help : styles.option}>{contents}</button>
                       );
                     })}
+                    {followUp?.returnLabel && <button type="button" className={styles.option} onClick={back}>
+                      <span className={styles.words}><strong>{followUp.returnLabel}</strong></span>
+                      <span className={styles.arrow}><Arrow back /></span>
+                    </button>}
                   </div>
                 </div>
                 {path.length > 0 && (
                   <aside className={styles.rescue}>
                     <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>
                     <h2>Jak vybrat odpověď</h2>
-                    <p>{helpFor(path)}</p>
+                    <p>{followUp?.returnLabel ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení." : helpFor(path)}</p>
                     <Request result={results.konzultace} label="Upřesnit zadání s námi" draft={prepareDraft(results.konzultace, labels, [],
                       year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     <Link prefetch={false} href="/sluzby/">Přehled všech služeb</Link>

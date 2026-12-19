@@ -21,6 +21,10 @@ const { leaveGuide, takeGuideDraft } = load(path.resolve(__dirname, "../src/lib/
 function verifyBrief(state) {
   const { result, graph, path: steps } = state;
   const groups = sectionsFor(steps, result);
+  if (steps[0] === "prace" && !/-(zkusebni|stavba|overit)$/.test(steps.at(-1))) {
+    const references = result.sources.map(key => sources[key].label);
+    assert.doesNotMatch(JSON.stringify([result, groups, references]), /stavb|staveniš|stavebn|kolaudac/i, steps.join("/"));
+  }
   if (!result.service && !result.enquiry) {
     assert.equal(groups.length, 0);
     return;
@@ -33,7 +37,12 @@ function verifyBrief(state) {
   assert.ok(draft.message.length < 4000 && !draft.message.includes("undefined"));
   assert.ok(draft.services.every(isValidContactService));
   assert.equal(new Set(draft.services).size, draft.services.length);
-  assert.equal(draft.services[0], new URL(enquiryLink(result), "https://www.naturchem.cz").searchParams.get("service"));
+  const target = new URL(enquiryLink(result, draft.services[0]), "https://www.naturchem.cz");
+  assert.equal(draft.services[0], target.searchParams.get("service"));
+  leaveGuide(draft);
+  const received = takeGuideDraft(target.search);
+  assert.deepEqual(received?.initialServices, draft.services, steps.join("/"));
+  assert.equal(received?.initialMessage, draft.message);
   for (const detail of options) {
     assert.ok(detail.advice && detail.topic && draft.message.includes(detail.label));
     if (detail.service) assert.ok(draft.services.includes(routing[detail.service][1]));
@@ -42,7 +51,8 @@ function verifyBrief(state) {
 }
 for (const [, value] of Object.values(routing)) assert.notEqual(value, "Jiný požadavek");
 const example = route => verifyBrief(resolveGuide(route, "2026-12-16"));
-assert.match(example("prace/vibrace/ruce/ruce-protokol").message, /starší protokol/);
+assert.match(example("prace/vibrace/ruce/ruce-protokol").message, /Máme protokol/);
+assert.doesNotMatch(example("prace/vibrace/ruce/ruce-protokol").message, /starší protokol/);
 assert.match(example("prace/vibrace/ruce/ruce-nova").message, /Zavádíme novou práci/);
 assert.doesNotMatch(example("emise/mereni/mereni-protokol").message, /starší protokol/);
 assert.match(example("2027/emise/zdrojRok/bezPovoleni").message, /2027/);
@@ -66,7 +76,54 @@ function visibleOptions(key, options) {
   }
   const shown = menu.flatMap(o => o.followUp?.items ?? [o]);
   assert.deepEqual(shown.map(o => o.next).sort(), options.map(o => o.next).sort(), key);
+  if (options.some(o => o.next === key + "-zkusebni" || o.next === key + "-stavba")) {
+    assert.doesNotMatch(questions[key].title, /stavb|zkušebn/i, key);
+    const special = menu.at(-1);
+    assert.match(special.label, /zkušební provoz stavby/i);
+    assert.match(special.followUp.returnLabel, /běžný provoz/);
+    assert.ok(special.followUp.items.some(o => o.next === key + "-overit"));
+    for (const card of menu.slice(0,-1)) assert.doesNotMatch(card.label, /stavb|zkušebn/i, key);
+  }
   return shown;
+}
+const workStart = "prace/kategorie/kategorieVic/kategorieNova";
+for (const date of ["2026-12-19", "2027-01-01", "2027-12-31"]) {
+  const view = path => resolveGuide(path, date);
+  const question = view(workStart).question;
+  assert.match(question.title, /Začali už zaměstnanci/);
+  const options = choiceMenu("kategorieNova", question.options);
+  assert.deepEqual(options.slice(0, 3).map(o => o.next), ["kategorieNova-priprava","kategorieNova-bezi","kategorieNova-bezny"]);
+  for (const option of options.slice(0, 3)) {
+    const state = view(workStart + "/" + option.next);
+    assert.equal(state.result.service, "prace");
+    const fields = sectionsFor(state.path, state.result);
+    assert.ok(fields[0].options.some(o => o.service === "teplo"));
+    assert.doesNotMatch(JSON.stringify([state.result, fields, verifyBrief(state)]), /stavb|staveniš|kolaudac|výkres|půdorys/i);
+    assert.match(state.result.duties.flat().join(" "), /30 kalendářních/);
+  }
+  assert.match(view(workStart + "/kategorieNova-priprava").result.action, /pájení/);
+  assert.match(view(workStart + "/kategorieNova-bezi").result.action, /slévárně/);
+  assert.match(view(workStart + "/kategorieNova-zkusebni").result.rule, /jeden rok/);
+  assert.match(view(workStart + "/kategorieNova-overit").result.answer, /ověřte/);
+  for (const path of ["uvnitr/teploBez","uvnitr/teploTeplomer","venku/teploVenku"]) {
+    const prefix = "prace/teplo/horko/" + path;
+    assert.ok(!view(prefix).question.options.some(o => o.next === "vysledekPrace" || o.next.endsWith("-protokol")));
+    assert.ok(view(prefix + "/vysledekPrace/prvni/prvni-bezny").invalid);
+  }
+  assert.doesNotMatch(view("projekt/hlukProjekt/subHluk").result.title, /subdodáv/);
+  assert.match(view("projekt/studie/subHluk").result.title, /subdodáv/);
+  assert.match(view("vyzva/vyzvaProjekt/rozptyl/rozptylZadani").result.action, /výzvě/);
+  assert.match(view("vyzva/kolaudace/kolaudaceNevim").result.action, /výzvy/);
+  assert.match(view("emise/povoleni/zmenaZdroje").result.action, /Pokud máte povolení/);
+  assert.match(view("emise/povoleni/kontrolaPovoleni/zmenaZdroje").result.answer, /svého povolení/);
+  const transfer = view("soubeh/prevzeti");
+  for (const choice of [undefined, ...sectionsFor(transfer.path,transfer.result)[0].options]) {
+    const draft = prepareDraft(transfer.result, [], choice ? [choice] : [], transfer.year2027);
+    assert.equal(draft.services[0], choice ? routing[choice.service][1] : "Jiný požadavek");
+    leaveGuide(draft);
+    const url = new URL(enquiryLink(transfer.result, draft.services[0]), "https://www.naturchem.cz");
+    assert.deepEqual(takeGuideDraft(url.search)?.initialServices, draft.services);
+  }
 }
 assert.deepEqual(choiceMenu("start", questions.start.options).slice(0, 3).map(o => o.next), ["prace", "stavba", "emise"]);
 for (const date of ["2026-12-16", "2027-01-01"]) {
@@ -147,6 +204,12 @@ function walk(hash, date, path = []) {
   assert.deepEqual(state.path, path);
   if (state.result) {
     verifyBrief(state);
+    if (/-(zkusebni|stavba|overit)$/.test(path.at(-1))) {
+      assert.doesNotMatch(JSON.stringify(state.result), /30 kalendářních|do 10 dnů/, hash);
+    }
+    if (path.at(-1) === "bezPovoleni") {
+      assert.doesNotMatch(JSON.stringify(state.result), /v povolení|podle (Vašeho )?povolení|platné rozhodnutí/i, hash);
+    }
     assert.ok(!state.result.airGuide && state.result.answer && state.result.action && state.result.docs, hash);
     for (const ref of state.result.sources) assert.ok(sources[ref]?.href, ref);
     return 1;
@@ -222,8 +285,12 @@ for (const date of ["2026-12-15", "2027-01-01", "2027-04-01", "2027-12-31"]) {
       assert.ok(isValidContactService(url.searchParams.get("service")), hash);
     }
   }
-  assert.doesNotMatch(resolveGuide("prace/svetloVenku", date).result.duties?.flat().join(" ") || "", /kolaudaci/);
-  assert.match(resolveGuide("stavba/kolaudace/svetloVenku", date).result.duties.flat().join(" "), /kolaudaci/);
+  const ramp = resolveGuide("prace/svetloVenku", date);
+  assert.deepEqual(ramp.result.sources, ["lighting"]);
+  assert.doesNotMatch(ramp.result.duties?.flat().join(" ") || "", /kolaudaci/);
+  const approval = resolveGuide("stavba/kolaudace/svetloVenku", date);
+  assert.deepEqual(approval.result.sources, ["lighting", approval.year2027 ? "building2027" : "building"]);
+  assert.match(approval.result.duties.flat().join(" "), /kolaudaci/);
 }
 const permitPath = "emise/povoleni/kontrolaPovoleni/zdrojRok";
 for (const [option, service, pattern] of [

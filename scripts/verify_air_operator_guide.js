@@ -474,4 +474,189 @@ for (const source of allSources) for (const stage of stages) for (const permit o
   contexts++;
 }
 assert.ok(checkedProjects >= 165, "eligible catalogue rows tested as proposals: " + checkedProjects);
+// The new snapshot must not re-open the general 2026 engine for 2027 projects.
+{
+  const { operatingReport2027 } = load(path.resolve(__dirname, "../src/lib/air-operator-rules.ts"));
+  const { operatingHref2027 } = load(path.resolve(__dirname, "../src/lib/air-regulation-sources.ts"));
+  const source = code => ({ code, label: code, basis: "permit", operation2027: true });
+  const matrix = {
+    "2.8": { sludge: "TOC 50", glass: "TOC 50", dust: "TZL 20" },
+    "2.9": { vent: "TZL 5", process: "TZL 10", volatile: "TOC 50" },
+    "4.6.1": { small: "TZL 100", large: "TZL 20" },
+    "4.7": { lead: "TZL 10", other: "TZL 50" },
+    "4.8.1": { large: "TZL 20", small: "TZL 50", sulfur: "SO₂ 400", oxide: "NOₓ 400", carbon: "CO 800" },
+    "4.12:0": { dry: "TZL 20", nitric: "NOₓ 1500", hcl: "HCl 10" },
+    "4.12:1": { sulfur: "SO₂ 20", nitric: "NOₓ 650", hcl: "HCl 10", hf: "HF 5" },
+    "7.17": { dust: "TZL 50", so2: "SO₂ 1700", nox: "NOₓ 700" },
+    "7.18": { grain: "TZL 10", ethanol: "TOC 50", stillage: "TOC 25" }
+  };
+  function exercise(code, values = {}, date = "2027-01-01") {
+    const input = source(code);
+    const answers = { stage: "running", permitPresence: "yes" };
+    for (;;) {
+      const q = nextDutyQuestion(input, answers);
+      if (!q) break;
+      assert.ok(!Object.hasOwn(answers, q.field), code + " duplicate " + q.field);
+      const value = values[q.field] ?? ({ controlProcess: "no", parameterInterval: "no", hours500: "over", tocTreatment: "no" })[q.field]
+        ?? q.options?.[0].value ?? "2000000";
+      if (q.options) assert.ok(q.options.some(o => o.value === value), code + " " + q.field);
+      answers[q.field] = value;
+    }
+    const cards = operatingReport2027(input, answers, date);
+    assert.ok(cards.length, code);
+    for (const card of cards) for (const ref of card.sources) assert.doesNotMatch(operatingHref2027(ref), /sb\/2012\/\d+\/2026-/);
+    return cards;
+  }
+  for (const code of annexSourceCodes) {
+    exercise(code);
+    for (const context of [{ operatingScope: "missing" }, { operatingScope: "multiple" }, { permit: "specific" },
+      { permit: "integrated" }, { permit: "unknown" }, { operatingScope: "change" }])
+      assert.deepEqual(exercise(code, context).map(c => c.state), ["review"]);
+  }
+  for (const [key, choices] of Object.entries(matrix)) {
+    const [code, annexVariant] = key.split(":");
+    for (const [operationRow, number] of Object.entries(choices)) {
+      const detail = { operationRow, annexVariant };
+      const [limit, period] = exercise(code, detail);
+      assert.equal(limit.headline, number + " mg/m³", key);
+      const calculate = ["4.6.1", "4.8.1", "7.17"].includes(code);
+      assert.match(period.headline, calculate ? /výpočtem/ : annexVariant === "0" ? /3 kalendářní/ : /za kalendářní rok/);
+      assert.equal(exercise(code, { ...detail, annex8Basis: "permitOnly" })[0].state, "review");
+      assert.equal(exercise(code, { ...detail, controlProcess: "unknown" })[1].state, "review");
+    }
+    assert.equal(exercise(code, { annexVariant, operationRow: "unknown" })[0].state, "review");
+  }
+  const { industry } = load(path.resolve(__dirname, "../src/lib/air-industry-2027.ts"));
+  const { operationQuestion, operationTable } = load(path.resolve(__dirname, "../src/lib/air-annex8-periods.ts"));
+  let checked = 0;
+  for (const [key, table] of Object.entries(industry)) {
+    const [code, size] = key.split(":");
+    const base = { annex8GlassCapacity: size === "large" ? "150000001" : "150000000" };
+    const seen = new Set();
+    function visit(values) {
+      const q = operationQuestion(operationTable(code, values));
+      assert.ok(q.options.length <= 6, key);
+      for (const choice of q.options) {
+        const input = { ...values, [q.field]:choice.value };
+        if (choice.value === "unknown") {
+          assert.equal(exercise(code,input)[0].state,"review",key);
+        } else if (q.field === "operationGroup") visit(input);
+        else {
+          const [id,,,limit,condition] = table.rows.find(row=>row[0]===choice.value);
+          assert.ok(!seen.has(id),key);
+          seen.add(id);
+          const out = exercise(code,input);
+          assert.equal(out[0].state,"rule",key+" "+id);
+          assert.equal(out[0].headline,limit + (/\d$/.test(limit) ? " mg/m³" : ""),key);
+          assert.ok(out[0].text.includes("podmínky "+condition),key);
+          assert.equal(exercise(code,{...input,annex8Basis:"permitOnly"})[0].state,"review",key);
+          checked++;
+        }
+      }
+    }
+    visit(base);
+    assert.equal(seen.size,table.rows.length,key);
+  }
+  console.log("PASS 2027: " + checked + " additional industry rows; units, conditions, unknown and permit-only exits");
+  const check = (code,values,pattern,index=0) => assert.match(exercise(code,values)[index].headline,pattern,code+JSON.stringify(values));
+  check("4.5",{amount:"999999"},/jiný práh/);
+  check("4.5",{amount:"1000000",annex8ThermalOutput:"5000001"},/za kalendářní rok/,1);
+  check("4.10",{band27:"1"},/jiný práh/);
+  check("6.5",{annexVariant:"1"},/jiný práh/);
+  check("4.12",{annexVariant:"1",operationRow:"sulfurAcid"},/H₂SO₄ 2 mg/);
+  check("5.3",{annex8GlassCapacity:"150000000"},/3 kalendářní/,1);
+  check("5.3",{annex8GlassCapacity:"150000001"},/za kalendářní rok/,1);
+  check("5.1.2",{continuousFlow:"15001"},/Kontinuální/,1);
+  check("5.1.2",{continuousFlow:"15000"},/za kalendářní rok/,1);
+  check("1.2",{item27:"0"},/253/);
+  check("1.2",{age:"older"},/500/);
+  check("1.3",{item27:"1"},/^CO 100/);
+  check("1.1",{fuel:"solid",group27:"1"},/333.*33/);
+  check("1.1",{fuel:"solid",group27:"0",age:"older",amount:"5000000"},/^NOₓ 500/);
+  check("1.1",{amount:"50000000",backupLarge:"no"},/SO₂ 35/);
+  check("1.1",{amount:"100000001",largeFuel:"no",group27:"0",item27:"1",regime27:"1"},/SO₂ 200, NOₓ 200/);
+  check("2.1",{regime27:"1"},/denní/);
+  check("2.10",{regime27:"2"},/2\.3/);
+  check("9.5",{regime27:"1"},/VOC 20 mg/);
+  check("9.10",{regime27:"0"},/výrobky/);
+  check("9.10",{regime27:"1",amount:"2000000"},/3 kalendářní/,1);
+  check("9.10",{regime27:"1",amount:"2000001"},/za kalendářní rok/,1);
+  check("9.11",{amount:"10000000"},/TOC 50/);
+  check("9.11",{amount:"9999999"},/pod 10/);
+  check("9.11",{amount:"10000000",heat:"no"},/jinou fázi/);
+  check("9.12",{amount:"4999999"},/začíná/);
+  check("9.12",{amount:"5000000"},/150 g/);
+  check("9.13",{amount:"5000000"},/až nad/);
+  check("9.13",{amount:"5000001"},/50 mg/);
+  check("9.14",{amount:"14999999"},/neodpovídá/);
+  check("9.14",{amount:"15000000"},/Přesně/);
+  check("9.10",{amount:"15000000",regime27:"3"},/Přesně/);
+  check("9.14",{amount:"15000001"},/VOC 45/);
+  check("9.5",{band27:"1",amount:"5000000"},/15 %/);
+  check("9.5",{band27:"1",amount:"5000001"},/10 %/);
+  for (const [amount,pattern] of [["5000000",/nestanoví.*11 kg/],["5000001",/45 %.*11 kg/],
+    ["200000000",/45 %.*11 kg/],["200000001",/35 %.*9 kg/]]) {
+    const result = exercise("9.17",{amount,creosote:"yes"});
+    assert.match(result[0].text,pattern);
+    assert.doesNotMatch(result[0].headline,/100 mg/);
+    assert.equal(result[1].state,"permit");
+  }
+  for (const code of ["6.21","6.22"]) {
+    assert.equal(exercise(code)[1].statutoryContinuous,true);
+    check(code,{operationRow:"TZL 150|Vedlejší výpust, hodinový průměr"},/za kalendářní rok/,1);
+  }
+  assert.equal(exercise("6.5",{annexVariant:"unknown"})[0].state,"review");
+  assert.equal(exercise("9.11",{solventUse:"yes",tocTreatment:"yes",tocFlow:"10001"})[1].statutoryContinuous,true);
+  check("9.14",{amount:"200000001"},/VOC 35/);
+  check("10.1",{},/150 mg/);
+  check("10.2",{},/85 %/);
+  check("11.4",{regime27:"1",group27:"0",item27:"3",band27:"0"},/TOC: 150/,1);
+  check("11.4",{regime27:"1",group27:"0",item27:"3",band27:"1"},/není překročen/,1);
+  check("11.4",{regime27:"0"},/neuplatní/,1);
+  const indirect = ["2.2","2.3","2.4","2.6","2.7","3.5.3","3.5.6","3.7","6.9","6.14","6.24","6.25","7.1","7.2","7.3","7.5","7.6","7.11","7.12","7.16","8","12.1","3.1","4.11","4.18","6.2","6.8","6.19","6.20","7.4","7.13","11.1","11.2","11.3","11.4","11.5","11.6","11.7","11.8","11.9","13"];
+  for (const code of indirect) {
+    for (const [flowGroup27, limits] of Object.entries({
+      common: {dust:200,so2:1000,nox:200,co:50}, other: {chlorine:4,fluorine:2,toc:10,sulfide:1}
+    })) for (const [continuousPollutant, tonnes] of Object.entries(limits)) {
+      const input = {regime27:"0",group27:"0",controlProcess:"yes",flowGroup27,continuousPollutant};
+      const get = flow => exercise(code,{...input,continuousFlow:String(flow)}).find(c=>c.id==="periodic");
+      assert.equal(get(tonnes*1e6).state,"permit",code);
+      assert.equal(get(tonnes*1e6+1).statutoryContinuous,true,code);
+      assert.equal(get("unknown").state,"review",code);
+    }
+    assert.ok(exercise(code,{regime27:"0",group27:"1"}).some(c=>c.headline.includes("množství za období")));
+    assert.ok(exercise(code,{regime27:"unknown"}).some(c=>c.state==="review"));
+    assert.ok(exercise(code,{regime27:"1",group27:"1",item27:"3",band27:"0"}).some(c=>c.headline.includes("HF: 10")));
+  }
+  console.log("PASS 2027: 41 codes × 8 pollutants × 3 annual-flow boundaries, cap, unknown and HF");
+  const atTonnes = (code, t, opts = {}) => exercise(code, { amount: String(Math.round(t * 1e6)), ...opts });
+  assert.ok(atTonnes("9.18", 20, { deviceGroup: "TZL", abatement: "fabric", monitorMeasured: "yes" })
+    .some(c => c.id === "monitor" && c.headline.includes("tlaková ztráta")));
+  assert.ok(atTonnes("9.18", 20).some(c => c.id === "periodic" && c.text.includes("TZL")));
+  assert.ok(atTonnes("9.20", 9).some(c => c.headline.includes("neodpovídá")));
+  assert.ok(atTonnes("9.23", 4).some(c => c.id === "capacity"));
+  assert.ok(atTonnes("9.24", 10).some(c => c.headline.includes("nad 10")));
+  assert.ok(atTonnes("9.24", 10.1).some(c => c.headline.includes("VOCE")));
+  assert.ok(atTonnes("5.11", 20, { regime27: "1" }).some(c => c.id === "asbestos"));
+  console.log("PASS 2027: filters, laminate dust, coating products, rubber, oils and asbestos");
+  assert.ok(exercise("5.11",{regime27:"1"}).some(c=>c.id==="asbestos" && c.text.includes("0/2 mm")));
+  assert.match(exercise("5.11")[1].text,/jednou za kalendářní rok/);
+  check("10.2",{regime27:"unknown"},/Rozlište/);
+  const toc = { operationRow: "stillage", controlProcess: "yes", continuousFlow: "10000000" };
+  assert.match(exercise("7.18", toc)[1].text, /po 6 měsících/);
+  assert.match(exercise("7.18", { ...toc, parameterInterval: "yes" })[1].text, /18 měsíců/);
+  assert.equal(exercise("7.18", { ...toc, continuousFlow: "10000001" })[1].statutoryContinuous, true);
+  assert.equal(exercise("7.18", { ...toc, continuousFlow: "unknown" })[1].state, "review");
+  assert.doesNotMatch(exercise("2.8")[0].headline, /TZL/);
+  assert.equal(exercise("2.2")[0].id, "landfill");
+  assert.match(exercise("1.1")[0].headline, /NOₓ 100.*CO 50/);
+  assert.equal(exercise("1.1", { amount: "1000000" })[1].state, "review");
+  assert.match(exercise("1.1", { amount: "5000000" })[1].text, /po 18 měsících/);
+  assert.match(exercise("1.1", { amount: "5000001" })[1].text, /po 6 měsících/);
+  assert.match(exercise("4.13", {}, "2027-12-31")[0].headline, /TZL 50/);
+  for (const date of ["2026-12-31", "2027-02-29", "2028-01-01"])
+    assert.equal(exercise("1.1", {}, date)[0].state, "review");
+  console.log("PASS 2027: " + annexSourceCodes.size + " codes, 6 nonstandard branches per code, " +
+    Object.values(matrix).flatMap(Object.keys).length + " annex 8 rows and interval boundaries");
+}
 console.log("PASS operator guide: 173 legal rows, 160 codes, " + (allSources.length * 12) + " adaptive paths and " + contexts + " permit/phase checks; no existing-document assumptions in unpermitted branches");

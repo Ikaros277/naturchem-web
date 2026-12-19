@@ -2,14 +2,15 @@ import { rowKey } from "@/lib/air-annex-eligibility";
 import { permitContext } from "@/lib/air-permit-context";
 import type { AirCase, DutyAnswers, DutyQuestion } from "@/lib/air-operator-rules";
 
-export type Annex8PeriodField = "annex8Basis" | "annex8ThermalOutput" | "annex8GlassCapacity";
+import { industry } from "./air-industry-2027";
+export type Annex8PeriodField = "annex8Basis" | "annex8ThermalOutput" | "annex8GlassCapacity" | "operationRow" | "operationGroup";
 type Period = "annual" | "threeYears" | "calculate" | "permit" | "review";
 type Quantity = "heat" | "glassMelt" | "glassFinish";
 type Entry = {
   section: string;
   kind: "annual" | "threeYears" | "calculate" | Quantity;
   scope?: string;
-  table?: { headline: string; conditions: "A" | "C"; pollutants: readonly string[] };
+  table?: { headline: string; conditions: "A" | "B" | "C"; pollutants: readonly string[] };
 };
 type Assessment = { kind: Period; note: string };
 
@@ -36,7 +37,158 @@ const entries: Readonly<Record<string, Entry>> = {
   "7.17": { section: "6.15", kind: "calculate" }
 };
 
+// Annex 8, part II. Each option represents a single applicable row, not
+// a blanket concentration for the entire code. Variant order follows Annex 2.
+export type Operation = {
+  section: string; conditions: "A" | "B" | "C"; kind: "annual" | "threeYears" | "calculate" | "heat";
+  help: string;
+  rows: [key: string, process: string, pollutant: string, limit: string, condition?: "A" | "B" | "C"][];
+};
+const operations: Record<string, Operation> = {
+  ...industry,
+  "2.8": {
+    section: "1.6", conditions: "B", kind: "annual",
+    help: "Při sušení čistírenských kalů se limit prachu z této tabulky neuplatní.",
+    rows: [
+      ["sludge", "Sušení čistírenských kalů", "toc", "TOC 50"],
+      ["glass", "Sušení znečištěného skla nebo opalování znečištěných kovů či skla", "toc", "TOC 50"],
+      ["dust", "Sušení znečištěného skla nebo opalování znečištěných kovů či skla", "dust", "TZL 20"]
+    ]
+  },
+  "2.9": {
+    section: "1.7", conditions: "C", kind: "annual",
+    help: "Mechanické zpracování elektroodpadu s celkovou projektovanou kapacitou od 50 tun denně.",
+    rows: [
+      ["vent", "Odvětrání vnitřního prostoru mletí a drcení elektromateriálu", "dust", "TZL 5"],
+      ["process", "Ostatní výduchy s emisemi prachu", "dust", "TZL 10"],
+      ["volatile", "Elektroodpad obsahující těkavou organickou látku", "toc", "TOC 50"]
+    ]
+  },
+  "4.6.1": {
+    section: "3.5.1", conditions: "A", kind: "calculate",
+    help: "U slévárny železných kovů vycházejte z celkové projektované výrobní kapacity. Limit TOC pro výrobu forem a jader se v roce 2027 ještě nepoužije.",
+    rows: [
+      ["small", "Nejvýše 20 tun denně", "dust", "TZL 100"],
+      ["large", "Více než 20 tun denně", "dust", "TZL 20"]
+    ]
+  },
+  "4.7": {
+    section: "3.6.1", conditions: "A", kind: "annual",
+    help: "Rozhoduje účel zpracování rudy neželezného kovu.",
+    rows: [
+      ["lead", "Získávání olova", "dust", "TZL 10"],
+      ["other", "Získávání jiného kovu", "dust", "TZL 50"]
+    ]
+  },
+  "4.8.1": {
+    section: "3.7.1", conditions: "A", kind: "calculate",
+    help: "U sléváren neželezných kovů vycházejte z celkové projektované kapacity tavení. Při spalování výhradně zemního plynu v peci se uvedený limit SO₂ nepoužije.",
+    rows: [
+      ["large", "Slévárna nad 4 tuny tavení denně", "dust", "TZL 20"],
+      ["small", "Ostatní uzly mimo tyto slévárny", "dust", "TZL 50"],
+      ["sulfur", "Spalovací proces mimo pece výhradně na zemní plyn", "so2", "SO₂ 400"],
+      ["oxide", "Spalovací proces", "nox", "NOₓ 400"],
+      ["carbon", "Spalovací proces", "co", "CO 800"]
+    ]
+  },
+  "4.12:0": {
+    section: "3.8.1", conditions: "C", kind: "threeYears",
+    help: "Mimo nanášení nátěrů. U kyselin ověřte alespoň 1 m³ u jednotlivé lázně a celkem nejvýše 30 m³ bez oplachu.",
+    rows: [
+      ["dry", "Suchá úprava bez lázní a bez vodného prostředí", "dust", "TZL 20"],
+      ["nitric", "Kyselina dusičná v zařízení pro kontinuální provoz", "nox", "NOₓ 1500"],
+      ["hcl", "Použití kyseliny chlorovodíkové", "chlorine", "HCl 10"]
+    ]
+  },
+  "4.12:1": {
+    section: "3.8.2", conditions: "B", kind: "annual",
+    help: "Lázně s projektovaným objemem celkem nad 30 m³ bez oplachu. U kyseliny sírové ověřte samostatně také limit H₂SO₄ 2 mg/m³.",
+    rows: [
+      ["sulfur", "Použití kyseliny sírové", "so2", "SO₂ 20"],
+      ["sulfurAcid", "Použití kyseliny sírové", "outside", "H₂SO₄ 2"],
+      ["nitric", "Použití kyseliny dusičné", "nox", "NOₓ 650"],
+      ["hcl", "Použití kyseliny chlorovodíkové", "chlorine", "HCl 10"],
+      ["hf", "Použití kyseliny fluorovodíkové", "fluorine", "HF 5"]
+    ]
+  },
+  "7.17": {
+    section: "6.15", conditions: "A", kind: "calculate",
+    help: "Regenerace nebo aktivace katalyzátorů, referenční obsah kyslíku 17 %.",
+    rows: [
+      ["dust", "Regenerace nebo aktivace katalyzátorů", "dust", "TZL 50"],
+      ["so2", "Regenerace nebo aktivace katalyzátorů", "so2", "SO₂ 1700"],
+      ["nox", "Regenerace nebo aktivace katalyzátorů", "nox", "NOₓ 700"]
+    ]
+  },
+  "7.18": {
+    section: "6.16", conditions: "C", kind: "annual",
+    help: "Celková projektovaná kapacita musí dosahovat nejméně 10 000 hl bezvodého lihu za rok.",
+    rows: [
+      ["grain", "Drcení a skladování obilí", "dust", "TZL 10"],
+      ["ethanol", "Výroba ethanolu", "toc", "TOC 50"],
+      ["stillage", "Zpracování lihovarských výpalků", "toc", "TOC 25"]
+    ]
+  }
+};
+
+export function operationTable(code: string, a: DutyAnswers): Operation | undefined {
+  let key = code === "4.12" ? code + ":" + a.annexVariant : code;
+  if (code === "5.3") {
+    const capacity = positive(a.annex8GlassCapacity);
+    if (!capacity) return;
+    key = capacity <= 150_000_000 ? "5.3:small" : "5.3:large";
+  }
+  if (!Object.hasOwn(operations, key)) return;
+  const table = operations[key];
+  if (table.rows.length <= 5 || !a.operationGroup) return table;
+  return { ...table, rows: operationGroups(table).find(g => g.value === a.operationGroup)?.rows ?? [] };
+}
+
+function operationGroups(table: Operation) {
+  const labels: Record<string, string[]> = {
+    "2.4.1": ["Prach a oxidy síry, dusíku a uhlíku", "Sulfan a amoniak"],
+    "4.2.1": ["Prach a SO₂", "NOₓ bez čeření dusičnany", "NOₓ při čeření dusičnany", "CO, kovy a selen", "HF a HCl"],
+    "4.2.3": ["Prach a oxid siřičitý", "Oxidy dusíku a VOC"],
+    "5.1.2": ["Vlákna za čištěním a ACN polymery", "Zvlákňování a ABS"],
+    "5.2.8": ["Prach a oxidy síry a dusíku", "Amoniak, HCl a HF"]
+  };
+  if (table.section === "4.2.1") {
+    const sets = [[0,1,2,3],[4,6,8],[5,7,9],[10,11,12,13],[14,15]];
+    return sets.map((indices, i) => ({ value: String(i), label: labels[table.section][i], rows: indices.map(n => table.rows[n]) }));
+  }
+  return labels[table.section].map((label,i) => ({ value: String(i), label, rows: table.rows.slice(i * 4, i * 4 + 4) }));
+}
+
+export function operationQuestion(table: Operation): DutyQuestion {
+  if (table.rows.length > 5) return {
+    field: "operationGroup", title: "Kterou část tabulky potřebujete?", help: table.help,
+    options: [...operationGroups(table).map(({value,label}) => ({value,label})), { value:"unknown", label:"Nevím nebo jiná možnost" }],
+    helpSource: "decreeOtherLimits"
+  };
+  return {
+    field: "operationRow", title: "Kterou činnost a látku posuzujete?",
+    help: table.help + " Vyberte jednu látku a jeden výduch. Pokud podmínky nesplňujete, zvolte poslední možnost.",
+    options: [...table.rows.map(([value, label, , limit]) =>
+      ({ value, label: [label, limit.split(" ")[0]].filter(Boolean).join(" – ") })),
+      { value: "unknown", label: "Jiná kombinace nebo si nejsem jistý zařazením" }],
+    helpSource: "decreeOtherLimits"
+  };
+}
+
 function entryFor(input: AirCase, a: DutyAnswers): Entry | undefined {
+  const table = input.operation2027 && operationTable(input.code, a);
+  if (table) {
+    const row = table.rows.find(([id]) => id === a.operationRow);
+    if (!row) return;
+    return {
+      section: table.section, kind: table.kind, scope: [row[1], table.help.replace(/\.$/, "")].filter(Boolean).join(". "),
+      table: { conditions: row[4] ?? table.conditions, pollutants: [row[2]], headline: row[3] + (/\d$/.test(row[3]) ? " mg/m³" : "") }
+    };
+  }
+  return existingEntry(input, a);
+}
+
+function existingEntry(input: AirCase, a: DutyAnswers): Entry | undefined {
   if (input.code !== "4.12") return entries[input.code];
   const lower = input.annexRow === undefined ? a.annexVariant === "0" : rowKey(input.annexRow) === "4.12:1";
   if (lower) return { section: "3.8.1", kind: "threeYears",
@@ -127,9 +279,14 @@ export function annex8Period(input: AirCase, a: DutyAnswers): Assessment | undef
 export function annex8Limit(input: AirCase, a: DutyAnswers) {
   const entry = entryFor(input, a);
   if (!entry?.table || a.annex8Basis !== "decree" || !matchesPollutant(entry, a)) return;
+  const meaning = {
+    A: "suchý plyn za normálních stavových podmínek",
+    B: "vlhký plyn za normálních stavových podmínek",
+    C: "odpadní plyn za obvyklých provozních podmínek"
+  }[entry.table.conditions];
   return {
     headline: entry.table.headline,
-    text: `Tabulkové hodnoty přílohy č. 8 části II bodu ${entry.section}; vztažné podmínky ${entry.table.conditions}. Rozsah: ${entry.scope}. Ověřte další látky a výduchy.` +
+    text: `Tabulkové hodnoty přílohy č. 8 části II bodu ${entry.section}; vztažné podmínky ${entry.table.conditions}${input.operation2027 ? " (" + meaning + ")" : ""}. Rozsah: ${entry.scope}. Ověřte další látky a výduchy.` +
       (permitContext(a) === "absent" ? " Tento řádek popisuje výchozí požadavek pro projekt." : " Prověřte i případné přísnější podmínky povolení.")
   };
 }

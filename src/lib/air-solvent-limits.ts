@@ -1,7 +1,7 @@
 import type { AirCase, DutyAnswers, DutyQuestion } from "@/lib/air-operator-rules";
 import { permitContext } from "@/lib/air-permit-context";
 
-export type SolventField = "printingMode" | "wireSize" | "recoveredSolvents" | "creosote" | "laminateCut" | "oilProduct";
+export type SolventField = "printingMode" | "wireSize" | "recoveredSolvents" | "creosote" | "laminateCut" | "oilProduct" | "oilGroup";
 const supplementaryCodes = new Set(["9.1", "9.2", "9.3", "9.4", "9.7", "9.15", "9.16", "9.17", "9.18", "9.20", "9.21", "9.22", "9.23", "9.24"]);
 const oilLimits = [
   ["fat", "Živočišný tuk", "1,5"], ["castor", "Ricin", "3"], ["rape", "Řepková nebo slunečnicová semena", "1"],
@@ -33,9 +33,13 @@ export function solventVariantQuestion(code: string, a: DutyAnswers, amount?: nu
     "Pro zařízení s kreosotem se tabulkový limit TOC podle poznámky nepoužije.", noYes);
   if (code === "9.18" && amount > 5 * tonne && !a.laminateCut) return ask("laminateCut", "Brousíte nebo řežete lamináty v rámci zdroje?",
     "Pro tuto část procesu tabulka samostatně uvádí limit TZL.", noYes);
-  if (code === "9.24" && amount > 10 * tonne && !a.oilProduct) return ask("oilProduct", "Jaký proces nebo surovinu posuzujete?",
+  if (code === "9.24" && amount > 10 * tonne && !a.oilProduct && !a.oilGroup)
+    return ask("oilGroup","Co zpracováváte?","Příloha č. 5, část II, bod 14.",[
+      ["listed","Živočišný tuk, ricin, řepku, slunečnici nebo sóju"], ["other","Ostatní semena nebo jiný rostlinný materiál"]
+    ]);
+  if (code === "9.24" && amount > 10 * tonne && !a.oilProduct && ["listed","other"].includes(a.oilGroup??"")) return ask("oilProduct", "Jaký proces nebo surovinu posuzujete?",
     "Tabulka má různé hodnoty na tunu zpracované suroviny. U kombinovaných provozů posuďte každou činnost zvlášť.",
-    oilLimits.map(([key, label]) => [key, label]));
+    (a.oilGroup==="listed"?oilLimits.slice(0,5):oilLimits.slice(5)).map(([key, label]) => [key, label]));
 }
 
 type SolventResult = { state: "rule" | "review" | "permit"; headline: string; text: string; measuredDefault?: "annual" | "threeYears" | "calculate" };
@@ -45,7 +49,7 @@ export function supplementSolventLimits(input: AirCase, a: DutyAnswers, amount?:
   if (!isSupplementarySolvent(code)) return;
   const project = permitContext(a) === "absent";
   const needs = (text: string) => ({ state: "review" as const, headline: "Ověřte použitelnou hodnotu pro tuto činnost", text });
-  const below = (point: string, min: number) => ({ state: "permit" as const, headline: "Číselná hodnota závisí na projektované spotřebě",
+  const below = (point: string, min: number) => ({ state: "permit" as const, headline: input.operation2027 ? "Tabulkový limit platí až nad " + min + " t/rok" : "Číselná hodnota závisí na projektované spotřebě",
     text: `Tabulka v bodu ${point} začíná nad ${min} t/rok. Prověřte technické podmínky a případné limity dalších látek.` +
       (project ? "" : " Zkontrolujte také podmínky povolení.") });
   const limit = (point: string, headline: string, note: string, measuredDefault?: SolventResult["measuredDefault"]): SolventResult => ({

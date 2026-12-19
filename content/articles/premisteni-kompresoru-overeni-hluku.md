@@ -22,6 +22,8 @@ Po přesunu kompresoru zkontrolujte i způsob uložení, potrubí a větrání k
 
 **V provozním režimu.** Pokud byl spolu s přemístěním změněn způsob regulace, zapište ho. Rozdíl ve výsledku se jinak může omylem přičíst samotné poloze.
 
+> **Modelový příklad** Po přesunu kompresoru do uzavřené místnosti ustoupil hluk v dílně. V sousední kanceláři se ale objevilo hučení. Do plánku doplňte, kde je potrubí nově uchyceno ve společné stěně, a poznamenejte si, zda hučení při vypnutí ustane.
+
 ## Když se změnil zdroj, ale i cesta šíření
 
 U kompresoru přestěhovaného do samostatné místnosti bývá v hale méně slyšet jeho kryt. Současně může nový otvor pro větrání mířit ke chráněnému místu. Popište proto obě strany změny: kde chcete zlepšit podmínky na pracovišti a kde potřebujete ověřit vliv na okolní budovu. Nespoléhejte na to, že jediný údaj pokryje oba účely.

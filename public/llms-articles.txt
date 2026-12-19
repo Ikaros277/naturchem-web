@@ -1,6 +1,6 @@
 # NATURCHEM — odborné články (poradna)
 
-> 91 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
+> 92 published Czech articles on environmental permitting, measurements, EIA, ISPOP, and operations; available translations listed below.
 
 ## Index
 
@@ -26,6 +26,7 @@
 - Výpočet emisí: kdy se používá a co dokládá: https://www.naturchem.cz/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/
 - EU ETS: povinnosti průmyslových provozů: https://www.naturchem.cz/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/
 - Galvanovna: emise a pracovní ovzduší: https://www.naturchem.cz/poradna/galvanovna-povoleni-provozu/
+- KHS, ČIŽP a krajský úřad: kdo co řeší: https://www.naturchem.cz/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/
 - Hluk na pracovišti a do okolí: co potřebujete: https://www.naturchem.cz/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/
 - Noční provoz areálu: hluk a možnosti řešení: https://www.naturchem.cz/poradna/hluk-nocni-provoz-arealu/
 - Hluk z provozovny: řešení stížnosti sousedů: https://www.naturchem.cz/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/

@@ -79,6 +79,7 @@ function toArticle(fileSlug: string, fileContents: string): Article {
 
   const title = data.title || slug;
   const publishedAt = normalizeArticleDate(data.publishedAt) || "";
+  const updatedAt = normalizeArticleDate(data.updatedAt);
   let status = resolveStatus(data.status);
 
   // Future publishedAt without explicit draft → scheduled (even if status omitted).
@@ -92,7 +93,7 @@ function toArticle(fileSlug: string, fileContents: string): Article {
     excerpt: data.excerpt || "",
     topic: resolveArticleTopic({ title, topic: data.topic }),
     publishedAt,
-    updatedAt: normalizeArticleDate(data.updatedAt),
+    updatedAt: updatedAt && updatedAt >= publishedAt ? updatedAt : undefined,
     author: data.author || "NATURCHEM",
     heroImage: typeof data.heroImage === "string" ? data.heroImage.trim() || undefined : undefined,
     headingIds: parseArticleHeadingIds(data.headingIds),
@@ -160,6 +161,14 @@ const getAllArticlesCached = unstable_cache(
 async function readAllArticles(locale: Locale = defaultLocale): Promise<Article[]> {
   return getAllArticlesCached(locale);
 }
+
+/** Only suppress links to known drafts/future articles; leave legacy redirects untouched. */
+export const pendingArticleSlugs = cache(async (locale: Locale) => {
+  const now = Date.now();
+  return new Set((await readAllArticles(locale))
+    .filter(article => article.status === "draft" || !(Date.parse(article.publishedAt) <= now))
+    .map(article => article.slug));
+});
 
 /** Published articles only (hides drafts and future publishedAt). */
 export async function getArticles(locale: Locale = defaultLocale): Promise<Article[]> {

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { czechGuideDate } from "@/lib/boiler-guide";
 import { annexRowsFor, knownSourceCode } from "@/lib/air-source-codes";
-import { airSources, hasAirRuleReview, normalizeAirDate } from "@/lib/air-regulation-sources";
+import { airSources, hasAirRuleReview, normalizeAirDate, operatingHref2027 } from "@/lib/air-regulation-sources";
 import { formatAirDate } from "@/lib/air-permit-context";
 import { nextDutyQuestion, normalizeAirAmount, type AirCase, type DutyAnswers, type DutyField } from "@/lib/air-operator-rules";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
@@ -11,7 +11,7 @@ import { DutyReport } from "./DutyReport";
 import { focusGuideHeading, GuideIcon, QuestionHeading } from "./GuideInterface";
 import ui from "./flow.module.css";
 
-export function PermitCodeEntry({ onSelect, onBack }: { onSelect: (input: AirCase) => void; onBack: () => void }) {
+export function PermitCodeEntry({ onSelect, onBack, operating = false }: { onSelect: (input: AirCase) => void; onBack: () => void; operating?: boolean }) {
   const [value, setValue] = useState("");
   const [error, setError] = useState(false);
   const title = useRef<HTMLHeadingElement>(null);
@@ -30,7 +30,8 @@ export function PermitCodeEntry({ onSelect, onBack }: { onSelect: (input: AirCas
   return (
     <section className={styles.panel + " " + ui.panel} aria-label="Průvodce podle známého kódu">
       <QuestionHeading phase="source" title="Jaký je kód zdroje?"
-        hint="Zadejte jeden kód z povolení nebo projektových podkladů. Pokud kód neznáte, začněte výběrem činnosti."
+        hint={operating ? "Pro rok 2027 vyberte jeden zdroj z platného povolení. Například 1.1 pro kotle, 9.8 pro běžné lakování. Pokud kód neznáte, vraťte se k výběru situace." :
+          "Zadejte jeden kód z povolení nebo projektových podkladů. Pokud kód neznáte, začněte výběrem činnosti."}
         hintId="permit-code-help" headingRef={title} />
       <div className={styles.controls + " " + ui.codeField}>
         <label className={styles.field}>Kód stacionárního zdroje
@@ -49,12 +50,13 @@ export function PermitCodeEntry({ onSelect, onBack }: { onSelect: (input: AirCas
   );
 }
 
-export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, initial = {} }: {
+export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, initial = {}, operatingResult }: {
   input: AirCase;
   onBack: () => void;
   onRestart: () => void;
   onChooseActivity?: () => void;
   initial?: DutyAnswers;
+  operatingResult?: (answers: DutyAnswers, records: { title: string; display: string; index: number }[], edit: (index: number) => void) => React.ReactNode;
 }) {
   const [history, setHistory] = useState<{
     answers: DutyAnswers;
@@ -69,7 +71,8 @@ export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, init
   const panel = useRef<HTMLElement>(null);
   const nativeDate = useRef<HTMLInputElement>(null);
   const answers = history[history.length - 1].answers;
-  const question = !resultDate && hasAirRuleReview(today) ? nextDutyQuestion(input, answers) : undefined;
+  const enabled = (date: string) => input.operation2027 ? !!operatingResult && date >= "2026-12-16" && date <= "2027-12-31" : hasAirRuleReview(date);
+  const question = !resultDate && enabled(today) ? nextDutyQuestion(input, answers) : undefined;
 
   useEffect(() => {
     focusGuideHeading(panel.current?.querySelector("h2"));
@@ -98,7 +101,7 @@ export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, init
         question.options?.find(option => option.value === chosen)?.label ?? chosen;
     const next = { ...answers, [question.field]: chosen };
     const date = czechGuideDate(new Date());
-    const nextQuestion = hasAirRuleReview(date) ? nextDutyQuestion(input, next) : undefined;
+    const nextQuestion = enabled(date) ? nextDutyQuestion(input, next) : undefined;
     clearDraft();
     setHistory([...history, { answers: next, entry: { field: question.field, title: question.title, display, value: raw, unitIndex, unknown } }]);
     if (!nextQuestion) setResultDate(date);
@@ -122,7 +125,7 @@ export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, init
 
   const back = () => editQuestion(history.length - 1);
   const permitEntry = history.findIndex(item => item.entry?.field === "permitPresence" || item.entry?.field === "permit");
-  const editAnswers = hasAirRuleReview(today) ? history.flatMap(({ entry }, index) =>
+  const editAnswers = enabled(today) ? history.flatMap(({ entry }, index) =>
     entry ? [{ index, field: entry.field, title: entry.title, display: entry.display }] : []) : [];
 
   return (
@@ -131,7 +134,7 @@ export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, init
         <>
           <QuestionHeading phase="conditions" caption={`Kód ${input.code} · Otázka ${history.length}`} title={question.title}
             hint={question.help} id="operator-question" hintId="operator-help">
-            {question.helpSource && <a className={ui.helpLink} href={airSources[question.helpSource].href} target="_blank" rel="noreferrer">Otevřít příslušné ustanovení <span aria-hidden="true">↗</span></a>}
+            {question.helpSource && <a className={ui.helpLink} href={input.operation2027 ? operatingHref2027(question.helpSource) : airSources[question.helpSource].href} target="_blank" rel="noreferrer">Otevřít příslušné ustanovení <span aria-hidden="true">↗</span></a>}
           </QuestionHeading>
           {question.date ? (
             <div className={styles.controls + " " + ui.dateInput}>
@@ -180,7 +183,9 @@ export function AirDutyWizard({ input, onBack, onRestart, onChooseActivity, init
             <button type="button" className={styles.primary} onClick={advance}>Pokračovat <GuideIcon name="arrow" /></button>
           </div>
         </>
-      ) : <DutyReport input={input} answers={answers} date={resultDate || today} editAnswers={editAnswers}
+      ) : input.operation2027 && operatingResult && enabled(resultDate || today)
+        ? operatingResult(answers, editAnswers, editQuestion)
+        : <DutyReport input={input} answers={answers} date={resultDate || today} editAnswers={editAnswers}
         onEditAnswer={editQuestion} onEditSource={onBack}
         onEditPermit={permitEntry > 0 && permitEntry < history.length - 1 ? () => editQuestion(permitEntry) : undefined}
         onChooseActivity={onChooseActivity} onRestart={onRestart} />}

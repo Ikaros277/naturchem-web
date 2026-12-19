@@ -92,3 +92,8 @@ export const airSources = {
 } as const;
 
 export type AirSourceRef = keyof typeof airSources;
+
+export function operatingHref2027(ref: AirSourceRef) {
+  return airSources[ref].href.replace(law, "https://e-sbirka.gov.cz/sb/2012/201/2027-01-01")
+    .replace(decree, "https://e-sbirka.gov.cz/sb/2012/415/2027-01-01");
+}

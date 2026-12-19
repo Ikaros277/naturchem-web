@@ -13,7 +13,7 @@ headingAliases:
   kapitola-co-nam-muzete-poslat-k-posouzeni: kapitola-podklady-k-posouzeni
   kapitola-kratke-shrnuti: kapitola-dva-podklady-dve-otazky
   kapitola-vecna-opora-clanku: kapitola-pravni-podklady
-heroImage: /hero/generated-2026-09/rozptylova-studie-clanek.webp
+heroImage: /hero/case-studies/rozptylova-studie-plynova-kotelna.webp
 title: Rozptylová studie vs. odborný posudek
 slug: rozptylova-studie-vs-odborny-posudek
 excerpt: >-
@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-02-02'
-updatedAt: '2026-12-17'
 topic: Rozptylové studie
 topics:
   - Rozptylové studie
@@ -57,7 +56,7 @@ Emisní limit splněný na výduchu popisuje zdroj. Vliv u nejbližších domů 
 
 | Situace | Co obvykle prověřit |
 | --- | --- |
-| Nový vyjmenovaný zdroj | Posudek; potřebu studie podle výjimek v zákoně |
+| Nový vyjmenovaný zdroj | Posudek podle § 11 odst. 7 a samostatně studii podle odst. 8, včetně výjimek pro každý podklad |
 | Změna technologie, paliva nebo filtrace | Zda se mění kapacita, emise nebo výduch |
 | Výroba na delší dobu bez nového komína | Změna režimu provozu a příspěvku k imisím |
 | Variantní umístění výduchu | Studie už ve fázi projektu |

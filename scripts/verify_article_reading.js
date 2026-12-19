@@ -78,6 +78,13 @@ assert.match(wide, /role="region" aria-label="Tabelle im Artikel" tabindex="0"/)
 assert.equal(renderArticleMarkdown('### Jen podkapitoly\n\n### Druhé téma').headings.length,2);
 assert.equal(renderArticleMarkdown('Odstavec bez nadpisu.').headings.length,0);
 assert.equal(renderArticleMarkdown('## **Emise &amp; vlivy**').headings[0].title,'Emise & vlivy');
+const pendingBody = '[Budoucí článek](/poradna/ceka/#kapitola) a [Vydaný článek](/poradna/venku/)';
+const articleLinks = slugs => renderToStaticMarkup(renderArticleMarkdown(pendingBody, 'cs', undefined, undefined, '', new Set(slugs)).content);
+assert.match(articleLinks(['ceka']), /<p>Budoucí článek a <a href="\/poradna\/venku\/"/);
+assert.match(articleLinks([]), /href="\/poradna\/ceka\/#kapitola"/);
+const responsive = renderToStaticMarkup(renderArticleMarkdown('| Situace | Řešení |\n|---|---|\n| Změna | Zkontrolujte podklady. |').content);
+assert.match(responsive, /class="article-stack"/);
+assert.match(responsive, /data-label="Řešení"/);
 const summarize = (body, excerpt) => renderArticleMarkdown(body, 'en', undefined, undefined, excerpt).summary;
 assert.equal(summarize('An **operator** needs [clear information](/sluzby/).', 'An operator needs clear information.'), '');
 assert.equal(summarize('A useful introduction. A second sentence.', 'A useful introduction.'), '');

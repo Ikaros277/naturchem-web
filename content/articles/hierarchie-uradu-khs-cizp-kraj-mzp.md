@@ -22,7 +22,6 @@ status: published
 publishedAt: '2026-12-19'
 topic: 'KHS, ČIŽP a úřady'
 heroImage: /hero/generated-2026-09/podklady-prumyslovy-provoz.webp
-updatedAt: '2026-12-17'
 topics:
   - 'KHS, ČIŽP a úřady'
   - Legislativa
@@ -30,19 +29,11 @@ topics:
 ---
 
 
-Nejčastější zmatek vzniká, když firma na výzvu KHS k měření rozpouštědel na pracovišti pošle emisní protokol z výduchu. Hygiena chce jiný dokument než ČIŽP a krajský úřad chce zase něco třetího. MŽP, kraj, ČIŽP a KHS stojí vedle sebe, ale každý vychází z jiného zákona a chce jiný výstup.
+Při lakování vznikají emise na výduchu i expozice obsluhy na pracovišti. Když Vás hygienická stanice vyzve k doložení expozice rozpouštědlům, hledejte výsledky měření v pracovním ovzduší. Emisní protokol z výduchu popisuje jinou část provozu.
 
 ## Schéma působnosti
 
-| Úroveň | Orgán | Co vůči provozu typicky řeší |
-| --- | --- | --- |
-| 1 | **MŽP** | Metodika, legislativa a vybraná celostátní řízení |
-| 2 | **Krajský úřad** | Povolení provozu, IPPC, EIA / JES a související podklady |
-| 2 | **ČIŽP** | Kontrola plnění povinností ochrany ovzduší a dalších složek |
-| 2 | **KHS** | Pracovní prostředí, kategorizace prací, podklady ke kolaudaci |
-| 3 | **Provozovatel** | Plnění podmínek, evidence, měření a součinnost při kontrole |
-
-U konkrétního záměru ověřte místně příslušný orgán. Krajské kompetence se mezi kraji v detailech liší a mapa výše nepokrývá obecní úřad ani stavební řízení.
+Krajský úřad vydává povolení provozu vyjmenovaných zdrojů, ČIŽP kontroluje plnění povinností v ochraně ovzduší. U pracovního prostředí jednáte s krajskou hygienickou stanicí (KHS). Tu řídí a kontroluje Ministerstvo zdravotnictví (§ 80 zákona č. 258/2000 Sb.). Při výběru podkladů vycházejte z předmětu konkrétního řízení nebo výzvy.
 
 ## Kdo co typicky řeší
 
@@ -83,11 +74,11 @@ Po kontrole ČIŽP sledujte zjištění v protokolu a lhůty podle kontrolního 
 
 ## Kde vznikají omyly
 
-Povolení popisuje schválený stav a podmínky. Změna suroviny, kapacity nebo filtrace se do něj musí promítnout dřív, než přijde kontrola – jinak vzniká klasický nesoulad „v hale už jiné zařízení, ve výroku stále staré“.
+Před změnou suroviny, kapacity nebo filtrace porovnejte plánovaný provoz s podmínkami povolení. Pokud se například mění množství nebo druh vypouštěných látek, ověřte u krajského úřadu, zda potřebujete povolení nejprve změnit.
 
 Protokol z emisního měření popisuje výduch, ne dýchací zónu obsluhy. Vyhovující emisní výsledek proto hygienickou výzvu sám o sobě neuzavře. Stejně tak vyhovující hygienické měření neřeší překročení emisního limitu na výduchu.
 
-Častý zásek u kraje: firma pošle upravený popis technologie bez odborného posudku nebo rozptylové studie, které řízení vyžaduje. U ČIŽP naopak bývá zbytečné čekat s opravou filtrace nebo evidence na nové povolení, když jde o provozní pochybení řešitelné ihned.
+Při změně technologie si před podáním žádosti ověřte, zda kraj potřebuje také odborný posudek nebo rozptylovou studii. Pokud kontrola odhalila závadu na filtru, zaznamenejte její příčinu, termín opravy a způsob ověření funkce po opravě.
 
 ## Co připravit před kontaktem s úřadem
 

@@ -57,8 +57,8 @@ export async function NastrojShell({
       </PageHeroBand>
       <section className="nastroj-tool-section">
         <div className="container page-first-section nastroj-layout">
-          <NastrojDisclaimer compact />
           {children}
+          {tool.id !== "utlum-hluku-vzdalenost" && <NastrojDisclaimer compact />}
           <p className="nastroj-back">
             <a href={link("/nastroje")} className="button nastroj-btn nastroj-btn--ghost">
               ← Přehled nástrojů

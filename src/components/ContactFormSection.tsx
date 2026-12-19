@@ -1,6 +1,7 @@
 "use client";
 
-import { Component, useEffect, useState, type ReactNode } from "react";
+import { Component, useEffect, useRef, useState, type ReactNode } from "react";
+import { takeGuideDraft } from "@/lib/guide-handoff";
 import { CONTACT_FORM_ID } from "@/lib/contact-url";
 import { readContactUrlPrefill } from "@/lib/contact-url-prefill";
 import type { getPriorityContactServiceChoices } from "@/lib/i18n/contact-inquiry-i18n";
@@ -54,10 +55,14 @@ class ContactFormErrorBoundary extends Component<
 }
 
 export function ContactFormSection({ serviceChoices }: Props) {
-  const [prefill, setPrefill] = useState(() => readContactUrlPrefill(""));
+  const [prefill, setPrefill] = useState(() => ({ ...readContactUrlPrefill(""), fromGuide: false }));
+  const initialized = useRef(false);
 
   useEffect(() => {
-    setPrefill(readContactUrlPrefill(window.location.search));
+    if (initialized.current) return;
+    initialized.current = true;
+    setPrefill(takeGuideDraft(window.location.search) ??
+      { ...readContactUrlPrefill(window.location.search), fromGuide: false });
   }, []);
 
   useEffect(() => {
@@ -91,6 +96,7 @@ export function ContactFormSection({ serviceChoices }: Props) {
     <ContactFormErrorBoundary>
       <ContactForm
         key={formKey}
+        fromGuide={prefill.fromGuide}
         serviceChoices={serviceChoices}
         initialCategory={prefill.initialCategory}
         initialMessage={prefill.initialMessage}

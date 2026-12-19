@@ -2,61 +2,103 @@ import type { ServiceIconKey } from "@/lib/service-icons";
 import type { Question } from "./questions";
 
 type Choice = Question["options"][number];
-type Section = [title: string, ids: string[]];
+type Bundle = { label: string; title: string; ids: string[]; icon?: ServiceIconKey; note?: string };
+type Layout = (string | Bundle)[];
+type Card = Choice & { followUp?: { title: string; items: Choice[] } };
 
-// Editorial order, not measured probabilities. Keep numerical scales and
-// mutually exclusive legal alternatives in their original, neutral order.
-const sections: Record<string, Section[]> = {
-  start: [["", ["prace", "stavba", "emise", "projekt", "hluk", "chemie", "vyzva", "soubeh", "pomoc"]]],
+function group(label: string, title: string, ids: string[], icon?: ServiceIconKey, note?: string): Bundle {
+  return { label, title, ids, icon, note };
+}
+
+// Navigation only: a group never supplies an answer to the legal decision tree.
+const layouts: Record<string, Layout> = {
+  start: [
+    "prace", "stavba",
+    group("Emise a chemické látky", "Co řešíte v provozu?", ["emise", "chemie", "rocni"], undefined, "Zdroje emisí, ISPOP, bezpečnostní listy"),
+    "projekt", "hluk",
+    group("Výzva úřadu nebo jiná situace", "S čím potřebujete poradit?", ["vyzva", "soubeh", "pomoc"], undefined, "Dopis od úřadu, více témat nebo nejasné zadání")
+  ],
   prace: [
-    ["Rozsah měření a podklady pro hygienu", ["kategorie", "posouzeni", "protokolPrace"]],
-    ["Konkrétní faktor na pracovišti", ["hlukPrace", "vibrace", "teplo", "ovzdusi", "svetlo", "svetloVenku"]]
+    "kategorie", "posouzeni",
+    group("Hluk a vibrace", "Co na zaměstnance působí?", ["hlukPrace", "vibrace"], "hluk"),
+    group("Teplota, mikroklima a osvětlení", "Které podmínky potřebujete posoudit?", ["teplo", "svetlo", "svetloVenku"], "mikroklima"),
+    "ovzdusi", "protokolPrace"
   ],
   kategorie: [
-    ["Zařazení celé práce", ["kategorieVic", "rizikovaDva"]],
-    ["Jednotlivé faktory", ["hlukPrace", "vibrace", "ovzdusi", "horko", "chlad", "svetlo", "kategorieJine", "jinyFaktor"]]
+    "kategorieVic", "rizikovaDva",
+    group("Hluk, vibrace, prach nebo chemické látky", "Kterému vlivu jsou pracovníci vystaveni?", ["hlukPrace", "vibrace", "ovzdusi"], "hluk"),
+    "horko", "chlad",
+    group("Fyzická zátěž, poloha, osvětlení nebo jiný faktor", "Který faktor potřebujete posoudit?", ["kategorieJine", "svetlo", "jinyFaktor"], "process-posouzeni")
   ],
   kategorieVic: [
-    ["Posuzujeme práci", ["kategorieNova", "kategorieZmena", "kategorieSoubeh", "kategorieSoubeh-kontrola"]],
-    ["Známe výslednou kategorii", ["prvni", "kategorieDva", "rizikovaDva", "kategorieTri"]]
-  ],
-  projekt: [
-    ["Studie a odborné podklady", ["hlukProjekt", "rozptyl", "studie", "eia", "dopady"]],
-    ["Další zadání", ["povoleni", "priprava", "stavbaHluk", "ghg"]]
-  ],
-  kolaudace: [
-    ["Rozsah zakázky", ["kolaudaceMereni", "kolaudaceNevim"]],
-    ["Úřad požaduje konkrétní měření", ["kolaudaceHluk", "kolaudacePrace", "kolaudaceSvetlo", "kolaudaceKlima", "kolaudaceVzduch", "svetloVenku"]]
-  ],
-  hluk: [
-    ["Hluk v okolí domu nebo v bytě", ["technika", "provozovna", "byt", "doprava", "akustika", "hlukNejasny"]],
-    ["Práce a výstavba", ["hlukPrace", "stavbaHluk"]]
+    "kategorieNova", "kategorieZmena", "kategorieSoubeh", "kategorieSoubeh-kontrola",
+    group("Známe výslednou kategorii práce", "O kterou kategorii jde?", ["prvni", "kategorieDva", "rizikovaDva", "kategorieTri"], "posudek")
   ],
   zaverTeplo: [
-    ["Stávající práce nebo neúplné výsledky", ["teploProtokol", "teploProtokol-kontrola", "teploZmena"]],
-    ["Výsledná kategorie nové práce", ["prvni", "kategorieDva", "rizikovaDva", "kategorieTri"]]
+    group("Ano, známe kategorii práce", "O kterou kategorii jde?", ["prvni", "kategorieDva", "rizikovaDva", "kategorieTri"], "posudek"),
+    "teploProtokol", "teploProtokol-kontrola", "teploZmena"
   ],
-  emise: [
-    ["Provoz a měření", ["zdroj", "zdrojRok", "mereni", "povoleni", "hlaseni"]],
-    ["Kontrola a odborné podklady", ["kontrolaCizp", "rozptyl"]]
+  projekt: [
+    group("Hluková nebo rozptylová studie", "Kterou studii potřebujete?", ["hlukProjekt", "rozptyl", "dopady", "studie"], "imis-hluk", "Také obě studie společně nebo subdodávka"),
+    "eia", "povoleni", "priprava", "stavbaHluk", "ghg"
   ],
-  zdrojRok: [
-    ["Máme povolení", ["limitVyduchu", "terminZdroje", "parametrZdroje", "provozniPodminky"]],
-    ["Zařazení a změny zdroje", ["neznamKod", "novyZdroj", "bezPovoleni", "zmenaZdroje"]]
+  kolaudace: [
+    "kolaudaceMereni", "kolaudaceNevim",
+    group("Měření hluku", "Kde je potřeba hluk doložit?", ["kolaudaceHluk", "kolaudacePrace"], "hluk"),
+    group("Osvětlení", "Kde se pracoviště nachází?", ["kolaudaceSvetlo", "svetloVenku"], "osvetleni"),
+    "kolaudaceKlima", "kolaudaceVzduch"
+  ],
+  hluk: [
+    group("Hluk u domu nebo v bytě", "Co Vás ruší?", ["byt", "technika", "provozovna", "doprava"], "hluk", "Sousedé, zařízení, provozovna nebo doprava"),
+    "hlukPrace", "akustika", "stavbaHluk", "hlukNejasny"
   ],
   povoleni: [
-    ["Stav zařízení", ["kontrolaPovoleni", "zmenaZdroje", "novyZdroj", "bezPovoleni", "zdroj", "zdrojRok"]],
-    ["Konkrétní dokument", ["rad", "posudek", "ippc"]]
+    "kontrolaPovoleni", "zmenaZdroje", "novyZdroj", "bezPovoleni", "zdroj", "zdrojRok",
+    group("Provozní řád, posudek nebo IPPC", "Který dokument potřebujete?", ["rad", "posudek", "ippc"], "povoleni")
+  ],
+  zdrojRok: [
+    group("Máme povolení", "Kterou podmínku povolení řešíte?", ["limitVyduchu", "terminZdroje", "parametrZdroje", "provozniPodminky"], "povoleni", "Limity, měření a provozní parametr"),
+    "neznamKod", "novyZdroj", "bezPovoleni", "zmenaZdroje"
   ],
   mereni: [
-    ["Před měřením", ["mereniDruh", "mereni-plan", "zdroj", "zdrojRok", "mereni-posun", "mereni-porucha"]],
-    ["Po měření", ["mereni-protokol", "mereni-vysledky", "evidence"]]
+    "mereniDruh", "zdroj", "zdrojRok",
+    group("Termín měření", "Co se děje s termínem měření?", ["mereni-plan", "mereni-posun", "mereni-porucha"], "ispop", "Ohlášení, změna, zrušení nebo porucha"),
+    group("Měření už proběhlo", "Co potřebujete po měření?", ["mereni-protokol", "mereni-vysledky"], "process-vystup"),
+    "evidence"
   ],
   hlaseni: [
-    ["Hlášení za provozovnu", ["rocni", "evidence", "mereni", "pristupIspop"]],
-    ["Skleníkové plyny a další požadavky", ["ghg", "ets", "overeniEts", "zadani"]]
+    "rocni", "evidence", "mereni", "pristupIspop",
+    group("Uhlíková stopa nebo EU ETS", "Pro jaký účel potřebujete údaje o emisích?", ["ghg", "ets", "overeniEts"], "ghg"), "zadani"
+  ],
+  pomoc: [
+    "vyzva", "zadani",
+    group("Stavební dokumentaci nebo zadání projektu", "Jaký dokument máte?", ["stavba", "studie"], "povoleni"),
+    group("Popis provozu, pracoviště nebo výrobku", "Co popisují Vaše podklady?", ["prace", "zdroj", "zdrojRok", "chemie"], "process-rozsah"),
+    "hluk", "konzultace"
+  ],
+  vyzvaOvzdusi: [
+    group("Povolení, studie nebo posudek", "Jaký dokument máte doplnit?", ["povoleni", "rozptyl", "posudek"], "povoleni"),
+    "mereni", "rocni", "evidence", "kontrolaCizp", "zadani"
+  ],
+  vyzvaProjekt: [
+    group("Hluková nebo rozptylová studie", "Které posouzení úřad žádá?", ["hlukProjekt", "rozptyl", "dopady"], "imis-hluk"),
+    "eia", "posudek", "priloha", "zadani"
+  ],
+  mereniDruh: [
+    group("Kotelna, dieselagregát nebo bioplynová stanice", "Které zařízení máte?", ["kotel", "agregat", "bioplyn"], "emise"),
+    group("Lakovna, sušárna nebo zpracování dřeva", "O který provoz jde?", ["lakovna", "susarna", "drevo"], "process-rozsah"),
+    "kovy", "ostatni", "zdroj", "zdrojRok"
   ]
 };
+
+function workLayout(id: string): Layout {
+  return [
+    id + "-nova", "vysledekPrace",
+    group("Práce už probíhá", "Co potřebujete u stávající práce ověřit?", [id + "-kontrola", id + "-zmena", id + "-protokol"], "process-posouzeni", "Kontrola stavu, změna podmínek nebo starší protokol"),
+    group("Zkušební provoz stavby", "Co je uvedeno v rozhodnutí o užívání stavby?", [id + "-stavba", id + "-overit"], "investor"),
+    id + "-rizika"
+  ];
+}
 
 const icons: Record<string, ServiceIconKey> = {
   protokolPrace: "process-vystup", svetloVenku: "osvetleni", svetlo: "osvetleni", hlukPrace: "hluk",
@@ -71,23 +113,25 @@ const icons: Record<string, ServiceIconKey> = {
   limitVyduchu: "emise", terminZdroje: "process-rozsah", parametrZdroje: "process-posouzeni", provozniPodminky: "povoleni"
 };
 
-export function choiceGroups(id: string, options: Choice[]) {
-  const layout: Section[] = options.some(o => o.next === id + "-nova") ? [
-    ["Běžný provoz", [id + "-nova", id + "-zmena", id + "-kontrola", id + "-protokol", "vysledekPrace", id + "-rizika"]],
-    ["Zkušební provoz stavby", [id + "-stavba", id + "-overit"]]
-  ] : sections[id] ?? [];
-  const pending = new Map(options.map(o => [o.next, o]));
-  const groups = layout.map(([title, ids]) => {
+export function choiceMenu(id: string, options: Choice[]): Card[] {
+  const layout = options.some(o => o.next === id + "-nova") ? workLayout(id) : layouts[id];
+  const pending = new Map(options.map(o => [o.next, id === "start" || o.icon ? o : {
+    ...o, icon: o.next === id + "-nova" ? "pracovni-prostredi" as const : icons[o.next]
+  }]));
+  const menu: Card[] = [];
+  for (const slot of layout ?? []) {
+    const ids = typeof slot === "string" ? [slot] : slot.ids;
     const items: Choice[] = [];
     for (const key of ids) {
-      const option = pending.get(key);
-      if (!option) continue;
+      const item = pending.get(key);
+      if (item) items.push(item);
       pending.delete(key);
-      items.push(id === "start" || option.icon ? option : { ...option, icon: icons[key] });
     }
-    return { title, items };
-  }).filter(group => group.items.length);
-  // Never hide a newly introduced or date-specific option.
-  if (pending.size) groups.push({ title: groups.length ? "Další možnosti" : "", items: [...pending.values()] });
-  return groups;
+    // A date or prior answer can remove a branch. Never ask a one-option question.
+    if (typeof slot !== "string" && items.length > 1) {
+      const { label, note, icon, title } = slot;
+      menu.push({ next: ids[0], label, note, icon, followUp: { title, items } });
+    } else menu.push(...items);
+  }
+  return [...menu, ...pending.values()];
 }

@@ -19,6 +19,7 @@ import { TurnstileField } from "@/components/TurnstileField";
 type Status = "idle" | "loading" | "success" | "error";
 
 type Props = {
+  fromGuide?: boolean;
   serviceChoices: ReturnType<typeof getPriorityContactServiceChoices>;
   initialCategory?: InquiryCategoryId;
   initialMessage?: string;
@@ -26,6 +27,7 @@ type Props = {
 };
 
 export function ContactForm({
+  fromGuide = false,
   serviceChoices,
   initialCategory = "nevim",
   initialMessage = "",
@@ -118,6 +120,7 @@ export function ContactForm({
       if (!isHoneypotSubmission && result.leadId) {
         sendGtagEvent("generate_lead", {
           form_id: "poptavkovy-formular",
+          ...(fromGuide ? { inquiry_origin: "pruvodce" } : {}),
           inquiry_category: categoryForEvent,
           service_interest: servicesForEvent.join(" | ") || categoryForEvent,
           service_count: servicesForEvent.length,

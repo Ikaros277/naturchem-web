@@ -23,7 +23,6 @@ status: published
 publishedAt: '2026-12-30'
 topic: Provozní praxe pro ekology
 heroImage: /hero/generated-2026-09/provozni-rad-clanek.webp
-updatedAt: '2026-12-17'
 topics:
   - Provozní praxe pro ekology
   - Legislativa
@@ -58,7 +57,7 @@ Konkrétní lhůty vždy ověřte v doručeném rozhodnutí nebo výzvě, mohou 
 
 U každého úkolu zapište podklad (číslo rozhodnutí, výzvy nebo smlouvy), odpovědnou osobu pro data i schválení odeslání, okno provozu a místo uložení protokolu nebo potvrzení podání. Zajišťuje-li ohlášení externí ekolog nebo laboratoř, zapište i potvrzení, že úkon proběhl; odpovědnost zůstává provozovateli.
 
-Lakovna, která chce měřit druhý týden v dubnu při standardním nátěrovém programu, ohlásí termín v ISPOP nejpozději o týden dříve, aby zachovala předstih 5 pracovních dnů, a vloží si rezervní týden pro poruchu linky nebo zpožděnou zakázku. Když se termín udržet nepodaří, zruší původní ohlášení a podá nové. Po měření zapíše výsledek do evidence a ověří, že protokol zachytil reprezentativní režim.
+Při plánování měření v lakovně vyberte směnu s obvyklým nátěrovým programem. Pro ohlášení v ISPOP počítejte zpět nejméně pět pracovních dní a zohledněte svátky. Předvídatelnou změnu nebo zrušení ohlaste nejméně jeden pracovní den před původním termínem. Pro nový termín znovu dodržte potřebný předstih (§ 6 odst. 7 zákona č. 201/2012 Sb.).
 
 ## Ovzduší a hygiena zvlášť
 

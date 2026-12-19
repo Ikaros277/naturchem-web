@@ -308,7 +308,7 @@
   min-height: 2.6rem;
   padding: 0.5rem 0.75rem;
   border: 1px solid var(--border);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--surface, #fff);
   color: var(--text, #101923);
   font: inherit;
@@ -449,7 +449,7 @@ button.nastroj-chip:focus-visible::before {
   margin: 0.2rem 0 0;
   padding: 0.75rem 1rem 1rem;
   border: 1px dashed color-mix(in srgb, var(--nastroj-accent, var(--forest)) 40%, var(--border));
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
 }
 
 .nastroj-fieldset legend {
@@ -1072,10 +1072,7 @@ button.nastroj-chip:focus-visible::before {
 .nastroj-card-excerpt {
   grid-column: 1;
   grid-row: 4;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
+  display: block;
   margin: 0.1rem 0 0;
   color: var(--muted, #536273);
   font-size: 0.84rem;
@@ -1473,7 +1470,7 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-term {
   border: 1px solid var(--border);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--surface, #fff);
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
@@ -1557,7 +1554,7 @@ button.nastroj-chip:focus-visible::before {
 
 .nastroj-term-facts > div {
   padding: 0.75rem 0.9rem;
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--bg, #f4f6f8);
 }
 
@@ -2020,7 +2017,7 @@ button.nastroj-chip:focus-visible::before {
   padding: 0.8rem 0.9rem;
   border: 1px solid var(--border);
   border-left: 4px solid var(--source-color);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
   background: var(--surface, #fff);
   transition: box-shadow 0.15s ease, border-color 0.15s ease;
 }
@@ -2060,7 +2057,7 @@ button.nastroj-chip:focus-visible::before {
 .nastroj-applet-table-wrap {
   overflow-x: auto;
   border: 1px solid var(--border);
-  border-radius: var(--radius-ui);
+  border-radius: var(--radius-sharp);
 }
 
 .nastroj-table {
@@ -2125,17 +2122,42 @@ button.nastroj-chip:focus-visible::before {
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 1199px) {
-  .nastroj-hub-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+@media (min-width: 761px) {
+  .nastroj-hub-grid--guides { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nastroj-hub-grid--guides .nastroj-card-title { font-size: 1.22rem; }
+  .nastroj-card-title { text-wrap: balance; }
 }
+@media (min-width: 761px) and (max-width: 1199px) {
+  .nastroj-hub-grid:not(.nastroj-hub-grid--guides) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.nastroj-card {
+  border-top: 3px solid var(--nastroj-card-ink);
+  padding: .85rem 1rem 1rem;
+}
+.nastroj-card-motif {
+  margin: -.85rem -1rem .5rem;
+  padding: 0 1rem;
+  background: linear-gradient(110deg, transparent, var(--nastroj-card-lift));
+}
+.nastroj-card-motif-svg { margin-inline: auto; filter: contrast(1.2); }
+.nastroj-card-excerpt { color: #344c5e; font-size: .92rem; line-height: 1.4; }
+.nastroj-more { min-width: 0; }
+.nastroj-coordinates { grid-column: 1 / -1; }
+.nastroj-coordinates > summary { font-size: .9rem; }
+.nastroj-coordinates .nastroj-field + .nastroj-field { margin-top: .5rem; }
+.nastroj-applet-summary .nastroj-result { align-content: start; }
+.nastroj-more > summary {
+  color: var(--navy);
+  font-weight: 700;
+  cursor: pointer;
+  padding-block: .75rem;
+  min-height: 44px;
+}
+.nastroj-more > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.nastroj-more > summary::marker { color: #176149; }
+.nastroj-more[open] > summary { border-bottom: 1px solid #c9d8db; margin-bottom: .6rem; }
 
-@media (max-width: 980px) {
-  .nastroj-hub-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
+
 
 @media (max-width: 960px) {
   .nastroj-applet-controls {
@@ -2161,9 +2183,16 @@ button.nastroj-chip:focus-visible::before {
     height: 72px;
   }
 
-  .nastroj-card-excerpt {
-    -webkit-line-clamp: 3;
-  }
+  .nastroj-card .nastroj-card-motif { grid-column: 2; grid-row: 1 / 3; align-self: center; height: auto; margin: 0; padding: 0; }
+  .nastroj-card .nastroj-card-motif-svg { width: 100%; height: auto; }
+  .nastroj-card .nastroj-card-kicker { grid-row: 1; }
+  .nastroj-card .nastroj-card-title { grid-row: 2; }
+  .nastroj-card .nastroj-card-excerpt { grid-row: 3; grid-column: 1 / -1; padding-right: 2.7rem; }
+  .nastroj-card .nastroj-card-arrow { grid-row: 3; }
+  .nastroj-hub-grid .nastroj-card { grid-template-columns: minmax(0, 1fr) 32%; grid-template-rows: auto auto 1fr; }
+  .nastroj-applet .nastroj-applet-summary { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .nastroj-applet-summary .nastroj-result { padding: .65rem; }
+  .nastroj-applet-summary .nastroj-result-value { font-size: 1.3rem; }
 
   .nastroj-grid,
   .nastroj-applet-summary,

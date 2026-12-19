@@ -1,7 +1,7 @@
 import "@/app/other.generated.css";
 import type { Metadata } from "next";
 import { PageHeroBand } from "@/components/PageHeroBand";
-import { NastrojDisclaimer } from "@/components/nastroje/NastrojDisclaimer";
+
 import { NastrojHubMotif, motifForTool } from "@/components/nastroje/NastrojHubMotif";
 import { JsonLd } from "@/components/Schema";
 import { getPageHeroTheme } from "@/lib/hero-images";
@@ -87,13 +87,13 @@ export default async function NastrojeHubPage({ params }: Props) {
 
       <section className="nastroj-hub-section" aria-labelledby="nastroje-pruvodci">
         <div className="container page-first-section">
-          <NastrojDisclaimer compact />
+
 
           <header className="nastroj-hub-header">
             <h2 id="nastroje-pruvodci">Průvodci povinnostmi</h2>
-            <p>Situace, podklady a typický další krok.</p>
+            <p>Vyberte podle toho, co už o svém provozu víte.</p>
           </header>
-          <ul className="nastroj-hub-grid" role="list">
+          <ul className="nastroj-hub-grid nastroj-hub-grid--guides" role="list">
             {NASTROJE_GUIDES.map((tool) => (
               <li key={tool.id}>
                 <ToolCard
@@ -109,8 +109,8 @@ export default async function NastrojeHubPage({ params }: Props) {
           </ul>
 
           <header className="nastroj-hub-header nastroj-hub-header--spaced">
-            <h2 id="nastroje-seznam">Kalkulačky a applet</h2>
-            <p>Orientační výpočty a čtení protokolu – od emisí po hluk.</p>
+            <h2 id="nastroje-seznam">Výpočty a měřicí protokoly</h2>
+            <p>Pro orientační výpočet si připravte hodnoty z měření.</p>
           </header>
           <ul className="nastroj-hub-grid" role="list">
             {NASTROJE.map((tool) => (

@@ -18,15 +18,15 @@ export const routing = {
   rozptyl: ["/sluzby/rozptylove-studie", "Rozptylové studie"],
   studie: ["/sluzby/hlukove-studie", "Hlukové studie"],
   akustika: ["/sluzby/akusticke-posudky", "Měření hluku a akustika"],
-  model: ["/sluzby/modelove-vypocty", "Jiný požadavek"],
-  dopady: ["/sluzby/imisni-dopady", "Jiný požadavek"],
+  model: ["/sluzby/modelove-vypocty", "Modelové výpočty"],
+  dopady: ["/sluzby/imisni-dopady", "Imisní a hlukové dopady záměrů"],
   posudek: ["/sluzby/odborne-posudky", "Odborné posudky"],
   rad: ["/sluzby/provozni-rady", "Provozní řády"],
-  povoleni: ["/sluzby/povoleni-provozu", "Jiný požadavek"],
+  povoleni: ["/sluzby/povoleni-provozu", "Povolení provozu zdroje"],
   ippc: ["/sluzby/ippc-integrovana-povoleni", "IPPC a integrovaná povolení"],
   eia: ["/sluzby/eia-oznameni-zameru", "EIA a oznámení záměru"],
   zjisteni: ["/sluzby/zjistovaci-rizeni-eia", "EIA a oznámení záměru"],
-  priloha: ["/sluzby/technicke-prilohy", "Jiný požadavek"],
+  priloha: ["/sluzby/technicke-prilohy", "Technické přílohy pro investory"],
   ispop: ["/sluzby/ispop", "ISPOP"],
   ghg: ["/sluzby/ghg-overovani", "GHG"],
   chemie: ["/sluzby/chemicke-latky", "Chemické látky v provozu"],
@@ -132,8 +132,7 @@ export function getService(key: Service) {
 // Do not pass answers, permit status, address or contact data to the form URL.
 export function enquiryLink(result: Guidance) {
   const base = contactUrl(result.service ? routing[result.service][1] : "Jiný požadavek");
-  const subject = result.enquiry ?? result.title;
-  return localizeHref(base.replace("#", "&message=" + encodeURIComponent("Prosím o konzultaci k tématu: " + subject + ".\n") + "#"), "cs");
+  return localizeHref(base.replace("#", "&from=pruvodce#"), "cs");
 }
 
 const categorisation = "U druhé kategorie zařazuje práci zaměstnavatel a neprodleně ji oznámí krajské hygienické stanici (KHS). O třetí a čtvrté kategorii rozhoduje příslušný orgán ochrany veřejného zdraví.";

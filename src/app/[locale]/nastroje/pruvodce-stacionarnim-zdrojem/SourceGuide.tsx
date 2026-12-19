@@ -16,6 +16,17 @@ import { focusGuideHeading, GuideIcon, QuestionHeading } from "./GuideInterface"
 import ui from "./flow.module.css";
 
 const familyEntries = Object.entries(sourceFamilies) as [SourceFamily, (typeof sourceFamilies)[SourceFamily]][];
+// These screens only narrow the visible list. Only a specific radio choice
+// is passed to the source assessment.
+const familyGroups = [
+  { label: "Spalování, lakování a rozpouštědla", ids: ["combustion", "surfaces"] },
+  { label: "Zpracování kovů, dřeva nebo skla", ids: ["metal", "wood", "glass"] },
+  { label: "Odpady, recyklace, kamenivo, zemědělství nebo jiný provoz", ids: ["waste", "farming", "other"] }
+];
+const wasteGroups = [
+  { label: "Kamenivo, deponie nebo asfalt", ids: ["crush", "store", "asphalt"] },
+  { label: "Skládka, úprava odpadů, odpadní vody nebo jiné zpracování", ids: ["landfill", "biological", "compost", "water", "other-waste"] }
+];
 const reviewText = {
   coverage: ["Tuto technologii posuďte samostatně", "Průvodce pro zvolenou činnost zatím nemá úplná pravidla. Připravte si údaje níže."],
   combine: ["Ověřte vztah mezi zařízeními", "Více technologií může vyžadovat společné nebo samostatné posouzení. Zkontrolujte jejich kapacity, návaznost a odvod emisí."],
@@ -105,6 +116,10 @@ export function SourceGuide() {
   const focus = useRef(false);
   const stepIndex = sourceSteps.indexOf(step);
   const family = answers.family && sourceFamilies[answers.family];
+  const [groups, setGroups] = useState<Partial<Record<SourceStep, string>>>({});
+  const categories = step === "family" ? familyGroups : step === "technology" && answers.family === "waste" ? wasteGroups : undefined;
+  const category = categories?.find(item => item.label === groups[step]);
+  const choosingGroup = categories && !category;
   const quantityStep = step === "quantity" || step === "quantityAlt";
   const quantityKey = step === "quantityAlt" ? "quantityAlt" : "quantity";
   const quantity = getSourceQuantity(answers, step === "quantityAlt");
@@ -115,7 +130,7 @@ export function SourceGuide() {
     if (!focus.current) return;
     focus.current = false;
     focusGuideHeading(panel.current?.querySelector("h2"));
-  }, [step, result, dutyCase, permitCodeEntry, showCatalogue, showUnlisted, guided]);
+  }, [step, category, result, dutyCase, permitCodeEntry, showCatalogue, showUnlisted, guided]);
 
   function next() {
     const confirmed = Object.fromEntries(sourceSteps.slice(0, stepIndex + 1).map(key => [key, answers[key]]));
@@ -134,6 +149,7 @@ export function SourceGuide() {
 
   function select(id: string) {
     setError("");
+    if (step === "family") setGroups({ family: groups.family });
     const upstream = Object.fromEntries(sourceSteps.slice(0, stepIndex).map(key => [key, answers[key]]));
     setAnswers({ ...upstream, [step]: id });
   }
@@ -142,6 +158,7 @@ export function SourceGuide() {
     focus.current = true;
     setError("");
     if (result) setResult(undefined);
+    else if (category) setGroups({ ...groups, [step]: undefined });
     else if (path.length > 1) setPath(path.slice(0, -1));
     else setGuided(false);
   }
@@ -149,6 +166,7 @@ export function SourceGuide() {
   function restart() {
     focus.current = true;
     setPath(["family"]);
+    setGroups({});
     setAnswers({});
     setResult(undefined);
     setDutyCase(undefined);
@@ -222,10 +240,23 @@ export function SourceGuide() {
       {result ? <Decision decision={result} onDuties={setDutyCase} onCatalogue={() => setShowCatalogue(true)} /> : (
         <>
           <QuestionHeading phase="source" caption={step === "family" ? undefined : "Otázka " + path.length}
-            title={title ?? "Upřesněte zdroj"} hint={hint} id="source-guide-question" hintId="source-guide-hint" />
-          {options && (
+            title={category?.label ?? title ?? "Upřesněte zdroj"} hint={hint} id="source-guide-question" hintId="source-guide-hint" />
+          {choosingGroup && <div className={styles.choices}>
+            {categories.map(group => (
+              <button key={group.label} type="button" className={styles.option} onClick={() => {
+                focus.current = true;
+                setGroups({ ...groups, [step]: group.label });
+                if (!group.ids.includes(String(answers[step]))) {
+                  setAnswers(Object.fromEntries(sourceSteps.slice(0, stepIndex).map(key => [key, answers[key]])));
+                }
+              }}>
+                <strong>{group.label}</strong><GuideIcon name="arrow" />
+              </button>
+            ))}
+          </div>}
+          {options && !choosingGroup && (
             <fieldset className={styles.choices} aria-labelledby="source-guide-question" aria-describedby={describedBy}>
-              {options.map(option => (
+              {options.filter(option => !category || category.ids.includes(option.id)).map(option => (
                 <label key={option.id} className={styles.option}>
                   <input type="radio" name={"source-guide-" + step} value={option.id} checked={answers[step] === option.id} onChange={() => select(option.id)} />
                   <strong>{option.label}</strong>
@@ -270,7 +301,7 @@ export function SourceGuide() {
         <button type="button" className={styles.secondary} onClick={back}>{result ? "Upravit odpovědi" : "Zpět"}</button>
         {result
           ? <button type="button" className={styles.quiet} onClick={restart}>Posoudit jinou činnost</button>
-          : <button type="button" className={styles.primary} onClick={next}>Pokračovat <span aria-hidden="true">→</span></button>}
+          : !choosingGroup && <button type="button" className={styles.primary} onClick={next}>Pokračovat <span aria-hidden="true">→</span></button>}
         {!result && step === "family" && <button type="button" className={ui.textButton} onClick={() => setShowCatalogue(true)}>Otevřít úplný katalog <GuideIcon name="arrow" /></button>}
       </div>
     </section>

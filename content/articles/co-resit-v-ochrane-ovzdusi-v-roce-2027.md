@@ -21,15 +21,14 @@ author: Ing. František Hezina
 status: published
 publishedAt: '2027-01-11'
 topic: Legislativa
-heroImage: /hero/generated-2026-09/elektronicke-protokoly.webp
-updatedAt: '2026-12-17'
+heroImage: /hero/case-studies/mereni-emisi-kotel-biomasa.webp
 topics:
   - Legislativa
   - Provozní praxe pro ekology
   - Emise
 ---
 
-Jako první přichází 1. březen 2027, lhůta pro žádost o změnu povolení, které nesplňuje nové náležitosti. Kdo si do konce ledna neověří rozhodnutí, nemusí stihnout připravit podklady.
+**Do 1. března 2027** je třeba požádat o změnu povolení, pokud mu chybějí zákonem požadované náležitosti. U skládek se změny technických podmínek uplatní už od ledna.
 
 ## Termíny prvního pololetí 2027
 

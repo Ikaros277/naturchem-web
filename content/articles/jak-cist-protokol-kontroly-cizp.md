@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-07-10'
-updatedAt: '2026-12-17'
 topic: 'KHS, ČIŽP a úřady'
 heroImage: /hero/generated-2026-09/metodicke-vyklady-mzp.webp
 topics:
@@ -55,7 +54,7 @@ Podle § 12 kontrolního řádu protokol uvádí předmět kontroly, kontrolní 
 
 ## Námitky a jejich vyřízení
 
-Námitky podáváte písemně. Musí uvádět, proti kterému zjištění směřují, a obsahovat odůvodnění; bez toho je nadřízená osoba zamítne jako nedůvodné, stejně jako opožděné (§ 14). Lhůty si zapište do interního kalendáře:
+Námitky podejte písemně kontrolnímu orgánu, který kontrolu provedl. Označte konkrétní zjištění, vysvětlete důvod nesouhlasu a připojte příslušný doklad. Zkontrolujte adresáta i lhůtu v poučení protokolu.
 
 | Lhůta | Co se děje | Odkud plyne |
 | --- | --- | --- |

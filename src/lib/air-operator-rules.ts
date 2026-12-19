@@ -1,11 +1,11 @@
 import { airRegulationVersion, dryGrindingDustLimit, dryGrindingLimitChange, hasAirRuleReview, normalizeAirDate, type AirSourceRef } from "@/lib/air-regulation-sources";
 import { parseGuideQuantity } from "@/lib/boiler-guide";
 import { distanceQuestion, permitChecklist } from "@/lib/air-permit-checklist";
-import { annexRowsFor } from "@/lib/air-source-codes";
+import { annexRowsFor, knownSourceCode } from "@/lib/air-source-codes";
 import { continuousQuestion, isWasteCombustion, statutoryContinuous, type ContinuousField } from "@/lib/air-continuous-rules";
 import { eligibilityQuestion, evaluateEligibility, type EligibilityField } from "@/lib/air-annex-eligibility";
 import { isSupplementarySolvent, solventVariantQuestion, supplementSolventLimits, type SolventField } from "@/lib/air-solvent-limits";
-import { annex8Limit, annex8Period, annex8PeriodQuestion, type Annex8PeriodField } from "@/lib/air-annex8-periods";
+import { annex8Limit, annex8Period, annex8PeriodQuestion, operationQuestion, operationTable, type Annex8PeriodField } from "@/lib/air-annex8-periods";
 import { specialSpotCheck } from "@/lib/air-annex4-spot";
 import { airTargetInReview, canUseSourceScope, firstPermitAction, formatAirDate, isProjectCase, needsAirTargetDate, permitContext, resolvedPermitStatus, showProjectRules } from "@/lib/air-permit-context";
 import { compositeDefaultSpot, compositeDustHasOutlet, compositeVocMetric, emissionScopes, type AirEmissionScope } from "@/lib/air-emission-scopes";
@@ -20,9 +20,13 @@ export type AirCase = {
   /** Scaled by the code's quantity definition (e.g. W, grams or litres). */
   amount?: number;
   gasBoiler?: boolean;
+  /** Only the separate 2027 operating assessment; never a project or a permit decision. */
+  operation2027?: true;
 };
 
-export type DutyField = "stage" | "permitPresence" | "permit" | "targetDate" | "amount" | "fuel" | "use" | "hours300" | "hours500" | "age" |
+import { extraQuestion, extraReport, wasteCard, coatingQuestion, coatingRule, solventBoundary } from "./air-special-2027";
+import { heatQuestion, thermalLimits, largeQuestion, largeLimits } from "./air-heat-2027";
+export type DutyField = "deviceGroup" | "regime27" | "group27" | "item27" | "band27" | "operatingScope" | "stage" | "permitPresence" | "permit" | "targetDate" | "amount" | "fuel" | "use" | "hours300" | "hours500" | "age" |
   "outlet" | "solvents" | "heat" | "metalProcess" | "periodicMethod" | "permitMethod" | "abatement" | "monitorPermit" |
   "changeEffect" | "parameterInterval" | "distanceScope" | "asphaltVariant" | "cleaningMix" | "compositeSolventAmount" | "compositeFinish" |
   "compositeDustOutlet" | "compositeDustMethod" | "annexVariant" |
@@ -187,16 +191,23 @@ function baselinePeriod(input: AirCase, a: DutyAnswers): Periodic {
   if (a.permit === "integrated" || a.permit === "specific") return "permit";
   if (input.aggregate) return "review";
   if (statutory.status === "review") return "review";
+  if (input.operation2027 && code === "10.1" && a.regime27 === "0") return "annual";
+  if (input.operation2027 && amount && code.startsWith("9.")) {
+    const regime = coatingRule(code,a,amount/1e6);
+    if (regime) return regime.period ?? "permit";
+  }
   const annexPeriod = annex8Period(input, a);
   if (annexPeriod) return annexPeriod.kind;
   if (Object.hasOwn(electricMinima, code) && (amount === undefined || amount < electricMinima[code])) return "review";
-  if (combustionCodes.has(code)) {
-    if (amount === undefined || amount <= WATT_300KW || amount >= WATT_50MW || !["gas", "diesel", "fluid"].includes(fuel ?? "") ||
+  if (combustionCodes.has(code) || input.operation2027 && code === "1.4" && a.band27 === "0") {
+    const solid = input.operation2027 && fuel === "solid" && ["1.1","1.4"].includes(code);
+    if (amount === undefined || amount <= WATT_300KW || amount >= WATT_50MW || !solid && !["gas", "diesel", "fluid"].includes(fuel ?? "") ||
       !["ordinary", "reserve"].includes(a.use ?? "")) return "review";
     if (a.use === "reserve") {
       if (a.permit !== "standard" || !["within", "over"].includes(a.hours500 ?? "")) return "review";
       if (a.hours500 === "within") return "reserveCalculation";
     }
+    if (solid) return amount < WATT_1MW ? "threeYears" : amount === WATT_1MW ? "review" : "annual";
     if (amount < WATT_1MW) return "calculate";
     // § 3 odst. 3 písm. b) bod 1 starts at 1 MW; do not silently resolve the boundary
     // against § 3 odst. 6 písm. a) for a real permit.
@@ -262,6 +273,7 @@ function isAnnex8Monitor(code: string) {
 function measuredAtDevice(source: AirCase, a: DutyAnswers, period: Periodic) {
   const item = a.abatement && abatementDetails[a.abatement as keyof typeof abatementDetails];
   if (!item || ["continuousPermit", "continuousLaw"].includes(period)) return false;
+  if (source.operation2027) return a.monitorMeasured === "yes";
   const automatic = (["9.8", "9.19"].includes(source.code) && item.pollutant === "TOC/VOC") ||
     (source.code === "1.1" && item.pollutant === "NOₓ" && (source.gasBoiler || a.fuel === "gas")) ||
     (source.code === "7.7" && item.pollutant === "TZL" && ["woodworking", "wood-sand"].includes(a.metalProcess ?? ""));
@@ -297,6 +309,20 @@ function monitoringQuestion(input: AirCase, a: DutyAnswers): DutyQuestion | unde
     "Posuzujte jeden výduch, projektované parametry a koncentraci na úrovni specifického limitu. Přesně 1 t podmínku nesplňuje.",
     [["yes", "Ano, je nižší než 1 t/rok"], ["no", "Ne, dosahuje 1 t/rok nebo ji překračuje"]]);
   if (annex8 && a.sideOutlet === "yes" && a.sideEmission === "yes") return;
+  if (input.operation2027 && !a.abatement) {
+    const devices = abatementOptions(input,a);
+    if (!a.deviceGroup) return ask("deviceGroup","Co zachycuje nebo omezuje Vaše zařízení?",
+      "Posuzujte jeden výduch. Při více stupních čištění zvolte společnou možnost.",[
+        ["none","Bez zařízení ke snižování emisí"],
+        ["TZL","Prach"],
+        ...(devices.some(([,v])=>v.pollutant==="TOC/VOC") ? [["TOC/VOC","Organické látky"] as const] : []),
+        ...(!devices.some(([key])=>key==="scr") ? [] : [["other","Oxidy dusíku nebo řízení motoru"] as const]),
+        ["multiple","Více zařízení nebo jiný typ"]]);
+    if (["none","multiple","unknown"].includes(a.deviceGroup)) return;
+    return ask("abatement","Jakou technologii používáte?","Vyberte zařízení podle technického listu.",
+      devices.filter(([,v])=>a.deviceGroup==="other" ? v.pollutant.startsWith("NOₓ") : v.pollutant===a.deviceGroup)
+        .map(([key,v])=>[key,v.label] as const));
+  }
   if (!a.abatement) return ask("abatement", "Čím snižujete emise před výduchem?",
     "Vyberte zařízení z technické dokumentace. Pokud je za sebou více stupňů či výduchů, bude potřeba posoudit je jednotlivě.",
     [["none", "Bez zařízení ke snižování emisí"], ...abatementOptions(input, a).map(([key, item]) => [key, item.label] as const),
@@ -309,7 +335,8 @@ function monitoringQuestion(input: AirCase, a: DutyAnswers): DutyQuestion | unde
   const measured = measuredAtDevice(input, a, period);
   if (!measured && !a.monitorMeasured) return ask("monitorMeasured", "Zjišťujete tuto látku povinným pravidelným jednorázovým měřením?",
     "Posuzujte látku, kvůli níž pracuje vybrané zařízení. Výpočet ani kontinuální měření emisí nejsou totéž.",
-    [["yes", "Ano, povinnost pravidelného jednorázového měření máme ověřenou"], ["no", "Ne"]]);
+    [["yes", "Ano, povinnost pravidelného jednorázového měření máme ověřenou"], ["no", "Ne"],
+      ...(input.operation2027 ? [["unknown","Nevím, potřebuji ověřit způsob měření"] as const] : [])]);
   if (!measured || annex8 && a.sideOutlet !== "no" && !(a.sideOutlet === "yes" && a.sideEmission === "no")) return;
   if (!a.monitorFan) return ask("monitorFan", "Zajišťuje odtah ventilátor nebo obdobné zařízení?",
     "Ptejte se na odtah této technologie do posuzovaného výduchu nebo komína.", [["yes", "Ano"], ["no", "Ne"]]);
@@ -374,6 +401,17 @@ function partialDateQuestion(source: AirCase, a: DutyAnswers) {
 
 export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQuestion | undefined {
   const a = { ...answers, permit: resolvedPermitStatus(answers) };
+  if (source.operation2027) {
+    if (!a.operatingScope) return ask("operatingScope", "Co přesně posuzujete?",
+      "Použijte kód z platného povolení. U samostatného zařízení musí být jasné, že se jeho parametry nesčítají s jinými zdroji. U spalování ověřte také působnost § 13 vyhlášky.",
+      [["single", "Jeden provozovaný zdroj beze změny, znám výduch a látku"],
+        ["multiple", "Více zařízení, společný výduch nebo sčítání"],
+        ["change", "První spuštění nebo změna zařízení"],
+        ["missing", "Nemám platné povolení"],
+        ["uncertain", "Nejsem si jistý rozsahem nebo kódem"]]);
+    if (a.operatingScope !== "single" || a.stage !== "running" || source.basis !== "permit") return;
+    if (a.permit && a.permit !== "standard") return;
+  }
   const entry = eligibilityQuestion(source, a);
   if (entry) return entry;
   const eligibility = evaluateEligibility(source, a);
@@ -424,7 +462,7 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
   if (code === "5.14" && !a.asphaltVariant && !input.aggregate) return ask("asphaltVariant", "Jakou činnost se živicemi provozujete?",
     "Limity pro obalovnu jsou odlišné od podmínek pro ostatní provozy pod stejným kódem.",
     [["plant", "Obalovna živičných směsí"], ["mixer", "Mísírna živic"], ["other", "Recyklace asfaltových povrchů nebo jiná činnost"]]);
-  const siting = distanceQuestion(input, a);
+  const siting = input.operation2027 ? undefined : distanceQuestion(input, a);
   if (siting) return siting;
   if (["specific", "integrated"].includes(a.permit) && !a.permitMethod)
     return ask("permitMethod", "Jaký postup zjišťování emisí uvádí povolení?",
@@ -436,21 +474,59 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
     if (thermalCodes.has(code) && combinedPower !== undefined && combinedPower >= WATT_50MW) return continuousQuestion(input, a, combinedPower);
     return;
   }
-  if (needsAmount(code) && input.amount === undefined && !a.amount) return amountQuestion(code, project);
+  if ((needsAmount(code) || input.operation2027 && ["9.12","9.13"].includes(code)) && input.amount === undefined && !a.amount) return amountQuestion(code, project);
   const amount = getAmount(input, a);
-  if ((code === "1.4" || code === "3.1" || combustionCodes.has(code) && amount === WATT_300KW) &&
+  if (input.operation2027 && a.permit === "standard") {
+    if (code.startsWith("9.") && amount) {
+      const question = coatingQuestion(code,a,amount/1e6);
+      if (question) return question;
+      if (code === "9.10" && a.regime27 === "0") return;
+    }
+    const extra = extraQuestion(code, a);
+    if (extra || extraReport(code, a, amount)) return extra;
+    if (code === "4.5" && !amount) return;
+    if (code === "10.1" && a.controlProcess === "yes") a.continuousPollutant = "toc";
+  }
+  if ((!input.operation2027 && code === "1.4" || code === "3.1" || combustionCodes.has(code) && amount === WATT_300KW) &&
       amount !== undefined && amount >= WATT_300KW && amount <= WATT_5MW && !a.fuel && !input.gasBoiler)
     return ask("fuel", "Spalujete výlučně zemní plyn?", "Tento údaj je důležitý pro podklady k povolení.",
       [["gas", "Ano, používáme jen zemní plyn"], ["other", "Ne, používáme jiné nebo více paliv"]]);
+  if (input.operation2027 && code === "5.3") {
+    if (!a.annex8GlassCapacity) return { field: "annex8GlassCapacity", title: "Jaká je celková projektovaná kapacita tavení?",
+      help: "Vyhledejte roční kapacitu v projektu, nikoli skutečný objem výroby.", units: [{ label: "t/rok", decimals: 6 }, { label: "kg/rok", decimals: 3 }] };
+    if (!operationTable(code, a)) return;
+  }
+  const table = input.operation2027 && operationTable(code, a);
+  if (table && a.permit === "standard") {
+    if (!table.rows.length) return;
+    if (!a.operationRow) return operationQuestion(table);
+    const row = table.rows.find(([id]) => id === a.operationRow);
+    if (!row) return;
+    if (a.controlProcess === "yes" || a.cementProcess === "yes") a.continuousPollutant = row[2];
+    if (!a.annex8Basis) return annex8PeriodQuestion(input, a);
+    if (a.annex8Basis !== "decree") return;
+  }
+  if (input.operation2027 && code === "2.2" && a.permit === "standard") return;
   const continuous = continuousQuestion(input, a, amount);
   if (continuous) return continuous;
+  if (input.operation2027 && /^1\.[1-4]$/.test(code) && amount && amount >= WATT_50MW) {
+    const large = largeQuestion(a);
+    if (large) return large;
+  }
   if (a.permitMethod === "continuous" && !project) return;
   if ((statutoryContinuous(input, a, amount).status === "clear" || code === "5.6") && ["standard", "missing"].includes(a.permit)) {
     const annex8 = annex8PeriodQuestion(input, a);
     if (annex8) return annex8;
   }
-  const activeCombustionBand = combustionCodes.has(code) && amount !== undefined && amount > WATT_300KW && amount < WATT_50MW;
+  const activeCombustionBand = (combustionCodes.has(code) || input.operation2027 && code === "1.4") && amount !== undefined && amount > WATT_300KW && amount < WATT_50MW;
   if (activeCombustionBand) {
+    if (input.operation2027) {
+      const heat = heatQuestion(code,a,amount);
+      if (heat || code === "1.4" && a.band27 !== "0") return heat;
+      if (!a.fuel) return ask("fuel","Které jediné palivo spalujete?","U směsí nebo střídání paliv zvolte poslední možnost. Ověřte též výjimky v § 13.",
+        [["gas","Zemní plyn"],["diesel","Plynový olej"],["fluid","Jiné plynné nebo kapalné palivo"],
+          ...(["1.1","1.4"].includes(code) ? [["solid","Pevné palivo včetně biomasy"] as const] : [])]);
+    }
     if (!a.fuel && !input.gasBoiler) return ask("fuel", "Jaké palivo používáte?", project ? "Použijte palivo z projektu. Směsi posuďte samostatně." : "Použijte palivo z dokumentace nebo povolení. Směsi posuďte samostatně.",
       [["gas", "Výhradně zemní plyn"], ["diesel", "Výhradně naftu doloženou jako plynový olej"], ["fluid", "Jiné plynné či kapalné palivo"], ["other", "Pevné palivo nebo jinou kombinaci"]]);
     if (!a.use) return project ? ask("use", "K jakému provozu je zařízení určené?",
@@ -466,7 +542,7 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
     if (["ordinary", "reserve"].includes(a.use) && !a.hours500) return ask("hours500", project ? "Jak dlouhý provoz projekt předpokládá?" : "Jaký je průměr provozních hodin?",
       project ? "Zadejte předpokládaný režim pro orientaci v tabulkách. Skutečný klouzavý průměr se hodnotí podle evidence provozu." : "Použijte klouzavý průměr za tři kalendářní roky podle provozní evidence.",
       [["within", "Nejvýše 500 hodin ročně v průměru"], ["over", "Více než 500 hodin ročně v průměru"]]);
-    if (a.hours500 === "over" && !a.age && a.stage !== "new" && (input.gasBoiler || a.fuel === "gas" || a.fuel === "diesel"))
+    if (a.hours500 === "over" && !a.age && a.stage !== "new" && (input.operation2027 || input.gasBoiler || a.fuel === "gas" || a.fuel === "diesel"))
       return ask("age", "Kdy byl zdroj uveden do provozu?", "Podle tohoto data se vybírá tabulka emisních limitů.",
         [["newer", "20. prosince 2018 nebo později"], ["older", "Před 20. prosincem 2018"]]);
   }
@@ -521,6 +597,7 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
   }
   const monitor = monitoringQuestion(input, a);
   if (monitor) return monitor;
+  if (input.operation2027 && a.controlProcess === "no") return;
   if (baselinePeriod(input, a) === "annual" && !a.parameterInterval && !(a.stage === "new" && a.permit === "missing"))
     return { ...ask("parameterInterval", "Vyžaduje povolení nepřetržitý záznam parametru?",
       "Odpovězte Ano, pokud na řízení procesu nebo čisticím zařízení závisí dodržení úrovně znečišťování a povolení ukládá nepřetržité měření i záznam parametru pro tuto látku.",
@@ -743,10 +820,126 @@ function monitoringCard(source: AirCase, a: DutyAnswers, period: Periodic): Duty
 }
 
 export function buildAirDuties(source: AirCase, answers: DutyAnswers, asOf: string): DutyCard[] {
-  const a = { ...answers, permit: resolvedPermitStatus(answers) };
-  if (!hasAirRuleReview(asOf)) return [card("version", "Aktuálnost pravidel", "review",
+  if (source.operation2027 || !hasAirRuleReview(asOf)) return [card("version", "Aktuálnost pravidel", "review",
     "Pravidla je potřeba znovu ověřit", "Pro den posouzení tento průvodce nemá ověřená pravidla. Poslední kontrola: " +
       airRegulationVersion.checkedOn + ". Otevřete aktuální znění předpisů.", "lawLatest", "decreeLatest")];
+  return assessDuties(source, answers, asOf);
+}
+
+// A narrow snapshot for unchanged operations. Do not extend the validity
+// of the 2026 siting, application, reporting or classification advice.
+export function operatingReport2027(source: AirCase, answers: DutyAnswers, date: string): DutyCard[] {
+  const review = (title: string, text: string) => [card("review", "Další postup", "review", title, text, "lawMeasure", "decreePeriods")];
+  if (!normalizeAirDate(date) || !date.startsWith("2027-") || !source.operation2027 ||
+      source.basis !== "permit" || knownSourceCode(source.code) !== source.code || source.aggregate ||
+      answers.stage !== "running" || answers.targetDate || answers.permitPresence !== "yes" ||
+      answers.operatingScope === "missing" || answers.permit === "missing")
+    return review("Nejprve ověřte zařazení a povolení", "Pro výpočet potřebujeme potvrdit kód, platné povolení a rok provozu. Pokud vyjmenovaný zdroj provozujete bez povolení, řešte jeho stav s krajským úřadem.");
+  if (answers.operatingScope === "change") return review("Posuďte první měření samostatně",
+    "Připravte datum spuštění nebo zásahu a popis jeho vlivu na emise. U případů podle § 3 odst. 1 platí lhůta do čtyř měsíců, při tepelném zpracování odpadu podle odst. 2 do tří měsíců. Pravidelný interval tuto lhůtu nenahrazuje.");
+  if (answers.operatingScope !== "single") return review("Ověřte rozsah zdroje",
+    "Připravte schéma odtahů a parametry každého zařízení. U společného odvodu může o četnosti měření rozhodovat součet příkonů, zatímco limit se může vztahovat na jednotlivou jednotku.");
+  if (answers.permit !== "standard" || answers.permitMethod) return review("Rozhodují konkrétní podmínky povolení",
+    "Označte v rozhodnutí výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.");
+  const landfill = source.code === "2.2" ? card("landfill", "Skládky", "rule", "Bod 1.0 stanoví technické podmínky",
+    "Od ledna 2027 zajistěte pravidelný úklid a skrápění komunikací, zvlhčování prašného odpadu při manipulaci a při vzniku skládkového plynu jeho jímání a využití nebo odbourání. U komunálních či nebezpečných odpadů sledujte aktivní etapy IR kamerou nebo obdobnou technikou a uchovejte data alespoň 10 pracovních dnů. Tento bod nestanoví číselný limit ani interval. Samostatně posuďte navazující zařízení a povolení.", "decreeOtherLimits", "decreePeriods") : undefined;
+  if (source.code === "10.1" && answers.controlProcess === "yes") answers = { ...answers, continuousPollutant:"toc" };
+  if (answers.annexVariant === "unknown") return review("Upřesněte činnost v rámci kódu",
+    "Porovnejte název technologie v povolení s jednotlivými řádky přílohy č. 2 zákona. Pošlete nám popis provozu a příslušnou část rozhodnutí, pomůžeme Vám rozlišit varianty.");
+  const extra = extraReport(source.code, answers, getAmount(source, answers), landfill);
+  const checkFilter = () => card("monitor","Sledování provozního parametru","review","Prověřte každý stupeň čištění",
+    "Samotný výpočet emisí tuto povinnost nezakládá. Pokud musíte látku pravidelně jednorázově měřit a používáte pro ni zařízení z tabulky v bodě 5 přílohy č. 19, porovnejte parametr a nepřetržitý záznam s povolením. Výjimka podle bodu 4 se týká jen vedlejšího výduchu dílčí obslužné části s emisí pod 1 t/rok při projektovaných parametrech a koncentraci na úrovni specifického limitu.","lawMeasure","decreeMonitoring");
+  if (extra && !nextDutyQuestion(source, answers)) return ["4.10","7.16"].includes(source.code) ? [...extra,checkFilter()] : extra;
+  if (source.code === "4.5" && !getAmount(source, answers)) return review("Ověřte příkon kovárny","Použijte údaj v MW z dokumentace.");
+  const table = operationTable(source.code, answers);
+  if (source.code === "5.3" && !table) return review("Doplňte kapacitu tavení", "Rozhoduje celková roční kapacita tavení z projektu. Hranice mezi body 4.2.1 a 4.2.2 je 150 t/rok.");
+  const row = table?.rows.find(([id]) => id === answers.operationRow);
+  if (table && (table.rows.length > 5 || !row || answers.annex8Basis !== "decree" ||
+    (answers.continuousPollutant && answers.continuousPollutant !== row[2])))
+    return review("Ověřte látku a konkrétní část technologie", table.help +
+      " Pokud limit stanoví jen povolení, najdete tam i způsob a interval měření.");
+  const a = { ...answers, ...(row && (answers.controlProcess === "yes" || answers.cementProcess === "yes") && { continuousPollutant: row[2] }),
+    ...(answers.controlProcess === "no" && { parameterInterval: "no" }) };
+  if (nextDutyQuestion(source, a)) return review("Chybí část údajů", "Doplňte prosím odpovědi pro zvolenou látku.");
+  const cards = assessDuties(source, a, date).filter(c => ["limits", "periodic", "specialSpot"].includes(c.id));
+  if (a.deviceGroup || a.sideOutlet || table19Heating.has(source.code) && a.heat==="unknown") {
+    const device = a.abatement ?? (a.deviceGroup==="none" ? "none" : undefined);
+    cards.push(monitoringCard(source,{...a,abatement:device},regularPeriod(source,a)));
+  }
+  if (source.code==="9.6" && getAmount(source,a)!==undefined && (getAmount(source,a)??0)>=GRAMS_600KG)
+    cards.push(card("cleaning","Odmašťování a čištění","rule","Vymezte prostor pro čištění",
+      "Kde to technologie umožní, použijte odmašťovací stůl nebo obdobné zařízení. Použitá rozpouštědla shromažďujte, uchovávejte a předávejte k využití nebo odstranění. Tyto podmínky bodu 2.2 zkontrolujte i pod hranicí pro limit TOC.","decreeSolvents"));
+  if (source.code === "5.11") {
+    if (!cards.some(c=>c.id==="monitor")) cards.push(checkFilter());
+    const calculation = cards.find(c=>c.id==="periodic" && c.headline=== "Zjišťování znečišťování výpočtem");
+    if (calculation) {
+      calculation.text += " Výpočet proveďte jednou za kalendářní rok podle § 12. Připravte roční množství zpracovaného materiálu a údaje pro použitelný postup, například emisní faktor a jeho vztažnou veličinu.";
+      calculation.sources = [...calculation.sources,"decreeCalculation"];
+    }
+    if (a.regime27==="1") cards.push(card("asbestos","Kamenivo s azbestovými vlákny","rule","Zkontrolujte drcení, vrtání, pásy a expedici",
+      "Používejte linky umožňující odprašování a při vrtání pro odstřel odsávejte a odlučujte prach. Na pásy patří skrápěné kamenivo. Na nezakrytých a neodsávaných výsypkách omezte volný pád na 2 m, u frakce 0/2 mm na 1 m. Prašné úsypy nevracejte do drcení a třídění. Frakci 0/2 mm skladujte v silech či boxech uzavřených alespoň ze tří stran. Nákladní vozy před výjezdem z lomu očistěte tlakovou vodou nebo otřesem.","decreeOtherLimits"));
+    else if (a.regime27!=="0") cards.push(card("asbestos","Složení materiálu","review","Prověřte přítomnost azbestových vláken","Pro těžbu a zpracování takového kameniva platí další podmínky bodu 4.5. Ověřte původ a složení materiálu.","decreeOtherLimits"));
+  }
+  const waste = wasteCard(source.code, a);
+  const limitIndex = cards.findIndex(c => c.id === "limits");
+  if (limitIndex >= 0 && /^1\.[1-4]$/.test(source.code)) {
+    const power = getAmount(source,a);
+    const limits = power && (power >= WATT_50MW ? largeLimits(source.code,a,power) : thermalLimits(source.code,a,power));
+    if (limits) cards[limitIndex] = card("limits","Emisní limity","rule",limits.headline,
+      limits.text + " Zkontrolujte přísnější podmínky v rozhodnutí.", "decreeCombustion","lawLimits");
+  }
+  if (limitIndex >= 0 && waste) cards[limitIndex] = waste;
+  const tonnes = (getAmount(source,a) ?? 0)/1e6;
+  if (tonnes > 0 && ((["9.12","9.15","9.16","9.17","9.18","9.21"].includes(source.code) && tonnes<0.6) ||
+      (source.code==="9.20" && tonnes<10)))
+    return review("Spotřeba neodpovídá zvolenému kódu",
+      "V příloze č. 2 zákona začíná tato položka na " + (source.code==="9.20"?"10":"0,6") +
+      " t/rok. Ověřte jednotku a celkovou projektovanou spotřebu rozpouštědel, nikoli nákup za poslední rok. Porovnejte rozsah zařízení s povolením.");
+  if (source.code==="9.23" && tonnes<5) cards.push(card("capacity","Kód 9.23","review","Ověřte kapacitu zpracování",
+    "Při projektované spotřebě rozpouštědel pod 5 t/rok se tato položka použije při zpracovatelské kapacitě alespoň 50 t/rok.","lawMeasure"));
+  if (["9.15","9.18","9.21","9.24"].includes(source.code) && cards[limitIndex]?.headline.startsWith("VOCE")) {
+    const index = cards.findIndex(c=>c.id==="periodic" && c.state==="review");
+    if (index>=0) cards[index]=card("periodic","Způsob kontroly","permit","Oddělte bilanci VOC od měření na výduchu",
+      "Pro měrný limit doložte celkové emise VOC a odpovídající objem výroby ve stejném období. Ověřte v rozhodnutí způsob zjišťování emisí. Přechod z měření VOC na výpočet podle § 3 odst. 9 vyžaduje rozhodnutí krajského úřadu a provoz bez technologie ke snižování emisí VOC." +
+      (source.code==="9.18" && a.laminateCut==="yes" && a.outlet==="yes" ? " U broušení a řezání posuďte zvlášť prach. Pro periodické jednorázové měření TZL je výchozí četnost jednou za kalendářní rok; při splnění obou podmínek § 3 odst. 3 písm. b) bodu 11 jednou za tři kalendářní roky. Ověřte i případnou povinnost kontinuálního měření." : ""),
+      "decreeSolvents","decreePeriods","lawMeasure");
+  }
+  const boundary = solventBoundary(source.code, a, tonnes);
+  if (limitIndex >= 0 && boundary) cards[limitIndex] = boundary;
+  if (source.code.startsWith("9.") && (boundary || cards[limitIndex]?.state === "permit")
+    && statutoryContinuous(source, a, getAmount(source,a)).status === "clear") {
+    const index = cards.findIndex(c => c.id === "periodic" && c.state === "review");
+    if (index >= 0) cards[index] = card("periodic","Způsob kontroly","permit",
+      "Porovnejte v povolení látku a výduch",
+      "Pro limit stanovený pouze v povolení vyhledejte v rozhodnutí i způsob zjišťování a interval. K ověření nám můžete poslat část rozhodnutí s limity a poslední protokol.",
+      "decreePeriods","lawMeasure");
+  }
+  const coating = coatingRule(source.code,a,tonnes);
+  if (limitIndex >= 0 && coating) {
+    cards[limitIndex] = card("limits","Příloha č. 5",["9.12","9.13"].includes(source.code)?"review":"rule",coating.headline,coating.text,"decreeSolvents");
+    if (!coating.period && !cards.find(c => c.id==="periodic")?.statutoryContinuous)
+      return [...cards.filter(c => c.id!=="periodic" && c.id!=="monitor"),card("periodic","Způsob kontroly","permit",
+        source.code==="9.10"?"Bod 4.3 písm. a) sám neurčuje interval měření TOC":"Ověřte způsob prokazování v rozhodnutí",
+        "Zkontrolujte rozsah bilance, konkrétní výduch a samostatné povinnosti pro další používané látky. Měrný údaj o výrobku nepřevádějte na koncentraci ve výduchu.","decreeSolvents","decreePeriods"),...cards.filter(c=>c.id==="monitor")];
+  }
+  if (limitIndex >= 0 && source.code === "10.1" && a.regime27 === "0") cards[limitIndex] =
+    card("limits","Výduch rekuperace I. etapy","rule","TOC bez methanu 150 mg/m³",
+      "Terminál se systémem rekuperace par I. etapy. Platí pro vlhký plyn za normálních stavových podmínek.", "decreePetrol");
+  if (row && (source.code === "4.1.2" && ["Hg","PCDD/F"].includes(row[3].split(" ")[0]) ||
+      source.code === "6.21" && row[3] === "SO₂ 500")) {
+    const index = cards.findIndex(c => c.id === "periodic");
+    if (index >= 0) cards[index] = card("periodic","Způsob měření","review","Rozhoduje konkrétní výduch a rozsah měření",
+      source.code === "4.1.2" ? "Ověřte kapacitu a surovinu podle části A přílohy č. 4 zákona a § 3 odst. 5 vyhlášky." :
+      "Rozlište koncentraci kyselého odpadu od rozkladu a kalcinace. Rozsah kontinuálního měření ověřte v povolení.", "lawMeasure","decreePeriods");
+  }
+  if (row && ["2.8", "7.18"].includes(source.code)) cards.push(card("conditions", "Technické podmínky", "rule", row[1],
+    source.code === "2.8" ? "Omezte zápach a prach podle technologie, například odsáváním a čištěním vzduchu nebo zakrytováním dopravníků. U sušení čistírenských kalů se limit TZL z bodu 1.6 neuplatní." :
+      "U výpalků využijte nejlepší dostupná a technicky realizovatelná opatření proti zápachu. Při zpracování sladu použijte technologii ke snížení emisí prachu.", "decreeOtherLimits"));
+  return cards;
+}
+
+function assessDuties(source: AirCase, answers: DutyAnswers, asOf: string): DutyCard[] {
+  const a = { ...answers, permit: resolvedPermitStatus(answers) };
   const eligibility = evaluateEligibility(source, a);
   if (eligibility && eligibility.status !== "confirmed") return [card("classification", "Posouzení položky", "review",
     eligibility.status === "outside" ? "Této variantě zadané údaje neodpovídají" : "Zařazení potřebuje ověření",

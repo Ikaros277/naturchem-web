@@ -25,6 +25,10 @@ export const CONTACT_SERVICE_OPTIONS = [
   "Chemical legislation training",
   "Safety data sheets",
   "Chemical substances in operations",
+  "Modelling",
+  "Air quality and noise impacts",
+  "Source operating permit",
+  "Technical annexes for investors",
   "Other request"
 ] as const;
 
@@ -51,6 +55,10 @@ export const CONTACT_SERVICE_LABELS_EN: Record<ContactServiceOption, string> = {
   "Školení chemického zákona / chemické legislativy": "Chemical legislation training",
   "Bezpečnostní listy": "Safety data sheets",
   "Chemické látky v provozu": "Chemical substances in operations",
+  "Modelové výpočty": "Modelling",
+  "Imisní a hlukové dopady záměrů": "Air quality and noise impacts",
+  "Povolení provozu zdroje": "Source operating permit",
+  "Technické přílohy pro investory": "Technical annexes for investors",
   "Jiný požadavek": "Other request",
   "Nejsem si jistý": "Other request",
   "EIA, posudky a poradenství": "EIA and notification of intent",

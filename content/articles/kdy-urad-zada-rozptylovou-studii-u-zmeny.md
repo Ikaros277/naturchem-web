@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-05-21'
-updatedAt: '2026-12-17'
 topic: Rozptylové studie
 topics:
   - Rozptylové studie
@@ -34,7 +33,9 @@ Krajský úřad může rozptylovou studii vyžádat i při změně už povolené
 
 ## Studie u změny povolení
 
-Pravidla vyžadování studie jsou v § 11 odst. 8 [zákona č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201). Při změně povolení může potřeba studie odpadnout tam, kde se projektovaný výkon či kapacita nezvýší, nebo kde se **prokazatelně** nezvýší příspěvek zdroje ke znečištění. Krajský úřad ji přesto může s ohledem na místní podmínky vyžádat, takže každé tvrzení o nezměněném příspěvku musí mít oporu v podkladech.
+U změny povolení prověřte podle [§ 11 odst. 8 zákona č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) označení zdroje ve sloupci A přílohy č. 2 a látky s imisním limitem podle bodů 1 až 3 přílohy č. 1. Vedle zvýšení projektovaného výkonu či kapacity je samostatným důvodem pro předložení studie také **zvýšení emisí**, například po změně paliva při stejném příkonu.
+
+Ověřte zákonné výjimky pro konkrétní zdroj. Při navýšení výkonu či kapacity může povinnost odpadnout, pokud se nepochybně nezvýší příspěvek zdroje ke znečištění. V pochybnostech je závazné vyjádření krajského úřadu.
 
 Studie se posuzuje odděleně od [odborného posudku](/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/). U změny proto platí samostatná otázka, zda je potřeba posudek, studie, oba podklady, nebo žádný z nich. Rozdíl vysvětluje článek [Rozptylová studie vs. odborný posudek](/poradna/rozptylova-studie-vs-odborny-posudek/).
 

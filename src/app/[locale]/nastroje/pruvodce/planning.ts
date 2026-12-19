@@ -24,7 +24,7 @@ export const planningQuestions: Record<string, Question> = {
   ...Object.fromEntries(Object.entries(questions).map(([key, question]) => [key, {
     ...question,
     options: question.options.map(option => option.next !== "zdroj" ? option : {
-      ...option, next: "zdrojRok", note: "Zařazení a podmínky provozu bez výpočtu limitů"
+      ...option, next: "zdrojRok", note: "Zařazení, emisní limity a četnost měření podle kódu"
     })
   }])),
   zdrojRok: sourceQuestion

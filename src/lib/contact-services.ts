@@ -23,6 +23,10 @@ export const CONTACT_SERVICE_OPTIONS = [
   "Školení chemického zákona / chemické legislativy",
   "Bezpečnostní listy",
   "Chemické látky v provozu",
+  "Modelové výpočty",
+  "Imisní a hlukové dopady záměrů",
+  "Povolení provozu zdroje",
+  "Technické přílohy pro investory",
   "Jiný požadavek"
 ] as const;
 
@@ -92,11 +96,7 @@ const RELATED_SERVICE_MAP: Record<string, ContactServiceOption> = {
   "Kolaudační měření": "Kolaudační měření",
   "Měření nové haly": "Měření nové haly",
   "Akustické posudky": "Měření hluku a akustika",
-  "Modelové výpočty": "Rozptylové studie",
-  "Imisní a hlukové dopady záměrů": "Rozptylové studie",
-  "Povolení provozu zdroje": "Odborné posudky",
   "Zjišťovací řízení EIA": "EIA a oznámení záměru",
-  "Technické přílohy pro investory": "EIA a oznámení záměru",
   "Školení chemické legislativy": "Školení chemického zákona / chemické legislativy",
   "Školení chemického zákona a chemické legislativy":
     "Školení chemického zákona / chemické legislativy",

@@ -174,7 +174,8 @@ function PointFields({
   onChange: (p: Point2) => void;
 }) {
   return (
-    <>
+    <details className="nastroj-more nastroj-coordinates">
+      <summary>{label}: X {formatNumber(point.x, 1)} m, Y {formatNumber(point.y, 1)} m</summary>
       <NumField
         label={`${label} X`}
         value={point.x}
@@ -191,7 +192,7 @@ function PointFields({
         unit="m"
         onChange={(y) => onChange({ ...point, y })}
       />
-    </>
+    </details>
   );
 }
 
@@ -405,7 +406,7 @@ export function NoiseAttenuationApplet() {
     ["move", "Přesouvat"],
     ["source", "+ Zdroj"],
     ["receiver", "Měřicí místo"],
-    ["barrier", "Bariéra"]
+    ["barrier", "Umístit bariéru"]
   ];
 
   return (
@@ -657,7 +658,7 @@ export function NoiseAttenuationApplet() {
               <p className="nastroj-result-value">{formatDb(calc.totalDb)}</p>
               <p className="nastroj-result-meta">
                 Energetický součet {calc.contributions.length === 1 ? "jednoho zdroje" : `${calc.contributions.length} zdrojů`}
-                {barrier.enabled ? " včetně bariéry" : " bez bariéry"}.
+                {barrier.enabled && barrier.heightM > 0 ? " včetně bariéry" : " bez bariéry"}.
               </p>
               {dominant && calc.contributions.length > 1 ? (
                 <p className="nastroj-result-meta">
@@ -678,11 +679,12 @@ export function NoiseAttenuationApplet() {
               <p className="nastroj-result-meta">
                 {!barrier.enabled
                   ? "Bariéru zapnete přepínačem nad plánem."
+                  : barrier.heightM === 0 ? "Při nulové výšce nemá bariéra žádný účinek."
                   : "totalDb" in calcOpen
                     ? `Bez bariéry ${formatDb(calcOpen.totalDb)}.`
                     : null}
               </p>
-              {barrier.enabled ? (
+              {barrier.enabled && barrier.heightM > 0 ? (
                 <p className="nastroj-result-meta">
                   {shaded.length > 0 ? `Ve stínu bariéry: ${shaded.map((c) => c.label).join(", ")}. ` : ""}
                   {overTop.length > 0
@@ -700,7 +702,7 @@ export function NoiseAttenuationApplet() {
           <div className="nastroj-applet-legend-wrap">
             <p className="nastroj-applet-legend-title">
               Mapa hladin ve výšce měřicího místa {formatPlain(receiver.heightM, 2)} m
-              {barrier.enabled ? ", s bariérou" : ""}
+              {barrier.enabled && barrier.heightM > 0 ? ", s bariérou" : ", bez bariéry"}
             </p>
             <ul className="nastroj-applet-legend" aria-label="Legenda mapy hladin">
               <li>
@@ -849,14 +851,7 @@ export function NoiseAttenuationApplet() {
 
           <div className="nastroj-applet-card-head nastroj-applet-card-head--spaced">
             <h3>Bariéra</h3>
-            <label className="nastroj-toggle">
-              <input
-                type="checkbox"
-                checked={barrier.enabled}
-                onChange={(e) => setBarrier((prev) => ({ ...prev, enabled: e.target.checked }))}
-              />
-              <span>Zapnout</span>
-            </label>
+            <span className="nastroj-field-hint">{!barrier.enabled ? "Vypnuto nad plánem" : barrier.heightM === 0 ? "Bez účinku (0 m)" : "Zapnuto"}</span>
           </div>
           <div className="nastroj-source-fields">
             <NumField
@@ -890,7 +885,9 @@ export function NoiseAttenuationApplet() {
         </section>
       </div>
 
-      <div className="nastroj-applet-table-wrap">
+      <details className="nastroj-more">
+        <summary>Příspěvky jednotlivých zdrojů hluku</summary>
+        <div className="nastroj-applet-table-wrap">
         <table className="nastroj-table">
           <caption className="sr-only">Příspěvky jednotlivých zdrojů k hladině u měřicího místa</caption>
           <thead>
@@ -927,7 +924,7 @@ export function NoiseAttenuationApplet() {
                       <td className="num">{formatNumber(c.distanceM, 1)} m</td>
                       <td className="num">{signedLoss(c.geometricLossDb)}</td>
                       <td className="num">
-                        {!barrier.enabled ? (
+                        {!barrier.enabled || barrier.heightM === 0 ? (
                           "—"
                         ) : !c.barrierBlocked ? (
                           "mimo bariéru"
@@ -971,7 +968,8 @@ export function NoiseAttenuationApplet() {
             </tfoot>
           ) : null}
         </table>
-      </div>
+        </div>
+      </details>
 
       <NastrojFormula
         note={`Vzdálenost počítáme šikmo, s rozdílem výšek zdroje a měřicího místa. Útlum bariéry je v modelu omezen na ${BARRIER_CAP_DB} dB.`}

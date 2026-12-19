@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-10-20'
-updatedAt: '2026-12-17'
 topic: Provozní praxe pro ekology
 heroImage: /hero/generated-2026-09/priprava-mereni-emisi.webp
 topics:
@@ -84,7 +83,7 @@ Protokol před uložením porovnejte:
 - výsledek s emisním limitem a podmínkami, za kterých limit platí,
 - zhodnocení měřicího místa: vyhláška požaduje v protokolu porovnání s požadavky norem a dopad případné odchylky, takže nedostatek před dalším měřením odstraníte.
 
-Výsledek uložte společně s provozní evidencí, kterou uchováváte alespoň 6 let (§ 17 odst. 1 písm. c). Roční souvislosti popisuje [Souhrnná provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
+Výsledek uložte společně s provozní evidencí, kterou uchováváte alespoň 6 let (§ 17 odst. 3 písm. c). Roční souvislosti popisuje [Souhrnná provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 Při překročení limitu nebo technické závadě řešte příčinu hned. Postup je v článku [Překročení emisního limitu: náprava](/poradna/prekroceni-emisniho-limitu-dalsi-postup/).
 

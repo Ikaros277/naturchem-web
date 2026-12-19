@@ -879,6 +879,17 @@
     "width": 1200,
     "height": 675
   },
+  "/uploads/poradna-2026/diisokyanaty-expozice.webp": {
+    "base": "/hero/responsive-2026-10/image-e2177890c6c7",
+    "widths": [
+      192,
+      384,
+      640,
+      960
+    ],
+    "width": 1200,
+    "height": 675
+  },
   "/uploads/poradna-2026/emisni-limit.webp": {
     "base": "/hero/responsive-2026-10/image-d1ae2ee02186",
     "widths": [

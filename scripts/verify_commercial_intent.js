@@ -145,12 +145,25 @@ async function main() {
     .map(file => ({ file, data: matter(fs.readFileSync(path.join(root, "content/articles", file), "utf8")).data }))
     .filter(({ data }) => data.status === "draft");
   const plan = require("../content/editorial-plan-2026-10.json");
+  // The December calendar supersedes three dates, not the original expert approval.
+  const calendar = require("../naturchem-projekt/poradna-plan-2027-schedule.json");
+  const dates = new Map(calendar.map(({ slug, date }) => [slug, date]));
+  assert.equal(dates.size, calendar.length, "Duplicate slug in the publication schedule");
+  for (const { slug, date } of calendar) {
+    const { data } = matter(fs.readFileSync(path.join(root, "content/articles", slug + ".md"), "utf8"));
+    assert.equal(data.publishedAt, date, "Preserve the current editorial schedule: " + slug);
+  }
+  assert.deepEqual(plan.articles.filter(({ slug }) => dates.has(slug)).map(({ slug }) => [slug, dates.get(slug)]), [
+    ["podani-ispop-za-firmu-zmocneni-podklady", "2027-01-22"],
+    ["rozsireni-bioplynove-stanice-biometan-podklady", "2027-02-14"],
+    ["mikroklima-vyrobni-pracoviste-realna-zakazka", "2027-02-19"],
+  ]);
   assert.equal(plan.expertApprovedOn, "2026-10-21", "Explicit owner approval, not automatic draft publication");
   assert.equal(plan.articles.length, 12);
   for (const item of plan.articles) {
     const { data } = matter(fs.readFileSync(path.join(root, "content/articles", item.slug + ".md"), "utf8"));
     assert.equal(data.status, "published", "Only these reviewed articles are approved: " + item.slug);
-    assert.equal(data.publishedAt, item.publishedAt, "Preserve the approved Monday: " + item.slug);
+    assert.equal(data.publishedAt, dates.get(item.slug) ?? item.publishedAt, "Preserve the publication date: " + item.slug);
     assert.ok(!indexes.listings.cs.some(article => article.slug === item.slug), "Future articles were not public before their dates");
   }
   const now = buildArticleIndexes(readCatalog(path.join(root, "content")), Date.parse("2026-10-21T12:00:00Z"));
@@ -158,6 +171,6 @@ async function main() {
   for (const { file, data } of drafts) assert.ok(!indexes.listings.cs.some(article => article.slug === (data.slug ?? file.slice(0, -3))), "No draft in public indexes");
   assert.ok(!indexes.listings.cs.some(article => article.slug === "uhlikova-stopa-firmy-podklady-pro-odberatele"));
   assert.ok(!/use client|next\/image|useEffect|fetch\(/.test(fs.readFileSync(path.join(root, "src/lib/service-commercial-intent.ts"), "utf8")), "Static content without client JS or runtime requests");
-  console.log("PASS commercial intent: 8 concise offers, exact prefilled inquiries, 14 article paths without duplicate inquiries, approved weekly calendar and translation protection");
+  console.log("PASS commercial intent: 8 concise offers, exact prefilled inquiries, 14 article paths without duplicate inquiries, editorial dates and translation protection");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

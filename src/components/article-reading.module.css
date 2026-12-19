@@ -123,5 +123,51 @@
   .reading :global(.article-body) table { min-width: 32rem; table-layout: auto; font-size: 0.94rem; line-height: 1.5; }
   .reading :global(.article-body) th, .reading :global(.article-body) td { padding: 0.7rem 0.8rem; }
   .reading :global(.article-body) :global(.article-table-hint) { display: block; margin: 0 0 0.5rem; color: #586c78; font-size: 0.8rem; }
+  .reading :global(.article-stack .article-table-hint) { display: none; }
+  .reading :global(.article-body .article-stack) table,
+  .reading :global(.article-body .article-stack) tbody,
+  .reading :global(.article-body .article-stack) tr,
+  .reading :global(.article-body .article-stack) td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .reading :global(.article-stack) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .reading :global(.article-stack) tr + tr { border-top: 3px solid #b5cfc4; }
+  .reading :global(.article-body .article-stack) td { padding: .55rem .85rem; border: 0; background: white; }
+  .reading :global(.article-body .article-stack) td:first-child {
+    background: #e6f3ef;
+    color: #0c4034;
+    font-weight: 700;
+  }
+  .reading :global(.article-stack) td::before {
+    content: attr(data-label);
+    display: block;
+    color: #366055;
+    font-size: .79rem;
+    font-weight: 650;
+    line-height: 1.4;
+    margin-bottom: .15rem;
+  }
+  .reading :global(.article-body .article-table-wrap:not([data-article-table-compact])) tr > :first-child {
+    position: sticky;
+    left: 0;
+    background-color: #e6f3ef;
+    color: #0c4034;
+    max-width: 33vw;
+  }
+  .reading :global(.article-body .article-stack .article-table-wrap:not([data-article-table-compact])) tr > :first-child {
+    position: static;
+    max-width: none;
+  }
   .reading .summary { margin-bottom: 1.6rem; }
 }

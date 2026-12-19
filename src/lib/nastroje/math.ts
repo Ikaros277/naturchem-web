@@ -10,7 +10,9 @@ export function isFiniteNumber(n: unknown): n is number {
 
 /** Parse a typed decimal ("8,5", "4 500"). Blank or malformed text is NaN, never 0 as with Number(""). */
 export function parseDecimalInput(raw: string): number {
-  const text = raw.replace(/[\s\u00a0\u202f]/g, "").replace(",", ".");
+  const trimmed = raw.trim();
+  if (/\s/.test(trimmed) && !/^[-+]?\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?$/.test(trimmed)) return Number.NaN;
+  const text = trimmed.replace(/[ \u00a0\u202f]/g, "").replace(",", ".");
   if (!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(text)) return Number.NaN;
   return Number(text);
 }
@@ -36,7 +38,9 @@ export function recalculateToReferenceO2(
     return { error: "Referenční O₂ musí být od 0 do méně než 21 % obj.", field: "referenceO2" };
   }
   const factor = (21 - referenceO2) / (21 - measuredO2);
-  return { value: measuredConcentration * factor, factor };
+  const value = measuredConcentration * factor;
+  if (!Number.isFinite(value)) return { error: "Výsledek je mimo číselný rozsah. Zkontrolujte koncentraci a obsah O₂.", field: "concentration" };
+  return { value, factor };
 }
 
 /** Molar volume of an ideal gas at 273,15 K and 101,325 kPa, in litres per mole. */
@@ -86,11 +90,15 @@ export function evaluateO2Recalculation(input: {
   const annualEmissionKg =
     massFlowGPerH !== null && isFiniteNumber(hours) && hours >= 0 ? (massFlowGPerH * hours) / 1000 : null;
 
+  const referenceMgPerM3 = k === null ? null : base.value * k;
+  if ([measuredMgPerM3, referenceMgPerM3, massFlowGPerH, annualEmissionKg].some(v => v !== null && !Number.isFinite(v)))
+    return { error: "Výsledek je mimo rozsah. Zkontrolujte koncentraci, průtok a dobu provozu.", field: "concentration" };
+
   return {
     factor: base.factor,
     referenceValue: base.value,
     measuredMgPerM3,
-    referenceMgPerM3: k === null ? null : base.value * k,
+    referenceMgPerM3,
     massFlowGPerH,
     annualEmissionKg,
     o2SensitivityPct: 10 / (21 - input.measuredO2)
@@ -161,12 +169,15 @@ export function soundLevelContributions(
   const invalid = levelRangeError(levels);
   if (invalid) return invalid;
   const max = Math.max(...levels);
-  // Energies relative to the loudest level keep the subtraction of near-equal sums precise.
+  if (weights && (weights.length !== levels.length || weights.some(w => !Number.isFinite(w) || w <= 0)))
+    return { error: "Každá hladina potřebuje kladnou dobu trvání." };
   const energy = levels.map((l, i) => (weights?.[i] ?? 1) * 10 ** ((l - max) / 10));
   const total = energy.reduce((a, e) => a + e, 0);
+  if (!Number.isFinite(total) || total <= 0) return { error: "Zkontrolujte dobu trvání jednotlivých zdrojů." };
   const totalDb = max + 10 * Math.log10(total);
   const items = levels.map((levelDb, i) => {
-    const rest = total - energy[i];
+    // Subtracting the dominant source can erase quieter sources through rounding.
+    const rest = energy[i] > total / 2 ? energy.reduce((s, e, j) => j === i ? s : s + e, 0) : total - energy[i];
     const totalWithoutDb = levels.length > 1 && rest > 0 ? max + 10 * Math.log10(rest) : null;
     return {
       levelDb,
@@ -193,7 +204,9 @@ export function subtractSoundLevelDb(
   if (partDb >= totalDb) {
     return { error: "Odečítaná hladina musí být nižší než celková, jinak nezbývá žádný zbytek." };
   }
-  const remainder = 1 - 10 ** ((partDb - totalDb) / 10);
+  if (totalDb - partDb <= Number.EPSILON * Math.max(1, Math.abs(totalDb), Math.abs(partDb)))
+    return { error: "Rozdíl hladin je příliš malý pro spolehlivý odečet." };
+  const remainder = -Math.expm1((partDb - totalDb) * Math.LN10 / 10);
   const correctionDb = -10 * Math.log10(remainder);
   return { value: totalDb - correctionDb, correctionDb, sensitivity: 1 / remainder };
 }
@@ -315,7 +328,7 @@ export function maekawaInsertionLossDb(opts: {
   }
 
   const blocked = segmentsIntersect(source, receiver, barrierA, barrierB);
-  if (!blocked) {
+  if (!blocked || barrierHeightM === 0) {
     return { value: 0, fresnelN: 0, pathDiffM: 0, blocked: false, shadow: false };
   }
 

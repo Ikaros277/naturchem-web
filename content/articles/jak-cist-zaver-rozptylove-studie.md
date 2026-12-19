@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-08-30'
-updatedAt: '2026-12-17'
 topic: Rozptylové studie
 heroImage: /hero/generated-2026-09/rozptylova-studie-clanek.webp
 topics:
@@ -34,7 +33,7 @@ Závěr rozptylové studie platí pro popsaný provoz a použité vstupy. Úřad
 
 ## Co závěr říká
 
-Studie vyhodnocuje příspěvek záměru ke koncentracím znečišťujících látek v okolí a plnění imisních limitů po jeho přičtení ke stávajícímu stavu. Podle přílohy č. 15 vyhlášky č. 415/2012 Sb. obsahuje komentář o budoucí úrovni znečištění, tabulky pro vybrané referenční body, mapy a závěrečné hodnocení. To komentuje plnění imisních limitů při zohlednění stávající úrovně znečištění a příspěvku nového zdroje, případně i navržená kompenzační opatření.
+V tabulce rozlište **příspěvek posuzovaného zdroje** a **celkovou imisní situaci**. Příspěvek popisuje změnu, kterou záměr způsobí v daném místě. Pro posouzení imisního limitu hledejte v závěru také vyhodnocení stávající úrovně znečištění. Porovnávejte vždy stejnou látku, dobu průměrování a referenční bod.
 
 O povolení studie sama nerozhoduje. Zpracovává ji autorizovaná osoba (u zdrojů označených ve sloupci A přílohy č. 2 zákona č. 201/2012 Sb. ji podle § 11 odst. 8 předkládá žadatel) a hodnotí ji úřad. U zdrojů podle § 11 odst. 8 se týká látek s imisním limitem v bodech 1 až 3 přílohy č. 1 zákona. Hluk, odpady, zápach a další složky životního prostředí řeší samostatné podklady, přehled je v článku o [odborných přílohách k EIA](/poradna/odborne-prilohy-eia-hluk-rozptyl-doprava/). Rozdíl mezi emisemi a imisemi vysvětluje článek [Emise a imise](/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/).
 

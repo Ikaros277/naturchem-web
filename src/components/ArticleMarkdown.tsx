@@ -68,9 +68,34 @@ function isCompactComparison(node: Element | undefined) {
     && shortPair(headers[0], "th") && data.every(row => shortPair(row, "td"));
 }
 
-function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<string, readonly string[]>): Components {
+/** Attach visual labels before React renders cells. Keep full, numeric matrices scrollable. */
+function labelTables() {
+  function visit(parent: Element | import("hast").Root) {
+    for (const element of parent.children) {
+      if (element.type !== "element") continue;
+      if (element.tagName !== "table") { visit(element); continue; }
+      const header = childElements(childElements(element, "thead")[0], "tr")[0];
+      const labels = childElements(header, "th").map(cell => textContent(cell).trim());
+      const rows = childElements(childElements(element, "tbody")[0], "tr").map(row => childElements(row, "td"));
+      if (isCompactComparison(element) || labels.length < 2 || labels.length > 4 ||
+          labels.some(label => !label || label.length > 65) || !rows.length ||
+          !rows.every(row => row.length === labels.length) ||
+          !rows.some(row => row.slice(1).some(cell => /\p{L}{4}/u.test(textContent(cell))))) continue;
+      element.properties.dataStack = "true";
+      for (const row of rows) row.forEach((cell, index) => { cell.properties.dataLabel = labels[index]; });
+    }
+  }
+  return (tree: import("hast").Root) => { visit(tree); };
+}
+
+function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<string, readonly string[]>, pending?: ReadonlySet<string>): Components {
   const legacyAnchors = (id?: string) => (id ? aliases().get(id) ?? [] : []).map(alias => <span key={alias} id={alias} aria-hidden="true" className="article-legacy-anchor" />);
   return {
+    a({ href, children, title }) {
+      const match = href?.match(/^\/poradna\/([^/?#]+)\/?(?:[?#].*)?$/);
+      if (match && pending?.has(match[1])) return <>{children}</>;
+      return <a href={href} title={title}>{children}</a>;
+    },
     blockquote({ node, children }) {
       const first = firstContent(childElements(node, "p")[0]?.children ?? []);
       if (first?.type === "element" && first.tagName === "strong"
@@ -113,9 +138,10 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
       return <ul {...props} role={labelled ? "list" : props.role} className={classes || undefined}>{children}</ul>;
     },
     table({ children, node }) {
+      const stacked = node?.properties.dataStack === "true";
       const compact = isCompactComparison(node);
       return (
-        <div>
+        <div className={stacked ? "article-stack" : undefined}>
           {!compact && <p className="article-table-hint">{articleReadingCopy[locale].tableHint}</p>}
           <div
             className="article-table-wrap"
@@ -146,7 +172,7 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
 }
 
 /** Synchronous server renderer; collect headings once, without a second parser or client JS. */
-export function renderArticleMarkdown(children: string, locale: Locale = "cs", headingIds?: ArticleHeadingIds, headingAliases?: ArticleHeadingAliases, excerpt = "") {
+export function renderArticleMarkdown(children: string, locale: Locale = "cs", headingIds?: ArticleHeadingIds, headingAliases?: ArticleHeadingAliases, excerpt = "", pending?: ReadonlySet<string>) {
   let headings: ArticleHeading[] = [];
   let hasInquiry = false;
   let wordCount = 0;
@@ -154,6 +180,7 @@ export function renderArticleMarkdown(children: string, locale: Locale = "cs", h
   let aliases: ReadonlyMap<string, readonly string[]> = new Map();
   const content = Markdown({
     children,
+    rehypePlugins: [labelTables],
     remarkPlugins: [remarkGfm, function outlinePlugin() {
       return (tree: Root) => {
         headings = addArticleHeadingAnchors(tree, headingIds);
@@ -163,7 +190,7 @@ export function renderArticleMarkdown(children: string, locale: Locale = "cs", h
         summary = distinctArticleSummary(tree, excerpt);
       };
     }],
-    components: articleMarkdownComponents(locale, () => aliases)
+    components: articleMarkdownComponents(locale, () => aliases, pending)
   });
   return { content, headings, hasInquiry, summary, wordCount };
 }

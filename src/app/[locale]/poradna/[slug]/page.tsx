@@ -9,7 +9,7 @@ import { ArticleRelatedArticles } from "@/components/ArticleRelatedArticles";
 import { ArticleRelatedServices } from "@/components/ArticleRelatedServices";
 import { JsonLd } from "@/components/Schema";
 import { PageHeroBand } from "@/components/PageHeroBand";
-import { getArticleBySlug, getArticleStaticParams, getLocalesForArticleSlug } from "@/lib/articles";
+import { getArticleBySlug, pendingArticleSlugs, getArticleStaticParams, getLocalesForArticleSlug } from "@/lib/articles";
 import { formatArticleDate, normalizeArticleDate } from "@/lib/format-date";
 import { getPoradnaTopicLabel } from "@/lib/i18n/poradna-topic-i18n";
 import { getMessages } from "@/lib/i18n/get-messages";
@@ -72,7 +72,8 @@ export default async function CmsArticlePage({ params }: Props) {
   const link = (href: string) => localizeHref(href, locale);
   const displayDate = formatArticleDate(article.updatedAt || article.publishedAt, locale);
   const topicLabel = getPoradnaTopicLabel(article.topic, locale);
-  const reading = renderArticleMarkdown(article.body, locale, article.headingIds, article.headingAliases, article.excerpt);
+  const reading = renderArticleMarkdown(article.body, locale, article.headingIds, article.headingAliases,
+    article.excerpt, await pendingArticleSlugs(locale));
   const articleUrl = `${siteUrl}${link(`/poradna/${article.slug}`)}/`.replace(/([^:]\/)\/+/g, "$1");
   const poradnaUrl = `${siteUrl}${link("/poradna")}/`.replace(/([^:]\/)\/+/g, "$1");
 

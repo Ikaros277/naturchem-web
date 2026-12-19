@@ -17,6 +17,16 @@ function nearEach(actual, expected, tolerance, message) {
   actual.forEach((value, i) => near(value, expected[i], tolerance, `${message} [${i}]`));
 }
 
+assert.ok(Number.isNaN(math.parseDecimalInput("1 2")));
+assert.equal(math.parseDecimalInput("1 234,5"), 1234.5);
+assert.ok("error" in math.recalculateToReferenceO2(1e308, 20, 3));
+assert.ok("error" in math.subtractSoundLevelDb(0, -1e-16));
+near(math.soundLevelContributions([180, -20]).items[0].totalWithoutDb, -20, 1e-9, "quiet residual");
+assert.equal(math.maekawaInsertionLossDb({
+  source: {x: 0, y: 5}, receiver: {x: 60, y: 5}, barrierA: {x: 30, y: 0}, barrierB: {x: 30, y: 10},
+  sourceHeightM: 1, receiverHeightM: 1, barrierHeightM: 0, frequencyHz: 125
+}).value, 0);
+
 // 1) O2 reference: 100 mg/m3 at 8.5 % O2 -> 3 % O2, factor (21-3)/(21-8.5) = 1.44
 const o2 = math.recalculateToReferenceO2(100, 8.5, 3);
 assert.ok("value" in o2, "O2 recalculation must succeed");

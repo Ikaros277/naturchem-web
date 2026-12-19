@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-01-28'
-updatedAt: '2026-12-17'
 topic: Prašnost a deponie
 topics:
   - Prašnost a deponie
@@ -37,6 +36,8 @@ Při kontrole nebo stížnosti sousedů se ptají na tři věci: co se stalo na 
 Záznamy ukazují, že se opatření provádělo v rozsahu z povolení nebo provozního řádu, že se provádělo i v rizikových dnech a jak provozovatel reagoval, když to nešlo. Rozsah určuje povolení a schválený provozní řád; kde frekvenci nebo formu nestanoví, volte je podle toho, co chcete umět doložit. Je-li podmínkou čištění výjezdu, musí být z evidence zřejmé, kdy k němu došlo.
 
 ## Struktura záznamu
+
+Následující tabulka je příkladem pro směnovou evidenci. Konkrétní rozsah, četnost a způsob záznamu převezměte z podmínek svého provozu, zejména z povolení a provozního řádu.
 
 | Údaj | Proč jej zapisovat |
 | --- | --- |

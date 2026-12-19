@@ -28,7 +28,7 @@ const TABS: Tab[] = [
   {
     id: "hluk",
     label: "Hluk",
-    lead: "Protokol o měření hluku obvykle obsahuje popis místa měření, dobu měření, výsledné hladiny a nejistotu. Limit a způsob hodnocení určuje předpis nebo rozhodnutí, ne samotný protokol.",
+    lead: "Který údaj porovnat s limitem? V tabulce výsledků vyhledejte místo, dobu měření a příslušnou hladinu hluku. V závěru ověřte, jak se při hodnocení zohlednila nejistota.",
     terms: [
       {
         id: "laeq",
@@ -166,7 +166,7 @@ const TABS: Tab[] = [
         where:
           "Vedle výsledku, např. „LAeq = 52,0 ± 2,1 dB“, nebo v samostatné tabulce nejistot. V protokolu bývá uvedeno, jak byla nejistota určena.",
         usage:
-          "Při posuzování shody se hodnota a nejistota zvažují společně. Způsob zohlednění nejistoty (pravidlo rozhodování) je dán metodikou, předpisem nebo dohodou s úřadem; měl by být v protokolu zřejmý.",
+          "Nejistotu od výsledku automaticky neodečítejte. V závěru protokolu hledejte pravidlo, podle kterého se posuzuje shoda s limitem.",
         caution: "Pokud pravidlo rozhodování v protokolu chybí, vyžádejte si ho od zpracovatele protokolu."
       },
       {
@@ -186,7 +186,7 @@ const TABS: Tab[] = [
   {
     id: "emise",
     label: "Emise",
-    lead: "Protokol o měření emisí ukazuje koncentrace látek ve spalinách a podmínky, za kterých se naměřily. Teprve společně s podmínkami povolení lze posoudit shodu.",
+    lead: "Odpovídá výsledek podmínkám v povolení? U konkrétního výduchu porovnejte látku, jednotky a vztažné podmínky, zejména vlhkost plynu a případný referenční obsah kyslíku.",
     terms: [
       {
         id: "suchy-plyn",
@@ -271,7 +271,7 @@ const TABS: Tab[] = [
   {
     id: "pracovni",
     label: "Pracovní prostředí",
-    lead: "U pracovního prostředí se výsledky vztahují k expozici zaměstnance. Protokol popisuje, kde, jak dlouho a za jakých podmínek se měřilo; hodnocení vychází z předpisů o ochraně zdraví při práci.",
+    lead: "Koho a jakou část směny výsledek vystihuje? V popisu měření najděte pracovní činnost, místo odběru a dobu expozice. Porovnejte je s běžnou směnou zaměstnance.",
     terms: [
       {
         id: "pel-npk",

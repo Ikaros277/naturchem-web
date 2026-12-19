@@ -102,6 +102,7 @@ export function O2Calculator() {
 
   return (
     <div className="nastroj-panel">
+      <p className="nastroj-guide-lead">Zadejte koncentraci i obsah O₂ pro suchý plyn za stejných podmínek. Referenční O₂ převezměte z podmínek konkrétního emisního limitu.</p>
       <div className="nastroj-grid">
         <form className="nastroj-form" onSubmit={(e) => e.preventDefault()} noValidate>
           <div className="nastroj-field">
@@ -218,8 +219,10 @@ export function O2Calculator() {
             </p>
           </div>
 
+          <details className="nastroj-more">
+            <summary>Hmotnostní tok a roční emise (volitelné)</summary>
           <fieldset className="nastroj-fieldset">
-            <legend>Hmotnostní tok a roční emise (volitelné)</legend>
+            <legend className="sr-only">Hmotnostní tok a roční emise</legend>
             <div className="nastroj-field">
               <label htmlFor={`${id}-flow`}>Průtok suchých spalin V̇</label>
               <div className="nastroj-input-row">
@@ -266,6 +269,7 @@ export function O2Calculator() {
               ) : null}
             </div>
           </fieldset>
+          </details>
         </form>
 
         <div className="nastroj-result" aria-live="polite">

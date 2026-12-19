@@ -15,16 +15,60 @@ const { checklists, helpFor, readJourney, questions, readGuidePath, results, rel
 const { serviceGroups } = load(path.resolve(__dirname, "../src/lib/service-groups.ts"));
 const { isValidContactService } = load(path.resolve(__dirname, "../src/lib/contact-services.ts"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
-const { choiceGroups } = load(path.join(folder, "choices.ts"));
-function visibleOptions(key, options) {
-  const cards = options.filter(item => key !== "start" || item.next !== "rocni");
-  const groups = choiceGroups(key, cards);
-  const shown = groups.flatMap(group => group.items);
-  assert.deepEqual(shown.map(o => o.next).sort(), cards.map(o => o.next).sort(), key);
-  assert.equal(groups.some(group => group.title === "Další možnosti"), false, key);
-  return [...shown, ...options.filter(item => key === "start" && item.next === "rocni")];
+const { choiceMenu } = load(path.join(folder, "choices.ts"));
+const { prepareDraft, sectionsFor } = load(path.join(folder, "brief.ts"));
+const { leaveGuide, takeGuideDraft } = load(path.resolve(__dirname, "../src/lib/guide-handoff.ts"));
+function verifyBrief(state) {
+  const { result, graph, path: steps } = state;
+  const groups = sectionsFor(steps, result);
+  if (!result.service && !result.enquiry) {
+    assert.equal(groups.length, 0);
+    return;
+  }
+  for (const group of groups) assert.ok(group.options.length >= 2 && group.options.length <= 6);
+  const options = groups.flatMap(group => group.options);
+  assert.equal(new Set(options.map(d => d.label)).size, options.length);
+  const labels = steps.map((id, i) => graph[steps[i-1] ?? "start"].options.find(o => o.next === id).label);
+  const draft = prepareDraft(result, labels, options, state.year2027 && !state.annualResult, undefined, steps.at(-1));
+  assert.ok(draft.message.length < 4000 && !draft.message.includes("undefined"));
+  assert.ok(draft.services.every(isValidContactService));
+  assert.equal(new Set(draft.services).size, draft.services.length);
+  assert.equal(draft.services[0], new URL(enquiryLink(result), "https://www.naturchem.cz").searchParams.get("service"));
+  for (const detail of options) {
+    assert.ok(detail.advice && detail.topic && draft.message.includes(detail.label));
+    if (detail.service) assert.ok(draft.services.includes(routing[detail.service][1]));
+  }
+  return draft;
 }
-assert.deepEqual(visibleOptions("start", questions.start.options).slice(0, 3).map(o => o.next), ["prace", "stavba", "emise"]);
+for (const [, value] of Object.values(routing)) assert.notEqual(value, "Jiný požadavek");
+const example = route => verifyBrief(resolveGuide(route, "2026-12-16"));
+assert.match(example("prace/vibrace/ruce/ruce-protokol").message, /starší protokol/);
+assert.match(example("prace/vibrace/ruce/ruce-nova").message, /Zavádíme novou práci/);
+assert.doesNotMatch(example("emise/mereni/mereni-protokol").message, /starší protokol/);
+assert.match(example("2027/emise/zdrojRok/bezPovoleni").message, /2027/);
+const hallDraft = example("stavba/kolaudace/kolaudaceMereni");
+const hallQuery = "?from=pruvodce&service=" + encodeURIComponent("Kolaudační měření");
+leaveGuide(hallDraft);
+assert.equal(takeGuideDraft(""), undefined);
+const prefill = takeGuideDraft(hallQuery);
+assert.deepEqual(prefill.initialServices, hallDraft.services);
+assert.equal(prefill.initialMessage, hallDraft.message);
+assert.equal(takeGuideDraft(hallQuery), undefined);
+leaveGuide(hallDraft);
+assert.equal(takeGuideDraft("?from=pruvodce&service=ISPOP"), undefined);
+function visibleOptions(key, options) {
+  const menu = choiceMenu(key, options);
+  assert.ok(menu.length >= 2 && menu.length <= 6, key + ": " + menu.length);
+  assert.equal(new Set(menu.map(o => o.next)).size, menu.length);
+  for (const {followUp} of menu) {
+    if (!followUp) continue;
+    assert.ok(followUp.title && followUp.items.length >= 2 && followUp.items.length <= 6, key);
+  }
+  const shown = menu.flatMap(o => o.followUp?.items ?? [o]);
+  assert.deepEqual(shown.map(o => o.next).sort(), options.map(o => o.next).sort(), key);
+  return shown;
+}
+assert.deepEqual(choiceMenu("start", questions.start.options).slice(0, 3).map(o => o.next), ["prace", "stavba", "emise"]);
 for (const date of ["2026-12-16", "2027-01-01"]) {
   const read = hash => resolveGuide(hash, date).result;
   assert.match(read("emise/mereni/mereni-porucha").rule, /inspekce/);
@@ -102,6 +146,7 @@ function walk(hash, date, path = []) {
   assert.ok(!state.invalid && !state.preparationOnly && !state.airAvailable, hash);
   assert.deepEqual(state.path, path);
   if (state.result) {
+    verifyBrief(state);
     assert.ok(!state.result.airGuide && state.result.answer && state.result.action && state.result.docs, hash);
     for (const ref of state.result.sources) assert.ok(sources[ref]?.href, ref);
     return 1;
@@ -246,6 +291,7 @@ function visit(key, steps) {
       assert.ok(view.result.context?.some(([heading]) => heading === "Výzva úřadu"), steps.join("/"));
   }
   const answer = results[key];
+  verifyBrief(resolveGuide(steps.join("/"), "2026-12-16"));
   assert.ok(answer, steps.join("/"));
   for (const field of ["title", "answer", "rule", "action", "docs", "offer"]) assert.ok(answer[field].trim(), key);
   assert.notEqual(answer.answer, answer.title, key);
@@ -270,11 +316,12 @@ function visit(key, steps) {
     const link = new URL(enquiryLink(answer), "https://www.naturchem.cz");
     assert.equal(link.pathname, "/kontakt/");
     assert.equal(link.hash, "#poptavkovy-formular");
-    assert.deepEqual([...link.searchParams.keys()], ["service", "message"]);
+    assert.deepEqual([...link.searchParams.keys()], ["service", "from"]);
     const selected = link.searchParams.get("service");
     assert.ok(isValidContactService(selected), key);
     assert.equal(selected, answer.service ? routing[answer.service][1] : "Jiný požadavek", key);
-    assert.ok(link.searchParams.get("message").includes(answer.enquiry ?? answer.title), key);
+    assert.equal(link.searchParams.get("from"), "pruvodce");
+    assert.equal(link.searchParams.has("message"), false);
   } else {
     assert.ok(answer.offer, key);
   }

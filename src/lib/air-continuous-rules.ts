@@ -1,9 +1,10 @@
 import type { AirCase, DutyAnswers, DutyQuestion } from "@/lib/air-operator-rules";
 import type { AirSourceRef } from "@/lib/air-regulation-sources";
 import { permitContext } from "@/lib/air-permit-context";
+import { secondaryTitaniumDust } from "./air-industry-2027";
 
 export type ContinuousField = "solventUse" | "tocTreatment" | "tocFlow" | "individualCombustion" | "largeAggregation" | "backupLarge" |
-  "largeHours" | "largeFuel" | "wasteException" | "wasteAge" | "cementProcess" | "controlProcess" | "continuousPollutant" | "continuousFlow";
+  "largeHours" | "largeFuel" | "wasteException" | "wasteAge" | "cementProcess" | "controlProcess" | "continuousPollutant" | "continuousFlow" | "flowGroup27";
 
 type Check = {
   status: "required" | "clear" | "review";
@@ -108,14 +109,25 @@ export function continuousQuestion(input: AirCase, a: DutyAnswers, power?: numbe
         { value: "no", label: "Dodržení limitu na tom nezávisí" },
         yesNo[2]
       ], helpSource: "lawContinuousOther" };
+    if (input.operation2027 && a.cementProcess !== "yes" && a.controlProcess === "yes" && !a.continuousPollutant) {
+      if (!a.flowGroup27) return list("flowGroup27","Kterou skupinu látek ověřujete?",
+        "Příloha č. 4 část B bod 1.7 zákona pracuje s ročním tokem při maximálním projektovaném výkonu.",
+        [["common","Prach, SO₂, oxidy dusíku nebo CO"],["other","Chlor, fluor, těkavé organické látky nebo sulfan"]]);
+      if (!["common","other"].includes(a.flowGroup27)) return;
+      const common = ["dust","so2","nox","co"];
+      return list("continuousPollutant","Kterou látku chcete ověřit?", "Porovnávejte každou látku zvlášť.",
+        Object.entries(generalLimits).filter(([key]) => common.includes(key) === (a.flowGroup27 === "common")).map(([key,v]) => [key,v.label]));
+    }
     if ((a.cementProcess === "yes" || a.controlProcess === "yes") && !a.continuousPollutant)
       return list("continuousPollutant", "Kterou látku chcete ověřit?", "U každé látky rozhoduje její vlastní hmotnostní tok. Další látky posuďte zvlášť.",
         Object.entries(generalLimits).filter(([key]) => a.cementProcess !== "yes" || ["dust", "so2", "nox"].includes(key)).map(([key, value]) => [key, value.label]));
+    if (input.operation2027 && (a.continuousPollutant === "outside" || (a.cementProcess === "yes" && a.continuousPollutant === "co"))) return;
     if (a.continuousPollutant && a.continuousPollutant !== "unknown" && !a.continuousFlow)
       return a.cementProcess === "yes" ? amount("continuousFlow", "Jaký je hodinový hmotnostní tok této látky?",
         "Použijte odpovídající údaj pro tuto látku, zdroj a provoz podle dokumentace.", hourly) :
         amount("continuousFlow", "Jaký je roční hmotnostní tok této látky při projektovaném výkonu?",
-          "Použijte tok při maximálním projektovaném výkonu a koncentraci odpovídající specifickému emisnímu limitu. Nezadávejte loňské emise.", annual);
+          "Použijte tok při maximálním projektovaném výkonu a koncentraci odpovídající specifickému emisnímu limitu. Nezadávejte loňské emise." +
+          (a.continuousPollutant === "chlorine" ? " Použijte přepočet na Cl." : a.continuousPollutant === "fluorine" ? " Použijte přepočet na F." : ""), annual);
   }
 }
 
@@ -175,9 +187,13 @@ export function statutoryContinuous(input: AirCase, a: DutyAnswers, power?: numb
     return toc > 10_000 ? required("Kontinuální měření TOC", "Zadaný projektovaný hodinový tok TOC překračuje 10 kg/h a limit je dodržován pomocí zařízení ke snižování emisí. Závěr platí pro TOC; jiné látky a výduchy posuďte samostatně.", "lawContinuousSolvents") :
       clear("Projektovaný hodinový tok TOC nepřekračuje 10 kg/h. Jde o výsledek kontroly bodu 1.4, nikoli potvrzení absence jiného požadavku.", "lawContinuousSolvents");
   }
+  if (input.operation2027 && (code === "6.21" || code === "6.22") && a.operationRow === secondaryTitaniumDust)
+    return clear("U TZL se bod 1.5 vztahuje na hlavní výduch. Pro vedlejší výpust zkontrolujte také další podmínky rozhodnutí.", "lawContinuousTitanium");
   if (code === "6.21" || code === "6.22") return required("Kontinuální měření při výrobě oxidu titaničitého",
     "Prověřte TZL na hlavním výduchu a podle varianty oxidy síry z rozkladu a kalcinace nebo chlor z chloridového procesu. Rozsah výduchů určete podle povolení.", "lawContinuousTitanium");
   const pollutant = generalLimits[a.continuousPollutant as keyof typeof generalLimits];
+  if (input.operation2027 && a.cementProcess === "yes" && a.continuousPollutant === "co")
+    return clear("Hranice 15 kg/h se netýká CO.", "lawContinuousCement");
   if (a.cementProcess === "yes") {
     const flow = num(a.continuousFlow);
     if (!pollutant || !["dust", "so2", "nox"].includes(a.continuousPollutant ?? "") || flow === undefined)
@@ -187,6 +203,8 @@ export function statutoryContinuous(input: AirCase, a: DutyAnswers, power?: numb
   }
   if (cementCodes.has(code) && a.cementProcess !== "no") return review("Nejdřív upřesněte, zda posuzovaný zdroj vyrábí cement či vápno nebo zpracovává magnezit.", "lawContinuousCement");
   if (a.controlProcess === "no") return clear("Podle odpovědi dosažení limitu nezávisí na čištění ani na zmíněném řízení procesu. Zvláštní režim nebo povolení tím nejsou vyloučeny.", "lawContinuousOther");
+  if (input.operation2027 && a.controlProcess === "yes" && a.continuousPollutant === "outside")
+    return review("Pro tuto látku nelze použít automatické porovnání ročního toku. Prověřte zejména souhrnný tok organických látek jako TOC a samostatné požadavky povolení.", "lawContinuousOther");
   const flow = num(a.continuousFlow);
   if (a.controlProcess !== "yes" || !pollutant || flow === undefined)
     return review("U ostatních zdrojů záleží na dosažení limitu pomocí čištění či řízení a projektovaném toku konkrétní látky.", "lawContinuousOther");

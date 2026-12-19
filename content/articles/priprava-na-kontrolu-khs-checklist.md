@@ -22,7 +22,6 @@ status: published
 publishedAt: '2027-01-16'
 topic: 'KHS, ČIŽP a úřady'
 heroImage: /hero/generated-2026-09/khs-pracovni-prostredi.webp
-updatedAt: '2026-12-17'
 topics:
   - 'KHS, ČIŽP a úřady'
   - Pracovní prostředí
@@ -75,7 +74,9 @@ Výzva k měření prachu u broušení může dorazit ve chvíli, kdy od posledn
 
 ## Co dál s výsledky
 
-Podle výsledku se upraví kategorizace a řeší ochranná opatření. U nové práce nebo změny podmínek platí lhůty podle § 37 zákona č. 258/2000 Sb., obvykle 30 kalendářních dnů; přesné podmínky najdete v článku o [kategorizaci prací](/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/). Pokud kontrola skončí protokolem, sledujte lhůty v něm uvedené. U kontrol podle kontrolního řádu lze v zákonné lhůtě podat písemné námitky.
+U nové práce ověřte lhůtu podle § 37 zákona č. 258/2000 Sb. a předpokládané kategorie. Při změně podmínek, která má vliv na zařazení práce do druhé rizikové, třetí nebo čtvrté kategorie, předložte příslušnému orgánu ochrany veřejného zdraví žádost **bezodkladně** (§ 37 odst. 5). Přehled potřebných podkladů najdete u [kategorizace prací](/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
+
+Po doručení protokolu o kontrole si poznamenejte lhůtu pro námitky a termíny případných nápravných opatření.
 
 Pošlete nám text výzvy, popis prací a poslední protokoly. Na jejich základě sestavíme rozsah podle výzvy a zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Kontaktujte nás](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

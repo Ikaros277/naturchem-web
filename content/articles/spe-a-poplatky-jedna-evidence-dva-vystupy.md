@@ -22,7 +22,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-02-08'
-updatedAt: '2026-12-17'
 topic: Provozní praxe pro ekology
 heroImage: /hero/generated-2026-09/elektronicke-protokoly.webp
 topics:
@@ -35,7 +34,7 @@ Souhrnná provozní evidence (SPE) i poplatkové přiznání se podávají do 31
 
 ## Dva výstupy ze stejných podkladů
 
-SPE ohlašují provozovatelé vyjmenovaných zdrojů podle § 17 odst. 1 písm. c) zákona č. 201/2012 Sb. Poplatkové přiznání se podává podle § 15. SPE popisuje, co zdroj za rok vypustil a jak byl provozován. Poplatek vychází z množství zpoplatněných látek, sazby a případných snížení podle zákona. Výsledná čísla se proto mohou lišit i při stejné bilanci, vstupní údaje o provozu a emisích ale musí být shodné.
+SPE ohlašují provozovatelé vyjmenovaných zdrojů podle § 17 odst. 3 písm. c) zákona č. 201/2012 Sb. Poplatkové přiznání se podává podle § 15. SPE popisuje, co zdroj za rok vypustil a jak byl provozován. Poplatek vychází z množství zpoplatněných látek, sazby a případných snížení podle zákona. Výsledná čísla se proto mohou lišit i při stejné bilanci, vstupní údaje o provozu a emisích ale musí být shodné.
 
 ## Termíny a rozdíly v rozsahu
 

@@ -22,7 +22,6 @@ status: published
 publishedAt: '2026-12-25'
 topic: Legislativa
 heroImage: /hero/generated-2026-09/povolovani-2026.webp
-updatedAt: '2026-12-17'
 topics:
   - Legislativa
   - Emise
@@ -33,6 +32,8 @@ topics:
 Termín **1. března 2027** se týká jen povolení, která po novele č. 42/2025 Sb. postrádají nové obsahové náležitosti. Přechodná ustanovení v takovém případě ukládají podat žádost o změnu povolení. Nejdřív proto otevřete výrok svého rozhodnutí a porovnejte ho s aktuálním zněním zákona – stáří razítka samo o ničem nerozhoduje.
 
 ## Koho se lhůta týká
+
+K 1. březnu 2027 je rozhodující **podání žádosti o změnu**, nikoli vydání nového rozhodnutí. Uschovejte si potvrzení o podání.
 
 Typicky jde o zdroje, které povolení už mají, ale rozhodnutí má obecný popis technologie, nejasně vymezené zdroje, chybějící provozní podmínky nebo u vybraných zdrojů chybí sledování funkce zařízení ke snižování emisí. Starší povolení může být v pořádku a novější může něco postrádat. Rozhoduje porovnání výroku s [zákonem č. 201/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/201) a vyhláškou č. 415/2012 Sb.
 

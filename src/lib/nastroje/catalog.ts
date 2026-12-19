@@ -25,7 +25,7 @@ export type NastrojGuideCard = {
 export const NASTROJE_HUB = {
   title: "Odborné nástroje",
   intro:
-    "Průvodci povinnostmi, orientační kalkulačky a applet pro ekology, technology a projektanty.",
+    "Zorientujte se v povinnostech provozovatele, přepočítejte výsledky měření nebo porovnejte vliv zdrojů hluku.",
   metaTitle: "Odborné nástroje pro ekology a technology",
   metaDescription:
     "Průvodce povinnostmi, přepočet emisí na referenční O₂, sčítání hladin hluku, útlum se vzdáleností a bariérou a čtení měřicího protokolu."
@@ -37,7 +37,7 @@ export const NASTROJE_GUIDES: NastrojGuideCard[] = [
     id: "pruvodce",
     href: "/nastroje/pruvodce",
     title: "Průvodce povinnostmi",
-    excerpt: "Vyberte situaci a zjistěte, které podklady a měření obvykle připadají v úvahu.",
+    excerpt: "Popište svou situaci. Doporučíme Vám další postup, měření nebo studii.",
     badge: "Průvodce",
     accent: "docs",
     icon: "posudek"
@@ -46,7 +46,7 @@ export const NASTROJE_GUIDES: NastrojGuideCard[] = [
     id: "pruvodce-stacionarnim-zdrojem",
     href: "/nastroje/pruvodce-stacionarnim-zdrojem",
     title: "Průvodce stacionárním zdrojem",
-    excerpt: "Zařazení zdroje, povinnosti a podklady podle přílohy zákona o ochraně ovzduší.",
+    excerpt: "Ověřte zařazení zdroje a zjistěte, jaké údaje hledat v povolení.",
     badge: "Ovzduší",
     accent: "measurement",
     icon: "emise"
@@ -55,7 +55,7 @@ export const NASTROJE_GUIDES: NastrojGuideCard[] = [
     id: "pruvodce-plynovou-kotelnou",
     href: "/nastroje/pruvodce-plynovou-kotelnou",
     title: "Průvodce plynovou kotelnou",
-    excerpt: "Rychlá orientace u plynové kotelny: výkon, měření a typické podklady.",
+    excerpt: "Podle příkonu a provozu kotlů zjistíte, jak se posuzují emise.",
     badge: "Kotelna",
     accent: "measurement",
     icon: "emise"
@@ -89,8 +89,8 @@ export const NASTROJE: NastrojCard[] = [
     id: "jak-cist-merici-protokol",
     href: "/nastroje/jak-cist-merici-protokol",
     title: "Jak číst měřicí protokol",
-    excerpt: "Zkratky LAeq, LCpeak, LA10/50/90, LEX,8h, suchý plyn, nejistota a kde hledat shodu.",
-    badge: "Průvodce",
+    badge: "Protokol",
+    excerpt: "Najděte správnou hodnotu v protokolu o hluku, emisích nebo pracovním prostředí.",
     accent: "docs",
     icon: "posudek",
     serviceHref: "/sluzby/pracovni-prostredi",
@@ -101,7 +101,7 @@ export const NASTROJE: NastrojCard[] = [
     href: "/nastroje/utlum-hluku-vzdalenost",
     title: "Útlum hluku: vzdálenost a bariéra",
     excerpt: "Více zdrojů, měřicí místo a volitelná bariéra v plánu.",
-    badge: "Applet",
+    badge: "Model hluku",
     accent: "studies",
     icon: "hlukova-studie",
     serviceHref: "/sluzby/mereni-hluku",
@@ -123,4 +123,4 @@ export function sitemapNastrojePaths(): string[] {
 }
 
 export const NASTROJ_DISCLAIMER =
-  "Výsledek je orientační pomůcka pro rychlou představu. U úřadu vycházejte z protokolu, rozhodnutí a platných předpisů.";
+  "Výsledky slouží k orientaci. Pro jednání s úřadem vycházejte z protokolu, rozhodnutí a platných předpisů.";

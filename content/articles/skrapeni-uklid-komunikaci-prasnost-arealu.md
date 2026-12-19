@@ -20,7 +20,6 @@ excerpt: >-
 author: Ing. František Hezina
 status: published
 publishedAt: '2027-03-31'
-updatedAt: '2026-12-17'
 topic: Prašnost a deponie
 topics:
   - Prašnost a deponie
@@ -43,7 +42,7 @@ Nejdřív určete, odkud prach pochází, teprve potom volte opatření. Kdo skr
 
 ## Kdy skrápění nestačí
 
-Rozbitý povrch se drolí dál a voda se z něj za chvíli odpaří. Při skrápění vzniká bahno, které kola odvezou za bránu. Provozní řád nebo povolení může navíc určovat frekvenci úklidu, kterou provoz nedodržuje. V těchto případech se mění samotné opatření: zpevní se povrch, upraví trasy, doplní čištění výjezdu nebo se úklid posune na dobu, kdy se prach tvoří.
+Na pojezdové trase sledujte stav povrchu a množství materiálu vynášeného koly. Na rozbité komunikaci může po skrápění vznikat bláto, které auta vyvážejí za bránu. Pomůže oprava povrchu, čištění kol nebo změna trasy. Pokud prach vzniká při přesypu, zaměřte se přímo na místo pádu materiálu, například na výšku přesypu nebo zakrytování. Četnost úklidu porovnejte s podmínkami povolení a provozního řádu.
 
 ## Jak vybrat opatření
 

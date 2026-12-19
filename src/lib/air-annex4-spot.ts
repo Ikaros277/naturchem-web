@@ -15,7 +15,7 @@ export function specialSpotCheck(input: AirCase, a: DutyAnswers, power?: number)
     scope = "Nístějové pece s intenzifikací kyslíkem, kyslíkové konvertory nebo elektrické obloukové pece pro výrobu oceli s projektovanou kapacitou nad 2,5 t/h.";
   } else if (input.code.startsWith("4.6.")) {
     scope = "Slévárna železných kovů s projektovanou výrobní kapacitou nad 20 t/den. Ověřte kapacitu slévárny a to, kterých výduchů se měření týká.";
-  } else if (input.code === "4.8.2") {
+  } else if (input.code === "4.8.2" || input.operation2027 && ["4.8.1","4.9","4.10"].includes(input.code)) {
     scope = "Výroba nebo tavení neželezných kovů s projektovanou výrobní kapacitou nad 20 t/den.";
   } else if (input.code === "5.1.2") {
     scope = "Výroba cementářského slínku v rotační peci s projektovanou výrobní kapacitou nad 500 t/den.";

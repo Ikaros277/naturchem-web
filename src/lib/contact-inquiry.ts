@@ -33,6 +33,8 @@ const MEASUREMENT_SERVICES = new Set<ContactServiceOption>([
 ]);
 
 const STUDY_SERVICES = new Set<ContactServiceOption>([
+  "Modelové výpočty",
+  "Imisní a hlukové dopady záměrů",
   "Rozptylové studie",
   "Hlukové studie",
   "Odborné posudky",
@@ -41,6 +43,8 @@ const STUDY_SERVICES = new Set<ContactServiceOption>([
 ]);
 
 const EIA_SERVICES = new Set<ContactServiceOption>([
+  "Povolení provozu zdroje",
+  "Technické přílohy pro investory",
   "EIA a oznámení záměru",
   "EIA, posudky a poradenství",
   "IPPC a integrovaná povolení",

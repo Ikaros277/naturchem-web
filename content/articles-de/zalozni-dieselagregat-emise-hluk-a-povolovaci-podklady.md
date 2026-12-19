@@ -7,6 +7,7 @@ excerpt: "Ein Notstromaggregat kann Luftqualität und Standortlärm beeinflussen
 author: "Ing. František Hezina"
 publishedAt: "2026-03-30"
 topic: "Noise"
+topics: ["Emissionen","UVP und Genehmigung"]
 updatedAt: "2026-11-19"
 ---
 

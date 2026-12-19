@@ -6,6 +6,7 @@ excerpt: "Lighting affects safe work, visual comfort and the ability to perform 
 author: "Ing. František Hezina"
 publishedAt: "2026-06-13"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-12_14_55.webp"
 updatedAt: "2026-11-19"
 ---

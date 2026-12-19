@@ -7,6 +7,7 @@ excerpt: "Sichere Chemikalienlagerung hängt von Produkten, Mengen und Arbeitspl
 author: "Ing. František Hezina"
 publishedAt: "2026-09-25"
 topic: "Legislation"
+topics: ["Chemikaliengesetzgebung"]
 updatedAt: "2026-11-19"
 ---
 

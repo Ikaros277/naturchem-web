@@ -7,6 +7,7 @@ excerpt: "Electronic notification of a one-off emission test and submission of i
 author: "Ing. František Hezina"
 publishedAt: "2026-05-16"
 topic: "Emissions"
+topics: ["Operational practice for environmental managers","Legislation"]
 updatedAt: "2026-11-19"
 ---
 

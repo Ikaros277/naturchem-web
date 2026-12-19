@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<title>Stavební výška komína a převýšení vlečky</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7e6ea" stroke-width="1"/></pattern></defs>
+<rect width="720" height="240" fill="#f3f8fa"/><rect width="720" height="240" fill="url(#grid)"/>
+<path d="M25 214H699" stroke="#688097" stroke-width="4"/>
+<path d="M144 111Q147 34 305 31T681 14V82C412 59 210 45 178 111Z" fill="#cfe2ef"/>
+<path d="M161 110C180 8 477 51 683 48" stroke="#245891" stroke-width="4" fill="none"/>
+<path d="M75 112H640M77 48H683" stroke="#4c7085" stroke-dasharray="6 6" stroke-width="2"/>
+<path d="M91 214V112" stroke="#00776e" stroke-width="7"/><path d="M91 112V48" stroke="#d57914" stroke-width="7"/>
+<path d="M129 212l14-101h36l14 101m0-45 54-23v24l54-24v68H193" fill="#385367"/>
+<path d="M135 111h52" stroke="#102b46" stroke-width="7"/><path d="M210 186h75" stroke="#f3f8fa" stroke-width="10" stroke-dasharray="12 6"/>
+<path d="M640 48V214" stroke="#102b46" stroke-width="3" stroke-dasharray="6 6"/>
+<circle cx="640" cy="48" r="6" fill="#245891"/>
+</svg>

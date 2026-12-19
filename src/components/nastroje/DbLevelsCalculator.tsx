@@ -106,7 +106,7 @@ export function DbLevelsCalculator() {
     setRows((prev) => prev.map((r) => (r.id === id ? { ...r, ...patch } : r)));
   }
 
-  const parsed = parseLevelInputs(rows.map((r) => r.value));
+  const parsed = parseLevelInputs(rows.map((r) => r.value), mode === "average" ? rows.map(r => r.hours) : undefined);
   const levelRows = parsed.rowIndex.map((i) => rows[i]);
   const levels = parsed.levels;
 
@@ -120,7 +120,9 @@ export function DbLevelsCalculator() {
   if (mode !== "subtract") {
     if (parsed.invalidRows.length > 0) {
       const i = parsed.invalidRows[0];
-      error = `Hladina u „${rowName(rows[i], i)}“ není číslo. Opravte ji, nebo řádek odeberte.`;
+      error = rows[i].value.trim()
+        ? `Hladina u „${rowName(rows[i], i)}“ není číslo. Opravte ji, nebo řádek odeberte.`
+        : `U „${rowName(rows[i], i)}“ je vyplněna pouze doba. Doplňte hladinu, nebo dobu vymažte.`;
     } else if (levels.length === 0) {
       error = "Zadejte alespoň jednu hladinu.";
     } else if (invalidHoursAt >= 0) {
@@ -149,7 +151,7 @@ export function DbLevelsCalculator() {
   const shownError = error ?? mathError;
   const invalidRowSet = new Set(mode === "subtract" ? [] : parsed.invalidRows);
   const invalidHoursRow = invalidHoursAt >= 0 ? parsed.rowIndex[invalidHoursAt] : -1;
-  const contrib = contributions && !("error" in contributions) ? contributions : null;
+  const contrib = !shownError && contributions && !("error" in contributions) ? contributions : null;
   const loudest = contrib ? contrib.items[contrib.loudestIndex] : null;
   const loudestRow = contrib ? levelRows[contrib.loudestIndex] : undefined;
   const arithmeticMean = levels.length > 0 ? levels.reduce((a, l) => a + l, 0) / levels.length : 0;
@@ -331,7 +333,7 @@ export function DbLevelsCalculator() {
                   Přepočet na 8 h, L<sub>EX,8h</sub>
                 </p>
                 <p className="nastroj-result-value nastroj-result-value--sm">{formatDb(timedAverage.normalizedDb)}</p>
-                <p className="nastroj-result-meta">Stejná zvuková energie vztažená k osmihodinové směně.</p>
+                <p className="nastroj-result-meta">Pro denní expozici zadejte ekvivalentní hladiny vážené A a dobu všech činností za pracovní den.</p>
               </div>
               <p className="nastroj-result-meta">
                 Průměrujeme {levels.length} {levelsWord(levels.length)} podle doby trvání.{blankNote}

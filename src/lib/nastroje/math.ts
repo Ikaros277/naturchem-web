@@ -60,8 +60,8 @@ export type O2Evaluation = {
   referenceMgPerM3: number | null;
   massFlowGPerH: number | null;
   annualEmissionKg: number | null;
-  /** Relative change of the result (%) when the measured O₂ is off by 0,1 % obj. */
-  o2SensitivityPct: number;
+  /** Exact relative change for +0.1 percentage point; undefined at/past 21%. */
+  o2SensitivityPct: number | null;
 };
 
 /**
@@ -70,6 +70,7 @@ export type O2Evaluation = {
  * O₂, so c_ref · V̇ would be off by the correction factor.
  */
 export function evaluateO2Recalculation(input: {
+  unit?: "mg/m³" | "ppm";
   measuredConcentration: number;
   measuredO2: number;
   referenceO2: number;
@@ -80,6 +81,10 @@ export function evaluateO2Recalculation(input: {
 }): O2Evaluation | { error: string; field: O2Field } {
   const base = recalculateToReferenceO2(input.measuredConcentration, input.measuredO2, input.referenceO2);
   if ("error" in base) return base;
+  if (input.unit === "ppm" && input.measuredConcentration > 1e6)
+    return { error: "Koncentrace přesahuje 100 % obj. Zkontrolujte hodnotu a jednotku.", field: "concentration" };
+  if (input.unit === "ppm" && base.value > 1e6)
+    return { error: "Po korekci by koncentrace přesáhla 100 % obj. Ověřte koncentraci a obsah O₂.", field: "measuredO2" };
 
   const k = isFiniteNumber(input.mgPerM3PerUnit) && input.mgPerM3PerUnit > 0 ? input.mgPerM3PerUnit : null;
   const measuredMgPerM3 = k === null ? null : input.measuredConcentration * k;
@@ -88,7 +93,7 @@ export function evaluateO2Recalculation(input: {
   const massFlowGPerH =
     measuredMgPerM3 !== null && isFiniteNumber(flow) && flow >= 0 ? (measuredMgPerM3 * flow) / 1000 : null;
   const annualEmissionKg =
-    massFlowGPerH !== null && isFiniteNumber(hours) && hours >= 0 ? (massFlowGPerH * hours) / 1000 : null;
+    massFlowGPerH !== null && isFiniteNumber(hours) && hours >= 0 && hours <= 8784 ? (massFlowGPerH * hours) / 1000 : null;
 
   const referenceMgPerM3 = k === null ? null : base.value * k;
   if ([measuredMgPerM3, referenceMgPerM3, massFlowGPerH, annualEmissionKg].some(v => v !== null && !Number.isFinite(v)))
@@ -101,7 +106,7 @@ export function evaluateO2Recalculation(input: {
     referenceMgPerM3,
     massFlowGPerH,
     annualEmissionKg,
-    o2SensitivityPct: 10 / (21 - input.measuredO2)
+    o2SensitivityPct: input.measuredO2 >= 20.9 ? null : 10 / (20.9 - input.measuredO2)
   };
 }
 
@@ -118,7 +123,7 @@ function levelRangeError(levels: number[]): { error: string } | null {
 }
 
 /** Typed level rows: blank rows are skipped (not 0 dB), text rows are reported; rowIndex maps levels back to rows. */
-export function parseLevelInputs(raw: string[]): {
+export function parseLevelInputs(raw: string[], durations?: string[]): {
   levels: number[];
   rowIndex: number[];
   blankRows: number[];
@@ -127,7 +132,8 @@ export function parseLevelInputs(raw: string[]): {
   const out = { levels: [] as number[], rowIndex: [] as number[], blankRows: [] as number[], invalidRows: [] as number[] };
   raw.forEach((text, i) => {
     if (text.trim() === "") {
-      out.blankRows.push(i);
+      if (durations?.[i]?.trim()) out.invalidRows.push(i);
+      else out.blankRows.push(i);
       return;
     }
     const n = parseDecimalInput(text);
@@ -234,7 +240,8 @@ export function timeWeightedLevelDb(
     return { error: "Dobu zadejte u každé hladiny jako kladné číslo v hodinách." };
   }
   const totalHours = hours.reduce((a, t) => a + t, 0);
-  if (totalHours > 24) return { error: "Součet dob přesahuje 24 h." };
+  if (totalHours > 24 + 1e-12) return { error: "Součet dob přesahuje 24 h." };
+  if (!Number.isFinite(referenceHours) || referenceHours <= 0) return { error: "Referenční doba musí být kladná." };
   const dose = levels.reduce((acc, l, i) => acc + hours[i] * 10 ** (l / 10), 0);
   return {
     equivalentDb: 10 * Math.log10(dose / totalHours),
@@ -369,6 +376,8 @@ export type BarrierInput = {
   b: Point2;
   heightM: number;
   enabled: boolean;
+  /** Optional proxy for transmission through a closed panel; absent = diffraction only. */
+  transmissionDb?: number;
 };
 
 export type ReceiverInput = {
@@ -389,15 +398,138 @@ export type SourceContribution = {
   /** The barrier top is above the line of sight. */
   barrierShadow: boolean;
   fresnelN: number | null;
+  barrierIndices: number[];
+  spanM: number;
+  pathDiffM: number;
+  crossings: number;
 };
+
+type ScreenEdge = { x: number; z: number; index: number; tau: number };
+type Profile = { edges: number[]; difference: number; n: number; energy: number; span: number };
+
+// Shortest taut path in a vertical source/receiver section. Hidden edges do not
+// extend the path. Only an unobstructed ray uses the single grazing-edge rule.
+function profile(s: ScreenEdge, r: ScreenEdge, walls: ScreenEdge[], lambda: number): Profile {
+  if (!walls.length) return { edges: [], difference: 0, n: 0, energy: 1, span: 0 };
+  const top = [s];
+  const length = (a: ScreenEdge, b: ScreenEdge) => Math.hypot(b.x - a.x, b.z - a.z);
+  for (let i = 0; i <= walls.length; i++) {
+    const p = i === walls.length ? r : walls[i];
+    while (top.length > 1) {
+      const a = top[top.length - 2], b = top[top.length - 1];
+      if ((b.z - a.z) * (p.x - b.x) > (p.z - b.z) * (b.x - a.x) + 1e-10) break;
+      top.pop();
+    }
+    top.push(p);
+  }
+  const direct = length(s, r);
+  let difference: number;
+  let span = 0;
+  let edges: number[];
+  if (top.length === 2) {
+    let nearest = walls[0], delta = Infinity;
+    for (const w of walls) {
+      const detour = length(s, w) + length(w, r) - direct;
+      if (detour < delta) { nearest = w; delta = detour; }
+    }
+    difference = -Math.max(0, delta);
+    edges = [nearest.index];
+  } else {
+    for (let i = 2; i < top.length - 1; i++) span += length(top[i - 1], top[i]);
+    difference = Math.max(0, length(s, top[1]) + span + length(top[top.length - 2], r) - direct);
+    edges = top.slice(1, -1).map(w => w.index);
+  }
+  // Multiple-edge correction only (EASA, Eq. 44), not a full CNOSSOS calculation.
+  const a = span > 0.3 ? (5 * lambda / span) ** 2 : 0;
+  const correction = span > 0.3 ? (1 + a) / (1 / 3 + a) : 1;
+  const n = 2 * difference / lambda;
+  const energy = 1 / clamp(3 + 20 * n * correction, 1, 10 ** (BARRIER_CAP_DB / 10));
+  return { edges, difference, n, energy, span };
+}
+
+function screenPath(src: NoiseSourceInput, receiver: ReceiverInput, walls: readonly BarrierInput[], frequencyHz: number) {
+  const edges: ScreenEdge[] = [];
+  // An isolated end is not a crossing. Where two segments join across the
+  // ray, count the continuous part once, using the lower/weaker section.
+  const joins: { edge: ScreenEdge; side: number }[] = [];
+  const from = src.position, to = receiver.position;
+  const side = (p: Point2) => (to.x - from.x) * (p.y - from.y) - (to.y - from.y) * (p.x - from.x);
+  for (const [index, wall] of walls.entries()) {
+    if (!wall.enabled || wall.heightM === 0 || wall.transmissionDb === 0) continue;
+    const p = segmentIntersectionPoint(from, to, wall.a, wall.b);
+    if (!p || distance(from, p) < 1e-8 || distance(to, p) < 1e-8) continue;
+    const edge = { x: distance(from, p), z: wall.heightM, index,
+      tau: wall.transmissionDb === undefined ? 0 : 10 ** (-wall.transmissionDb / 10) };
+    const atA = distance(p, wall.a) < 1e-8;
+    if (!atA && distance(p, wall.b) >= 1e-8) {
+      edges.push(edge);
+      continue;
+    }
+    const direction = side(atA ? wall.b : wall.a);
+    for (const joint of joins) {
+      if (joint.side * direction >= 0 || Math.abs(joint.edge.x - edge.x) > 1e-8) continue;
+      const lower = joint.edge.z < edge.z ? joint.edge : edge;
+      edges.push({ ...lower, tau: Math.max(edge.tau, joint.edge.tau) });
+    }
+    joins.push({ edge, side: direction });
+  }
+  edges.sort((a, b) => a.x - b.x || b.z - a.z || a.tau - b.tau);
+  // A repeated segment is one wall. At the same station keep the upper edge.
+  const screens = edges.filter((e, i) => !i || e.x - edges[i - 1].x > 1e-8);
+  const s = { x: 0, z: src.heightM, index: -1, tau: 0 };
+  const r = { x: distance(src.position, receiver.position), z: receiver.heightM, index: -1, tau: 0 };
+  const lambda = 340 / frequencyHz;
+  const main = profile(s, r, screens, lambda);
+  // Heuristic energy split, not a normative transmission model. For each partial
+  // screen the transmitted share bypasses only that screen, not all downstream ones.
+  const retained: ScreenEdge[] = [];
+  function mix(i: number): number {
+    if (i === screens.length) {
+      return retained.length === screens.length ? main.energy : profile(s, r, retained, lambda).energy;
+    }
+    const w = screens[i];
+    retained.push(w);
+    const screened = mix(i + 1);
+    retained.pop();
+    return w.tau ? (1 - w.tau) * screened + w.tau * mix(i + 1) : screened;
+  }
+  const energy = screens.some(e => e.tau) ? mix(0) : main.energy;
+  return {
+    crossings: screens.length,
+    barrierIndices: main.edges,
+    barrierBlocked: screens.length > 0,
+    barrierShadow: main.difference > 0,
+    pathDiffM: main.difference,
+    spanM: main.span,
+    fresnelN: screens.length ? main.n : null,
+    barrierLossDb: clamp(-10 * Math.log10(energy), 0, BARRIER_CAP_DB)
+  };
+}
 
 export function multiSourceLevelAtReceiver(opts: {
   sources: NoiseSourceInput[];
   receiver: ReceiverInput;
-  barrier: BarrierInput;
+  barrier?: BarrierInput;
+  barriers?: readonly BarrierInput[];
   frequencyHz: number;
 }): { totalDb: number; contributions: SourceContribution[] } | { error: string } {
-  const { sources, receiver, barrier, frequencyHz } = opts;
+  const { sources, receiver, frequencyHz } = opts;
+  const walls = opts.barriers ?? (opts.barrier ? [opts.barrier] : []);
+  if (!Number.isFinite(frequencyHz) || frequencyHz < 1 || frequencyHz > 20000)
+    return { error: "Frekvence musí být v rozsahu 1–20 000 Hz." };
+  if (walls.length > 6) return { error: "Do plánu můžete přidat nejvýše šest bariér." };
+  for (const w of walls) {
+    if (!w.enabled) continue;
+    if (![w.a.x, w.a.y, w.b.x, w.b.y, w.heightM].every(Number.isFinite) || w.heightM < 0 ||
+        (w.a.x === w.b.x && w.a.y === w.b.y))
+      return { error: "Ověřte výšku a dva odlišné konce bariéry." };
+    if (w.transmissionDb !== undefined && (!Number.isFinite(w.transmissionDb) || w.transmissionDb < 0))
+      return { error: "Zadejte nezápornou neprůzvučnost v dB." };
+  }
+  for (const item of [receiver, ...sources]) {
+    if (![item.position.x, item.position.y, item.heightM].every(Number.isFinite) || item.heightM < 0)
+      return { error: "Zkontrolujte souřadnice a nezápornou výšku zdroje a měřicího místa." };
+  }
   if (sources.length === 0) return { error: "Přidejte alespoň jeden zdroj." };
 
   const contributions: SourceContribution[] = [];
@@ -410,38 +542,14 @@ export function multiSourceLevelAtReceiver(opts: {
     if (dist < 0.05) return { error: `Zdroj „${src.label}“ je příliš blízko měřicího místa.` };
     const geo = spreadingLossDb(kind, dist, src.refDistanceM);
 
-    let barrierLoss = 0;
-    let barrierBlocked = false;
-    let barrierShadow = false;
-    let fresnelN: number | null = null;
-    if (barrier.enabled) {
-      const il = maekawaInsertionLossDb({
-        source: src.position,
-        receiver: receiver.position,
-        barrierA: barrier.a,
-        barrierB: barrier.b,
-        barrierHeightM: barrier.heightM,
-        sourceHeightM: src.heightM,
-        receiverHeightM: receiver.heightM,
-        frequencyHz
-      });
-      if ("error" in il) return il;
-      barrierLoss = il.value;
-      barrierBlocked = il.blocked;
-      barrierShadow = il.shadow;
-      fresnelN = il.blocked ? il.fresnelN : null;
-    }
-
+    const path = screenPath(src, receiver, walls, frequencyHz);
     contributions.push({
       id: src.id,
       label: src.label,
       distanceM: dist,
       geometricLossDb: geo,
-      barrierLossDb: barrierLoss,
-      levelAtReceiverDb: src.levelAtRefDb - geo - barrierLoss,
-      barrierBlocked,
-      barrierShadow,
-      fresnelN
+      ...path,
+      levelAtReceiverDb: src.levelAtRefDb - geo - path.barrierLossDb
     });
   }
 

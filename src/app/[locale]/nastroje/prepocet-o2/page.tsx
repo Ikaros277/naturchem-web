@@ -1,6 +1,6 @@
 import "@/app/other.generated.css";
 import type { Metadata } from "next";
-import { O2Calculator } from "@/components/nastroje/O2Calculator";
+import { EmissionCalculators } from "@/components/nastroje/EmissionCalculators";
 import { NastrojShell } from "@/components/nastroje/NastrojShell";
 import { resolveLocale, toolMetadata, toolShellProps } from "@/lib/nastroje/page-helpers";
 import "../nastroje.css";
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return toolMetadata(
     locale,
     "prepocet-o2",
-    "Přepočet koncentrace ve spalinách na referenční obsah kyslíku (suchý plyn), převod ppm na mg/m³, hmotnostní tok a roční emise. Orientační kalkulačka od NATURCHEM."
+    "Osm emisních kalkulaček: referenční O₂, ppm na mg/m³, podmínky A/B/C, hmotnostní tok, emisní faktory, VOC, průtok výduchem a energie paliv."
   );
 }
 
@@ -24,7 +24,7 @@ export default async function Page({ params }: Props) {
 
   return (
     <NastrojShell {...shell}>
-      <O2Calculator />
+      <EmissionCalculators />
     </NastrojShell>
   );
 }

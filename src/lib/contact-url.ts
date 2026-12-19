@@ -13,9 +13,11 @@ export const contactPageHref = "/kontakt";
 /** Poptávkové CTA napříč webem — rovnou na formulář, ne na hero. */
 export const contactFormHref = `${contactPageHref}#${CONTACT_FORM_ID}`;
 
-export function contactUrl(service: ContactServiceOption | string): string {
+export function contactUrl(service: ContactServiceOption | string, initialMessage?: string): string {
   const value = relatedServiceToContact(service) ?? (isValidContactService(service) ? service : "Jiný požadavek");
-  return `${contactPageHref}?service=${encodeURIComponent(value)}#${CONTACT_FORM_ID}`;
+  const brief = initialMessage?.trim();
+  const extra = brief ? "&message=" + encodeURIComponent(brief) : "";
+  return `${contactPageHref}?service=${encodeURIComponent(value)}${extra}#${CONTACT_FORM_ID}`;
 }
 
 /** Poptávka podle hlavní kategorie, například pro prodej přístrojů. */

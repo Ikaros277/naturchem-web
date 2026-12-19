@@ -6,7 +6,8 @@ slug: "drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje"
 excerpt: "Povinnosti truhlárny, pily a dalšího zpracování dřeva vůči zaměstnancům i okolí. Kdy řešit měření a povolení."
 author: "Ing. František Hezina"
 publishedAt: "2026-04-14"
-topic: "Hluk"
+topic: "Hluk a vibrace"
+topics: ["Prašnost a deponie","Emise"]
 updatedAt: "2026-11-19"
 ---
 

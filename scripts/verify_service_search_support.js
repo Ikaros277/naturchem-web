@@ -25,7 +25,7 @@ const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
 const escape = value => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
 
 async function main() {
-  assert.equal(Object.keys(czechServiceSearchSupport).length, 22, "Existing commercial support plus two documented measurement scopes");
+  assert.equal(Object.keys(czechServiceSearchSupport).length, 24, "Include joint impacts and building acoustics");
   for (const [slug, support] of Object.entries(czechServiceSearchSupport)) {
     const content = inlineSlugs.has(slug)
       ? load(path.join(root, "src/app/[locale]/sluzby", slug, "page.tsx")).default()
@@ -112,7 +112,8 @@ async function main() {
   assert.ok(!/\b[A-Z]:[/\\]|\b20\d{5}\b|\/ARCHIV\/|\.pdf\b|ISPOP_\d+|@/i.test((supportSource + archiveSource).replaceAll("@/lib/", "")), "No private paths, job IDs, source PDFs, email addresses or system IDs; client attribution needs separate approval");
   const { archivedPractice, practiceNote } = load(path.join(root, "src/lib/archived-practice.ts"));
   assert.equal(Object.keys(archivedPractice).length, 19);
-  assert.equal(Object.values(czechServiceSearchSupport).filter(item => item.evidence).length, 19);
+  assert.equal(Object.values(czechServiceSearchSupport).filter(item => item.evidence).length, 20);
+  assert.deepEqual(czechServiceSearchSupport["imisni-dopady"].evidence, czechServiceSearchSupport["hlukove-studie"].evidence);
   const recycling = archivedPractice.recyclingDispersion;
   assert.equal(recycling.title, "Recyklační středisko — Jihočeský kraj, 2025");
   assert.equal(recycling.summary, "Pro plánované recyklační středisko v areálu lomu jsme zpracovali rozptylovou studii a odborný posudek. Ve výpočtu jsme zahrnuli drcení a třídění materiálu, manipulaci a související dopravu.");
@@ -150,6 +151,6 @@ async function main() {
       }
     }
   }
-  console.log("PASS service support: 22 pages, 19 compact evidence notes, 19 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context");
+  console.log("PASS service support: 24 pages, 20 compact evidence notes, 19 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

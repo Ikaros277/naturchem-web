@@ -6,7 +6,7 @@ excerpt: "Jak vybrat účelné opatření pro ventilaci, kompresor, halu nebo ma
 author: "Ing. František Hezina"
 publishedAt: "2026-07-22"
 updatedAt: "2026-11-19"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 heroImage: "/uploads/04a60a3f-1db5-4ebc-9e2b-5eb6e5a20206.webp"
 ---
 

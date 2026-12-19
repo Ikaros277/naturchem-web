@@ -7,6 +7,7 @@ excerpt: "How differences between permits, production records and emission repor
 author: "Ing. František Hezina"
 publishedAt: "2026-08-17"
 topic: "Legislation"
+topics: ["Operational practice for environmental managers"]
 updatedAt: "2026-11-19"
 ---
 

@@ -6,6 +6,7 @@ excerpt: "Handling bulk materials can create dust during storage, loading and ve
 author: "Ing. František Hezina"
 publishedAt: "2026-06-24"
 topic: "Work environment"
+topics: ["Dust and landfills","Emissions","EIA and permitting"]
 heroImage: "/uploads/fcb8f524-381e-4c0a-baf5-3fe088f9d036.webp"
 updatedAt: "2026-11-19"
 ---

@@ -6,6 +6,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-12-09"
 topic: "Emise"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/poradna-2026/kontinualni-emise-isko.webp"
 ---
 

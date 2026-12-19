@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-05-20"
 updatedAt: "2026-11-19"
 topic: "EIA and permitting"
+topics: ["Public health, environment agency and authorities"]
 ---
 
 A change to an existing air pollution source may require amended permit documents. The need for an expert report follows from the change and applicable Czech air protection rules.

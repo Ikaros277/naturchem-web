@@ -6,6 +6,7 @@ excerpt: "Jak omezovat prašnost při výstavbě a demolici, co mohou vyžadovat
 author: "Ing. František Hezina"
 publishedAt: "2026-07-02"
 topic: "Legislativa"
+topics: ["Prašnost a deponie","KHS, ČIŽP a úřady"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_53_57.webp"
 updatedAt: "2026-11-19"
 ---

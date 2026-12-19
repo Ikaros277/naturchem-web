@@ -7,6 +7,7 @@ excerpt: "Deponien, Sammelstellen und Abfallbehandlungsanlagen haben je nach Abf
 author: "Ing. František Hezina"
 publishedAt: "2026-04-09"
 topic: "Emissions"
+topics: ["Staub und Deponien","UVP und Genehmigung"]
 updatedAt: "2026-11-19"
 ---
 

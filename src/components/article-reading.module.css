@@ -92,6 +92,18 @@
 .reading :global(.article-body) :is(blockquote, :global(.article-example)) { margin: 1.5rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--forest); border-radius: var(--radius-sharp); background: #f0f6f4; color: #284352; }
 .reading :global(.article-body) :is(blockquote, :global(.article-example)) p:last-child { margin-bottom: 0; }
 .reading :global(.article-example) p:first-child > strong:first-child { display: block; margin-bottom: .35rem; line-height: 1.3; color: var(--forest); }
+.reading :global(.article-body) img[src^="/technicka-knihovna/"] {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1.4rem auto 0;
+  aspect-ratio: 3 / 1;
+}
+.reading :global(.article-body) p:has(> img[src^="/technicka-knihovna/"]) + p {
+  font-size: .94rem;
+  line-height: 1.5;
+  color: #355468;
+}
 .reading :global(.article-reference-image) { display: block; margin-top: 1.25rem; }
 .reading :global(.article-reference-image) img { display: block; width: 100%; height: auto; }
 .reading :global(.article-body) p:has(> :global(.article-reference-image)) { margin-bottom: 0.4rem; }

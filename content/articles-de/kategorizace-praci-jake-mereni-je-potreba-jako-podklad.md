@@ -7,6 +7,7 @@ excerpt: "Die Einstufung von Arbeiten beschreibt Gesundheitsrisiken bestimmter T
 author: "Ing. František Hezina"
 publishedAt: "2026-02-04"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 updatedAt: "2026-11-19"
 ---
 

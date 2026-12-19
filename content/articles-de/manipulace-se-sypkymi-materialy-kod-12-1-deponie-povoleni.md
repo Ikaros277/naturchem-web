@@ -6,6 +6,7 @@ excerpt: "Beim Lagern, Verladen und Befahren von Schüttgutflächen kann Staub e
 author: "Ing. František Hezina"
 publishedAt: "2026-06-24"
 topic: "Work environment"
+topics: ["Staub und Deponien","Emissionen","UVP und Genehmigung"]
 heroImage: "/uploads/fcb8f524-381e-4c0a-baf5-3fe088f9d036.webp"
 updatedAt: "2026-11-19"
 ---

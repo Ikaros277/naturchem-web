@@ -3,6 +3,8 @@ headingIds: {"Noční směna, výměna stroje a uzavření vrat":"kapitola-bezne
 headingAliases: {"kapitola-proc-se-hluk-na-pracovisti-a-hluk-do-okoli-nesmi-zamenovat":"kapitola-povinnosti-vuci-okoli","kapitola-hluk-na-pracovisti-kdyz-se-resi-zamestnanci":"kapitola-povinnosti-vuci-zamestnancum","kapitola-hluk-do-okoli-kdyz-se-resi-sousede-zastavba-nebo-povoleni-provozu":"kapitola-povinnosti-vuci-okoli","kapitola-kdy-potrebujete-mereni-a-kdy-hlukovou-studii":"kapitola-mereni-nebo-studie","kapitola-proc-nelze-jeden-protokol-pouzit-na-vsechno":"kapitola-povinnosti-vuci-zamestnancum","kapitola-co-po-vas-muze-chtit-khs-nebo-jiny-urad":"kapitola-povinnosti-vuci-zamestnancum","kapitola-jake-podklady-si-pripravit-pro-hluk-na-pracovisti":"kapitola-povinnosti-vuci-okoli","kapitola-jake-podklady-si-pripravit-pro-hluk-do-okoli-nebo-hlukovou-studii":"kapitola-povinnosti-vuci-okoli","kapitola-nejcastejsi-chyby-podniku":"kapitola-mereni-nebo-studie","kapitola-prakticky-postup-pro-podnik":"kapitola-mereni-nebo-studie","kapitola-vystup-pro-urady-a-interni-dokumentaci":"kapitola-mereni-nebo-studie","kapitola-vecna-opora-clanku":"kapitola-zdroje","kapitola-shrnuti-a-dalsi-krok":"kapitola-bezne-situace"}
 title: "Hluk na pracovišti a do okolí: co potřebujete"
 slug: "hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni"
+topic: "Hluk a vibrace"
+topics: ["Pracovní prostředí"]
 excerpt: "Jak rozlišit ochranu zaměstnanců a hluk u sousední zástavby. Kdy objednat měření a kdy hlukovou studii."
 author: "NATURCHEM"
 publishedAt: "2026-06-23"

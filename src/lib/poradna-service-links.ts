@@ -63,6 +63,7 @@ const topicServiceHrefs: Record<string, ServiceHref[]> = {
   "KHS, ČIŽP a úřady": [S.pracovni, S.hluk, S.emise],
   "Provozní praxe pro ekology": [S.ispop, S.emise, S.provozni],
   Legislativa: [S.posudky, S.provozni, S.povoleni],
+  "Technická knihovna": [S.emise, S.rozptyl, S.hlukStudie],
   "Chemická legislativa": [S.skoleni, S.bezpecnostni, S.chemLatky]
 };
 
@@ -101,6 +102,13 @@ const specificServiceRules: { pattern: RegExp; services: ServiceHref[] }[] = [
 // This article covers the whole workplace, not only environmental noise or
 // chemical administration. Keep the follow-up offer aligned with that scope.
 const articleServiceHrefs: Record<string, ServiceHref[]> = {
+  "vztazne-podminky-a-b-c-vypocet": [S.emise, S.posudky],
+  "toc-voc-prepocet-bilance-lakovny": [S.emise, S.ispop],
+  "rozptylova-studie-rychlost-teplota-vyduchu": [S.rozptyl, S.emise],
+  "protihlukova-stena-poloha-vyska-utlum": [S.hlukStudie, S.hluk],
+  "reach-scenar-expozice-v-lakovne": [S.chemLatky, S.bezpecnostni, S.pracovni],
+  "rozpoustedla-expozice-prumer-smena-spicky": [S.pracovni, S.chemLatky],
+  "izokineticky-odber-prachu-ve-vyduchu": [S.emise, S.posudky],
   "kolaudace-vyrobni-haly-provozovny-khs-mereni": [S.pracovni, S.osvetleni]
 };
 

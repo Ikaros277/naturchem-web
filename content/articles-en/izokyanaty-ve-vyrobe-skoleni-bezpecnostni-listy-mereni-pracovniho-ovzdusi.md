@@ -6,6 +6,7 @@ excerpt: "Diisocyanates occur in some polyurethane coatings, adhesives, foams an
 author: "Ing. František Hezina"
 publishedAt: "2026-07-05"
 topic: "Work environment"
+topics: ["Chemical legislation"]
 heroImage: "/uploads/clipboard_07-06-2026_01.webp"
 updatedAt: "2026-11-19"
 ---

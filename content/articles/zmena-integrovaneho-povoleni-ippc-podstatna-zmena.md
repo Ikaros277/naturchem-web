@@ -10,6 +10,7 @@ status: "published"
 publishedAt: "2026-10-10T00:00:00.000Z"
 updatedAt: "2026-11-19"
 topic: "Legislativa"
+topics: ["EIA a povolování"]
 ---
 
 ## Kdy má provozovatel změnu ohlásit

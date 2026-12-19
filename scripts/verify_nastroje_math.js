@@ -68,7 +68,19 @@ near(o2Flow.massFlowGPerH, 540, 1e-9, "Mass flow from the measured concentration
 const flowAtReferenceO2 = 4500 * (21 - 8.5) / (21 - 3);
 near(o2Flow.referenceValue * flowAtReferenceO2 / 1000, o2Flow.massFlowGPerH, 1e-9, "c_ref · V_ref = c_m · V_m");
 near(o2Flow.annualEmissionKg, 3240, 1e-9, "Annual emission 0.54 kg/h × 6000 h");
-near(o2Flow.o2SensitivityPct, 0.8, 1e-9, "0.1 % O2 at 8.5 % measured changes the result by 0.8 %");
+near(o2Flow.o2SensitivityPct, 100 * (math.recalculateToReferenceO2(120, 8.6, 3).value / 172.8 - 1), 1e-9, "Exact +0.1 percentage point");
+const corrected = (measuredO2, measuredConcentration = 1) => math.evaluateO2Recalculation({
+  unit: "ppm", measuredConcentration, measuredO2, referenceO2: 3, mgPerM3PerUnit: 1.25,
+  actualDryFlowM3PerH: 100, operatingHoursPerYear: 8785
+});
+near(corrected(20.8).o2SensitivityPct, 100, 1e-9, "20.8 to 20.9 doubles the value");
+assert.equal(corrected(20.9).o2SensitivityPct, null);
+assert.equal(corrected(8).annualEmissionKg, null);
+assert.ok("error" in corrected(20, 60000));
+assert.ok("error" in corrected(1, 1000001));
+assert.deepEqual(math.parseLevelInputs(["40",""], ["1","2"]).invalidRows, [1]);
+assert.deepEqual(math.parseLevelInputs(["40",""], ["1",""]).blankRows, [1]);
+assert.ok("error" in math.timeWeightedLevelDb([60],[3],0));
 
 // ppm → mg/m3 at 273.15 K and 101.325 kPa: c = ppm · M / 22.414.
 near(math.ppmToMgPerM3(1, 46.0055), 2.0525, 0.0005, "NOx as NO2, 1 ppm");
@@ -296,6 +308,87 @@ near(power("power-sphere"), 100 - 20 - 10 * Math.log10(4 * Math.PI), 1e-9, "Lw i
 near(power("power-hemisphere") - power("power-sphere"), 10 * Math.log10(2), 1e-9, "Hemisphere is 3 dB above sphere");
 near(math.spreadingLossDb("pressure", 20, 10), 20 * Math.log10(2), 1e-9, "Doubling distance from r0 costs 6 dB");
 near(math.spreadingLossDb("pressure", 5, 10), -20 * Math.log10(2), 1e-9, "Closer than r0 the level rises");
+
+const gas = load(path.resolve(__dirname, "../src/lib/nastroje/gas.ts"));
+const normal = gas.NORMAL;
+const hot = { temperatureC: 150, pressureKpa: 95 };
+near(gas.convertGas(100, "ppm", 28.0101, normal).mg, 124.967, 0.002, "CO at normal conditions");
+for (const state of [normal, hot]) {
+  const hf = gas.convertGas(200, "ppm", 20.006, state);
+  near(gas.convertGas(hf.mg, "mg/m³", 20.006, state).ppm, 200, 1e-8, "HF round trip");
+  near(gas.convertGas(0.02, "% obj.", 20.006, state).mg, hf.mg, 1e-8, "Volume percent");
+}
+assert.equal(gas.convertGas(101, "% obj.", 30, normal), null);
+assert.equal(gas.convertGas(-1, "ppm", 30, normal), null);
+assert.equal(gas.dryVolumeFactor({ ...hot, pressureKpa: 0 }, normal, 0), null);
+assert.equal(gas.dryVolumeFactor(normal, { ...hot, temperatureC: -273.15 }, 0), null);
+assert.equal(gas.dryVolumeFactor(normal, normal, 100), null);
+near(gas.dryVolumeFactor(normal, normal, 10), 0.9, 1e-12, "Wet to dry");
+const kDry = gas.dryVolumeFactor(hot, normal, 10);
+near(kDry, 95 / 101.325 * 273.15 / 423.15 * 0.9, 1e-10, "Absolute pressure and temperature");
+near(gas.massBalance(120 / kDry, 5000 * kDry, 2000).kg, 1200, 1e-8, "Mass conserved");
+assert.equal(gas.massBalance(120, 5000).kg, null);
+assert.equal(gas.massBalance(120, 5000, 8785), null);
+
+const wallAt = (x, heightM) => ({ a: { x, y: -8 }, b: { x, y: 8 }, heightM, enabled: true });
+const compareWalls = barriers => math.multiSourceLevelAtReceiver({
+  sources: [{ id: "s", label: "S", levelAtRefDb: 80, refDistanceM: 1, position: { x: 0, y: 0 }, heightM: 1.5 }],
+  receiver: receiverAt(40), barriers, frequencyHz: 500
+});
+const low = wallAt(12, 2), high = wallAt(28, 6);
+const combined = compareWalls([low, high]);
+near(combined.totalDb, compareWalls([high]).totalDb, 1e-8, "No double counting");
+near(compareWalls([high, low]).totalDb, combined.totalDb, 1e-8, "Wall order");
+assert.deepEqual(combined.contributions[0].barrierIndices, [1]);
+const pair = [wallAt(10, 4), wallAt(30, 4)];
+const joint = { x: 10, y: 0 };
+const halfA = { ...pair[0], b: joint }, halfB = { ...pair[0], a: joint };
+near(compareWalls([halfA, halfB]).totalDb, compareWalls([pair[0]]).totalDb, 1e-9, "Seam does not make a hole");
+near(compareWalls([halfA, { ...halfB, heightM: 2 }]).totalDb, compareWalls([wallAt(10,2)]).totalDb, 1e-9, "Lower joint");
+near(compareWalls([halfA, halfA]).totalDb, compareWalls([]).totalDb, 1e-9, "Touch, not crossing");
+near(compareWalls([halfA, { ...halfB, enabled: false }]).totalDb, compareWalls([]).totalDb, 1e-9, "Open end");
+const double = compareWalls(pair).contributions[0];
+assert.deepEqual(double.barrierIndices, [0, 1]);
+near(double.spanM, 20, 1e-10, "Inter-edge distance");
+const delta = 2 * Math.hypot(10, 2.5) + 20 - 40;
+near(double.pathDiffM, delta, 1e-10, "Upper envelope");
+const a2 = (5 * 340 / 500 / 20) ** 2;
+near(double.barrierLossDb, 10 * Math.log10(3 + 40 * delta * 500 / 340 * (1 + a2) / (1 / 3 + a2)), 1e-8, "Multiple edges");
+assert.ok(double.barrierLossDb > compareWalls(pair.slice(0, 1)).contributions[0].barrierLossDb);
+const three = compareWalls([pair[1], wallAt(20, 5), pair[0]]).contributions[0];
+assert.deepEqual(three.barrierIndices, [2, 1, 0]);
+near(three.spanM, 2 * Math.hypot(10, 1), 1e-10, "Non-level span");
+near(compareWalls([...pair, wallAt(20, 3)]).contributions[0].barrierLossDb, double.barrierLossDb, 1e-10, "Hidden edge");
+near(compareWalls([...pair, pair[0]]).contributions[0].barrierLossDb, double.barrierLossDb, 1e-10, "Duplicate");
+const porous = pair.map(w => ({ ...w, transmissionDb: 20 }));
+assert.ok(compareWalls(porous).totalDb > compareWalls(pair).totalDb);
+assert.ok(compareWalls(porous).totalDb < compareWalls(porous.slice(0,1)).totalDb);
+assert.equal(compareWalls([{ ...pair[0], transmissionDb: 0 }, pair[1]]).totalDb, compareWalls([pair[1]]).totalDb);
+
+near(gas.referenceFactor("A", hot, 10, normal), kDry, 1e-12, "A dry");
+near(gas.referenceFactor("B", hot, NaN, normal), kDry / 0.9, 1e-12, "B wet");
+assert.equal(gas.referenceFactor("C", hot, 10, normal), 1);
+assert.equal(gas.referenceFactor("A", hot, 100, normal), null);
+near(gas.factorEmission(240, 50, "g/GJ"), 12, 1e-12, "Factor by heat");
+near(gas.factorEmission(12000, 0.3, "kg/1 000 m³"), 3.6, 1e-12, "Thousand cubic metres");
+assert.equal(gas.factorEmission(-2, 3, "kg/t"), null);
+near(gas.fuelEnergy(1, "MWh", NaN), 3.6, 1e-12, "MWh to GJ");
+near(gas.fuelEnergy(2, "t", 20), 40, 1e-12, "Heating value per kg");
+near(gas.fuelEnergy(100, "m³", 35), 3.5, 1e-12, "Heating value per m³");
+assert.equal(gas.fuelEnergy(2, "kg", 0), null);
+near(gas.ductFlow(500, null, 10, "m/s").perSecond, Math.PI * 0.625, 1e-10, "Round");
+near(gas.ductFlow(500, 400, 7200, "m³/h").speed, 10, 1e-10, "Rectangular inverse");
+assert.equal(gas.ductFlow(0, 400, 10, "m/s"), null);
+const voc = { i1: 100, i2: 20, o1: 15, o5: 30, o6: 10, o7: 5, o8: 10 };
+assert.deepEqual(gas.solventBalance(voc), { input: 120, used: 90, fugitive: 30, total: 45, share: 25 });
+assert.equal(gas.solventBalance({ ...voc, o5: 80 }), null);
+assert.equal(gas.solventBalance({ ...voc, i2: NaN }), null);
+assert.equal(combined.contributions[0].crossings, 2);
+assert.equal(compareWalls([{ ...high, enabled: false }]).totalDb, compareWalls([]).totalDb);
+assert.equal(compareWalls([{ ...high, transmissionDb: 0 }]).totalDb, compareWalls([]).totalDb);
+assert.ok(compareWalls([{ ...high, transmissionDb: 15 }]).totalDb > combined.totalDb);
+assert.ok("error" in compareWalls([{ ...high, b: high.a }]));
+assert.ok("error" in compareWalls([{ ...high, transmissionDb: -1 }]));
 
 console.log(
   "PASS nastroje math: O2 reference, mass flow and ppm, input parsing, dB sum/subtract/average with contributions and durations, spreading incl. sound power, barrier line of sight, multi-source"

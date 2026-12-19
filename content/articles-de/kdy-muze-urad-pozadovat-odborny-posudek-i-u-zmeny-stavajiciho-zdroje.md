@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-05-20"
 updatedAt: "2026-11-19"
 topic: "EIA and permitting"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 ---
 
 Die Änderung einer bestehenden Emissionsquelle kann eine Anpassung der Genehmigungsunterlagen erfordern. Ob ein Fachgutachten benötigt wird, richtet sich nach Änderung und tschechischem Luftreinhalterecht.

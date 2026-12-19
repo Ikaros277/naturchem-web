@@ -7,6 +7,7 @@ excerpt: "Safe chemical storage depends on the products, quantities and conditio
 author: "Ing. František Hezina"
 publishedAt: "2026-09-25"
 topic: "Legislation"
+topics: ["Chemical legislation"]
 updatedAt: "2026-11-19"
 ---
 

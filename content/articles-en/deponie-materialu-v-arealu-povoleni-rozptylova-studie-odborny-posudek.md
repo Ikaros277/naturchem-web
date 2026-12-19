@@ -6,6 +6,7 @@ excerpt: "Outdoor stockpiles can release dust during handling, vehicle movements
 author: "Ing. František Hezina"
 publishedAt: "2026-06-28"
 topic: "EIA and permitting"
+topics: ["Dust and landfills","Dispersion studies"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_41_15.webp"
 updatedAt: "2026-11-19"
 ---

@@ -884,7 +884,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Immissions- und Lärmmodellierungsberechnungen für Projekte, Betriebsänderungen und Technologievarianten. Dokumentation für Ausbreitungs- und Lärmstudien.",
     intro:
       "Wir berechnen **Luftschadstoffimmissionen** und **Lärm**, um etwa Abluftführungen, Aufstellorte oder Verkehrsvarianten zu vergleichen. Die Ergebnisse bereiten wir für das Projekt, eine Studie oder die Abstimmung mit der Behörde auf.",
-    contactService: "Rozptylové studie",
+    contactService: "Modelové výpočty",
     faqCategoryId: "studie",
     scope: [
       "Wir modellieren Immissionsbeiträge aus Luftquellen und Transport vor Ort",
@@ -940,7 +940,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Integrierte Immissions- und Lärmbewertung für Investitionsvorhaben, Betriebsänderungen und UVP. Streuung, Rauschen und Varianten in einem Prozess.",
     intro:
       "Für die Bewertung von **Luftqualität** und **Lärm** verwenden wir dieselben Angaben zu Betrieb, Kapazität und Verkehr. Wir bereiten die Ergebnisse für das Vorhaben, die **UVP** oder die zuständigen Behörden auf.",
-    contactService: "Rozptylové studie",
+    contactService: "Imisní a hlukové dopady záměrů",
     faqCategoryId: "studie",
     scope: [
       "Wir bündeln Immissions- und Lärmschutzunterlagen für ein Projekt",
@@ -996,7 +996,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Dokumentation zur Erteilung oder Änderung einer Betriebserlaubnis für eine stationäre Quelle. Messungen, Gutachten, Betriebshandbücher und Behördenkontakte.",
     intro:
       "Wir erstellen den Antrag auf **Betriebsgenehmigung** für eine stationäre Emissionsquelle oder auf Änderung einer bestehenden Genehmigung. Wir klären, welche Messungen und Fachunterlagen erforderlich sind, und können den Antrag für Sie einreichen.",
-    contactService: "Odborné posudky",
+    contactService: "Povolení provozu zdroje",
     faqCategoryId: "eia",
     scope: [
       "Wir schlagen den Dokumentationsumfang vor der Einreichung bei der regionalen Behörde vor",
@@ -1108,7 +1108,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Technische Anhänge für Investoren und Planer: Ausbreitung, Lärm, Emissionen, Transport und Links zu Genehmigungen und UVP.",
     intro:
       "Wir erstellen für Investoren und Planer Fachunterlagen zu **Luftqualität, Lärm und Verkehr**. Studien, Messungen und Betriebsangaben stimmen wir auf dieselbe Projektgrundlage ab.",
-    contactService: "EIA a oznámení záměru",
+    contactService: "Technické přílohy pro investory",
     faqCategoryId: "eia",
     scope: [
       "Wir erstellen Anhänge für Machbarkeitsstudien und Projektvorbereitungen",

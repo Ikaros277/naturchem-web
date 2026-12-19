@@ -6,7 +6,8 @@ slug: "zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady"
 excerpt: "Co má investor řešit při instalaci záložního dieselagregátu a jak souvisí jeho umístění s emisemi a hlukem v okolí."
 author: "Ing. František Hezina"
 publishedAt: "2026-03-30"
-topic: "Hluk"
+topic: "Hluk a vibrace"
+topics: ["Emise","EIA a povolování"]
 updatedAt: "2026-11-19"
 ---
 

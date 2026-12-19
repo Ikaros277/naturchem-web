@@ -6,6 +6,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-12-16"
 topic: "Pracovní prostředí"
+topics: ["Chemická legislativa"]
 heroImage: "/uploads/poradna-2026/diisokyanaty-expozice.webp"
 ---
 

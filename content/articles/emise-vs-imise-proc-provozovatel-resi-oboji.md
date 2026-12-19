@@ -9,6 +9,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-05-03"
 updatedAt: "2026-11-19"
 topic: "Emise"
+topics: ["Rozptylové studie"]
 ---
 
 Při povolování technologie se můžete setkat s emisním limitem i požadavkem na [rozptylovou studii](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/). Každý podklad řeší jinou část ochrany ovzduší: co zdroj vypouští a jak se jeho provoz projeví v okolí.

@@ -884,7 +884,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Immission and noise modelling calculations for projects, operational changes and technology variants. Documentation for dispersion and noise studies.",
     intro:
       "We model **ambient pollutant concentrations** and **noise** to compare options such as different stack positions, plant layouts or transport routes. We prepare the calculations for the project, an environmental study or discussions with the authority.",
-    contactService: "Rozptylové studie",
+    contactService: "Modelové výpočty",
     faqCategoryId: "studie",
     scope: [
       "We model immission contributions from air sources and transport on site",
@@ -940,7 +940,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Integrated immission and noise assessment for investment projects, operational changes and EIA. Dispersion, noise and variants in one process.",
     intro:
       "We assess **air quality** and **noise** using the same operating, capacity and traffic data. We prepare the findings for your project, the **EIA** process or the relevant authorities.",
-    contactService: "Rozptylové studie",
+    contactService: "Imisní a hlukové dopady záměrů",
     faqCategoryId: "studie",
     scope: [
       "We consolidate immission and noise briefs for one project",
@@ -996,7 +996,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Documentation for issuing or changing an operating permit for a stationary source. Measurements, assessments, operating manuals and authority liaison.",
     intro:
       "We prepare applications for a new stationary source **operating permit** or an amendment to an existing one. We establish which measurements and supporting documents the installation needs and can submit the application on your behalf.",
-    contactService: "Odborné posudky",
+    contactService: "Povolení provozu zdroje",
     faqCategoryId: "eia",
     scope: [
       "We propose documentation scope before submission to the regional authority",
@@ -1108,7 +1108,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Technical appendices for investors and designers: dispersion, noise, emissions, transport and links to permitting and EIA.",
     intro:
       "We prepare technical documentation on **air quality, noise and traffic** for investors and designers. We use one project brief to align the studies, measurements and operating data.",
-    contactService: "EIA a oznámení záměru",
+    contactService: "Technické přílohy pro investory",
     faqCategoryId: "eia",
     scope: [
       "We prepare appendices for feasibility studies and project preparation",

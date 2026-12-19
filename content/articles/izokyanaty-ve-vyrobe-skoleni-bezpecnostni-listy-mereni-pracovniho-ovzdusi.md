@@ -6,6 +6,7 @@ excerpt: "Koho se týká povinné školení pro diisokyanáty, jaká rizika vzni
 author: "Ing. František Hezina"
 publishedAt: "2026-07-05"
 topic: "Pracovní prostředí"
+topics: ["Chemická legislativa"]
 heroImage: "/uploads/clipboard_07-06-2026_01.webp"
 updatedAt: "2026-11-19"
 ---

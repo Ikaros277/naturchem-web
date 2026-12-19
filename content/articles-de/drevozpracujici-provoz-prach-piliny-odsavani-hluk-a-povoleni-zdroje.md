@@ -7,6 +7,7 @@ excerpt: "Sägen, Schleifen, Absaugung und die Handhabung von Reststoffen verurs
 author: "Ing. František Hezina"
 publishedAt: "2026-04-14"
 topic: "Noise"
+topics: ["Staub und Deponien","Emissionen"]
 updatedAt: "2026-11-19"
 ---
 

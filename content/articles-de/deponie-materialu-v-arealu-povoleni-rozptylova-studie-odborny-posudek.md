@@ -6,6 +6,7 @@ excerpt: "Offene Materiallager können bei Umschlag, Fahrverkehr und Wind Staub 
 author: "Ing. František Hezina"
 publishedAt: "2026-06-28"
 topic: "EIA and permitting"
+topics: ["Staub und Deponien","Ausbreitungsstudien"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_41_15.webp"
 updatedAt: "2026-11-19"
 ---

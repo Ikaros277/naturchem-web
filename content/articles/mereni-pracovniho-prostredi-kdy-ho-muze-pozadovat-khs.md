@@ -8,6 +8,7 @@ excerpt: "Proč KHS potřebuje měření pracovních podmínek, jak souvisí s k
 author: "Ing. František Hezina"
 publishedAt: "2026-01-19"
 topic: "Pracovní prostředí"
+topics: ["KHS, ČIŽP a úřady"]
 updatedAt: "2026-11-19"
 ---
 

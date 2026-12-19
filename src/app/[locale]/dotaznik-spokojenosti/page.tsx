@@ -81,6 +81,13 @@ export default async function Page({ params }: PageProps) {
 
       <section className="section content-block container page-first-section contact-form-section satisfaction-survey-section">
         <article className="card contact-form-panel contact-page-card satisfaction-survey-panel">
+          {locale === "cs" && (
+            <p className="muted">
+              Dotazník dostane přímo naše laboratoř. Pokud chcete svou zkušenost sdílet veřejně, můžete
+              také <a href="https://g.page/r/CW-hc0Ah5TpsEAE/review" target="_blank" rel="noopener noreferrer">napsat recenzi na Googlu</a>.
+              Do recenze prosím neuvádějte důvěrné údaje ze zakázky.
+            </p>
+          )}
           <ScopedMessagesProvider messages={{ satisfactionSurvey: messages.satisfactionSurvey }}>
             <SatisfactionSurveyForm categories={categories} />
           </ScopedMessagesProvider>

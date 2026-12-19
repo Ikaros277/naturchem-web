@@ -8,6 +8,7 @@ author: "Ing. František Hezina"
 publishedAt: "2026-09-14"
 updatedAt: "2026-11-20"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 ---
 
 Before a production hall or workplace is brought into use, the investor may need evidence that health-related conditions have been met. **The scope follows the permit, the applicable health requirements and the actual operation.**

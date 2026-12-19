@@ -6,6 +6,7 @@ excerpt: "Abbruch, Erdarbeiten und Baustellenverkehr können Nachbargrundstücke
 author: "Ing. František Hezina"
 publishedAt: "2026-07-02"
 topic: "Legislation"
+topics: ["Staub und Deponien","Gesundheitsämter, Umweltagentur und Behörden"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_53_57.webp"
 updatedAt: "2026-11-19"
 ---

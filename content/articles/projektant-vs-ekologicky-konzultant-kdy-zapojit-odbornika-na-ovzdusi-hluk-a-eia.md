@@ -6,7 +6,8 @@ slug: "projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk
 excerpt: "Kdy přizvat specialistu na hluk, ovzduší a EIA a jak může společná příprava usnadnit povolení nové nebo rozšiřované výroby."
 author: "Ing. František Hezina"
 publishedAt: "2026-04-30"
-topic: "Hluk"
+topic: "Hluk a vibrace"
+topics: ["Provozní praxe pro ekology","EIA a povolování"]
 updatedAt: "2026-11-19"
 ---
 

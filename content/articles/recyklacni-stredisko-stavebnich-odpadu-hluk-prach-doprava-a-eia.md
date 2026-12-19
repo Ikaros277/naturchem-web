@@ -7,7 +7,8 @@ slug: "recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia"
 excerpt: "Co ovlivňuje povolení recyklace stavebních odpadů, jak se posuzuje hluk a prašnost a kdy řešit změnu stávajícího provozu."
 author: "Ing. František Hezina"
 publishedAt: "2026-04-03"
-topic: "Hluk"
+topic: "Hluk a vibrace"
+topics: ["Prašnost a deponie","EIA a povolování"]
 updatedAt: "2026-11-19"
 ---
 

@@ -7,6 +7,7 @@ excerpt: "Kdy změna výroby ovlivní kategorizaci a měření. Jak přezkoumat 
 author: "Ing. František Hezina"
 publishedAt: "2026-06-23"
 topic: "Pracovní prostředí"
+topics: ["KHS, ČIŽP a úřady"]
 heroImage: "/uploads/chatgpt-image-23.-6.-2026-12_42_59.webp"
 updatedAt: "2026-11-19"
 ---

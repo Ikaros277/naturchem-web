@@ -8,7 +8,7 @@ import { normalizeArticleDate } from "@/lib/format-date";
 import type { Locale } from "@/lib/i18n/locales";
 import { defaultLocale, locales } from "@/lib/i18n/locales";
 import type { PoradnaTopic } from "@/lib/poradna-topic";
-import { resolveArticleTopic } from "@/lib/poradna-topic";
+import { resolveArticleTopics } from "@/lib/poradna-topic";
 import { parseArticleHeadingIds, parseArticleHeadingAliases, type ArticleHeadingIds, type ArticleHeadingAliases } from "@/lib/article-reading";
 
 function articlesDirectoryForLocale(locale: Locale): string {
@@ -24,6 +24,7 @@ export type Article = {
   title: string;
   excerpt: string;
   topic: PoradnaTopic;
+  topics: PoradnaTopic[];
   publishedAt: string;
   updatedAt?: string;
   author?: string;
@@ -40,6 +41,7 @@ type ArticleFrontmatter = {
   title?: string;
   excerpt?: string;
   topic?: string;
+  topics?: unknown;
   publishedAt?: unknown;
   updatedAt?: unknown;
   author?: string;
@@ -78,6 +80,7 @@ function toArticle(fileSlug: string, fileContents: string): Article {
   const slug = resolveSlug(fileSlug, data);
 
   const title = data.title || slug;
+  const topics = resolveArticleTopics({ title, topic: data.topic, topics: data.topics });
   const publishedAt = normalizeArticleDate(data.publishedAt) || "";
   const updatedAt = normalizeArticleDate(data.updatedAt);
   let status = resolveStatus(data.status);
@@ -91,7 +94,8 @@ function toArticle(fileSlug: string, fileContents: string): Article {
     slug,
     title,
     excerpt: data.excerpt || "",
-    topic: resolveArticleTopic({ title, topic: data.topic }),
+    topic: topics[0],
+    topics,
     publishedAt,
     updatedAt: updatedAt && updatedAt >= publishedAt ? updatedAt : undefined,
     author: data.author || "NATURCHEM",

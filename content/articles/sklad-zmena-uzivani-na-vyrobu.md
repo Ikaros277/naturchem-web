@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-08-08'
 topic: EIA a povolování
+topics: ["Pracovní prostředí"]
 ---
 
 Vhodná plocha a dostatečný elektrický příkon jsou dvě z podmínek pro umístění výroby do skladu. Před podpisem nájmu si nechte od vlastníka ukázat doklady o povoleném způsobu užívání a porovnejte je s plánovanými úlohami. Jiné podmínky má skladování zboží a jiné například řezání, broušení nebo nanášení nátěrů.

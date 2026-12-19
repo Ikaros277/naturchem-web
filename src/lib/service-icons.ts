@@ -131,6 +131,7 @@ const poradnaTopicToIcon: Record<string, ServiceIconKey> = {
   "KHS, ČIŽP a úřady": "posudek",
   "Provozní praxe pro ekology": "pillar-dokumentace",
   Legislativa: "posudek",
+  "Technická knihovna": "pillar-dokumentace",
   "Chemická legislativa": "skoleni"
 };
 

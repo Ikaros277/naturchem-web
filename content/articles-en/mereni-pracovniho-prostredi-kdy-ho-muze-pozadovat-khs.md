@@ -7,6 +7,7 @@ excerpt: "A request from the Czech public health authority, KHS, can relate to j
 author: "Ing. František Hezina"
 publishedAt: "2026-01-19"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 updatedAt: "2026-11-19"
 ---
 

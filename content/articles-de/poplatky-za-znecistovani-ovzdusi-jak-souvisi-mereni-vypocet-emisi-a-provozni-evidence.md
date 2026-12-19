@@ -6,6 +6,7 @@ excerpt: "Luftverschmutzungsabgaben richten sich in Tschechien nach relevanten S
 author: "Ing. František Hezina"
 publishedAt: "2026-06-15"
 topic: "Legislation"
+topics: ["Betriebspraxis für Umweltmanager","Emissionen"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_57_05.webp"
 updatedAt: "2026-11-19"
 ---

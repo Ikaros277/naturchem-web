@@ -6,6 +6,7 @@ excerpt: "Betreiber und autorisierte Messorganisation haben bei einer Einzelmess
 author: "Ing. František Hezina"
 publishedAt: "2026-05-26"
 topic: "Emissions"
+topics: ["Betriebspraxis für Umweltmanager"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_30_49.webp"
 updatedAt: "2026-11-19"
 ---

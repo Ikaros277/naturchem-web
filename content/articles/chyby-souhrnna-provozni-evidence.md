@@ -9,6 +9,7 @@ status: "published"
 publishedAt: "2026-08-17T00:00:00.000Z"
 updatedAt: "2026-11-19"
 topic: "Legislativa"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-1-.webp"
 ---
 

@@ -7,6 +7,7 @@ excerpt: "Die elektronische Ankündigung einer Einzelmessung und die Übermittlu
 author: "Ing. František Hezina"
 publishedAt: "2026-05-16"
 topic: "Emissions"
+topics: ["Betriebspraxis für Umweltmanager","Gesetzgebung"]
 updatedAt: "2026-11-19"
 ---
 

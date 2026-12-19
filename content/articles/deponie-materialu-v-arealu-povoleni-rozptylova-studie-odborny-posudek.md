@@ -6,6 +6,7 @@ excerpt: "Kdy při skladování kameniva, zeminy nebo recyklátu prověřit povo
 author: "Ing. František Hezina"
 publishedAt: "2026-06-28"
 topic: "EIA a povolování"
+topics: ["Prašnost a deponie","Rozptylové studie"]
 heroImage: "/uploads/chatgpt-image-2.-7.-2026-09_41_15.webp"
 updatedAt: "2026-11-19"
 ---

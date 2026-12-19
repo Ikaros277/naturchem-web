@@ -7,7 +7,7 @@ slug: "jak-cist-hlukovou-studii-laeq-lafmax-chraneny-prostor-a-nejistota"
 excerpt: "Co znamenají LAeq, LAFmax, chráněný prostor a nejistota. Jak poznat, pro jaký provoz a podmínky závěr platí."
 author: "Ing. František Hezina"
 publishedAt: "2026-01-09"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 updatedAt: "2026-11-19"
 ---
 

@@ -7,6 +7,7 @@ excerpt: "For industrial projects, technical design and environmental assessment
 author: "Ing. František Hezina"
 publishedAt: "2026-04-30"
 topic: "Noise"
+topics: ["Operational practice for environmental managers","EIA and permitting"]
 updatedAt: "2026-11-19"
 ---
 

@@ -7,6 +7,7 @@ excerpt: "A written KHS request identifies what the Czech public health authorit
 author: "Ing. František Hezina"
 publishedAt: "2026-09-08"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 updatedAt: "2026-11-19"
 ---
 

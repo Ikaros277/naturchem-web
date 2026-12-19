@@ -7,6 +7,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-12-14"
 topic: "Emise"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/poradna-2026/emisni-limit.webp"
 ---
 
@@ -15,6 +16,8 @@ Nevyhovující výsledek měření vyžaduje vyjasnění příčiny a včasné �
 ## Co výsledek znamená
 
 Protokol má určit posouzený zdroj, látku, použitelný limit a závěr. Důležité jsou provozní a referenční podmínky. Případnou nejasnost vysvětlí autorizovaná osoba; současně musí provozovatel řešit skutečné podmínky zdroje.
+
+Pokud protokol uvádí naměřený i referenční obsah kyslíku, můžete si orientačně ověřit [přepočet koncentrace na referenční O₂](/nastroje/prepocet-o2/).
 
 Příčinou může být technická závada, změna vstupů, nevhodné nastavení nebo jiný nesoulad s povoleným stavem. Je potřeba rozlišit, který režim se na situaci vztahuje.
 

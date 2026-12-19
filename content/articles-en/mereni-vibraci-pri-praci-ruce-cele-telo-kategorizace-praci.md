@@ -6,6 +6,7 @@ excerpt: "Vibration can affect employees using powered tools, machinery or vehic
 author: "Ing. František Hezina"
 publishedAt: "2026-06-21"
 topic: "Work environment"
+topics: ["Noise and vibration"]
 heroImage: "/uploads/chatgpt-image-21.-6.-2026-13_15_45.webp"
 updatedAt: "2026-11-19"
 ---

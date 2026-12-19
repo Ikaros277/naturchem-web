@@ -7,6 +7,7 @@ excerpt: "Betriebsvorschriften beschreiben Betrieb und Überwachung einer bestim
 author: "Ing. František Hezina"
 publishedAt: "2026-07-30"
 topic: "Legislation"
+topics: ["Betriebspraxis für Umweltmanager","Emissionen"]
 updatedAt: "2026-11-19"
 ---
 

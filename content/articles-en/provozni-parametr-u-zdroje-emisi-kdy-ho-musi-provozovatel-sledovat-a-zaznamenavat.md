@@ -6,6 +6,7 @@ excerpt: "An operating parameter can help show whether a source or emission-cont
 author: "Ing. František Hezina"
 publishedAt: "2026-05-12"
 topic: "Emissions"
+topics: ["Operational practice for environmental managers"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_23_43.webp"
 updatedAt: "2026-11-19"
 ---

@@ -121,7 +121,7 @@ export const sectorPages: Record<string, SectorPageData> = {
     title: "Kotelny a spalovací zdroje",
     slug: "kotelny",
     intro:
-      "Úřad nebo provozní řád vyžaduje měření v konkrétním výkonu? Zajistíme protokol emisí navázaný na vaše povolení a reálný provoz kotle.",
+      "Podle Vašeho povolení a provozního řádu domluvíme výkon kotle při měření. Změříme emise a výsledky předáme v protokolu.",
     typicalProblems: [
       "měření v nereprezentativním výkonovém režimu",
       "nejasný rozsah složek podle rozhodnutí úřadu",
@@ -381,7 +381,7 @@ export const sectorPages: Record<string, SectorPageData> = {
     title: "Bioplyn a biometan",
     slug: "bioplyn-biometan",
     intro:
-      "Připravujete bioplyn nebo biometan a potřebujete sladit rozptyl, hluk a EIA? Podklady připravíme podle skutečné technologie, ne až po připomínkách úřadu.",
+      "Pro novou bioplynovou stanici i přechod na biometan zpracujeme hlukovou a rozptylovou studii. V obou studiích vyjdeme ze stejných údajů o provozu a dopravě.",
     typicalProblems: [
       "opožděné řešení rozptylu a hluku až po připomínkách úřadu",
       "neúplné vstupy o provozních režimech technologie",
@@ -540,7 +540,7 @@ export const sectorPages: Record<string, SectorPageData> = {
     title: "Automobilová výroba a technické textilie",
     slug: "automotive",
     intro:
-      "Ve výrobě komponent řešíte chemické látky, VOC i hluk technologií? Měření a podklady připravíme pro provoz, investora i úřad.",
+      "Ve výrobě automobilových dílů měříme hluk, vibrace a mikroklima u linek. U lakování a lepení rozlišíme expozici zaměstnanců a emise z výduchů.",
     typicalProblems: [
       "měření emisí z technologií a lakoven v areálu",
       "kategorizace prací a expozice chemickým látkám",

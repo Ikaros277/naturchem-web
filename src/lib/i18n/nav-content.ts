@@ -119,6 +119,7 @@ export function getFooterNav(locale: Locale) {
     { href: "/reference", label: companyLabels.references },
     { href: "/akreditace-autorizace-dokumenty", label: companyLabels.accreditation },
     { href: "/poradna", label: companyLabels.articles },
+    ...(locale === "cs" ? [{ href: "/nastroje", label: "Kalkulačky a průvodci" }] : []),
     { href: "/faq", label: companyLabels.faq },
     ...(locale === "cs" ? [careerNavLink] : [])
   ];

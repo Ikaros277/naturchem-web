@@ -7,6 +7,7 @@ excerpt: "An air protection expert report assesses the proposed technology and t
 author: "NATURCHEM"
 publishedAt: "2025-07-11"
 topic: "EIA and permitting"
+topics: ["Dispersion studies"]
 updatedAt: "2026-11-19"
 ---
 

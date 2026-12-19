@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-09-28'
 topic: Pracovní prostředí
+topics: ["Hluk a vibrace"]
 ---
 
 Jeden stroj může vzbuzovat dotaz na vibrace u obsluhy a současně na otřesy v sousední budově. V poptávce obě otázky popište odděleně. Místo, doba, způsob přenosu a použitelné kritérium se mohou lišit, i když jde o stejný zdroj.

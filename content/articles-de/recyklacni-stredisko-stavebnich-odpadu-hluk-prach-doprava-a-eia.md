@@ -7,6 +7,7 @@ excerpt: "Baustoffrecycling beeinflusst die Umgebung durch Brechen, Sieben, Umsc
 author: "Ing. František Hezina"
 publishedAt: "2026-04-03"
 topic: "Noise"
+topics: ["Staub und Deponien","UVP und Genehmigung"]
 updatedAt: "2026-11-19"
 ---
 

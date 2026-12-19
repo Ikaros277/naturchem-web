@@ -5,7 +5,7 @@ const path = require("node:path");
 const sharp = require("sharp");
 const root = path.resolve(__dirname, "..");
 const load = require("./lib/load-typescript.js")();
-const { buildArticleIndexes } = require("./generate_article_indexes.js");
+const { buildArticleIndexes, listingVersion } = require("./generate_article_indexes.js");
 const { readCatalog } = require("./scheduled_publication.js");
 const { PORADNA_PAGE_SIZE, poradnaPageCount, poradnaPagePath } = load(path.join(root, "src/lib/poradna-pagination.ts"));
 const { poradnaSearchIndexUrl, poradnaListingIndexUrl } = load(path.join(root, "src/lib/poradna-search-index.ts"));
@@ -23,7 +23,7 @@ async function main() {
     const listing = JSON.parse(fs.readFileSync(path.join(root, `public/search/poradna-listing-${locale}.json`), "utf8"));
     assert.deepEqual(listing, indexes.listings[locale], "Static filters must use current published content");
     assert.match(poradnaSearchIndexUrl(locale), /\?v=[a-f0-9]+$/);
-    assert.match(poradnaListingIndexUrl(locale), /\?v=[a-f0-9]+$/);
+    assert.equal(poradnaListingIndexUrl(locale), `/search/poradna-listing-${locale}.json?v=${listingVersion(indexes.listings)}`);
     for (const article of listing) {
       assert.ok(images.thumbs[article.heroImage || getHeroImageSrc(heroThemeForArticle(article))], "Every published article has a small static preview");
     }

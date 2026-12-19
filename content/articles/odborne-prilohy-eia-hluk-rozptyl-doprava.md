@@ -7,6 +7,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-12-07"
 topic: "EIA a povolování"
+topics: ["Rozptylové studie","Hluk a vibrace"]
 heroImage: "/uploads/poradna-2026/prilohy-eia.webp"
 ---
 

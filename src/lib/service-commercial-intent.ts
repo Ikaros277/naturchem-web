@@ -18,8 +18,8 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "mereni-vibraci": {
     heading: "Měření vibrací při práci",
     features: [
-      { title: "Vibrace přenášené na ruce", text: "Měříme při práci s ručním nářadím a stroji. Zohledníme pracovní činnosti a dobu jejich trvání." },
-      { title: "Celkové vibrace", text: "Měříme vibrace přenášené na tělo při obsluze vozidel a mobilních strojů, včetně řidičů VZV." },
+      { title: "Vibrace přenášené na ruce", text: "Při broušení nebo řezání změříme vibrace na rukojeti. Pro hodnocení potřebujeme znát i dobu práce s jednotlivými nástroji." },
+      { title: "Celkové vibrace", text: "U řidiče vysokozdvižného vozíku nebo nakladače měříme vibrace na sedadle při obvyklé jízdě a manipulaci s nákladem." },
       { title: "Protokol pro kategorizaci prací", text: "Předáme výsledky a vyhodnocení vibrací pro pracovní pozice v dohodnutém rozsahu." },
     ],
     quoteBasis: "Cenu určíme podle počtu strojů, pracovních činností a měřených pozic. Uveďte také dobu práce se stroji.",
@@ -29,7 +29,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "mereni-osvetleni": {
     heading: "Měření osvětlení a protokol",
     features: [
-      { title: "Pracovní místa i celý prostor", text: "Umělé a denní osvětlení ve výrobě, skladech a kancelářích. Také venkovní umělé osvětlení." },
+      { title: "Pracovní místa i celý prostor", text: "Ve výrobě, skladech i kancelářích měříme umělé a denní osvětlení. Venku měříme umělé osvětlení pracovišť." },
       { title: "Rozsah podle účelu měření", text: "Zohledníme pracovní činnosti, rozmístění pracovišť a zadání pro KHS, kolaudaci nebo interní kontrolu." },
       { title: "Výsledky s vyhodnocením", text: "Předáme protokol s měřicími místy, podmínkami a výsledky. Při nedostatcích doporučíme úpravy osvětlení." },
     ],
@@ -64,7 +64,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
     features: [
       { title: "Zadání a hranice výpočtu", text: "Vymezíme provoz, sledované období a požadovaný výstup pro odběratele, investora nebo interní potřebu." },
       { title: "Výpočet emisí GHG", text: "Zkontrolujeme spotřeby, emisní faktory a návaznost na provozní data. Vypočítáme emise v dohodnutém rozsahu." },
-      { title: "Doložitelný výpočtový podklad", text: "Předáme výpočet s přehledem vstupů a metodiky. U kontroly stávajících dat vysvětlíme zjištěné nesoulady." },
+      { title: "Výpočet pro odběratele", text: "Předáme výpočet se zdroji dat a použitou metodikou. Akreditované ověření EU ETS neposkytujeme." },
     ],
     quoteBasis: "Pošlete požadavek odběratele nebo zadání, sledované období a dostupná data. Nezajišťujeme nezávislé akreditované ověření EU ETS.",
     contactMessage: "Poptávám výpočet uhlíkové stopy nebo kontrolu emisních dat GHG. Účel, sledované období a dostupná data: ",
@@ -73,8 +73,8 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "hlukove-studie": {
     heading: "Zpracování hlukové studie",
     features: [
-      { title: "Záměr a zdroje hluku", text: "Průmyslové areály, technologie, VZT, tepelná čerpadla a doprava. Zohledníme denní i noční provoz." },
-      { title: "Výpočet a varianty", text: "Posoudíme vliv záměru na okolí. Podle zadání porovnáme umístění zdrojů a protihluková opatření." },
+      { title: "Záměr a zdroje hluku", text: "Ze situace stavby a technických listů určíme, které zdroje hluku a které okolní budovy zahrnout do výpočtu." },
+      { title: "Výpočet a varianty", text: "Zvažujete dvě umístění vzduchotechniky? Porovnáme hluk u okolních domů ve dne i v noci a posoudíme případné odhlučnění." },
       { title: "Studie pro povolování", text: "Předáme hlukovou studii s výpočtem a vyhodnocením pro KHS, stavební úřad nebo jako přílohu EIA." },
     ],
     quoteBasis: "Cena závisí na počtu zdrojů, variantách a rozsahu posouzení okolí.",
@@ -88,7 +88,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "rozptylove-studie": {
     heading: "Zpracování rozptylové studie",
     features: [
-      { title: "Zdroje a emisní vstupy", text: "Kotelny, lakovny a další stacionární zdroje. Propojíme parametry výduchů, emise a provozní režim." },
+      { title: "Zdroje a emisní vstupy", text: "U lakovny vyjdeme z parametrů výduchů a doby provozu. U recyklační linky do zadání zahrneme i manipulaci s materiálem a dopravu." },
       { title: "Imisní příspěvek záměru", text: "Vypočítáme dopad zdrojů na kvalitu ovzduší v okolí. Podle zadání porovnáme varianty technologie nebo provozu." },
       { title: "Studie pro úřad či EIA", text: "Předáme rozptylovou studii s použitými vstupy, výsledky a vyhodnocením pro požadovaný účel." },
     ],
@@ -99,12 +99,12 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "ippc-integrovana-povoleni": {
     heading: "Žádost o IPPC a podání za klienta",
     features: [
-      { title: "Nové povolení nebo změna", text: "Vymezíme záměr vůči stávajícímu integrovanému povolení a popíšeme technologii a provozní podmínky." },
+      { title: "Nové povolení nebo změna", text: "U nového zařízení popíšeme technologii a provozní podmínky. Při změně porovnáme plánované úpravy s platným integrovaným povolením." },
       { title: "Žádost a odborné přílohy", text: "Zpracujeme žádost a sladíme měření, studie a provozní údaje. Rozsah příloh uvedeme v nabídce." },
       { title: "Podání a doplnění podkladů", text: "Zajistíme podání za klienta a doplnění dokumentace podle připomínek úřadu. Povolení vydává příslušný úřad." },
     ],
     quoteBasis: "Pro nabídku pošlete aktuální povolení, popis zařízení a plánované změny. Nový záměr popište včetně technologie a kapacity.",
-    contactMessage: "Poptávám žádost o integrované povolení IPPC nebo jeho změnu. Zařízení a plánovaný záměr: ",
+    contactMessage: "Potřebujeme vyřídit integrované povolení nebo jeho změnu. Zařízení a plánovaný záměr: ",
     articlePrompt: "K žádosti nebo změně IPPC nám pošlete popis zařízení, plánovanou změnu a stávající povolení, pokud ho máte.",
   },
 };
@@ -125,7 +125,7 @@ const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
     articlePrompt: "Potřebujete zpracovat nebo aktualizovat provozní řád? Pošlete popis zdroje, povolení provozu a stávající řád, pokud ho máte.",
   },
   "eia-oznameni-zameru": {
-    contactMessage: "Poptávám oznámení záměru EIA. Záměr, lokalita, kapacita a dostupná dokumentace: ",
+    contactMessage: "Potřebujeme zpracovat nebo doplnit oznámení záměru EIA. Lokalita, kapacita a dostupná dokumentace: ",
     articlePrompt: "Pro nabídku oznámení EIA pošlete popis záměru, lokalitu, kapacitu a dostupnou projektovou dokumentaci.",
   },
 };

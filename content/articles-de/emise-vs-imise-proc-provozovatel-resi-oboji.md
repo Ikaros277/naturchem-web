@@ -7,6 +7,7 @@ excerpt: "Emissionen sind Schadstofffreisetzungen einer Quelle. Immissionen besc
 author: "Ing. František Hezina"
 publishedAt: "2026-05-03"
 topic: "Emissions"
+topics: ["Ausbreitungsstudien"]
 updatedAt: "2026-11-19"
 ---
 

@@ -6,7 +6,7 @@ author: NATURCHEM
 status: published
 publishedAt: "2026-11-02"
 updatedAt: "2026-11-08"
-topic: Hluk
+topic: "Hluk a vibrace"
 heroImage: /uploads/poradna-2026/hlukova-studie-cena.webp
 ---
 

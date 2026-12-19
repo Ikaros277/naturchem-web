@@ -7,7 +7,7 @@ slug: "kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku"
 excerpt: "Jaký podklad potřebujete při přípravě provozu, kolaudaci nebo stížnosti. Rozdíl mezi předpovědí hluku a ověřením skutečného stavu."
 author: "Ing. František Hezina"
 publishedAt: "2025-08-30"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 updatedAt: "2026-11-19"
 ---
 

@@ -7,6 +7,7 @@ excerpt: "A backup generator can affect air quality and noise around a site. The
 author: "Ing. František Hezina"
 publishedAt: "2026-03-30"
 topic: "Noise"
+topics: ["Emissions","EIA and permitting"]
 updatedAt: "2026-11-19"
 ---
 

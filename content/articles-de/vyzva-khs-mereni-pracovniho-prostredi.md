@@ -7,6 +7,7 @@ excerpt: "Eine schriftliche KHS-Anforderung benennt den Klärungsbedarf der tsch
 author: "Ing. František Hezina"
 publishedAt: "2026-09-08"
 topic: "Work environment"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden"]
 updatedAt: "2026-11-19"
 ---
 

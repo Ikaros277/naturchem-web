@@ -6,6 +6,7 @@ excerpt: "Lärm in einer Fertigungshalle und Lärm an benachbarten Wohnhäusern 
 author: "NATURCHEM"
 publishedAt: "2026-06-23"
 topic: "Noise"
+topics: ["Arbeitsumgebung"]
 heroImage: "/uploads/chatgpt-image-23.-6.-2026-12_24_16.webp"
 updatedAt: "2026-11-19"
 ---

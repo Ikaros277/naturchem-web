@@ -7,6 +7,7 @@ excerpt: "Kdy má provozovatel průběžně sledovat funkci filtrace či jiné t
 author: "Ing. František Hezina"
 publishedAt: "2026-05-12"
 topic: "Emise"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/chatgpt-image-15.-6.-2026-11_23_43.webp"
 updatedAt: "2026-11-19"
 ---

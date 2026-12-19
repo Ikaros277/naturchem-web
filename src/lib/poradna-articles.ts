@@ -12,6 +12,7 @@ export type PoradnaArticleListing = {
   href: string;
   excerpt: string;
   topic: PoradnaTopic;
+  topics?: PoradnaTopic[];
   publishedAt: string;
   author?: string;
   heroImage?: string;
@@ -31,6 +32,7 @@ export async function getPoradnaArticles(locale: Locale = defaultLocale): Promis
     href: localizeHref(`/poradna/${article.slug}`, locale),
     excerpt: shortenListingExcerpt(article.excerpt?.trim() || ""),
     topic: article.topic,
+    topics: article.topics,
     publishedAt: normalizeArticleDate(article.publishedAt) || article.publishedAt,
     author: article.author,
     heroImage: article.heroImage

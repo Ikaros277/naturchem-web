@@ -7,6 +7,7 @@ excerpt: "Welche Leistungen für ein Vorhaben in Tschechien erforderlich sein k�
 author: "Ing. František Hezina"
 publishedAt: "2026-08-06"
 topic: "EIA and permitting"
+topics: ["Ausbreitungsstudien"]
 updatedAt: "2026-11-19"
 ---
 

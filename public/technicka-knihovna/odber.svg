@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<title>Proudnice při třech rychlostech sání</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7e6ea" stroke-width="1"/></pattern></defs>
+<rect width="720" height="240" fill="#f3f8fa"/><rect width="720" height="240" fill="url(#grid)"/>
+<g transform="translate(10 120)">
+<path d="M5 -18C80 -18 78 -37 138 -37H214V37H138C78 37 80 18 5 18Z" fill="#d2e8f4" stroke="#245891" stroke-width="3"/>
+<path d="M136-42H215M136 42H215" stroke="#14314a" stroke-width="10"/>
+<path d="M10 0H212M10 27H210M10 -27H210M10 59H210M10 -59H210" stroke="#d57914" stroke-width="7" stroke-dasharray="1 27" stroke-linecap="round"/>
+</g>
+<g transform="translate(250 120)">
+<path d="M5 -37C80 -37 78 -37 138 -37H214V37H138C78 37 80 37 5 37Z" fill="#d2e8f4" stroke="#245891" stroke-width="3"/>
+<path d="M136-42H215M136 42H215" stroke="#14314a" stroke-width="10"/>
+<path d="M10 0H212M10 27H210M10 -27H210M10 59H210M10 -59H210" stroke="#d57914" stroke-width="7" stroke-dasharray="1 27" stroke-linecap="round"/>
+</g>
+<g transform="translate(490 120)">
+<path d="M5 -74C80 -74 78 -37 138 -37H214V37H138C78 37 80 74 5 74Z" fill="#d2e8f4" stroke="#245891" stroke-width="3"/>
+<path d="M136-42H215M136 42H215" stroke="#14314a" stroke-width="10"/>
+<path d="M10 0H212M10 27H210M10 -27H210M10 59H210M10 -59H210" stroke="#d57914" stroke-width="7" stroke-dasharray="1 27" stroke-linecap="round"/>
+</g>
+</svg>

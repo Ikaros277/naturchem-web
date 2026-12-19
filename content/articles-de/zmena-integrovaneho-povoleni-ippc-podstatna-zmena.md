@@ -7,6 +7,7 @@ author: "Ing. František Hezina"
 heroImage: "/hero/authentic-2026-10/prumyslova-hala.webp"
 publishedAt: "2026-10-10"
 topic: "Legislation"
+topics: ["UVP und Genehmigung"]
 updatedAt: "2026-11-19"
 ---
 

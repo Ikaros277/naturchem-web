@@ -10,6 +10,7 @@ status: "published"
 publishedAt: "2026-09-14T00:00:00.000Z"
 updatedAt: "2026-11-20"
 topic: "Pracovní prostředí"
+topics: ["KHS, ČIŽP a úřady"]
 ---
 
 Při dokončování výrobní haly nebo provozovny potřebuje investor doložit splnění podmínek pro její užívání. Hygienická měření mohou být jedním z těchto podkladů. **Jejich rozsah vychází z podmínek povolení, příslušných hygienických požadavků a skutečné činnosti v objektu.**

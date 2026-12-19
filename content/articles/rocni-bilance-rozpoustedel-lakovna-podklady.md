@@ -8,6 +8,7 @@ author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-11-23"
 topic: "Emise"
+topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/poradna-2026/bilance-rozpoustedel-cista.webp"
 ---
 

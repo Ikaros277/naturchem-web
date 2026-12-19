@@ -7,6 +7,7 @@ excerpt: "A neighbour's noise complaint can relate to machinery, ventilation, de
 author: "Ing. František Hezina"
 publishedAt: "2025-07-31"
 topic: "Noise"
+topics: ["Public health, environment agency and authorities"]
 updatedAt: "2026-11-19"
 ---
 

@@ -8,6 +8,7 @@ author: NATURCHEM
 status: published
 publishedAt: '2027-10-03'
 topic: EIA a povolování
+topics: ["Emise","Provozní praxe pro ekology"]
 ---
 
 Před opětovným spuštěním dlouhodobě odstaveného zdroje zkontrolujte povolení, historii odstávky a aktuální technický stav. Délka odstávky je užitečný údaj, ale sama nedává odpověď, zda povolení zůstalo použitelné ani kdy budete dokládat měření.

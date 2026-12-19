@@ -7,7 +7,7 @@ excerpt: "Co řešit před zavedením nočního provozu, proč záleží na chla
 author: "Ing. František Hezina"
 status: "published"
 publishedAt: "2026-08-13T00:00:00.000Z"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-4-.webp"
 updatedAt: "2026-11-19"
 ---
@@ -31,6 +31,8 @@ Limit se určuje podle druhu zdroje, chráněného prostoru a charakteru hluku. 
 | Doprava uvnitř areálu | Přejezdy, rampy a související činnosti |
 
 Hodnotí se relevantní souběh zdrojů. Splnění požadavku jednotlivým zařízením v jiných podmínkách nemusí popisovat výsledek celého provozu.
+
+Jak se změní hladina hluku po zapnutí dalšího zařízení? Pro orientační výpočet použijte [kalkulačku sčítání hladin hluku](/nastroje/scitani-hladin-hluku/).
 
 > **Modelový příklad** Výroba končí ve 22 hodin, chladicí jednotka na střeše dobíhá do půlnoci. Do zadání uveďte čas vypnutí chlazení zvlášť. Z rozpisu směn by se tento zdroj po odchodu obsluhy ztratil.
 

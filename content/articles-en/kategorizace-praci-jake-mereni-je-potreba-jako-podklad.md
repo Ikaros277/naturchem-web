@@ -7,6 +7,7 @@ excerpt: "Job categorisation describes health risks associated with particular w
 author: "Ing. František Hezina"
 publishedAt: "2026-02-04"
 topic: "Work environment"
+topics: ["Public health, environment agency and authorities"]
 updatedAt: "2026-11-19"
 ---
 

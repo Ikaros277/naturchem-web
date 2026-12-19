@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<title>Poloha stěny a přímá viditelnost ze dvou podlaží</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7e6ea" stroke-width="1"/></pattern></defs>
+<rect width="720" height="240" fill="#f3f8fa"/><rect width="720" height="240" fill="url(#grid)"/>
+<g transform="translate(0 0)">
+<path d="M24 105H696" stroke="#849ba8" stroke-width="3"/>
+<path d="M602 26L644 6L686 26V104H602Z" fill="#22425d"/>
+<path d="M615 35h53M615 91h53" stroke="#fff" stroke-dasharray="20 13" stroke-width="12"/>
+<circle cx="74" cy="91" r="13" fill="#d2e3e9" stroke="#22425d" stroke-width="3"/>
+<path d="M74 91L602 35" stroke="#d57914" stroke-width="3.5"/>
+<path d="M74 91H602" stroke="#245891" stroke-width="3.5"/>
+<path d="M140 105V67" stroke="#00776e" stroke-width="10"/>
+<circle cx="74" cy="91" r="6" fill="#142d47"/>
+</g>
+<g transform="translate(0 118)">
+<path d="M24 105H696" stroke="#849ba8" stroke-width="3"/>
+<path d="M602 26L644 6L686 26V104H602Z" fill="#22425d"/>
+<path d="M615 35h53M615 91h53" stroke="#fff" stroke-dasharray="20 13" stroke-width="12"/>
+<circle cx="74" cy="91" r="13" fill="#d2e3e9" stroke="#22425d" stroke-width="3"/>
+<path d="M74 91L602 35" stroke="#d57914" stroke-width="3.5"/>
+<path d="M74 91H602" stroke="#245891" stroke-width="3.5"/>
+<path d="M338 105V67" stroke="#00776e" stroke-width="10"/>
+<circle cx="74" cy="91" r="6" fill="#142d47"/>
+</g>
+</svg>

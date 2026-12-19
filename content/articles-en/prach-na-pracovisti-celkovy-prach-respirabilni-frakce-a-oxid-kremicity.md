@@ -7,6 +7,7 @@ excerpt: "Dust exposure depends on the material and the process that releases it
 author: "Ing. František Hezina"
 publishedAt: "2026-02-24"
 topic: "Work environment"
+topics: ["Dust and landfills"]
 updatedAt: "2026-11-19"
 ---
 

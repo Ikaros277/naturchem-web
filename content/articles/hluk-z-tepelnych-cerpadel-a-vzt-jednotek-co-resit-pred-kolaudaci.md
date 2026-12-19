@@ -6,7 +6,7 @@ slug: "hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci"
 excerpt: "Jak řešit hluk venkovních jednotek při návrhu a po instalaci. Umístění, noční provoz, souběh zařízení a běžné možnosti opatření."
 author: "Ing. František Hezina"
 publishedAt: "2025-12-03"
-topic: "Hluk"
+topic: "Hluk a vibrace"
 updatedAt: "2026-11-19"
 ---
 

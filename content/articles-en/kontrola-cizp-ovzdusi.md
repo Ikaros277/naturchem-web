@@ -7,6 +7,7 @@ excerpt: "A Czech Environmental Inspectorate inspection may examine whether the 
 author: "Ing. František Hezina"
 publishedAt: "2026-08-27"
 topic: "Legislation"
+topics: ["Public health, environment agency and authorities","Emissions","Operational practice for environmental managers"]
 updatedAt: "2026-11-19"
 ---
 

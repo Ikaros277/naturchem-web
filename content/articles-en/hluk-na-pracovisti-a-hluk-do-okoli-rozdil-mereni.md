@@ -6,6 +6,7 @@ excerpt: "Noise inside a factory and noise reaching nearby homes are assessed fo
 author: "NATURCHEM"
 publishedAt: "2026-06-23"
 topic: "Noise"
+topics: ["Workplace environment"]
 heroImage: "/uploads/chatgpt-image-23.-6.-2026-12_24_16.webp"
 updatedAt: "2026-11-19"
 ---

@@ -62,7 +62,7 @@ function loadTypeScriptModule(filePath) {
 const { readContactUrlPrefill } = loadTypeScriptModule(
   path.join(projectRoot, "src", "lib", "contact-url-prefill.ts")
 );
-const { contactCategoryUrl } = loadTypeScriptModule(
+const { contactCategoryUrl, contactUrl } = loadTypeScriptModule(
   path.join(projectRoot, "src", "lib", "contact-url.ts")
 );
 const {
@@ -71,6 +71,49 @@ const {
 } = loadTypeScriptModule(
   path.join(projectRoot, "src", "lib", "i18n", "contact-inquiry-i18n.ts")
 );
+
+for (const [label, expected, category] of [
+  ["Měření hluku", "Měření hluku a akustika", "mereni"],
+  ["Hlukové studie", "Hlukové studie", "studie"],
+  ["Pracovní prostředí", "Měření pracovního prostředí", "mereni"],
+  ["Povolení provozu", "Povolení provozu zdroje", "eia"]
+]) {
+  const prefill = readContactUrlPrefill("?service=" + encodeURIComponent(label));
+  assert.deepEqual(prefill.initialServices, [expected], label);
+  assert.equal(prefill.initialCategory, category);
+  assert.equal(prefill.initialMessage, "");
+  const choices = includeInitialContactServiceChoices("cs", getPriorityContactServiceChoices("cs"), prefill.initialServices);
+  assert.equal(choices.filter(choice => choice.value === expected).length, 1);
+}
+for (const language of ["", "-en", "-de"]) {
+  const data = loadTypeScriptModule(path.join(projectRoot, "src/lib/dedicated-service-pages" + language + ".ts"));
+  const catalog = data.dedicatedServicePages ?? data.dedicatedServicePagesEn ?? data.dedicatedServicePagesDe;
+  for (const [slug, expected, category] of [
+    ["modelove-vypocty", "Modelové výpočty", "studie"],
+    ["imisni-dopady", "Imisní a hlukové dopady záměrů", "studie"],
+    ["povoleni-provozu", "Povolení provozu zdroje", "eia"],
+    ["technicke-prilohy", "Technické přílohy pro investory", "eia"]
+  ]) {
+    const target = new URL(contactUrl(catalog[slug].contactService), "https://www.naturchem.cz");
+    const result = readContactUrlPrefill(target.search);
+    assert.deepEqual(result.initialServices, [expected], slug + language);
+    assert.equal(result.initialCategory, category);
+  }
+}
+
+const combined = readContactUrlPrefill(new URLSearchParams({
+  service: "Měření hluku",
+  services: "Měření hluku a akustika, Pracovní prostředí",
+  message: "Nová hala"
+}).toString());
+assert.deepEqual(combined.initialServices, ["Měření hluku a akustika", "Měření pracovního prostředí"]);
+assert.equal(combined.initialMessage, "Nová hala");
+const exactBrief = "Kotelna A+B, 50% výkonu, označení %20";
+const exactUrl = new URL(contactUrl("Měření emisí", exactBrief), "https://www.naturchem.cz");
+assert.equal(readContactUrlPrefill(exactUrl.search).initialMessage, exactBrief);
+assert.deepEqual(readContactUrlPrefill("?service=constructor&sector=toString").initialServices, []);
+assert.deepEqual(readContactUrlPrefill("?service=Lakovny").initialServices, ["Měření emisí", "Měření pracovního prostředí"]);
+assert.deepEqual(readContactUrlPrefill("?service=Hluk").initialServices, []);
 
 const operatingRules = readContactUrlPrefill(
   "?service=Provozn%C3%AD%20%C5%99%C3%A1dy"

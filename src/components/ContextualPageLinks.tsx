@@ -10,6 +10,9 @@ const links = {
 export function ContextualPageLinks({ locale, topic }: { locale: Locale; topic: keyof typeof links }) {
   const item = links[topic];
   return <nav className="context-links" aria-label={locale === "cs" ? "Související stránky" : locale === "de" ? "Verwandte Seiten" : "Related pages"}>
+    {topic === "noise" && locale === "cs" && (
+      <a href={localizeHref("/mereni-hluku-ceske-budejovice", locale)}>Měření hluku v Českých Budějovicích a jižních Čechách</a>
+    )}
     <a href={localizeHref(item.href, locale)}>{item[locale]} <span aria-hidden="true">→</span></a>
   </nav>;
 }

@@ -564,7 +564,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření pro kategorizaci prací: hluk, prašnost, chemické látky, mikroklima, osvětlení a vibrace v reálném provozu. Akreditovaná laboratoř č. 1599, podklady pro KHS.",
     h1: "Měření pracovního prostředí pro kategorizaci prací",
     intro:
-      "Ve výrobních halách měříme pracovní prostředí pro kategorizaci prací, BOZP a požadavky krajské hygienické stanice. V protokolu popíšeme podmínky na pracovištích, výsledky a doporučená opatření.",
+      "Zavádíte novou práci, měníte technologii nebo Vás oslovila krajská hygienická stanice? Podle činností a délky expozice navrhneme rozsah měření pracovního prostředí. Výsledky předáme v protokolech pro kategorizaci prací.",
     sections: [
       {
         heading: "Kdy měření potřebujete",
@@ -1369,7 +1369,7 @@ export const seoLandings: SeoLanding[] = [
       "Měření hluku v Českých Budějovicích pro provozy, pracoviště, KHS a kolaudace. Laboratoř na Rudolfovské 119/57; navrhneme vhodný rozsah.",
     h1: "Měření hluku České Budějovice",
     intro:
-      "V Českých Budějovicích a v Jihočeském kraji měříme hluk provozů, pracovišť i technologií pro kolaudaci. Rozsah protokolu dohodneme podle účelu měření. Naše laboratoř sídlí na Rudolfovské 119/57 v Českých Budějovicích.",
+      "Z laboratoře v Českých Budějovicích vyjíždíme za měřením hluku na pracovištích i v okolí provozů po celém Jihočeském kraji. Provozovatelům a stavebním firmám připravíme také protokol ke kolaudaci.",
     sections: [
       {
         heading: "Kdy měření hluku využijete",
@@ -1389,7 +1389,7 @@ export const seoLandings: SeoLanding[] = [
         heading: "Výstup a navazující řešení",
         paragraphs: [
           "Výstupem je protokol podle dohodnutého účelu měření. Je-li potřeba posoudit budoucí stav nebo navrhnout opatření, navážeme hlukovou studií či akustickým posouzením.",
-          "Místní pracoviště v Českých Budějovicích usnadňuje domluvu pro zakázky ve městě a Jihočeském kraji."
+          "Naše laboratoř sídlí na Rudolfovské 119/57 v Českých Budějovicích. Zakázky přijímáme z celé ČR."
         ]
       }
     ],
@@ -1702,13 +1702,13 @@ export const seoLandings: SeoLanding[] = [
       {
         heading: "Co lze změřit",
         paragraphs: [
-          "Podle výroby může jít o hluk, osvětlení, mikroklima, vibrace, prach nebo chemické látky v pracovním ovzduší."
+          "Před instalací strojů s Vámi ověříme, zda už lze změřit osvětlení haly. Měření hluku, vibrací, mikroklimatu, prachu a chemických látek naplánujeme podle skutečné práce."
         ]
       },
       {
         heading: "Kdy měření naplánovat",
         paragraphs: [
-          "Technologie i pracoviště musí být v reprezentativním režimu. Termín proto sladíme se spuštěním haly, směnností a požadovaným výstupem."
+          "Pro měření za provozu vybereme směnu, při které poběží posuzované stroje a lidé budou vykonávat obvyklé činnosti."
         ]
       },
       {
@@ -1774,21 +1774,23 @@ export const seoLandings: SeoLanding[] = [
       "Připravíme rozptylové a hlukové studie, odborné posudky, EIA a technické přílohy podle projektu, technologie a požadavku úřadu.",
     sections: [
       {
-        heading: "Podklady před realizací",
+        heading: "Studie pro projekt",
         paragraphs: [
-          "Pro navrhovaný stav může být potřeba hluková či rozptylová studie, odborný nebo akustický posudek, EIA či technická příloha projektu."
-        ]
+          "Pro projekt připravíme hlukovou či rozptylovou studii, odborný posudek nebo samostatné přílohy k EIA."
+        ],
+        nextStep: { href: "/sluzby/technicke-prilohy", label: "Podklady pro projektanta" }
       },
       {
         heading: "Ověření po realizaci",
         paragraphs: [
-          "Po instalaci technologií lze ověřit hluk, osvětlení, mikroklima a pracovní prostředí. Měření naplánujeme na reprezentativní provoz."
-        ]
+          "Před předáním haly s Vámi rozdělíme měření podle toho, co lze ověřit už nyní a co až po spuštění výroby."
+        ],
+        nextStep: { href: "/mereni-nove-haly", label: "Měření před předáním haly" }
       },
       {
         heading: "Co nám poslat",
         paragraphs: [
-          "Pro první posouzení stačí situace, technická zpráva, parametry technologií, stanovisko úřadu, lokalita a požadovaný termín."
+          "Napište nám místo stavby, fázi projektu a požadovaný termín. Pokud máte situační výkres, technickou zprávu nebo stanovisko úřadu, přiložte je."
         ]
       }
     ],

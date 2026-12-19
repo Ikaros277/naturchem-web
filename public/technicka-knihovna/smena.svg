@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240">
+<title>Časový profil expozice a délka dvou odběrů</title>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d7e6ea" stroke-width="1"/></pattern></defs>
+<rect width="720" height="240" fill="#f3f8fa"/><rect width="720" height="240" fill="url(#grid)"/>
+<path d="M40 190V134H80V169H600V183H660V190Z" fill="#245891"/>
+<path d="M660 190V22H680V190Z" fill="#d57914"/>
+<path d="M40 134H80V169H600V183H660V22H680" fill="none" stroke="#13374d" stroke-width="3"/>
+<path d="M40 206H680" stroke="#245891" stroke-width="8"/>
+<path d="M660 222H680" stroke="#d57914" stroke-width="8"/>
+</svg>

@@ -7,6 +7,7 @@ excerpt: "Kdy může vzdálenost od ploch bydlení ovlivnit umístění provozu 
 author: "Naturchem s.r.o."
 publishedAt: "2025-11-15"
 topic: "Legislativa"
+topics: ["Prašnost a deponie"]
 updatedAt: "2026-11-19"
 ---
 

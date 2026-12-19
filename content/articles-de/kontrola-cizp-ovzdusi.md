@@ -7,6 +7,7 @@ excerpt: "Bei einer Kontrolle kann die tschechische Umweltinspektion prüfen, ob
 author: "Ing. František Hezina"
 publishedAt: "2026-08-27"
 topic: "Legislation"
+topics: ["Gesundheitsämter, Umweltagentur und Behörden","Emissionen","Betriebspraxis für Umweltmanager"]
 updatedAt: "2026-11-19"
 ---
 

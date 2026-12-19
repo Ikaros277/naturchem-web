@@ -86,7 +86,8 @@ const OperatingCheck = dynamic(() => import("./OperatingCheck"), {
   loading: () => <p role="status">Načítáme podmínky pro rok 2027…</p>
 });
 
-function Summary({ result, preview2027, path, labels, year2027, origin, refine }: {
+function Summary({ result, preview2027, path, labels, year2027, origin, refine, children }: {
+  children: React.ReactNode;
   result: Guidance; preview2027: boolean; path: string[]; labels: string[];
   year2027: boolean; origin?: string; refine: boolean;
 }) {
@@ -127,14 +128,18 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine }
     actionHeading.current?.scrollIntoView({ block: "start" });
   }
   const draft = prepareDraft(result, labels, selected, year2027, origin, path.at(-1));
-  if (canCheck && checking) return <OperatingCheck intervalFirst={path.at(-1) === "terminZdroje"}
+  // The detailed check can invalidate the original assumption about a permit.
+  // Replace the entire preliminary advice, including its heading and print trail.
+  if (canCheck && checking) return <>
+    <h1 className={styles.kicker}>Posouzení zdroje pro rok 2027</h1>
+    <OperatingCheck intervalFirst={path.at(-1) === "terminZdroje"}
     close={() => {
       setChecking(false);
       requestAnimationFrame(() => entryButton.current?.focus());
     }}
     contact={(lines, missing) => {
       const target = missing ? results.bezPovoleni : result;
-      const inquiry = prepareDraft(target, lines, [], true, origin, missing ? "bezPovoleni" : path.at(-1));
+      const inquiry = prepareDraft(target, lines, missing ? [] : selected, true, origin, missing ? "bezPovoleni" : path.at(-1));
       return <div className={styles.summary}><aside className={styles.offer} style={{ gridColumn: "1 / -1" }}>
         <h2>{missing ? "Pomůžeme Vám se zařazením zdroje" : "Prověříme Váš konkrétní provoz"}</h2>
         <p>{missing ? target.offer : "Porovnáme podmínky Vašeho povolení s předpisy a posledním protokolem. Navrhneme rozsah měření a vhodný termín."}</p>
@@ -142,9 +147,11 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine }
         <details className={styles.preview}><summary>Náhled poptávky</summary><p>{inquiry.message}</p>
           <small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small></details>
       </aside></div>;
-    }} />;
+    }} />
+  </>;
   return (
     <>
+    {children}
     {canCheck && <section className={styles.checkEntry}>
       <div><h2>Máte kód z povolení?</h2>
         <p>Pro samostatný zdroj v běžném provozu ověříme výchozí hodnoty. U individuálního režimu Vám ukážeme, které údaje rozhodují.</p></div>
@@ -187,6 +194,8 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine }
           <div>
             <h2 ref={actionHeading} tabIndex={-1}>Jak postupovat</h2>
             <p>{result.action}</p>
+            {["vysvetleniPrace", "vysvetleniHluk", "mereni-vysledky", "protokolPrace"].includes(path.at(-1) ?? "") &&
+              <Link prefetch={false} className={styles.deep} href="/nastroje/jak-cist-merici-protokol/">Jak číst měřicí protokol <Arrow /></Link>}
             {result.context?.map(([label, text]) => (
               <p className={styles.context} key={label}><strong>{label}</strong> {text}</p>
             ))}
@@ -310,7 +319,8 @@ export function DutyGuide() {
   const showTrail = !limited || !preparationOnly;
   const checklist = result && checklists[current];
   const related = result && !preparationOnly && relatedQuestion(current);
-  const showRelated = related && !path.includes(related[1].split("/").at(-1)!);
+  const showRelated = related && !path.includes(related[1].split("/").at(-1)!)
+    && !(path.includes("eia") && related[1] === "projekt/eia/zamer");
   const area = path.find(id => Object.hasOwn(art, id) && id !== "pomoc") ?? path[0];
   const drawing = art[path.slice().reverse().find(id => Object.hasOwn(art, id)) ?? "pomoc"];
   const menu = choiceMenu(current, question?.options ?? []);
@@ -385,29 +395,19 @@ export function DutyGuide() {
         ) : (
           <>
             {result ? (
-              <header className={styles.verdict}>
-                <div>
-                  <p className={styles.kicker}>{result.title}</p>
-                  <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
-                  <p className={styles.rule}>{result.rule}</p>
-                </div>
-                <span className={styles.figure}>
-                  <ServiceDrawing slug={drawing[0]} index={drawing[1]} />
-                </span>
-              </header>
-            ) : (
-              <header>
-                <p className={styles.kicker}>{choice(0)?.label ?? "Průvodce povinnostmi"}</p>
-                <h1 ref={title} tabIndex={-1}>{followUp?.title ?? question?.title}</h1>
-                {start && <p className={styles.intro}>{limited
-                  ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
-                  : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
-                {followUp?.returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
-                {!followUp && question?.help && <p className={styles.intro}>{question.help}</p>}
-              </header>
-            )}
-            {result ? (
-              <>
+              <Summary key={snapshot} result={result} preview2027={canPlan && year2027 && !annualResult}
+                labels={labels} path={path} year2027={year2027 && !annualResult && !preparationOnly}
+                origin={origin && results[origin].title} refine={!preparationOnly}>
+                <header className={styles.verdict}>
+                  <div>
+                    <p className={styles.kicker}>{result.title}</p>
+                    <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
+                    <p className={styles.rule}>{result.rule}</p>
+                  </div>
+                  <span className={styles.figure}>
+                    <ServiceDrawing slug={drawing[0]} index={drawing[1]} />
+                  </span>
+                </header>
                 {showTrail && <p className={styles.printPath}>Vaše odpovědi: {path.map((_, i) => choice(i)?.label).join(" / ")}</p>}
                 {annualResult && !preparationOnly && <p className={styles.printPath}>Roční podání za rok 2026.</p>}
                 {checklist && (
@@ -422,9 +422,20 @@ export function DutyGuide() {
                     </div>
                   </section>
                 )}
-                <Summary key={snapshot} result={result} preview2027={canPlan && year2027 && !annualResult}
-                  labels={labels} path={path} year2027={year2027 && !annualResult && !preparationOnly}
-                  origin={origin && results[origin].title} refine={!preparationOnly} />
+              </Summary>
+            ) : (
+              <header>
+                <p className={styles.kicker}>{choice(0)?.label ?? "Průvodce povinnostmi"}</p>
+                <h1 ref={title} tabIndex={-1}>{followUp?.title ?? question?.title}</h1>
+                {start && <p className={styles.intro}>{limited
+                  ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
+                  : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
+                {followUp?.returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
+                {!followUp && question?.help && <p className={styles.intro}>{question.help}</p>}
+              </header>
+            )}
+            {result ? (
+              <>
                 {origin && <div className={styles.related}>
                   <button type="button" onClick={() => go(["soubeh", origin])}><Arrow back /> Prověřit další oblast</button>
                 </div>}

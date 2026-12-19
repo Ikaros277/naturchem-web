@@ -2,6 +2,11 @@
   --ink: #0c2b43;
   --muted: #40596a;
   --green: #136653;
+  /* Shared source wizard is also rendered here, outside its own page. */
+  --guide-ink: var(--ink);
+  --guide-muted: var(--muted);
+  --guide-green: var(--green);
+  --guide-line: #cbd8de;
   --tone: #176f5d;
   --wash: #e6f4ee;
   color: var(--ink);
@@ -11,7 +16,7 @@
   line-height: 1.52;
 }
 .wrap { width: min(1110px, 91%); margin: 0 auto; padding: 18px 0 42px; }
-.main button { font: inherit; text-align: left; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+:where(.main) button { font: inherit; text-align: left; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
 .main :is(a, button, summary):focus-visible { outline: 3px solid #0064ab; outline-offset: 4px; }
 .main :is(h1, h2, p) { margin: 0; }
 .main h1 {

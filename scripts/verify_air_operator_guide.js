@@ -509,6 +509,10 @@ assert.ok(checkedProjects >= 165, "eligible catalogue rows tested as proposals: 
   }
   for (const code of annexSourceCodes) {
     exercise(code);
+    const absent = exercise(code, { operatingScope: "missing" });
+    assert.match(absent[0].text, /bez povolení/);
+    assert.doesNotMatch(JSON.stringify(absent), /v povolení|podle (Vašeho )?povolení|mg\/m³/i);
+    assert.deepEqual(exercise(code, { operatingScope: "uncertain" }).map(c => c.state), ["review"]);
     for (const context of [{ operatingScope: "missing" }, { operatingScope: "multiple" }, { permit: "specific" },
       { permit: "integrated" }, { permit: "unknown" }, { operatingScope: "change" }])
       assert.deepEqual(exercise(code, context).map(c => c.state), ["review"]);
@@ -656,7 +660,7 @@ assert.ok(checkedProjects >= 165, "eligible catalogue rows tested as proposals: 
   assert.match(exercise("4.13", {}, "2027-12-31")[0].headline, /TZL 50/);
   for (const date of ["2026-12-31", "2027-02-29", "2028-01-01"])
     assert.equal(exercise("1.1", {}, date)[0].state, "review");
-  console.log("PASS 2027: " + annexSourceCodes.size + " codes, 6 nonstandard branches per code, " +
+  console.log("PASS 2027: " + annexSourceCodes.size + " codes, 7 nonstandard branches per code, " +
     Object.values(matrix).flatMap(Object.keys).length + " annex 8 rows and interval boundaries");
 }
 console.log("PASS operator guide: 173 legal rows, 160 codes, " + (allSources.length * 12) + " adaptive paths and " + contexts + " permit/phase checks; no existing-document assumptions in unpermitted branches");

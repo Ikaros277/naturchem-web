@@ -15,6 +15,43 @@ function authorityTask(path: string[], id: string) {
 }
 
 function specificAdvice(path: string[], id: string, base: Guidance): Guidance {
+  if (id === "zadani" && path.includes("zaver")) return {
+    ...base,
+    title: "Nejasný závěr zjišťovacího řízení",
+    answer: "Zjistěte, zda se má záměr dále posuzovat",
+    rule: "Závěr zjišťovacího řízení a výzva k doplnění oznámení řeší rozdílné fáze přípravy.",
+    action: "V textu vyhledejte, zda záměr podléhá dalšímu posuzování. Označte požadavky na další podklady a porovnejte popsanou kapacitu a variantu se současným projektem. Nejasný požadavek si potvrďte s úřadem.",
+    docs: "Závěr řízení, popis dnešní podoby záměru a konkrétní odstavec, kterému nerozumíte.",
+    offer: "Projdeme s Vámi závěr řízení a navrhneme, jaké odborné přílohy budete pro další přípravu potřebovat.",
+    service: "zjisteni", enquiry: "Výklad závěru zjišťovacího řízení", contactLabel: "Probrat závěr řízení", sources: ["eia"]
+  };
+  if (id === "list-prijem") return {
+    ...base, answer: "Podle údajů na obalu si vyžádejte správný bezpečnostní list",
+    offer: "Podle etikety a způsobu použití Vám poradíme, jaké údaje si vyžádat. Pokud už list máte, zkontrolujeme, zda odpovídá výrobku.",
+    action: "Pošlete dodavateli název výrobku a identifikátor z etikety. Pokud Vám poslal list k jinému výrobku, označte rozdíl. Vyžádejte si správnou verzi nebo vysvětlení, jaké informace má dodat. Nepřebírejte pokyny k podobné směsi.",
+    docs: "Označení obalu a způsob použití. Pokud už máte list, uveďte jeho datum a co nesouhlasí."
+  };
+  if (id === "diisoKurz-ano") return {
+    ...base,
+    service: "chemie", enquiry: "Práce s diisokyanáty a požadavky na školení",
+    contactLabel: "Probrat používané výrobky",
+    offer: "Projdeme s Vámi používané výrobky a způsob práce. U školitele si ověřte, zda má potřebnou odbornost a kurz pokrývá Vaše činnosti. Pokud řešíte i expozici, navrhneme rozsah měření."
+  };
+  if (id === "pristupIspop") return { ...base, contactLabel: "Probrat přístup a zastoupení" };
+  if (id === "hlukNejasny") return {
+    ...base,
+    action: "Poznamenejte si, kdy zvuk začíná a ustává, kde je nejsilnější a zda je slyšet i venku. V domě zkuste porovnat časy s chodem ventilátorů nebo vytápění.",
+    contactLabel: "Probrat neznámý zdroj hluku"
+  };
+  if (id === "kolaudaceHluk") return {
+    ...base, answer: "Naplánujte měření na dobu, kdy bude zařízení v požadovaném režimu"
+  };
+  if (id === "teploBez-rizika") return {
+    ...base,
+    title: "Ochrana při práci v horku",
+    rule: "Pro posouzení zátěže je důležité, jak je práce namáhavá, kde se lidé pohybují a jak dlouho jsou vystaveni teplu.",
+    offer: "Navrhneme, na kterých místech a během kterých úkonů ověřit podmínky práce v horku."
+  };
   if (id === "rozptylZadani" && path.includes("vyzva")) return {
     ...base,
     answer: "Ověřte rozsah rozptylové studie podle výzvy",
@@ -121,6 +158,9 @@ export function forSituation(path: string[], base: Guidance, results: Record<str
   const id = path.at(-1) ?? "";
   const context: [string, string][] = [];
   let result = specificAdvice(path, id, base);
+  if (path.includes("ovzdusi") && path.includes("posouzeni")) {
+    context.push(["Výběr látek pro měření", "Ke každé činnosti přiřaďte používaný výrobek nebo materiál. Uveďte, zda se například míchá, stříká nebo zahřívá, jak dlouho práce trvá a jak je místo odvětrané. Pokud názvy látek neznáte, začněte názvem z etikety a dostupným bezpečnostním listem."]);
+  }
   if (path.includes("vyzva") && id !== "zadani") {
     context.push(["Výzva úřadu", authorityTask(path, id)]);
   }
@@ -137,12 +177,22 @@ export function forSituation(path: string[], base: Guidance, results: Record<str
   const key = path.find(step => Object.hasOwn(results, step + "-rizika"))
     ?? (path.includes("zaverTeplo") ? "teploProtokol" : undefined);
   const factor = key && results[key + "-rizika"];
+  // Someone with results for one factor may still be missing the overall category.
+  // Keep the applicable deadlines, not the generic example for a different trade.
+  if (factor && path.includes("vysledekPrace") && id.startsWith("kategorieNova-") && !/-(zkusebni|overit)$/.test(id)) {
+    result = {
+      ...result,
+      action: "Porovnejte výsledky s popisem práce. Označte, které úkony a rizikové faktory už hodnocení zahrnuje a které zbývá posoudit. " +
+        (id === "kategorieNova-priprava" ? "Před první směnou si naplánujte, co ověříte při běžném provozu."
+          : "Zjistěte datum prvního výkonu práce a podle něj zkontrolujte lhůtu pro zařazení nebo podání žádosti."),
+    };
+  }
   if (factor && (path.includes("vysledekPrace") || path.includes("zaverTeplo") || /-(stavba|overit)$/.test(id))
       && !base.action.includes(factor.action)) {
     context.push([factor.title, factor.action]);
     result = {
       ...result,
-      sources: [...new Set([...base.sources, ...factor.sources])],
+      sources: [...new Set([...result.sources, ...factor.sources])],
       docs: base.docs === factor.docs ? base.docs : base.docs + " " + factor.docs,
       ...(base.service && factor.service && {
         service: factor.service,

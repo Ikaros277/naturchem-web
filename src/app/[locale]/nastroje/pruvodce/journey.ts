@@ -161,6 +161,7 @@ for (const key of [
   "hlukPrace",
   "ruce",
   "telo",
+  "stanoviste",
   "oboji",
   "prach",
   "vypary",
@@ -574,6 +575,15 @@ refine(
 
 // Entry by customer situation. Reuse subject decisions rather than copying legal rules.
 // A request for noise documentation need not originate in a complaint.
+results.hlukOpatreni = {
+  title: "Kontrola po protihlukové úpravě",
+  answer: "Porovnejte podmínky před úpravou a po ní",
+  rule: "Pokud při druhém měření běží méně strojů nebo se měří jinde, rozdíl ve výsledcích může mít jinou příčinu než samotná úprava.",
+  action: "V původním protokolu vyhledejte měřicí místa, dobu a režim provozu. Jestli původní měření nemáte, ujasněte si, zda potřebujete doložit současný stav, nebo účinek konkrétního opatření.",
+  docs: "Popis úpravy, polohu zdroje a dotčených domů, provozní časy a případný původní protokol.",
+  offer: "Prověříme, co lze s původním měřením porovnat, a navrhneme kontrolní měření hluku.",
+  service: "hluk", contactLabel: "Probrat kontrolní měření", sources: ["noise"]
+};
 results.hlukDoklad = {
   ...original.hlukFirma,
   answer: "Určete, který provozní režim má měření zachytit",
@@ -639,7 +649,7 @@ questions.start = {
 questions.pomoc = {
   ...baseQuestions.pomoc,
   options: [
-    { next: "vyzva", label: "Dopis od úřadu nebo stanovisko" },
+    { next: "vyzva", label: "Ano, v dopise je uvedený druh dokladu" },
     { next: "zadani", label: "Požadavek úřadu, kterému nerozumím" },
     { next: "hluk", label: "Stížnost na hluk nebo popis rušivého zvuku" },
     { next: "stavba", label: "Povolení stavby nebo žádost o kolaudaci" },
@@ -791,7 +801,21 @@ const tips: Record<string, string> = {
   povoleni: "Zjistěte, zda se dokument týká stavby, nebo provozu zařízení. Pomůže název rozhodnutí, vydávající úřad a popis technologie.",
   mereni: "Pokud už máte domluvený den měření, vyberte ohlášení termínu. Jestli hledáte technika pro konkrétní provoz, vyberte poptávku měření.",
   studie: "Určete, jestli zadání řeší hluk u domů, znečištění ovzduší nebo obě témata současně.",
-  vibrace: "Všímejte si, zda se pracovník dotýká vibrující rukojeti, sedí na vibrující sedačce, nebo obě činnosti střídá.",
+  vibrace: "Rozhoduje místo kontaktu s vibracemi. U ručního nářadí je to rukojeť, u vozíku sedadlo, u stojící obsluhy například plošina pod nohama.",
+  stanoviste: "Popište místo obsluhy při chodu stroje a při ostatních úkonech. Uveďte, kdy pracovník přechází na jiné stanoviště.",
+  hlukProvoz: "Při stížnosti vycházejte z konkrétních časů rušení. Před instalací zařízení lze pracovat s výpočtem, po spuštění se dá skutečný stav ověřit měřením.",
+  kolaudace: "V podmínkách stavby vyhledejte místo zkoušky a název požadovaného dokladu. Pokud jich je několik, vyberte společné zadání.",
+  ippc: "Rozlište první žádost, změnu zařízení a dokládání podmínek už vydaného integrovaného povolení.",
+  list: "Pokud výrobek odebíráte, vyjděte z názvu na obalu a údajů od dodavatele. Při dodávání zákazníkům uveďte cílový trh.",
+  ghg: "Rozhoduje, zda máte odevzdat údaje za určité období, nebo na jednotku výrobku. Pokud máte jen formulář bez vysvětlení, vyberte dotazník.",
+  zaver: "V závěru zjišťovacího řízení najděte větu, zda má být záměr dále posuzován. Pokud si jejím významem nejste jistí, zvolte poslední možnost.",
+  rocni: "Vyberte podle provozu v ohlašovaném roce. Pokud se zdroje nebo provozovatel měnili, vyberte poslední možnost.",
+  podani: "Rozlište evidenci provozu a výpočet poplatků. Jestli posuzujete obojí, můžete projít oba formuláře společně.",
+  cteniProtokolu: "Druh měření najdete na titulní straně. U hluku odlište hluk na pracovišti od hluku u okolních domů.",
+  hlukProjekt: "Pokud zařízení teprve navrhujete, vyberte studii. U běžícího zařízení rozlište měření v okolí, uvnitř budovy a na pracovišti.",
+  vyzvaPrace: "V požadavku rozlište samotné měření, zařazení práce do kategorie a doplnění hotového protokolu.",
+  evidence: "Vyberte podle zdroje, kterého se hlášení týká. Pokud je v areálu více zařízení, ověřte jejich zařazení jednotlivě.",
+  diisoKurz: "Rozhoduje složení výrobku, nikoli výsledek měření v ovzduší. Pokud hranice leží uvnitř uvedeného rozpětí, zvolte poslední možnost.",
   horko: "Popište práci u zdroje tepla, délku jednotlivých úkonů a odpočinku a případné střídání stanovišť.",
   ovzdusi: "Sepište používané výrobky a činnosti, při kterých vzniká prach nebo se látky odpařují. Pomohou i názvy z etiket.",
   soubeh: "Začněte nejbližším termínem. Pomůže vědět, co se mění a zda už v provozu pracují lidé.",
@@ -889,6 +913,54 @@ refine("rad", "V jaké fázi řešíte provozní řád?", "Provozní řád zdroj
 
 extendSituations(questions, results);
 
+// Keep a request for clarification separate from an authority's request for new evidence.
+questions.prace.options = [...questions.prace.options,
+  { next: "vysvetleniPrace", label: "Chceme porozumět výsledkům měření na pracovišti" },
+  { next: "zamestnanec", label: "Jsem zaměstnanec a vadí mi pracovní podmínky" }
+];
+questions.hlukProvoz.options = [...questions.hlukProvoz.options,
+  { next: "vysvetleniHluk", label: "Máme protokol o hluku v okolí a potřebujeme vysvětlit výsledek" }
+];
+questions.pomoc.options = [...questions.pomoc.options,
+  { next: "cteniProtokolu", label: "Protokol z měření", note: "Vysvětlení výsledků bez objednání dalšího měření" }
+];
+questions.cteniProtokolu = {
+  title: "Čeho se měření týkalo?",
+  options: [
+    { next: "vysvetleniPrace", label: "Pracovních podmínek zaměstnanců" },
+    { next: "vysvetleniHluk", label: "Hluku u domu nebo v bytě" },
+    { next: "mereni-vysledky", label: "Emisí ze zdroje" },
+    { next: "konzultace", label: "Jiného měření nebo neznám přesný druh" }
+  ]
+};
+results.vysvetleniPrace = {
+  title: "Výsledky měření na pracovišti",
+  answer: "Najděte v protokolu svou profesi, činnost a dobu měření",
+  rule: "Výsledek pro jednu operaci může popisovat jen část směny. Zkontrolujte, ke které době se vztahuje závěr protokolu.",
+  action: "Porovnejte popsanou směnu se skutečnou prací. Například u broušení zjistěte, zda se hodnocení týká samotného broušení, nebo zahrnuje i přípravu materiálu a úklid. Nejasný řádek si nejprve nechte vysvětlit zpracovatelem.",
+  docs: "Označení měřeného faktoru, číslo tabulky, posuzovanou dobu a popis činnosti bez jmen pracovníků.",
+  offer: "Vysvětlíme výsledky našeho měření. Pokud se podmínky změnily, probereme s Vámi, zda původní rozsah ještě odpovídá práci.",
+  service: "prace", contactLabel: "Probrat výsledek měření", sources: ["factors", "category"]
+};
+results.vysvetleniHluk = {
+  title: "Výsledky měření hluku v okolí",
+  answer: "Přiřaďte výsledek k místu, času a provozu zdroje",
+  rule: "Hodnota u zařízení a výsledek u okna domu popisují dvě různá místa. V závěru protokolu vyhledejte bod, který Vás zajímá.",
+  action: "Na plánku najděte měřicí bod. V tabulce rozlište den a noc a ověřte, co při měření běželo. Pokud se ptáte například na noční spínání ventilátoru, zjistěte u zpracovatele, zda je záznam zachytil.",
+  docs: "Číslo měřicího bodu, interval, popis zdroje a konkrétní údaj, kterému nerozumíte.",
+  offer: "U našeho protokolu Vám vysvětlíme, ke kterému provoznímu režimu se výsledek vztahuje.",
+  service: "hluk", contactLabel: "Probrat výsledek měření", sources: ["noise"]
+};
+results.zamestnanec = {
+  title: "Podmínky na Vašem pracovišti",
+  answer: "Popište vedoucímu, při které práci a kdy potíže vznikají",
+  rule: "Pro posouzení je užitečnější konkrétní situace než odhad hodnoty hluku, teploty nebo prašnosti. Hodnocení pracovních rizik řeší zaměstnavatel.",
+  action: "Uveďte místo, činnost, dobu trvání a co se v provozu změnilo. Zeptejte se, zda už zaměstnavatel podmínky při této činnosti hodnotil a jaká opatření pro ni platí.",
+  docs: "Popis běžné směny a konkrétní příklad, třeba odkdy po přesunu stolu fouká vzduch přímo na pracovní místo.",
+  offer: "Obraťte se na vedoucího nebo na osobu, která ve firmě řeší bezpečnost práce. Soukromé měření si kvůli prvnímu upozornění objednávat nemusíte.",
+  sources: ["risk"]
+};
+
 results.rozptylZadani = {
   ...original.subRozptyl,
   title: "Rozptylová studie pro Váš záměr",
@@ -901,6 +973,8 @@ results.rozptylZadani = {
 
 // Related questions start a separate, valid path. Back returns to the previous advice.
 export function relatedQuestion(id: string): [string, string] | undefined {
+  if (id === "vysvetleniPrace") return ["Změnily se podmínky práce od měření?", "prace/kategorie/kategorieVic/kategorieZmena"];
+  if (id === "vysvetleniHluk") return ["Potřebujeme prověřit hluk našeho provozu", "hluk/hlukProvoz"];
   if (id === "mereni-protokol" || id === "mereni-vysledky") return ["Musím hlásit i roční provozní evidenci?", "emise/hlaseni/evidence"];
   if (id === "spe26") return ["Ověřit také poplatkové přiznání", "emise/hlaseni/rocni/podani/obe"];
   if (id.startsWith("poplatek-")) return ["Posoudit oba formuláře společně", "emise/hlaseni/rocni/podani/obe"];

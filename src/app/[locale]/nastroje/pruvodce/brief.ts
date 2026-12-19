@@ -24,7 +24,7 @@ const hall: Section = {
   title: "Co platí pro Vaši stavbu nebo provoz?",
   options: [
     item("Máme požadavky úřadu", "Doklady pro úřad", "Pošlete přesné znění podmínek včetně lhůt. Ke každé přiřadíme potřebný výstup a místo posouzení."),
-    item("Výroba zatím neběží", "Načasování měření", "Uveďte, kdy budou v provozu svítidla, větrání a výrobní linky. Oddělíme zkoušky budovy od měření při práci."),
+    item("Provoz zatím nezačal", "Načasování měření", "Uveďte, kdy bude fungovat osvětlení, větrání a další zařízení. Oddělíme zkoušky budovy od měření při práci."),
     item("Stálá pracovní místa", "Osvětlení a mikroklima", "V půdorysu označte místa práce, činnosti a režim větrání. Prověříme zvlášť požadavky na osvětlení a podmínky v hale.", "prace"),
     item("Bydlení v okolí", "Hluk u sousedních domů", "Vyznačte nejbližší domy, venkovní zařízení a provoz v noci. U plánované stavby nejprve posoudíme možnost výpočtu.", "hluk"),
     item("Kotelna, lakovna nebo výduchy", "Zařazení zdrojů", "Připravte technické listy, kapacity a schéma odtahů. Nejprve prověříme zařazení technologie a potřebné podklady.", "povoleni")
@@ -47,12 +47,37 @@ const lighting: Section = {
   ]
 };
 const climate: Section = {
-  title: "Kdy mají zaměstnanci potíže?",
+  title: "Které podmínky chcete ověřit?",
   options: [
+    item("Běžná kontrola bez stížností", "Výběr míst", "Vyberte typická pracovní místa a uveďte, jak se během směny mění obsazenost a režim větrání."),
     item("Průvan u vyústek", "Proudění vzduchu", "Označte, kam vzduch dopadá na zaměstnance. Zapište výkon ventilace a polohu otevřených vrat v době potíží."),
     item("Chlad u klimatizace", "Lokální ochlazování", "Porovnejte místa pod klimatizací a mimo proud vzduchu. Doplňte nastavení jednotky a dobu, kdy potíže začínají."),
     item("Přehřívání haly", "Horko během směny", "Rozlište vliv slunce, technologie a fyzické práce. Jestli řešíte kategorizaci, zvolte také posouzení zátěže teplem.", "teplo"),
     item("Práce v chladu", "Chladné pracoviště", "Popište přechody mezi teplotními pásmy, délku jednotlivých pobytů a ochranný oděv. Pro kategorizaci prověříme zátěž chladem.", "teplo")
+  ]
+};
+const commissioningClimate: Section = {
+  title: "Jak je prostor připravený na měření?",
+  options: [
+    item("Větrání je v provozu", "Nastavení větrání", "Uveďte, ve kterých místnostech má měření proběhnout a jak bude nastavené větrání, vytápění nebo chlazení."),
+    item("Část zařízení ještě chybí", "Termín zkoušky", "Podle požadavku úřadu rozlišíme, co lze ověřit nyní a co až po spuštění zbývajících zařízení."),
+    item("Prostory zatím nikdo neužívá", "Obsazenost", "Uveďte plánovaný počet osob, činnosti a provozní dobu. Upřesníme, pro jaké podmínky potřebujete výsledek doložit.")
+  ]
+};
+const unidentifiedNoise: Section = {
+  title: "Kde a kdy zvuk slyšíte?",
+  options: [
+    item("Jen v některých místnostech", "Místo rušení", "Poznamenejte si, ve které části místnosti je zvuk nejsilnější a zda se mění při otevření okna."),
+    item("Také venku", "Směr zvuku", "Porovnejte různé strany domu ve stejnou dobu. Zapište, kdy je rozdíl nejzřetelnější."),
+    item("Jen občas nebo v noci", "Časový průběh", "Zaznamenejte několik časů začátku a konce rušení. Podle opakování lze lépe naplánovat, kdy zvuk zachytit.")
+  ]
+};
+const permitReview: Section = {
+  title: "Které doklady k plnění podmínek řešíte?",
+  options: [
+    item("Protokoly z měření", "Přiřazení výsledků", "Ke každému protokolu přiřaďte označení zařízení, sledovaný ukazatel a číslo podmínky v rozhodnutí."),
+    item("Roční zpráva", "Podklady za daný rok", "Rozdělte doklady podle období a vyznačte, kdy se v průběhu roku změnily podmínky povolení."),
+    item("Chybějící údaje", "Neúplná evidence", "Uveďte, kterou část podmínky nemáte čím doložit a jaké záznamy k ní existují.")
   ]
 };
 const chemistry: Section = {
@@ -66,7 +91,7 @@ const chemistry: Section = {
   ]
 };
 const project: Section = {
-  title: "Co se v projektu mění?",
+  title: "Co má posouzení zahrnout?",
   options: [
     item("Nová stavba", "Nový záměr", "Přiložte situaci se sousední zástavbou, předpokládanou kapacitu a plánované etapy výstavby."),
     item("Rozšíření areálu", "Stávající a nový stav", "Oddělte stávající zdroje, rušená zařízení a novou část. Popište, co může běžet současně."),
@@ -110,6 +135,14 @@ const reporting: Section = {
     item("Doplnění nebo oprava", "Návaznost podání", "Připravte potvrzení o předchozím podání, stav v systému a konkrétní údaj, který potřebujete opravit.")
   ]
 };
+const reportingAccess: Section = {
+  title: "Kde jste se v ISPOP zastavili?",
+  options: [
+    item("Po přihlášení nevidím firmu", "Přístup k firmě", "Porovnejte IČO firmy s údaji u svého účtu v CRŽP. Správci firmy popište, ke kterému subjektu potřebujete přístup."),
+    item("Hlášení za nás podává někdo jiný", "Zastoupení", "Uveďte, kdo má hlášení podat, za jaký rok a pro jakou agendu. Zkontrolujte, zda tomu odpovídá zmocnění."),
+    item("Firma je dostupná, chybí provozovna", "Identifikace provozovny", "Pokud máte starší podání, opište z něj identifikátor provozovny. Podpoře systému popište, ve kterém formuláři provozovnu nevidíte. Heslo si ponechte pro sebe.")
+  ]
+};
 const handover: Section = {
   title: "Co při převzetí potřebujete zkontrolovat?",
   options: [
@@ -124,8 +157,15 @@ export function sectionsFor(path: string[], result: Guidance): Section[] {
   const s = result.service;
   if (id === "prevzeti" && result.enquiry) return [handover];
   if (!s) return [];
-  if (["hala","otevreni","prestavba","kolaudaceMereni","kolaudaceNevim","zkusebni"].includes(id))
+  if (["kolaudaceMereni","kolaudaceNevim","zkusebni"].includes(id)) return [hall, building];
+  if (["hala","otevreni"].includes(id))
     return [hall, workers, building];
+  if (id === "kolaudaceKlima") return [commissioningClimate];
+  if (id === "hlukNejasny") return [unidentifiedNoise];
+  if (id === "ippcKontrola") return [permitReview];
+  if (id === "pristupIspop") return [reportingAccess];
+  if (id === "kontrolaCizp") return [air];
+  if (id === "diisoKurz-ano") return [];
   if (s === "svetlo" && id !== "svetloVenku") return [lighting];
   if (s === "klima") return [climate];
   if (s === "iso" || path.includes("ovzdusi") || id === "kolaudaceVzduch") return [chemistry];
@@ -133,7 +173,7 @@ export function sectionsFor(path: string[], result: Guidance): Section[] {
       (path.some(part => ["kategorieSoubeh", "posouzeni", "kategorieNova", "kategorieZmena"].includes(part)) ||
         id.startsWith("kategorieSoubeh-"))) return [workers];
   if (["studie","rozptyl","dopady","model","priloha","eia","zjisteni","ippc","posudek"].includes(s)) return [project];
-  if (["hlukFirma","hlukDoklad","kolaudaceHluk","hlukNejasny"].includes(id)) return [noise];
+  if (["hlukFirma","hlukDoklad","kolaudaceHluk"].includes(id)) return [noise];
   if (s === "ispop") return [reporting];
   if (id === "novyZdroj") return [source];
   if (s === "povoleni" || s === "rad" || path.includes("zdrojRok")) return [source, air];
@@ -147,11 +187,16 @@ function requestText(id: string, subject: string) {
   if (id.endsWith("-nova")) return "Zavádíme novou práci. Prosíme o návrh měření pro její zařazení do kategorie.";
   if (id.endsWith("-zmena")) return "Měníme pracovní podmínky. Potřebujeme prověřit, zda se změna promítne do hodnocení práce.";
   switch (id) {
+    case "vysvetleniPrace": return "Prosíme o vysvětlení výsledku měření na pracovišti a toho, ke které činnosti a době se vztahuje.";
+    case "vysvetleniHluk": return "Potřebujeme vysvětlit výsledek u konkrétního měřicího bodu v protokolu o hluku.";
+    case "mereni-vysledky": return "Potřebujeme se zorientovat ve vyhodnocení výsledků měření emisí.";
+    case "hlukOpatreni": return "Chceme ověřit účinnost protihlukové úpravy. Prosíme o návrh kontrolního měření.";
+    case "pristupIspop": return "Potřebujeme upřesnit přístup do ISPOP nebo zastoupení při podání za firmu.";
     case "kategorieNova-priprava": return "Připravujeme novou práci. Prosíme o návrh rozsahu a termínu měření pro kategorizaci.";
     case "kategorieNova-bezi": return "Zaměstnanci už novou práci vykonávají. Potřebujeme upřesnit podklady pro kategorizaci a termín měření.";
     case "kategorieNova-bezny": return "Potřebujeme upřesnit rozsah hodnocení nové práce pro kategorizaci.";
     case "kolaudaceNevim": return "Prosíme o upřesnění potřebných měření ke kolaudaci a jejich načasování.";
-    case "kolaudaceMereni":
+    case "kolaudaceMereni": return "Prosíme o návrh měření ke kolaudaci. Které požadavky lze ověřit při společném výjezdu?";
     case "hala":
     case "otevreni":
       return "Prosíme o návrh rozsahu měření a časový plán. Které zkoušky lze spojit a které vyžadují běžící výrobu?";
@@ -161,7 +206,7 @@ function requestText(id: string, subject: string) {
     case "dopady": return "Prosíme o nabídku hlukové a rozptylové studie pro stejné varianty projektu.";
     case "subHluk":
     case "subRozptyl": return "Prosíme o nabídku zpracování studie a upřesnění potřebných podkladů.";
-    default: return "Prosíme o upřesnění rozsahu služby a potřebných podkladů k tématu: " + subject + ".";
+    default: return "Prosíme o upřesnění dalšího postupu a potřebných podkladů.\nTéma: " + subject;
   }
 }
 
@@ -176,7 +221,7 @@ export function prepareDraft(
   const lines = [...new Set([origin, ...labels])].filter(label => label && label !== subject);
   const message = [
     requestText(id, subject),
-    year2027 && "Řešíme provoz v roce 2027.",
+    year2027 && "Rok posouzení: 2027.",
     lines.length && "Naše situace:\n– " + lines.join("\n– "),
     selected.length && "Upřesnění zadání:\n– " + selected.map(d => d.label).join("\n– "),
     services.size > 1 && "Prosíme o společnou nabídku pro uvedené oblasti."

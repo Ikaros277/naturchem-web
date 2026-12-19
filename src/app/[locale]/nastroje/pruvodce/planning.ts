@@ -92,6 +92,8 @@ const sourceAdvice: Record<string, Guidance> = {
 // Scope of the local 2027 draft. New subjects are not automatically carried
 // forward. Annual returns and technology-specific limits are handled separately.
 const generalTopics = new Set([
+  "stanoviste", "hlukOpatreni",
+  "zamestnanec", "vysvetleniPrace", "vysvetleniHluk",
   ...solutionIds,
   "hlasy", "hoste", "konstrukce", "hlukFirma", "hlukObcan", "doprava", "hlukNejasny", "hlukDoklad", "hlukPlan", "akustika",
   "ochrana", "klima", "kategorieJine", "svetlo", "protokolPrace", "kategorieDva", "kategorieTri", "kategorieNova",

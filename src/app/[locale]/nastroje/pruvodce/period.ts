@@ -16,7 +16,7 @@ const selectors = new Set([
 const approvalCases = new Set(["kolaudaceHluk", "kolaudaceSvetlo", "kolaudaceMereni", "kolaudaceNevim", "zkusebni", "kolaudaceKlima", "kolaudaceVzduch", "svetloVenku", "kolaudacePrace"]);
 const reportingExceptions = new Set(["vojensky", "chov", "mimoSeznam"]);
 const preparation: Record<string, Guidance["service"]> = {
-  hlukPrace: "hluk", ruce: "vibrace", telo: "vibrace", oboji: "vibrace",
+  hlukPrace: "hluk", ruce: "vibrace", telo: "vibrace", stanoviste: "vibrace", oboji: "vibrace",
   eia: "eia", ippc: "ippc", diisoKurz: "skoleni", mereni: "emise", evidence: "ispop",
   kategorieVic: "prace", kategorieSoubeh: "prace", posouzeni: "prace", iso: "iso",
   prach: "prace", vypary: "prace", chlad: "teplo", horko: "teplo", zaverTeplo: "teplo",
@@ -60,6 +60,17 @@ export function resolveGuide(hash: string, date: string) {
   const annual = dated && date <= reportingThrough;
   const path = route.path;
   const id = path.at(-1) ?? "start";
+  const relevant = (next: string) => {
+    if ((!annual && next === "rocni") || incompatible(next)) return false;
+    if (path.includes("hlukProvoz") && next === "hlukObcan") return false;
+    if (id === "byt" && next === "technika") return false;
+    if (path.includes("byt") && id === "provozovna") return next === "hlukObcan" || next === "hoste";
+    if (path.includes("vyzvaPrace") && id === "prace")
+      return !["zamestnanec", "vysvetleniPrace", "protokolPrace", "kategorie"].includes(next);
+    if (path.includes("vyzvaProjekt") && id === "hlukProjekt")
+      return !["hlukPrace", "hlukFirma", "hlukDoklad"].includes(next);
+    return true;
+  };
   const annualRoute = path.includes("rocni");
   const annualResult = annualRoute && Object.hasOwn(results, id);
   const expired = annualRoute && !annual;
@@ -97,7 +108,7 @@ export function resolveGuide(hash: string, date: string) {
     airAvailable,
     question: question && {
       ...question,
-      options: question.options.filter(item => (annual || item.next !== "rocni") && !incompatible(item.next))
+      options: question.options.filter(item => relevant(item.next))
     }
   };
 }

@@ -22,7 +22,8 @@ const layouts: Record<string, Layout> = {
     "kategorie", "posouzeni",
     group("Hluk a vibrace", "Co na zaměstnance působí?", ["hlukPrace", "vibrace"], "hluk"),
     group("Teplota, mikroklima a osvětlení", "Které podmínky potřebujete posoudit?", ["teplo", "svetlo", "svetloVenku"], "mikroklima"),
-    "ovzdusi", "protokolPrace"
+    "ovzdusi",
+    group("Protokol, požadavek hygieny nebo podnět zaměstnance", "S čím potřebujete pomoci?", ["vysvetleniPrace", "protokolPrace", "zamestnanec"], "posudek")
   ],
   kategorie: [
     "kategorieVic", "rizikovaDva",
@@ -49,7 +50,8 @@ const layouts: Record<string, Layout> = {
     "kolaudaceKlima", "kolaudaceVzduch"
   ],
   hluk: [
-    group("Hluk u domu nebo v bytě", "Co Vás ruší?", ["byt", "technika", "provozovna", "doprava"], "hluk", "Sousedé, zařízení, provozovna nebo doprava"),
+    "hlukProvoz",
+    group("Hluk u domu nebo v bytě", "Odkud hluk přichází?", ["byt", "technika", "provozovna", "doprava"], "hluk", "Sousedé, zařízení, provozovna nebo doprava"),
     "hlukPrace", "akustika", "stavbaHluk", "hlukNejasny"
   ],
   povoleni: [
@@ -71,10 +73,10 @@ const layouts: Record<string, Layout> = {
     group("Uhlíková stopa nebo EU ETS", "Pro jaký účel potřebujete údaje o emisích?", ["ghg", "ets", "overeniEts"], "ghg"), "zadani"
   ],
   pomoc: [
-    "vyzva", "zadani",
+    group("Dopis nebo požadavek úřadu", "Znáte požadovaný druh dokladu?", ["vyzva", "zadani"], "povoleni"),
     group("Stavební dokumentaci nebo zadání projektu", "Jaký dokument máte?", ["stavba", "studie"], "povoleni"),
     group("Popis provozu, pracoviště nebo výrobku", "Co popisují Vaše podklady?", ["prace", "zdroj", "zdrojRok", "chemie"], "process-rozsah"),
-    "hluk", "konzultace"
+    "cteniProtokolu", "hluk", "konzultace"
   ],
   vyzvaOvzdusi: [
     group("Povolení, studie nebo posudek", "Jaký dokument máte doplnit?", ["povoleni", "rozptyl", "posudek"], "povoleni"),

@@ -81,7 +81,7 @@ export const questions: Record<string, Question> = {
       option("kategorie", "Zařazení práce do kategorie", "Nová profese, změna podmínek nebo podklady pro hygienu", "posudek"),
       option("teplo", "Horko, chlad nebo mikroklima", "Práce u pecí, v hale, venku či v chladírně", "mikroklima"),
       option("hlukPrace", "Hluk při práci", undefined, "hluk"),
-      option("vibrace", "Vibrace nářadí nebo vozidel", undefined, "vibrace"),
+      option("vibrace", "Vibrace nářadí, vozidel nebo pevných strojů", undefined, "vibrace"),
       option("ovzdusi", "Prach, výpary nebo chemické látky", undefined, "chemie"),
       option("svetlo", "Osvětlení pracovního místa", undefined, "osvetleni"),
       option("posouzeni", "Potřebujeme určit, co měřit", undefined, "process-posouzeni")
@@ -159,8 +159,9 @@ export const questions: Record<string, Question> = {
     title: "Jakým způsobem se vibrace přenášejí?",
     options: [
       option("ruce", "Na ruce při práci s nářadím"),
-      option("telo", "Přes sedadlo nebo podlahu na celé tělo"),
-      option("oboji", "Oběma způsoby nebo si nejsme jistí")
+      option("telo", "Přes sedadlo nebo podlahu vozidla", "Také při střídání jízdy a práce u stroje"),
+      option("stanoviste", "Přes podlahu, plošinu nebo sedadlo u pevného stroje"),
+      option("oboji", "Na ruce i celé tělo, nebo si nejsme jistí")
     ]
   },
   ovzdusi: {
@@ -173,14 +174,25 @@ export const questions: Record<string, Question> = {
     ]
   },
   hluk: {
-    title: "Odkud hluk přichází?",
+    title: "Jakou situaci s hlukem řešíte?",
     options: [
       option("byt", "Ze sousedního bytu nebo domu", "Hlasy, hudba, kroky nebo technické zařízení", "audience-budovy"),
       option("technika", "Z čerpadla, klimatizace nebo větrání", undefined, "akustika"),
       option("provozovna", "Z provozovny, staveniště nebo výrobní haly", undefined, "emise"),
       option("doprava", "Ze silnice nebo železnice", undefined, "hlukova-studie"),
-      option("hlukPrace", "Ze strojů na mém pracovišti", undefined, "pracovni-prostredi"),
+      option("hlukProvoz", "Provozujeme nebo plánujeme zdroj hluku", "Stížnost, měření v okolí nebo hluková studie", "emise"),
+      option("hlukPrace", "Hluk při práci zaměstnanců", undefined, "pracovni-prostredi"),
       option("hlukNejasny", "Zdroj se nám nedaří určit", undefined, "process-posouzeni")
+    ]
+  },
+  hlukProvoz: {
+    title: "Co potřebujete zjistit jako provozovatel?",
+    options: [
+      option("hlukFirma", "Sousedé si stěžují na provoz"),
+      option("hlukDoklad", "Potřebujeme změřit hluk u okolních domů"),
+      option("hlukPlan", "Připravujeme nový provoz nebo změnu"),
+      option("technika", "Řešíme čerpadlo, chlazení nebo větrání"),
+      option("hlukOpatreni", "Chceme ověřit účinnost protihlukové úpravy")
     ]
   },
   byt: {
@@ -188,7 +200,9 @@ export const questions: Record<string, Question> = {
     options: [
       option("hlasy", "Hlasy, televizi, večírky nebo běžný pohyb sousedů"),
       option("konstrukce", "Po stavební úpravě jsou víc slyšet kroky a hovory"),
-      option("technika", "Hučení vytápění, ventilace nebo tepelného čerpadla"),
+      option("hlukObcan", "Hučení vytápění, ventilace nebo tepelného čerpadla"),
+      // Keep old saved paths valid. The resident now goes straight to hlukObcan.
+      option("technika", "Technické zařízení v domě"),
       option("provozovna", "Hudbu nebo stroje z podnikání v domě"),
       option("hlukNejasny", "Nevím, odkud zvuk vychází")
     ]

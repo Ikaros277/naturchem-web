@@ -295,10 +295,10 @@ export const results: Record<string, Guidance> = {
     service: "teplo", sources: ["cold","factors","category"]
   },
   klima: {
-    answer: "Vyberte místa, kde lidem vadí horko, chlad nebo průvan",
+    answer: "Vyberte pracovní místa a dobu, kdy podmínky potřebujete ověřit",
     title: "Mikroklima pracovního místa",
     rule: "Pro hodnocení podmínek potřebujete znát druh práce i režim větrání. Stejné teplotě může odpovídat jiná zátěž při práci vsedě než při ruční manipulaci.",
-    action: "Určete konkrétní místa a časy potíží. Uveďte, zda se při nich běžně větrá, chladí nebo pracuje u zdroje tepla.",
+    action: "Vyznačte, kde lidé sedí nebo stojí, jak dlouho tam pracují a jak se prostor větrá či vytápí. Pokud se potíže objevují jen někdy, poznamenejte si čas a nastavení zařízení v tu chvíli.",
     docs: "Plánek, profese, pracovní doba, způsob vytápění a větrání.",
     service: "klima", offer: "Změříme teplotu, vlhkost a rychlost proudění vzduchu na vybraných pracovních místech.", sources: ["heat","cold"]
   },
@@ -375,13 +375,22 @@ export const results: Record<string, Guidance> = {
     offer: "Změříme vibrace přenášené na celé tělo při běžné jízdě nebo obsluze stroje.",
     title: "Celkové vibrace u řidičů a obsluhy",
     rule: "U řidiče rozhodují vibrace působící přes sedadlo, u stojící obsluhy přes podlahu. Výsledek souvisí s délkou expozice, povrchem a režimem jízdy.",
-    action: "Rozdělte typickou směnu na jízdu s nákladem, bez nákladu, čekání a další operace.",
+    action: "Rozdělte směnu na jízdu s nákladem, bez nákladu, čekání a další činnosti. Pokud řidič také obsluhuje pevný stroj, uveďte zvlášť, kde a jak dlouho u něj pracuje.",
     docs: "Druh vozidla nebo stroje, povrch, trasa a doba práce.",
     service: "vibrace", sources: ["vibration","category","factors"]
   },
+  stanoviste: {
+    title: "Celkové vibrace u pevného stroje",
+    answer: "Rozlište dobu u běžícího stroje a práci mimo něj",
+    rule: "U lisu může obsluha stát na plošině, při kontrole výrobků zase u vedlejšího stolu. Pro posouzení je důležité, kde se člověk při jednotlivých úkonech nachází.",
+    action: "U každého stanoviště uveďte, zda obsluha sedí nebo stojí. Zapište délku pracovního cyklu, dobu u stroje a to, které další stroje běží současně.",
+    docs: "Typ stroje, rozmístění stanovišť, průběh cyklu a čas obsluhy na každém místě.",
+    offer: "Projdeme s Vámi způsob přenosu vibrací na obsluhu a navrhneme místa a dobu měření při běžné práci.",
+    service: "vibrace", sources: ["vibration","category","factors"]
+  },
   oboji: {
-    answer: "Vibrace na ruce a na tělo posuzujte zvlášť",
-    offer: "Navrhneme měření pro obě části směny podle používaného nářadí, vozidel a strojů.",
+    answer: "Zjistěte, kde je pracovník s vibrujícím zařízením v kontaktu",
+    offer: "Podle popisu práce rozlišíme, zda má smysl měřit vibrace na ruce, na celé tělo nebo oba způsoby přenosu.",
     title: "Vibrace na ruce i celé tělo",
     rule: "Přenos vibrací na ruce a na celé tělo se hodnotí odděleně. U jedné profese se mohou oba způsoby střídat.",
     action: "Vypište, kdy pracovník řídí vozidlo, obsluhuje stroj nebo používá ruční nástroj.",

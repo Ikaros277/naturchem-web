@@ -21,6 +21,18 @@ const { leaveGuide, takeGuideDraft } = load(path.resolve(__dirname, "../src/lib/
 function verifyBrief(state) {
   const { result, graph, path: steps } = state;
   const groups = sectionsFor(steps, result);
+  const id = steps.at(-1);
+  const output = JSON.stringify([result, groups]);
+  if (steps.includes("stanoviste")) {
+    assert.doesNotMatch(output, /řidič|jízd|vozí[kč]|nákladem/i, steps.join("/"));
+    assert.match(output, /stanovišt|pevného stroje/, steps.join("/"));
+  }
+  if (steps.includes("vysledekPrace")) assert.doesNotMatch(output, /slévárně|pájení/i);
+  if (steps.includes("kolaudace") && id === "kolaudaceKlima")
+    assert.doesNotMatch(output, /Kdy mají zaměstnanci potíže|průvan u vyústek/i);
+  if (id === "hlukNejasny") assert.doesNotMatch(output, /protihlukové úpravy|Nové čerpadlo/i);
+  if (id === "ippcKontrola") assert.doesNotMatch(output, /Co se v projektu mění|Nová stavba/i);
+  if (id === "zamestnanec") assert.ok(!result.service && !result.enquiry);
   if (steps[0] === "prace" && !/-(zkusebni|stavba|overit)$/.test(steps.at(-1))) {
     const references = result.sources.map(key => sources[key].label);
     assert.doesNotMatch(JSON.stringify([result, groups, references]), /stavb|staveniš|stavebn|kolaudac/i, steps.join("/"));
@@ -34,6 +46,9 @@ function verifyBrief(state) {
   assert.equal(new Set(options.map(d => d.label)).size, options.length);
   const labels = steps.map((id, i) => graph[steps[i-1] ?? "start"].options.find(o => o.next === id).label);
   const draft = prepareDraft(result, labels, options, state.year2027 && !state.annualResult, undefined, steps.at(-1));
+  if (id === "kolaudaceMereni") assert.doesNotMatch(draft.message, /běžící výrobu/);
+  if (id.startsWith("vysvetleni")) assert.match(draft.message, /vysvět/i);
+  if (state.year2027 && !state.annualResult) assert.doesNotMatch(draft.message, /Řešíme provoz v roce/);
   assert.ok(draft.message.length < 4000 && !draft.message.includes("undefined"));
   assert.ok(draft.services.every(isValidContactService));
   assert.equal(new Set(draft.services).size, draft.services.length);
@@ -222,6 +237,30 @@ function walk(hash, date, path = []) {
   }
   return total;
 }
+// Also follow the actual, context-filtered options in the current year.
+// The static visit below still covers legacy fragments that are no longer suggested.
+function walkCurrent(hash = "", seen = new Set()) {
+  const state = resolveGuide(hash, "2026-12-19");
+  assert.ok(!state.invalid && !state.preparationOnly, hash);
+  const { path, result, question } = state;
+  const id = path.at(-1) ?? "start";
+  seen.add(id);
+  if (result) {
+    verifyBrief(state);
+    return 1;
+  }
+  const options = visibleOptions(id, question.options);
+  if (id === "technika" && path.includes("hlukProvoz")) assert.ok(!options.some(o => o.next === "hlukObcan"));
+  if (id === "byt") assert.ok(!options.some(o => o.next === "technika"));
+  if (id === "provozovna" && path.includes("byt"))
+    assert.deepEqual(options.map(o => o.next).sort(), ["hlukObcan", "hoste"]);
+  if (id === "prace" && path.includes("vyzvaPrace")) assert.ok(!options.some(o => o.next === "zamestnanec"));
+  return options.reduce((total, o) => o.next === "zdroj" ? total : total + walkCurrent([...path,o.next].join("/"), seen), 0);
+}
+const seen = new Set();
+const current = walkCurrent("", seen);
+assert.deepEqual(seen, new Set([...Object.keys(questions), ...Object.keys(results)]));
+console.log("Aktuálně zobrazené cesty k výsledku: " + current);
 const preview = walk("#2027", "2026-12-15");
 assert.equal(walk("#", "2027-01-01"), preview);
 const afterFiling = walk("#", "2027-04-01");
@@ -234,6 +273,17 @@ assert.equal(resolveGuide("2027", "2026-12-14").question.title, questions.start.
 assert.equal(resolveGuide("vyzva/vyzvaOvzdusi/rocni/podani/obe/obe-vysoky", "2027-02-01").annualResult, true);
 // Check the advice actually displayed, independently of catalogue coverage.
 const cases = [
+  ["prace/zamestnanec", undefined, /místo/],
+  ["prace/vysvetleniPrace", "prace", /broušení/],
+  ["pomoc/cteniProtokolu/vysvetleniHluk", "hluk", /ventilátoru/],
+  ["pomoc/cteniProtokolu/mereni-vysledky", "emise", /řádek protokolu/],
+  ["prace/vibrace/stanoviste/stanoviste-kontrola", "vibrace", /cyklu/],
+  ["prace/vibrace/stanoviste/vysledekPrace/kategorieNova/kategorieNova-bezi", "vibrace", /stanoviště/],
+  ["hluk/hlukProvoz/hlukOpatreni", "hluk", /původní měření/],
+  ["hluk/hlukProvoz/technika/hlukFirma", "hluk", /spínáním/],
+  ["projekt/eia/zaver/zadani", "zjisteni", /dalšímu posuzování/],
+  ["chemie/diisoKurz/diisoKurz-ano", "chemie", /školení/],
+  ["prace/teplo/klima", "klima", /větrá/],
   ["stavba/kolaudace/kolaudaceMereni", "kolaudace", /výjezd/],
   ["stavba/hala", "hala", /expozici/],
   ["stavba/kolaudace/kolaudaceVzduch", "prace", /výroba/],
@@ -250,6 +300,9 @@ const cases = [
   ["hluk/technika/hlukObcan/hlukObcan-podnet", undefined, /jednotky/],
   ["hluk/provozovna/hlukObcan/hlukObcan-podnet", undefined, /nakládce/],
   ["hluk/byt/hlasy", undefined, /správce domu/],
+  ["hluk/byt/hlukObcan/hlukObcan-podnet", undefined, /jednotky/],
+  ["hluk/byt/technika/hlukObcan/hlukObcan-podnet", undefined, /jednotky/],
+  ["hluk/byt/provozovna/hlukObcan/hlukObcan-podnet", undefined, /nakládce/],
   ["hluk/byt/konstrukce", undefined, /správcem/],
   ["emise/povoleni/bezPovoleni", "povoleni", /krajský úřad/],
   ["emise/povoleni/rad/rad-prvni", "rad", /poruchy/],
@@ -471,3 +524,4 @@ const hero = fs.readFileSync(path.resolve(__dirname, "../src/components/HomeHero
 assert.match(hero, /locale === "cs" \? \(\s*<a[^>]*href=\{dutyGuidePath\}/);
 assert.equal(load(path.resolve(__dirname, "../src/lib/duty-guide-path.ts")).dutyGuidePath, "/nastroje/pruvodce/");
 console.log("Navigace: " + Object.keys(questions).length + " otázek, " + count + " cest k " + Object.keys(results).length + " výsledkům, " + services.size + " služeb, " + links + " cest do průvodce zdrojem.");
+require("./verify_guide_screens.js");

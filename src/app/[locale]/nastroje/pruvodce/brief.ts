@@ -10,13 +10,14 @@ const item = (label: string, topic: string, advice: string, service?: Service): 
 
 // These selections refine the brief. They never assign a legal duty, exemption or deadline.
 const workers: Section = {
-  title: "Co se děje během směny?",
+  title: "Které činnosti patří do typické směny?",
   options: [
     item("Hlučné stroje", "Hluk při práci", "Rozepište, u kterých strojů lidé pracují a jak dlouho. Odlište obsluhu od pracovníků v okolí.", "hluk"),
     item("Ruční nářadí nebo vozíky", "Vibrace", "U nářadí uveďte čas práce se zapnutým strojem. U vozíků popište trasy, povrch a dobu jízdy.", "vibrace"),
     item("Prach, dýmy nebo výpary", "Pracovní ovzduší", "Sepište používané materiály a operace včetně úklidu. Připojte dostupné bezpečnostní listy.", "prace"),
     item("Horko nebo chlad", "Tepelná a chladová zátěž", "Uveďte délku pobytu u zdroje tepla nebo v chladu, druh práce, oděv a přestávky.", "teplo"),
-    item("Několik profesí nebo směn", "Rozdělení podle profesí", "Pro každou profesi popište typickou směnu. Stejný název pozice může zahrnovat rozdílné činnosti.", "prace")
+    item("Několik profesí nebo směn", "Rozdělení podle profesí", "Pro každou profesi popište typickou směnu. Stejný název pozice může zahrnovat rozdílné činnosti.", "prace"),
+    item("Jiná činnost nebo nejistý rozsah", "Popis práce", "Popište jednu směnu od přípravy po úklid. Uveďte i opakované pohyby, pracovní polohy a manipulaci s břemeny. Pomůžeme Vám rozlišit, co lze změřit a kde je potřeba jiné odborné posouzení.", "prace")
   ]
 };
 const hall: Section = {
@@ -109,22 +110,32 @@ const reporting: Section = {
     item("Doplnění nebo oprava", "Návaznost podání", "Připravte potvrzení o předchozím podání, stav v systému a konkrétní údaj, který potřebujete opravit.")
   ]
 };
+const handover: Section = {
+  title: "Co při převzetí potřebujete zkontrolovat?",
+  options: [
+    item("Rozhodnutí a povolení", "Provozovatel a zařízení", "Porovnejte provozovatele a seznam zařízení v rozhodnutích se stavem při předání.", "povoleni"),
+    item("Měření emisí", "Návaznost měření", "Ke každému zdroji vyhledejte poslední dostupné výsledky, případné změny zařízení a příslušné podmínky měření.", "emise"),
+    item("Evidence a hlášení", "Rozdělení odpovědnosti", "Domluvte, kdo doloží údaje za období před předáním a kdo zkontroluje stav posledního podání.", "ispop"),
+    item("Pracovní prostředí", "Profese a směny", "Porovnejte dosavadní hodnocení s tím, co lidé po předání skutečně dělají. Uveďte i změny směn a vybavení.", "prace")
+  ]
+};
 export function sectionsFor(path: string[], result: Guidance): Section[] {
   const id = path.at(-1)!;
   const s = result.service;
+  if (id === "prevzeti" && result.enquiry) return [handover];
   if (!s) return [];
   if (["hala","otevreni","prestavba","kolaudaceMereni","kolaudaceNevim","zkusebni"].includes(id))
     return [hall, workers, building];
-  if (id === "prevzeti") return [source, air, reporting, workers];
   if (s === "svetlo" && id !== "svetloVenku") return [lighting];
   if (s === "klima") return [climate];
   if (s === "iso" || path.includes("ovzdusi") || id === "kolaudaceVzduch") return [chemistry];
-  if (path.includes("kategorieSoubeh") || id.startsWith("kategorieSoubeh") ||
-    (s === "prace" && (path.includes("posouzeni") || ["kategorieNova","kategorieZmena"].includes(id))))
-    return [workers, building];
+  if (s === "prace" && !/-(overit|zkusebni|stavba)$/.test(id) &&
+      (path.some(part => ["kategorieSoubeh", "posouzeni", "kategorieNova", "kategorieZmena"].includes(part)) ||
+        id.startsWith("kategorieSoubeh-"))) return [workers];
   if (["studie","rozptyl","dopady","model","priloha","eia","zjisteni","ippc","posudek"].includes(s)) return [project];
   if (["hlukFirma","hlukDoklad","kolaudaceHluk","hlukNejasny"].includes(id)) return [noise];
   if (s === "ispop") return [reporting];
+  if (id === "novyZdroj") return [source];
   if (s === "povoleni" || s === "rad" || path.includes("zdrojRok")) return [source, air];
   if (s === "emise" && !id.startsWith("mereni-")) return [air];
   return [];
@@ -132,12 +143,15 @@ export function sectionsFor(path: string[], result: Guidance): Section[] {
 
 function requestText(id: string, subject: string) {
   if (id === "mereni-protokol") return "Měření emisí již proběhlo. Prosíme o kontrolu podkladů k ohlášení výsledku.";
-  if (id.endsWith("-protokol")) return "Máme starší protokol. Prosíme o kontrolu, zda odpovídá dnešním podmínkám a která měření je potřeba doplnit.";
+  if (id.endsWith("-protokol")) return "Máme protokol. Prosíme o kontrolu, zda odpovídá dnešním podmínkám a která měření je potřeba doplnit.";
   if (id.endsWith("-nova")) return "Zavádíme novou práci. Prosíme o návrh měření pro její zařazení do kategorie.";
-  if (id.endsWith("-zmena")) return "Změnili jsme pracovní podmínky. Potřebujeme prověřit, zda se změna promítne do hodnocení práce.";
+  if (id.endsWith("-zmena")) return "Měníme pracovní podmínky. Potřebujeme prověřit, zda se změna promítne do hodnocení práce.";
   switch (id) {
+    case "kategorieNova-priprava": return "Připravujeme novou práci. Prosíme o návrh rozsahu a termínu měření pro kategorizaci.";
+    case "kategorieNova-bezi": return "Zaměstnanci už novou práci vykonávají. Potřebujeme upřesnit podklady pro kategorizaci a termín měření.";
+    case "kategorieNova-bezny": return "Potřebujeme upřesnit rozsah hodnocení nové práce pro kategorizaci.";
+    case "kolaudaceNevim": return "Prosíme o upřesnění potřebných měření ke kolaudaci a jejich načasování.";
     case "kolaudaceMereni":
-    case "kolaudaceNevim":
     case "hala":
     case "otevreni":
       return "Prosíme o návrh rozsahu měření a časový plán. Které zkoušky lze spojit a které vyžadují běžící výrobu?";
@@ -146,7 +160,7 @@ function requestText(id: string, subject: string) {
     case "bezPovoleni": return "Potřebujeme ověřit zařazení zařízení a postup k vyřízení případného povolení.";
     case "dopady": return "Prosíme o nabídku hlukové a rozptylové studie pro stejné varianty projektu.";
     case "subHluk":
-    case "subRozptyl": return "Prosíme o nabídku subdodávky studie včetně požadavků na vstupní data.";
+    case "subRozptyl": return "Prosíme o nabídku zpracování studie a upřesnění potřebných podkladů.";
     default: return "Prosíme o upřesnění rozsahu služby a potřebných podkladů k tématu: " + subject + ".";
   }
 }

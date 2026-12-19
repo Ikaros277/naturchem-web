@@ -24,7 +24,7 @@ function refine(key: string, title: string, help: string, branches: Branch[], ba
 }
 
 const trial: Partial<Guidance> = {
-  title: "Práce na stavbě ve zkušebním provozu",
+  title: "Pracoviště ve zkušebním provozu stavby",
   answer: "Za těchto podmínek se práce do kategorie nezařazuje",
   rule: "Výjimka podle § 37 odst. 1 platí pro práce na pracovištích staveb prozatímně užívaných ke zkušebnímu provozu, který nepřekročí jeden rok. Samotné zkoušení nového stroje v běžném provozu nestačí.",
   duties: [
@@ -55,13 +55,11 @@ const unknown: Partial<Guidance> = {
   sources: ["category", "risk"],
 };
 const scope: Branch[] = [
-  ["zkusebni", "Ano, stavba je ve zkušebním provozu nejvýše na rok", trial],
-  ["overit", "Nevím, co uvádí rozhodnutí o stavbě", unknown],
+  ["zkusebni", "Stavbu prozatímně užíváme ke zkušebnímu provozu nejvýše na rok", trial],
+  ["overit", "Nevíme, zda pro naše pracoviště platí výjimka", unknown],
 ];
-const scopeTitle = "Pracují lidé na stavbě prozatímně užívané ke zkušebnímu provozu?";
-const scopeHelp =
-  "Rozhoduje režim užívání stavby. Zkušební směna nebo testování linky samy o sobě tuto výjimku nezakládají.";
-const normal = "Ne, nebo zkušební provoz přesáhne jeden rok";
+const scopeHelp = "Běžný provoz zahrnuje i zkoušení nového stroje nebo linky na stávajícím pracovišti.";
+const normal = "Běžný provoz";
 const filing: Guidance["duties"] = [
   ["Práce a směna", "Uveďte práci, název a umístění pracoviště, délku směny a případné střídání směn."],
   [
@@ -69,21 +67,40 @@ const filing: Guidance["duties"] = [
     "Doplňte výsledky a dobu expozice pro každý rozhodující faktor v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.",
   ],
 ];
-for (const key of ["kategorieDva", "kategorieTri", "kategorieNova", "kategorieZmena", "teploZmena"]) {
-  const filingCase = key === "kategorieDva" || key === "kategorieTri";
-  const standard: Partial<Guidance> = filingCase
-    ? {
-        duties: filing,
-        action:
-          key === "kategorieDva"
-            ? "K oznámení přiložte příslušné protokoly podle § 38. Tento postup platí pro běžnou druhou kategorii, nikoli pro práci, o jejíž rizikovosti rozhodla hygiena."
-            : "V žádosti také navrhněte kategorii práce a přiložte příslušné protokoly podle § 38.",
-        docs: "Datum zahájení práce, přehled směn a pracovníků, hodnocení jednotlivých faktorů a protokoly.",
-        sources: ["category", "factors", key === "kategorieDva" ? "second" : "higher"],
-        contactLabel: "Ověřit, která měření chybí",
-      }
-    : {};
-  refine(key, scopeTitle, scopeHelp, [["bezny", normal, standard], ...scope]);
+for (const key of ["kategorieDva", "kategorieTri"]) {
+  const standard: Partial<Guidance> = {
+    duties: filing,
+    action: key === "kategorieDva"
+      ? "K oznámení přiložte příslušné protokoly podle § 38. Tento postup platí pro běžnou druhou kategorii, nikoli pro práci, o jejíž rizikovosti rozhodla hygiena."
+      : "V žádosti také navrhněte kategorii práce a přiložte příslušné protokoly podle § 38.",
+    docs: "Datum zahájení práce, přehled směn a pracovníků, hodnocení jednotlivých faktorů a protokoly.",
+    sources: ["category", "factors", key === "kategorieDva" ? "second" : "higher"],
+    contactLabel: "Ověřit rozsah měření",
+  };
+  refine(key, "Co potřebujete před podáním na hygienu?", "Porovnejte výsledky s činnostmi, které zaměstnanci během směny skutečně vykonávají.", [
+    ["bezny", "Chci zkontrolovat náležitosti podání", standard],
+    ["chybi", "Část podkladů nám chybí", {
+      ...standard,
+      action: "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí. " + standard.action,
+      docs: "Datum zahájení práce, přehled činností, dosavadní hodnocení a seznam chybějících podkladů.",
+      contactLabel: "Domluvit doplnění podkladů"
+    }],
+    ...scope
+  ]);
+}
+
+for (const key of ["kategorieZmena", "teploZmena"]) {
+  const base = original[key];
+  refine(key, "Co se při práci změnilo?", "Porovnejte původní směnu s tím, co lidé dělají dnes.", [
+    ["technologie", "Zařízení, materiály nebo pracovní postup", {
+      action: "Popište novou operaci, používané materiály a ochranná opatření. " + base.action
+    }],
+    ["doba", "Délka práce nebo střídání stanovišť", {
+      action: "U každého stanoviště zapište původní a současnou dobu práce v průběhu směny. " + base.action
+    }],
+    ["bezny", "Jiná změna nebo více změn současně", {}],
+    ...scope
+  ]);
 }
 
 const nextStep: Guidance["duties"] = [
@@ -100,6 +117,35 @@ const nextStep: Guidance["duties"] = [
     "Ostatní práce, které po hodnocení nespadají do vyšší kategorie, se považují za práce první kategorie.",
   ],
 ];
+const newWork: Partial<Guidance> = {
+  duties: nextStep,
+  dutiesTitle: "Postup podle výsledné kategorie",
+  sources: ["category", "factors", "second", "higher"],
+  contactLabel: "Domluvit měření pro kategorizaci"
+};
+refine("kategorieNova", "Začali už zaměstnanci novou práci vykonávat?",
+  "Rozhoduje začátek konkrétní práce. Může jít třeba o obsluhu pece ve slévárně nebo pájení desek plošných spojů ve stávající výrobě.", [
+    ["priprava", "Ne, práci teprve připravujeme", {
+      ...newWork,
+      answer: "Připravte popis směny a domluvte termín hodnocení",
+      rule: "Pro zařazení práce je důležité, co zaměstnanci skutečně dělají a jak dlouho. Lhůty u nové práce v běžném provozu se počítají od zahájení jejího výkonu.",
+      action: "Rozepište plánované úkony, stroje a materiály. Například u pájení uveďte i případné čištění desek a způsob odsávání. S měřením počítejte na dobu, kdy směna odpovídá obvyklé práci.",
+      docs: "Plánovaný začátek práce, popis profesí a směn, délku úkonů, seznam zařízení a používaných látek.",
+      offer: "Podle popisu práce navrhneme, co bude třeba změřit a kdy bude provoz pro měření připravený."
+    }],
+    ["bezi", "Ano, práci už vykonávají", {
+      ...newWork,
+      answer: "Ověřte datum první směny a rozsah hodnocení",
+      rule: "Pro lhůtu v běžném provozu je rozhodující den, kdy zaměstnanci začali práci vykonávat. Datum vystavení protokolu ji neurčuje.",
+      action: "Zapište, které úkony pracovník během směny střídá a jak dlouho trvají. Ve slévárně může jít například o práci u pece, odlévání a začišťování odlitků. Porovnejte je s dostupnými výsledky. Pokud lhůta už uplynula, řešte podání bez odkladu s hygienickou stanicí.",
+      offer: "Projdeme dostupné výsledky, vybereme činnosti k doměření a připravíme protokoly pro kategorizaci."
+    }],
+    ["bezny", "Přesné datum zatím neznám", {
+      ...newWork,
+      rule: "Zjistěte, zda a odkdy lidé práci vykonávají. U nové práce v běžném provozu od tohoto dne počítáte lhůtu pro zařazení nebo podání žádosti."
+    }],
+    ...scope
+  ]);
 const change: Guidance["duties"] = [
   [
     "Z první do druhé",
@@ -146,6 +192,9 @@ for (const key of [
     contactLabel: "Probrat stávající protokol",
     sources
   };
+  const resultOption: Branch[] = noReport || key === "teploProtokol" ? [] : [
+    ["hotovo", "Máme výsledky pro novou práci", "vysledekPrace"]
+  ];
   const reportOption: Branch[] = noReport || knownReport ? [] : [
     ["protokol", "Máme protokol a chceme ověřit, zda ještě odpovídá provozu", checkReport]
   ];
@@ -158,7 +207,7 @@ for (const key of [
         "nova",
         "Zavádíme novou práci, kategorii ještě neznáme",
         { duties: nextStep, dutiesTitle: "Jak postupovat podle výsledné kategorie", sources },
-        "Běžný provoz mimo výjimku pro zkušební provoz stavby",
+        "Nová profese nebo činnost v běžném provozu",
       ],
       [
         "zmena",
@@ -171,7 +220,7 @@ for (const key of [
           sources: [...sources, "categoryChange"],
         },
       ],
-      ["hotovo", "Máme výsledky pro novou práci", "vysledekPrace"],
+      ...resultOption,
       ...reportOption,
       [
         "kontrola",
@@ -180,7 +229,7 @@ for (const key of [
           dutiesTitle: "Kontrola stávajícího pracoviště",
           duties: [
             ["Průběh směny", "U jednotlivých činností uveďte dobu expozice, používané vybavení a materiály."],
-            ["Kde hledat termín", "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci. Z data protokolu samotného další termín neurčíme."],
+            ["Kde hledat termín", "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci."],
             ["Změny v provozu", "Při změně podmínek prověřte dopad na zařazení práce."]
           ],
           sources,
@@ -191,9 +240,9 @@ for (const key of [
         "stavba",
         "Stavbu prozatímně užíváme ke zkušebnímu provozu nejvýše na rok",
         trial,
-        "Nejde o pouhé zkoušení nového stroje v běžném provozu",
+        "Rozhoduje režim užívání stavby.",
       ],
-      ["overit", "Nevím, zda jde o zkušební provoz stavby", unknown],
+      ["overit", "Nevíme, zda pro naše pracoviště platí výjimka", unknown],
       [
         "rizika",
         "Potřebujeme posoudit riziko, zařazení zatím neřešíme",
@@ -229,12 +278,12 @@ questions.vysledekPrace = {
     { label: "První kategorie", next: "prvni" },
     { label: "Druhá kategorie bez rozhodnutí o rizikovosti", next: "kategorieDva" },
     { label: "Navrhujeme třetí nebo čtvrtou kategorii", next: "kategorieTri" },
-    { label: "Zatím známe jen jeden faktor", next: "kategorieNova" },
+    { label: "Výslednou kategorii zatím neznáme", next: "kategorieNova" },
   ],
 };
 refine(
   "prvni",
-  scopeTitle,
+  "Které pracoviště posuzujete?",
   scopeHelp,
   [
     [
@@ -734,6 +783,8 @@ export function readJourney(hash: string, graph = questions) {
 }
 
 const tips: Record<string, string> = {
+  kategorieNova: "Rozlišujte datum nástupu do firmy a první den výkonu této konkrétní práce. Když zaměstnanec přechází na jinou činnost, mohou se lišit.",
+  kategorieVic: "U nové práce bez výsledků začněte první volbou. Pokud stejnou práci lidé dál vykonávají v jiných podmínkách, vyberte změnu.",
   zdrojRok: "U povoleného zdroje vyberte konkrétní požadavek. Pokud provoz běží bez povolení, vyberte tuto možnost i v případě, že znáte kód zdroje.",
   vyzva: "V dopise vyhledejte, jaký doklad úřad žádá, pro které místo a do kdy. Stačí nám popsat příslušnou část požadavku.",
   vyzvaHluk: "Hledejte v dopise slova „protokol z měření“ nebo „hluková studie“. Rozlišují skutečný provoz a výpočet předpokládaného hluku.",
@@ -837,6 +888,16 @@ refine("rad", "V jaké fázi řešíte provozní řád?", "Provozní řád zdroj
 ]);
 
 extendSituations(questions, results);
+
+results.rozptylZadani = {
+  ...original.subRozptyl,
+  title: "Rozptylová studie pro Váš záměr",
+  answer: "Určete účel studie a zdroje, které se mají posoudit",
+  action: "Vyznačte v situaci zdroje emisí a okolní zástavbu. Popište, co se chystá a co už je v provozu. Pokud máte zadání od úřadu, přiložte ho k podkladům.",
+  docs: "Umístění záměru, technologie, kapacity, údaje o výduších a dopravě. Uveďte také, které údaje zatím chybí.",
+  offer: "Upřesníme s Vámi potřebné vstupy, posuzované varianty a rozsah rozptylové studie.",
+  contactLabel: "Poptat rozptylovou studii"
+};
 
 // Related questions start a separate, valid path. Back returns to the previous advice.
 export function relatedQuestion(id: string): [string, string] | undefined {

@@ -2,9 +2,9 @@ import type { ServiceIconKey } from "@/lib/service-icons";
 import type { Question } from "./questions";
 
 type Choice = Question["options"][number];
-type Bundle = { label: string; title: string; ids: string[]; icon?: ServiceIconKey; note?: string };
+type Bundle = { label: string; title: string; ids: string[]; icon?: ServiceIconKey; note?: string; returnLabel?: string };
 type Layout = (string | Bundle)[];
-type Card = Choice & { followUp?: { title: string; items: Choice[] } };
+type Card = Choice & { followUp?: { title: string; items: Choice[]; returnLabel?: string } };
 
 function group(label: string, title: string, ids: string[], icon?: ServiceIconKey, note?: string): Bundle {
   return { label, title, ids, icon, note };
@@ -91,12 +91,21 @@ const layouts: Record<string, Layout> = {
   ]
 };
 
+function trialGroup(id: string, suffix: "stavba" | "zkusebni") {
+  return {
+    ...group("Zkušební provoz stavby",
+      "Na jak dlouho je povolen zkušební provoz stavby?",
+      [id + "-" + suffix, id + "-overit"], "investor",
+      "Zvláštní režim podle rozhodnutí stavebního úřadu"),
+    returnLabel: "Déle než rok nebo jen zkoušíme stroj – zpět na běžný provoz"
+  };
+}
+
 function workLayout(id: string): Layout {
   return [
     id + "-nova", "vysledekPrace",
     group("Práce už probíhá", "Co potřebujete u stávající práce ověřit?", [id + "-kontrola", id + "-zmena", id + "-protokol"], "process-posouzeni", "Kontrola stavu, změna podmínek nebo starší protokol"),
-    group("Zkušební provoz stavby", "Co je uvedeno v rozhodnutí o užívání stavby?", [id + "-stavba", id + "-overit"], "investor"),
-    id + "-rizika"
+    id + "-rizika", trialGroup(id, "stavba")
   ];
 }
 
@@ -114,7 +123,10 @@ const icons: Record<string, ServiceIconKey> = {
 };
 
 export function choiceMenu(id: string, options: Choice[]): Card[] {
-  const layout = options.some(o => o.next === id + "-nova") ? workLayout(id) : layouts[id];
+  const layout = options.some(o => o.next === id + "-nova") ? workLayout(id)
+    : options.some(o => o.next === id + "-zkusebni")
+      ? [...options.map(o => o.next).filter(key => key !== id + "-zkusebni" && key !== id + "-overit"), trialGroup(id, "zkusebni")]
+      : layouts[id];
   const pending = new Map(options.map(o => [o.next, id === "start" || o.icon ? o : {
     ...o, icon: o.next === id + "-nova" ? "pracovni-prostredi" as const : icons[o.next]
   }]));
@@ -130,7 +142,7 @@ export function choiceMenu(id: string, options: Choice[]): Card[] {
     // A date or prior answer can remove a branch. Never ask a one-option question.
     if (typeof slot !== "string" && items.length > 1) {
       const { label, note, icon, title } = slot;
-      menu.push({ next: ids[0], label, note, icon, followUp: { title, items } });
+      menu.push({ next: ids[0], label, note, icon, followUp: { title, items, returnLabel: slot.returnLabel } });
     } else menu.push(...items);
   }
   return [...menu, ...pending.values()];

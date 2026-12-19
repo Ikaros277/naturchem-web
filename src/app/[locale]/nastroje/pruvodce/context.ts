@@ -15,6 +15,45 @@ function authorityTask(path: string[], id: string) {
 }
 
 function specificAdvice(path: string[], id: string, base: Guidance): Guidance {
+  if (id === "rozptylZadani" && path.includes("vyzva")) return {
+    ...base,
+    answer: "Ověřte rozsah rozptylové studie podle výzvy",
+    action: "Označte ve výzvě dotčené zdroje, látky a varianty. Pokud už máte studii, vyznačte změny od jejího zpracování. U nejasných požadavků si s úřadem potvrďte, co máte doplnit.",
+    docs: "Příslušná část výzvy bez osobních údajů, situace, parametry výduchů a případná dřívější studie."
+  };
+  if (id === "hlukPlan" && !path.includes("technika")) return {
+    ...base,
+    title: "Hluk plánovaného provozu v okolí",
+    answer: "Prověřte souběh zdrojů hluku a dopravy v okolí záměru",
+    action: "V situaci vyznačte nejbližší obytné domy, polohy zdrojů a trasy dopravy. Rozlište denní a noční provoz, souběh zařízení a časy zásobování. U strojů přiložte dostupné údaje o akustickém výkonu."
+  };
+  if (id === "kolaudaceNevim" && path.includes("vyzva")) return {
+    ...base,
+    answer: "Upřesněte, co má měření doložit",
+    action: "Vypište z výzvy požadované výsledky a dotčená místa. Pokud z ní není jasné, při jakém provozu měřit, ověřte to před objednáním s úřadem.",
+    docs: "Příslušná část výzvy bez osobních údajů, termín, půdorys a plán spouštění zařízení.",
+    offer: "Projdeme s Vámi výzvu a navrhneme, která měření lze provést společně a kdy."
+  };
+  if (id === "zmenaZdroje" && path.includes("kontrolaPovoleni")) return {
+    ...base,
+    answer: "Porovnejte změnu s podmínkami svého povolení",
+    action: "Vyznačte změny proti povolenému stavu u každé technologie a výduchu. Ještě před realizací projednejte potřebnou změnu s příslušným úřadem.",
+    docs: "Platné rozhodnutí včetně změn, kapacity před úpravou a po ní, paliva a emise."
+  };
+  if (id === "priprava" && path.includes("rozptyl")) return {
+    ...base,
+    answer: "Porovnejte, jak se liší emise a jejich odvádění u jednotlivých variant",
+    action: "Do situace zakreslete výduchy a okolní zástavbu. Pro každou variantu uveďte vypouštěné látky, předpokládané emise, výšku výduchů a dobu provozu.",
+    offer: "Porovnáme varianty umístění a parametrů výduchů a vysvětlíme, jak se liší jejich vliv na ovzduší v okolí."
+  };
+  if (id === "subHluk" && path.includes("studie")) return {
+    ...base,
+    title: "Hluková studie jako subdodávka",
+    action: base.action + (path.includes("eia")
+      ? " S hlavním zpracovatelem EIA sjednoťte označení variant, kapacity a dopravní údaje."
+      : " S hlavním zpracovatelem sjednoťte verzi výkresů i rozsah variant."),
+    enquiry: path.includes("eia") ? "Hluková studie – podklad pro EIA" : "Subdodávka hlukové studie"
+  };
   if (id === "dopady" && path.includes("vyzvaProjekt")) return {
     ...base,
     answer: "Porovnejte požadavky úřadu se zadáním obou studií",
@@ -109,7 +148,7 @@ export function forSituation(path: string[], base: Guidance, results: Record<str
         service: factor.service,
         contactLabel: "Probrat podklady k měření",
         enquiry: factor.title,
-        offer: path.includes("vysledekPrace") || path.includes("zaverTeplo")
+        offer: !/-(zkusebni|overit|stavba)$/.test(id) && (path.includes("vysledekPrace") || path.includes("zaverTeplo"))
           ? "Prověříme, zda výsledky vystihují celou směnu. Pokud některá činnost chybí, navrhneme, jak hodnocení doplnit."
           : base.offer
       })

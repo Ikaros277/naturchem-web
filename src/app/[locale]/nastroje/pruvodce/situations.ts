@@ -33,11 +33,11 @@ const solutions: Record<string, Guidance> = {
   svetloVenku: {
     title: "Osvětlení venkovního pracoviště",
     answer: "Vyznačte, kde lidé pracují a kudy se pohybují",
-    rule: "Na nakládací rampě se liší zrakové úkoly při čtení štítků, manipulaci se zbožím a pohybu po komunikaci. Výjimku pro ověření osvětlení vnitřních pracovišť na tuto situaci nepřenášejte.",
+    rule: "Na nakládací rampě potřebují lidé dobře vidět na štítky i na cestu mezi vozidly. Uveďte, kde čtou drobný tisk, kde manipulují s nákladem a kudy procházejí.",
     action: "Zakreslete nakládací místa, trasy a překážky, které stíní svítidlům. Domluvte termín za tmy při běžném nastavení osvětlení. Uveďte, pokud se část světel v noci vypíná.",
     docs: "Situaci areálu, provozní dobu a projekt osvětlení, případně požadavek úřadu.",
     offer: "Změříme umělé osvětlení na venkovních pracovištích a zpracujeme protokol.",
-    service: "svetlo", sources: ["lighting", "building"]
+    service: "svetlo", sources: ["lighting"]
   },
   rizikovaDva: {
     title: "Druhá riziková kategorie (2R)",

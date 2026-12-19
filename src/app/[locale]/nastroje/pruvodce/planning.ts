@@ -101,7 +101,7 @@ const generalTopics = new Set([
   "novyZdroj", "bezPovoleni", "zmenaZdroje", "rad", "posudek", "ippcZmena", "ippcNove", "chov", "vojensky",
   "mimoSeznam", "spe", "ghg", "ets", "mereni", "rozsahPovoleni", "rozptylZakon",
   "eiaJedna", "eiaDva", "eiaNovy", "eiaZmena", "eiaMaly", "oznameni", "zjisteni", "eiaAno", "eiaNe",
-  "subRozptyl", "subHluk", "dopady", "priprava", "priloha", "uzemiAno", "natura", "podPrahem",
+  "subRozptyl", "rozptylZadani", "subHluk", "dopady", "priprava", "priloha", "uzemiAno", "natura", "podPrahem",
   "hala", "zkusebni", "kolaudaceHluk", "kolaudaceSvetlo", "kolaudaceMereni", "kolaudaceNevim",
   "zadani", "konzultace", "otevreni", "prestavba", "prevzeti"
 ]);

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { PracticeCases } from "./PracticeCases";
+import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { ContextualPageLinks } from "@/components/ContextualPageLinks";
 import type { ServicePageProps } from "./ServicePage";
 import type { FaqItem } from "@/lib/faq";
@@ -224,6 +225,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
           </div> : null}
           </div>
         </section>}
+        <ServicePoradnaTeaser locale={locale} serviceSlug={content.slug} existing={relatedItems} />
         {!editorialEmissions && content.slug === "sluzby/mereni-emisi" ? <ContextualPageLinks locale={locale} topic="emissions" /> : null}
         {content.slug === "sluzby/mereni-hluku" ? <ContextualPageLinks locale={locale} topic="noise" /> : null}
         {relatedItems.length ? <nav className={styles.related} aria-label={ui.related}>

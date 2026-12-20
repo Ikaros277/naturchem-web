@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { PracticeCases } from "./PracticeCases";
+import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { HeroPhoto } from "./HeroPhoto";
 import { FaqAccordionList } from "./FaqAccordionList";
@@ -151,6 +152,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         </aside>
       </section>
       {locale === "cs" && <PracticeCases slug={landing.slug} />}
+      <ServicePoradnaTeaser locale={locale} serviceSlug={landing.slug} existing={landing.relatedLinks} />
       {categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
       <section className={styles.detailsSection} aria-labelledby="service-details-heading">
         <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>

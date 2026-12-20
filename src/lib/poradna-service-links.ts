@@ -102,6 +102,13 @@ const specificServiceRules: { pattern: RegExp; services: ServiceHref[] }[] = [
 // This article covers the whole workplace, not only environmental noise or
 // chemical administration. Keep the follow-up offer aligned with that scope.
 const articleServiceHrefs: Record<string, ServiceHref[]> = {
+  "mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni": [S.pracovni, S.chemLatky],
+  "prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity": [S.pracovni],
+  "vyzva-khs-mereni-pracovniho-prostredi": [S.pracovni],
+  "vyjmenovany-stacionarni-zdroj-povoleni-provozu": [S.povoleni, S.posudky],
+  "drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje": [S.emise, S.pracovni, S.hluk],
+  "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni": [S.hlukStudie, S.hluk],
+  "co-poslat-pro-rychle-posouzeni-zameru": [S.eia, S.rozptyl, S.hlukStudie],
   "vztazne-podminky-a-b-c-vypocet": [S.emise, S.posudky],
   "toc-voc-prepocet-bilance-lakovny": [S.emise, S.ispop],
   "rozptylova-studie-rychlost-teplota-vyduchu": [S.rozptyl, S.emise],
@@ -142,7 +149,11 @@ const priorityLandingBySlug: Record<string, PriorityLanding> = {
   "kategorizace-praci-jake-mereni-je-potreba-jako-podklad": landingKategorizace,
   "kategorizace-praci-po-zmene-technologie-nove-mereni": landingKategorizace,
   "mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs": landingKategorizace,
-  "vyzva-khs-mereni-pracovniho-prostredi": landingKategorizace,
+  "vyzva-khs-mereni-pracovniho-prostredi": {
+    cs: { href: "/podklady-pro-khs", title: "Podklady pro KHS" },
+    en: { href: "/podklady-pro-khs", title: "Documents for the Czech public health authority" },
+    de: { href: "/podklady-pro-khs", title: "Unterlagen für die tschechische Gesundheitsbehörde" }
+  },
   "kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku": landingHlukKolaudace,
   "hluk-z-tepelnych-cerpadel-a-vzt-jednotek-co-resit-pred-kolaudaci": landingHlukKolaudace,
   "kolaudace-vyrobni-haly-provozovny-khs-mereni": landingKolaudace

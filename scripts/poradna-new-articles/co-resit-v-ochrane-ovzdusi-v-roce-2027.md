@@ -46,7 +46,7 @@ Postup ke změně povolení rozebíráme v článku [Lhůta 1. 3. 2027](/poradna
 
 U vyjmenovaných skládek platí od 1. ledna 2027 nové technické podmínky podle vyhlášky: pravidelný úklid a skrápění komunikací, sledování aktivních etap u vybraných odpadů a nakládání se skládkovým plynem. Co z toho se Vás týká, závisí na zařazení pod kód 2.2 a na přijímaných odpadech. Podrobně: [Skládky: podmínky provozu od roku 2027](/poradna/skladky-ovzdusi-povinnosti-2027/).
 
-[Novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) mění od 1. ledna 2027 vybraná závazná stanoviska ochrany ovzduší na vyjádření a upravuje návaznost na povolování staveb. Mění také propojení jednotného environmentálního stanoviska s EIA; samotný zákon o JES se ruší až k 1. lednu 2028. Dříve podané žádosti se řídí přechodnými ustanoveními. Povolení záměru a povolení provozu vyjmenovaného zdroje jsou dvě řízení a u nové technologie běží současně: [JES a EIA](/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/), [povolení provozu](/sluzby/povoleni-provozu/).
+[Novela č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215) mění od 1. ledna 2027 vybraná závazná stanoviska ochrany ovzduší na vyjádření a upravuje návaznost na povolování staveb. Mění také propojení jednotného environmentálního stanoviska s EIA; samotný zákon o JES se ruší až k 1. lednu 2028. Dříve podané žádosti se řídí přechodnými ustanoveními. U nové technologie rozlišujte povolení záměru a povolení provozu vyjmenovaného zdroje. Ověřte si, které podklady a v jaké fázi budete potřebovat: [JES a EIA](/poradna/jes-a-eia-kdy-se-resi-jednotne-environmentalni-stanovisko-spolecne-s-eia/), [povolení provozu](/sluzby/povoleni-provozu/).
 
 ## Co ověřit v povolení a evidenci
 
@@ -60,7 +60,7 @@ Od 1. ledna 2028 se u vyjmenovaných zdrojů kódu 4.13 snižuje emisní limit p
 
 ## Pořadí práce v prvním čtvrtletí
 
-V lednu sepište rozhodnutí a zdroje a porovnejte je s provozem. V lednu a únoru připravte podklady pro případnou změnu povolení a uzavřete evidenci za rok 2026; žádost podejte v únoru, SPE a poplatkové přiznání do 31. března. Měření přijde na řadu od dubna.
+V lednu porovnejte seznam zdrojů a platná rozhodnutí se skutečným provozem. Během ledna a února uzavřete evidenci za rok 2026 a připravte podklady k případné změně povolení. Pokud se Vás březnová lhůta týká, doporučujeme podat žádost už v únoru. SPE a poplatkové přiznání podejte do 31. března, pokud Vám příslušná povinnost vznikla. Dubnové měření v příkladu výše je součástí plánu konkrétního provozu. Vlastní termín určete podle požadavků pro Váš zdroj.
 
 Pošlete nám seznam zdrojů a platná rozhodnutí. Sestavíme plán na Váš areál a navážeme [měřením emisí](/sluzby/mereni-emisi/), [ISPOP a evidencí](/sluzby/ispop/) nebo [odbornými podklady](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/).
 

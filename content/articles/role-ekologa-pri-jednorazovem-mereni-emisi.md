@@ -46,7 +46,7 @@ Kdo ohlášení skutečně podává, upřesněte před objednávkou. Rozdělení
 
 ## Termín a ohlášení
 
-Změnu nebo zrušení termínu z předvídatelných důvodů ohlaste stejným způsobem **nejméně 1 pracovní den před původním termínem**. Autorizovaná osoba ohlašuje údaje z protokolu do 60 dnů od měření (§ 34 odst. 2 písm. b), ohlášení termínu to ale nenahrazuje. Při změně postupujte podle článku [Měření emisí v roce 2026: elektronické hlášení](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
+Zúžení rozsahu nebo zrušení měření z předvídatelných důvodů ohlaste v ISPOP **nejméně 1 pracovní den před původním termínem**. Při přesunu nejprve zrušte původní termín. Nový termín vyžaduje samostatné řádné hlášení s plným předstihem uvedeným výše. Autorizovaná osoba ohlašuje údaje z protokolu do 60 dnů od měření (§ 34 odst. 2 písm. b), ohlášení termínu to ale nenahrazuje. Při změně postupujte podle článku [Měření emisí v roce 2026: elektronické hlášení](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
 Pokud ohlášení v ISPOP podává externí zmocněnec, vyžádejte si potvrzení podání a oznámený rozsah. Předem se dohodněte, kdo případnou změnu termínu ohlásí.
 

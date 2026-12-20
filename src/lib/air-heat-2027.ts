@@ -1,9 +1,9 @@
 // Příloha 2 část II body 2 a 3; samostatný zdroj bez součtu, rok 2027.
-// Odbornou kontrolu této verze potvrdil zadavatel 19. 12. 2026.
+// The transitional rules below apply only within the 2027 operating assessment.
 import type { DutyAnswers, DutyQuestion } from "./air-operator-rules";
 
 export function heatQuestion(code: string, a: DutyAnswers, w: number): DutyQuestion | undefined {
-  const ask = (field: "fuel" | "group27" | "item27" | "band27", title: string, help: string, labels: string[]): DutyQuestion => ({
+  const ask = (field: "airHeating" | "gridDrive" | "districtHeat" | "fuel" | "group27" | "item27" | "band27", title: string, help: string, labels: string[]): DutyQuestion => ({
     field,
     title,
     help,
@@ -17,6 +17,19 @@ export function heatQuestion(code: string, a: DutyAnswers, w: number): DutyQuest
       "Zkontrolujte výjimky, zejména přímý ohřev materiálu, sušení a dopalování. Nejde o motor ani turbínu.",
       ["Ano, spadá pod § 13", "Ne, jde o výjimku"],
     );
+  if (code === "1.4" && a.band27 === "0" && !a.airHeating)
+    return ask("airHeating", "Jak ohříváte vzduch nebo jiné plynné médium?",
+      "Rozhoduje kontakt se spalinami. Přímý ohřev předmětů nebo materiálu spalinami patří mezi výjimky § 13.",
+      ["Spaliny se mísí se vzduchem a směs vytápí prostor", "Výměníkem bez kontaktu se spalinami, které odcházejí samostatně komínem"]);
+  if (code === "1.4" && a.airHeating === "unknown") return;
+  if (code === "1.3" && !a.gridDrive)
+    return ask("gridDrive", "Pohání turbína kompresor nezbytný pro bezpečnost vnitrostátní plynárenské přepravní soustavy?",
+      "U takového pohonu zkontrolujte i den uvedení do provozu. Přechodné ustanovení zahrnuje také 20. prosinec 2018.",
+      ["Ne, případně byla uvedena do provozu po 20. prosinci 2018", "Ano, uvedena do provozu nejpozději 20. prosince 2018"]);
+  if (w > 5000000 && a.age === "older" && !a.districtHeat)
+    return ask("districtHeat", "Dodáváte alespoň 50 % užitného tepla do veřejné sítě dálkového vytápění?",
+      "Započítejte dodávky páry, teplé nebo horké vody. Rozhoduje klouzavý průměr za pět let.",
+      ["Ne, podíl je nižší nebo teplo do sítě nedodáváme", "Ano, alespoň 50 %"]);
   if (!a.fuel) return;
   if (a.fuel === "fluid" && !a.group27)
     return ask("group27", "Jaké je konkrétní palivo?", "Posuzujeme jediné palivo, nikoli směs.", [
@@ -44,12 +57,31 @@ export function heatQuestion(code: string, a: DutyAnswers, w: number): DutyQuest
     return ask("item27", "Jaké je zatížení turbíny?", "Zatížení ovlivní použitelnost limitu NOₓ.", ["Alespoň 70 %", "Pod 70 %"]);
 }
 
+// Annex 2, Part II, introductory paragraphs and Decree 398/2025, Art. II.
+// Keep intervals separate: an exception to the limit table is not an exemption from monitoring.
+export function heatReview(code: string, a: DutyAnswers, w: number) {
+  if (w <= 300000 || w >= 50000000) return;
+  if (code === "1.4" && a.band27 === "0") {
+    if (!["0","1"].includes(a.airHeating ?? ""))
+      return "Zjistěte, zda se spaliny mísí s vytápěcím vzduchem, nebo odcházejí odděleně za výměníkem. Bez tohoto údaje nelze zvolit vztažný kyslík.";
+    if (a.airHeating === "1" && w <= 5000000 && a.age === "older")
+      return "U tohoto nepřímého ohřevu do 5 MW včetně před 20. prosincem 2018 se tabulka 3.1.2 použije až od 1. ledna 2030. Pro rok 2027 prověřte použitelnost tabulky 2.1.2 a podmínky povolení.";
+  }
+  if (code === "1.2" && a.fuel === "fluid" && a.group27 === "4" && w <= 5000000)
+    return "U motoru do 5 MW včetně na skládkový plyn ověřte typ motoru a datum zahájení stavby nebo přestavby. Do konce roku 2029 platí podle čl. II bodu 3 vyhlášky č. 398/2025 Sb. tabulka 1.2.2.";
+  if (code === "1.3" && (a.gridDrive !== "0" || (w > 5000000 && a.age !== "newer")))
+    return "U turbíny nad 5 MW před 20. prosincem 2018 a u vybraných pohonů plynových kompresorů zkontrolujte čl. II bod 2 vyhlášky č. 398/2025 Sb. Pokud se na zdroj vztahuje, použijte do konce roku 2029 tabulku 1.3.2.";
+  if (w > 5000000 && a.age === "older" && a.districtHeat !== "0")
+    return "Ověřte pětiletý podíl dodávek užitného tepla do veřejné sítě. Při splnění čl. II bodu 1 vyhlášky č. 398/2025 Sb. platí do konce roku 2029 tabulky 2.1.2, 2.2.2 nebo 2.3.2. Limit SO₂ nesmí překročit 1 100 mg/m³.";
+}
+
 export function thermalLimits(code: string, a: DutyAnswers, w: number) {
+  if (heatReview(code,a,w)) return;
   if (
     !(w > 300000 && w < 50000000) ||
     !["ordinary", "reserve"].includes(a.use ?? "") ||
     (code === "1.4" && a.band27 !== "0") ||
-    (a.use === "reserve" && ["1.2", "1.3"].includes(code) && a.hours300 !== "over")
+    (a.use === "reserve" && ["1.2", "1.3"].includes(code) && !["over","exact"].includes(a.hours300 ?? ""))
   )
     return;
   const limited = a.hours500 === "within",
@@ -73,7 +105,7 @@ export function thermalLimits(code: string, a: DutyAnswers, w: number) {
       "Příloha č. 2, tabulka " +
       (limited ? "2." + section + ".2" : "3." + section + (fresh ? ".1" : ".2")) +
       ". Normální stavové podmínky, suchý plyn, referenční O₂ " +
-      oxygen +
+      (code === "1.4" && a.airHeating === "0" ? 17 : oxygen) +
       " %. " +
       note,
   });
@@ -128,7 +160,7 @@ export function thermalLimits(code: string, a: DutyAnswers, w: number) {
       limited || small || !liquid || oil ? undefined : (fresh ? medium : twenty) ? 20 : 10,
       limited || small || gas || oil ? undefined : liquid ? 120 : bio ? (fresh ? 40 : 60) : 15,
       (a.item27 === "1" ? "Pod 70 % zatížení se tabulkový limit NOₓ neuplatní. " : "") +
-        (!small && fresh && other && !liquid ? "U NOₓ porovnáno s přísnější tabulkou 2.3.2." : ""),
+        (a.item27 === "0" && !limited && !small && fresh && other && !liquid ? "U NOₓ porovnáno s přísnější tabulkou 2.3.2." : ""),
     );
   }
   if (!["1.1", "1.4"].includes(code)) return;
@@ -144,7 +176,7 @@ export function thermalLimits(code: string, a: DutyAnswers, w: number) {
         medium ? 500 : biomass && a.item27 === "1" ? 500 : 300,
         medium ? 50 : 30,
         undefined,
-        medium ? "" : "U SO₂ zkontrolujte poznámku 1 k tabulce 2.1.2 a použitý druh paliva.",
+        medium ? "" : "V tabulce 2.1.2 je poznámka 1 u SO₂ zrušena. Ověřte použitelný limit pro konkrétní palivo a provoz.",
       );
     if (!biomass)
       return result(
@@ -189,7 +221,7 @@ export function thermalLimits(code: string, a: DutyAnswers, w: number) {
     50,
     undefined,
     gas || small || limited || (!fresh && medium) ? undefined : bio ? (fresh ? 100 : 170) : 35,
-    !fresh || small || !gas
+    limited || !fresh || small || !gas
       ? "Pro NOₓ ověřte podmínky výjimky při prokázané technické nedosažitelnosti s nízkoemisními hořáky."
       : "",
   );

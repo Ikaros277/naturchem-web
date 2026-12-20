@@ -39,7 +39,7 @@ Podle § 12 kontrolního řádu protokol uvádí předmět kontroly, kontrolní 
 
 | Část protokolu | Co ověřit |
 | --- | --- |
-| Kontrolované zdroje a výduchy | Označení odpovídá povolení a evidenci. Záměna čísla zdroje zpochybní celé zjištění |
+| Kontrolované zdroje a výduchy | Označení odpovídá povolení a evidenci. Při záměně čísla zdroje ověřte, ke kterému zařízení se zjištění vztahuje |
 | Popis zjištěného stavu | Datum, místo a dokument, o který se zjištění opírá |
 | Označení předpisu | Citovaná povinnost se týká právě Vašeho zdroje |
 | Odkaz na podklady | Inspekce pracovala s aktuální verzí povolení, provozního řádu a protokolů |
@@ -61,10 +61,10 @@ Námitky podáváte písemně. Musí uvádět, proti kterému zjištění směř
 | --- | --- | --- |
 | 30 dnů (60 dnů) | Inspekce vyhotoví protokol od posledního kontrolního úkonu | § 12 odst. 2 |
 | 15 dnů | Podání námitek od doručení, pokud protokol nestanoví delší lhůtu | § 13 odst. 1 |
-| 7 dnů | Kontrolující může námitkám vyhovět sám | § 14 odst. 1 |
-| 30 dnů | Nadřízená osoba o nevyhovených námitkách rozhodne | § 14 odst. 1 |
+| 7 dnů | Vedoucí kontrolní skupiny nebo kontrolující může námitkám vyhovět. Lhůta běží od doručení námitek | § 14 odst. 1 |
+| 30 dnů | Pokud námitkám nebylo vyhověno, vyřídí je nadřízená osoba. I tato lhůta se počítá od doručení námitek | § 14 odst. 1 |
 
-Ve zvlášť složitém případě se třicetidenní lhůta nadřízené osoby prodlužuje o dalších 30 dnů. Pokud mezitím začne správní řízení o sankci nebo nápravě, mohou být námitky se souhlasem nadřízené osoby vyřízeny v jeho rámci (§ 14 odst. 3).
+Ve zvlášť složitém případě se lhůta nadřízené osoby prodlužuje o dalších 30 dnů. O prodloužení Vás musí předem vyrozumět. Pokud před vyřízením námitek začne přímo související správní řízení o sankci nebo opatření k nápravě, mohou se souhlasem nadřízené osoby přejít do tohoto řízení námitky týkající se projednávaných skutečností (§ 14 odst. 3).
 
 K námitce přiložte doklad, který zjištění vyvrací nebo upřesňuje: výňatek z povolení, provozní řád, deníky a záznamy za sporné období, protokol z měření nebo servisní doklad. Chyby v protokolu, například záměnu zdroje, opravuje kontrolní orgán dodatkem k protokolu.
 

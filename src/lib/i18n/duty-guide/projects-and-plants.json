@@ -1,0 +1,314 @@
+{
+  "Parcelní čísla, mapa, činnost, maximální kapacita a dostupná vyjádření ochrany přírody.": [
+    "Plot numbers, map, activity, maximum capacity and any available opinions from the nature conservation authority.",
+    "Flurstücksnummern, Karte, Tätigkeit, Höchstkapazität und vorliegende Stellungnahmen der Naturschutzbehörde."
+  ],
+  "U menšího záměru záleží i na umístění": [
+    "Location matters for smaller projects too",
+    "Auch bei kleineren Vorhaben zählt der Standort"
+  ],
+  "Podíváme se na mapu, činnosti a kapacity. Pomůžeme Vám určit, zda připravit oznámení podlimitního záměru.": [
+    "We will review the map, activities and capacities with you to establish whether to prepare a notification for a project below the threshold.",
+    "Wir prüfen Lageplan, Tätigkeiten und Kapazitäten und klären mit Ihnen, ob eine Anzeige für ein Vorhaben unterhalb des Schwellenwerts vorzubereiten ist."
+  ],
+  "Prověření podlimitního nebo nejasného záměru": [
+    "Checking a project below the threshold or with unclear classification",
+    "Prüfung eines Vorhabens unterhalb des Schwellenwerts oder mit unklarer Einstufung"
+  ],
+  "I u podlimitního záměru může rozhodovat umístění, podíl z limitní hodnoty a povaha zásahu. Samostatně se prověřují možné významné vlivy na evropsky významné lokality a ptačí oblasti.": [
+    "For a project below the threshold, the location, the percentage of the threshold reached and the nature of the works may be decisive. Potential significant effects on sites of Community importance and special protection areas for birds are assessed separately.",
+    "Bei Vorhaben unterhalb des Schwellenwerts können Standort, erreichter Anteil des Schwellenwerts und Art des Eingriffs entscheidend sein. Mögliche erhebliche Auswirkungen auf Gebiete von gemeinschaftlicher Bedeutung und Vogelschutzgebiete werden gesondert geprüft."
+  ],
+  "Nechte ověřit konkrétní bod přílohy č. 1 a postup podle § 4. Při nejasném zařazení projednejte s příslušným úřadem, zda bude potřebovat oznámení podlimitního záměru.": [
+    "Check the specific entry in Annex 1 and the procedure under Section 4. If the classification is unclear, ask the competent authority whether it needs a notification for a project below the threshold.",
+    "Lassen Sie den einschlägigen Eintrag in Anhang 1 und das Verfahren nach § 4 prüfen. Fragen Sie bei unklarer Einstufung die zuständige Behörde, ob sie eine Anzeige für ein Vorhaben unterhalb des Schwellenwerts benötigt."
+  ],
+  "Pokud má studie posloužit pro EIA i pro povolení zdroje podle § 11 zákona o ochraně ovzduší, uveďte oba účely v zadání. Podle nich vybereme, které situace bude potřeba spočítat.": [
+    "If the study is to support both the EIA and source permitting under Section 11 of the Czech Air Protection Act, specify both purposes in the brief. We will use them to select the scenarios to model.",
+    "Soll die Studie sowohl der UVP als auch der Genehmigung der Quelle nach § 11 des tschechischen Luftreinhaltegesetzes dienen, geben Sie beide Zwecke im Auftrag an. Wir legen danach die zu berechnenden Szenarien fest."
+  ],
+  "Před změnou technologie ověřte zařazení zdroje": [
+    "Check source classification before changing the process",
+    "Einstufung der Quelle vor der Verfahrensänderung prüfen"
+  ],
+  "Porovnejte současnou a plánovanou kapacitu, paliva, suroviny a výduchy. Pokud máte povolení, vyznačte rozdíly oproti schválenému stavu. S příslušným úřadem si předem vyjasněte, zda je potřeba nové povolení nebo změna stávajícího.": [
+    "Compare current and planned capacities, fuels, raw materials and outlets. If you have a permit, mark any differences from the approved configuration. Ask the competent authority in advance whether you need a new permit or an amendment.",
+    "Vergleichen Sie die bisherigen und geplanten Kapazitäten, Brennstoffe, Einsatzstoffe und Auslässe. Liegt eine Genehmigung vor, kennzeichnen Sie Abweichungen vom genehmigten Zustand. Klären Sie vorab mit der Behörde, ob eine neue Genehmigung oder eine Änderung erforderlich ist."
+  ],
+  "Popis změny, kapacity před a po změně, paliva, emise a případná rozhodnutí.": [
+    "Description of the change, capacity before and after the change, fuels, emissions and any existing decisions.",
+    "Beschreibung der Änderung, Kapazität vor und nach der Änderung, Brennstoffe, Emissionen und vorliegende Bescheide."
+  ],
+  "Hluková a rozptylová studie": [
+    "Noise and air dispersion studies",
+    "Schallgutachten und Luftschadstoffausbreitung"
+  ],
+  "Porovnání variant před dokončením projektu": [
+    "Comparing options before finalising the design",
+    "Variantenvergleich vor Abschluss der Planung"
+  ],
+  "Předběžný výpočet pomůže porovnat umístění výduchů, zdrojů hluku nebo příjezdové trasy. Rozsah podkladů pro povolení se následně určí podle konkrétního návrhu.": [
+    "Preliminary modelling helps compare outlet locations, noise source positions or access routes. The final design will determine what documents the permit application requires.",
+    "Eine Vorberechnung erleichtert den Vergleich verschiedener Standorte für Auslässe und Schallquellen oder unterschiedlicher Zufahrten. Die konkrete Planung bestimmt anschließend den Umfang der Genehmigungsunterlagen."
+  ],
+  "Výkres s vyznačením variant, sousední zástavba, technické parametry a odhad provozu.": [
+    "Drawing showing the alternatives, surrounding development, technical specifications and expected operating conditions.",
+    "Zeichnung der Varianten, benachbarte Bebauung, technische Daten und voraussichtliche Betriebsbedingungen."
+  ],
+  "Vyjděte ze stanoviska orgánu ochrany přírody": [
+    "Start with the nature conservation authority’s opinion",
+    "Stellungnahme der Naturschutzbehörde zugrunde legen"
+  ],
+  "Projdeme požadavky na oznámení EIA. Samostatně si ověřte zvláštní autorizaci zpracovatele posouzení Natura 2000.": [
+    "We will review the EIA notification requirements. Check separately that the person preparing the Natura 2000 assessment holds the specific authorisation required.",
+    "Wir prüfen die Anforderungen an die UVP-Anzeige. Prüfen Sie gesondert, ob die mit der Natura-2000-Verträglichkeitsprüfung beauftragte Person über die besondere Zulassung verfügt."
+  ],
+  "Záměr s možným vlivem na lokality Natura 2000": [
+    "Project with potential effects on Natura 2000 sites",
+    "Vorhaben mit möglichen Auswirkungen auf Natura-2000-Gebiete"
+  ],
+  "Pokud podle stanoviska může záměr významně ovlivnit chráněnou lokalitu nebo ptačí oblast, zajistěte posouzení osobou se zvláštní autorizací. Jeho závěry zapracujte do oznámení a posouzení přiložte.": [
+    "If the opinion indicates that the project may significantly affect a protected site or a special protection area for birds, commission an assessment by a specifically authorised person. Include the findings in the notification and attach the assessment.",
+    "Kann das Vorhaben laut Stellungnahme ein Schutzgebiet oder Vogelschutzgebiet erheblich beeinträchtigen, beauftragen Sie eine dafür besonders zugelassene Person mit der Prüfung. Übernehmen Sie die Ergebnisse in die Anzeige und fügen Sie das Gutachten bei."
+  ],
+  "Ověřte, zda stanovisko pokrývá aktuální varianty i souběh s dalšími projekty. S příslušným úřadem projděte požadavky na varianty a další postup podle § 6 odst. 4.": [
+    "Check that the opinion covers the current alternatives and cumulative effects with other projects. Discuss the requirements for alternatives and the next steps under Section 6(4) with the competent authority.",
+    "Prüfen Sie, ob die Stellungnahme die aktuellen Varianten und das Zusammenwirken mit anderen Vorhaben abdeckt. Klären Sie mit der zuständigen Behörde die Anforderungen an Varianten und das weitere Verfahren nach § 6 Abs. 4."
+  ],
+  "Stanovisko orgánu ochrany přírody, popis záměru, mapu zásahů a varianty projektu.": [
+    "Nature conservation authority’s opinion, project description, map of affected areas and project alternatives.",
+    "Stellungnahme der Naturschutzbehörde, Vorhabenbeschreibung, Karte der Eingriffe und Planungsvarianten."
+  ],
+  "Probrat podklady pro EIA": [
+    "Discuss the EIA documents",
+    "UVP-Unterlagen besprechen"
+  ],
+  "Nový podlimitní záměr": [
+    "New project below the threshold",
+    "Neues Vorhaben unterhalb des Schwellenwerts"
+  ],
+  "Z tohoto bodu povinnost zjišťovacího řízení nevyplývá": [
+    "This provision does not trigger a screening requirement",
+    "Aus dieser Bestimmung ergibt sich keine Pflicht zur Vorprüfung"
+  ],
+  "Pro § 4 odst. 1 písm. d) musí být současně splněna hranice alespoň 25 % limitu i umístění ve zvláště chráněném území nebo jeho ochranném pásmu. Podle odpovědí alespoň jedna podmínka chybí.": [
+    "Section 4(1)(d) requires both at least 25% of the threshold and a location in a specially protected area or its buffer zone. Your answers indicate that at least one condition is not met.",
+    "§ 4 Abs. 1 Buchst. d setzt voraus, dass mindestens 25 % des Schwellenwerts erreicht werden und der Standort in einem besonders geschützten Gebiet oder seiner Schutzzone liegt. Nach Ihren Angaben fehlt mindestens eine Voraussetzung."
+  ],
+  "Ověřte, že záměr jako celek nespadá pod jinou položku přílohy č. 1. Pro změnu stávajícího záměru platí odlišná pravidla. Další povolení posuzujte zvlášť.": [
+    "Check whether another entry in Annex 1 covers the project as a whole. Changes to existing projects follow different rules. Check other permit requirements separately.",
+    "Prüfen Sie, ob das Gesamtvorhaben unter einen anderen Eintrag in Anhang 1 fällt. Für Änderungen bestehender Vorhaben gelten andere Regeln. Prüfen Sie weitere Genehmigungspflichten gesondert."
+  ],
+  "Položky přílohy č. 1, výpočet kapacity, zákres umístění a stanovisko k aktuálnímu návrhu.": [
+    "Annex 1 entries, capacity calculation, site plan and opinion on the current design.",
+    "Einträge aus Anhang 1, Kapazitätsberechnung, Lageplan und Stellungnahme zum aktuellen Entwurf."
+  ],
+  "Pokud máte více navazujících činností, vyjasněte nejprve jejich společné zařazení s příslušným úřadem.": [
+    "If several activities are linked, first clarify with the competent authority how to classify them together.",
+    "Klären Sie bei mehreren zusammenhängenden Tätigkeiten zunächst mit der zuständigen Behörde, wie diese gemeinsam einzustufen sind."
+  ],
+  "K zařazení záměru potřebujete znát jeho kapacitu": [
+    "Classification depends on the project’s capacity",
+    "Für die Einstufung ist die Kapazität des Vorhabens maßgeblich"
+  ],
+  "Projdeme s Vámi jednotlivé části projektu a ověříme, ke kterým položkám zákona se vztahují.": [
+    "We will go through each part of the project with you and identify the applicable entries in the Act.",
+    "Wir gehen mit Ihnen die einzelnen Projektteile durch und prüfen, welche Einträge des Gesetzes jeweils zutreffen."
+  ],
+  "Zařazení nového záměru pro EIA": [
+    "EIA classification of a new project",
+    "UVP-Einstufung eines neuen Vorhabens"
+  ],
+  "Porovnejte druh činnosti a její kapacitu s přílohou č. 1 zákona o EIA. Pokud nový záměr splňuje podmínky kategorie I, posuzuje se vždy. U kategorie II při splnění podmínek rozhodne o dalším posouzení zjišťovací řízení.": [
+    "Compare the activity and capacity with Annex 1 to the Czech EIA Act. New projects meeting the Category I criteria always require assessment. Where the Category II criteria are met, screening determines whether further assessment is required.",
+    "Vergleichen Sie Tätigkeit und Kapazität mit Anhang 1 des tschechischen UVP-Gesetzes. Erfüllt ein neues Vorhaben die Kriterien der Kategorie I, ist stets eine UVP erforderlich. Bei erfüllten Kriterien der Kategorie II entscheidet die Vorprüfung über die weitere Prüfung."
+  ],
+  "Vypište jednotlivé části projektu a jejich kapacity v jednotkách uvedených v příloze. Zahrňte i související činnosti, umístění a možný vliv na lokality Natura 2000.": [
+    "List the project components and capacities in the units used in the annex. Include related activities, the location and potential effects on Natura 2000 sites.",
+    "Listen Sie die Projektteile mit ihren Kapazitäten in den Einheiten des Anhangs auf. Berücksichtigen Sie auch verbundene Tätigkeiten, den Standort und mögliche Auswirkungen auf Natura-2000-Gebiete."
+  ],
+  "Situace na mapě, soupis činností, projektované kapacity, doprava a varianty.": [
+    "Site map, list of activities, design capacities, traffic and alternatives.",
+    "Lageplan, Tätigkeiten, Auslegungskapazitäten, Verkehr und Varianten."
+  ],
+  "Ve výzvě úřadu vyhledejte termín a požadovaný doklad": [
+    "Find the deadline and requested document in the authority’s notice",
+    "Frist und geforderten Nachweis im Schreiben der Behörde nachschlagen"
+  ],
+  "Vyjasnění požadavku úřadu": [
+    "Clarifying an authority’s request",
+    "Behördliche Anforderung klären"
+  ],
+  "Pro určení dalšího postupu potřebujeme znát přesné znění požadavku a fázi řízení. Rozhodující může být i datum doručení.": [
+    "To identify the next step, we need the exact wording of the request and the current stage of the proceedings. The date of service may also matter.",
+    "Für das weitere Vorgehen benötigen wir den genauen Wortlaut der Anforderung und den Verfahrensstand. Auch das Zustelldatum kann entscheidend sein."
+  ],
+  "Vyznačte, kdo má jaký dokument dodat, v jaké lhůtě a kterého místa či zařízení se požadavek týká. Pokud lhůta běží, řešte případné nejasnosti přímo s úřadem.": [
+    "Mark who must provide which document, by when and for which site or equipment. If the time limit is already running, clarify any uncertainties directly with the authority.",
+    "Markieren Sie, wer welchen Nachweis bis wann erbringen soll und auf welchen Ort oder welche Anlage sich die Anforderung bezieht. Läuft die Frist bereits, klären Sie offene Fragen direkt mit der Behörde."
+  ],
+  "Stačí relevantní část výzvy bez osobních údajů, obec, druh provozu a termín.": [
+    "The relevant excerpt without personal data, the municipality, type of operation and deadline will suffice.",
+    "Der betreffende Auszug ohne personenbezogene Daten, die Gemeinde, die Betriebsart und die Frist genügen."
+  ],
+  "Upřesnění požadavku úřadu": [
+    "Details of the authority’s request",
+    "Einzelheiten zur behördlichen Anforderung"
+  ],
+  "Projdeme s Vámi zadání a určíme, které odborné podklady pro Vás můžeme připravit.": [
+    "We will review the request with you and identify which specialist documents we can prepare.",
+    "Wir besprechen die Anforderung mit Ihnen und klären, welche Fachunterlagen wir für Sie erstellen können."
+  ],
+  "Rozptylová studie jako subdodávka": [
+    "Subcontracted air dispersion study",
+    "Ausbreitungsrechnung im Unterauftrag"
+  ],
+  "Situace se souřadnicemi výduchů, jejich parametry, emise, doby provozu, doprava a varianty záměru.": [
+    "Site plan with outlet coordinates, outlet specifications, emissions, operating times, traffic and project alternatives.",
+    "Lageplan mit Auslasskoordinaten, Auslassdaten, Emissionen, Betriebszeiten, Verkehr und Vorhabenvarianten."
+  ],
+  "Každá studie má vlastní výpočet. Pro oba použijeme stejný výkres, kapacitu provozu a trasy dopravy.": [
+    "We calculate each study separately using the same drawing, operating capacity and traffic routes for both.",
+    "Wir führen die Berechnungen für beide Studien getrennt durch. Dabei verwenden wir denselben Plan, dieselbe Betriebskapazität und dieselben Verkehrswege."
+  ],
+  "Výpočty osvětlení": [
+    "Lighting calculations",
+    "Lichttechnische Berechnungen"
+  ],
+  "Označte ve výkresu místa, kde potřebujete světlo ověřit": [
+    "Mark the areas where lighting needs checking on the drawing",
+    "Zu prüfende Bereiche im Plan markieren"
+  ],
+  "Při výběru svítidel nebo změně dispozice porovnejte varianty výpočtem. Pokud potřebujete protokol o skutečném osvětlení po montáži, zvolte měření na místě.": [
+    "When selecting luminaires or changing the layout, compare options by calculation. For a report on actual lighting after installation, choose an on-site measurement.",
+    "Vergleichen Sie bei der Leuchtenauswahl oder einer Änderung der Raumaufteilung die Varianten rechnerisch. Für einen Messbericht zur tatsächlichen Beleuchtung nach der Montage wählen Sie eine Messung vor Ort."
+  ],
+  "U pracovišť zakreslete stroje, regály a výšku pracovních ploch. Pro posouzení denního světla a zastínění vyznačte okna, světové strany a okolní budovy.": [
+    "For workplaces, show machines, shelving and work surface heights. For daylight and shading assessments, mark windows, compass directions and surrounding buildings.",
+    "Tragen Sie für Arbeitsplätze Maschinen, Regale und die Höhe der Arbeitsflächen ein. Kennzeichnen Sie zur Beurteilung von Tageslicht und Verschattung Fenster, Himmelsrichtungen und umliegende Gebäude."
+  ],
+  "Půdorys, řez, účel výpočtu a dostupné údaje o svítidlech nebo zasklení.": [
+    "Floor plan, section, purpose of the calculation and available luminaire or glazing specifications.",
+    "Grundriss, Schnitt, Berechnungszweck und verfügbare Angaben zu Leuchten oder Verglasung."
+  ],
+  "Porovnáme varianty osvětlení a výsledky vyznačíme v půdorysu. U zastínění a proslunění nejprve ověříme, zda můžeme požadované posouzení zpracovat.": [
+    "We will compare lighting options and mark the results on the floor plan. For shading and sunlight exposure, we first check whether we can carry out the assessment requested.",
+    "Wir vergleichen die Beleuchtungsvarianten und tragen die Ergebnisse in den Grundriss ein. Bei Verschattung und Besonnung prüfen wir zunächst, ob wir die gewünschte Beurteilung durchführen können."
+  ],
+  "Poptat výpočet osvětlení": [
+    "Request a lighting calculation",
+    "Lichtberechnung anfragen"
+  ],
+  "Měření emisí: Lakovna": [
+    "Emission testing: paint shop",
+    "Emissionsmessung: Lackiererei"
+  ],
+  "Oddělte výduchy z nanášení, sušení a čištění": [
+    "Distinguish between outlets for coating, drying and cleaning",
+    "Auslässe für Beschichtung, Trocknung und Reinigung unterscheiden"
+  ],
+  "Zjistěte, které činnosti mají společné odsávání a kdy probíhá běžný výrobní cyklus. Zahrňte i používaná ředidla a čisticí prostředky.": [
+    "Identify which activities share an extraction system and when a normal production cycle takes place. Include the thinners and cleaning agents used.",
+    "Klären Sie, welche Tätigkeiten eine gemeinsame Absaugung nutzen und wann ein üblicher Produktionszyklus stattfindet. Berücksichtigen Sie auch die eingesetzten Verdünner und Reinigungsmittel."
+  ],
+  "Seznam nátěrových hmot, spotřeby, bezpečnostní listy, schéma odsávání a způsob čištění vzduchu.": [
+    "List of coatings, consumption figures, safety data sheets, extraction diagram and air treatment method.",
+    "Liste der Beschichtungsstoffe, Verbrauchsmengen, Sicherheitsdatenblätter, Absaugplan und Verfahren zur Abluftreinigung."
+  ],
+  "Měření emisí: Bioplynová stanice": [
+    "Emission testing: biogas plant",
+    "Emissionsmessung: Biogasanlage"
+  ],
+  "Rozlište jednotlivé motory a jejich výfuky": [
+    "Identify each engine and its exhaust outlet",
+    "Motoren und zugehörige Abgasauslässe einzeln erfassen"
+  ],
+  "Zjistěte, které jednotky budou během měření v chodu. Uveďte změny motoru, paliva nebo čištění spalin od posledního měření.": [
+    "Find out which units will be running during the measurement. Note any changes to engines, fuel or exhaust gas treatment since the last measurement.",
+    "Klären Sie, welche Aggregate während der Messung laufen werden. Geben Sie Änderungen an Motoren, Brennstoff oder Abgasreinigung seit der letzten Messung an."
+  ],
+  "Seznam jednotek, příkony, palivo, provozní hodiny a schéma výfuků.": [
+    "List of units, rated inputs, fuel, operating hours and exhaust layout.",
+    "Liste der Aggregate, Leistungsaufnahmen, Brennstoff, Betriebsstunden und Abgasführung."
+  ],
+  "Měření emisí: Dřevozpracující provoz": [
+    "Emission testing: woodworking facility",
+    "Emissionsmessung: Holzverarbeitung"
+  ],
+  "Zjistěte, kam vede odsávání od jednotlivých strojů": [
+    "Trace the extraction route from each machine",
+    "Absaugwege der einzelnen Maschinen ermitteln"
+  ],
+  "Rozlište vzduch odváděný ven od vzduchu vraceného do haly. Pro popis výrobního režimu uveďte souběh broušení, řezání a dalších operací.": [
+    "Distinguish air discharged outdoors from air returned to the workshop. Describe which sanding, cutting and other operations run at the same time.",
+    "Unterscheiden Sie zwischen Fortluft und in die Halle zurückgeführter Luft. Beschreiben Sie, welche Schleif-, Säge- und sonstigen Arbeiten gleichzeitig stattfinden."
+  ],
+  "Schéma odsávání, filtry, místa výduchů a zpracovávané materiály.": [
+    "Extraction diagram, filters, outlet locations and materials processed.",
+    "Absaugplan, Filter, Lage der Auslässe und verarbeitete Materialien."
+  ],
+  "Měření emisí: Sušárna": [
+    "Emission testing: dryer",
+    "Emissionsmessung: Trocknungsanlage"
+  ],
+  "Popište celý cyklus sušení": [
+    "Describe the full drying cycle",
+    "Gesamten Trocknungszyklus beschreiben"
+  ],
+  "Rozlište odvod spalin od odtahu ze sušicího prostoru. Uveďte, kdy se mění výkon, materiál nebo provozní teplota.": [
+    "Distinguish flue gas discharge from air extracted from the drying chamber. Indicate when output, material or operating temperature changes.",
+    "Unterscheiden Sie die Abgasführung von der Abluft aus dem Trockenraum. Geben Sie an, wann sich Leistung, Material oder Betriebstemperatur ändern."
+  ],
+  "Sušený materiál, způsob ohřevu, délku cyklu a schéma odtahů.": [
+    "Material being dried, heating method, cycle duration and extraction diagram.",
+    "Trocknungsgut, Heizverfahren, Zyklusdauer und Abluftschema."
+  ],
+  "Měření emisí: Dieselagregát": [
+    "Emission testing: diesel generator",
+    "Emissionsmessung: Dieselaggregat"
+  ],
+  "Uveďte, kdy a proč se agregát spouští": [
+    "Specify when and why the generator starts",
+    "Einsatzzeiten und Anlass für den Betrieb des Aggregats angeben"
+  ],
+  "Odlište záložní provoz, pravidelné zkoušky a běžnou výrobu elektřiny. Než stanovíte termín měření, ověřte, jaký režim se na stroj vztahuje.": [
+    "Distinguish standby use, periodic tests and regular electricity generation. Check which requirements apply before setting a measurement date.",
+    "Unterscheiden Sie zwischen Notstrombetrieb, regelmäßigen Probeläufen und regulärer Stromerzeugung. Klären Sie vor der Terminplanung, welche Vorschriften für das Aggregat gelten."
+  ],
+  "Údaje o motoru, tepelný příkon, palivo, účel a záznamy o provozních hodinách.": [
+    "Engine specifications, thermal input, fuel, intended use and operating hour records.",
+    "Motordaten, Feuerungswärmeleistung, Brennstoff, Einsatzzweck und Betriebsstundennachweise."
+  ],
+  "Měření emisí: Kovy v emisích": [
+    "Emission testing: metals in exhaust gases",
+    "Emissionsmessung: Metalle im Abgas"
+  ],
+  "Přiřaďte požadované prvky ke konkrétním výduchům": [
+    "Match the required elements to specific outlets",
+    "Zu bestimmende Elemente den Auslässen zuordnen"
+  ],
+  "Porovnejte seznam požadovaných kovů s používanými surovinami a povrchovými úpravami. Rozlište požadavek na jednotlivé prvky a na jejich skupiny.": [
+    "Compare the list of required metals with the raw materials and surface treatments used. Distinguish requirements for individual elements from those for groups of elements.",
+    "Vergleichen Sie die Liste der geforderten Metalle mit den eingesetzten Rohstoffen und Oberflächenbehandlungen. Unterscheiden Sie Vorgaben für einzelne Elemente und Elementgruppen."
+  ],
+  "Soupis látek, technologii, odlučování a příslušnou část zadání.": [
+    "List of substances, process, abatement method and relevant part of the brief.",
+    "Stoffliste, Verfahren, Abscheidung und einschlägiger Teil der Aufgabenstellung."
+  ],
+  "Měření emisí: Jiná technologie": [
+    "Emission testing: other process",
+    "Emissionsmessung: sonstiges Verfahren"
+  ],
+  "Popište cestu od výrobní operace až k výduchu": [
+    "Describe the path from the production step to the outlet",
+    "Weg vom Produktionsschritt bis zum Auslass beschreiben"
+  ],
+  "Uveďte, co se ve výrobě zpracovává, jak vznikají emise a kde se zachycují. Zakreslete, které linky mají společné odsávání.": [
+    "Specify the materials processed, how emissions arise and where they are captured. Show which lines share extraction equipment.",
+    "Beschreiben Sie, was verarbeitet wird, wie die Emissionen entstehen und wo sie erfasst werden. Zeichnen Sie ein, welche Linien eine gemeinsame Absaugung nutzen."
+  ],
+  "Popis technologie, kapacitu, materiály, výduchy a běžnou dobu provozu.": [
+    "Process description, capacity, materials, outlets and usual operating hours.",
+    "Verfahrensbeschreibung, Kapazität, Materialien, Auslässe und übliche Betriebszeiten."
+  ]
+}

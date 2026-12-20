@@ -25,8 +25,8 @@ export type AirCase = {
 };
 
 import { extraQuestion, extraReport, wasteCard, coatingQuestion, coatingRule, solventBoundary } from "./air-special-2027";
-import { heatQuestion, thermalLimits, largeQuestion, largeLimits } from "./air-heat-2027";
-export type DutyField = "deviceGroup" | "regime27" | "group27" | "item27" | "band27" | "operatingScope" | "stage" | "permitPresence" | "permit" | "targetDate" | "amount" | "fuel" | "use" | "hours300" | "hours500" | "age" |
+import { heatQuestion, heatReview, thermalLimits, largeQuestion, largeLimits } from "./air-heat-2027";
+export type DutyField = "airHeating" | "gridDrive" | "districtHeat" | "deviceGroup" | "regime27" | "group27" | "item27" | "band27" | "operatingScope" | "stage" | "permitPresence" | "permit" | "targetDate" | "amount" | "fuel" | "use" | "hours300" | "hours500" | "age" |
   "outlet" | "solvents" | "heat" | "metalProcess" | "periodicMethod" | "permitMethod" | "abatement" | "monitorPermit" |
   "changeEffect" | "parameterInterval" | "distanceScope" | "asphaltVariant" | "cleaningMix" | "compositeSolventAmount" | "compositeFinish" |
   "compositeDustOutlet" | "compositeDustMethod" | "annexVariant" |
@@ -522,7 +522,7 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
   if (activeCombustionBand) {
     if (input.operation2027) {
       const heat = heatQuestion(code,a,amount);
-      if (heat || code === "1.4" && a.band27 !== "0") return heat;
+      if (heat || code === "1.4" && (a.band27 !== "0" || a.airHeating === "unknown")) return heat;
       if (!a.fuel) return ask("fuel","Které jediné palivo spalujete?","U směsí nebo střídání paliv zvolte poslední možnost. Ověřte též výjimky v § 13.",
         [["gas","Zemní plyn"],["diesel","Plynový olej"],["fluid","Jiné plynné nebo kapalné palivo"],
           ...(["1.1","1.4"].includes(code) ? [["solid","Pevné palivo včetně biomasy"] as const] : [])]);
@@ -542,7 +542,7 @@ export function nextDutyQuestion(source: AirCase, answers: DutyAnswers): DutyQue
     if (["ordinary", "reserve"].includes(a.use) && !a.hours500) return ask("hours500", project ? "Jak dlouhý provoz projekt předpokládá?" : "Jaký je průměr provozních hodin?",
       project ? "Zadejte předpokládaný režim pro orientaci v tabulkách. Skutečný klouzavý průměr se hodnotí podle evidence provozu." : "Použijte klouzavý průměr za tři kalendářní roky podle provozní evidence.",
       [["within", "Nejvýše 500 hodin ročně v průměru"], ["over", "Více než 500 hodin ročně v průměru"]]);
-    if (a.hours500 === "over" && !a.age && a.stage !== "new" && (input.operation2027 || input.gasBoiler || a.fuel === "gas" || a.fuel === "diesel"))
+    if ((a.hours500 === "over" || (input.operation2027 && amount > WATT_5MW && a.hours500 === "within")) && !a.age && a.stage !== "new" && (input.operation2027 || input.gasBoiler || a.fuel === "gas" || a.fuel === "diesel"))
       return ask("age", "Kdy byl zdroj uveden do provozu?", "Podle tohoto data se vybírá tabulka emisních limitů.",
         [["newer", "20. prosince 2018 nebo později"], ["older", "Před 20. prosincem 2018"]]);
   }
@@ -885,7 +885,9 @@ export function operatingReport2027(source: AirCase, answers: DutyAnswers, date:
   if (limitIndex >= 0 && /^1\.[1-4]$/.test(source.code)) {
     const power = getAmount(source,a);
     const limits = power && (power >= WATT_50MW ? largeLimits(source.code,a,power) : thermalLimits(source.code,a,power));
-    if (limits) cards[limitIndex] = card("limits","Emisní limity","rule",limits.headline,
+    const exception = power && heatReview(source.code,a,power);
+    if (exception) cards[limitIndex] = card("limits","Emisní limity","review","Ověřte zvláštní podmínky zdroje",exception,"decreeCombustion","decreeTransition");
+    else if (limits) cards[limitIndex] = card("limits","Emisní limity","rule",limits.headline,
       limits.text + " Zkontrolujte přísnější podmínky v rozhodnutí.", "decreeCombustion","lawLimits");
   }
   if (limitIndex >= 0 && waste) cards[limitIndex] = waste;
@@ -1063,7 +1065,7 @@ function assessDuties(source: AirCase, answers: DutyAnswers, asOf: string): Duty
       "lawMeasure", "lawProtocol", "ispopMeasurement", "lawFee"),
       schedule: regularSpot ? [
         { when: "Alespoň 5 pracovních dnů před měřením", task: "S autorizovanou osobou domluvte termín jednorázového měření. Jako provozovatel ho ohlaste přes ISPOP formulářem F_OVZ_TERM_JME." },
-        { when: "Při změně termínu", task: "Pokud měření přesouváte nebo rušíte z předem předvídatelných důvodů, ohlaste změnu přes ISPOP nejméně 1 pracovní den před původním termínem." },
+        { when: "Při změně termínu", task: "Předvídatelnou změnu nebo zrušení ohlaste přes ISPOP nejméně 1 pracovní den před původním termínem. Při přesunu nejprve zrušte původní termín a pro nový podejte nové řádné hlášení F_OVZ_TERM_JME. Mezi ohlášením a měřením musí být opět alespoň 5 pracovních dnů." },
         { when: "Do 60 dnů od měření", task: "Údaje z protokolu hlásí přes ISPOP autorizovaná osoba, která měření provedla (F_OVZ_JME). Vy si protokol uschovejte pro roční evidenci." }
       ] : undefined,
       items: [{ label: "Poplatek za znečišťování", text: "Počítá se za celou provozovnu ze skutečných emisí zpoplatněných látek, sazbami příslušného roku. Řádné přiznání se ohlašuje do 31. března. Hranice pro nepodání je méně než 50 000 Kč za provozovnu před použitím koeficientů nebo režimu § 15 odst. 6. Průvodce částku nevypočítává." }] }

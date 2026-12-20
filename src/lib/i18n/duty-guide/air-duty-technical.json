@@ -1,0 +1,154 @@
+{
+  "U kompostárny ověřte uzavření příjmu a odsávání při vykládce. V uzavřené hale veďte plyn z dozrávání na čištění. U otevřené zakládky zkontrolujte vliv vlhčení kondenzátem na zápach.": [
+    "At composting sites check reception enclosure and extraction during unloading. In enclosed halls route gas from maturation to treatment. For open windrows check odour impacts of moistening with condensate.",
+    "Bei Kompostierung Einhausung der Annahme und Absaugung beim Entladen prüfen. In geschlossenen Hallen Nachrottegas zur Reinigung führen. Bei offenen Mieten Geruchswirkung der Befeuchtung mit Kondensat prüfen."
+  ],
+  "U materiálů s rizikem zápachu řešte zakrytí ploch a čištění odváděného vzduchu. U volných zakládek omezte prašnost, například mlžením.": [
+    "For odorous materials consider covering areas and treating exhaust air. Suppress dust from open windrows, for example by misting.",
+    "Bei geruchsintensiven Materialien Flächenabdeckung und Abluftreinigung prüfen. Staub an offenen Mieten etwa durch Vernebelung mindern."
+  ],
+  "U průmyslové čistírny či neutralizace zkontrolujte zdroje zápachu. Podle technologie volte zakrytí jímky, odsávání s čištěním nebo pravidelné odstraňování usazenin.": [
+    "Check industrial wastewater treatment and neutralisation for odour sources. Depending on the process, cover tanks, extract and treat air or remove deposits regularly.",
+    "Geruchsquellen in Industriekläranlagen und Neutralisation prüfen. Je nach Verfahren Becken abdecken, Abluft absaugen und reinigen oder Ablagerungen regelmäßig entfernen."
+  ],
+  "U čistírny od 10 000 EO omezte zápach u nátoku, shrabků i kalů. Zajistěte zavírání objektů a písemné postupy pro poruchové stavy biologického čištění a kalového hospodářství.": [
+    "From 10 000 population equivalents, control odour at inlets, screenings and sludge. Keep buildings closed and provide written procedures for disruptions to biological treatment and sludge handling.",
+    "Ab 10 000 Einwohnerwerten Gerüche bei Zulauf, Rechengut und Schlamm mindern. Gebäude geschlossen halten und schriftliche Verfahren für Störungen der biologischen Reinigung und der Schlammbehandlung vorsehen."
+  ],
+  "Omezte zápach a prach podle technologie, například odsáváním a čištěním vzduchu nebo zakrytováním dopravníků. U sušení čistírenských kalů se limit TZL z bodu 1.6 neuplatní.": [
+    "Reduce odour and dust with suitable measures such as extraction and air treatment or conveyor enclosures. The dust limit in point 1.6 does not apply to sewage sludge drying.",
+    "Geruch und Staub verfahrensgerecht etwa durch Absaugung und Luftreinigung oder Einhausung von Förderern mindern. Der Staubgrenzwert nach Nr. 1.6 gilt nicht bei Klärschlammtrocknung."
+  ],
+  "Suchý plyn za normálních podmínek, O₂ 10 %. V mg/m³: TZL 30, NOₓ 500, HCl 10, HF 1, SO₂ 50 a TOC 10. U kontinuálního měření denní průměry. Pro SO₂ a TOC prověřte výjimky a u SO₂ i postup kraje podle poznámek k bodu 2.1. Cd + Tl 0,05, Hg 0,05 a součet Sb, As, Pb, Cr, Co, Cu, Mn, Ni a V 0,5 mg/m³ včetně sloučenin. PCDD/F 0,1 ng TEQ/m³.": [
+    "Dry gas at normal conditions, O₂ 10 %. In mg/m³: dust 30, NOₓ 500, HCl 10, HF 1, SO₂ 50 and TOC 10. Daily averages for continuous measurements. Check exemptions for SO₂ and TOC and the regional authority procedure for SO₂ in the notes to point 2.1. Cd + Tl 0.05, Hg 0.05 and the sum of Sb, As, Pb, Cr, Co, Cu, Mn, Ni and V 0.5 mg/m³ including compounds. PCDD/F 0.1 ng TEQ/m³.",
+    "Trockenes Gas im Normzustand, O₂ 10 %. In mg/m³: Staub 30, NOₓ 500, HCl 10, HF 1, SO₂ 50 und TOC 10. Bei kontinuierlicher Messung Tagesmittel. Ausnahmen für SO₂ und TOC sowie das Vorgehen der Regionalbehörde für SO₂ nach den Anmerkungen zu Nr. 2.1 prüfen. Cd + Tl 0,05, Hg 0,05 und die Summe aus Sb, As, Pb, Cr, Co, Cu, Mn, Ni und V 0,5 mg/m³ einschließlich Verbindungen. PCDD/F 0,1 ng TEQ/m³."
+  ],
+  "U přímého procesního ohřevu ověřte, zda jsou spaliny v kontaktu s materiálem a odcházejí s emisemi z technologie. Hodnoty pro běžný kotel sem automaticky nepřenášejte. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "For direct process heating check whether combustion gases contact the material and leave with process emissions. Do not automatically apply standard boiler values. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Bei direkter Prozessbeheizung prüfen, ob Rauchgase das Material berühren und mit Prozessemissionen abgeleitet werden. Kesselwerte nicht ungeprüft übernehmen. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Prověřte odvod plnicích plynů, těsnost dveří, omezení úniků VOC a režim při poruše odsávání. Otop, vsázka a vytlačování koksu mají vlastní kódy.": [
+    "Check charging gas discharge, door seals, VOC leak control and extraction failure procedures. Heating, charging and coke pushing have separate codes.",
+    "Füllgasableitung, Türdichtheit, VOC-Leckageminderung und Vorgehen bei Absaugausfall prüfen. Beheizung, Beschickung und Koksausdrücken haben eigene Codes."
+  ],
+  "U hašení koksu patří do kontroly přepážky proti úletu prachu a u nové hasicí věže také výška nejméně 30 m.": [
+    "For coke quenching check dust baffles and, for new quench towers, a minimum height of 30 m.",
+    "Beim Kokslöschen Staubrückhalteeinrichtungen und bei neuen Löschtürmen mindestens 30 m Höhe prüfen."
+  ],
+  "Omezte zápach a prach při příjmu a zpracování surovin. U vedlejších živočišných produktů vyžadujících hygienizaci či pasterizaci veďte odpadní plyny na čištění. Kogenerační jednotku posuďte samostatně.": [
+    "Reduce odour and dust during receipt and processing. Treat waste gases from animal by-products requiring sanitisation or pasteurisation. Assess cogeneration separately.",
+    "Gerüche und Staub bei Annahme und Verarbeitung mindern. Abgase tierischer Nebenprodukte mit Hygienisierungs- oder Pasteurisierungspflicht reinigen. Kraft-Wärme-Kopplung gesondert bewerten."
+  ],
+  "Sečtěte projektovanou kapacitu tavení a odlévání podle vymezení zdroje, nikoli skutečnou denní výrobu.": [
+    "Add design melting and casting capacities within the source boundary, not actual daily production.",
+    "Ausgelegte Schmelz- und Gießkapazitäten innerhalb der Quellengrenze addieren, nicht die tatsächliche Tagesproduktion."
+  ],
+  "U válcování hliníku oddělte odtahy válcovací linky od tavení a případného nanášení nátěrů. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Separate aluminium rolling line exhausts from melting and any coating operations. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Abluft der Aluminiumwalzlinie getrennt von Schmelzen und etwaiger Beschichtung betrachten. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U hydrometalurgie rozlište odtahy jednotlivých operací podle lázní, používaných činidel a způsobu čištění. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "In hydrometallurgy distinguish extraction points by bath, reagents and treatment. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "In der Hydrometallurgie Absaugungen nach Bad, Reagenzien und Abgasreinigung unterscheiden. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Vyhledejte roční kapacitu v projektu, nikoli skutečný objem výroby.": [
+    "Use annual design capacity, not actual output.",
+    "Verwenden Sie die Jahreskapazität laut Auslegung, nicht die tatsächliche Produktion."
+  ],
+  "Těžíte nebo zpracováváte kamenivo s azbestovými vlákny?": [
+    "Do you extract or process aggregate containing asbestos fibres?",
+    "Gewinnen oder verarbeiten Sie Gesteinskörnungen mit Asbestfasern?"
+  ],
+  "Posuzujte také původ materiálu. U nejistého složení nejprve ověřte podklady k surovině.": [
+    "Consider the material's origin too. If composition is unclear, check the raw material documents first.",
+    "Auch die Herkunft beachten. Bei unklarer Zusammensetzung zunächst die Rohstoffunterlagen prüfen."
+  ],
+  "Pro položku 5.11 stanoví příloha č. 8 část II bod 4.5 zjišťování úrovně znečišťování výpočtem podle § 6 odst. 1 písm. b) zákona. Pokud povolení stanoví i měření, jeho podmínky platí dál. Výpočet proveďte jednou za kalendářní rok podle § 12. Připravte roční množství zpracovaného materiálu a údaje pro použitelný postup, například emisní faktor a jeho vztažnou veličinu.": [
+    "For entry 5.11, Annex 8 Part II point 4.5 requires calculation under Section 6(1)(b) of the Act. Any permit requirement to measure still applies. Calculate once per calendar year under Section 12. Gather annual throughput and method inputs such as the emission factor and its reference quantity.",
+    "Für Nr. 5.11 verlangt Anlage 8 Teil II Nr. 4.5 eine Berechnung nach § 6 Abs. 1 Buchst. b des Gesetzes. Zusätzliche Messauflagen gelten weiterhin. Berechnen Sie einmal je Kalenderjahr nach § 12. Erfassen Sie Jahresdurchsatz und Verfahrensdaten wie Emissionsfaktor und Bezugsgröße."
+  ],
+  "U halogenovaných organických látek připravte seznam látek a rozlište výrobu od čistění povrchů rozpouštědly. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "List halogenated organic substances and distinguish production from solvent surface cleaning. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Halogenierte organische Stoffe auflisten und Herstellung von Oberflächenreinigung mit Lösungsmitteln unterscheiden. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U zpracování dehtu oddělte jednotlivé výrobní uzly od navazující výroby uhlíku nebo grafitu. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Separate tar processing units from downstream carbon or graphite production. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Teerverarbeitungsstufen von nachgeschalteter Kohlenstoff- oder Graphitherstellung trennen. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Při výrobě expandovaného polystyrenu má alespoň polovina surovin obsahovat nejvýše 6,3 % pentanu. Porovnejte specifikace dodávek se spotřebou.": [
+    "For expanded polystyrene, at least half the raw materials should contain at most 6.3 % pentane. Compare supply specifications with consumption.",
+    "Bei expandiertem Polystyrol soll mindestens die Hälfte der Rohstoffe höchstens 6,3 % Pentan enthalten. Lieferangaben mit dem Verbrauch vergleichen."
+  ],
+  "Odpadní plyn z výroby kapalného SO₂ veďte do výroby kyseliny sírové nebo na jiné zpracování či odsíření.": [
+    "Route waste gas from liquid SO₂ production to sulphuric acid production, other treatment or desulphurisation.",
+    "Abgas aus der Herstellung von flüssigem SO₂ der Schwefelsäureproduktion, anderweitigen Behandlung oder Entschwefelung zuführen."
+  ],
+  "U přípravků na ochranu rostlin a biocidů rozlište výrobní odtahy, odsávání prachu a manipulaci se surovinami. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "For plant protection products and biocides distinguish process exhausts, dust extraction and raw material handling. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Bei Pflanzenschutzmitteln und Bioziden Prozessabluft, Staubabsaugung und Rohstoffumschlag unterscheiden. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Porovnejte projektovanou kapacitu a seznam výduchů s výrokem povolení. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Compare design capacity and the outlet list with the operative part of the permit. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Auslegungskapazität und Auslassliste mit dem verfügenden Teil der Genehmigung abgleichen. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U rafinerie a uvedených petrochemických výrob prověřte opatření proti zápachu. Při termickém zpracování podle uvedeného příkladu ověřte teplotu alespoň 720 °C.": [
+    "For refineries and the listed petrochemical processes check odour controls. If using the thermal treatment example given, verify at least 720 °C.",
+    "Bei Raffinerien und den genannten petrochemischen Verfahren Geruchsminderungsmaßnahmen prüfen. Beim genannten Beispiel einer thermischen Behandlung mindestens 720 °C prüfen."
+  ],
+  "Rozlište skladování a manipulaci. Prověřte střechu nádrže, těsnění a izolaci. Pro manipulaci ověřte záchyt a zpracování par s účinností alespoň 99 % a těsnost čerpadel. Automobilový benzin posuďte samostatně.": [
+    "Distinguish storage and handling. Check tank roof, seals and insulation. For handling check vapour capture and treatment efficiency of at least 99 % and pump tightness. Assess motor petrol separately.",
+    "Lagerung und Umschlag unterscheiden. Tankdach, Dichtungen und Isolierung prüfen. Beim Umschlag Dampferfassung und -behandlung mit mindestens 99 % Wirkungsgrad sowie Pumpendichtheit prüfen. Ottokraftstoff gesondert beurteilen."
+  ],
+  "U jatek omezte zápach zejména při vykládce, manipulaci s krví a odpady. Prověřte uzavření prostor, čištění zásobníků a odvod vzduchu na čištění.": [
+    "At slaughterhouses control odour from unloading and handling blood and waste. Check enclosure, tank cleaning and exhaust air treatment.",
+    "In Schlachthöfen Geruch besonders beim Entladen und Umgang mit Blut und Abfällen mindern. Einhausung, Behälterreinigung und Abluftführung zur Reinigung prüfen."
+  ],
+  "Pokud vzniká prach, odveďte plyn k odlučování TZL s účinností alespoň 80 %. U lihu, olejů a tuků řešte také zápach.": [
+    "If dust arises, route gas to dust abatement with at least 80 % efficiency. Address odour from alcohol, oils and fats too.",
+    "Bei Staubanfall Abgas zur Entstaubung mit mindestens 80 % Wirkungsgrad leiten. Bei Alkohol, Ölen und Fetten auch Gerüche mindern."
+  ],
+  "U živočišných surovin mimo mléko omezte zápach například uzavřeným a chlazeným skladováním nebo čištěním odsávaného vzduchu.": [
+    "For animal raw materials other than milk, control odour through enclosed refrigerated storage or exhaust air treatment, for example.",
+    "Bei tierischen Rohstoffen außer Milch Gerüche etwa durch geschlossene Kühllagerung oder Abluftreinigung mindern."
+  ],
+  "U mlékárny oddělte zpracování mléka od sušení, kotelny a čistírny. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "At dairies separate milk processing from drying, the boiler plant and wastewater treatment. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "In Molkereien Milchverarbeitung getrennt von Trocknung, Kesselhaus und Kläranlage betrachten. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U pražírny kávy omezte prašnost. Prověřte vykládku, sila, odsávání u pražičky i chladicí vzduch.": [
+    "Control dust in coffee roasting. Check unloading, silos, roaster extraction and cooling air.",
+    "Staub in der Kaffeerösterei mindern. Entladung, Silos, Absaugung am Röster und Kühlluft prüfen."
+  ],
+  "U udírny zachyťte a čistěte odpadní plyn a omezte zápach ze skladu odpadu. Náhrada koncového čištění opatřením na vyvíječi kouře vyžaduje dostatečnou ochranu proti zápachu.": [
+    "Capture and treat smokehouse exhaust and control odour from waste storage. Measures at the smoke generator may replace end-of-pipe treatment only with sufficient odour control.",
+    "Räuchereiabgase erfassen und reinigen sowie Gerüche aus Abfalllagern mindern. Maßnahmen am Raucherzeuger setzen als Ersatz der Endreinigung ausreichenden Geruchsschutz voraus."
+  ],
+  "U předúprav či barvení textilu omezte zápach, například odsáváním do zařízení na čištění plynů.": [
+    "For textile pretreatment or dyeing reduce odour, for example by extracting to gas treatment equipment.",
+    "Bei Textilvorbehandlung oder Färbung Gerüche etwa durch Absaugung zur Abgasreinigung mindern."
+  ],
+  "Od projektované kapacity 12 t hotových výrobků ročně omezte zápach, například čištěním zařízení a uzavřeným skladováním kůží. Pod touto hranicí se uvedená podmínka bodu 6.11 nepoužije.": [
+    "From a design capacity of 12 t of finished products per year control odour, for example by cleaning equipment and storing hides in enclosed areas. Below that threshold this condition in point 6.11 does not apply.",
+    "Ab einer Auslegungskapazität von 12 t Fertigprodukten pro Jahr Gerüche etwa durch Anlagenreinigung und geschlossene Lagerung der Häute mindern. Darunter gilt diese Bedingung der Nr. 6.11 nicht."
+  ],
+  "Při výrobě dřevěného uhlí rozlište odtah z karbonizace a případné navazující spalování plynu. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "In charcoal production distinguish carbonisation exhaust from any subsequent gas combustion. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Bei der Holzkohleherstellung Abluft der Verkohlung von etwaiger nachgeschalteter Gasverbrennung unterscheiden. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U asanace prověřte rozsah zpracování vedlejších živočišných produktů a opatření proti zápachu při manipulaci, skladování i mytí přepravních zásobníků.": [
+    "In rendering, check the scope of animal by-product processing and odour controls during handling, storage and washing of transport containers.",
+    "Bei der Tierkörperverwertung den Umfang der Verarbeitung tierischer Nebenprodukte sowie Geruchsminderung bei Umschlag, Lagerung und Reinigung der Transportbehälter prüfen."
+  ],
+  "U výpalků využijte nejlepší dostupná a technicky realizovatelná opatření proti zápachu. Při zpracování sladu použijte technologii ke snížení emisí prachu.": [
+    "For stillage use the best available technically feasible odour controls. Use dust abatement technology for malt processing.",
+    "Für Schlempe die besten verfügbaren technisch umsetzbaren Geruchsminderungsmaßnahmen einsetzen. Bei der Malzverarbeitung Staubminderungstechnik verwenden."
+  ],
+  "U chovu s projektovanou emisí amoniaku od 5 t ročně omezte zápach ve stájích i při skladování a aplikaci exkrementů.": [
+    "For livestock with design ammonia emissions of at least 5 t/year, reduce odour in housing and during manure storage and application.",
+    "In Tierhaltungen ab einer ausgelegten Ammoniakemission von 5 t/Jahr Gerüche im Stall sowie bei Lagerung und Ausbringung der Exkremente mindern."
+  ],
+  "Posuzujte jednu skupinu. Pokud se obě vyskytují společně, ověřte každou zvlášť.": [
+    "Assess one group at a time. If both occur, check each separately.",
+    "Jeweils eine Gruppe prüfen. Bei gemeinsamem Auftreten beide getrennt prüfen."
+  ]
+}

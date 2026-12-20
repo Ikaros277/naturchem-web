@@ -103,7 +103,7 @@ export async function ServicePage(props: ServicePageProps) {
       const sector = s.sectorId ? sectors.find(item => item.id === s.sectorId) : sectorMetaByHref.get(s.href);
       return {
         href: s.href,
-        title: sector?.title ?? s.title,
+        title: sector?.title ?? (locale === "cs" ? s.title : s.labels?.[locale] ?? s.title),
         description: sector?.description,
         cta: sector?.linkHint ?? copy.viewSector,
         sectionLabel: sectorLabel

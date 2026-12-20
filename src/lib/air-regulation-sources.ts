@@ -64,6 +64,7 @@ export const airSources = {
   decreeLargeSpot: { label: "Vyhláška č. 415/2012 Sb., § 3 odst. 3 písm. c) bod 2 a odst. 4", href: decree + "#par_3-odst_3-pism_c-bod_2" },
   decreeCalculation: { label: "Vyhláška č. 415/2012 Sb., § 12", href: decree + "#par_12" },
   decreeCombustion: { label: "Vyhláška č. 415/2012 Sb., § 13, § 14 a příloha č. 2", href: decree + "#pril_2" },
+  decreeTransition: { label: "Vyhláška č. 398/2025 Sb., čl. II", href: "https://e-sbirka.gov.cz/sb/2025/398" },
   decreeWasteCombustion: { label: "Vyhláška č. 415/2012 Sb., příloha č. 4 – tepelné zpracování odpadu", href: decree + "#pril_4" },
   decreeSolvents: { label: "Vyhláška č. 415/2012 Sb., § 22 a příloha č. 5", href: decree + "#pril_5" },
   decreeCoating: { label: "Příloha č. 5, část II bod 4.1 – nanášení nátěrů", href: decree + "#pril_5-bod_4-bod_1" },

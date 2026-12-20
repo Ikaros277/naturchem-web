@@ -104,7 +104,7 @@ export async function ReferenceExamplesIndex({ examplesById, groups, locale, fea
               </span>
             </summary>
             {photoExamples.length ? (
-              <nav className="reference-photo-shortcuts" aria-label={"Fotografické reference — " + group.title}>
+              <nav className="reference-photo-shortcuts" aria-label={({ cs: "Fotografické reference", en: "Project photos", de: "Projektfotos" }[locale]) + " — " + group.title}>
                 <span>Fotografické reference:</span>
                 <ul>
                   {photoExamples.map(example => <li key={example.id}><a href={"#reference-" + example.id}>{example.title} <span aria-hidden="true">↑</span></a></li>)}

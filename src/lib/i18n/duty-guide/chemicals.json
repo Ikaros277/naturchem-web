@@ -1,0 +1,222 @@
+{
+  "Povinnosti při předávání bezpečnostního listu se řídí mimo jiné článkem 31 nařízení REACH. Rozhoduje role v dodavatelském řetězci, složení, klasifikace a způsob dodání.": [
+    "Article 31 of REACH is one of the provisions governing the supply of safety data sheets. Your role in the supply chain, composition, classification and method of supply all matter.",
+    "Für die Weitergabe von Sicherheitsdatenblättern gilt unter anderem Artikel 31 der REACH-Verordnung. Entscheidend sind Ihre Rolle in der Lieferkette, die Zusammensetzung, die Einstufung und die Art der Lieferung."
+  ],
+  "Připravíme nový bezpečnostní list nebo zkontrolujeme, co ve stávajícím listu upravit.": [
+    "We can prepare a new safety data sheet or review your current sheet for changes.",
+    "Wir erstellen ein neues Sicherheitsdatenblatt oder prüfen, welche Angaben im bestehenden Blatt anzupassen sind."
+  ],
+  "Podle údajů na obalu si vyžádejte správný bezpečnostní list": [
+    "Use the product label to request the correct safety data sheet",
+    "Das passende Sicherheitsdatenblatt anhand des Etiketts anfordern"
+  ],
+  "Podle etikety a způsobu použití Vám poradíme, jaké údaje si vyžádat. Pokud už list máte, zkontrolujeme, zda odpovídá výrobku.": [
+    "We can identify the information to request from the label and intended use. If you have a sheet, we will check that it matches the product.",
+    "Anhand des Etiketts und der Verwendung klären wir, welche Angaben Sie anfordern sollten. Ein vorhandenes Blatt prüfen wir auf Übereinstimmung mit dem Produkt."
+  ],
+  "Bezpečnostní list od dodavatele": [
+    "Safety data sheet from the supplier",
+    "Sicherheitsdatenblatt vom Lieferanten"
+  ],
+  "Pošlete dodavateli název výrobku a identifikátor z etikety. Pokud Vám poslal list k jinému výrobku, označte rozdíl. Vyžádejte si správnou verzi nebo vysvětlení, jaké informace má dodat. Nepřebírejte pokyny k podobné směsi.": [
+    "Give the supplier the product name and identifier on the label. Point out any mismatch and ask for the correct sheet or clarification of the information due. Do not follow instructions for a similar mixture.",
+    "Nennen Sie dem Lieferanten den Produktnamen und die Kennung vom Etikett. Weisen Sie auf Abweichungen hin und bitten Sie um das richtige Blatt oder eine Klärung der erforderlichen Angaben. Übernehmen Sie keine Hinweise für ein ähnliches Gemisch."
+  ],
+  "Označení obalu a způsob použití. Pokud už máte list, uveďte jeho datum a co nesouhlasí.": [
+    "Packaging label and intended use. If you have a sheet, include the date and the discrepancy.",
+    "Kennzeichnung der Verpackung und Verwendung. Bei vorhandenem Datenblatt auch Datum und Abweichung."
+  ],
+  "Probrat kontrolu listu": [
+    "Discuss a safety data sheet review",
+    "Prüfung des Sicherheitsdatenblatts besprechen"
+  ],
+  "Určete odběratele, cílový stát a způsob použití výrobku": [
+    "Identify the customer, destination country and product use",
+    "Abnehmer, Zielland und Verwendung des Produkts klären"
+  ],
+  "Nový bezpečnostní list": [
+    "New safety data sheet",
+    "Neues Sicherheitsdatenblatt"
+  ],
+  "Shromážděte podklady ke složkám, jejich koncentracím a vlastnostem konečné směsi. Nejdříve ověřte klasifikaci a povinnost list poskytnout. Domluvte si zabezpečený způsob předání receptury.": [
+    "Gather data on ingredients, concentrations and properties of the final mixture. Check the classification and whether a sheet is required. Agree how to transfer the formulation securely.",
+    "Stellen Sie Angaben zu Bestandteilen, Konzentrationen und Eigenschaften des fertigen Gemischs zusammen. Prüfen Sie die Einstufung und die Pflicht zur Bereitstellung des Blatts. Vereinbaren Sie eine sichere Übermittlung der Rezeptur."
+  ],
+  "Druh výrobku, cílové země, účel použití a informace o dostupných podkladech ke složkám.": [
+    "Product type, destination countries, intended use and available ingredient data.",
+    "Produktart, Zielländer, Verwendungszweck und verfügbare Unterlagen zu den Bestandteilen."
+  ],
+  "Porovnejte poslední vydanou verzi s novými údaji": [
+    "Compare the latest issued version with the new information",
+    "Zuletzt ausgegebene Fassung mit neuen Daten abgleichen"
+  ],
+  "Revize bezpečnostního listu": [
+    "Safety data sheet revision",
+    "Überarbeitung eines Sicherheitsdatenblatts"
+  ],
+  "Označte změněné složky a informace o nebezpečnosti. Ověřte dopad na klasifikaci, etiketu, ochranná opatření i povinnost předat aktualizaci odběratelům.": [
+    "Mark changes to ingredients and hazard information. Check the effects on classification, labelling, precautions and the duty to send customers the update.",
+    "Markieren Sie geänderte Bestandteile und Gefahreninformationen. Prüfen Sie die Auswirkungen auf Einstufung, Kennzeichnung, Schutzmaßnahmen und die Pflicht zur Weitergabe der Aktualisierung."
+  ],
+  "Předchozí verzi listu, datum změny, nové podklady a seznam cílových trhů.": [
+    "Previous sheet, date of change, new evidence and target markets.",
+    "Bisherige Fassung, Änderungsdatum, neue Unterlagen und Zielmärkte."
+  ],
+  "Porovnejte návrh etikety s klasifikací konečné směsi": [
+    "Check the draft label against the classification of the final mixture",
+    "Etikettenentwurf mit der Einstufung des fertigen Gemischs abgleichen"
+  ],
+  "Projdeme s Vámi podklady ke klasifikaci a označení výrobku.": [
+    "We can review the evidence for product classification and labelling with you.",
+    "Wir prüfen mit Ihnen die Unterlagen zur Einstufung und Kennzeichnung des Produkts."
+  ],
+  "Označování chemické směsi": [
+    "Labelling a chemical mixture",
+    "Kennzeichnung eines chemischen Gemischs"
+  ],
+  "Údaje pro označení směsi vycházejí z její klasifikace. Rozhoduje také cílový trh a druh balení.": [
+    "The label depends on the mixture’s classification, destination market and packaging type.",
+    "Für die Kennzeichnung sind Einstufung des Gemischs, Zielmarkt und Verpackungsart maßgeblich."
+  ],
+  "Zkontrolujte identifikaci výrobku a dodavatele, výstražné symboly, signální slovo a příslušné věty. Porovnejte je s oddílem 2 bezpečnostního listu, pokud byl vypracován.": [
+    "Check product and supplier identification, hazard pictograms, signal word and applicable statements. Compare these with Section 2 of the safety data sheet if one has been prepared.",
+    "Prüfen Sie Produkt- und Lieferantenangaben, Gefahrenpiktogramme, Signalwort und einschlägige Hinweise. Vergleichen Sie diese mit Abschnitt 2 des Sicherheitsdatenblatts, sofern eines erstellt wurde."
+  ],
+  "Návrh etikety, velikost a typ obalu, klasifikaci směsi, cílové země a případný list.": [
+    "Draft label, packaging size and type, mixture classification, destination countries and any safety data sheet.",
+    "Etikettenentwurf, Größe und Art der Verpackung, Einstufung des Gemischs, Zielländer und gegebenenfalls Sicherheitsdatenblatt."
+  ],
+  "Probrat označení výrobku": [
+    "Discuss product labelling",
+    "Produktkennzeichnung besprechen"
+  ],
+  "Porovnejte bezpečnostní listy s tím, co lidé používají": [
+    "Check safety data sheets against the products in use",
+    "Sicherheitsdatenblätter mit den eingesetzten Produkten abgleichen"
+  ],
+  "Projdeme s Vámi seznam přípravků, značení a podmínky používání i skladování.": [
+    "We will review your inventory, labels, use and storage conditions with you.",
+    "Wir prüfen mit Ihnen die Produktliste, die Kennzeichnung sowie die Verwendungs- und Lagerbedingungen."
+  ],
+  "Chemické látky používané v provozu": [
+    "Chemicals used on site",
+    "Chemische Stoffe im Betrieb"
+  ],
+  "Zaměstnavatel posuzuje rizika práce s látkami podle jejich vlastností a skutečných podmínek použití.": [
+    "Employers assess chemical risks based on the substances’ properties and actual conditions of use.",
+    "Der Arbeitgeber beurteilt die Gefährdungen anhand der Stoffeigenschaften und der tatsächlichen Verwendungsbedingungen."
+  ],
+  "Spárujte obaly s aktuálními bezpečnostními listy. Zkontrolujte skladování, vzájemnou slučitelnost látek, potřebné větrání a ochranu pracovníků.": [
+    "Match each container to its current safety data sheet. Check storage, chemical compatibility, ventilation needs and worker protection.",
+    "Ordnen Sie den Gebinden die aktuellen Sicherheitsdatenblätter zu. Prüfen Sie Lagerung, Verträglichkeit der Stoffe, Lüftungsbedarf und Schutz der Beschäftigten."
+  ],
+  "Seznam výrobků, používaná množství, bezpečnostní listy a popis skladu.": [
+    "Product list, quantities used, safety data sheets and storage area description.",
+    "Produktliste, Einsatzmengen, Sicherheitsdatenblätter und Lagerbeschreibung."
+  ],
+  "Přizpůsobte školení konkrétní práci s látkami": [
+    "Tailor training to the actual handling tasks",
+    "Schulung auf den konkreten Umgang mit den Stoffen abstimmen"
+  ],
+  "Podle používaných přípravků domluvíme témata školení pro jednotlivé skupiny zaměstnanců.": [
+    "We agree training topics for each staff group based on the products they use.",
+    "Wir stimmen die Schulungsinhalte für jede Beschäftigtengruppe auf die verwendeten Produkte ab."
+  ],
+  "Školení pro konkrétní chemické látky": [
+    "Training on specific chemicals",
+    "Stoffbezogene Schulung"
+  ],
+  "Školení zaměstnanců se vztahuje k práci a rizikům, kterým jsou vystaveni. Zaměstnavatel určuje obsah, četnost a ověřování znalostí. U vybraných látek prověřte i zvláštní požadavky.": [
+    "Training must reflect the work and risks involved. The employer determines the content, frequency and how knowledge is checked. Check for additional substance-specific requirements.",
+    "Die Schulung richtet sich nach der Arbeit und den jeweiligen Gefährdungen. Der Arbeitgeber legt Inhalt, Häufigkeit und Wissenskontrolle fest. Prüfen Sie auch besondere stoffbezogene Anforderungen."
+  ],
+  "Oddělte potřeby obsluhy, skladu a vedoucích pracovníků. Podle složení přípravků ověřte, zda potřebujete také zvláštní školení, například k diisokyanátům.": [
+    "Distinguish the needs of operators, warehouse staff and supervisors. Check product composition for specific training requirements, for example on diisocyanates.",
+    "Unterscheiden Sie die Anforderungen von Bedienpersonal, Lager und Führungskräften. Prüfen Sie anhand der Zusammensetzung, ob besondere Schulungen nötig sind, etwa zu Diisocyanaten."
+  ],
+  "Profese, používané látky, bezpečnostní listy, počet účastníků a očekávaný výstup.": [
+    "Jobs, substances, safety data sheets, participant numbers and expected outcome.",
+    "Tätigkeiten, verwendete Stoffe, Sicherheitsdatenblätter, Teilnehmerzahl und gewünschtes Ergebnis."
+  ],
+  "Školení zajistěte před zahájením práce": [
+    "Arrange training before work begins",
+    "Schulung vor Arbeitsbeginn sicherstellen"
+  ],
+  "Projdeme s Vámi používané výrobky a způsob práce. U školitele si ověřte, zda má potřebnou odbornost a kurz pokrývá Vaše činnosti. Pokud řešíte i expozici, navrhneme rozsah měření.": [
+    "We can review products and tasks with you. Confirm the trainer’s qualifications and check that the course covers your activities. For exposure assessments we can recommend appropriate measurements.",
+    "Wir besprechen mit Ihnen Produkte und Arbeitsweisen. Prüfen Sie die Fachkunde der Schulungsperson und ob der Kurs Ihre Tätigkeiten abdeckt. Für eine Expositionsbeurteilung schlagen wir passende Messungen vor."
+  ],
+  "Školení pro práci s diisokyanáty": [
+    "Training for work with diisocyanates",
+    "Schulung zum Umgang mit Diisocyanaten"
+  ],
+  "Podle položky 74 přílohy XVII nařízení REACH musí pracovníci před použitím úspěšně absolvovat školení odpovídající způsobu práce. Zahrňte i osoby, které na práci dohlížejí.": [
+    "Under entry 74 of Annex XVII to REACH, workers must successfully complete training appropriate to their tasks before use. Include those supervising the work.",
+    "Nach Eintrag 74 in Anhang XVII der REACH-Verordnung müssen Beschäftigte vor der Verwendung eine ihrer Tätigkeit entsprechende Schulung erfolgreich abschließen. Beziehen Sie auch Aufsichtspersonen ein."
+  ],
+  "Podle činnosti vyberte odpovídající úroveň školení. Zvlášť zhodnoťte expozici při práci. Protokol o měření školení nenahrazuje.": [
+    "Choose the training level for the task. Assess occupational exposure separately. A test report does not replace training.",
+    "Wählen Sie die passende Schulungsstufe für die Tätigkeit. Beurteilen Sie die Exposition gesondert. Ein Messbericht ersetzt keine Schulung."
+  ],
+  "Bezpečnostní list, popis aplikace a doklady o školení včetně data a rozsahu.": [
+    "Safety data sheet, application method and training records including date and scope.",
+    "Sicherheitsdatenblatt, Anwendungsverfahren und Schulungsnachweise mit Datum und Umfang."
+  ],
+  "Probrat používané výrobky": [
+    "Discuss the products you use",
+    "Eingesetzte Produkte besprechen"
+  ],
+  "Práce s diisokyanáty a požadavky na školení": [
+    "Diisocyanate use and training requirements",
+    "Verwendung von Diisocyanaten und Schulungspflicht"
+  ],
+  "Tato směs sama zvláštní školení podle položky 74 nevyžaduje": [
+    "This mixture alone does not trigger special training under entry 74",
+    "Dieses Gemisch allein erfordert keine besondere Schulung nach Eintrag 74"
+  ],
+  "Při změně výrobku ověřte obsah znovu. Měření vzduchu Vám hmotnostní podíl ve výrobku neurčí.": [
+    "Check the content again when changing products. Air monitoring cannot determine the mass fraction in a product.",
+    "Prüfen Sie den Gehalt bei einem Produktwechsel erneut. Eine Luftmessung bestimmt nicht den Massenanteil im Produkt."
+  ],
+  "Použití směsi pod koncentrační hranicí": [
+    "Use of a mixture below the concentration threshold",
+    "Gemisch unterhalb der Konzentrationsgrenze"
+  ],
+  "Při obsahu pod 0,1 % hmotnosti jednotlivě i v součtu se na toto použití nevztahuje uvedený požadavek na školení k diisokyanátům. Běžné školení o rizicích práce tím neodpadá.": [
+    "If the diisocyanate content is below 0.1 % by weight both individually and in total, this specific training requirement does not apply to the use described. Routine occupational risk training still applies.",
+    "Liegt der Massenanteil der Diisocyanate einzeln und zusammen unter 0,1 %, entfällt für diese Verwendung die besondere Schulungspflicht. Die übliche Unterweisung über Arbeitsrisiken bleibt erforderlich."
+  ],
+  "Posuďte také ostatní výrobky, například samostatné tužidlo. Výsledek pro jednu směs nelze použít na všechny složky.": [
+    "Assess other products separately, including any hardener. A conclusion for one mixture cannot be applied to every component.",
+    "Prüfen Sie weitere Produkte wie einen separaten Härter gesondert. Das Ergebnis für ein Gemisch lässt sich nicht auf alle Komponenten übertragen."
+  ],
+  "Seznam výrobků a informace od dodavatelů ke složení.": [
+    "List of products and supplier information on composition.",
+    "Produktliste und Lieferantenangaben zur Zusammensetzung."
+  ],
+  "Vyžádejte si potvrzení od dodavatele": [
+    "Ask the supplier for confirmation",
+    "Bestätigung beim Lieferanten einholen"
+  ],
+  "Pomůžeme Vám projít údaje o používaných látkách a podklady pro hodnocení rizika.": [
+    "We can review the substance data and risk assessment documents with you.",
+    "Wir prüfen mit Ihnen die Stoffdaten und die Unterlagen zur Gefährdungsbeurteilung."
+  ],
+  "Obsah diisokyanátů ve výrobku": [
+    "Diisocyanate content in a product",
+    "Diisocyanatgehalt im Produkt"
+  ],
+  "Pokud uvedené rozpětí zahrnuje hranici 0,1 % hmotnosti, nelze z něj potvrdit výjimku ze školení. Rozhoduje i součet jednotlivých diisokyanátů.": [
+    "If the stated range includes 0.1 % by weight, it does not establish a training exemption. The total content of all diisocyanates also matters.",
+    "Schließt der angegebene Bereich den Massenanteil von 0,1 % ein, lässt sich die Ausnahme von der Schulungspflicht nicht bestätigen. Auch die Summe der Diisocyanate zählt."
+  ],
+  "Před použitím ověřte s dodavatelem, zda směs spadá pod položku 74 přílohy XVII REACH. Podle způsobu aplikace prověřte potřebnou úroveň školení.": [
+    "Before use, ask the supplier whether the mixture falls under entry 74 of Annex XVII to REACH. Check the training level required for your application method.",
+    "Klären Sie vor der Verwendung mit dem Lieferanten, ob das Gemisch unter Eintrag 74 in Anhang XVII der REACH-Verordnung fällt. Prüfen Sie die Schulungsstufe für Ihre Anwendung."
+  ],
+  "Název výrobku, etiketa, bezpečnostní list a popis aplikace.": [
+    "Product name, label, safety data sheet and application method.",
+    "Produktname, Etikett, Sicherheitsdatenblatt und Beschreibung der Anwendung."
+  ]
+}

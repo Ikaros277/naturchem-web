@@ -51,11 +51,11 @@ Lhůty, které se v roce 2027 potkávají u většiny průmyslových provozů. D
 | 15 dnů od doručení protokolu | Písemné námitky ke kontrolním zjištěním, pokud protokol neuvádí delší lhůtu | [Kontrola ČIŽP](/poradna/kontrola-cizp-ovzdusi/) |
 | 1. 1. 2028 | Nižší limit prachu při suchém broušení; ohlašování kontinuálního měření do ISKO | [Broušení](/poradna/brouseni-kovu-plastu-emisni-limit-2028/), [ISKO](/poradna/kontinualni-mereni-emisi-hlaseni-isko-2028/) |
 
-Konkrétní lhůty vždy ověřte v doručeném rozhodnutí nebo výzvě, mohou být kratší než zákonné minimum.
+U každé lhůty ověřte, od které události běží a zda se počítá v pracovních, nebo kalendářních dnech. Porovnejte příslušný předpis s doručeným rozhodnutím nebo výzvou.
 
 ## Kdo co drží
 
-U každého úkolu zapište podklad (číslo rozhodnutí, výzvy nebo smlouvy), odpovědnou osobu pro data i schválení odeslání, okno provozu a místo uložení protokolu nebo potvrzení podání. Zajišťuje-li ohlášení externí ekolog nebo laboratoř, zapište i potvrzení, že úkon proběhl; odpovědnost zůstává provozovateli.
+Ke každému úkolu připojte číslo rozhodnutí, výzvy nebo smlouvy. Uveďte, kdo připraví údaje, kdo schválí podání, kdy bude zařízení v provozu a kde najdete protokol nebo potvrzení o podání. Pokud za Vás podává hlášení externí ekolog nebo laboratoř, vyžádejte si potvrzení o odeslání.
 
 Při plánování měření v lakovně vyberte směnu s obvyklým nátěrovým programem. Pro ohlášení v ISPOP počítejte zpět nejméně pět pracovních dní a zohledněte svátky. Předvídatelnou změnu nebo zrušení ohlaste nejméně jeden pracovní den před původním termínem. Pro nový termín znovu dodržte potřebný předstih (§ 6 odst. 7 zákona č. 201/2012 Sb.).
 

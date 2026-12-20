@@ -106,17 +106,22 @@
 ## English articles
 
 - Automotive: workplace risks and emissions: https://www.naturchem.cz/en/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/
+- When do you need a safety data sheet?: https://www.naturchem.cz/en/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/
 - Safety data sheets: duties at the workplace: https://www.naturchem.cz/en/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/
+- Grinding emissions from 2028: https://www.naturchem.cz/en/poradna/brouseni-kovu-plastu-emisni-limit-2028/
+- Noise study costs in Czechia: https://www.naturchem.cz/en/poradna/cena-hlukove-studie-podklady-nabidka/
 - Air reports and studies: costs: https://www.naturchem.cz/en/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/
 - Assessing your project: information that helps: https://www.naturchem.cz/en/poradna/co-poslat-pro-rychle-posouzeni-zameru/
 - Air permitting in 2026: new duties: https://www.naturchem.cz/en/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/
 - Material stockpiles: when a permit is relevant: https://www.naturchem.cz/en/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/
+- Diisocyanate limits from April 2026: https://www.naturchem.cz/en/poradna/diisokyanaty-expozicni-limity-duben-2026/
 - Wood processing: dust, noise and permits: https://www.naturchem.cz/en/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/
 - Emission tests: electronic notices and reports: https://www.naturchem.cz/en/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/
 - Emissions and ambient air: the difference: https://www.naturchem.cz/en/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/
 - Emission calculation or measurement?: https://www.naturchem.cz/en/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/
 - EU ETS: duties for Czech operators: https://www.naturchem.cz/en/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/
 - Electroplating: permits and exposure: https://www.naturchem.cz/en/poradna/galvanovna-povoleni-provozu/
+- Czech authorities: KHS, ČIŽP and the region: https://www.naturchem.cz/en/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/
 - Workplace and outdoor noise: different duties: https://www.naturchem.cz/en/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/
 - Night operation: noise risks for industrial sites: https://www.naturchem.cz/en/poradna/hluk-nocni-provoz-arealu/
 - Noise complaints: causes and responses: https://www.naturchem.cz/en/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/
@@ -138,6 +143,7 @@
 - Expert reports for source changes: https://www.naturchem.cz/en/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/
 - Cogeneration: emissions, noise and permits: https://www.naturchem.cz/en/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/
 - Hall approval: measurements for KHS: https://www.naturchem.cz/en/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/
+- Continuous emissions: reporting to ISKO: https://www.naturchem.cz/en/poradna/kontinualni-mereni-emisi-hlaseni-isko-2028/
 - Air inspection: duties and useful evidence: https://www.naturchem.cz/en/poradna/kontrola-cizp-ovzdusi/
 - Gas boilers: emissions and testing duties: https://www.naturchem.cz/en/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/
 - Paint shops: VOC, exposure and air permits: https://www.naturchem.cz/en/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/
@@ -145,20 +151,24 @@
 - Workplace chemicals: measurement scope: https://www.naturchem.cz/en/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/
 - Workplace climate: duties and assessment: https://www.naturchem.cz/en/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/
 - Workplace lighting: KHS and approval: https://www.naturchem.cz/en/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/
+- Warehouse lighting: racking and dispatch: https://www.naturchem.cz/en/poradna/mereni-osvetleni-skladu-regaly-expedice/
 - When KHS requests workplace measurements: https://www.naturchem.cz/en/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/
 - Solvents at work: exposure and protection: https://www.naturchem.cz/en/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/
 - Workplace vibration: risks and assessment: https://www.naturchem.cz/en/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/
+- Forklift vibration: when to measure: https://www.naturchem.cz/en/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/
 - An unsuitable emission measurement point: https://www.naturchem.cz/en/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/
 - Emission measurement points in design: https://www.naturchem.cz/en/poradna/merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu/
 - Poor workplace lighting: solutions: https://www.naturchem.cz/en/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/
 - Newly listed sources: MŽP guidance: https://www.naturchem.cz/en/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/
 - Air Protection Act: changed duties: https://www.naturchem.cz/en/poradna/novela-zakona-o-ochrane-ovzdusi-2025/
+- EIA studies: noise, air and traffic: https://www.naturchem.cz/en/poradna/odborne-prilohy-eia-hluk-rozptyl-doprava/
 - Air protection expert reports: https://www.naturchem.cz/en/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/
 - EIA notification: what it means for an investor: https://www.naturchem.cz/en/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/
 - Gas boiler plants: emissions and permits: https://www.naturchem.cz/en/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/
 - Air pollution fees: annual records: https://www.naturchem.cz/en/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/
 - Workplace dust: fractions, silica and protection: https://www.naturchem.cz/en/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/
 - Powder coating: emissions and permits: https://www.naturchem.cz/en/poradna/praskova-lakovna-povoleni/
+- Exceeding an emission limit: corrective action: https://www.naturchem.cz/en/poradna/prekroceni-emisniho-limitu-dalsi-postup/
 - Emission testing: operator information: https://www.naturchem.cz/en/poradna/priprava-na-mereni-emisi/
 - Manufacturer noise data: what it means: https://www.naturchem.cz/en/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/
 - ARAMIS research and air protection practice: https://www.naturchem.cz/en/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/
@@ -168,16 +178,20 @@
 - Operating parameters: monitoring duties: https://www.naturchem.cz/en/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/
 - Air-source operating rules: duties and updates: https://www.naturchem.cz/en/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/
 - Recycling centres: noise, dust and permits: https://www.naturchem.cz/en/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/
+- Solvent balances for paint shops: https://www.naturchem.cz/en/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/
 - Dispersion studies: purpose and requirements: https://www.naturchem.cz/en/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/
 - Source aggregation: why capacity rules matter: https://www.naturchem.cz/en/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/
 - Waste facilities: permits and operating duties: https://www.naturchem.cz/en/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/
+- Landfill operating rules from 2027: https://www.naturchem.cz/en/poradna/skladky-ovzdusi-povinnosti-2027/
 - Chemical storage: safety and employer duties: https://www.naturchem.cz/en/poradna/skladovani-chemickych-latek-smesi-kontrola/
 - Annual air records: scope and reporting dates: https://www.naturchem.cz/en/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/
 - Welding: fumes, metals and extraction: https://www.naturchem.cz/en/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/
 - Heat at work: assessment and employer duties: https://www.naturchem.cz/en/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/
 - Tonal noise: its effect on assessment: https://www.naturchem.cz/en/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/
+- When is a corporate carbon footprint needed?: https://www.naturchem.cz/en/poradna/uhlikova-stopa-firmy-podklady-pro-odberatele/
 - Listed air sources: operating duties: https://www.naturchem.cz/en/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/
 - KHS requests: workplace measurements: https://www.naturchem.cz/en/poradna/vyzva-khs-mereni-pracovniho-prostredi/
+- Applying for an integrated permit (IPPC): https://www.naturchem.cz/en/poradna/zadost-ippc-integrovane-povoleni-prilohy/
 - Backup generators: emissions and noise: https://www.naturchem.cz/en/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/
 - Backup generators: hours and exception rules: https://www.naturchem.cz/en/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/
 - Odour from a facility: duties and solutions: https://www.naturchem.cz/en/poradna/zapach-z-provozovny-stiznost-pachove-latky/
@@ -187,17 +201,22 @@
 ## Deutsche Artikel
 
 - Automobilproduktion: Emissionen und Schutz: https://www.naturchem.cz/de/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/
+- Wann ist ein Sicherheitsdatenblatt nötig?: https://www.naturchem.cz/de/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/
 - Sicherheitsdatenblätter: Pflichten im Betrieb: https://www.naturchem.cz/de/poradna/bezpecnostni-listy-v-provozu-co-musi-zamestnavatel/
+- Schleifen von Metall und Kunststoff ab 2028: https://www.naturchem.cz/de/poradna/brouseni-kovu-plastu-emisni-limit-2028/
+- Was kostet eine Schallimmissionsprognose?: https://www.naturchem.cz/de/poradna/cena-hlukove-studie-podklady-nabidka/
 - Luftgutachten und Studien: Kosten: https://www.naturchem.cz/de/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/
 - Vorhaben beurteilen: hilfreiche Informationen: https://www.naturchem.cz/de/poradna/co-poslat-pro-rychle-posouzeni-zameru/
 - Luftgenehmigungen 2026: neue Pflichten: https://www.naturchem.cz/de/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/
 - Materiallager: Luft und Genehmigung: https://www.naturchem.cz/de/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/
+- Diisocyanate: Grenzwerte ab April 2026: https://www.naturchem.cz/de/poradna/diisokyanaty-expozicni-limity-duben-2026/
 - Holzverarbeitung: Staub und Lärm: https://www.naturchem.cz/de/poradna/drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje/
 - Emissionsmessung: elektronische Meldung: https://www.naturchem.cz/de/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/
 - Emissionen und Immissionen unterscheiden: https://www.naturchem.cz/de/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/
 - Emissionen berechnen oder messen?: https://www.naturchem.cz/de/poradna/emisni-faktory-a-vypocet-emisi-kdy-staci-vypocet-a-kdy-je-potreba-mereni/
 - EU ETS: Pflichten in Tschechien: https://www.naturchem.cz/de/poradna/eu-ets-ghg-kdy-sledovat-vykazovat-emise-sklenikovych-plynu/
 - Galvanik: Genehmigung und Exposition: https://www.naturchem.cz/de/poradna/galvanovna-povoleni-provozu/
+- Zuständigkeiten von KHS, ČIŽP und Region: https://www.naturchem.cz/de/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/
 - Arbeitsplatzlärm und Umgebungslärm: https://www.naturchem.cz/de/poradna/hluk-na-pracovisti-a-hluk-do-okoli-rozdil-mereni/
 - Nachtbetrieb: Lärm am Standort: https://www.naturchem.cz/de/poradna/hluk-nocni-provoz-arealu/
 - Lärmbeschwerden: Ursachen und Maßnahmen: https://www.naturchem.cz/de/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/
@@ -219,6 +238,7 @@
 - Fachgutachten bei Quellenänderung: https://www.naturchem.cz/de/poradna/kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje/
 - Kraft-Wärme-Kopplung: Umweltpflichten: https://www.naturchem.cz/de/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/
 - Hallenabnahme: Messungen für die KHS: https://www.naturchem.cz/de/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/
+- Kontinuierliche Messung: Meldung an ISKO: https://www.naturchem.cz/de/poradna/kontinualni-mereni-emisi-hlaseni-isko-2028/
 - Umweltinspektion: Pflichten zur Luftreinhaltung: https://www.naturchem.cz/de/poradna/kontrola-cizp-ovzdusi/
 - Gaskessel: Emissionen und Messpflichten: https://www.naturchem.cz/de/poradna/kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox/
 - Lackierereien: VOC und Genehmigung: https://www.naturchem.cz/de/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/
@@ -226,20 +246,24 @@
 - Gefahrstoffe am Arbeitsplatz: Messbedarf: https://www.naturchem.cz/de/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/
 - Arbeitsplatzklima: Pflichten und Beurteilung: https://www.naturchem.cz/de/poradna/mereni-mikroklimatu-na-pracovisti-teplota-vlhkost-a-proudeni-vzduchu/
 - Arbeitsplatzbeleuchtung: Abnahme und KHS: https://www.naturchem.cz/de/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/
+- Lagerbeleuchtung: Regale und Versand: https://www.naturchem.cz/de/poradna/mereni-osvetleni-skladu-regaly-expedice/
 - KHS-Anforderungen an Arbeitsplatzdaten: https://www.naturchem.cz/de/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/
 - Lösemittel: Exposition und Schutz: https://www.naturchem.cz/de/poradna/mereni-rozpoustedel-pracovniho-ovzdusi/
 - Vibrationen bei der Arbeit: https://www.naturchem.cz/de/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/
+- Vibrationen am Gabelstapler messen: https://www.naturchem.cz/de/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/
 - Ungeeignete Messstelle an der Abluft: https://www.naturchem.cz/de/poradna/merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi/
 - Emissionsmessstellen im Projekt: https://www.naturchem.cz/de/poradna/merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu/
 - Unzureichendes Licht am Arbeitsplatz: https://www.naturchem.cz/de/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/
 - Neu gelistete Quellen: MŽP-Auslegung: https://www.naturchem.cz/de/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/
 - Luftreinhalterecht: neue Pflichten: https://www.naturchem.cz/de/poradna/novela-zakona-o-ochrane-ovzdusi-2025/
+- UVP: Lärm, Luft und Verkehr: https://www.naturchem.cz/de/poradna/odborne-prilohy-eia-hluk-rozptyl-doprava/
 - Luftreinhaltegutachten: Zweck und Umfang: https://www.naturchem.cz/de/poradna/odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat/
 - UVP-Anzeige: Bedeutung für Investoren: https://www.naturchem.cz/de/poradna/oznameni-zameru-eia-co-to-je-a-kdy-je-potreba/
 - Gaskesselanlagen: Emissionen und Bescheid: https://www.naturchem.cz/de/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/
 - Luftabgaben: Daten und Pflichten: https://www.naturchem.cz/de/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/
 - Arbeitsplatzstaub: Fraktionen und Quarz: https://www.naturchem.cz/de/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/
 - Pulverbeschichtung: Luft und Genehmigung: https://www.naturchem.cz/de/poradna/praskova-lakovna-povoleni/
+- Emissionsgrenzwert überschritten: Abhilfe: https://www.naturchem.cz/de/poradna/prekroceni-emisniho-limitu-dalsi-postup/
 - Emissionsmessung: Betreiberinformation: https://www.naturchem.cz/de/poradna/priprava-na-mereni-emisi/
 - Schallangaben des Herstellers: https://www.naturchem.cz/de/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/
 - ARAMIS: Forschung zur Luftreinhaltung: https://www.naturchem.cz/de/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/
@@ -249,16 +273,20 @@
 - Betriebsparameter: Überwachungspflichten: https://www.naturchem.cz/de/poradna/provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat/
 - Betriebsvorschriften für Emissionsquellen: https://www.naturchem.cz/de/poradna/provozni-rad-zdroje-znecistovani-ovzdusi/
 - Recyclinganlagen: Lärm und Staub: https://www.naturchem.cz/de/poradna/recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia/
+- Lösemittelbilanz in Lackierereien: https://www.naturchem.cz/de/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/
 - Ausbreitungsstudien: Zweck und Pflicht: https://www.naturchem.cz/de/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/
 - Quellen zusammenrechnen: Kapazitätsregeln: https://www.naturchem.cz/de/poradna/scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele/
 - Abfallanlagen: Betriebspflichten: https://www.naturchem.cz/de/poradna/skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi/
+- Deponiebetrieb: Vorgaben ab 2027: https://www.naturchem.cz/de/poradna/skladky-ovzdusi-povinnosti-2027/
 - Chemikalien lagern: Sicherheit und Pflichten: https://www.naturchem.cz/de/poradna/skladovani-chemickych-latek-smesi-kontrola/
 - Jahresdaten: Umfang und Meldefrist: https://www.naturchem.cz/de/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/
 - Schweißen: Rauch, Metalle und Absaugung: https://www.naturchem.cz/de/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/
 - Hitze am Arbeitsplatz: Schutzpflichten: https://www.naturchem.cz/de/poradna/tepelna-zatez-na-pracovisti-kdy-je-nutne-mereni-a-jak-se-stanovi-pripustna-doba-prace/
 - Tonhaltiger Lärm: Beurteilung: https://www.naturchem.cz/de/poradna/tonove-slozky-hluku-ceska-legislativa-provozovatel/
+- Wann braucht ein Betrieb eine CO₂-Bilanz?: https://www.naturchem.cz/de/poradna/uhlikova-stopa-firmy-podklady-pro-odberatele/
 - Gelistete Emissionsquellen: Betriebspflichten: https://www.naturchem.cz/de/poradna/vyjmenovany-stacionarni-zdroj-povoleni-provozu/
 - KHS: Arbeitsplatzmessungen abstimmen: https://www.naturchem.cz/de/poradna/vyzva-khs-mereni-pracovniho-prostredi/
+- IPPC: Antrag auf integrierte Genehmigung: https://www.naturchem.cz/de/poradna/zadost-ippc-integrovane-povoleni-prilohy/
 - Notstromaggregate: Luft und Lärm: https://www.naturchem.cz/de/poradna/zalozni-dieselagregat-emise-hluk-a-povolovaci-podklady/
 - Reserveaggregate: Stunden und Ausnahmen: https://www.naturchem.cz/de/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/
 - Geruch aus dem Betrieb: Lösungen: https://www.naturchem.cz/de/poradna/zapach-z-provozovny-stiznost-pachove-latky/

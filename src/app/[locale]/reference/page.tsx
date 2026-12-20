@@ -42,7 +42,7 @@ export default async function ReferencePage({ params }: Props) {
   const exampleGroups = await getReferenceExampleGroups(locale);
   const completeExamplesById = reference.getReferenceExamplesById();
   const examplesById = toReferenceExampleListingMap(completeExamplesById);
-  const featuredIds = locale === "cs" ? referencePhotographs.map(photo => photo.exampleId) : [];
+  const featuredIds = referencePhotographs.map(photo => photo.exampleId);
   const pageCtaPresets = getPageCtaPresets(locale);
   const link = (href: string) => localizeHref(href, locale);
   const pageUrl = `${siteUrl}${link("/reference")}/`.replace(/([^:]\/)\/+/g, "$1");
@@ -74,7 +74,7 @@ export default async function ReferencePage({ params }: Props) {
       </PageHeroBand>
       {locale === "cs" && <PracticeNav current="reference" />}
 
-      {locale === "cs" ? <ReferencePhotoShowcase examplesById={completeExamplesById} /> : null}
+      <ReferencePhotoShowcase examplesById={completeExamplesById} locale={locale} />
 
       <section className={`section content-block container${locale === "cs" ? "" : " page-first-section"}`} id="zakaznici">
         <h2>{messages.reference.customersTitle}</h2>

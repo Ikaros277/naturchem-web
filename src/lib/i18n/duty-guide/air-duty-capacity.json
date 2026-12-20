@@ -1,0 +1,238 @@
+{
+  "Kontinuální měření velkého spalovacího zdroje": [
+    "Continuous monitoring at a large combustion plant",
+    "Kontinuierliche Messung an einer Großfeuerungsanlage"
+  ],
+  "U potvrzené jednotky s příkonem alespoň 50 MW se provádí kontinuální měření zejména NOₓ a CO. Při výhradním spalování zemního plynu se tento požadavek nevztahuje na TZL a SO₂. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "For this unit with a confirmed rated thermal input of at least 50 MW, the rules require continuous monitoring, particularly of NOₓ and CO. Where only natural gas is burned, this requirement excludes dust and SO₂. Continuous measurements require an accuracy check by authorised measurement once per calendar year and calibration every 3 calendar years. Calibration under the designated standards can replace the corresponding annual check.",
+    "Für diese Einheit mit einer bestätigten Feuerungswärmeleistung ab 50 MW ist die kontinuierliche Messung insbesondere von NOₓ und CO vorgeschrieben. Bei ausschließlichem Einsatz von Erdgas gilt diese Pflicht nicht für Staub und SO₂. Die Richtigkeit der kontinuierlichen Messung ist einmal je Kalenderjahr durch eine autorisierte Messung zu prüfen. Alle 3 Kalenderjahre ist eine Kalibrierung erforderlich. Eine Kalibrierung nach den bezeichneten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "80 kg/t vstupních surovin s VOC": [
+    "80 kg/t of VOC-containing raw materials",
+    "80 kg/t VOC-haltiger Einsatzstoffe"
+  ],
+  "TOC 85 mg/m³ · VOCE 100 kg/t": [
+    "TOC 85 mg/m³ · VOCE 100 kg/t",
+    "TOC 85 mg/m³ · VOCE 100 kg/t"
+  ],
+  "TOC 85 mg/m³ · VOCE 80 kg/t · TZL 3 mg/m³": [
+    "TOC 85 mg/m³ · VOCE 80 kg/t · Dust 3 mg/m³",
+    "TOC 85 mg/m³ · VOCE 80 kg/t · Staub 3 mg/m³"
+  ],
+  "Prověřte jednotlivou hranici 50 MW a režim sčítání k hranici 100 MW. Důležité je také případné posouzení společného odvodu krajským úřadem.": [
+    "Check the individual 50 MW threshold and the aggregation rules for 100 MW. The regional authority's assessment of possible discharge through a common stack may also be relevant.",
+    "Prüfen Sie die Einzelschwelle von 50 MW und die Zusammenrechnung für die 100-MW-Schwelle. Auch die Beurteilung einer möglichen gemeinsamen Abgasableitung durch die Regionalbehörde kann entscheidend sein."
+  ],
+  "Potvrďte režim zdroje a počet hodin v kalendářním roce; hranice pro výjimku je 300 hodin.": [
+    "Confirm the operating regime and the hours of operation in the calendar year. The exemption threshold is 300 hours.",
+    "Bestätigen Sie die Betriebsweise und die Betriebsstunden im Kalenderjahr. Die Schwelle für die Ausnahme beträgt 300 Stunden."
+  ],
+  "U potvrzené jednotky s příkonem alespoň 50 MW se provádí kontinuální měření zejména NOₓ a CO. Prověřte také TZL a SO₂ a případné výjimky podle použitého paliva. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "For this unit with a confirmed rated thermal input of at least 50 MW, the rules require continuous monitoring, particularly of NOₓ and CO. Also check dust, SO₂ and any fuel-specific exemptions. Continuous measurements require an accuracy check by authorised measurement once per calendar year and calibration every 3 calendar years. Calibration under the designated standards can replace the corresponding annual check.",
+    "Für diese Einheit mit einer bestätigten Feuerungswärmeleistung ab 50 MW ist die kontinuierliche Messung insbesondere von NOₓ und CO vorgeschrieben. Prüfen Sie auch Staub, SO₂ und brennstoffbezogene Ausnahmen. Die Richtigkeit der kontinuierlichen Messung ist einmal je Kalenderjahr durch eine autorisierte Messung zu prüfen. Alle 3 Kalenderjahre ist eine Kalibrierung erforderlich. Eine Kalibrierung nach den bezeichneten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "TOC 85 mg/m³ · VOCE 140 kg/t": [
+    "TOC 85 mg/m³ · VOCE 140 kg/t",
+    "TOC 85 mg/m³ · VOCE 140 kg/t"
+  ],
+  "SO₂ 170, NOₓ 100, CO 50 mg/m³": [
+    "SO₂ 170, NOₓ 100, CO 50 mg/m³",
+    "SO₂ 170, NOₓ 100, CO 50 mg/m³"
+  ],
+  "Jaký druh paliva používáte?": [
+    "Which fuel do you use?",
+    "Welchen Brennstoff verwenden Sie?"
+  ],
+  "Jediné palivo. Zvláštní průmyslové plyny posuďte podle samostatných řádků.": [
+    "One fuel only. Check the separate entries for special industrial gases.",
+    "Nur ein Brennstoff. Für besondere Industriegase gelten eigene Tabellenzeilen."
+  ],
+  "Pevné palivo": [
+    "Solid fuel",
+    "Fester Brennstoff"
+  ],
+  "Kapalné palivo": [
+    "Liquid fuel",
+    "Flüssiger Brennstoff"
+  ],
+  "Jiný plyn": [
+    "Other gas",
+    "Sonstiges Gas"
+  ],
+  "Které pevné palivo?": [
+    "Which solid fuel?",
+    "Welcher feste Brennstoff?"
+  ],
+  "Mimo zvláštní případy fluidního lože.": [
+    "Excluding special cases of fluidised bed combustion.",
+    "Ausgenommen sind Sonderfälle der Wirbelschichtfeuerung."
+  ],
+  "Běžné pevné palivo mimo následující možnosti": [
+    "Conventional solid fuel other than those listed below",
+    "Üblicher fester Brennstoff außer den folgenden Optionen"
+  ],
+  "Biomasa": [
+    "Biomass",
+    "Biomasse"
+  ],
+  "Rašelina": [
+    "Peat",
+    "Torf"
+  ],
+  "Práškové hnědé uhlí": [
+    "Pulverised lignite",
+    "Braunkohlenstaub"
+  ],
+  "Platí běžný režim tabulky 2?": [
+    "Does the standard regime in Table 2 apply?",
+    "Gilt der Regelfall aus Tabelle 2?"
+  ],
+  "Platí tento součet pro režim kontinuálního měření?": [
+    "Does this total apply for continuous monitoring?",
+    "Gilt diese Summe für die kontinuierliche Messung?"
+  ],
+  "Ověřte u krajského úřadu použitelnost bodu 1.2 části B a posouzení možnosti společného odvodu. Prostý součet pro evidenci nestačí.": [
+    "Check with the regional authority whether Part B, point 1.2 applies and how the possibility of a common stack was assessed. A total used for record-keeping alone is insufficient.",
+    "Klären Sie mit der Regionalbehörde, ob Teil B Nr. 1.2 gilt und wie die Möglichkeit einer gemeinsamen Abgasableitung beurteilt wurde. Die bloße Summe für die Erfassung reicht nicht aus."
+  ],
+  "Ano, pro tento režim je potvrzený součet alespoň 100 MW": [
+    "Yes, a total of at least 100 MW is confirmed for this purpose",
+    "Ja, für diesen Zweck ist eine Summe von mindestens 100 MW bestätigt"
+  ],
+  "Úřad potvrdil výjimku z tohoto režimu pro společný odvod": [
+    "The authority confirmed an exemption under the common stack provision",
+    "Die Behörde hat eine Ausnahme nach der Regelung zur gemeinsamen Abgasableitung bestätigt"
+  ],
+  "U potvrzené skupiny s příkonem alespoň 100 MW se podle bodu 1.2 provádí kontinuální měření zejména NOₓ a CO. Při výhradním spalování zemního plynu se tento požadavek nevztahuje na TZL a SO₂. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "For the confirmed group with a total rated thermal input of at least 100 MW, point 1.2 requires continuous monitoring, particularly of NOₓ and CO. Where only natural gas is burned, this requirement excludes dust and SO₂. Continuous measurements require an accuracy check by authorised measurement once per calendar year and calibration every 3 calendar years. Calibration under the designated standards can replace the corresponding annual check.",
+    "Für die bestätigte Gruppe ab 100 MW Gesamtfeuerungswärmeleistung schreibt Nr. 1.2 die kontinuierliche Messung insbesondere von NOₓ und CO vor. Bei ausschließlichem Einsatz von Erdgas gilt diese Pflicht nicht für Staub und SO₂. Die Richtigkeit der kontinuierlichen Messung ist einmal je Kalenderjahr durch eine autorisierte Messung zu prüfen. Alle 3 Kalenderjahre ist eine Kalibrierung erforderlich. Eine Kalibrierung nach den bezeichneten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "Příloha č. 2, tabulka 3.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. Pod 70 % zatížení se tabulkový limit NOₓ neuplatní.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.3.2. Dry gas at standard conditions, reference O₂ 15%. The tabulated NOₓ limit does not apply below 70% load. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.3.2. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Bei weniger als 70 % Last gilt der NOₓ-Grenzwert der Tabelle nicht. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "TOC 50 mg/m³ · VOCF 25 %": [
+    "TOC 50 mg/m³ · VOCF 25 %",
+    "TOC 50 mg/m³ · VOCF 25 %"
+  ],
+  "Výchozí interval. Další pravidelné měření nejdříve po 6 měsících od předchozího podle § 3 odst. 4 písm. a). Ověřte zjišťované látky a povolení. Závěr je pro ověřený režim dané látky a výduchu, u rozpouštědel zejména TOC. Ostatní látky a výduchy vyhodnoťte zvlášť.": [
+    "Standard interval. Allow at least 6 months since the previous measurement under Section 3(4)(a). Check pollutants and permit. This result applies to the confirmed pollutant and outlet, particularly TOC for solvents. Assess other pollutants and outlets separately.",
+    "Regelturnus. Halten Sie nach § 3 Abs. 4 Buchst. a mindestens 6 Monate Abstand zur vorherigen Messung ein. Prüfen Sie Stoffe und Genehmigung. Das Ergebnis gilt für den bestätigten Stoff und Auslass, bei Lösemitteln insbesondere für TOC. Prüfen Sie weitere Stoffe und Auslässe gesondert."
+  ],
+  "Pro jiné tiskové činnosti nad 15 t/rok odlište rotační sítotisk na textil a lepenku od ostatních postupů uvedených v tabulce.": [
+    "For other printing activities above 15 t/year, distinguish rotary screen printing on textiles and cardboard from the other processes in the table.",
+    "Unterscheiden Sie bei sonstigen Druckverfahren über 15 t/Jahr den Rotationssiebdruck auf Textilien und Karton von den übrigen Verfahren in der Tabelle."
+  ],
+  "Ověřte způsob prokazování v rozhodnutí": [
+    "Check the decision for the required form of evidence",
+    "Prüfen Sie die Nachweisform im Bescheid"
+  ],
+  "TOC 85 mg/m³ · VOCE 80 kg/t": [
+    "TOC 85 mg/m³ · VOCE 80 kg/t",
+    "TOC 85 mg/m³ · VOCE 80 kg/t"
+  ],
+  "Výchozí řádek pro plynový olej podle tabulky 3.2.2. Normální stavové podmínky, suchý plyn, 5 % O₂. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Gas oil, Table 3.2.2. Dry gas at standard conditions, 5% O₂. Compare with the current permit for this pollutant and outlet.",
+    "Gasöl, Tabelle 3.2.2. Trockenes Gas im Normzustand, 5 % O₂. Vergleichen Sie den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  ],
+  "SO₂ 160, NOₓ 500, CO 650 mg/m³": [
+    "SO₂ 160, NOₓ 500, CO 650 mg/m³",
+    "SO₂ 160, NOₓ 500, CO 650 mg/m³"
+  ],
+  "SO₂ 60, NOₓ 50, CO 100 mg/m³": [
+    "SO₂ 60, NOₓ 50, CO 100 mg/m³",
+    "SO₂ 60, NOₓ 50, CO 100 mg/m³"
+  ],
+  "VOC 70 g/m²": [
+    "VOC 70 g/m²",
+    "VOC 70 g/m²"
+  ],
+  "NOₓ 500, TZL 50, CO 500 mg/m³": [
+    "NOₓ 500, dust 50, CO 500 mg/m³",
+    "NOₓ 500, Staub 50, CO 500 mg/m³"
+  ],
+  "SO₂ 35, NOₓ 100, TZL 5, CO 100 mg/m³": [
+    "SO₂ 35, NOₓ 100, dust 5, CO 100 mg/m³",
+    "SO₂ 35, NOₓ 100, Staub 5, CO 100 mg/m³"
+  ],
+  "Posuzujete jinou fázi než vypalování a chlazení": [
+    "You are assessing a stage other than curing and cooling",
+    "Sie prüfen eine andere Phase als Einbrennen und Abkühlen"
+  ],
+  "SO₂ 1100, NOₓ 500, TZL 30, CO 300 mg/m³": [
+    "SO₂ 1100, NOₓ 500, dust 30, CO 300 mg/m³",
+    "SO₂ 1100, NOₓ 500, Staub 30, CO 300 mg/m³"
+  ],
+  "SO₂ 400, NOₓ 500, TZL 30, CO 300 mg/m³": [
+    "SO₂ 400, NOₓ 500, dust 30, CO 300 mg/m³",
+    "SO₂ 400, NOₓ 500, Staub 30, CO 300 mg/m³"
+  ],
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "Nejvýše 5000": [
+    "At most 5000",
+    "Höchstens 5000"
+  ],
+  "VOC 55 g/m²": [
+    "VOC 55 g/m²",
+    "VOC 55 g/m²"
+  ],
+  "Nad 2500": [
+    "Over 2500",
+    "Über 2500"
+  ],
+  "Nejvýše 2500": [
+    "At most 2500",
+    "Höchstens 2500"
+  ],
+  "Nad 2000": [
+    "Over 2000",
+    "Über 2000"
+  ],
+  "Nejvýše 2000": [
+    "At most 2000",
+    "Höchstens 2000"
+  ],
+  "VOC 90 g/m²": [
+    "VOC 90 g/m²",
+    "VOC 90 g/m²"
+  ],
+  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 50 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 50 mg/m³. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 50 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "VOC 35 g/m²": [
+    "VOC 35 g/m²",
+    "VOC 35 g/m²"
+  ],
+  "SO₂ 250, NOₓ 200, TZL 25, CO 250 mg/m³": [
+    "SO₂ 250, NOₓ 200, dust 25, CO 250 mg/m³",
+    "SO₂ 250, NOₓ 200, Staub 25, CO 250 mg/m³"
+  ],
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "VOC 50 g/m²": [
+    "VOC 50 g/m²",
+    "VOC 50 g/m²"
+  ]
+}

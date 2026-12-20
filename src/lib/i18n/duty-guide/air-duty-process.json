@@ -1,0 +1,242 @@
+{
+  "Palivo jiné než výhradně zemní plyn. Válcovny. Pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Fuel other than natural gas alone. Rolling mills. Furnaces with direct process heating or a special protective atmosphere.",
+    "Nicht ausschließlich Erdgas. Walzwerke. Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "Palivo jiné než výhradně zemní plyn. Kovárny, celkový jmenovitý tepelný příkon od 1 MW. Pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Fuel other than natural gas alone. Forges with total rated thermal input of at least 1 MW. Furnaces with direct process heating or a special protective atmosphere.",
+    "Nicht ausschließlich Erdgas. Schmieden ab 1 MW Gesamtfeuerungswärmeleistung. Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "Nejvýše 20 tun denně. U slévárny železných kovů vycházejte z celkové projektované výrobní kapacity. Limit TOC pro výrobu forem a jader se v roce 2027 ještě nepoužije.": [
+    "Up to 20 tonnes per day. Use the total design production capacity of the ferrous foundry. The TOC limit for mould and core production does not yet apply in 2027.",
+    "Höchstens 20 Tonnen täglich. Maßgeblich ist die gesamte ausgelegte Produktionskapazität der Eisenmetallgießerei. Der TOC-Grenzwert für die Form- und Kernherstellung gilt 2027 noch nicht."
+  ],
+  "Palivo jiné než výhradně zemní plyn. Spalovací jednotky žíhacích nebo sušicích pecí, celkový jmenovitý tepelný příkon od 0,3 MW.": [
+    "Fuel other than natural gas alone. Combustion units of annealing or drying furnaces with a total rated thermal input of at least 0.3 MW.",
+    "Nicht ausschließlich Erdgas. Feuerungen von Glüh- oder Trockenöfen ab 0,3 MW Gesamtfeuerungswärmeleistung."
+  ],
+  "Tavení v elektrické obloukové peci ve slévárně železných kovů.": [
+    "Electric arc melting in a ferrous foundry.",
+    "Schmelzen im Elektrolichtbogenofen einer Eisenmetallgießerei."
+  ],
+  "Indukční tavení ve slévárně železných kovů.": [
+    "Induction melting in a ferrous foundry.",
+    "Induktionsschmelzen in einer Eisenmetallgießerei."
+  ],
+  "Kuplovny.": [
+    "Cupola furnaces.",
+    "Kupolöfen."
+  ],
+  "Ostatní tavicí pece na kapalná paliva.": [
+    "Other liquid-fuelled melting furnaces.",
+    "Sonstige Schmelzöfen mit flüssigen Brennstoffen."
+  ],
+  "Ostatní tavicí pece na plynná paliva.": [
+    "Other gas-fired melting furnaces.",
+    "Sonstige gasbeheizte Schmelzöfen."
+  ],
+  "Získávání olova. Rozhoduje účel zpracování rudy neželezného kovu.": [
+    "Lead recovery. The purpose of non-ferrous ore processing is decisive.",
+    "Bleigewinnung. Entscheidend ist der Zweck der Aufbereitung von Nichteisenmetallerz."
+  ],
+  "Slévárna nad 4 tuny tavení denně. U sléváren neželezných kovů vycházejte z celkové projektované kapacity tavení. Při spalování výhradně zemního plynu v peci se uvedený limit SO₂ nepoužije.": [
+    "Foundry melting more than 4 tonnes per day. Use total design melting capacity for non-ferrous foundries. This SO₂ limit does not apply when the furnace burns only natural gas.",
+    "Gießerei mit über 4 Tonnen Schmelzleistung täglich. Bei Nichteisenmetallgießereien zählt die gesamte ausgelegte Schmelzkapazität. Bei reiner Erdgasfeuerung des Ofens gilt der genannte SO₂-Grenzwert nicht."
+  ],
+  "Olovo. Pecní agregát pro výrobu neželezných kovů.": [
+    "Lead. Furnace unit for non-ferrous metal production.",
+    "Blei. Ofenaggregat zur Herstellung von Nichteisenmetallen."
+  ],
+  "Elektrolýza hliníku. Vedle koncentrace platí i limit z denních průměrů: TZL 5 kg/t Al a HF 0,5 kg/t Al.": [
+    "Aluminium electrolysis. Daily average limits also apply alongside concentration: dust 5 kg/t Al and HF 0.5 kg/t Al.",
+    "Aluminiumelektrolyse. Zusätzlich zur Konzentration gelten Tagesmittelgrenzwerte: Staub 5 kg/t Al und HF 0,5 kg/t Al."
+  ],
+  "Tavení a odlévání od projektované kapacity 200 kg slitiny denně. Při roztavování hliníku nepoužívejte organické sloučeniny s chlorem.": [
+    "Melting and casting with design capacity from 200 kg of alloy per day. Do not use chlorinated organic compounds when melting aluminium.",
+    "Schmelzen und Gießen ab einer Auslegungskapazität von 200 kg Legierung täglich. Verwenden Sie beim Schmelzen von Aluminium keine chlorhaltigen organischen Verbindungen."
+  ],
+  "Suchá úprava bez lázní a bez vodného prostředí. Mimo nanášení nátěrů. U kyselin ověřte alespoň 1 m³ u jednotlivé lázně a celkem nejvýše 30 m³ bez oplachu.": [
+    "Dry treatment without baths or aqueous media, excluding paint application. For acids, check for at least 1 m³ in an individual bath and a total of at most 30 m³ excluding rinsing.",
+    "Trockenbehandlung ohne Bäder oder wässrige Medien, ohne Lackauftrag. Prüfen Sie bei Säuren mindestens 1 m³ im Einzelbad und insgesamt höchstens 30 m³ ohne Spülung."
+  ],
+  "Nejvýše 1 t pokovené oceli za hodinu. Technologický ohřev procesní vany. Pouze pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Up to 1 t of metal-coated steel per hour. Process bath heating. Only furnaces with direct process heating or a special protective atmosphere.",
+    "Bis zu 1 t metallbeschichteter Stahl pro Stunde. Prozessbadbeheizung. Nur Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "Nad 1 t pokovené oceli za hodinu. Technologický ohřev procesní vany. Pouze pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Over 1 t of metal-coated steel per hour. Process bath heating. Only furnaces with direct process heating or a special protective atmosphere.",
+    "Über 1 t metallbeschichteter Stahl pro Stunde. Prozessbadbeheizung. Nur Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "Žárové zinkování.": [
+    "Hot-dip galvanising.",
+    "Feuerverzinken."
+  ],
+  "Mimo hydrataci. Manipulace a skladování. U hydratace páleného vápna platí podmínky C.": [
+    "Excluding hydration. Handling and storage. Reference conditions C apply to quicklime hydration.",
+    "Ohne Hydratation. Umschlag und Lagerung. Für das Löschen von Branntkalk gelten die Bezugsbedingungen C."
+  ],
+  "Rotační pec na slínek, referenční O₂ 10 %.": [
+    "Rotary clinker kiln, reference O₂ 10 %.",
+    "Klinkerdrehrohrofen, Bezugs-O₂ 10 %."
+  ],
+  "Ostatní zařízení při výrobě cementu.": [
+    "Other cement production equipment.",
+    "Sonstige Anlagen zur Zementherstellung."
+  ],
+  "Rotační pec na vápno, referenční O₂ 11 %.": [
+    "Rotary lime kiln, reference O₂ 11 %.",
+    "Kalkdrehrohrofen, Bezugs-O₂ 11 %."
+  ],
+  "Nerotační vápenická pec, referenční O₂ 11 %.": [
+    "Non-rotary lime kiln, reference O₂ 11 %.",
+    "Nicht rotierender Kalkofen, Bezugs-O₂ 11 %."
+  ],
+  "Pece na produkty odsíření provozované nezávisle na odsíření.": [
+    "Kilns for desulphurisation products operated independently of desulphurisation.",
+    "Von der Entschwefelung unabhängig betriebene Öfen für Entschwefelungsprodukte."
+  ],
+  "Rotační pec na jílovce nebo kaolín.": [
+    "Rotary kiln for claystone or kaolin.",
+    "Drehrohrofen für Tonstein oder Kaolin."
+  ],
+  "Výroba materiálů nebo výrobků s obsahem azbestu.": [
+    "Manufacture of materials or products containing asbestos.",
+    "Herstellung asbesthaltiger Materialien oder Produkte."
+  ],
+  "Tok pod 2,5 kg/h. Tavení do 150 t/rok včetně. Referenční O₂ 13 %. Přepočet na kyslík ověřte podle poznámky 15 (zejména kyslíkové tavení, elektrický otop a chlazení přisáváním vzduchu).": [
+    "Mass flow below 2.5 kg/h. Melting up to and including 150 t/year. Reference O₂ 13 %. Check oxygen correction under note 15, particularly for oxy-fuel melting, electric heating and cooling by air intake.",
+    "Massenstrom unter 2,5 kg/h. Schmelzen bis einschließlich 150 t/Jahr. Bezugs-O₂ 13 %. Sauerstoffkorrektur nach Anmerkung 15 prüfen, insbesondere bei Sauerstoffschmelzen, Elektrobeheizung und Kühlung durch angesaugte Luft."
+  ],
+  "Odsávání, doprava, manipulace a ostatní zdroje prachu. Skleněná vlákna s organickými pojivy.": [
+    "Extraction, transport, handling and other dust sources. Glass fibres with organic binders.",
+    "Absaugung, Transport, Handhabung und sonstige Staubquellen. Glasfasern mit organischen Bindemitteln."
+  ],
+  "Jiné palivo než zemní plyn. Jen tavení polotovarů nebo střepů s ohřevem spalováním paliv.": [
+    "Fuel other than natural gas. Only fuel-fired melting of semi-finished products or cullet.",
+    "Andere Brennstoffe als Erdgas. Nur brennstoffbeheiztes Einschmelzen von Halbzeugen oder Scherben."
+  ],
+  "Výpal nebo sušení. Magnezit a bazické žáruvzdorné výrobky.": [
+    "Firing or drying. Magnesite and basic refractories.",
+    "Brennen oder Trocknen. Magnesit und basische Feuerfesterzeugnisse."
+  ],
+  "Kupolová pec na nerostné materiály.": [
+    "Cupola furnace for mineral materials.",
+    "Kupolofen für mineralische Stoffe."
+  ],
+  "Kompozitní nerostná vlákna s organickým pojivem.": [
+    "Composite mineral fibres with organic binder.",
+    "Mineralische Verbundfasern mit organischem Bindemittel."
+  ],
+  "Keramické výrobky podle bodu 4.4.1.": [
+    "Ceramic products under point 4.4.1.",
+    "Keramische Erzeugnisse nach Nr. 4.4.1."
+  ],
+  "Obě výroby. Výroba dichlorethanu nebo vinylchloridu.": [
+    "Both processes. Production of dichloroethane or vinyl chloride.",
+    "Beide Verfahren. Herstellung von Dichlorethan oder Vinylchlorid."
+  ],
+  "Vlákna, za spalovacím zařízením na snížení emisí. Akrylonitril. Vybírejte podle výrobku a místa odběru.": [
+    "Fibres, downstream of combustion for emission abatement. Acrylonitrile. Select by product and sampling point.",
+    "Fasern, nach der Verbrennung zur Emissionsminderung. Acrylnitril. Wählen Sie nach Produkt und Probenahmestelle."
+  ],
+  "Odpadní plyn. PVC. Zvlášť zkontrolujte obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).": [
+    "PVC waste gas. Also check vinyl chloride in the finished product (10 g/t PVC) and the monthly average in suspension at transfer to open processing or drying (100 g/t PVC).",
+    "PVC-Abgas. Prüfen Sie gesondert Vinylchlorid im Fertigprodukt (10 g/t PVC) und das Monatsmittel in der Suspension beim Übergang zur offenen Verarbeitung oder Trocknung (100 g/t PVC)."
+  ],
+  "Mechanické zpracování od 1 000 t vstupu za rok podle projektu. Mimo kapalné epoxidy zpracovávané přímo na místě konečného použití.": [
+    "Mechanical processing with design input of at least 1 000 t/year. Excludes liquid epoxies processed directly at the point of final use.",
+    "Mechanische Verarbeitung ab einem ausgelegten Einsatz von 1 000 t/Jahr. Ausgenommen sind flüssige Epoxidharze, die direkt am endgültigen Einsatzort verarbeitet werden."
+  ],
+  "Mimo kordové hedvábí. Viskóza. U střiže a textilního hedvábí ověřte také měrnou výrobní emisi sirouhlíku 200 000 g/t.": [
+    "Viscose other than cord rayon. For staple fibre and textile rayon, also check the specific carbon disulphide emission of 200 000 g/t.",
+    "Viskose außer Cordseide. Prüfen Sie für Stapelfasern und Textilseide auch die spezifische Schwefelkohlenstoffemission von 200 000 g/t."
+  ],
+  "Gumárenské pomocné přípravky. Referenční O₂ 11 % mimo zařízení na saze.": [
+    "Rubber processing additives. Reference O₂ 11 % except for carbon black plants.",
+    "Gummihilfsmittel. Bezugs-O₂ 11 % außer bei Rußanlagen."
+  ],
+  "Mokrá výroba acetylenu.": [
+    "Wet acetylene production.",
+    "Acetylenherstellung im Nassverfahren."
+  ],
+  "Výroba kyseliny chlorovodíkové. Současně 50 g/t z měsíčního průměru výroby přepočtené na kyselinu o koncentraci 36 %.": [
+    "Hydrochloric acid production. The simultaneous limit of 50 g/t refers to monthly average production converted to 36 % acid.",
+    "Salzsäureherstellung. Gleichzeitig gelten 50 g/t bezogen auf die mittlere Monatsproduktion umgerechnet auf 36%ige Säure."
+  ],
+  "Sulfan. Clausův proces. Výkon v tunách síry za den je projektovaný. Plyn se sulfanem se spaluje.": [
+    "Hydrogen sulphide. Claus process. Use design capacity in tonnes of sulphur per day. Gas containing hydrogen sulphide is incinerated.",
+    "Schwefelwasserstoff. Claus-Verfahren. Auslegungsleistung in Tonnen Schwefel pro Tag. Schwefelwasserstoffhaltiges Gas wird verbrannt."
+  ],
+  "Výroba kyseliny sírové. Měsíční průměr výroby v přepočtu na 100% kyselinu sírovou.": [
+    "Sulphuric acid production. Monthly average output as 100 % sulphuric acid.",
+    "Schwefelsäureherstellung. Monatsmittel der Produktion umgerechnet auf 100%ige Schwefelsäure."
+  ],
+  "Výroba amoniaku. Vztaženo k měsíčnímu průměru výroby amoniaku.": [
+    "Ammonia production. Based on monthly average ammonia output.",
+    "Ammoniakherstellung. Bezogen auf die mittlere monatliche Ammoniakproduktion."
+  ],
+  "Mimo jednotky pro úpravu koncentrace. Výroba kyseliny dusičné a jejích solí.": [
+    "Production of nitric acid and its salts, excluding units for concentration adjustment.",
+    "Herstellung von Salpetersäure und ihren Salzen, ausgenommen Anlagen zur Konzentrationsanpassung."
+  ],
+  "Drcení fosfátové horniny. Výroba hnojiv.": [
+    "Phosphate rock crushing. Fertiliser production.",
+    "Zerkleinern von Phosphatgestein. Düngemittelherstellung."
+  ],
+  "Hlavní výpust, hodinový průměr. Sulfátová výroba TiO₂. U SO₂ zahrňte i SO₃ a kapky kyseliny z rozkladu a kalcinace v přepočtu na SO₂.": [
+    "Main discharge, hourly average. Sulphate process for TiO₂. Include SO₃ and acid droplets from digestion and calcination as SO₂ in the SO₂ figure.",
+    "Hauptauslass, Stundenmittel. TiO₂ im Sulfatverfahren. Bei SO₂ auch SO₃ und Säuretröpfchen aus Aufschluss und Kalzinierung als SO₂ einbeziehen."
+  ],
+  "Hlavní výpust, hodinový průměr. Chloridová výroba TiO₂.": [
+    "Main discharge, hourly average. Chloride process for TiO₂.",
+    "Hauptauslass, Stundenmittel. TiO₂ im Chloridverfahren."
+  ],
+  "Litopon, stálá běloba nebo železité pigmenty. Výroba ostatních pigmentů.": [
+    "Lithopone, blanc fixe or iron oxide pigments. Other pigment production.",
+    "Lithopone, Blanc fixe oder Eisenoxidpigmente. Herstellung sonstiger Pigmente."
+  ],
+  "Broušení. Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posuďte změnu podmínek podle poznámky 4 a integrované povolení.": [
+    "Sanding. Wood panel production up to 600 m³/day. Above this capacity check the changed conditions in note 4 and the integrated permit.",
+    "Schleifen. Holzplattenherstellung bis 600 m³/Tag. Prüfen Sie darüber die geänderten Bedingungen nach Anmerkung 4 und die integrierte Genehmigung."
+  ],
+  "Sulfitový regenerační kotel, O₂ 5 %. Hmotnost síry včetně sloučenin se vztahuje na tunu absolutně suché vařákové buničiny.": [
+    "Sulphite recovery boiler, O₂ 5 %. Sulphur mass including compounds per tonne of absolutely dry digester pulp.",
+    "Sulfit-Rückgewinnungskessel, O₂ 5 %. Schwefelmasse einschließlich Verbindungen je Tonne absolut trockenen Kocherzellstoffs."
+  ],
+  "Použití VOC při impregnaci nebo při výrobě speciálního papíru.": [
+    "Use of VOCs in impregnation or speciality paper production.",
+    "VOC-Einsatz bei der Imprägnierung oder Herstellung von Spezialpapier."
+  ],
+  "Mimo kategorii 6.8 přílohy č. 1 zákona o integrované prevenci, kde platí A. Rozsah PAH ověřte v poznámce 4.": [
+    "Except category 6.8 of Annex 1 to the Integrated Prevention Act, where A applies. Check note 4 for the PAHs covered.",
+    "Ausgenommen Kategorie 6.8 der Anlage 1 zum Gesetz über integrierte Vermeidung, für die A gilt. Prüfen Sie den PAK-Umfang in Anmerkung 4."
+  ],
+  "Krematoria a výhradní spalování zvířecích těl a zbytků. Referenční O₂ 17 %. Za posledním přívodem vzduchu nejméně 850 °C a setrvání spalin alespoň 2 s.": [
+    "Crematoria and exclusive incineration of animal carcasses and remains. Reference O₂ 17 %. After the last air inlet, at least 850 °C and a flue gas residence time of at least 2 s.",
+    "Krematorien und ausschließliche Verbrennung von Tierkörpern und tierischen Resten. Bezugs-O₂ 17 %. Nach der letzten Luftzufuhr mindestens 850 °C und mindestens 2 s Rauchgasverweilzeit."
+  ],
+  "Regenerace nebo aktivace katalyzátorů. Regenerace nebo aktivace katalyzátorů, referenční obsah kyslíku 17 %.": [
+    "Catalyst regeneration or activation, reference O₂ 17 %.",
+    "Regeneration oder Aktivierung von Katalysatoren, Bezugs-O₂ 17 %."
+  ],
+  "Drcení a skladování obilí. Celková projektovaná kapacita musí dosahovat nejméně 10 000 hl bezvodého lihu za rok.": [
+    "Grain crushing and storage. Total design capacity of at least 10 000 hl of anhydrous alcohol per year.",
+    "Zerkleinerung und Lagerung von Getreide. Gesamtauslegungskapazität mindestens 10 000 hl wasserfreier Alkohol jährlich."
+  ],
+  "ohřívací pece a pece na tepelné zpracování v kovárnách; tabulkové limity platí od celkového jmenovitého tepelného příkonu 1 MW.": [
+    "Heating and heat treatment furnaces in forges. Table limits apply from a total rated thermal input of 1 MW.",
+    "Erwärmungs- und Wärmebehandlungsöfen in Schmieden. Tabellenwerte gelten ab 1 MW Gesamtfeuerungswärmeleistung."
+  ],
+  "spalovací jednotky žíhacích nebo sušicích pecí.": [
+    "Combustion units of annealing or drying furnaces.",
+    "Feuerungen von Glüh- oder Trockenöfen."
+  ],
+  "odpovídající povrchová úprava bez nanášení nátěrových hmot. Ověřte poznámky k jednotlivým látkám a lázním.": [
+    "Applicable surface treatment excluding paint application. Check the notes for each substance and bath.",
+    "Entsprechende Oberflächenbehandlung ohne Lackauftrag. Prüfen Sie die Anmerkungen zu den einzelnen Stoffen und Bädern."
+  ],
+  "zpracování či zušlechťování skla pro látku, na kterou se vztahují i poznámky k tabulce.": [
+    "Glass processing or finishing for a pollutant also covered by the notes to the table.",
+    "Glasbearbeitung oder -veredelung für einen Stoff, für den auch die Tabellenanmerkungen gelten."
+  ]
+}

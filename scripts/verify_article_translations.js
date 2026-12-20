@@ -43,7 +43,20 @@ for (const [slug, german] of de) {
     chapterTargets += legacyIds.length;
     tables += (rendered.match(/class="article-table-wrap"/g) || []).length;
     if (process.argv.includes("--rendered")) {
-      const built = fs.readFileSync(path.join(root, ".next/server/app", locale, "poradna", slug + ".html"), "utf8");
+      const file = path.join(root, ".next/server/app", locale, "poradna", slug + ".html");
+      if (article.data.status === "draft" || Date.parse(article.data.publishedAt) > Date.now()) {
+        // Next can prerender a notFound() document for a scheduled slug.
+        // It must not be a public article, even with noindex metadata.
+        if (fs.existsSync(file)) {
+          const unavailable = fs.readFileSync(file, "utf8");
+          assert.match(unavailable, /NEXT_HTTP_ERROR_FALLBACK;404/, file);
+          assert.match(unavailable, /name="robots" content="noindex/, file);
+          assert.doesNotMatch(unavailable, /<article\b|application\/ld\+json[^>]*>[^<]*"@type":"(?:BlogPosting|Article)"/, file);
+          assert.ok(!unavailable.includes(article.data.title), "Future article title leaked: " + file);
+        }
+        continue;
+      }
+      const built = fs.readFileSync(file, "utf8");
       for (const id of legacyIds) assert.ok(ids(built).includes(id), "Built legacy target: " + locale + "/" + slug + "#" + id);
       assert.ok(built.includes('href="/' + locale + '/kontakt/#poptavkovy-formular"'), "Built localized inquiry");
       assert.equal((built.match(/class="article-table-wrap"/g) || []).length, (rendered.match(/class="article-table-wrap"/g) || []).length, "All revised tables reach public HTML");

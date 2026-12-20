@@ -19,7 +19,8 @@ const load = require("./lib/load-typescript.js")({
   "@/lib/gtag": {},
   "@/components/ServiceDrawing": { ServiceDrawing: () => null },
   "@/components/ServiceIcon": { ServiceIcon: () => null },
-  "./guide.module.css": {}
+  "./guide.module.css": {},
+  "../pruvodce-plynovou-kotelnou/guide.module.css": {}
 });
 const { DutyGuide } = load(path.join(folder, "DutyGuide.tsx"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
@@ -33,6 +34,25 @@ function render(date, hash) {
   assert.doesNotMatch(html, /undefined|\[object Object\]|Tento odkaz na průvodce není platný/, hash);
   return html;
 }
+const { AirGuidePeriod } = load(path.join(folder, "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod.tsx"));
+function standalone(date) {
+  snapshot = date;
+  return renderToStaticMarkup(React.createElement(AirGuidePeriod, null, "original-screening"));
+}
+assert.doesNotMatch(standalone(""), /original-screening/);
+assert.match(standalone("2026-12-31"), /original-screening/);
+for (const day of ["2027-01-01", "2027-12-31"]) {
+  const panel = standalone(day);
+  assert.doesNotMatch(panel, /original-screening/);
+  const target = panel.match(/href="\/nastroje\/pruvodce\/#([^"]+)"/)?.[1];
+  assert.ok(target, day);
+  const view = resolveGuide(target, day);
+  assert.ok(!view.invalid && view.year2027 && view.question, day);
+  for (const id of ["neznamKod", "bezPovoleni", "novyZdroj", "limitVyduchu", "terminZdroje", "provozniPodminky"])
+    assert.ok(view.question.options.some(item => item.next === id), id);
+}
+assert.doesNotMatch(standalone("2028-01-01"), /original-screening|zdrojRok/);
+assert.match(standalone("2028-01-01"), /#poptavkovy-formular/);
 const seen = new Set();
 let total = 0;
 function visit(date, hash = "") {

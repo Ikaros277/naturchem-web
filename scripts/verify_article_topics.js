@@ -116,12 +116,19 @@ for (const article of series) {
   const release = Date.parse(article.publishedAt);
   for (const other of catalog) {
     if (article === other || !other.publishedAt) continue;
+    if (article.slug === other.slug) {
+      assert.notEqual(article.locale, other.locale, "Duplicate publication in one language");
+      assert.equal(Date.parse(other.publishedAt), release, "Translations must launch together: " + article.slug);
+      continue;
+    }
     assert.ok(Math.abs(Date.parse(other.publishedAt) - release) >= 72 * 3600000, article.slug + " vs " + other.slug);
   }
-  const visible = time => buildArticleIndexes(catalog, time).listings.cs
-    .some(a => a.slug === article.slug && matchesArticleTopics(a, technical));
-  assert.equal(visible(release - 1), false, article.slug);
-  assert.equal(visible(release), true, article.slug);
+  for (const locale of ["cs", "en", "de"]) {
+    const visible = time => buildArticleIndexes(catalog, time).listings[locale]
+      .some(a => a.slug === article.slug && matchesArticleTopics(a, technical));
+    assert.equal(visible(release - 1), false, locale + "/" + article.slug);
+    assert.equal(visible(release), true, locale + "/" + article.slug);
+  }
 }
 assert.ok(indexes.listings.cs.some(a => a.slug === "kalendar-povinnosti-podnikoveho-ekologa" &&
   matchesArticleTopics(a, new Set(["Legislativa"]))), "Scheduled guidance gains secondary topics upon publication");

@@ -194,25 +194,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticSitemapEntries(staticPaths, poradnaHubDate),
-    {
-      url: localizedCanonical(dutyGuidePath, "cs"),
-      changeFrequency: "monthly",
+    ...locales.map(locale => ({
+      url: localizedCanonical(dutyGuidePath, locale),
+      changeFrequency: "monthly" as const,
       priority: 0.8,
-      alternates: { languages: buildLocaleAlternatesLanguages(dutyGuidePath, ["cs"]) }
-    },
-    ...sitemapNastrojePaths().map((route) => ({
-      url: localizedCanonical(route, "cs"),
+      alternates: { languages: buildLocaleAlternatesLanguages(dutyGuidePath, locales) }
+    })),
+    ...sitemapNastrojePaths().flatMap(route => locales.map(locale => ({
+      url: localizedCanonical(route, locale),
       lastModified: latestRevision(CONTENT_REFRESH),
       changeFrequency: "monthly" as const,
       priority: route === "/nastroje" ? 0.7 : 0.65,
-      alternates: { languages: buildLocaleAlternatesLanguages(route, ["cs"]) }
-    })),
-    {
-      url: localizedCanonical(careerPagePath, "cs"),
-      changeFrequency: "monthly",
+      alternates: { languages: buildLocaleAlternatesLanguages(route, locales) }
+    }))),
+    ...locales.map(locale => ({
+      url: localizedCanonical(careerPagePath, locale),
+      changeFrequency: "monthly" as const,
       priority: 0.6,
-      alternates: { languages: buildLocaleAlternatesLanguages(careerPagePath, ["cs"]) }
-    },
+      alternates: { languages: buildLocaleAlternatesLanguages(careerPagePath, locales) }
+    })),
     ...listingPages,
     ...landingSitemapEntries(),
     ...articleSitemapEntries(articlesByLocale, slugLocaleMap)

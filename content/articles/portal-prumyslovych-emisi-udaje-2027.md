@@ -31,9 +31,9 @@ Výrobní hala a kotelna mají společný hlavní elektroměr a každá vlastní
 | --- | --- |
 | Popis závodu a zařízení | Soupis technologií, jejich kapacity a přiřazení evidence k jednotlivým zařízením. |
 | Úniky, přenosy a odpady | Období, jednotky, dohledatelný zdroj údajů a podklady k ověření prahů. |
-| Voda, energie a příslušné suroviny | Přiřazení odečtů k zařízení a rozpis sdílených měřidel. Přesný rozsah ověřte podle použitelného aktu. |
+| Voda a energie | Přiřaďte odečty k jednotlivým zařízením. U společných měřidel popište rozdělení spotřeby. |
 | Kontext provozu | Provozní hodiny, údaje o výrobě a důležité změny během roku. |
 
-Článek 6 nařízení a [prováděcí rozhodnutí Komise (EU) 2026/2267](https://eur-lex.europa.eu/eli/dec_impl/2026/2267/oj) stanoví rámec pro údaje o využívání zdrojů a jejich ohlašování. Povinnost a rozsah závisí na konkrétním případu; tabulka není seznam údajů, které musí vykázat každý provozovatel. Před odesíláním ověřte znění použitelných pravidel i národní instrukce pro rok 2027.
+Článek 6 nařízení upravuje ohlašování provozovatelů. Pro údaje, které členské státy předávají Komisi, rozlišuje [prováděcí rozhodnutí Komise (EU) 2026/2267](https://eur-lex.europa.eu/eli/dec_impl/2026/2267/oj) v článku 4 první ohlašovací roky. U energie a vody jde obecně o rok **2027** (přílohy VI a VII), u příslušných surovin až o rok **2028** (příloha V). Pro některé chovy drůbeže a prasat platí zvláštní náběh. Ověřte, zda se daný údaj týká Vaší činnosti. Rozsah a termín českého podání za rok 2027 si ověřte v aktuálních pokynech IRZ.
 
 Pokud si nejste jisti vymezením zařízení nebo návazností na dosavadní IRZ, pošlete nám soupis činností a označení dosavadních hlášení. V rámci [poradenství k ohlašování](/sluzby/ispop/) pomůžeme rozlišit podklady, které můžete sebrat nyní, od položek vyžadujících doplnění.

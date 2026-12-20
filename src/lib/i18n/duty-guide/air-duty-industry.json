@@ -1,0 +1,202 @@
+{
+  "Roční emise uvedená u kódu je hranice pro zařazení. Nejde o povolenou koncentraci ve výduchu. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Annual emissions given for the code are a classification threshold, not an outlet concentration limit. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Die Jahresemission beim Code ist eine Einstufungsschwelle, keine zulässige Konzentration am Auslass. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Zařazení u této skupiny vychází z projektované roční emise podle § 4a odst. 3. Ověřte výpočet. Ověřte také případný limit nebo podmínku zjišťování z rozhodnutí.": [
+    "Classification uses design annual emissions under Section 4a(3). Check the calculation and any limit or determination requirement in the decision.",
+    "Maßgeblich sind die ausgelegten Jahresemissionen nach § 4a Abs. 3. Prüfen Sie die Berechnung sowie etwaige Grenzwerte oder Ermittlungsauflagen im Bescheid."
+  ],
+  "Nístějové pece s intenzifikací kyslíkem, kyslíkové konvertory nebo elektrické obloukové pece pro výrobu oceli s projektovanou kapacitou nad 2,5 t/h. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Oxygen-enriched open-hearth furnaces, oxygen converters or electric arc furnaces for steelmaking with design capacity over 2.5 t/h. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
+    "Sauerstoffangereicherte Herdöfen, Sauerstoffkonverter oder Elektrolichtbogenöfen zur Stahlerzeugung mit Auslegungskapazität über 2,5 t/h. Prüfen Sie für Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang."
+  ],
+  "Výroba nebo tavení neželezných kovů s projektovanou výrobní kapacitou nad 20 t/den. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Non-ferrous metal production or melting with design production capacity above 20 t/day. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
+    "Erzeugung oder Schmelzen von Nichteisenmetallen mit ausgelegter Produktionskapazität über 20 t/Tag. Prüfen Sie für Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang."
+  ],
+  "Podmínky se liší podle použití, kapacity, látky a konkrétního výduchu. Ověřte odpovídající bod přílohy č. 5. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Requirements vary by application, capacity, pollutant and outlet. Check the relevant point of Annex 5 against the valid permit for this pollutant and outlet.",
+    "Die Anforderungen unterscheiden sich je nach Anwendung, Kapazität, Stoff und Auslass. Prüfen Sie die einschlägige Nummer der Anlage 5 anhand der gültigen Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Platí pro některou látku výjimka z kontinuálního měření?": [
+    "Is any pollutant exempt from continuous measurement?",
+    "Ist ein Stoff von der kontinuierlichen Messung ausgenommen?"
+  ],
+  "Ověřte podmínky pro HF, HCl a SO₂ podle bodů 4 a 5 části B přílohy č. 4 zákona a v povolení.": [
+    "Check HF, HCl and SO₂ under Annex 4 Part B points 4 and 5 to the Act and the permit.",
+    "Prüfen Sie HF, HCl und SO₂ nach Anlage 4 Teil B Nr. 4 und 5 des Gesetzes und der Genehmigung."
+  ],
+  "Povolení umožňuje výjimku pro další z těchto látek": [
+    "The permit allows an exemption for another of these pollutants",
+    "Die Genehmigung erlaubt eine Ausnahme für einen weiteren dieser Stoffe"
+  ],
+  "Tato hranice mění četnost některých pravidelných jednorázových měření.": [
+    "This threshold changes the frequency of certain periodic measurements.",
+    "Diese Schwelle verändert den Turnus bestimmter Einzelmessungen."
+  ],
+  "Základní kontinuální rozsah zahrnuje NOₓ, CO, TZL a TOC. Základní výčet zahrnuje také HCl, HF a SO₂. Bez uplatnitelné výjimky se měří kontinuálně. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "The basic continuous scope includes NOₓ, CO, dust and TOC, plus HCl, HF and SO₂ unless an applicable exemption applies. Verify by authorised measurement once per calendar year and calibrate every 3 calendar years. Calibration under the designated standards can replace the corresponding annual verification.",
+    "Kontinuierlich zu messen sind grundsätzlich NOₓ, CO, Staub und TOC sowie ohne einschlägige Ausnahme HCl, HF und SO₂. Eine autorisierte Messung dient einmal im Kalenderjahr zur Überprüfung. Alle 3 Kalenderjahre ist zu kalibrieren. Die Kalibrierung nach den festgelegten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "U těžkých kovů, PCDD/PCDF a při příslušné výjimce také u HCl, HF či SO₂: Během prvních 12 měsíců čtyřikrát, po jednom měření každé 3 měsíce.": [
+    "Heavy metals, PCDD/PCDF and, under the relevant exemption, HCl, HF or SO₂: four measurements in the first 12 months, one every 3 months.",
+    "Schwermetalle, PCDD/PCDF und bei entsprechender Ausnahme HCl, HF oder SO₂: vier Messungen in den ersten 12 Monaten, jeweils eine alle 3 Monate."
+  ],
+  "Pokud se při nich nespaluje odpad, pro příslušné látky platí samostatný tříletý režim podle § 3 odst. 3 písm. b) bodu 12 vyhlášky.": [
+    "If no waste is burnt during these periods, a separate three-year regime under Section 3(3)(b), point 12 of the decree applies to the relevant pollutants.",
+    "Wird dabei kein Abfall verbrannt, gilt für die betreffenden Stoffe eine gesonderte Dreijahresregelung nach § 3 Abs. 3 Buchst. b Nr. 12 der Verordnung."
+  ],
+  "Pro četnost měření je rozhodný výkon z projektové dokumentace. Jmenovitý tepelný příkon paliva je jiný údaj.": [
+    "Use the design thermal output for the frequency. Rated fuel input is a different quantity.",
+    "Für den Turnus zählt die Wärmeleistung laut Auslegung. Die Feuerungswärmeleistung ist eine andere Größe."
+  ],
+  "Prověřte TZL na hlavním výduchu a podle varianty oxidy síry z rozkladu a kalcinace nebo chlor z chloridového procesu. Rozsah výduchů určete podle povolení. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "Check dust at the main outlet and, depending on process, sulphur oxides from digestion and calcination or chlorine from the chloride process. Identify outlets from the permit. Verify continuous measurements by authorised measurement once per calendar year. Calibrate every 3 calendar years. Calibration under the designated standards can replace the corresponding annual verification.",
+    "Prüfen Sie Staub am Hauptauslass sowie je nach Verfahren Schwefeloxide aus Aufschluss und Kalzinierung oder Chlor aus dem Chloridverfahren. Die Auslässe ergeben sich aus der Genehmigung. Kontinuierliche Messungen sind einmal im Kalenderjahr durch autorisierte Messung zu überprüfen. Alle 3 Kalenderjahre ist zu kalibrieren. Die Kalibrierung nach den festgelegten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.": [
+    "Annex 8 sets technical conditions. Check which areas require covering, extraction or other operational controls. The code alone does not determine a numerical limit.",
+    "Anlage 8 legt technische Bedingungen fest. Prüfen Sie, welche Bereiche Abdeckungen, Absaugung oder andere betriebliche Maßnahmen erfordern. Aus dem Code allein folgt kein Zahlenwert."
+  ],
+  "Spékací pásy: nad 150 t aglomerátu/den pro železné rudy nebo koncentrát, nad 30 t aglomerátu/den při pražení rud mědi, olova či zinku, nebo při zpracování rud zlata či rtuti bez kapacitní hranice v tomto bodu. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Sinter strands: over 150 t of sinter/day for iron ore or concentrate, over 30 t/day for roasting copper, lead or zinc ores, or no capacity threshold here for gold or mercury ores. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
+    "Sinterbänder: über 150 t Sinter/Tag für Eisenerz oder Konzentrat, über 30 t/Tag beim Rösten von Kupfer-, Blei- oder Zinkerzen, hier ohne Kapazitätsschwelle für Gold- oder Quecksilbererz. Prüfen Sie für Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang."
+  ],
+  "Válcovny za tepla nebo za studena, včetně ohřívacích pecí nebo pecí na tepelné zpracování o celkové projektované kapacitě do 10 t včetně zpracované oceli za hodinu": [
+    "Hot or cold rolling mills including heating or heat treatment furnaces, total design capacity up to and including 10 t of steel processed per hour",
+    "Warm- oder Kaltwalzwerke samt Erwärmungs- oder Wärmebehandlungsöfen, Gesamtauslegungskapazität bis einschließlich 10 t verarbeiteter Stahl pro Stunde"
+  ],
+  "Válcovny za tepla nebo za studena, včetně ohřívacích pecí nebo pecí na tepelné zpracování o celkové projektované kapacitě více než 10 t zpracované oceli za hodinu": [
+    "Hot or cold rolling mills including heating or heat treatment furnaces, total design capacity over 10 t of steel processed per hour",
+    "Warm- oder Kaltwalzwerke samt Erwärmungs- oder Wärmebehandlungsöfen, Gesamtauslegungskapazität über 10 t verarbeiteter Stahl pro Stunde"
+  ],
+  "Povrchová úprava kovů, plastů nebo jiných nekovových předmětů s celkovou projektovanou kapacitou objemu lázně od 1 m³ do 30 m³ včetně (vyjma oplachu), procesy bez použití lázní": [
+    "Surface treatment of metals, plastics or other non-metallic objects with total design bath volume from 1 to 30 m³ inclusive excluding rinsing; processes without baths",
+    "Oberflächenbehandlung von Metallen, Kunststoffen oder anderen nichtmetallischen Gegenständen mit einem gesamten ausgelegten Badvolumen von 1 bis einschließlich 30 m³ ohne Spülung; Verfahren ohne Bäder"
+  ],
+  "Povrchová úprava kovů, plastů nebo jiných nekovových předmětů s celkovou projektovanou kapacitou objemu lázně větším než 30 m³ (vyjma oplachu)": [
+    "Surface treatment of metals, plastics or other non-metallic objects with total design bath volume over 30 m³ excluding rinsing",
+    "Oberflächenbehandlung von Metallen, Kunststoffen oder anderen nichtmetallischen Gegenständen mit einem gesamten ausgelegten Badvolumen über 30 m³ ohne Spülung"
+  ],
+  "Výroba cementářského slínku v rotační peci s projektovanou výrobní kapacitou nad 500 t/den. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Cement clinker production in a rotary kiln with design production capacity over 500 t/day. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
+    "Zementklinkerherstellung im Drehrohrofen mit ausgelegter Produktionskapazität über 500 t/Tag. Prüfen Sie für Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang."
+  ],
+  "Posuzujete emise fluorovodíku z chemického leštění?": [
+    "Are you assessing hydrogen fluoride from chemical polishing?",
+    "Prüfen Sie Fluorwasserstoff aus chemischer Politur?"
+  ],
+  "Jaká je projektovaná roční kapacita hotových výrobků?": [
+    "What is the annual design capacity for finished products?",
+    "Wie hoch ist die jährliche Auslegungskapazität für Fertigprodukte?"
+  ],
+  "Zadejte roční projektovanou kapacitu hotových výrobků, nikoli množství vstupní suroviny.": [
+    "Enter annual design capacity for finished products, not raw material input.",
+    "Geben Sie die jährliche Auslegungskapazität für Fertigprodukte ein, nicht die Einsatzmenge der Rohstoffe."
+  ],
+  "Výroba keramických výrobků, zejména krytinových tašek, cihel, žáruvzdorných tvárnic, obkládaček, kameniny nebo porcelánu o celkové projektované kapacitě od 5 t do 75 t za den včetně": [
+    "Ceramics including roof tiles, bricks, refractory blocks, tiles, stoneware or porcelain, total design capacity from 5 to 75 t/day inclusive",
+    "Keramikerzeugnisse wie Dachziegel, Ziegel, Feuerfeststeine, Fliesen, Steinzeug oder Porzellan, Gesamtauslegungskapazität von 5 bis einschließlich 75 t/Tag"
+  ],
+  "Výroba keramických výrobků, zejména krytinových tašek, cihel, žáruvzdorných tvárnic, obkládaček, kameniny nebo porcelánu o celkové projektované kapacitě větší než 75 t za den": [
+    "Ceramics including roof tiles, bricks, refractory blocks, tiles, stoneware or porcelain, total design capacity above 75 t/day",
+    "Keramikerzeugnisse wie Dachziegel, Ziegel, Feuerfeststeine, Fliesen, Steinzeug oder Porzellan, Gesamtauslegungskapazität über 75 t/Tag"
+  ],
+  "Příloha č. 8 část II bod 4.5 řeší omezení prachu všude, kde vzniká, včetně drcení, skladování a dopravy. Pro kamenivo s azbestovými vlákny jsou podmínky zvláštní. Konkrétní opatření ověřte v povolení.": [
+    "Annex 8 Part II point 4.5 addresses dust control wherever dust arises, including crushing, storage and transport. Aggregates with asbestos fibres have special conditions. Check the permit for specific measures.",
+    "Anlage 8 Teil II Nr. 4.5 regelt die Staubminderung an allen Entstehungsorten, auch bei Zerkleinerung, Lagerung und Transport. Für Gesteinskörnungen mit Asbestfasern gelten besondere Bedingungen. Prüfen Sie die Maßnahmen in der Genehmigung."
+  ],
+  "Samotný výpočet emisí tuto povinnost nezakládá. Pokud musíte látku pravidelně jednorázově měřit a používáte pro ni zařízení z tabulky v bodě 5 přílohy č. 19, porovnejte parametr a nepřetržitý záznam s povolením. Výjimka podle bodu 4 se týká jen vedlejšího výduchu dílčí obslužné části s emisí pod 1 t/rok při projektovaných parametrech a koncentraci na úrovni specifického limitu.": [
+    "Calculation alone does not trigger this duty. If periodic measurements are mandatory and equipment listed in Annex 19 point 5 is used for the pollutant, check the parameter and continuous recording against the permit. The exemption in point 4 covers only a secondary outlet of an auxiliary section emitting below 1 t/year at design parameters and a concentration equal to the specific limit.",
+    "Die Berechnung allein begründet diese Pflicht nicht. Sind regelmäßige Einzelmessungen vorgeschrieben und verwenden Sie für diesen Stoff ein Gerät aus Anlage 19 Nr. 5, vergleichen Sie Parameter und kontinuierliche Aufzeichnung mit der Genehmigung. Die Ausnahme nach Nr. 4 gilt nur für einen Nebenauslass eines Hilfsbereichs mit Emissionen unter 1 t/Jahr bei Auslegungsdaten und einer Konzentration in Höhe des spezifischen Grenzwerts."
+  ],
+  "Limity pro obalovnu jsou odlišné od podmínek pro ostatní provozy pod stejným kódem.": [
+    "Asphalt mixing plants have different limits from other activities under this code.",
+    "Für Asphaltmischanlagen gelten andere Grenzwerte als für sonstige Betriebe unter diesem Code."
+  ],
+  "Hledejte konkrétní odvod emisí v dokumentaci obalovny a v povolení.": [
+    "Identify the discharge point in the asphalt plant documentation and permit.",
+    "Suchen Sie die konkrete Ableitung in den Unterlagen der Asphaltmischanlage und der Genehmigung."
+  ],
+  "Výchozí hodnoty v mg/m³ pro obalovny podle přílohy č. 8 části II bodu 4.6, vztažné podmínky A a O₂R 17 %. Prověřte také omezení prašnosti a zápachu. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline values in mg/m³ for asphalt mixing plants under Annex 8 Part II point 4.6, reference conditions A and O₂R 17 %. Check dust and odour control. Compare with the permit for this pollutant and outlet.",
+    "Ausgangswerte in mg/m³ für Asphaltmischanlagen nach Anlage 8 Teil II Nr. 4.6, Bezugsbedingungen A und O₂R 17 %. Prüfen Sie Staub- und Geruchsminderung und vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Výroba nebo zpracování syntetických polymerů nebo kompozitů, s výjimkou výroby syntetických polymerů a kompozitů uvedených pod jiným kódem, o celkové projektované kapacitě 100 t za rok a více nebo s celkovou projektovanou spotřebou organických rozpouštědel 0,6 t za rok a více": [
+    "Production or processing of synthetic polymers or composites, excluding production listed under another code, total design capacity at least 100 t/year or total design organic solvent consumption at least 0.6 t/year",
+    "Herstellung oder Verarbeitung synthetischer Polymere oder Verbundwerkstoffe, außer anderweitig erfasster Herstellung, Gesamtauslegungskapazität ab 100 t/Jahr oder gesamter Auslegungsverbrauch organischer Lösungsmittel ab 0,6 t/Jahr"
+  ],
+  "Řezání syntetických polymerů laserem nebo odporovým drátem o celkové projektované kapacitě 10 tun za rok a více": [
+    "Laser or hot-wire cutting of synthetic polymers, total design capacity at least 10 tonnes/year",
+    "Laser- oder Heißdrahtschneiden synthetischer Polymere ab 10 Tonnen Gesamtauslegungskapazität pro Jahr"
+  ],
+  "Výroba výbušnin s celkovou projektovanou kapacitou roční produkce do 10 t včetně": [
+    "Explosives production, total design output up to 10 t/year inclusive",
+    "Explosivstoffherstellung, gesamte ausgelegte Produktion bis einschließlich 10 t/Jahr"
+  ],
+  "Výroba výbušnin s celkovou projektovanou kapacitou roční produkce 10 t a více": [
+    "Explosives production, total design output of 10 t/year or more",
+    "Explosivstoffherstellung, gesamte ausgelegte Produktion ab 10 t/Jahr"
+  ],
+  "Předúpravy (operace jako praní, bělení, mercerace) nebo barvení vláken nebo textilií; technologická linka, jejíž celková projektovaná zpracovatelská kapacita je od 1 t za den do 10 t za den včetně": [
+    "Pretreatment (washing, bleaching, mercerisation) or dyeing of fibres or textiles; line with total design processing capacity from 1 to 10 t/day inclusive",
+    "Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder Färben von Fasern oder Textilien; Linie mit gesamter Auslegungsverarbeitungskapazität von 1 bis einschließlich 10 t/Tag"
+  ],
+  "Předúpravy (operace jako praní, bělení, mercerace) nebo barvení vláken nebo textilií; technologická linka, jejíž celková projektovaná zpracovatelská kapacita je 10 t za den a více": [
+    "Pretreatment (washing, bleaching, mercerisation) or dyeing of fibres or textiles; line with total design processing capacity of at least 10 t/day",
+    "Vorbehandlung (Waschen, Bleichen, Mercerisieren) oder Färben von Fasern oder Textilien; Linie mit gesamter Auslegungsverarbeitungskapazität ab 10 t/Tag"
+  ],
+  "Vydělávání a činění kůží nebo kožešin; technologická linka, jejíž celková projektovaná zpracovatelská kapacita je do 12 t hotových výrobků denně včetně": [
+    "Dressing and tanning hides or furs; line designed for a total of up to 12 t of finished products per day inclusive",
+    "Zurichten und Gerben von Häuten oder Pelzen; Linie ausgelegt für insgesamt bis einschließlich 12 t Fertigprodukte täglich"
+  ],
+  "Vydělávání a činění kůží nebo kožešin; technologická linka, jejíž celková projektovaná zpracovatelská kapacita je více než 12 t hotových výrobků denně": [
+    "Dressing and tanning hides or furs; line designed for a total of over 12 t of finished products per day",
+    "Zurichten und Gerben von Häuten oder Pelzen; Linie ausgelegt für insgesamt über 12 t Fertigprodukte täglich"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.1. TOC se uvádí za normálních podmínek ve vlhkém plynu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline values in Annex 5 Part II point 1.1. TOC is expressed in wet gas at normal conditions. Check these values against the permit and activity scope.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 1.1. TOC bezieht sich auf feuchtes Gas im Normzustand. Vergleichen Sie die Werte mit Genehmigung und Tätigkeitsumfang."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.2. TOC se uvádí za normálních podmínek ve vlhkém plynu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline values in Annex 5 Part II point 1.2. TOC is expressed in wet gas at normal conditions. Check these values against the permit and activity scope.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 1.2. TOC bezieht sich auf feuchtes Gas im Normzustand. Vergleichen Sie die Werte mit Genehmigung und Tätigkeitsumfang."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.3. TOC se uvádí za normálních podmínek ve vlhkém plynu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline values in Annex 5 Part II point 1.3. TOC is expressed in wet gas at normal conditions. Check these values against the permit and activity scope.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 1.3. TOC bezieht sich auf feuchtes Gas im Normzustand. Vergleichen Sie die Werte mit Genehmigung und Tätigkeitsumfang."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.4. TOC se uvádí za normálních podmínek ve vlhkém plynu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline values in Annex 5 Part II point 1.4. TOC is expressed in wet gas at normal conditions. Check these values against the permit and activity scope.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 1.4. TOC bezieht sich auf feuchtes Gas im Normzustand. Vergleichen Sie die Werte mit Genehmigung und Tätigkeitsumfang."
+  ],
+  "Tabulka v bodu 5 začíná nad 5 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 5 starts above 5 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 5 gilt erst über 5 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 6 začíná nad 5 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 6 starts above 5 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 6 gilt erst über 5 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 8 začíná nad 5 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 8 starts above 5 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 8 gilt erst über 5 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 11 začíná nad 5 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 11 starts above 5 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 11 gilt erst über 5 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 12 začíná nad 50 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 12 starts above 50 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 12 gilt erst über 50 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 13 začíná nad 15 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 13 starts above 15 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 13 gilt erst über 15 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ],
+  "Tabulka v bodu 14 začíná nad 10 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 14 starts above 10 t/year. Check technical conditions, any limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 14 gilt erst über 10 t/Jahr. Prüfen Sie technische Vorgaben, etwaige Grenzwerte für andere Stoffe und Genehmigungsauflagen."
+  ]
+}

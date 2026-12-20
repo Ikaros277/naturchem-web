@@ -1,6 +1,11 @@
 "use client";
 
+import { useToolText } from "./use-tool-text";
+import { barriersText } from "./text/barriers";
+
 import Link from "next/link";
+import { useLocale } from "@/lib/i18n/locale-context";
+import { localizeHref } from "@/lib/i18n/navigation";
 import { useId, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { NastrojFormula } from "@/components/nastroje/NastrojFormula";
 import {
@@ -129,10 +134,10 @@ function signedLoss(db: number): string {
   return `${db >= 0 ? "−" : "+"}${formatNumber(Math.abs(db), 1)} dB`;
 }
 
-function inputSummary(s: AppletSource): string {
+function inputSummary(s: AppletSource, tx: (message: string) => string): string {
   const level = formatNumber(s.levelAtRefDb, 1);
-  if ((s.levelKind ?? "pressure") === "pressure") return `Lp ${level} dB v ${formatPlain(s.refDistanceM, 2)} m`;
-  return `LW ${level} dB, ${s.levelKind === "power-hemisphere" ? "na zemi" : "volně"}`;
+  if ((s.levelKind ?? "pressure") === "pressure") return `Lp ${level} ${tx("dB v")} ${formatPlain(s.refDistanceM, 2)} m`;
+  return `LW ${level} dB, ${s.levelKind === "power-hemisphere" ? tx("na zemi") : tx("volně")}`;
 }
 
 type NumFieldProps = {
@@ -146,6 +151,7 @@ type NumFieldProps = {
 
 /** Numeric input that keeps free typing and commits only valid values within range. */
 function NumField({ label, value, onChange, min, max, unit }: NumFieldProps) {
+  const tx = useToolText(barriersText);
   const [text, setText] = useState(fmtField(value));
   const [focused, setFocused] = useState(false);
   const shown = focused ? text : fmtField(value);
@@ -174,7 +180,7 @@ function NumField({ label, value, onChange, min, max, unit }: NumFieldProps) {
         />
         {unit ? <span className="nastroj-unit">{unit}</span> : null}
       </div>
-      {invalid && <small role="alert">Zadejte {fmtField(min)} až {fmtField(max)}. Výpočet zatím používá {fmtField(value)} {unit}.</small>}
+      {invalid && <small role="alert">{tx("Zadejte")} {fmtField(min)} {tx("až")} {fmtField(max)}{tx(". Výpočet zatím používá")} {fmtField(value)} {unit}.</small>}
     </label>
   );
 }
@@ -214,12 +220,14 @@ function PointFields({
 }
 
 export function NoiseAttenuationApplet() {
+  const locale = useLocale();
+  const tx = useToolText(barriersText);
   const baseId = useId();
   const idCounter = useRef(3);
   const wallCounter = useRef(2);
   const [start, setStart] = useState<Point2 | null>(null);
 
-  const [sources, setSources] = useState<AppletSource[]>(DEFAULT_SOURCES);
+  const [sources, setSources] = useState<AppletSource[]>(() => DEFAULT_SOURCES.map(s => ({ ...s, label: tx(s.label) })));
   const [receiver, setReceiver] = useState<ReceiverInput>(DEFAULT_RECEIVER);
   const [walls, setWalls] = useState<Wall[]>([DEFAULT_BARRIER]);
   const [showWalls, setShowWalls] = useState(true);
@@ -361,7 +369,7 @@ export function NoiseAttenuationApplet() {
     return {
       id: `s${idCounter.current++}`,
       letter,
-      label: `Zdroj ${letter}`,
+      label: `${tx("Zdroj")} ${letter}`,
       levelKind: "pressure",
       levelAtRefDb: 75,
       refDistanceM: 1,
@@ -408,7 +416,7 @@ export function NoiseAttenuationApplet() {
   }
 
   function reset() {
-    setSources(DEFAULT_SOURCES);
+    setSources(DEFAULT_SOURCES.map(s => ({ ...s, label: tx(s.label) })));
     setReceiver(DEFAULT_RECEIVER);
     setWalls([DEFAULT_BARRIER]);
     setShowWalls(true);
@@ -439,17 +447,17 @@ export function NoiseAttenuationApplet() {
       : calc.contributions.reduce((best, c) => (c.levelAtReceiverDb > best.levelAtReceiverDb ? c : best));
 
   const modeHints: Record<Mode, string> = {
-    move: "Tažením posouvejte zdroje, měřicí místo a konce bariéry. Šipkami (Shift = větší krok) posunete vybraný bod z klávesnice.",
-    source: sources.length >= MAX_SOURCES ? `Dosáhli jste maxima ${MAX_SOURCES} zdrojů.` : "Klikněte do plánu, kam chcete umístit nový zdroj.",
-    receiver: "Klikněte do plánu, kam chcete umístit měřicí místo.",
-    barrier: start ? "Vyberte druhý, odlišný konec bariéry. Režim Přesouvat kreslení zruší." : "Vyberte v plánu první konec nové bariéry."
+    move: tx("Tažením posouvejte zdroje, měřicí místo a konce bariéry. Šipkami (Shift = větší krok) posunete vybraný bod z klávesnice."),
+    source: sources.length >= MAX_SOURCES ? `${tx("Dosáhli jste maxima")} ${MAX_SOURCES} ${tx("zdrojů.")}` : tx("Klikněte do plánu, kam chcete umístit nový zdroj."),
+    receiver: tx("Klikněte do plánu, kam chcete umístit měřicí místo."),
+    barrier: start ? tx("Vyberte druhý, odlišný konec bariéry. Režim Přesouvat kreslení zruší.") : tx("Vyberte v plánu první konec nové bariéry.")
   };
 
   const modes: [Mode, string][] = [
-    ["move", "Přesouvat"],
-    ["source", "+ Zdroj"],
-    ["receiver", "Měřicí místo"],
-    ["barrier", "Nakreslit bariéru"]
+    ["move", tx("Přesouvat")],
+    ["source", tx("+ Zdroj")],
+    ["receiver", tx("Měřicí místo")],
+    ["barrier", tx("Nakreslit bariéru")]
   ];
 
   return (
@@ -458,17 +466,16 @@ export function NoiseAttenuationApplet() {
     }}>
       <aside className="nastroj-disclaimer nastroj-disclaimer--strong" role="note">
         <p>
-          <strong>Orientační model</strong> — bodové zdroje, ohyb přes horní hrany pro jednu frekvenci. Bez terénu, odrazů a
-          pozadí. Pro KHS nebo stavební úřad zpracujeme{" "}
-          <Link href="/sluzby/hlukove-studie/">hlukovou studii</Link> nebo hluk{" "}
-          <Link href="/sluzby/mereni-hluku/">změříme</Link>.
+          <strong>{tx("Orientační model")}</strong> {tx("— bodové zdroje, ohyb přes horní hrany pro jednu frekvenci. Bez terénu, odrazů a pozadí. Pro KHS nebo stavební úřad zpracujeme")}{" "}
+          <Link href={localizeHref("/sluzby/hlukove-studie/", locale)}>{tx("hlukovou studii")}</Link> {tx("nebo hluk")}{" "}
+          <Link href={localizeHref("/sluzby/mereni-hluku/", locale)}>{tx("změříme")}</Link>.
         </p>
       </aside>
 
       <div className="nastroj-workspace">
       <div className="nastroj-applet-plan">
       <div className="nastroj-applet-toolbar">
-        <div className="nastroj-mode-tabs" role="group" aria-label="Režim úprav plánu">
+        <div className="nastroj-mode-tabs" role="group" aria-label={tx("Režim úprav plánu")}>
           {modes.map(([id, label]) => (
             <button
               key={id}
@@ -487,7 +494,7 @@ export function NoiseAttenuationApplet() {
         </div>
         <label className="nastroj-toggle">
           <input type="checkbox" checked={showHeat} onChange={(e) => setShowHeat(e.target.checked)} />
-          <span>Mapa hladin</span>
+          <span>{tx("Mapa hladin")}</span>
         </label>
         <label className="nastroj-toggle">
           <input
@@ -496,14 +503,14 @@ export function NoiseAttenuationApplet() {
             disabled={!walls.length}
             onChange={(e) => setShowWalls(e.target.checked)}
           />
-          <span>Bariéry ({walls.length}/{MAX_WALLS})</span>
+          <span>{tx("Bariéry (")}{walls.length}/{MAX_WALLS})</span>
         </label>
         <button type="button" className="nastroj-link-btn" onClick={reset}>
-          Obnovit výchozí
+          {tx("Obnovit výchozí")}
         </button>
       </div>
       <p className="nastroj-applet-hint" id={`${baseId}-hint`} role="status">
-        <strong>Plán {WORLD_W} × {WORLD_H} m.</strong> {modeHints[mode]}
+        <strong>{tx("Plán")} {WORLD_W} × {WORLD_H} m.</strong> {modeHints[mode]}
       </p>
 
       <div className="nastroj-applet-main">
@@ -512,7 +519,7 @@ export function NoiseAttenuationApplet() {
           className={`nastroj-applet-svg${mode !== "move" ? " is-placing" : ""}${dragging ? " is-dragging" : ""}`}
           viewBox={`0 0 ${WORLD_W * PX} ${WORLD_H * PX}`}
           role="group"
-          aria-label={`Půdorys areálu ${WORLD_W} × ${WORLD_H} metrů se zdroji hluku, měřicím místem a bariérou`}
+          aria-label={`${tx("Půdorys areálu")} ${WORLD_W} × ${WORLD_H} ${tx("metrů se zdroji hluku, měřicím místem a bariérou")}`}
           aria-describedby={`${baseId}-hint`}
           onPointerDown={onBackgroundPointerDown}
         >
@@ -637,7 +644,7 @@ export function NoiseAttenuationApplet() {
                   className="nastroj-applet-handle nastroj-applet-handle--barrier"
                   tabIndex={0}
                   role="button"
-                  aria-label={`Bariéra B${barrier.id}, konec ${end === "a" ? "1" : "2"}, poloha ${fmtField(barrier[end].x)} m, ${fmtField(barrier[end].y)} m`}
+                  aria-label={`${tx("Bariéra B")}${barrier.id}${tx(", konec")} ${end === "a" ? "1" : "2"}${tx(", poloha")} ${fmtField(barrier[end].x)} m, ${fmtField(barrier[end].y)} m`}
                   transform={`translate(${barrier[end].x * PX} ${barrier[end].y * PX})`}
                   {...handleProps({ kind: "barrier", id: barrier.id, end })}
                 >
@@ -656,7 +663,7 @@ export function NoiseAttenuationApplet() {
                 className={`nastroj-applet-handle nastroj-applet-handle--source${isSel ? " is-selected" : ""}`}
                 tabIndex={0}
                 role="button"
-                aria-label={`${s.label}, poloha ${fmtField(s.position.x)} m, ${fmtField(s.position.y)} m`}
+                aria-label={`${s.label}${tx(", poloha")} ${fmtField(s.position.x)} m, ${fmtField(s.position.y)} m`}
                 transform={`translate(${s.position.x * PX} ${s.position.y * PX})`}
                 {...handleProps({ kind: "source", id: s.id })}
               >
@@ -674,7 +681,7 @@ export function NoiseAttenuationApplet() {
             className="nastroj-applet-handle nastroj-applet-handle--receiver"
             tabIndex={0}
             role="button"
-            aria-label={`Měřicí místo, poloha ${fmtField(receiver.position.x)} m, ${fmtField(receiver.position.y)} m`}
+            aria-label={`${tx("Měřicí místo, poloha")} ${fmtField(receiver.position.x)} m, ${fmtField(receiver.position.y)} m`}
             transform={`translate(${receiver.position.x * PX} ${receiver.position.y * PX})`}
             {...handleProps({ kind: "receiver" })}
           >
@@ -693,25 +700,24 @@ export function NoiseAttenuationApplet() {
 
       <div className="nastroj-applet-summary" aria-live="off">
         {"error" in calc ? (
-          <p className="nastroj-result-error">{calc.error}</p>
+          <p className="nastroj-result-error">{tx(calc.error)}</p>
         ) : (
           <>
             <div className="nastroj-result">
-              <p className="nastroj-result-label">Hladina u měřicího místa</p>
+              <p className="nastroj-result-label">{tx("Hladina u měřicího místa")}</p>
               <p className="nastroj-result-value">{formatDb(calc.totalDb)}</p>
               <p className="nastroj-result-meta">
-                Energetický součet {calc.contributions.length === 1 ? "jednoho zdroje" : `${calc.contributions.length} zdrojů`}
-                {hasWalls ? " se stíněním" : " bez bariér"}.
+                {tx("Energetický součet")} {calc.contributions.length === 1 ? tx("jednoho zdroje") : `${calc.contributions.length} ${tx("zdrojů")}`}
+                {hasWalls ? tx("se stíněním") : tx("bez bariér")}.
               </p>
               {dominant && calc.contributions.length > 1 ? (
                 <p className="nastroj-result-meta">
-                  Nejvíc přispívá {dominant.label} ({formatNumber((10 ** (dominant.levelAtReceiverDb / 10) / energyTotal) * 100, 0)} %
-                  zvukové energie).
+                  {tx("Nejvíc přispívá")} {dominant.label} ({formatNumber((10 ** (dominant.levelAtReceiverDb / 10) / energyTotal) * 100, 0)} {tx("% zvukové energie).")}
                 </p>
               ) : null}
             </div>
             <div className="nastroj-result nastroj-result--soft">
-              <p className="nastroj-result-label">Přínos bariér</p>
+              <p className="nastroj-result-label">{tx("Přínos bariér")}</p>
               <p className="nastroj-result-value nastroj-result-value--sm">
                 {!hasWalls || barrierGain === null
                   ? "vypnuto"
@@ -721,22 +727,22 @@ export function NoiseAttenuationApplet() {
               </p>
               <p className="nastroj-result-meta">
                 {!hasWalls
-                  ? "Žádná aktivní bariéra s nenulovou výškou."
+                  ? tx("Žádná aktivní bariéra s nenulovou výškou.")
                   : "totalDb" in calcOpen
-                    ? `Bez bariér ${formatDb(calcOpen.totalDb)}.`
+                    ? `${tx("Bez bariér")} ${formatDb(calcOpen.totalDb)}.`
                     : null}
               </p>
-              {pauseHeat && <p className="nastroj-result-meta">Mapa se přepočítá po uvolnění bodu.</p>}
+              {pauseHeat && <p className="nastroj-result-meta">{tx("Mapa se přepočítá po uvolnění bodu.")}</p>}
               {barriers.some(w => w.enabled && w.material > 0) && (
-                <p className="nastroj-result-meta">Prostup stěnou je hrubý odhad. Rw a tabulkové TL nepopisují přesně zvolené pásmo.</p>
+                <p className="nastroj-result-meta">{tx("Prostup stěnou je hrubý odhad. Rw a tabulkové TL nepopisují přesně zvolené pásmo.")}</p>
               )}
               {hasWalls ? (
                 <p className="nastroj-result-meta">
-                  {shaded.length > 0 ? `Ve stínu bariéry: ${shaded.map((c) => c.label).join(", ")}. ` : ""}
+                  {shaded.length > 0 ? `${tx("Ve stínu bariéry:")} ${shaded.map((c) => c.label).join(", ")}. ` : ""}
                   {overTop.length > 0
-                    ? `Na úrovni horní hrany nebo nad ní vede spojnice od: ${overTop.map((c) => c.label).join(", ")}.`
+                    ? `${tx("Na úrovni horní hrany nebo nad ní vede spojnice od:")} ${overTop.map((c) => c.label).join(", ")}.`
                     : shaded.length === 0
-                      ? "Bariéra nestíní žádný zdroj. Prodlužte ji nebo ji přesuňte mezi zdroje a měřicí místo."
+                      ? tx("Bariéra nestíní žádný zdroj. Prodlužte ji nebo ji přesuňte mezi zdroje a měřicí místo.")
                       : ""}
                 </p>
               ) : null}
@@ -747,13 +753,13 @@ export function NoiseAttenuationApplet() {
         {showHeat ? (
           <div className="nastroj-applet-legend-wrap">
             <p className="nastroj-applet-legend-title">
-              Mapa hladin ve výšce měřicího místa {formatPlain(receiver.heightM, 2)} m
-              {hasWalls ? ", s bariérami" : ", bez bariér"} · rastr 1 × 1 m
+              {tx("Mapa hladin ve výšce měřicího místa")} {formatPlain(receiver.heightM, 2)} m
+              {hasWalls ? tx(", s bariérami") : tx(", bez bariér")} {tx("· rastr 1 × 1 m")}
             </p>
-            <ul className="nastroj-applet-legend" aria-label="Legenda mapy hladin">
+            <ul className="nastroj-applet-legend" aria-label={tx("Legenda mapy hladin")}>
               <li>
                 <span className="is-empty" aria-hidden="true" />
-                pod 35
+                {tx("pod 35")}
               </li>
               {HEAT_BANDS.map((band, i) => (
                 <li key={band.min}>
@@ -770,16 +776,16 @@ export function NoiseAttenuationApplet() {
 
       </div>
       <div className="nastroj-applet-controls">
-        <section className="nastroj-applet-card" aria-label="Zdroje hluku">
+        <section className="nastroj-applet-card" aria-label={tx("Zdroje hluku")}>
           <div className="nastroj-applet-card-head">
-            <h3>Zdroje hluku</h3>
+            <h3>{tx("Zdroje hluku")}</h3>
             <button
               type="button"
               className="button nastroj-btn nastroj-btn--ghost nastroj-add-btn"
               onClick={addSource}
               disabled={sources.length >= MAX_SOURCES}
             >
-              + Přidat zdroj
+              {tx("+ Přidat zdroj")}
             </button>
           </div>
           <ul className="nastroj-source-list">
@@ -795,7 +801,7 @@ export function NoiseAttenuationApplet() {
                     <button
                       type="button"
                       className="nastroj-source-badge"
-                      aria-label={`Vybrat ${s.label}`}
+                      aria-label={`${tx("Vybrat")} ${s.label}`}
                       aria-pressed={s.id === selected?.id}
                       onClick={() => setSelectedId(s.id)}
                     >
@@ -803,7 +809,7 @@ export function NoiseAttenuationApplet() {
                     </button>
                     <input
                       className="nastroj-source-name"
-                      aria-label={`Název zdroje ${s.letter}`}
+                      aria-label={`${tx("Název zdroje")} ${s.letter}`}
                       value={s.label}
                       maxLength={32}
                       onFocus={() => setSelectedId(s.id)}
@@ -812,7 +818,7 @@ export function NoiseAttenuationApplet() {
                     <button
                       type="button"
                       className="nastroj-icon-btn"
-                      aria-label={`Odebrat ${s.label}`}
+                      aria-label={`${tx("Odebrat")} ${s.label}`}
                       disabled={sources.length <= 1}
                       onClick={() => removeSource(s.id)}
                     >
@@ -820,7 +826,7 @@ export function NoiseAttenuationApplet() {
                     </button>
                   </div>
                     <label className="nastroj-field nastroj-field--compact nastroj-kind">
-                      <span className="sr-only">Zadaná hladina: {s.label}</span>
+                      <span className="sr-only">{tx("Zadaná hladina:")} {s.label}</span>
                       <select
                         onFocus={() => setSelectedId(s.id)}
                         value={kind}
@@ -828,14 +834,14 @@ export function NoiseAttenuationApplet() {
                       >
                         {LEVEL_KINDS.map((k) => (
                           <option key={k.id} value={k.id}>
-                            {k.label}
+                            {tx(k.label)}
                           </option>
                         ))}
                       </select>
                     </label>
                   <div className="nastroj-source-fields" onFocus={() => setSelectedId(s.id)}>
                     <NumField
-                      label={kind === "pressure" ? "Hladina Lp(r₀)" : "Akustický výkon LW"}
+                      label={kind === "pressure" ? tx("Hladina Lp(r₀)") : tx("Akustický výkon LW")}
                       value={s.levelAtRefDb}
                       min={0}
                       max={150}
@@ -844,7 +850,7 @@ export function NoiseAttenuationApplet() {
                     />
                     {kind === "pressure" ? (
                       <NumField
-                        label="Vzdálenost r₀"
+                        label={tx("Vzdálenost r₀")}
                         value={s.refDistanceM}
                         min={0.1}
                         max={100}
@@ -853,7 +859,7 @@ export function NoiseAttenuationApplet() {
                       />
                     ) : null}
                     <NumField
-                      label="Výška zdroje"
+                      label={tx("Výška zdroje")}
                       value={s.heightM}
                       min={0}
                       max={50}
@@ -861,7 +867,7 @@ export function NoiseAttenuationApplet() {
                       onChange={(v) => updateSource(s.id, { heightM: v })}
                     />
                     <PointFields
-                      label="Poloha"
+                      label={tx("Poloha")}
                       point={s.position}
                       onChange={(p) => updateSource(s.id, { position: clampPoint(p) })}
                     />
@@ -871,22 +877,21 @@ export function NoiseAttenuationApplet() {
             })}
           </ul>
           <details className="nastroj-more nastroj-help">
-          <summary>Jak zadat tlak nebo výkon zdroje</summary>
+          <summary>{tx("Jak zadat tlak nebo výkon zdroje")}</summary>
           <p className="nastroj-field-hint">
-            Hladinu tlaku L<sub>p</sub> zadejte i se vzdáleností, ve které platí, třeba 65 dB v 1 m. Akustický výkon L
-            <sub>W</sub> z technického listu nezávisí na vzdálenosti, proto stačí zvolit, zda zdroj stojí na zemi, nebo
-            volně v prostoru.
+            {tx("Hladinu tlaku L")}<sub>p</sub> {tx("zadejte i se vzdáleností, ve které platí, třeba 65 dB v 1 m. Akustický výkon L")}
+            <sub>W</sub> {tx("z technického listu nezávisí na vzdálenosti, proto stačí zvolit, zda zdroj stojí na zemi, nebo volně v prostoru.")}
           </p>
           </details>
         </section>
 
-        <section className="nastroj-applet-card" aria-label="Měřicí místo a bariéra">
+        <section className="nastroj-applet-card" aria-label={tx("Měřicí místo a bariéra")}>
           <div className="nastroj-applet-card-head">
-            <h3>Měřicí místo</h3>
+            <h3>{tx("Měřicí místo")}</h3>
           </div>
           <div className="nastroj-source-fields nastroj-receiver-fields">
             <NumField
-              label="Výška mikrofonu"
+              label={tx("Výška mikrofonu")}
               value={receiver.heightM}
               min={0}
               max={50}
@@ -894,74 +899,74 @@ export function NoiseAttenuationApplet() {
               onChange={(v) => setReceiver((prev) => ({ ...prev, heightM: v }))}
             />
             <PointFields
-              label="Poloha"
+              label={tx("Poloha")}
               point={receiver.position}
               onChange={(p) => setReceiver((prev) => ({ ...prev, position: clampPoint(p) }))}
             />
           </div>
 
           <div className="nastroj-applet-card-head nastroj-applet-card-head--spaced">
-            <h3>Bariéry</h3>
+            <h3>{tx("Bariéry")}</h3>
             <button type="button" className="nastroj-link-btn" disabled={walls.length >= MAX_WALLS}
               onClick={() => {
                 const x = [100, 120, 80, 140, 60, 160].find(x => !walls.some(w => w.a.x === x && w.b.x === x)) ?? 100;
                 addWall({ ...DEFAULT_BARRIER.a, x }, { ...DEFAULT_BARRIER.b, x });
-              }}>+ Přidat podle souřadnic</button>
+              }}>{tx("+ Přidat podle souřadnic")}</button>
           </div>
           <div className="nastroj-wall-actions">
-          <div className="nastroj-mode-tabs" role="group" aria-label="Upravit bariéru">
+          <div className="nastroj-mode-tabs" role="group" aria-label={tx("Upravit bariéru")}>
             {walls.map(w => <button key={w.id} type="button" aria-pressed={wall?.id === w.id}
               className={wall?.id === w.id ? "is-active" : undefined}
               onClick={() => setActiveWall(w.id)}>B{w.id}{!w.enabled ? " (vyp.)" : ""}</button>)}
           </div>
           {wall && <>
               <label className="nastroj-toggle"><input type="checkbox" checked={wall.enabled}
-                onChange={e => updateWall(wall.id, { enabled: e.target.checked })} />B{wall.id} zapnuta</label>
+                onChange={e => updateWall(wall.id, { enabled: e.target.checked })} />B{wall.id} {tx("zapnuta")}</label>
               <button type="button" className="nastroj-link-btn"
-                onClick={() => setWalls(prev => prev.filter(w => w.id !== wall.id))}>Odebrat B{wall.id}</button>
+                onClick={() => setWalls(prev => prev.filter(w => w.id !== wall.id))}>{tx("Odebrat B")}{wall.id}</button>
           </>}
           </div>
           {wall && <div key={wall.id} className="nastroj-wall-fields">
-            {!showWalls && <p className="nastroj-field-hint">Nad plánem máte vypnuté všechny bariéry.</p>}
-            <label className="nastroj-field nastroj-field--compact"><span>Materiál bariéry B{wall.id}</span>
+            {!showWalls && <p className="nastroj-field-hint">{tx("Nad plánem máte vypnuté všechny bariéry.")}</p>}
+            <label className="nastroj-field nastroj-field--compact"><span>{tx("Materiál bariéry B")}{wall.id}</span>
               <select value={wall.material} onChange={e => {
                 const material = Number(e.target.value);
                 updateWall(wall.id, { material, transmissionDb: material === CUSTOM_RW ? 0 : MATERIALS[material].db });
               }}>
-                {MATERIALS.map((m,i) => <option key={i} value={i}>{m.label}</option>)}
+                {MATERIALS.map((m,i) => <option key={i} value={i}>{tx(m.label)}</option>)}
               </select>
             </label>
-            <NumField label={`Výška B${wall.id}`} value={wall.heightM}
+            <NumField label={`${tx("Výška B")}${wall.id}`} value={wall.heightM}
               min={0} max={30} unit="m" onChange={heightM => updateWall(wall.id, { heightM })} />
             {wall.material === CUSTOM_RW && (
-              <NumField label="Vážená neprůzvučnost Rw" value={wall.transmissionDb ?? 0}
+              <NumField label={tx("Vážená neprůzvučnost Rw")} value={wall.transmissionDb ?? 0}
                 min={0} max={100} unit="dB" onChange={transmissionDb => updateWall(wall.id, { transmissionDb })} />
             )}
             <p className="nastroj-field-hint">{wall.material === CUSTOM_RW
-              ? "Zadejte hodnotu výrobce. Při 0 dB nepřisuzujeme bariéře žádný účinek."
-              : wall.material ? "TL je orientační hodnota pro silniční hluk, nikoli Rw výrobku." : "Počítáme s neprůzvučnou stěnou bez prostupu zvuku."}</p>
+              ? tx("Zadejte hodnotu výrobce. Při 0 dB nepřisuzujeme bariéře žádný účinek.")
+              : wall.material ? tx("TL je orientační hodnota pro silniční hluk, nikoli Rw výrobku.") : tx("Počítáme s neprůzvučnou stěnou bez prostupu zvuku.")}</p>
             <div className="nastroj-wall-ends">
-              <PointFields label="Konec 1" point={wall.a} onChange={p => updateWall(wall.id, { a: clampPoint(p) })} />
-              <PointFields label="Konec 2" point={wall.b} onChange={p => updateWall(wall.id, { b: clampPoint(p) })} />
+              <PointFields label={tx("Konec 1")} point={wall.a} onChange={p => updateWall(wall.id, { a: clampPoint(p) })} />
+              <PointFields label={tx("Konec 2")} point={wall.b} onChange={p => updateWall(wall.id, { b: clampPoint(p) })} />
             </div>
           </div>}
           <div className="nastroj-frequency">
             <label className="nastroj-field nastroj-field--compact">
-              <span>Frekvence pro celý plán</span>
+              <span>{tx("Frekvence pro celý plán")}</span>
               <select
                 value={frequencyHz}
                 onChange={(e) => setFrequencyHz(Number(e.target.value))}
-                aria-label="Frekvence pro výpočet bariéry"
+                aria-label={tx("Frekvence pro výpočet bariéry")}
               >
                 {FREQUENCIES.map((f) => (
                   <option key={f} value={f}>
-                    {f} Hz{f === 500 ? " (výchozí)" : ""}
+                    {f} Hz{f === 500 ? tx("(výchozí)") : ""}
                   </option>
                 ))}
               </select>
             </label>
           <p className="nastroj-field-hint">
-            Nízké frekvence mají delší vlnu a bariéra je tlumí méně. Zkuste porovnat 125 Hz a 2 000 Hz.
+            {tx("Nízké frekvence mají delší vlnu a bariéra je tlumí méně. Zkuste porovnat 125 Hz a 2 000 Hz.")}
           </p>
           </div>
         </section>
@@ -969,39 +974,39 @@ export function NoiseAttenuationApplet() {
       </div>
 
       {multiWallPaths.length > 0 && (
-        <ul className="nastroj-wall-paths" aria-label="Dráhy zvuku přes více bariér">
+        <ul className="nastroj-wall-paths" aria-label={tx("Dráhy zvuku přes více bariér")}>
           {multiWallPaths.map(c => (
             <li key={c.id}>
               <strong>{c.label}:</strong> {c.barrierShadow
-                ? "Dráha přes " + c.barrierIndices.map(i => "B" + barriers[i].id).join(" → ") +
-                  " (prodloužení " + formatPlain(c.pathDiffM, 3) + " m)."
-                : "Přímá spojnice vede na úrovni hran nebo nad nimi."}
+                ? tx("Dráha přes") + " " + c.barrierIndices.map(i => "B" + barriers[i].id).join(" → ") +
+                  " " + tx("(prodloužení") + " " + formatPlain(c.pathDiffM, 3) + " m)."
+                : tx("Přímá spojnice vede na úrovni hran nebo nad nimi.")}
             </li>
           ))}
         </ul>
       )}
       <details className="nastroj-more">
-        <summary>Příspěvky jednotlivých zdrojů hluku</summary>
+        <summary>{tx("Příspěvky jednotlivých zdrojů hluku")}</summary>
         <div className="nastroj-applet-table-wrap">
         <table className="nastroj-table">
-          <caption className="sr-only">Příspěvky jednotlivých zdrojů k hladině u měřicího místa</caption>
+          <caption className="sr-only">{tx("Příspěvky jednotlivých zdrojů k hladině u měřicího místa")}</caption>
           <thead>
             <tr>
-              <th scope="col">Zdroj</th>
-              <th scope="col">Zadáno</th>
+              <th scope="col">{tx("Zdroj")}</th>
+              <th scope="col">{tx("Zadáno")}</th>
               <th scope="col" className="num">
-                Vzdálenost
+                {tx("Vzdálenost")}
               </th>
               <th scope="col" className="num">
-                Šíření
+                {tx("Šíření")}
               </th>
               <th scope="col" className="num">
-                Bariéra
+                {tx("Bariéra")}
               </th>
               <th scope="col" className="num">
-                U měřicího místa
+                {tx("U měřicího místa")}
               </th>
-              <th scope="col">Podíl energie</th>
+              <th scope="col">{tx("Podíl energie")}</th>
             </tr>
           </thead>
           <tbody>
@@ -1015,21 +1020,21 @@ export function NoiseAttenuationApplet() {
                         <span className="nastroj-dot" style={{ background: colorOf(c.id) }} aria-hidden="true" />
                         {c.label}
                       </th>
-                      <td>{source ? inputSummary(source) : "—"}</td>
+                      <td>{source ? inputSummary(source, tx) : "—"}</td>
                       <td className="num">{formatNumber(c.distanceM, 1)} m</td>
                       <td className="num">{signedLoss(c.geometricLossDb)}</td>
                       <td className="num">
                         {!hasWalls ? (
                           "—"
                         ) : !c.barrierBlocked ? (
-                          "mimo bariéru"
+                          tx("mimo bariéru")
                         ) : (
                           <>
                             {c.barrierLossDb > 0 ? `−${formatNumber(c.barrierLossDb, 1)} dB` : "0 dB"}
                             <span className="nastroj-table-sub">
                               {c.barrierIndices.map(i => "B" + barriers[i].id).join(" → ")}
-                              {c.barrierShadow ? ": stín" : ": bez zastínění"}
-                              {c.spanM > 0 && `, mezi hranami ${formatPlain(c.spanM, 2)} m`}
+                              {c.barrierShadow ? tx(": stín") : tx(": bez zastínění")}
+                              {c.spanM > 0 && `${tx(", mezi hranami")} ${formatPlain(c.spanM, 2)} m`}
                               {c.fresnelN !== null && `, N = ${formatNumber(c.fresnelN, 2)}`}
                             </span>
                           </>
@@ -1055,7 +1060,7 @@ export function NoiseAttenuationApplet() {
             <tfoot>
               <tr>
                 <th scope="row" colSpan={5}>
-                  Celkem (energetický součet)
+                  {tx("Celkem (energetický součet)")}
                 </th>
                 <td className="num">
                   <strong>{formatDb(calc.totalDb)}</strong>
@@ -1069,52 +1074,39 @@ export function NoiseAttenuationApplet() {
       </details>
 
       <NastrojFormula
-        note={`Vzdálenost počítáme šikmo, s rozdílem výšek zdroje a měřicího místa. Útlum bariéry je v modelu omezen na ${BARRIER_CAP_DB} dB.`}
+        note={`${tx("Vzdálenost počítáme šikmo, s rozdílem výšek zdroje a měřicího místa. Útlum bariéry je v modelu omezen na")} ${BARRIER_CAP_DB} dB.`}
       >
         <p>
-          Hladina bodového zdroje klesá se vzdáleností r. Když znáte hladinu akustického tlaku L<sub>p</sub> ve vzdálenosti r
-          <sub>0</sub>, například z měření nebo technického listu, platí:
+          {tx("Hladina bodového zdroje klesá se vzdáleností r. Když znáte hladinu akustického tlaku L")}<sub>p</sub> {tx("ve vzdálenosti r")}
+          <sub>0</sub>{tx(", například z měření nebo technického listu, platí:")}
         </p>
         <p className="nastroj-eq" role="math">
           L(r) = L<sub>p</sub>(r<sub>0</sub>) − 20 · log<sub>10</sub>( r / r<sub>0</sub> )
         </p>
         <p>
-          Při každém zdvojnásobení vzdálenosti klesne hladina o 6 dB, u zdroje na zemi i volně v prostoru. Pokles o 3 dB na
-          zdvojnásobení vzdálenosti platí pro liniový zdroj, například silnici s hustým provozem.
+          {tx("Při každém zdvojnásobení vzdálenosti klesne hladina o 6 dB, u zdroje na zemi i volně v prostoru. Pokles o 3 dB na zdvojnásobení vzdálenosti platí pro liniový zdroj, například silnici s hustým provozem.")}
         </p>
         <p>
-          Z akustického výkonu L<sub>W</sub> vypočteme hladinu tlaku podle prostorového úhlu Ω, do kterého zdroj vyzařuje: 2π
-          pro zdroj na odrazivé zemi, 4π pro zdroj volně v prostoru (o 3 dB méně).
+          {tx("Z akustického výkonu L")}<sub>W</sub> {tx("vypočteme hladinu tlaku podle prostorového úhlu Ω, do kterého zdroj vyzařuje: 2π pro zdroj na odrazivé zemi, 4π pro zdroj volně v prostoru (o 3 dB méně).")}
         </p>
         <p className="nastroj-eq" role="math">
           L(r) = L<sub>W</sub> − 10 · log<sub>10</sub>( Ω · r<sup>2</sup> )
         </p>
         <p>
-          V řezu od zdroje k měřicímu místu vedeme nejkratší dráhu přes překážky, jako byste přes ně napnuli provázek.
-          Hrany pod touto dráhou ji neprodlužují. Rozdíl délek oproti přímé spojnici označujeme δ, vlnovou délku λ = 340 / f v metrech.
+          {tx("V řezu od zdroje k měřicímu místu vedeme nejkratší dráhu přes překážky, jako byste přes ně napnuli provázek. Hrany pod touto dráhou ji neprodlužují. Rozdíl délek oproti přímé spojnici označujeme δ, vlnovou délku λ = 340 / f v metrech.")}
         </p>
         <p className="nastroj-eq" role="math">
           N = 2δ / λ, IL ≈ 10 · log<sub>10</sub>(3 + 20 · N · C″)
         </p>
         <p>
-          Když přímá spojnice vede nad horní hranou bariéry, je δ záporné a útlum rychle klesá k nule. Při spojnici přesně po
-          hraně vychází 4,8 dB.
+          {tx("Když přímá spojnice vede nad horní hranou bariéry, je δ záporné a útlum rychle klesá k nule. Při spojnici přesně po hraně vychází 4,8 dB.")}
         </p>
-        <p>U více účinných hran měříme vzdálenost e po dráze od první k poslední hraně.
-          Je-li e větší než 0,3 m, použijeme korekci C″ = (1 + (5λ/e)²) / (1/3 + (5λ/e)²),
-          jinak C″ = 1 (<a href="https://www.easa.europa.eu/en/downloads/132005/en#page=29">EASA, vztah 44</a>).
-          Při volném výhledu posuzujeme hranu s nejmenší oklikou. Útlum omezujeme na 0 až 25 dB.</p>
-        <p>Jde o orientační porovnání, nikoli normový výpočet. Neřešíme boční hrany, netěsnosti ani odrazy mezi stěnami.
-          Zvlášť u krátkých bariér může model přínos nadhodnotit. Samotný dotyk konce stěny nepočítáme.
-          Ve spoji dvou dílů napříč paprskem bereme menší výšku a slabší neprůzvučnost. U překrývajících se stěn bereme vyšší hranu.</p>
-        <p>Prostup materiálem aproximujeme energeticky: podíl 10^(−T/10) prochází danou stěnou,
-          pro zbývající podíl počítáme ohyb. Další stěny posuzujeme v obou případech. T je orientační TL
-          pro silniční dopravu (<a href="https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm">FHWA, tabulka 3</a>)
-          nebo Vámi zadanou váženou neprůzvučnost Rw. Jde o zjednodušené porovnání variant.
-          Pro návrh stěny potřebujeme pásmové hodnoty R a spektrum zdroje.</p>
-        <p>Příspěvky zdrojů se sčítají energeticky:</p>
+        <p>{tx("U více účinných hran měříme vzdálenost e po dráze od první k poslední hraně. Je-li e větší než 0,3 m, použijeme korekci C″ = (1 + (5λ/e)²) / (1/3 + (5λ/e)²), jinak C″ = 1 (")}<a href="https://www.easa.europa.eu/en/downloads/132005/en#page=29">{tx("EASA, vztah 44")}</a>{tx("). Při volném výhledu posuzujeme hranu s nejmenší oklikou. Útlum omezujeme na 0 až 25 dB.")}</p>
+        <p>{tx("Jde o orientační porovnání, nikoli normový výpočet. Neřešíme boční hrany, netěsnosti ani odrazy mezi stěnami. Zvlášť u krátkých bariér může model přínos nadhodnotit. Samotný dotyk konce stěny nepočítáme. Ve spoji dvou dílů napříč paprskem bereme menší výšku a slabší neprůzvučnost. U překrývajících se stěn bereme vyšší hranu.")}</p>
+        <p>{tx("Prostup materiálem aproximujeme energeticky: podíl 10^(−T/10) prochází danou stěnou, pro zbývající podíl počítáme ohyb. Další stěny posuzujeme v obou případech. T je orientační TL pro silniční dopravu (")}<a href="https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm">{tx("FHWA, tabulka 3")}</a>{tx(") nebo Vámi zadanou váženou neprůzvučnost Rw. Jde o zjednodušené porovnání variant. Pro návrh stěny potřebujeme pásmové hodnoty R a spektrum zdroje.")}</p>
+        <p>{tx("Příspěvky zdrojů se sčítají energeticky:")}</p>
         <p className="nastroj-eq" role="math">
-          L<sub>celk</sub> = 10 · log<sub>10</sub>( Σ 10<sup>L<sub>i</sub>/10</sup> )
+          L<sub>{tx("celk")}</sub> = 10 · log<sub>10</sub>( Σ 10<sup>L<sub>i</sub>/10</sup> )
         </p>
       </NastrojFormula>
     </div>

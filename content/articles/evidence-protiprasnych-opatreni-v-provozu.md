@@ -2,7 +2,8 @@
 headingAliases:
   kapitola-co-evidence-obvykle-obsahuje: kapitola-struktura-zaznamu
   kapitola-vazba-na-povoleni-a-provozni-rad: kapitola-povoleni-a-provozni-rad
-  kapitola-co-kontrolovat-jednou-za-ctvrtleti: kapitola-ctvrtletni-kontrola
+  kapitola-co-kontrolovat-jednou-za-ctvrtleti: kapitola-doporuceni-pro-ctvrtletni-interni-kontrolu
+  kapitola-ctvrtletni-kontrola: kapitola-doporuceni-pro-ctvrtletni-interni-kontrolu
   kapitola-proc-nestaci-obecna-veta-v-provoznim-radu: kapitola-co-ma-evidence-prokazat
   kapitola-proc-vest-evidenci-protiprasnych-opatreni: kapitola-co-ma-evidence-prokazat
   kapitola-jak-vest-zaznamy: kapitola-struktura-zaznamu
@@ -11,7 +12,7 @@ headingAliases:
   kapitola-nejcastejsi-chyby-z-praxe: kapitola-odchylky-a-mimoradne-stavy
   kapitola-co-nam-muzete-poslat-k-posouzeni: kapitola-podklady-k-posouzeni
   kapitola-jake-podklady-si-pripravit: kapitola-podklady-k-posouzeni
-  kapitola-kratke-shrnuti: kapitola-ctvrtletni-kontrola
+  kapitola-kratke-shrnuti: kapitola-doporuceni-pro-ctvrtletni-interni-kontrolu
   kapitola-vecna-opora-clanku: kapitola-podklady-k-posouzeni
 heroImage: /hero/generated-2026-09/prach-frakce.webp
 title: Evidence protiprašných opatření v provozu
@@ -48,7 +49,7 @@ Následující tabulka je příkladem pro směnovou evidenci. Konkrétní rozsah
 | Odchylka | Co se neprovedlo, proč a jaké náhradní opatření následovalo |
 | Poznámka k okolí | Stížnost, viditelná prašnost, stav povrchu |
 
-Forma je druhořadá: papírový deník na vrátnici, sdílená tabulka i aplikace dodavatele obstojí, pokud jsou záznamy čitelné, datované a nelze je zpětně nepozorovaně upravit. Evidenci svěřte jedné osobě a určete zástupce pro dovolenou. Externí firmu požádejte o záznamy ve stejné struktuře. Plochy označte stejně jako ve schématu areálu a v provozním řádu; záznam o horní deponii, kterou už nikdo nezná, při kontrole váhu ztrácí.
+Pokud nemáte formu evidence předepsanou, můžete použít papírový deník na vrátnici, sdílenou tabulku nebo aplikaci dodavatele. U každého zápisu by mělo být čitelné datum a dohledatelné případné změny. Evidenci svěřte jedné osobě a určete zástupce pro dovolenou. Externí firmu požádejte o záznamy ve stejné struktuře. Plochy označte stejně jako ve schématu areálu a v provozním řádu; záznam o horní deponii, kterou už nikdo nezná, při kontrole váhu ztrácí.
 
 ## Povolení a provozní řád
 
@@ -64,13 +65,13 @@ Tabulku doplňte o postup pro sucho a vítr, například omezit přesyp při př
 
 Stížnost může přijít v den, kdy na hromadě nikdo nepracoval, ale nákladní auta jezdila přes nános u váhy. Obhájit se tu dá záznamem o úklidu výjezdu, stavu vozovky a počtu jízd. Ukáže také, že stížnost míří na jiný zdroj, než na který se opatření soustředilo, a evidence se rozšíří o trasy a výjezd.
 
-## Čtvrtletní kontrola
+## Doporučení pro čtvrtletní interní kontrolu
 
 1. Vyplňují se všechna místa, kde povolení opatření vyžaduje, včetně výjezdu a komunikací.
 2. Označení ploch odpovídá schématu areálu a provozní řád odpovídá skutečnosti.
 3. Po změně technologie, techniky nebo provozní doby nepřibyla nová prašná místa bez záznamu.
 4. Odchylky mají vysvětlení a opakované odchylky vedly k úpravě opatření.
-5. Záznamy se uchovávají podle interního předpisu a jsou dostupné odpovědné osobě.
+5. Záznamy jsou dostupné odpovědné osobě a uchovávají se podle platných požadavků i interních pravidel.
 
 Při opakovaných stížnostech nebo kontrole [ČIŽP](/poradna/kontrola-cizp-ovzdusi/) mají uspořádané záznamy rozhodující význam. U změny rozsahu činnosti ověřte, zda starší posouzení stále odpovídá provozu; vztah podkladů vysvětluje text o [rozptylové studii a posudku](/poradna/rozptylova-studie-vs-odborny-posudek/).
 

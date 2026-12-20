@@ -1,0 +1,342 @@
+{
+  "Bezpečnost práce": [
+    "Occupational safety",
+    "Arbeitssicherheit"
+  ],
+  "Rizika pro zaměstnance dál vyhodnocujte a zajistěte potřebná ochranná opatření.": [
+    "Continue to assess the risks to employees and put the necessary safeguards in place.",
+    "Beurteilen Sie weiterhin die Gefährdungen der Beschäftigten und treffen Sie die erforderlichen Schutzmaßnahmen."
+  ],
+  "Podmínky stavby": [
+    "Conditions governing the building",
+    "Auflagen für das Bauwerk"
+  ],
+  "Zkontrolujte požadované zkoušky a měření v rozhodnutí o zkušebním provozu. Výjimka z kategorizace tyto požadavky neruší.": [
+    "Check which tests and measurements the trial operation decision requires. The exemption from work classification does not remove these requirements.",
+    "Prüfen Sie, welche Prüfungen und Messungen der Bescheid zum Probebetrieb vorschreibt. Die Ausnahme von der Einstufung der Tätigkeiten lässt diese Pflichten unberührt."
+  ],
+  "Práce a směna": [
+    "Job and shift",
+    "Tätigkeit und Schicht"
+  ],
+  "Uveďte práci, název a umístění pracoviště, délku směny a případné střídání směn.": [
+    "Specify the work, the name and location of the workplace, the length of the shift and any shift rotation.",
+    "Geben Sie die Tätigkeit, die Bezeichnung und Lage des Arbeitsplatzes, die Schichtdauer und einen etwaigen Schichtwechsel an."
+  ],
+  "Expozice a ochrana": [
+    "Exposure and protection",
+    "Exposition und Schutz"
+  ],
+  "Doplňte výsledky a dobu expozice pro každý rozhodující faktor v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.": [
+    "For each relevant factor, give the results and exposure time during a representative shift. Include the number of employees, how many are women and the measures taken.",
+    "Ergänzen Sie für jeden maßgeblichen Faktor die Ergebnisse und die Expositionsdauer während einer typischen Schicht. Geben Sie die Zahl der Beschäftigten, darunter die Zahl der Frauen, sowie die getroffenen Maßnahmen an."
+  ],
+  "Druhá kategorie": [
+    "Second category",
+    "Zweite Kategorie"
+  ],
+  "V běžném režimu zařaďte novou práci do 30 kalendářních dnů od zahájení jejího výkonu. Potom ji neprodleně oznamte příslušnému orgánu ochrany veřejného zdraví, zpravidla KHS.": [
+    "Under the standard rules, classify the work within 30 calendar days of the date it first starts. Then notify the competent public health authority, usually the regional public health authority (KHS), without delay.",
+    "Stufen Sie die neue Tätigkeit im Regelfall innerhalb von 30 Kalendertagen ab ihrer Aufnahme ein. Melden Sie die Einstufung anschließend unverzüglich der zuständigen Gesundheitsschutzbehörde, in der Regel der regionalen Hygienebehörde (KHS)."
+  ],
+  "Třetí nebo čtvrtá": [
+    "Third or fourth category",
+    "Dritte oder vierte Kategorie"
+  ],
+  "Do 30 kalendářních dnů od zahájení výkonu práce podejte žádost o zařazení. Rozhoduje příslušný orgán ochrany veřejného zdraví.": [
+    "Apply for classification within 30 calendar days of the start of the work. The competent public health authority decides the category.",
+    "Beantragen Sie die Einstufung innerhalb von 30 Kalendertagen ab Aufnahme der Tätigkeit. Die zuständige Gesundheitsschutzbehörde entscheidet über die Kategorie."
+  ],
+  "První kategorie": [
+    "First category",
+    "Erste Kategorie"
+  ],
+  "Ostatní práce, které po hodnocení nespadají do vyšší kategorie, se považují za práce první kategorie.": [
+    "Work that does not fall into a higher category after assessment is treated as first-category work.",
+    "Tätigkeiten, die nach der Beurteilung keiner höheren Kategorie zuzuordnen sind, gelten als Tätigkeiten der ersten Kategorie."
+  ],
+  "Postup podle výsledné kategorie": [
+    "Next steps for each category",
+    "Vorgehen je nach Einstufung"
+  ],
+  "Jak postupovat podle výsledné kategorie": [
+    "What to do once the category is known",
+    "Vorgehen nach Feststellung der Kategorie"
+  ],
+  "Z první do druhé": [
+    "From the first to the second category",
+    "Von der ersten in die zweite Kategorie"
+  ],
+  "Při změně odůvodňující běžnou druhou kategorii práci zařaďte do 30 kalendářních dnů od změny a neprodleně ji oznamte hygieně.": [
+    "If a change warrants the standard second category, classify the work within 30 calendar days of the change and notify the public health authority without delay.",
+    "Wenn die Änderung die reguläre zweite Kategorie begründet, stufen Sie die Tätigkeit innerhalb von 30 Kalendertagen ab der Änderung ein und melden Sie dies unverzüglich der Hygienebehörde."
+  ],
+  "Riziková práce": [
+    "Work classified as hazardous",
+    "Als risikobehaftet eingestufte Tätigkeiten"
+  ],
+  "Ovlivní-li změna zařazení do druhé rizikové, třetí nebo čtvrté kategorie, podejte bezodkladně žádost hygieně. O vyřazení z rizikových prací rozhoduje hygiena.": [
+    "If the change affects classification in the second category with hazardous status, or in the third or fourth category, apply to the public health authority without delay. That authority decides whether to remove the hazardous designation.",
+    "Wirkt sich die Änderung auf die Einstufung in die zweite Kategorie mit Risikostatus oder in die dritte oder vierte Kategorie aus, stellen Sie unverzüglich einen Antrag bei der Hygienebehörde. Sie entscheidet auch über die Aufhebung des Risikostatus."
+  ],
+  "Kdy změnu řešit s hygienou": [
+    "When to involve the public health authority",
+    "Wann Sie die Hygienebehörde einbeziehen"
+  ],
+  "Jako zaměstnavatel": [
+    "As an employer",
+    "Als Arbeitgeber"
+  ],
+  "Vyhodnoťte rizika při skutečných pracovních úkonech. Podle výsledků přijměte ochranná opatření a ověřujte jejich účinnost.": [
+    "Assess the risks of the tasks employees actually perform. Use the findings to select protective measures and check that they work.",
+    "Beurteilen Sie die Gefährdungen anhand der tatsächlich ausgeführten Arbeiten. Leiten Sie daraus Schutzmaßnahmen ab und prüfen Sie deren Wirksamkeit."
+  ],
+  "Kontrola stávajícího pracoviště": [
+    "Review of an existing workplace",
+    "Überprüfung eines bestehenden Arbeitsplatzes"
+  ],
+  "Průběh směny": [
+    "Shift pattern",
+    "Schichtablauf"
+  ],
+  "U jednotlivých činností uveďte dobu expozice, používané vybavení a materiály.": [
+    "State the exposure time, equipment and materials used for each task.",
+    "Geben Sie für jede Tätigkeit die Expositionsdauer, die verwendeten Geräte und die Materialien an."
+  ],
+  "Kde hledat termín": [
+    "Where to find the deadline",
+    "Wo Sie die Frist finden"
+  ],
+  "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci.": [
+    "If you have a decision from the public health authority, check its conditions and deadlines for the specific job.",
+    "Liegt ein Bescheid der Hygienebehörde vor, prüfen Sie darin die Auflagen und Fristen für die jeweilige Tätigkeit."
+  ],
+  "Změny v provozu": [
+    "Changes in operations",
+    "Änderungen im Betrieb"
+  ],
+  "Při změně podmínek prověřte dopad na zařazení práce.": [
+    "If conditions change, check whether this affects the classification of the work.",
+    "Prüfen Sie bei geänderten Bedingungen, wie sich diese auf die Einstufung der Tätigkeit auswirken."
+  ],
+  "Porovnání s původním měřením": [
+    "Comparison with the previous measurement",
+    "Vergleich mit der früheren Messung"
+  ],
+  "Rozsah měření": [
+    "Scope of measurements",
+    "Messumfang"
+  ],
+  "Porovnejte měřené činnosti, délku expozice, zařízení a používané materiály se současným stavem.": [
+    "Compare the tasks measured, exposure times, equipment and materials with current practice.",
+    "Vergleichen Sie die erfassten Tätigkeiten, Expositionszeiten, Geräte und Materialien mit den heutigen Bedingungen."
+  ],
+  "Termín kontroly": [
+    "Review date",
+    "Prüftermin"
+  ],
+  "Máte-li rozhodnutí hygieny, vyhledejte v něm podmínky pro danou práci. Samotné datum protokolu další termín neurčuje.": [
+    "If the public health authority has issued a decision, check its conditions for the job in question. The report date alone does not determine the next deadline.",
+    "Prüfen Sie im Bescheid der Hygienebehörde, sofern vorhanden, die Auflagen für die jeweilige Tätigkeit. Aus dem Datum des Messberichts allein ergibt sich kein Folgetermin."
+  ],
+  "Co porovnat s přílohou č. 19 vyhlášky": [
+    "What to check in Annex 19 to the decree",
+    "Abgleich mit Anlage 19 der Verordnung"
+  ],
+  "Zdroj": [
+    "Source",
+    "Quelle"
+  ],
+  "Najděte kód a popis činnosti v bodech 2 až 4.": [
+    "Find the code and activity description in points 2 to 4.",
+    "Suchen Sie in den Punkten 2 bis 4 nach dem Code und der Tätigkeitsbeschreibung."
+  ],
+  "Technologie a látka": [
+    "Technology and pollutant",
+    "Technik und Schadstoff"
+  ],
+  "V tabulce v bodě 5 vyhledejte technologii snižování emisí a příslušnou látku. Ověřte, zda pro ni máte povinné periodické jednorázové měření.": [
+    "In the table in point 5, find the emission abatement technology and the pollutant concerned. Check whether periodic individual measurements are mandatory for that pollutant.",
+    "Suchen Sie in der Tabelle unter Punkt 5 die Technik zur Emissionsminderung und den betreffenden Schadstoff. Prüfen Sie, ob für diesen Stoff wiederkehrende Einzelmessungen vorgeschrieben sind."
+  ],
+  "Záznamy": [
+    "Records",
+    "Aufzeichnungen"
+  ],
+  "Je-li sledování v povolení stanoveno, vyhledejte předepsaný parametr, způsob zaznamenávání a termín zahájení.": [
+    "If the permit requires monitoring, identify the prescribed parameter, recording method and start date.",
+    "Ist eine Überwachung in der Genehmigung vorgeschrieben, entnehmen Sie ihr den Parameter, die Art der Aufzeichnung und den Beginn der Überwachung."
+  ],
+  "Kde hledat jednotlivé požadavky": [
+    "Where to find each requirement",
+    "Wo Sie die einzelnen Anforderungen finden"
+  ],
+  "Emisní limit": [
+    "Emission limit value",
+    "Emissionsgrenzwert"
+  ],
+  "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. Uveďte výkon, palivo a datum uvedení do provozu.": [
+    "For each pollutant, check the unit, reference conditions and operating mode. Specify the rated output, fuel and commissioning date.",
+    "Prüfen Sie für jeden Schadstoff die Einheit, die Bezugsbedingungen und die Betriebsweise. Geben Sie die Leistung, den Brennstoff und das Datum der Inbetriebnahme an."
+  ],
+  "Měření nebo výpočet": [
+    "Measurement or calculation",
+    "Messung oder Berechnung"
+  ],
+  "Ověřte předepsaný způsob zjišťování emisí. U jednorázového měření rozlište první měření, změnu zařízení a pravidelné opakování.": [
+    "Check how emissions must be determined. For individual measurements, distinguish initial testing, equipment changes and regular repeat tests.",
+    "Prüfen Sie, wie die Emissionen zu ermitteln sind. Unterscheiden Sie bei Einzelmessungen zwischen Erstmessung, Änderung der Anlage und regelmäßigen Wiederholungsmessungen."
+  ],
+  "Provozní parametr": [
+    "Operating parameter",
+    "Betriebsparameter"
+  ],
+  "Prověřte, zda se sledování týká Vašeho zařízení. Pokud ano, vyhledejte parametr, způsob a četnost záznamu i postup při odchylce.": [
+    "Check whether monitoring applies to your equipment. If it does, identify the parameter, how and how often to record it and what to do if it deviates.",
+    "Prüfen Sie, ob Ihre Anlage der Überwachungspflicht unterliegt. Falls ja, klären Sie, welcher Parameter wie und wie oft aufzuzeichnen ist und wie Sie bei Abweichungen vorgehen."
+  ],
+  "Kdy doklady předložit": [
+    "When to submit the documents",
+    "Wann Sie die Nachweise vorlegen"
+  ],
+  "Podle § 232 odst. 2 předložte požadovaná vyhodnocení stavebnímu úřadu nebo autorizovanému inspektorovi nejpozději při závěrečné kontrolní prohlídce dokončené stavby. Pokud se prohlídka nekoná, doložte je nejpozději při kolaudaci.": [
+    "Under Section 232(2), submit the required assessments to the building authority or authorised inspector by the final inspection of the completed building at the latest. If there is no final inspection, submit them no later than the occupancy approval stage.",
+    "Legen Sie die erforderlichen Auswertungen nach § 232 Abs. 2 spätestens bei der abschließenden Besichtigung des fertiggestellten Bauwerks der Baubehörde oder dem autorisierten Inspektor vor. Entfällt diese Besichtigung, legen Sie die Nachweise spätestens bei der Nutzungsfreigabe vor."
+  ],
+  "Doklady ke kolaudaci": [
+    "Documents for occupancy approval",
+    "Nachweise für die Nutzungsfreigabe"
+  ],
+  "Vaše podání za rok 2026": [
+    "Your filing for 2026",
+    "Ihre Meldung für 2026"
+  ],
+  "F_OVZ_POPL": [
+    "F_OVZ_POPL",
+    "F_OVZ_POPL"
+  ],
+  "F_OVZ_SPE": [
+    "F_OVZ_SPE",
+    "F_OVZ_SPE"
+  ],
+  "Provozní údaje za rok 2026 ohlaste přes ISPOP do 31. března 2027. Provozní evidenci uchovávejte v místě provozu alespoň šest let pro případ kontroly.": [
+    "Report the operating data for 2026 via ISPOP by 31 March 2027. Keep operating records on site for at least six years for inspection.",
+    "Melden Sie die Betriebsdaten für 2026 bis zum 31. März 2027 über ISPOP. Bewahren Sie die Betriebsaufzeichnungen für Kontrollen mindestens sechs Jahre am Betriebsort auf."
+  ],
+  "Kdo co hlásí": [
+    "Reporting responsibilities",
+    "Zuständigkeiten für die Meldungen"
+  ],
+  "Provozovatel": [
+    "Operator",
+    "Betreiber"
+  ],
+  "Podejte formulář F_OVZ_TERM_JME. Samotná objednávka měření ohlášení nenahradí.": [
+    "Submit form F_OVZ_TERM_JME. Booking the measurement does not count as notification.",
+    "Reichen Sie das Formular F_OVZ_TERM_JME ein. Der Messauftrag ersetzt die Meldung nicht."
+  ],
+  "Autorizovaná osoba": [
+    "Authorised testing provider",
+    "Autorisierte Messstelle"
+  ],
+  "Údaje z protokolu ohlásí přes ISPOP do 60 dnů od měření. Termín předání protokolu si s ní domluvte zvlášť.": [
+    "The provider reports the measurement data from the report via ISPOP within 60 days of the measurement. Agree separately when you will receive the report.",
+    "Die Messstelle meldet die Daten aus dem Messbericht innerhalb von 60 Tagen nach der Messung über ISPOP. Vereinbaren Sie gesondert, wann Sie den Bericht erhalten."
+  ],
+  "Postup v ISPOP": [
+    "How to file in ISPOP",
+    "Vorgehen in ISPOP"
+  ],
+  "Původní termín": [
+    "Original date",
+    "Ursprünglicher Termin"
+  ],
+  "K původnímu podání F_OVZ_TERM_JME odešlete doplněné hlášení se zrušením termínu.": [
+    "Submit a supplementary notification cancelling the date against the original F_OVZ_TERM_JME filing.",
+    "Reichen Sie zur ursprünglichen Meldung F_OVZ_TERM_JME eine ergänzende Meldung ein, mit der Sie den Termin absagen."
+  ],
+  "Náhradní termín": [
+    "New date",
+    "Ersatztermin"
+  ],
+  "Pro nový den podejte samostatné řádné hlášení nejméně 5 pracovních dní před měřením.": [
+    "Submit a separate regular notification for the new date at least 5 working days before testing.",
+    "Reichen Sie für den neuen Termin eine eigene reguläre Meldung mindestens 5 Arbeitstage vor der Messung ein."
+  ],
+  "Řádné přiznání se v tomto případě nepodává. Uložte výpočet i podklady, ze kterých jste vycházeli.": [
+    "No regular return is due in this case. Keep the calculation and supporting records.",
+    "In diesem Fall ist keine reguläre Abgabenerklärung erforderlich. Bewahren Sie die Berechnung und die zugrunde liegenden Unterlagen auf."
+  ],
+  "Přiznání podejte přes ISPOP krajskému úřadu do 31. března 2027. Při uplatnění snížení nebo nevyměření připojte výpočty emisí a poplatku.": [
+    "Submit the return to the regional authority via ISPOP by 31 March 2027. If claiming a reduction or non-assessment of the fee, attach calculations of both emissions and the fee.",
+    "Reichen Sie die Erklärung bis zum 31. März 2027 über ISPOP bei der Regionalbehörde ein. Wenn Sie eine Ermäßigung oder die Nichtfestsetzung der Abgabe geltend machen, fügen Sie die Emissions- und Abgabenberechnungen bei."
+  ],
+  "Sečtěte poplatky za provozovnu před snížením a nevyměřením. Od 50 000 Kč včetně podejte řádné přiznání přes ISPOP do 31. března 2027.": [
+    "Add up the fees for the site before any reduction or non-assessment. If the total is CZK 50 000 or more, file a regular return via ISPOP by 31 March 2027.",
+    "Addieren Sie die Abgaben für die Betriebsstätte vor einer etwaigen Ermäßigung oder Nichtfestsetzung. Reichen Sie ab einschließlich 50 000 CZK bis zum 31. März 2027 eine reguläre Erklärung über ISPOP ein."
+  ],
+  "Při kontrole se zaměřte na": [
+    "Points to check",
+    "Prüfpunkte"
+  ],
+  "Provozovatel a místo": [
+    "Operator and site",
+    "Betreiber und Standort"
+  ],
+  "Porovnejte název, IČO a umístění provozovny. Při převzetí si vyjasněte datum změny provozovatele.": [
+    "Check the name, company identification number (IČO) and site address. For a takeover, establish the exact date the operator changed.",
+    "Vergleichen Sie den Namen, die Identifikationsnummer (IČO) und den Standort der Betriebsstätte. Klären Sie bei einer Übernahme das Datum des Betreiberwechsels."
+  ],
+  "Podmínky provozu": [
+    "Operating conditions",
+    "Betriebsbedingungen"
+  ],
+  "Zkontrolujte používaná paliva, suroviny a kapacitu. Vyhledejte časová omezení, podmínky měření a případné požadavky na sledování provozních parametrů.": [
+    "Check the fuels, raw materials and capacity. Look for restrictions on operating hours, measurement conditions and any requirements to monitor operating parameters.",
+    "Prüfen Sie Brennstoffe, Rohstoffe und Kapazität. Achten Sie auf zeitliche Beschränkungen, Messbedingungen und etwaige Vorgaben zur Überwachung von Betriebsparametern."
+  ],
+  "Doklady": [
+    "Supporting documents",
+    "Nachweise"
+  ],
+  "K jednotlivým podmínkám přiřaďte odpovídající záznamy, protokoly a potvrzení o hlášeních. U chybějících dokladů zjistěte, kdo je vedl.": [
+    "Match each condition to the relevant records, reports and filing receipts. If documents are missing, find out who kept them.",
+    "Ordnen Sie jeder Auflage die zugehörigen Aufzeichnungen, Berichte und Eingangsbestätigungen zu. Klären Sie bei fehlenden Unterlagen, wer sie geführt hat."
+  ],
+  "Který doklad potřebujete": [
+    "Which evidence do you need?",
+    "Welchen Nachweis benötigen Sie?"
+  ],
+  "Elektrické osvětlení": [
+    "Electric lighting",
+    "Elektrische Beleuchtung"
+  ],
+  "Měření objednává investor u akreditované či autorizované laboratoře nebo u držitele osvědčení o odborné způsobilosti v oboru fotometrie.": [
+    "The developer commissions the measurement from an accredited or authorised laboratory or a holder of a certificate of professional competence in photometry.",
+    "Der Bauherr beauftragt ein akkreditiertes oder autorisiertes Labor oder den Inhaber eines Fachkundenachweises für Photometrie mit der Messung."
+  ],
+  "Kdy lze měření vynechat": [
+    "When measurement can be omitted",
+    "Wann die Messung entfallen kann"
+  ],
+  "Musíte prokázat shodu typů i rozmístění svítidel s návrhem. Současně musí vypočtená udržovaná osvětlenost dosáhnout alespoň 1,2násobku normové hodnoty pro daný zrakový úkol a činnost.": [
+    "You must demonstrate that both the luminaire types and their layout match the design. The calculated maintained illuminance must also be at least 1.2 times the value specified in the standard for the visual task and activity concerned.",
+    "Sie müssen nachweisen, dass sowohl die Leuchtentypen als auch ihre Anordnung der Planung entsprechen. Zugleich muss der berechnete Wartungswert der Beleuchtungsstärke mindestens das 1,2-Fache des Normwerts für die jeweilige Sehaufgabe und Tätigkeit erreichen."
+  ],
+  "Denní světlo": [
+    "Daylight",
+    "Tageslicht"
+  ],
+  "Požadované hodnoty denního osvětlení se ověřují výpočtem nebo měřením. Protokol o elektrickém osvětlení tuto otázku neřeší.": [
+    "Compliance with daylight requirements is checked by calculation or measurement. A report on electric lighting cannot establish this.",
+    "Die geforderten Tageslichtwerte werden durch Berechnung oder Messung überprüft. Ein Messbericht zur elektrischen Beleuchtung liefert diesen Nachweis nicht."
+  ],
+  "Doklad a obnova": [
+    "Evidence and refresher training",
+    "Nachweis und Auffrischung"
+  ],
+  "Zaměstnavatel nebo OSVČ doloží úspěšné absolvování. Školení obnovujte nejméně jednou za pět let.": [
+    "The employer or self-employed person must document successful completion. Repeat the training at least once every five years.",
+    "Der Arbeitgeber oder die selbstständig tätige Person muss den erfolgreichen Abschluss nachweisen. Wiederholen Sie die Schulung mindestens alle fünf Jahre."
+  ]
+}

@@ -519,7 +519,9 @@ for (const dir of [".", "../pruvodce-stacionarnim-zdrojem", "../pruvodce-plynovo
   assert.match(page, /locale !== "cs".*notFound\(\)/);
   if (dir === ".") {
     assert.match(page, /path: "\/nastroje\/pruvodce"/);
-    assert.match(page, /availableLocales: \["cs"\]/);
+    assert.match(page, /locale === "en" \|\| locale === "de".*DutyGuideIntl/);
+    assert.doesNotMatch(page, /availableLocales: \["cs"\]/);
+    assert.match(page, /pageMetadata\(\{\s*locale,/);
     assert.doesNotMatch(page, /index: false/);
   } else assert.match(page, /index: false/);
 }

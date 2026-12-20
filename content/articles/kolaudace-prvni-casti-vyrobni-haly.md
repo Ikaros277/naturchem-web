@@ -15,7 +15,7 @@ Pokud má začít výroba v jedné části haly a vedle pokračují stavební pr
 
 ## Kolaudace části a předčasné užívání
 
-Stavební zákon umožňuje vydat kolaudační rozhodnutí i pro část stavby, pokud se dá samostatně užívat a užívání neohrozí zdraví nebo bezpečnost osob či zvířat ani životní prostředí. Podmínky stanoví [§ 235 odst. 5 stavebního zákona](https://e-sbirka.gov.cz/sb/2021/283?odkazId=215247737&predmetneDatum=2026-11-30). Zda cesta odpovídá Vaší stavbě, proberte s projektantem a stavebním úřadem. Podstatný je i režim, v němž byla stavba povolena.
+Stavební zákon umožňuje vydat kolaudační rozhodnutí i pro část stavby, pokud se dá samostatně užívat a užívání neohrozí zdraví nebo bezpečnost osob či zvířat ani životní prostředí. Podmínky stanoví [§ 235 odst. 5 stavebního zákona](https://e-sbirka.gov.cz/sb/2021/283). Zda cesta odpovídá Vaší stavbě, proberte s projektantem a stavebním úřadem. Podstatný je i režim, v němž byla stavba povolena.
 
 U nedokončené stavby může přicházet v úvahu [předčasné užívání podle § 236](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-rozhodnuti-o-povoleni-predcasneho-uzivani-stavby-S47337). Jde o jiné rozhodnutí s vlastními podmínkami. Pokud projekt počítá se zkušebním provozem, ujasněte si zvlášť, které vlastnosti se při něm mají doložit. Výběr postupu nevyplývá z názvu etapy v harmonogramu.
 

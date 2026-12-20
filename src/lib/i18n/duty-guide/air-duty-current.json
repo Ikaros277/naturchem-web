@@ -1,0 +1,370 @@
+{
+  "Máte pro tento zdroj platné povolení provozu?": [
+    "Do you have a valid operating permit for this source?",
+    "Liegt für diese Quelle eine gültige Betriebsgenehmigung vor?"
+  ],
+  "Počítá se i platné integrované povolení, pokud se vztahuje na tento zdroj. Podaná žádost není povolení.": [
+    "A valid integrated permit counts if it covers this source. An application is not a permit.",
+    "Eine gültige integrierte Genehmigung zählt, wenn sie diese Quelle umfasst. Ein Antrag gilt nicht als Genehmigung."
+  ],
+  "Ano, povolení máme": [
+    "Yes, we hold a permit",
+    "Ja, wir haben eine Genehmigung"
+  ],
+  "Ne, povolení nemáme": [
+    "No, we have no permit",
+    "Nein, wir haben keine Genehmigung"
+  ],
+  "Nevím, zda povolení máme": [
+    "I am unsure whether we have a permit",
+    "Ich weiß nicht, ob eine Genehmigung vorliegt"
+  ],
+  "Jaké palivo používáte?": [
+    "Which fuel do you use?",
+    "Welchen Brennstoff verwenden Sie?"
+  ],
+  "Použijte palivo z dokumentace nebo povolení. Směsi posuďte samostatně.": [
+    "Refer to the documentation or permit. Assess blends separately.",
+    "Maßgeblich sind die Unterlagen oder die Genehmigung. Gemische sind gesondert zu beurteilen."
+  ],
+  "Výhradně zemní plyn": [
+    "Natural gas only",
+    "Ausschließlich Erdgas"
+  ],
+  "Výhradně naftu doloženou jako plynový olej": [
+    "Diesel documented as gas oil only",
+    "Ausschließlich als Gasöl ausgewiesener Dieselkraftstoff"
+  ],
+  "Jiné plynné či kapalné palivo": [
+    "Another gaseous or liquid fuel",
+    "Ein anderer gasförmiger oder flüssiger Brennstoff"
+  ],
+  "Pevné palivo nebo jinou kombinaci": [
+    "Solid fuel or another combination",
+    "Fester Brennstoff oder eine andere Kombination"
+  ],
+  "Čím snižujete emise před výduchem?": [
+    "What reduces emissions upstream of the outlet?",
+    "Wie mindern Sie die Emissionen vor dem Austritt?"
+  ],
+  "Vyberte zařízení z technické dokumentace. Pokud je za sebou více stupňů či výduchů, bude potřeba posoudit je jednotlivě.": [
+    "Select the equipment listed in the technical documentation. Assess multiple stages in series or multiple outlets individually.",
+    "Wählen Sie die Anlage laut technischen Unterlagen. Mehrere aufeinanderfolgende Stufen oder Austrittsstellen sind einzeln zu beurteilen."
+  ],
+  "Tkaninový nebo keramický filtr": [
+    "Fabric or ceramic filter",
+    "Gewebe- oder Keramikfilter"
+  ],
+  "Elektrostatický odlučovač": [
+    "Electrostatic precipitator",
+    "Elektrofilter"
+  ],
+  "Mokrá pračka pro prach": [
+    "Wet scrubber for dust",
+    "Nasswäscher für Staub"
+  ],
+  "Hladinový odlučovač pro prach": [
+    "Liquid-bath dust collector",
+    "Flüssigkeitsbadabscheider für Staub"
+  ],
+  "Mokrá pračka pro organické látky": [
+    "Wet scrubber for organic compounds",
+    "Nasswäscher für organische Stoffe"
+  ],
+  "SCR nebo SNCR pro oxidy dusíku": [
+    "SCR or SNCR for nitrogen oxides",
+    "SCR oder SNCR für Stickoxide"
+  ],
+  "Tepelná nebo katalytická oxidace": [
+    "Thermal or catalytic oxidation",
+    "Thermische oder katalytische Oxidation"
+  ],
+  "Biofiltr na organické látky": [
+    "Biofilter for organic compounds",
+    "Biofilter für organische Stoffe"
+  ],
+  "Adsorpce na aktivním uhlí nebo zeolitu": [
+    "Adsorption on activated carbon or zeolite",
+    "Adsorption an Aktivkohle oder Zeolith"
+  ],
+  "Ionizace, plazma nebo ozonizace": [
+    "Ionisation, plasma or ozonation",
+    "Ionisation, Plasma oder Ozonierung"
+  ],
+  "Zařazení zdroje": [
+    "Source classification",
+    "Einstufung der Quelle"
+  ],
+  "Kód 1.1 – ověřte zařazení v rozhodnutí": [
+    "Code 1.1 – check the classification in the decision",
+    "Code 1.1 – Einstufung im Bescheid prüfen"
+  ],
+  "Provoz vyjmenovaného zdroje musí odpovídat jeho platnému povolení. Zařazení v řízení provádí krajský úřad. Sčítání a souběh zdrojů tento jednotlivý výsledek nenahrazuje.": [
+    "A listed source must operate under the terms of its valid permit. The regional authority classifies it during the proceedings. This assessment of a single source does not cover aggregation or concurrent operation.",
+    "Für eine gelistete Quelle gelten die Bedingungen der gültigen Genehmigung. Die Regionalbehörde stuft sie im Verfahren ein. Diese Einzelprüfung erfasst weder die Zusammenrechnung noch den gleichzeitigen Betrieb mehrerer Quellen."
+  ],
+  "NOₓ 100 mg/m³ · CO 50 mg/m³": [
+    "NOₓ 100 mg/m³ · CO 50 mg/m³",
+    "NOₓ 100 mg/m³ · CO 50 mg/m³"
+  ],
+  "Výchozí řádek tabulky 3.1.1 pro zemní plyn. Normální stavové podmínky, suchý plyn, 3 % O₂. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline row of Table 3.1.1 for natural gas. Normal conditions, dry gas, 3 % O₂. Compare with the valid permit for this pollutant and outlet.",
+    "Ausgangszeile der Tabelle 3.1.1 für Erdgas. Normzustand, trockenes Abgas, 3 % O₂. Prüfen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  ],
+  "První měření a změny": [
+    "Initial measurement and changes",
+    "Erstmessung und Änderungen"
+  ],
+  "Prověřte lhůtu po uvedení do provozu nebo změně": [
+    "Check the deadline after commissioning or a change",
+    "Frist nach Inbetriebnahme oder Änderung prüfen"
+  ],
+  "Pokud se na zdroj vztahuje § 3 odst. 1, jednorázové měření se provádí nejpozději do 4 měsíců od prvního uvedení do provozu, změny paliva, suroviny či tepelně zpracovávaného odpadu v povolení nebo zásahu do zdroje s možným vlivem na emise. Jiné režimy mohou mít odlišný postup.": [
+    "Where Section 3(1) applies, a periodic measurement is due within 4 months of first commissioning, a change to the fuel, raw material or thermally treated waste specified in the permit, or a modification that may affect emissions. Other regimes may have different procedures.",
+    "Gilt § 3 Abs. 1, ist spätestens 4 Monate nach der ersten Inbetriebnahme, einer Änderung des genehmigten Brennstoffs, Rohstoffs oder thermisch behandelten Abfalls oder einem möglicherweise emissionsrelevanten Eingriff eine Einzelmessung durchzuführen. In anderen Fällen können abweichende Verfahren gelten."
+  ],
+  "Podklady k povolení": [
+    "Permit documents",
+    "Genehmigungsunterlagen"
+  ],
+  "Provozní řád a změny povolení": [
+    "Operating rules and permit changes",
+    "Betriebsordnung und Genehmigungsänderungen"
+  ],
+  "Rozhoduje přesná varianta zdroje, druh řízení a platné podmínky. Označení A, B a C vycházejí z přílohy č. 2 zákona.": [
+    "The exact source variant, procedure and current conditions determine what applies. A, B and C refer to Annex 2 to the Act.",
+    "Entscheidend sind die genaue Quellenvariante, die Verfahrensart und die geltenden Bedingungen. A, B und C beziehen sich auf Anlage 2 zum Gesetz."
+  ],
+  "Provozní řád (C)": [
+    "Operating rules (C)",
+    "Betriebsordnung (C)"
+  ],
+  "Sloupec C u této položky označený není. Závazné technické podmínky ověřte v povolení.": [
+    "Column C is unmarked for this entry. Check the permit for binding technical conditions.",
+    "Spalte C ist hier nicht markiert. Verbindliche technische Bedingungen finden Sie in der Genehmigung."
+  ],
+  "Evidence a hlášení": [
+    "Records and reporting",
+    "Aufzeichnungen und Meldungen"
+  ],
+  "Provozní evidence a souhrnné ohlášení": [
+    "Operating records and annual return",
+    "Betriebsaufzeichnungen und Jahresmeldung"
+  ],
+  "U vyjmenovaného zdroje se vede provozní evidence a uchovává se v místě provozu nejméně 6 let. Souhrnná provozní evidence se ohlašuje přes ISPOP do 31. března za předchozí kalendářní rok. Výjimka z ohlášení se vztahuje na zdroj ve vojenském objektu provozovaném Ministerstvem obrany nebo jeho zřízenou organizací.": [
+    "For a listed source, keep operating records on site for at least 6 years. Submit the summary via ISPOP by 31 March for the preceding calendar year. The reporting exemption covers a source on military premises operated by the Ministry of Defence or an organisation it has established.",
+    "Führen Sie für eine gelistete Quelle Betriebsaufzeichnungen und bewahren Sie diese mindestens 6 Jahre am Betriebsort auf. Melden Sie die Zusammenfassung für das Vorjahr bis zum 31. März über ISPOP. Von der Meldung ausgenommen sind Quellen in militärischen Einrichtungen, die das Verteidigungsministerium oder eine von ihm errichtete Organisation betreibt."
+  ],
+  "Průběžně": [
+    "Ongoing",
+    "Laufend"
+  ],
+  "Veďte provozní evidenci a uchovejte ji v místě provozu nejméně 6 let.": [
+    "Keep operating records on site for at least 6 years.",
+    "Führen Sie Betriebsaufzeichnungen und bewahren Sie diese mindestens 6 Jahre am Betriebsort auf."
+  ],
+  "Do 31. března": [
+    "By 31 March",
+    "Bis 31. März"
+  ],
+  "Přes ISPOP ohlaste souhrnnou provozní evidenci za předchozí kalendářní rok (F_OVZ_SPE). Výjimku pro některé vojenské objekty uvádí § 17 odst. 3 písm. c).": [
+    "Submit the operating summary for the preceding calendar year via ISPOP (F_OVZ_SPE). See Section 17(3)(c) for the exemption for certain military sites.",
+    "Melden Sie die Zusammenfassung der Betriebsaufzeichnungen für das Vorjahr über ISPOP (F_OVZ_SPE). Die Ausnahme für bestimmte militärische Einrichtungen steht in § 17 Abs. 3 Buchst. c."
+  ],
+  "Ohlášení měření a poplatek": [
+    "Measurement notification and fee",
+    "Messankündigung und Abgabe"
+  ],
+  "Termíny a podklady pro konkrétní provoz": [
+    "Deadlines and documents for your operation",
+    "Fristen und Unterlagen für Ihren Betrieb"
+  ],
+  "Pokud máte povinnost jednorázového měření, zajistěte je u autorizované osoby. Při více výduších se emise zjišťují na každém, pokud povolení nestanoví jinak. Termín povinného jednorázového měření ohlaste přes ISPOP nejméně 5 pracovních dnů předem. Při změně nebo zrušení z předem předvídatelných důvodů ohlaste změnu nejméně 1 pracovní den před původním termínem.": [
+    "If a periodic measurement is mandatory, arrange it with an authorised person. Unless otherwise specified in the permit, measure at each outlet. Give at least 5 working days’ notice via ISPOP. Notify foreseeable changes or cancellations at least 1 working day before the original date.",
+    "Beauftragen Sie eine befugte Person mit vorgeschriebenen Einzelmessungen. Sofern die Genehmigung nichts anderes festlegt, ist an jeder Austrittsstelle zu messen. Melden Sie den Termin mindestens 5 Arbeitstage im Voraus über ISPOP. Melden Sie vorhersehbare Änderungen oder Absagen mindestens 1 Arbeitstag vor dem ursprünglichen Termin."
+  ],
+  "Poplatek za znečišťování": [
+    "Air pollution fee",
+    "Luftverschmutzungsabgabe"
+  ],
+  "Počítá se za celou provozovnu ze skutečných emisí zpoplatněných látek, sazbami příslušného roku. Řádné přiznání se ohlašuje do 31. března. Hranice pro nepodání je méně než 50 000 Kč za provozovnu před použitím koeficientů nebo režimu § 15 odst. 6. Průvodce částku nevypočítává.": [
+    "Use actual emissions of chargeable pollutants across the entire site and the rates for the year concerned. File the regular return by 31 March. No return is required below CZK 50,000 per site before applying coefficients or Section 15(6). This guide does not calculate the fee.",
+    "Maßgeblich sind die tatsächlichen Emissionen abgabepflichtiger Stoffe der gesamten Betriebsstätte und die Jahressätze. Die reguläre Erklärung ist bis zum 31. März abzugeben. Unter 50 000 CZK je Betriebsstätte vor Anwendung der Koeffizienten oder des § 15 Abs. 6 entfällt die Erklärung. Der Leitfaden berechnet die Abgabe nicht."
+  ],
+  "Alespoň 5 pracovních dnů před měřením": [
+    "At least 5 working days before measurement",
+    "Mindestens 5 Arbeitstage vor der Messung"
+  ],
+  "S autorizovanou osobou domluvte termín jednorázového měření. Jako provozovatel ho ohlaste přes ISPOP formulářem F_OVZ_TERM_JME.": [
+    "Agree a measurement date with an authorised person. As operator, notify it via ISPOP using F_OVZ_TERM_JME.",
+    "Vereinbaren Sie den Termin der Einzelmessung mit einer befugten Person. Melden Sie ihn als Betreiber über ISPOP mit F_OVZ_TERM_JME."
+  ],
+  "Při změně termínu": [
+    "If the date changes",
+    "Bei Terminänderung"
+  ],
+  "Předvídatelnou změnu nebo zrušení ohlaste přes ISPOP nejméně 1 pracovní den před původním termínem. Při přesunu nejprve zrušte původní termín a pro nový podejte nové řádné hlášení F_OVZ_TERM_JME. Mezi ohlášením a měřením musí být opět alespoň 5 pracovních dnů.": [
+    "Notify foreseeable changes or cancellations via ISPOP at least 1 working day before the original date. To reschedule, cancel the original date first and submit a new regular F_OVZ_TERM_JME notification. Again allow at least 5 working days between notification and measurement.",
+    "Melden Sie vorhersehbare Änderungen oder Absagen mindestens 1 Arbeitstag vor dem ursprünglichen Termin über ISPOP. Stornieren Sie bei einer Verschiebung zuerst den bisherigen Termin und reichen Sie für den neuen Termin eine neue reguläre Meldung F_OVZ_TERM_JME ein. Zwischen Meldung und Messung müssen erneut mindestens 5 Arbeitstage liegen."
+  ],
+  "Do 60 dnů od měření": [
+    "Within 60 days of measurement",
+    "Innerhalb von 60 Tagen nach der Messung"
+  ],
+  "Údaje z protokolu hlásí přes ISPOP autorizovaná osoba, která měření provedla (F_OVZ_JME). Vy si protokol uschovejte pro roční evidenci.": [
+    "The authorised person who performed the measurement reports the data via ISPOP (F_OVZ_JME). Keep the report for the annual records.",
+    "Die befugte Person, die gemessen hat, meldet die Protokolldaten über ISPOP (F_OVZ_JME). Bewahren Sie das Protokoll für die Jahresaufzeichnungen auf."
+  ],
+  "Nastavení poměru vzduchu a paliva u pístového motoru": [
+    "Air-to-fuel ratio adjustment on a reciprocating engine",
+    "Einstellung des Luft-Kraftstoff-Verhältnisses am Kolbenmotor"
+  ],
+  "Kód 1.2 – ověřte zařazení v rozhodnutí": [
+    "Code 1.2 – check the classification in the decision",
+    "Code 1.2 – Einstufung im Bescheid prüfen"
+  ],
+  "Ověřte palivo, datum a použitelnou tabulku": [
+    "Check the fuel, date and applicable table",
+    "Brennstoff, Datum und einschlägige Tabelle prüfen"
+  ],
+  "Průvodce u této kombinace neuvede čísla. Zejména u turbín a plynových motorů mohou být rozhodné další podmínky.": [
+    "This guide gives no figures for this combination. Further conditions may apply, particularly to turbines and gas engines.",
+    "Für diese Kombination nennt der Leitfaden keine Werte. Besonders bei Turbinen und Gasmotoren können weitere Bedingungen ausschlaggebend sein."
+  ],
+  "Kód 1.3 – ověřte zařazení v rozhodnutí": [
+    "Code 1.3 – check the classification in the decision",
+    "Code 1.3 – Einstufung im Bescheid prüfen"
+  ],
+  "Ověřte individuální podmínky provozu": [
+    "Check site-specific operating conditions",
+    "Individuelle Betriebsbedingungen prüfen"
+  ],
+  "Příloha č. 19 má vlastní výčet technologií a výjimky. Zkontrolujte, zda Vaše povolení nevyžaduje sledování či jinou technickou podmínku.": [
+    "Annex 19 lists specific technologies and exemptions. Check the permit for monitoring or other technical requirements.",
+    "Anlage 19 enthält eine eigene Liste von Technologien und Ausnahmen. Prüfen Sie die Genehmigung auf Überwachungspflichten und sonstige technische Vorgaben."
+  ],
+  "Kód 9.8 – ověřte zařazení v rozhodnutí": [
+    "Code 9.8 – check the classification in the decision",
+    "Code 9.8 – Einstufung im Bescheid prüfen"
+  ],
+  "Kontinuální měření emisí a provozní parametry": [
+    "Continuous emission measurement and operating parameters",
+    "Kontinuierliche Emissionsmessung und Betriebsparameter"
+  ],
+  "V povolení ověřte, zda u všech zjišťovaných látek platí kontinuální měření a zda jsou stanoveny ještě podmínky pro sledování provozních parametrů.": [
+    "Check whether the permit requires continuous measurements for all pollutants assessed and specifies additional operating parameter monitoring.",
+    "Prüfen Sie, ob die Genehmigung für alle erfassten Stoffe eine kontinuierliche Messung vorsieht und weitere Anforderungen zur Überwachung der Betriebsparameter enthält."
+  ],
+  "Sloupec C je označený. Provozní řád je u této položky součástí povolení.": [
+    "Column C is marked. Operating rules form part of the permit for this entry.",
+    "Spalte C ist markiert. Die Betriebsordnung ist hier Teil der Genehmigung."
+  ],
+  "U vyjmenovaného zdroje se vede provozní evidence a uchovává se v místě provozu nejméně 6 let. Souhrnná provozní evidence se ohlašuje přes ISPOP do 31. března za předchozí kalendářní rok. Výjimka z ohlášení se vztahuje na zdroj ve vojenském objektu provozovaném Ministerstvem obrany nebo jeho zřízenou organizací. Pro zdroj s organickými rozpouštědly prověřte také roční hmotnostní bilanci VOC. Výsledky kontinuálního měření zaznamenávejte, vyhodnocujte a uchovávejte 6 let.": [
+    "For a listed source, keep operating records on site for at least 6 years. Submit the summary via ISPOP by 31 March for the preceding calendar year. The reporting exemption covers a source on military premises operated by the Ministry of Defence or an organisation it has established. For sources using organic solvents, also check the annual VOC mass balance. Record and evaluate continuous measurement results and keep them for 6 years.",
+    "Führen Sie für eine gelistete Quelle Betriebsaufzeichnungen und bewahren Sie diese mindestens 6 Jahre am Betriebsort auf. Melden Sie die Zusammenfassung für das Vorjahr bis zum 31. März über ISPOP. Von der Meldung ausgenommen sind Quellen in militärischen Einrichtungen, die das Verteidigungsministerium oder eine von ihm errichtete Organisation betreibt. Prüfen Sie bei Quellen mit organischen Lösungsmitteln auch die jährliche VOC-Massenbilanz. Erfassen und bewerten Sie die Ergebnisse kontinuierlicher Messungen und bewahren Sie sie 6 Jahre auf."
+  ],
+  "Rozpouštědla": [
+    "Solvents",
+    "Lösungsmittel"
+  ],
+  "Pro roční bilanci těkavých organických látek (VOC) si připravte spotřebu přípravků a údaje o obsahu rozpouštědel. Ověřte rozsah bilance pro svou činnost.": [
+    "For the annual volatile organic compound (VOC) balance, compile product consumption figures and solvent contents. Check the scope for your activity.",
+    "Für die Jahresbilanz flüchtiger organischer Verbindungen (VOC) benötigen Sie Verbrauchsmengen der Produkte und deren Lösungsmittelgehalte. Prüfen Sie den Bilanzumfang für Ihre Tätigkeit."
+  ],
+  "Kód 4.13 – ověřte zařazení v rozhodnutí": [
+    "Code 4.13 – check the classification in the decision",
+    "Code 4.13 – Einstufung im Bescheid prüfen"
+  ],
+  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 20. 12. 2026. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline limit under Annex 8, Part II, point 3.8.3, reference conditions C. Value as at 20 December 2026. Compare with the valid permit for this pollutant and outlet.",
+    "Ausgangsgrenzwert nach Anlage 8 Teil II Nr. 3.8.3, Bezugsbedingungen C. Stand 20. Dezember 2026. Prüfen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  ],
+  "Provozní parametr při režimu výpočtu": [
+    "Operating parameter when emissions are calculated",
+    "Betriebsparameter bei rechnerischer Emissionsermittlung"
+  ],
+  "Sledování podle § 6 odst. 4 a přílohy č. 19 je vázáno i na pravidelné jednorázové měření příslušné látky. Při výpočtu z tohoto režimu povinnost sledovat parametr neodvozujeme. Jiné látky a individuální podmínky povolení posuďte odděleně.": [
+    "Monitoring under Section 6(4) and Annex 19 also depends on regular periodic measurement of the pollutant. Where emissions are calculated, we infer no monitoring duty from this provision. Assess other pollutants and specific permit conditions separately.",
+    "Die Überwachung nach § 6 Abs. 4 und Anlage 19 setzt auch regelmäßige Einzelmessungen des jeweiligen Stoffes voraus. Bei rechnerischer Ermittlung leiten wir daraus keine Überwachungspflicht ab. Andere Stoffe und individuelle Auflagen sind gesondert zu prüfen."
+  ],
+  "Kód 4.14 – ověřte zařazení v rozhodnutí": [
+    "Code 4.14 – check the classification in the decision",
+    "Code 4.14 – Einstufung im Bescheid prüfen"
+  ],
+  "Kód 7.7 – ověřte zařazení v rozhodnutí": [
+    "Code 7.7 – check the classification in the decision",
+    "Code 7.7 – Einstufung im Bescheid prüfen"
+  ],
+  "Další krok · Bez povolení": [
+    "Next step without a permit",
+    "Nächster Schritt ohne Genehmigung"
+  ],
+  "Nejdříve prověřte zařazení zdroje": [
+    "First check source classification",
+    "Zuerst die Einstufung der Quelle prüfen"
+  ],
+  "Zadaný kód je předběžný. Pokud je zdroj vyjmenovaný, provoz vyžaduje povolení. S krajským úřadem projednejte zařazení a další postup.": [
+    "The code is provisional. Listed sources require an operating permit. Discuss classification and the next steps with the regional authority.",
+    "Der Code ist vorläufig. Gelistete Quellen benötigen eine Betriebsgenehmigung. Klären Sie die Einstufung und das weitere Vorgehen mit der Regionalbehörde."
+  ],
+  "Podklady": [
+    "Documents",
+    "Unterlagen"
+  ],
+  "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích.": [
+    "Describe the activity, design capacity or rated input, outlets and associated technologies.",
+    "Beschreiben Sie Tätigkeit, Auslegungskapazität oder Nennleistung, Austrittsstellen und zugehörige Verfahren."
+  ],
+  "Konkrétní limit pro tento zdroj zatím neurčujeme": [
+    "No specific limit determined yet",
+    "Noch kein konkreter Grenzwert bestimmt"
+  ],
+  "Nejprve potvrďte zařazení a stav povolovacího řízení. Pro posouzení výchozích hodnot z vyhlášky připravte typ technologie, projektované parametry a popis výduchů.": [
+    "Confirm the classification and permit status first. To assess baseline values under the decree, provide the technology type, design parameters and details of outlets.",
+    "Klären Sie zunächst die Einstufung und den Stand des Genehmigungsverfahrens. Für die Ausgangswerte nach der Verordnung benötigen wir Anlagentyp, Auslegungsdaten und Angaben zu den Austrittsstellen."
+  ],
+  "Jaký postup zjišťování emisí uvádí povolení?": [
+    "Which emission determination method does the permit specify?",
+    "Wie sind die Emissionen laut Genehmigung zu ermitteln?"
+  ],
+  "Zvolte postup ze závazných podmínek pro posuzovaný zdroj. U více látek s různými režimy vyberte poslední možnost.": [
+    "Use the binding conditions for this source. For different methods across pollutants, select the last option.",
+    "Maßgeblich sind die verbindlichen Auflagen für diese Quelle. Wählen Sie bei unterschiedlichen Verfahren je Stoff die letzte Option."
+  ],
+  "Kontinuální měření emisí": [
+    "Continuous emission measurement",
+    "Kontinuierliche Emissionsmessung"
+  ],
+  "Jednorázová měření podle individuálního intervalu": [
+    "Periodic measurements at an individual interval",
+    "Einzelmessungen im individuell festgelegten Turnus"
+  ],
+  "Výpočet nebo zvláštní režim": [
+    "Calculation or special regime",
+    "Berechnung oder Sonderregelung"
+  ],
+  "Více různých postupů": [
+    "Several different methods",
+    "Mehrere unterschiedliche Verfahren"
+  ],
+  "Nejdřív podmínky Vašeho rozhodnutí": [
+    "Check the conditions in your decision first",
+    "Zunächst die Auflagen im Bescheid prüfen"
+  ],
+  "Ověřte látky, hodnoty, jednotky, vztažné podmínky a případný emisní strop v platném povolení a v použitelném předpisu. Průvodce Vaše rozhodnutí nevykládá.": [
+    "Check pollutants, values, units, reference conditions and any emission ceiling in the valid permit and applicable rules. This guide does not interpret your decision.",
+    "Prüfen Sie Stoffe, Werte, Einheiten, Bezugsbedingungen und eine etwaige Emissionsobergrenze in der gültigen Genehmigung und den einschlägigen Vorschriften. Der Leitfaden legt Ihren Bescheid nicht aus."
+  ],
+  "Kontinuální měření podle Vámi uvedeného povolení": [
+    "Continuous measurement according to the permit you described",
+    "Kontinuierliche Messung laut Ihren Genehmigungsangaben"
+  ],
+  "U kontinuálního měření se správnost výsledků ověřuje jednorázovým měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. V roce kalibrace může být příslušné roční ověření splněno kalibrací podle určené normy. Rozsah látek a podmínky ověřte po jednotlivých výduších.": [
+    "Verify continuous results once per calendar year by a separate measurement and calibrate every 3 calendar years. In the calibration year, calibration under the designated standard may satisfy the corresponding annual verification. Check pollutants and conditions for each outlet.",
+    "Die kontinuierlichen Messergebnisse sind einmal im Kalenderjahr durch eine Einzelmessung zu überprüfen. Alle 3 Kalenderjahre ist zu kalibrieren. Im Kalibrierjahr kann die Kalibrierung nach der festgelegten Norm die entsprechende Jahresprüfung ersetzen. Prüfen Sie Stoffe und Bedingungen für jede Austrittsstelle."
+  ],
+  "U vyjmenovaného zdroje se vede provozní evidence a uchovává se v místě provozu nejméně 6 let. Souhrnná provozní evidence se ohlašuje přes ISPOP do 31. března za předchozí kalendářní rok. Výjimka z ohlášení se vztahuje na zdroj ve vojenském objektu provozovaném Ministerstvem obrany nebo jeho zřízenou organizací. Výsledky kontinuálního měření zaznamenávejte, vyhodnocujte a uchovávejte 6 let.": [
+    "For a listed source, keep operating records on site for at least 6 years. Submit the summary via ISPOP by 31 March for the preceding calendar year. The reporting exemption covers a source on military premises operated by the Ministry of Defence or an organisation it has established. Record and evaluate continuous measurement results and keep them for 6 years.",
+    "Führen Sie für eine gelistete Quelle Betriebsaufzeichnungen und bewahren Sie diese mindestens 6 Jahre am Betriebsort auf. Melden Sie die Zusammenfassung für das Vorjahr bis zum 31. März über ISPOP. Von der Meldung ausgenommen sind Quellen in militärischen Einrichtungen, die das Verteidigungsministerium oder eine von ihm errichtete Organisation betreibt. Erfassen und bewerten Sie die Ergebnisse kontinuierlicher Messungen und bewahren Sie sie 6 Jahre auf."
+  ]
+}

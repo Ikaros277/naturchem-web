@@ -1,0 +1,278 @@
+{
+  "Sirouhlík": [
+    "Carbon disulphide",
+    "Schwefelkohlenstoff"
+  ],
+  "Chlor a plynné anorganické sloučeniny jako HCl": [
+    "Chlorine and gaseous inorganic chlorine compounds as HCl",
+    "Chlor und gasförmige anorganische Chlorverbindungen als HCl"
+  ],
+  "Fluor a plynné anorganické sloučeniny jako HF": [
+    "Fluorine and gaseous inorganic fluorine compounds as HF",
+    "Fluor und gasförmige anorganische Fluorverbindungen als HF"
+  ],
+  "Oxid uhelnatý": [
+    "Carbon monoxide",
+    "Kohlenmonoxid"
+  ],
+  "Více než 50 g/h": [
+    "Over 50 g/h",
+    "Über 50 g/h"
+  ],
+  "Nejvýše 50 g/h": [
+    "At most 50 g/h",
+    "Höchstens 50 g/h"
+  ],
+  "Hodnota 10 mg/m³ platí pouze nad 50 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 10 mg/m³ limit applies only above 50 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 10 mg/m³ gilt nur über 50 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Více než 500 g/h": [
+    "Over 500 g/h",
+    "Über 500 g/h"
+  ],
+  "Nejvýše 500 g/h": [
+    "At most 500 g/h",
+    "Höchstens 500 g/h"
+  ],
+  "Zadané odpovědi obsahují vlastní režim. Zkontrolujte látky, četnost a případné zjišťování výpočtem nebo kontinuálně. Vyhláškový výchozí interval zde neurčujeme.": [
+    "Your answers indicate a site-specific regime. Check the pollutants, frequency and whether calculation or continuous monitoring applies. No default interval is given here.",
+    "Ihre Angaben weisen auf eine individuelle Regelung hin. Prüfen Sie die Stoffe, die Häufigkeit und eine mögliche Berechnung oder kontinuierliche Messung. Hier wird kein Regelturnus angegeben."
+  ],
+  "Příloha č. 9: Sulfan": [
+    "Annex 9: Hydrogen sulphide",
+    "Anlage 9: Schwefelwasserstoff"
+  ],
+  "Příloha č. 9: Oxidy síry jako SO₂": [
+    "Annex 9: Sulphur oxides as SO₂",
+    "Anlage 9: Schwefeloxide als SO₂"
+  ],
+  "Více než 2750 g/h": [
+    "Over 2750 g/h",
+    "Über 2750 g/h"
+  ],
+  "Nejvýše 2750 g/h": [
+    "At most 2750 g/h",
+    "Höchstens 2750 g/h"
+  ],
+  "Hodnota 1700 mg/m³ platí pouze nad 2750 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 1700 mg/m³ limit applies only above 2750 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 1700 mg/m³ gilt nur über 2750 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Oxidy dusíku jako NO₂": [
+    "Annex 9: Nitrogen oxides as NO₂",
+    "Anlage 9: Stickstoffoxide als NO₂"
+  ],
+  "Více než 2500 g/h": [
+    "Over 2500 g/h",
+    "Über 2500 g/h"
+  ],
+  "Nejvýše 2500 g/h": [
+    "At most 2500 g/h",
+    "Höchstens 2500 g/h"
+  ],
+  "Hodnota 500 mg/m³ platí pouze nad 2500 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 500 mg/m³ limit applies only above 2500 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 500 mg/m³ gilt nur über 2500 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Organické látky jako TOC": [
+    "Annex 9: Organic compounds as TOC",
+    "Anlage 9: Organische Stoffe als TOC"
+  ],
+  "Hodnota 150 mg/m³ platí pouze nad 500 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 150 mg/m³ limit applies only above 500 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 150 mg/m³ gilt nur über 500 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Amoniak a amonné soli jako NH₃": [
+    "Annex 9: Ammonia and ammonium salts as NH₃",
+    "Anlage 9: Ammoniak und Ammoniumsalze als NH₃"
+  ],
+  "Hodnota 50 mg/m³ platí pouze nad 500 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 50 mg/m³ limit applies only above 500 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 50 mg/m³ gilt nur über 500 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Sirouhlík": [
+    "Annex 9: Carbon disulphide",
+    "Anlage 9: Schwefelkohlenstoff"
+  ],
+  "Více než 100 g/h": [
+    "Over 100 g/h",
+    "Über 100 g/h"
+  ],
+  "Nejvýše 100 g/h": [
+    "At most 100 g/h",
+    "Höchstens 100 g/h"
+  ],
+  "Hodnota 20 mg/m³ platí pouze nad 100 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 20 mg/m³ limit applies only above 100 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 20 mg/m³ gilt nur über 100 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Chlor a plynné anorganické sloučeniny jako HCl": [
+    "Annex 9: Chlorine and gaseous inorganic chlorine compounds as HCl",
+    "Anlage 9: Chlor und gasförmige anorganische Chlorverbindungen als HCl"
+  ],
+  "Více než 200 g/h": [
+    "Over 200 g/h",
+    "Über 200 g/h"
+  ],
+  "Nejvýše 200 g/h": [
+    "At most 200 g/h",
+    "Höchstens 200 g/h"
+  ],
+  "Hodnota 50 mg/m³ platí pouze nad 200 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 50 mg/m³ limit applies only above 200 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 50 mg/m³ gilt nur über 200 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Příloha č. 9: Fluor a plynné anorganické sloučeniny jako HF": [
+    "Annex 9: Fluorine and gaseous inorganic fluorine compounds as HF",
+    "Anlage 9: Fluor und gasförmige anorganische Fluorverbindungen als HF"
+  ],
+  "Příloha č. 9: Oxid uhelnatý": [
+    "Annex 9: Carbon monoxide",
+    "Anlage 9: Kohlenmonoxid"
+  ],
+  "Více než 5000 g/h": [
+    "Over 5000 g/h",
+    "Über 5000 g/h"
+  ],
+  "Nejvýše 5000 g/h": [
+    "At most 5000 g/h",
+    "Höchstens 5000 g/h"
+  ],
+  "Hodnota 500 mg/m³ platí pouze nad 5000 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "The 500 mg/m³ limit applies only above 5000 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
+    "Der Wert von 500 mg/m³ gilt nur über 5000 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
+  ],
+  "Interval a způsob ověřte v povolení.": [
+    "Check the permit for the interval and method.",
+    "Prüfen Sie Turnus und Verfahren in der Genehmigung."
+  ],
+  "Sulfan: 10 mg/m³": [
+    "Hydrogen sulphide: 10 mg/m³",
+    "Schwefelwasserstoff: 10 mg/m³"
+  ],
+  "Oxidy síry jako SO₂: 1700 mg/m³": [
+    "Sulphur oxides as SO₂: 1700 mg/m³",
+    "Schwefeloxide als SO₂: 1700 mg/m³"
+  ],
+  "Oxidy dusíku jako NO₂: 500 mg/m³": [
+    "Nitrogen oxides as NO₂: 500 mg/m³",
+    "Stickstoffoxide als NO₂: 500 mg/m³"
+  ],
+  "Organické látky jako TOC: 150 mg/m³": [
+    "Organic compounds as TOC: 150 mg/m³",
+    "Organische Stoffe als TOC: 150 mg/m³"
+  ],
+  "Amoniak a amonné soli jako NH₃: 50 mg/m³": [
+    "Ammonia and ammonium salts as NH₃: 50 mg/m³",
+    "Ammoniak und Ammoniumsalze als NH₃: 50 mg/m³"
+  ],
+  "TZL: práh není překročen": [
+    "Dust: threshold not exceeded",
+    "Staub: Schwelle nicht überschritten"
+  ],
+  "Sirouhlík: 20 mg/m³": [
+    "Carbon disulphide: 20 mg/m³",
+    "Schwefelkohlenstoff: 20 mg/m³"
+  ],
+  "Chlor a plynné anorganické sloučeniny jako HCl: 50 mg/m³": [
+    "Chlorine and gaseous inorganic chlorine compounds as HCl: 50 mg/m³",
+    "Chlor und gasförmige anorganische Chlorverbindungen als HCl: 50 mg/m³"
+  ],
+  "Fluor a plynné anorganické sloučeniny jako HF: 10 mg/m³": [
+    "Fluorine and gaseous inorganic fluorine compounds as HF: 10 mg/m³",
+    "Fluor und gasförmige anorganische Fluorverbindungen als HF: 10 mg/m³"
+  ],
+  "Oxid uhelnatý: 500 mg/m³": [
+    "Carbon monoxide: 500 mg/m³",
+    "Kohlenmonoxid: 500 mg/m³"
+  ],
+  "Sulfan: práh není překročen": [
+    "Hydrogen sulphide: threshold not exceeded",
+    "Schwefelwasserstoff: Schwelle nicht überschritten"
+  ],
+  "Oxidy síry jako SO₂: práh není překročen": [
+    "Sulphur oxides as SO₂: threshold not exceeded",
+    "Schwefeloxide als SO₂: Schwelle nicht überschritten"
+  ],
+  "Oxidy dusíku jako NO₂: práh není překročen": [
+    "Nitrogen oxides as NO₂: threshold not exceeded",
+    "Stickstoffoxide als NO₂: Schwelle nicht überschritten"
+  ],
+  "Organické látky jako TOC: práh není překročen": [
+    "Organic compounds as TOC: threshold not exceeded",
+    "Organische Stoffe als TOC: Schwelle nicht überschritten"
+  ],
+  "Amoniak a amonné soli jako NH₃: práh není překročen": [
+    "Ammonia and ammonium salts as NH₃: threshold not exceeded",
+    "Ammoniak und Ammoniumsalze als NH₃: Schwelle nicht überschritten"
+  ],
+  "Sirouhlík: práh není překročen": [
+    "Carbon disulphide: threshold not exceeded",
+    "Schwefelkohlenstoff: Schwelle nicht überschritten"
+  ],
+  "Chlor a plynné anorganické sloučeniny jako HCl: práh není překročen": [
+    "Chlorine and gaseous inorganic chlorine compounds as HCl: threshold not exceeded",
+    "Chlor und gasförmige anorganische Chlorverbindungen als HCl: Schwelle nicht überschritten"
+  ],
+  "Fluor a plynné anorganické sloučeniny jako HF: práh není překročen": [
+    "Fluorine and gaseous inorganic fluorine compounds as HF: threshold not exceeded",
+    "Fluor und gasförmige anorganische Fluorverbindungen als HF: Schwelle nicht überschritten"
+  ],
+  "Oxid uhelnatý: práh není překročen": [
+    "Carbon monoxide: threshold not exceeded",
+    "Kohlenmonoxid: Schwelle nicht überschritten"
+  ],
+  "Jde o výlisky z biomasy?": [
+    "Is the biomass compressed into pellets or briquettes?",
+    "Handelt es sich um Biomassepresslinge?"
+  ],
+  "Forma paliva může měnit limit CO.": [
+    "The form of the fuel can affect the CO limit.",
+    "Die Form des Brennstoffs kann den CO-Grenzwert beeinflussen."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Ostatní semena a jiný rostlinný materiál – frakcionace bez odstraňování klovatiny či pryskyřic. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: Other seeds and plant material – fractionation without degumming or resin removal. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Sonstige Samen und anderes Pflanzenmaterial – Fraktionierung ohne Entschleimung oder Entharzung. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "VOCE 4 kg/t zpracované suroviny": [
+    "VOCE 4 kg/t of raw material processed",
+    "VOCE 4 kg/t verarbeiteten Rohstoffs"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Ostatní semena a jiný rostlinný materiál – odstraňování klovatiny či pryskyřic. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: Other seeds and plant material – degumming or resin removal. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Sonstige Samen und anderes Pflanzenmaterial – Entschleimung oder Entharzung. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "U potvrzené skupiny s příkonem alespoň 100 MW se podle bodu 1.2 provádí kontinuální měření zejména NOₓ a CO. Prověřte také TZL a SO₂ a případné výjimky podle použitého paliva. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "For the confirmed group with a total rated thermal input of at least 100 MW, point 1.2 requires continuous monitoring, particularly of NOₓ and CO. Also check dust, SO₂ and any fuel-specific exemptions. Continuous measurements require an accuracy check by authorised measurement once per calendar year and calibration every 3 calendar years. Calibration under the designated standards can replace the corresponding annual check.",
+    "Für die bestätigte Gruppe ab 100 MW Gesamtfeuerungswärmeleistung schreibt Nr. 1.2 die kontinuierliche Messung insbesondere von NOₓ und CO vor. Prüfen Sie auch Staub, SO₂ und brennstoffbezogene Ausnahmen. Die Richtigkeit der kontinuierlichen Messung ist einmal je Kalenderjahr durch eine autorisierte Messung zu prüfen. Alle 3 Kalenderjahre ist eine Kalibrierung erforderlich. Eine Kalibrierung nach den bezeichneten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "VOC 65 g/m²": [
+    "VOC 65 g/m²",
+    "VOC 65 g/m²"
+  ],
+  "Suché zvlákňování, za čištěním. Akrylonitril. Vybírejte podle výrobku a místa odběru.": [
+    "Dry spinning, downstream of abatement. Acrylonitrile. Select by product and sampling point.",
+    "Trockenspinnen, nach der Abgasreinigung. Acrylnitril. Wählen Sie nach Produkt und Probenahmestelle."
+  ],
+  "ABS, ze sušárny. Akrylonitril. Vybírejte podle výrobku a místa odběru.": [
+    "ABS, dryer exhaust. Acrylonitrile. Select by product and sampling point.",
+    "ABS, Abluft des Trockners. Acrylnitril. Wählen Sie nach Produkt und Probenahmestelle."
+  ],
+  "NPK hnojiva. Výroba hnojiv.": [
+    "NPK fertilisers. Fertiliser production.",
+    "NPK-Düngemittel. Düngemittelherstellung."
+  ],
+  "Hnojiva z fosfátové horniny. Výroba hnojiv.": [
+    "Fertilisers from phosphate rock. Fertiliser production.",
+    "Düngemittel aus Phosphatgestein. Düngemittelherstellung."
+  ],
+  "Akrylonitril 35 mg/m³": [
+    "Acrylonitrile 35 mg/m³",
+    "Acrylnitril 35 mg/m³"
+  ],
+  "Akrylonitril 25 mg/m³": [
+    "Acrylonitrile 25 mg/m³",
+    "Acrylnitril 25 mg/m³"
+  ]
+}

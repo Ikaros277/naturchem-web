@@ -119,9 +119,9 @@ export function getFooterNav(locale: Locale) {
     { href: "/reference", label: companyLabels.references },
     { href: "/akreditace-autorizace-dokumenty", label: companyLabels.accreditation },
     { href: "/poradna", label: companyLabels.articles },
-    ...(locale === "cs" ? [{ href: "/nastroje", label: "Kalkulačky a průvodci" }] : []),
+    { href: "/nastroje", label: { cs: "Kalkulačky a průvodci", en: "Calculators and guides", de: "Rechner und Leitfäden" }[locale] },
     { href: "/faq", label: companyLabels.faq },
-    ...(locale === "cs" ? [careerNavLink] : [])
+    careerNavLink(locale)
   ];
 
   const footerSurveyLink: FooterLink = {

@@ -7,8 +7,8 @@ import { JsonLd } from "@/components/Schema";
 import { getPageHeroTheme } from "@/lib/hero-images";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { getMessages } from "@/lib/i18n/get-messages";
-import { NASTROJE, NASTROJE_GUIDES, NASTROJE_HUB } from "@/lib/nastroje/catalog";
-import { NASTROJE_HUB_LABEL, hubMetadata, resolveLocale } from "@/lib/nastroje/page-helpers";
+import { toolHub } from "@/lib/nastroje/localized";
+import { hubMetadata, resolveLocale } from "@/lib/nastroje/page-helpers";
 import { siteUrl } from "@/lib/site";
 import "./nastroje.css";
 
@@ -54,6 +54,7 @@ function ToolCard({
 
 export default async function NastrojeHubPage({ params }: Props) {
   const locale = resolveLocale((await params).locale);
+  const ui = toolHub(locale);
   const messages = await getMessages(locale);
   const link = (href: string) => localizeHref(href, locale);
   const hubUrl = `${siteUrl}${link("/nastroje")}/`.replace(/([^:]\/)\/+/g, "$1");
@@ -63,7 +64,7 @@ export default async function NastrojeHubPage({ params }: Props) {
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: messages.common.breadcrumbHome, item: `${siteUrl}${link("/")}/` },
-      { "@type": "ListItem", position: 2, name: NASTROJE_HUB_LABEL, item: hubUrl }
+      { "@type": "ListItem", position: 2, name: ui.label, item: hubUrl }
     ]
   };
 
@@ -75,13 +76,13 @@ export default async function NastrojeHubPage({ params }: Props) {
         theme={getPageHeroTheme("/nastroje")}
         breadcrumbs={[
           { name: messages.common.breadcrumbHome, href: link("/") },
-          { name: NASTROJE_HUB_LABEL }
+          { name: ui.label }
         ]}
       >
         <header className="premium-page-hero page-hero--photo">
-          <p className="eyebrow">Pro ekology a technology</p>
-          <h1>{NASTROJE_HUB.title}</h1>
-          <p className="page-lead">{NASTROJE_HUB.intro}</p>
+          <p className="eyebrow">{ui.audience}</p>
+          <h1>{ui.title}</h1>
+          <p className="page-lead">{ui.intro}</p>
         </header>
       </PageHeroBand>
 
@@ -90,11 +91,11 @@ export default async function NastrojeHubPage({ params }: Props) {
 
 
           <header className="nastroj-hub-header">
-            <h2 id="nastroje-pruvodci">Průvodci povinnostmi</h2>
-            <p>Vyberte podle toho, co už o svém provozu víte.</p>
+            <h2 id="nastroje-pruvodci">{ui.guides}</h2>
+            <p>{ui.guideHint}</p>
           </header>
           <ul className="nastroj-hub-grid nastroj-hub-grid--guides" role="list">
-            {NASTROJE_GUIDES.map((tool) => (
+            {ui.guideCards.map((tool) => (
               <li key={tool.id}>
                 <ToolCard
                   id={tool.id}
@@ -109,11 +110,11 @@ export default async function NastrojeHubPage({ params }: Props) {
           </ul>
 
           <header className="nastroj-hub-header nastroj-hub-header--spaced">
-            <h2 id="nastroje-seznam">Výpočty a měřicí protokoly</h2>
-            <p>Pro orientační výpočet si připravte hodnoty z měření.</p>
+            <h2 id="nastroje-seznam">{ui.tools}</h2>
+            <p>{ui.toolHint}</p>
           </header>
           <ul className="nastroj-hub-grid" role="list">
-            {NASTROJE.map((tool) => (
+            {ui.toolCards.map((tool) => (
               <li key={tool.id}>
                 <ToolCard
                   id={tool.id}

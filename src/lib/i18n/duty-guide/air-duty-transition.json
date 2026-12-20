@@ -1,0 +1,110 @@
+{
+  "Jak ohříváte vzduch nebo jiné plynné médium?": [
+    "How do you heat the air or other gaseous medium?",
+    "Wie erwärmen Sie die Luft oder das andere gasförmige Medium?"
+  ],
+  "Rozhoduje kontakt se spalinami. Přímý ohřev předmětů nebo materiálu spalinami patří mezi výjimky § 13.": [
+    "The key distinction is contact with flue gas. Using flue gas to heat objects or materials directly is an exception under Section 13.",
+    "Entscheidend ist der Kontakt mit dem Abgas. Die direkte Erwärmung von Gegenständen oder Materialien durch Abgas fällt unter die Ausnahmen des § 13."
+  ],
+  "Spaliny se mísí se vzduchem a směs vytápí prostor": [
+    "Flue gas mixes with air and the mixture heats the space",
+    "Abgas und Luft vermischen sich und beheizen so den Raum"
+  ],
+  "Výměníkem bez kontaktu se spalinami, které odcházejí samostatně komínem": [
+    "Via a heat exchanger without contact with flue gas, which exits separately through a stack",
+    "Über einen Wärmetauscher ohne Abgaskontakt; das Abgas wird separat über einen Schornstein abgeführt"
+  ],
+  "Pohání turbína kompresor nezbytný pro bezpečnost vnitrostátní plynárenské přepravní soustavy?": [
+    "Does the turbine drive a compressor essential to the safety of the national gas transmission system?",
+    "Treibt die Turbine einen Verdichter an, der für die Sicherheit des nationalen Gasfernleitungsnetzes erforderlich ist?"
+  ],
+  "U takového pohonu zkontrolujte i den uvedení do provozu. Přechodné ustanovení zahrnuje také 20. prosinec 2018.": [
+    "For such drives check the exact commissioning date. The transitional provision includes 20 December 2018.",
+    "Prüfen Sie bei einem solchen Antrieb den genauen Tag der Inbetriebnahme. Der 20. Dezember 2018 ist in der Übergangsregelung eingeschlossen."
+  ],
+  "Ne, případně byla uvedena do provozu po 20. prosinci 2018": [
+    "No, or the turbine was commissioned after 20 December 2018",
+    "Nein, oder die Turbine wurde nach dem 20. Dezember 2018 in Betrieb genommen"
+  ],
+  "Ano, uvedena do provozu nejpozději 20. prosince 2018": [
+    "Yes, commissioned on or before 20 December 2018",
+    "Ja, Inbetriebnahme spätestens am 20. Dezember 2018"
+  ],
+  "Dodáváte alespoň 50 % užitného tepla do veřejné sítě dálkového vytápění?": [
+    "Do you supply at least 50% of useful heat to a public district heating network?",
+    "Liefern Sie mindestens 50 % der Nutzwärme an ein öffentliches Fernwärmenetz?"
+  ],
+  "Započítejte dodávky páry, teplé nebo horké vody. Rozhoduje klouzavý průměr za pět let.": [
+    "Count steam, warm water and hot water supplied. Use the rolling five-year average.",
+    "Berücksichtigen Sie Dampf-, Warmwasser- und Heißwasserlieferungen. Maßgeblich ist der gleitende Fünfjahresdurchschnitt."
+  ],
+  "Ne, podíl je nižší nebo teplo do sítě nedodáváme": [
+    "No, our share is lower or we do not supply heat to the network",
+    "Nein, der Anteil liegt darunter oder wir speisen keine Wärme ein"
+  ],
+  "Ano, alespoň 50 %": [
+    "Yes, at least 50%",
+    "Ja, mindestens 50 %"
+  ],
+  "Zjistěte, zda se spaliny mísí s vytápěcím vzduchem, nebo odcházejí odděleně za výměníkem. Bez tohoto údaje nelze zvolit vztažný kyslík.": [
+    "Check whether the flue gas mixes with the heating air or exits separately after the heat exchanger. This determines the reference oxygen content.",
+    "Klären Sie, ob sich das Abgas mit der Heizluft vermischt oder nach dem Wärmetauscher separat abgeführt wird. Davon hängt der Bezugssauerstoffgehalt ab."
+  ],
+  "U tohoto nepřímého ohřevu do 5 MW včetně před 20. prosincem 2018 se tabulka 3.1.2 použije až od 1. ledna 2030. Pro rok 2027 prověřte použitelnost tabulky 2.1.2 a podmínky povolení.": [
+    "For this indirect heater of up to and including 5 MW commissioned before 20 December 2018, Table 3.1.2 applies only from 1 January 2030. For 2027 check whether Table 2.1.2 applies and review the permit conditions.",
+    "Für diese indirekte Heizung bis einschließlich 5 MW mit Inbetriebnahme vor dem 20. Dezember 2018 gilt Tabelle 3.1.2 erst ab dem 1. Januar 2030. Prüfen Sie für 2027 die Anwendbarkeit der Tabelle 2.1.2 und die Genehmigungsauflagen."
+  ],
+  "U motoru do 5 MW včetně na skládkový plyn ověřte typ motoru a datum zahájení stavby nebo přestavby. Do konce roku 2029 platí podle čl. II bodu 3 vyhlášky č. 398/2025 Sb. tabulka 1.2.2.": [
+    "For landfill gas engines up to and including 5 MW, check the engine type and when construction or conversion started. Under Article II, point 3 of Decree 398/2025, Table 1.2.2 applies until the end of 2029.",
+    "Prüfen Sie bei Deponiegasmotoren bis einschließlich 5 MW den Motortyp und den Beginn des Baus oder Umbaus. Nach Art. II Nr. 3 der Verordnung 398/2025 gilt bis Ende 2029 Tabelle 1.2.2."
+  ],
+  "U turbíny nad 5 MW před 20. prosincem 2018 a u vybraných pohonů plynových kompresorů zkontrolujte čl. II bod 2 vyhlášky č. 398/2025 Sb. Pokud se na zdroj vztahuje, použijte do konce roku 2029 tabulku 1.3.2.": [
+    "For turbines over 5 MW commissioned before 20 December 2018 and certain gas compressor drives, check Article II, point 2 of Decree 398/2025. Where it applies, use Table 1.3.2 until the end of 2029.",
+    "Prüfen Sie bei Turbinen über 5 MW mit Inbetriebnahme vor dem 20. Dezember 2018 und bei bestimmten Gasverdichterantrieben Art. II Nr. 2 der Verordnung 398/2025. Falls die Regelung greift, gilt bis Ende 2029 Tabelle 1.3.2."
+  ],
+  "Ověřte pětiletý podíl dodávek užitného tepla do veřejné sítě. Při splnění čl. II bodu 1 vyhlášky č. 398/2025 Sb. platí do konce roku 2029 tabulky 2.1.2, 2.2.2 nebo 2.3.2. Limit SO₂ nesmí překročit 1 100 mg/m³.": [
+    "Check the five-year share of useful heat supplied to the public network. If Article II, point 1 of Decree 398/2025 applies, use Table 2.1.2, 2.2.2 or 2.3.2 until the end of 2029. The SO₂ limit must not exceed 1,100 mg/m³.",
+    "Prüfen Sie den über fünf Jahre ermittelten Anteil der Nutzwärmelieferungen an das öffentliche Netz. Greift Art. II Nr. 1 der Verordnung 398/2025, gilt bis Ende 2029 Tabelle 2.1.2, 2.2.2 oder 2.3.2. Der SO₂-Grenzwert darf 1 100 mg/m³ nicht überschreiten."
+  ],
+  "Ověřte zvláštní podmínky zdroje": [
+    "Check the specific conditions for this source",
+    "Besondere Bedingungen dieser Anlage prüfen"
+  ],
+  "Příloha č. 2, tabulka 3.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 11 %. U CO posuďte i případnou přísnější hodnotu tabulky 2.1.2. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.1.2. Standard conditions, dry gas, reference O₂ 11%. For CO also check whether Table 2.1.2 sets a stricter value. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 3.1.2. Normzustand, trockenes Abgas, Bezugssauerstoff 11 %. Prüfen Sie bei CO auch einen möglicherweise strengeren Wert in Tabelle 2.1.2. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 6 %. V tabulce 2.1.2 je poznámka 1 u SO₂ zrušena. Ověřte použitelný limit pro konkrétní palivo a provoz. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Standard conditions, dry gas, reference O₂ 6%. Note 1 on SO₂ in Table 2.1.2 has been repealed. Check the limit applicable to the fuel and operating regime. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 2.1.2. Normzustand, trockenes Abgas, Bezugssauerstoff 6 %. Anmerkung 1 zu SO₂ in Tabelle 2.1.2 wurde aufgehoben. Prüfen Sie den für Brennstoff und Betriebsweise geltenden Grenzwert. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 11 %. V tabulce 2.1.2 je poznámka 1 u SO₂ zrušena. Ověřte použitelný limit pro konkrétní palivo a provoz. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Standard conditions, dry gas, reference O₂ 11%. Note 1 on SO₂ in Table 2.1.2 has been repealed. Check the limit applicable to the fuel and operating regime. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 2.1.2. Normzustand, trockenes Abgas, Bezugssauerstoff 11 %. Anmerkung 1 zu SO₂ in Tabelle 2.1.2 wurde aufgehoben. Prüfen Sie den für Brennstoff und Betriebsweise geltenden Grenzwert. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 3.1.1. Normální stavové podmínky, suchý plyn, referenční O₂ 11 %. U CO posuďte i případnou přísnější hodnotu tabulky 2.1.2. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.1.1. Standard conditions, dry gas, reference O₂ 11%. For CO also check whether Table 2.1.2 sets a stricter value. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 3.1.1. Normzustand, trockenes Abgas, Bezugssauerstoff 11 %. Prüfen Sie bei CO auch einen möglicherweise strengeren Wert in Tabelle 2.1.2. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Navíc TZL 50 mg/m³ ve vlhkém plynu. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.2.2. Standard conditions, dry gas, reference O₂ 5%. Also dust: 50 mg/m³ in wet gas. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 2.2.2. Normzustand, trockenes Abgas, Bezugssauerstoff 5 %. Zusätzlich Staub: 50 mg/m³ im feuchten Gas. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Navíc TZL 20 mg/m³ ve vlhkém plynu. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.2.2. Standard conditions, dry gas, reference O₂ 5%. Also dust: 20 mg/m³ in wet gas. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 2.2.2. Normzustand, trockenes Abgas, Bezugssauerstoff 5 %. Zusätzlich Staub: 20 mg/m³ im feuchten Gas. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 3.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 17 %. U CO posuďte i případnou přísnější hodnotu tabulky 2.1.2. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.1.2. Standard conditions, dry gas, reference O₂ 17%. For CO also check whether Table 2.1.2 sets a stricter value. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 3.1.2. Normzustand, trockenes Abgas, Bezugssauerstoff 17 %. Prüfen Sie bei CO auch einen möglicherweise strengeren Wert in Tabelle 2.1.2. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 17 %. V tabulce 2.1.2 je poznámka 1 u SO₂ zrušena. Ověřte použitelný limit pro konkrétní palivo a provoz. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Standard conditions, dry gas, reference O₂ 17%. Note 1 on SO₂ in Table 2.1.2 has been repealed. Check the limit applicable to the fuel and operating regime. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 2.1.2. Normzustand, trockenes Abgas, Bezugssauerstoff 17 %. Anmerkung 1 zu SO₂ in Tabelle 2.1.2 wurde aufgehoben. Prüfen Sie den für Brennstoff und Betriebsweise geltenden Grenzwert. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 3.1.1. Normální stavové podmínky, suchý plyn, referenční O₂ 17 %. U CO posuďte i případnou přísnější hodnotu tabulky 2.1.2. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.1.1. Standard conditions, dry gas, reference O₂ 17%. For CO also check whether Table 2.1.2 sets a stricter value. Check the decision for stricter requirements.",
+    "Anlage 2, Tabelle 3.1.1. Normzustand, trockenes Abgas, Bezugssauerstoff 17 %. Prüfen Sie bei CO auch einen möglicherweise strengeren Wert in Tabelle 2.1.2. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ]
+}

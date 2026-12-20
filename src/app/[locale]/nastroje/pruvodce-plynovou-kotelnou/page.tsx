@@ -1,23 +1,39 @@
 import "@/app/other.generated.css";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { boilerRules } from "@/lib/boiler-guide";
 import { sourceGuidePath } from "@/lib/stationary-source-guide";
 import { BoilerGuide } from "./BoilerGuide";
+import { AirGuidePeriod } from "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod";
+import { AirGuideIntl } from "../pruvodce-stacionarnim-zdrojem/AirGuideIntl";
 import styles from "./guide.module.css";
 
 const boilerArticle = "/poradna/plynova-kotelna-03-50-mw-nox-co-mereni-povoleni/";
 
-export const metadata: Metadata = {
-  title: "Je můj zdroj vyjmenovaný? | Průvodce plynovou kotelnou",
-  description: "Průvodce zařazením samostatného kotle na zemní plyn a emisními limity.",
-  robots: { index: false, follow: true }
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  if (locale === "en" || locale === "de") {
+    return {
+      title: locale === "en" ? "Natural gas boilers in Czechia" : "Erdgaskessel in Tschechien",
+      description: locale === "en"
+        ? "Check boiler classification, emission limits and measurement intervals under Czech law."
+        : "Prüfen Sie die Einstufung Ihres Kessels, Emissionsgrenzwerte und Messintervalle nach tschechischem Recht.",
+      robots: { index: false, follow: true }
+    };
+  }
+  return {
+    title: "Je můj zdroj vyjmenovaný? | Průvodce plynovou kotelnou",
+    description: "Průvodce zařazením samostatného kotle na zemní plyn a emisními limity.",
+    robots: { index: false, follow: true }
+  };
+}
 
 export default async function BoilerGuidePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  if (locale === "en" || locale === "de") redirect(`/${locale}${boilerArticle}`);
+  if (locale === "en" || locale === "de") {
+    return <AirGuideIntl locale={locale} mode="boiler" />;
+  }
   if (locale !== "cs") notFound();
 
   return (
@@ -38,7 +54,7 @@ export default async function BoilerGuidePage({ params }: { params: Promise<{ lo
       </header>
 
       <div className={styles.layout}>
-        <BoilerGuide />
+        <AirGuidePeriod><BoilerGuide /></AirGuidePeriod>
         <aside className={styles.sidebar} aria-label="Podklady a rozsah průvodce">
           <div className={styles.sidebarInner}>
             <h2>Co si připravit</h2>

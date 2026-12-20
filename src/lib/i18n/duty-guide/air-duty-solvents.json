@@ -1,0 +1,214 @@
+{
+  "V příloze č. 2 zákona začíná tato položka na 0,6 t/rok. Ověřte jednotku a celkovou projektovanou spotřebu rozpouštědel, nikoli nákup za poslední rok. Porovnejte rozsah zařízení s povolením.": [
+    "This entry in Annex 2 to the Act starts at 0.6 t/year. Check the unit and total design solvent consumption, not last year's purchases. Compare the installation scope with the permit.",
+    "Der Eintrag in Anlage 2 zum Gesetz beginnt bei 0,6 t/Jahr. Prüfen Sie die Einheit und den gesamten Lösemittelverbrauch gemäß Auslegung, nicht den Einkauf des Vorjahres. Gleichen Sie den Anlagenumfang mit der Genehmigung ab."
+  ],
+  "Ověřte výduch a případnou podmínku opětovného využívání regenerovaných rozpouštědel.": [
+    "Check the outlet and any requirement to reuse recovered solvents.",
+    "Prüfen Sie den Auslass und etwaige Auflagen zur Wiederverwendung regenerierter Lösemittel."
+  ],
+  "Oddělte bilanci VOC od měření na výduchu": [
+    "Distinguish the VOC balance from outlet measurements",
+    "VOC-Bilanz und Messung am Auslass getrennt beurteilen"
+  ],
+  "TOC 150 mg/m³ · VOCF 5 %": [
+    "TOC 150 mg/m³ · VOCF 5 %",
+    "TOC 150 mg/m³ · VOCF 5 %"
+  ],
+  "Pro měrný limit doložte celkové emise VOC a odpovídající objem výroby ve stejném období. Ověřte v rozhodnutí způsob zjišťování emisí. Přechod z měření VOC na výpočet podle § 3 odst. 9 vyžaduje rozhodnutí krajského úřadu a provoz bez technologie ke snižování emisí VOC.": [
+    "For the specific limit document total VOC emissions and corresponding production volume over the same period. Check the decision for the method. Switching from VOC measurement to calculation under Section 3(9) requires a regional authority decision and operation without VOC abatement technology.",
+    "Für den spezifischen Grenzwert sind die gesamten VOC-Emissionen und die zugehörige Produktionsmenge für denselben Zeitraum nachzuweisen. Prüfen Sie das Verfahren im Bescheid. Ein Wechsel von der VOC-Messung zur Berechnung nach § 3 Abs. 9 erfordert einen Bescheid der Regionalbehörde und den Betrieb ohne VOC-Minderungstechnik."
+  ],
+  "VOCE 30 g/m² finální nalaminované plochy": [
+    "VOCE 30 g/m² of finished laminated area",
+    "VOCE 30 g/m² fertig laminierter Fläche"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 12. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Při zjišťování emisí výpočtem namísto měření tabulka uvádí také VOCE 5 %. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 12. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. For calculation instead of measurement, the table also lists VOCE of 5%. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 12. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Bei Berechnung statt Messung nennt die Tabelle zusätzlich einen VOCE-Wert von 5 %. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.1. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Pokud je místo měření povolen výpočet, prověřte také hodnotu VOCE 10 % podle poznámky. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.1. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. If calculation is permitted instead of measurement, also check the VOCE value of 10% in the note. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.1. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Ist die Berechnung statt einer Messung zulässig, prüfen Sie auch den VOCE-Wert von 10 % in der Anmerkung. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.2. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Pokud je místo měření povolen výpočet, prověřte také hodnotu VOCE 5 % podle poznámky. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.2. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. If calculation is permitted instead of measurement, also check the VOCE value of 5% in the note. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.2. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Ist die Berechnung statt einer Messung zulässig, prüfen Sie auch den VOCE-Wert von 5 % in der Anmerkung. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "TOC 50 / 75 mg/m³ · VOCF 15 %": [
+    "TOC 50 / 75 mg/m³ · VOCF 15 %",
+    "TOC 50 / 75 mg/m³ · VOCF 15 %"
+  ],
+  "15 %": [
+    "15 %",
+    "15 %"
+  ],
+  "TOC 100 mg/m³ · VOCF 15 %": [
+    "TOC 100 mg/m³ · VOCF 15 %",
+    "TOC 100 mg/m³ · VOCF 15 %"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 10. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Při zjišťování emisí výpočtem namísto měření tabulka uvádí také VOCE 5 %. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 10. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. For calculation instead of measurement, the table also lists VOCE of 5%. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 10. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Bei Berechnung statt Messung nennt die Tabelle zusätzlich einen VOCE-Wert von 5 %. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "VOCE 3 kg/t zpracované suroviny": [
+    "VOCE 3 kg/t of raw material processed",
+    "VOCE 3 kg/t verarbeiteten Rohstoffs"
+  ],
+  "Zvolte přesnou surovinu a typ operace podle tabulky v bodu 14.": [
+    "Select the precise raw material and operation in the table under point 14.",
+    "Wählen Sie den genauen Rohstoff und das Verfahren gemäß Tabelle unter Nr. 14."
+  ],
+  "Výchozí hodnoty části II bodu 2.2 přílohy č. 5 pro potvrzenou spotřebu a složení. TOC je koncentrace ve výduchu, VOCF se posuzují samostatně. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Annex 5, Part II, point 2.2: values for the confirmed consumption and composition. TOC is an outlet concentration. Assess VOCF separately. Compare with the current permit for this pollutant and outlet.",
+    "Anlage 5 Teil II Nr. 2.2: Werte für den bestätigten Verbrauch und die Zusammensetzung. TOC ist die Konzentration am Auslass. Prüfen Sie VOCF gesondert. Vergleichen Sie die Werte mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Fugitivní emise VOC: 35 %. Pouze při zjišťování výpočtem místo měření platí měrný limit 9 kg VOC na m³ impregnovaného dřeva. Ověřte v rozhodnutí způsob zjišťování a další látky.": [
+    "Fugitive VOC emissions: 35%. The specific limit of 9 kg VOC per m³ of impregnated wood applies only when emissions are calculated instead of measured. Check the decision for the method and other pollutants.",
+    "Diffuse VOC-Emissionen: 35 %. Der spezifische Grenzwert von 9 kg VOC je m³ imprägniertem Holz gilt nur bei Berechnung anstelle einer Messung. Prüfen Sie im Bescheid das Ermittlungsverfahren und weitere Stoffe."
+  ],
+  "Jednorázové měření jednou za kalendářní rok.": [
+    "One periodic measurement per calendar year.",
+    "Eine Einzelmessung je Kalenderjahr."
+  ],
+  "VOCE 5 g/kg výrobku": [
+    "VOCE 5 g/kg of product",
+    "VOCE 5 g/kg Produkt"
+  ],
+  "Zkontrolujte průměr natíraného drátu; hranice je 0,1 mm.": [
+    "Check the diameter of the wire being coated. The threshold is 0.1 mm.",
+    "Prüfen Sie den Durchmesser des zu beschichtenden Drahts. Die Schwelle beträgt 0,1 mm."
+  ],
+  "Pro měrný limit doložte celkové emise VOC a odpovídající objem výroby ve stejném období. Ověřte v rozhodnutí způsob zjišťování emisí. Přechod z měření VOC na výpočet podle § 3 odst. 9 vyžaduje rozhodnutí krajského úřadu a provoz bez technologie ke snižování emisí VOC. U broušení a řezání posuďte zvlášť prach. Pro periodické jednorázové měření TZL je výchozí četnost jednou za kalendářní rok; při splnění obou podmínek § 3 odst. 3 písm. b) bodu 11 jednou za tři kalendářní roky. Ověřte i případnou povinnost kontinuálního měření.": [
+    "For the specific limit document total VOC emissions and corresponding production volume over the same period. Check the decision for the method. Switching from VOC measurement to calculation under Section 3(9) requires a regional authority decision and operation without VOC abatement technology. For sanding and cutting, assess dust separately. Periodic dust measurements are normally required once per calendar year, or once every three calendar years if both conditions in Section 3(3)(b), point 11 are met. Also check for continuous monitoring requirements.",
+    "Für den spezifischen Grenzwert sind die gesamten VOC-Emissionen und die zugehörige Produktionsmenge für denselben Zeitraum nachzuweisen. Prüfen Sie das Verfahren im Bescheid. Ein Wechsel von der VOC-Messung zur Berechnung nach § 3 Abs. 9 erfordert einen Bescheid der Regionalbehörde und den Betrieb ohne VOC-Minderungstechnik. Prüfen Sie beim Schleifen und Schneiden Staub gesondert. Für Staub gilt grundsätzlich eine Einzelmessung je Kalenderjahr, bei Erfüllung beider Bedingungen nach § 3 Abs. 3 Buchst. b Nr. 11 eine Messung alle drei Kalenderjahre. Prüfen Sie auch die Pflicht zur kontinuierlichen Messung."
+  ],
+  "Ostatní semena a jiný rostlinný materiál – základní zpracování": [
+    "Other seeds and plant material – basic processing",
+    "Sonstige Samen und anderes Pflanzenmaterial – Grundverarbeitung"
+  ],
+  "Ostatní semena a jiný rostlinný materiál – frakcionace bez odstraňování klovatiny či pryskyřic": [
+    "Other seeds and plant material – fractionation without degumming or resin removal",
+    "Sonstige Samen und anderes Pflanzenmaterial – Fraktionierung ohne Entschleimung oder Entharzung"
+  ],
+  "Ostatní semena a jiný rostlinný materiál – odstraňování klovatiny či pryskyřic": [
+    "Other seeds and plant material – degumming or resin removal",
+    "Sonstige Samen und anderes Pflanzenmaterial – Entschleimung oder Entharzung"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Ostatní semena a jiný rostlinný materiál – základní zpracování. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: Other seeds and plant material – basic processing. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Sonstige Samen und anderes Pflanzenmaterial – Grundverarbeitung. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Ricin. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: castor seeds. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Rizinussamen. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "VOCE 1 kg/t zpracované suroviny": [
+    "VOCE 1 kg/t of raw material processed",
+    "VOCE 1 kg/t verarbeiteten Rohstoffs"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Řepková nebo slunečnicová semena. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: rapeseed or sunflower seeds. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Raps- oder Sonnenblumensamen. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "VOCE 0,8 kg/t zpracované suroviny": [
+    "VOCE 0.8 kg/t of raw material processed",
+    "VOCE 0,8 kg/t verarbeiteten Rohstoffs"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Sójové boby – normální drť. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: soya beans – normal crush. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Sojabohnen – normales Schrot. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "VOCE 1,2 kg/t zpracované suroviny": [
+    "VOCE 1.2 kg/t of raw material processed",
+    "VOCE 1,2 kg/t verarbeiteten Rohstoffs"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Sójové boby – bílé vločky. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: soya beans – white flakes. Check the values against the permit and the scope of the activity.",
+    "Anlage 5 Teil II Nr. 14: Sojabohnen – weiße Flocken. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Který plyn spalujete?": [
+    "Which gas do you burn?",
+    "Welches Gas verfeuern Sie?"
+  ],
+  "U rafinérských zbytků vylučte výjimku podle poznámky 2 tabulky 1.": [
+    "For refinery residues rule out the exemption under note 2 to Table 1.",
+    "Schließen Sie bei Raffinerierückständen die Ausnahme nach Anmerkung 2 zu Tabelle 1 aus."
+  ],
+  "Obecné plynné palivo": [
+    "General gaseous fuel",
+    "Gasförmiger Brennstoff, allgemeiner Fall"
+  ],
+  "Zkapalněný plyn": [
+    "Liquefied gas",
+    "Flüssiggas"
+  ],
+  "Koksárenský plyn": [
+    "Coke oven gas",
+    "Kokereigas"
+  ],
+  "Vysokopecní plyn": [
+    "Blast furnace gas",
+    "Hochofengas"
+  ],
+  "Plyn ze zplyňování rafinérských zbytků": [
+    "Gas from gasification of refinery residues",
+    "Gas aus der Vergasung von Raffinerierückständen"
+  ],
+  "VOC 75 g/m²": [
+    "VOC 75 g/m²",
+    "VOC 75 g/m²"
+  ],
+  "SO₂ 400, NOₓ 300, TZL 30, CO 300 mg/m³": [
+    "SO₂ 400, NOₓ 300, dust 30, CO 300 mg/m³",
+    "SO₂ 400, NOₓ 300, Staub 30, CO 300 mg/m³"
+  ],
+  "VOC 20 mg/m³, fugitivní VOC 10 %": [
+    "VOC 20 mg/m³, fugitive VOC 10 %",
+    "VOC 20 mg/m³, diffuse VOC 10 %"
+  ],
+  "Fugitivní VOC: 10 %": [
+    "Fugitive VOC: 10%",
+    "Diffuse VOC: 10 %"
+  ],
+  "TOC 75 mg/m³ · VOCF 20 %": [
+    "TOC 75 mg/m³ · VOCF 20 %",
+    "TOC 75 mg/m³ · VOCF 20 %"
+  ],
+  "TOC 150 mg/m³, fugitivní VOC 5 %": [
+    "TOC 150 mg/m³, fugitive VOC 5 %",
+    "TOC 150 mg/m³, diffuse VOC 5 %"
+  ],
+  "TOC 100 mg/m³ · VOCF 45 %": [
+    "TOC 100 mg/m³ · VOCF 45 %",
+    "TOC 100 mg/m³ · VOCF 45 %"
+  ],
+  "TOC 100 mg/m³ · VOCF 35 %": [
+    "TOC 100 mg/m³ · VOCF 35 %",
+    "TOC 100 mg/m³ · VOCF 35 %"
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 7. TOC se uvádí za normálních podmínek ve vlhkém plynu. Pro zjišťování výpočtem místo měření tabulka uvádí VOCE 9 kg/m³ impregnovaného dřeva. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 7: TOC in wet gas at standard conditions. For calculation instead of measurement the table gives VOCE of 9 kg/m³ of impregnated wood. Compare with the permit and scope of the activity.",
+    "Anlage 5 Teil II Nr. 7: TOC im feuchten Gas im Normzustand. Für die Berechnung statt Messung nennt die Tabelle einen VOCE-Wert von 9 kg/m³ imprägniertem Holz. Vergleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang."
+  ],
+  "TOC 20 mg/m³ · VOCF 5 %": [
+    "TOC 20 mg/m³ · VOCF 5 %",
+    "TOC 20 mg/m³ · VOCF 5 %"
+  ],
+  "TOC 20 mg/m³ · VOCF 25 %": [
+    "TOC 20 mg/m³ · VOCF 25 %",
+    "TOC 20 mg/m³ · VOCF 25 %"
+  ],
+  "SO₂ 400, NOₓ 300, TZL 20, CO 250 mg/m³": [
+    "SO₂ 400, NOₓ 300, dust 20, CO 250 mg/m³",
+    "SO₂ 400, NOₓ 300, Staub 20, CO 250 mg/m³"
+  ],
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  ],
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.1. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.1. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ]
+}

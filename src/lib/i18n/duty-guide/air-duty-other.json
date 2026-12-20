@@ -1,0 +1,138 @@
+{
+  "Použijte hmotnostní tok v g/h, nikoli TOC nebo roční spotřebu.": [
+    "Use mass flow in g/h, not TOC or annual consumption.",
+    "Massenstrom in g/h verwenden, nicht TOC oder Jahresverbrauch."
+  ],
+  "Celková koncentrace zvolené skupiny ve vlhkém plynu za normálních podmínek. Zajistěte zachycení a odvod v technicky a ekonomicky proveditelné míře. U skupiny § 21 písm. a) řešte náhradu méně škodlivými prostředky. Příloha 5, část I body 2 a 3 a část II bod 2.1.": [
+    "Total concentration of the selected group in wet gas at normal conditions. Capture and duct emissions to the extent technically and economically feasible. For the group in Section 21(a), address substitution with less harmful products. Annex 5 Part I points 2 and 3 and Part II point 2.1.",
+    "Gesamtkonzentration der gewählten Gruppe in feuchtem Gas im Normzustand. Emissionen im technisch und wirtschaftlich machbaren Umfang erfassen und ableiten. Für die Gruppe nach § 21 Buchst. a den Ersatz durch weniger schädliche Mittel behandeln. Anlage 5 Teil I Nr. 2 und 3 und Teil II Nr. 2.1."
+  ],
+  "Kde to technologie umožní, použijte odmašťovací stůl nebo obdobné zařízení. Použitá rozpouštědla shromažďujte, uchovávejte a předávejte k využití nebo odstranění. Tyto podmínky bodu 2.2 zkontrolujte i pod hranicí pro limit TOC.": [
+    "Where technically possible use a degreasing bench or similar equipment. Collect and store spent solvents and transfer them for recovery or disposal. Check these point 2.2 conditions even below the TOC threshold.",
+    "Wenn technisch möglich Entfettungstisch oder ähnliche Einrichtung verwenden. Gebrauchte Lösungsmittel sammeln, lagern und zur Verwertung oder Entsorgung übergeben. Diese Bedingungen der Nr. 2.2 auch unterhalb der TOC-Schwelle prüfen."
+  ],
+  "U vozidel rozlišuje bod 4.3 opravy, originální nátěry a výrobu.": [
+    "Point 4.3 distinguishes vehicle repair, original coating and manufacture.",
+    "Nr. 4.3 unterscheidet bei Fahrzeugen Reparatur, Originallackierung und Herstellung."
+  ],
+  "Opravy, konzervace či dekorace mimo původní výrobní zařízení": [
+    "Repair, preservation or decoration outside the original manufacturing plant",
+    "Reparatur, Konservierung oder Dekoration außerhalb der ursprünglichen Produktionsanlage"
+  ],
+  "Originální nátěr mimo původní výrobu s výrobky pro přestřik": [
+    "Original coating outside original production with refinishing products",
+    "Originallackierung außerhalb der ursprünglichen Herstellung mit Reparaturlacken"
+  ],
+  "Příloha 5 bod 4.3 písm. a): místo limitů TOC a VOC z této tabulky používejte výhradně vybrané výrobky kategorie B z přílohy 7 vyhovující limitům části II bodu 2. Vyžádejte si údaje o VOC pro použití výrobku. Ostatní činnosti posuďte zvlášť.": [
+    "Annex 5 point 4.3(a): instead of this table's TOC and VOC limits use only the selected category B products under Annex 7 meeting the limits in Part II point 2. Obtain VOC data for the product as used. Assess other activities separately.",
+    "Anlage 5 Nr. 4.3 Buchst. a: Statt der TOC- und VOC-Werte dieser Tabelle ausschließlich ausgewählte Produkte der Kategorie B aus Anlage 7 einsetzen, die die Grenzwerte in Teil II Nr. 2 einhalten. VOC-Daten für das gebrauchsfertige Produkt anfordern. Andere Tätigkeiten gesondert beurteilen."
+  ],
+  "Zkontrolujte rozsah bilance, konkrétní výduch a samostatné povinnosti pro další používané látky. Měrný údaj o výrobku nepřevádějte na koncentraci ve výduchu.": [
+    "Check the scope of the balance, the outlet and separate duties for other substances. Do not convert a product-specific figure into an outlet concentration.",
+    "Bilanzumfang, Auslass und gesonderte Pflichten für weitere Stoffe prüfen. Einen produktbezogenen Wert nicht in eine Auslasskonzentration umrechnen."
+  ],
+  "Bod 4.4 stanoví limit TOC pro vypalování a chlazení od 10 t/rok. U nanášení prášku zkontrolujte zvlášť požadavky na odsávání a prach v povolení.": [
+    "Point 4.4 sets a TOC limit for baking and cooling from 10 t/year. For powder application check extraction and dust conditions in the permit separately.",
+    "Nr. 4.4 setzt ab 10 t/Jahr einen TOC-Grenzwert für Einbrennen und Kühlen fest. Für den Pulverauftrag Absaugung und Staubauflagen der Genehmigung gesondert prüfen."
+  ],
+  "U nových vozidel porovnejte projektovanou spotřebu s povolením. Pod 15 t/rok prověřte kód 9.10 a bod 4.3, nad 15 t/rok kód 9.14 a bod 4.7. Zkontrolujte také jednotku vstupu.": [
+    "For new vehicles compare design consumption with the permit. Below 15 t/year check code 9.10 and point 4.3; above 15 t/year check code 9.14 and point 4.7. Verify the input unit too.",
+    "Bei Neufahrzeugen Auslegungsverbrauch mit der Genehmigung vergleichen. Unter 15 t/Jahr Code 9.10 und Nr. 4.3, über 15 t/Jahr Code 9.14 und Nr. 4.7 prüfen. Auch Eingabeeinheit kontrollieren."
+  ],
+  "Impregnace kreosotem: limit TOC z bodu 7 se neuplatní": [
+    "Creosote impregnation: the TOC limit in point 7 does not apply",
+    "Kreosotimprägnierung: TOC-Grenzwert nach Nr. 7 gilt nicht"
+  ],
+  "Do 5 t/rok včetně tabulka nestanoví samostatný podíl fugitivních emisí. Pouze při zjišťování výpočtem místo měření platí měrný limit 11 kg VOC na m³ impregnovaného dřeva. Ověřte v rozhodnutí způsob zjišťování a další látky.": [
+    "Up to and including 5 t/year the table sets no separate fugitive emission share. A specific limit of 11 kg VOC per m³ of impregnated wood applies only when calculation replaces measurement. Check the decision for method and other pollutants.",
+    "Bis einschließlich 5 t/Jahr nennt die Tabelle keinen eigenen Anteil diffuser Emissionen. Nur bei Berechnung statt Messung gilt der spezifische Wert von 11 kg VOC je m³ imprägniertes Holz. Verfahren und weitere Stoffe im Bescheid prüfen."
+  ],
+  "V příloze č. 2 zákona začíná tato položka na 10 t/rok. Ověřte jednotku a celkovou projektovanou spotřebu rozpouštědel, nikoli nákup za poslední rok. Porovnejte rozsah zařízení s povolením.": [
+    "This entry starts at 10 t/year in Annex 2 to the Act. Check units and total design solvent consumption, not purchases last year. Compare equipment scope with the permit.",
+    "Der Eintrag beginnt in Anlage 2 des Gesetzes bei 10 t/Jahr. Einheit und gesamten Auslegungsverbrauch an Lösungsmitteln prüfen, nicht den Vorjahreseinkauf. Anlagenumfang mit Genehmigung vergleichen."
+  ],
+  "Při projektované spotřebě rozpouštědel pod 5 t/rok se tato položka použije při zpracovatelské kapacitě alespoň 50 t/rok.": [
+    "Below 5 t/year design solvent consumption this entry applies from a processing capacity of 50 t/year.",
+    "Bei einem ausgelegten Lösungsmittelverbrauch unter 5 t/Jahr gilt der Eintrag ab 50 t/Jahr Verarbeitungskapazität."
+  ],
+  "Terminál se systémem rekuperace par I. etapy. Platí pro vlhký plyn za normálních stavových podmínek.": [
+    "Terminal with Stage I vapour recovery. Applies to wet gas at normal conditions.",
+    "Terminal mit Gasrückgewinnung Stufe I. Gilt für feuchtes Gas im Normzustand."
+  ],
+  "Poměr objemu par k objemu benzinu má být 0,95 až 1,05. Na stojanu upozorněte na úplné zasunutí pistole a u stojanu informujte o rekuperaci.": [
+    "The vapour-to-petrol volume ratio should be 0.95 to 1.05. Display a notice to fully insert the nozzle on the dispenser and information on vapour recovery by the dispenser.",
+    "Das Dampf-Benzin-Volumenverhältnis soll 0,95 bis 1,05 betragen. An der Zapfsäule auf vollständiges Einführen der Zapfpistole und auf die Gasrückführung hinweisen."
+  ],
+  "Zkontrolujte funkci rekuperace. Optickou signalizaci sledujte při výdeji. Bez ní i automatického monitorování použijte mechanický tester.": [
+    "Check vapour recovery. Watch the indicator during dispensing. Where neither an indicator nor automatic monitoring is fitted, use a mechanical tester.",
+    "Gasrückführung prüfen. Beim Tanken die optische Anzeige beobachten. Fehlen Anzeige und automatische Überwachung, mechanisches Prüfgerät verwenden."
+  ],
+  "Musí hlásit poruchy rekuperace i sledování a zastavit výdej z vadného stojanu, pokud se poruchu nepodaří odstranit do sedmi dnů.": [
+    "The system must signal faults in recovery and monitoring and stop dispensing at the faulty pump if the fault remains unresolved after seven days.",
+    "Das System muss Störungen der Gasrückführung und Überwachung melden und die betroffene Zapfsäule sperren, wenn die Störung nicht binnen sieben Tagen behoben wird."
+  ],
+  "Nejméně jednou za kalendářní rok a při každém podezření na závadu zajistěte kontrolu osobou oprávněnou výrobcem k montáži a opravám.": [
+    "Arrange an inspection at least once per calendar year and whenever a fault is suspected, by a person authorised by the manufacturer for installation and repairs.",
+    "Mindestens einmal je Kalenderjahr und bei jedem Störungsverdacht Prüfung durch eine vom Hersteller für Montage und Reparaturen befugte Person veranlassen."
+  ],
+  "Na otevřené deponii od 3 000 m² mimo staveniště volte opatření proti prašnosti podle materiálu a počasí, například mokré čištění výjezdu, vlhčení nebo snížení výšky přesypu.": [
+    "For open stockpiles of at least 3 000 m² outside construction sites, choose dust measures for material and weather, such as wet cleaning of exits, moistening or reducing drop height.",
+    "Bei offenen Lagerflächen ab 3 000 m² außerhalb von Baustellen Staubschutz nach Material und Wetter wählen, etwa Nassreinigung der Ausfahrt, Befeuchtung oder geringere Abwurfhöhe."
+  ],
+  "Dohledejte důvod vydání povolení, vymezení zařízení a tabulku podmínek pro jednotlivé výduchy. Zkontrolujte látku, výduch, hmotnostní tok a zda máte specifický limit. Obecné limity posuzujte podle § 4 zákona a přílohy č. 9 vyhlášky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Find the reason for issuing the permit, the equipment covered and the conditions table for each outlet.. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Grund der Genehmigungserteilung, Anlagenabgrenzung und Auflagentabelle je Auslass ermitteln.. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Pro tuto položku ověřte druh technologie, palivo a použitelnost části třetí vyhlášky. Samotný kód nepřiřazuje tabulku ani číselný limit.": [
+    "Check technology, fuel and applicability of Part Three of the decree. This code alone determines neither a table nor a numerical limit.",
+    "Technik, Brennstoff und Anwendbarkeit des dritten Teils der Verordnung prüfen. Der Code allein legt weder Tabelle noch Zahlenwert fest."
+  ],
+  "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 3.5.1. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
+    "Assess one pollutant and outlet. Compare the permit with Annex 8 Part II point 3.5.1. Check the table conditions and notes too.",
+    "Einen Stoff und einen Auslass prüfen. Genehmigung mit Anlage 8 Teil II Nr. 3.5.1 vergleichen. Auch Bedingungen und Anmerkungen der Tabelle prüfen."
+  ],
+  "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 3.7.1. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
+    "Assess one pollutant and outlet. Compare the permit with Annex 8 Part II point 3.7.1. Check the table conditions and notes too.",
+    "Einen Stoff und einen Auslass prüfen. Genehmigung mit Anlage 8 Teil II Nr. 3.7.1 vergleichen. Auch Bedingungen und Anmerkungen der Tabelle prüfen."
+  ],
+  "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 4.2.1 nebo 4.2.2. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
+    "Assess one pollutant and outlet. Compare the permit with Annex 8 Part II point 4.2.1 or 4.2.2. Check the table conditions and notes too.",
+    "Einen Stoff und einen Auslass prüfen. Genehmigung mit Anlage 8 Teil II Nr. 4.2.1 oder 4.2.2 vergleichen. Auch Bedingungen und Anmerkungen der Tabelle prüfen."
+  ],
+  "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 6.15. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
+    "Assess one pollutant and outlet. Compare the permit with Annex 8 Part II point 6.15. Check the table conditions and notes too.",
+    "Einen Stoff und einen Auslass prüfen. Genehmigung mit Anlage 8 Teil II Nr. 6.15 vergleichen. Auch Bedingungen und Anmerkungen der Tabelle prüfen."
+  ],
+  "Zadejte celkovou projektovanou kapacitu tavení za rok, nikoli skutečnou produkci.": [
+    "Enter total design melting capacity per year, not actual output.",
+    "Gesamte ausgelegte jährliche Schmelzkapazität eingeben, nicht die tatsächliche Produktion."
+  ],
+  "Pro položku 5.11 stanoví příloha č. 8 část II bod 4.5 zjišťování úrovně znečišťování výpočtem podle § 6 odst. 1 písm. b) zákona. Pokud povolení stanoví i měření, jeho podmínky platí dál.": [
+    "For entry 5.11, Annex 8 Part II point 4.5 requires calculation under Section 6(1)(b) of the Act. Any permit requirement to measure still applies.",
+    "Für Nr. 5.11 verlangt Anlage 8 Teil II Nr. 4.5 eine Berechnung nach § 6 Abs. 1 Buchst. b des Gesetzes. Zusätzliche Messauflagen gelten weiterhin."
+  ],
+  "Na provozovatele chovu se podle § 17 odst. 4 nevztahují povinnosti z odst. 3 s výjimkou písm. a) a e): provoz podle povolení a povinnosti při příslušné technické závadě. Podmínky povolení a povinnosti jiných zdrojů v areálu posuďte zvlášť.": [
+    "Under Section 17(4), livestock operators are exempt from paragraph 3 except (a) and (e): permit compliance and duties for the relevant technical fault. Assess permit conditions and other sources on site separately.",
+    "Für Tierhaltungsbetriebe gilt nach § 17 Abs. 4 der Abs. 3 nur hinsichtlich Buchst. a und e: genehmigungsgemäßer Betrieb und Pflichten bei einschlägiger technischer Störung. Genehmigung und andere Quellen am Standort gesondert beurteilen."
+  ],
+  "Limit TOC z bodu 4.4 se vztahuje na vypalování a chlazení při nejméně 10 t práškových plastů ročně. Z toho nelze vyloučit jiné limity v povolení ani další povinnosti.": [
+    "The TOC limit in point 4.4 covers baking and cooling from 10 t of powder plastics per year. Other permit limits and obligations may apply.",
+    "Der TOC-Grenzwert nach Nr. 4.4 gilt für Einbrennen und Kühlen ab 10 t Kunststoffpulver jährlich. Weitere Grenzwerte und Pflichten bleiben möglich."
+  ],
+  "Ověřte výduch, hranici 0,6 t/rok a výjimku pro TOC u zařízení používajícího kreosot.": [
+    "Check the outlet, the 0.6 t/year threshold and the TOC exemption for creosote equipment.",
+    "Auslass, Schwelle von 0,6 t/Jahr und TOC-Ausnahme bei Kreosoteinsatz prüfen."
+  ],
+  "Tabulka v bodu 10 začíná nad 100 t/rok. Prověřte technické podmínky a případné limity dalších látek. Zkontrolujte také podmínky povolení.": [
+    "The table in point 10 starts above 100 t/year. Check technical conditions, limits for other pollutants and permit conditions.",
+    "Die Tabelle in Nr. 10 gilt erst über 100 t/Jahr. Technische Vorgaben, Grenzwerte für weitere Stoffe und Auflagen prüfen."
+  ],
+  "Podle místa a vlastností materiálu se používají opatření proti prašnosti podle části II bodu 8.1 přílohy č. 8, například čištění ploch, zpevnění povrchu či omezení pádové výšky. Ověřte, co pro Vaši deponii stanoví povolení.": [
+    "Depending on location and material, Annex 8 Part II point 8.1 provides for dust suppression such as cleaning, surfacing or limiting drop height. Check your stockpile permit.",
+    "Je nach Standort und Material gelten nach Anlage 8 Teil II Nr. 8.1 Maßnahmen wie Reinigung, Flächenbefestigung oder Begrenzung der Fallhöhe. Prüfen Sie Ihre Genehmigung für die Lagerfläche."
+  ],
+  "U tohoto kódu rozhoduje, zda je provozní řád vzhledem k typu činnosti nebo jednotky relevantní.": [
+    "For this code, applicability of operating rules depends on the activity or unit type.",
+    "Für diesen Code hängt die Relevanz der Betriebsordnung von der Tätigkeit oder Anlageneinheit ab."
+  ]
+}

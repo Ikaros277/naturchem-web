@@ -1,0 +1,226 @@
+{
+  "Zpracujeme provozní řád nebo ho upravíme podle změn ve Vaší technologii.": [
+    "We can prepare operating rules or update them to reflect changes to your process.",
+    "Wir erstellen die Betriebsordnung oder passen sie an die Änderungen Ihrer Anlage an."
+  ],
+  "U zdrojů označených ve sloupci C v příloze č. 2 je provozní řád součástí povolení provozu. Ověřte přesný řádek, protože u jednoho kódu se mohou podmínky lišit.": [
+    "For sources marked in column C of Annex 2, the operating rules form part of the operating permit. Check the exact row: conditions can vary within a single code.",
+    "Bei Quellen mit einer Kennzeichnung in Spalte C der Anlage 2 ist die Betriebsordnung Teil der Betriebsgenehmigung. Prüfen Sie die genaue Zeile, da selbst bei gleichem Code unterschiedliche Bedingungen gelten können."
+  ],
+  "Odběratel může žádat údaje za celou firmu, jednu provozovnu nebo za výrobek. Z žádosti o uhlíkovou stopu samotné nelze usuzovat na povinnost vykazovat emise v EU ETS.": [
+    "A customer may want data for your entire company, one site or a product. A request for a carbon footprint does not establish an EU ETS reporting obligation.",
+    "Der Kunde kann Angaben zum gesamten Unternehmen, zu einer Betriebsstätte oder zu einem Produkt verlangen. Aus einer Anfrage zum CO₂-Fußabdruck allein ergibt sich keine Berichtspflicht im EU-Emissionshandel."
+  ],
+  "Spočítáme emise skleníkových plynů a připravíme podklady pro odběratele.": [
+    "We will calculate greenhouse gas emissions and prepare the information your customer needs.",
+    "Wir berechnen die Treibhausgasemissionen und stellen die Unterlagen für Ihren Kunden zusammen."
+  ],
+  "Zařazení zdroje, technologické schéma, režimy provozu a dostupná dokumentace.": [
+    "Source classification, process diagram, operating modes and available documentation.",
+    "Einstufung der Quelle, Verfahrensschema, Betriebsweisen und verfügbare Unterlagen."
+  ],
+  "Popište provoz od spuštění až po odstavení": [
+    "Describe operation from start-up to shutdown",
+    "Betrieb vom Anfahren bis zum Abstellen beschreiben"
+  ],
+  "Provozní řád k žádosti o povolení": [
+    "Operating rules for a permit application",
+    "Betriebsordnung für den Genehmigungsantrag"
+  ],
+  "Zakreslete propojení zařízení, odlučovačů a výduchů. S obsluhou projděte běžné režimy, poruchy, kontroly a vedení záznamů. Porovnejte údaje s připravovanou žádostí.": [
+    "Draw the connections between equipment, abatement units and outlets. Review normal operation, faults, checks and record keeping with operators. Compare the information with the draft application.",
+    "Skizzieren Sie die Verbindungen zwischen Anlagen, Abscheidern und Austrittsstellen. Besprechen Sie mit dem Bedienpersonal Normalbetrieb, Störungen, Kontrollen und Aufzeichnungen. Gleichen Sie die Angaben mit dem Antragsentwurf ab."
+  ],
+  "Zařazení zdroje, projekt, návody výrobců a plán údržby a kontrol.": [
+    "Source classification, design documents, manufacturers’ instructions and maintenance and inspection plan.",
+    "Einstufung der Quelle, Planungsunterlagen, Herstelleranleitungen sowie Wartungs- und Prüfplan."
+  ],
+  "Vyznačte změny oproti schválenému provozu": [
+    "Mark changes from the approved operating conditions",
+    "Abweichungen vom genehmigten Betrieb kennzeichnen"
+  ],
+  "Aktualizace provozního řádu": [
+    "Updating operating rules",
+    "Aktualisierung der Betriebsordnung"
+  ],
+  "Při změně technologie porovnejte skutečný chod zařízení, odlučování a postup při poruše se schválenou verzí. Zjistěte, jak změnu promítnout do povolení.": [
+    "After a process change, compare actual operation, pollutant removal and fault procedures with the approved version. Check how the change should be reflected in the permit.",
+    "Vergleichen Sie bei technischen Änderungen den tatsächlichen Betrieb, die Abscheidung und das Vorgehen bei Störungen mit der genehmigten Fassung. Klären Sie, wie die Änderung in der Genehmigung zu berücksichtigen ist."
+  ],
+  "Podívejte se do sloupce C u svého zdroje": [
+    "Check column C for your source",
+    "Spalte C für Ihre Quelle prüfen"
+  ],
+  "Provozní řád zdroje": [
+    "Operating rules for a stationary source",
+    "Betriebsordnung für eine stationäre Quelle"
+  ],
+  "Vyhledejte v příloze správnou činnost, kapacitu a případné výjimky. Pokud si zařazením nejste jistí, připravte schéma zařízení a údaje o projektované kapacitě.": [
+    "Find the relevant activity, capacity and exemptions in the annex. If classification is unclear, prepare an equipment diagram and the design capacity figures.",
+    "Prüfen Sie in der Anlage die Tätigkeit, die Kapazität und mögliche Ausnahmen. Ist die Einstufung unklar, stellen Sie ein Anlagenschema und die Auslegungskapazität zusammen."
+  ],
+  "Dohodněte, které provozovny a zdroje emisí zahrnout": [
+    "Agree which sites and emission sources to include",
+    "Einbezogene Standorte und Emissionsquellen festlegen"
+  ],
+  "Uhlíková stopa organizace": [
+    "Organisational carbon footprint",
+    "CO₂-Fußabdruck eines Unternehmens"
+  ],
+  "Vypište zahrnuté provozy a období. Oddělte vlastní spotřebu paliv od nakoupené elektřiny a tepla. U dopravy, materiálů a dalších nepřímých emisí ověřte, jaké údaje odběratel očekává.": [
+    "List the sites and reporting period. Separate fuel use on site from purchased electricity and heat. Ask what information your customer expects on transport, materials and other indirect emissions.",
+    "Listen Sie die erfassten Standorte und den Zeitraum auf. Trennen Sie den eigenen Brennstoffverbrauch von zugekauftem Strom und Wärme. Klären Sie, welche Angaben Ihr Kunde zu Transport, Materialien und weiteren indirekten Emissionen erwartet."
+  ],
+  "Požadovanou metodiku, seznam provozoven, spotřeby paliv a energií a dostupné údaje o dalších činnostech.": [
+    "Required methodology, sites, fuel and energy consumption and available data on other activities.",
+    "Geforderte Methodik, Standorte, Brennstoff- und Energieverbrauch sowie verfügbare Daten zu weiteren Tätigkeiten."
+  ],
+  "Potvrďte jednotku výrobku a hranice výpočtu": [
+    "Confirm the product unit and system boundaries",
+    "Bezugsgröße des Produkts und Systemgrenzen klären"
+  ],
+  "Uhlíková stopa výrobku": [
+    "Product carbon footprint",
+    "CO₂-Fußabdruck eines Produkts"
+  ],
+  "Výrobek, jednotku, materiálovou bilanci, energie na výrobu, výtěžnost a požadavky odběratele.": [
+    "Product, unit, material balance, production energy use, yield and customer requirements.",
+    "Produkt, Bezugsgröße, Materialbilanz, Energieeinsatz in der Produktion, Ausbeute und Kundenanforderungen."
+  ],
+  "Upřesněte si s odběratelem, co má výpočet zahrnout": [
+    "Agree the scope of the calculation with your customer",
+    "Bilanzumfang mit dem Kunden abstimmen"
+  ],
+  "Uhlíková stopa pro odběratele": [
+    "Carbon footprint for a customer",
+    "CO₂-Fußabdruck für eine Kundenanfrage"
+  ],
+  "Potvrďte s odběratelem období, hranice výpočtu, jednotku a požadovanou metodiku. U výrobku si ujasněte, které fáze životního cyklu zahrnout.": [
+    "Confirm the period, boundaries, unit and methodology with the customer. For a product, agree which life cycle stages to include.",
+    "Stimmen Sie Zeitraum, Systemgrenzen, Bezugsgröße und Methodik mit dem Kunden ab. Klären Sie bei Produkten die einzubeziehenden Lebenszyklusphasen."
+  ],
+  "Zadání odběratele, přehled energií a paliv, výroby, materiálů a dopravy v požadovaném rozsahu.": [
+    "Customer brief and the required data on energy, fuels, production, materials and transport.",
+    "Anforderungen des Kunden und die gewünschten Angaben zu Energie, Brennstoffen, Produktion, Materialien und Transport."
+  ],
+  "Vycházejte ze schváleného monitorovacího plánu": [
+    "Start with the approved monitoring plan",
+    "Genehmigten Überwachungsplan zugrunde legen"
+  ],
+  "Emisní data pro EU ETS": [
+    "Emissions data for the EU ETS",
+    "Emissionsdaten für das EU-EHS"
+  ],
+  "Pro zařízení v režimu EU ETS je při vykazování klíčový schválený monitorovací plán. Hlášení do ISPOP má odlišné zadání.": [
+    "For an installation covered by the EU ETS, the approved monitoring plan is the basis for reporting. ISPOP reports have different requirements.",
+    "Bei Anlagen im EU-Emissionshandel ist der genehmigte Überwachungsplan für die Berichterstattung maßgeblich. Für ISPOP-Meldungen gelten andere Anforderungen."
+  ],
+  "Porovnejte používaná paliva, zdrojové toky a měřidla s plánem. Ujasněte si, zda potřebujete zpracovat výpočet, nebo zajistit nezávislé ověření.": [
+    "Check fuels, source streams and meters against the plan. Establish whether you need calculations or independent verification.",
+    "Gleichen Sie Brennstoffe, Stoffströme und Messgeräte mit dem Plan ab. Klären Sie, ob Sie eine Berechnung oder eine unabhängige Prüfung benötigen."
+  ],
+  "Monitorovací plán, evidence spotřeb a podklady k použitým faktorům za vykazované období.": [
+    "Monitoring plan, consumption records and documentation of the factors used for the reporting period.",
+    "Überwachungsplan, Verbrauchsaufzeichnungen und Nachweise der im Berichtszeitraum verwendeten Faktoren."
+  ],
+  "Zkontrolujeme vstupní data a připravíme výpočty. Nezávislé akreditované ověření EU ETS nezajišťujeme.": [
+    "We can check your input data and prepare calculations. We do not provide independent accredited verification under the EU ETS.",
+    "Wir prüfen die Ausgangsdaten und erstellen die Berechnungen. Eine unabhängige Verifizierung durch eine akkreditierte Prüfstelle im EU-Emissionshandel bieten wir nicht an."
+  ],
+  "Nezávislé ověření EU ETS": [
+    "Independent EU ETS verification",
+    "Unabhängige Prüfung im EU-Emissionshandel"
+  ],
+  "Obraťte se na akreditovaného ověřovatele pro Vaši činnost": [
+    "Contact a verifier accredited for your activity",
+    "Eine für Ihre Tätigkeit akkreditierte Prüfstelle kontaktieren"
+  ],
+  "Zpracování výpočtu emisí a nezávislé ověření výkazu jsou dvě různé služby.": [
+    "Calculating emissions and independently verifying an emissions report are separate services.",
+    "Die Berechnung der Emissionen und die unabhängige Prüfung des Emissionsberichts sind getrennte Leistungen."
+  ],
+  "V registru akreditovaných subjektů ověřte, že rozsah akreditace pokrývá Vaši činnost. Dohodněte s ověřovatelem termín a způsob předání výkazu a záznamů.": [
+    "Check the accreditation register to confirm that the verifier’s scope includes your activity. Agree when and how to provide the report and records.",
+    "Prüfen Sie im Akkreditierungsverzeichnis, ob der Geltungsbereich Ihre Tätigkeit umfasst. Vereinbaren Sie mit der Prüfstelle, wann und wie Sie Bericht und Aufzeichnungen übergeben."
+  ],
+  "Monitorovací plán, výkaz emisí, údaje o zařízení a podklady k výpočtu.": [
+    "Monitoring plan, emissions report, installation details and records supporting the calculation.",
+    "Überwachungsplan, Emissionsbericht, Anlagendaten und Berechnungsunterlagen."
+  ],
+  "Nezávislé akreditované ověření EU ETS neposkytujeme. Pokud potřebujete připravit výpočet, vraťte se k volbě podkladů pro EU ETS.": [
+    "We do not offer independent accredited EU ETS verification. If you need help with the calculation, return to the EU ETS data option.",
+    "Wir bieten keine unabhängige akkreditierte Verifizierung im EU-Emissionshandel an. Benötigen Sie eine Berechnung, wählen Sie die Option für EU-EHS-Emissionsdaten."
+  ],
+  "Změnu s možným vlivem na životní prostředí ohlaste úřadu": [
+    "Notify the authority of changes that could affect the environment",
+    "Änderungen mit möglichen Umweltauswirkungen der Behörde melden"
+  ],
+  "Připravíme popis změny a podle rozsahu také žádost o změnu integrovaného povolení.": [
+    "We will describe the change and, depending on its scope, prepare an application to amend the integrated permit.",
+    "Wir beschreiben die Änderung und erstellen je nach Umfang auch den Antrag auf Änderung der integrierten Genehmigung."
+  ],
+  "Změna zařízení s integrovaným povolením": [
+    "Changes to an installation with an integrated permit",
+    "Änderung einer Anlage mit integrierter Genehmigung"
+  ],
+  "Plánovanou změnu, která může mít důsledky pro životní prostředí, hlásí provozovatel úřadu. Ten posoudí význam změny a potřebu upravit integrované povolení.": [
+    "The operator notifies the authority of a planned change that could affect the environment. The authority assesses its significance and whether the integrated permit must be amended.",
+    "Der Betreiber meldet der Behörde geplante Änderungen, die sich auf die Umwelt auswirken könnten. Die Behörde beurteilt deren Bedeutung und die Notwendigkeit einer Genehmigungsänderung."
+  ],
+  "Před změnou popište, jak se liší stávající a budoucí kapacita, spotřeba, emise, nakládání s odpady a vodami. S úřadem vyjasněte další postup.": [
+    "Before making the change, compare current and proposed capacity, consumption, emissions, waste and water management. Agree the next steps with the authority.",
+    "Vergleichen Sie vor der Änderung Kapazität, Verbrauch, Emissionen, Abfall- und Wasserwirtschaft im bisherigen und geplanten Zustand. Klären Sie das weitere Vorgehen mit der Behörde."
+  ],
+  "Platné integrované povolení včetně změn, schéma a srovnání obou stavů.": [
+    "Current integrated permit with amendments, a diagram and a comparison of both configurations.",
+    "Geltende integrierte Genehmigung mit Änderungen, Anlagenschema und Vergleich beider Zustände."
+  ],
+  "Plnění podmínek integrovaného povolení": [
+    "Compliance with integrated permit conditions",
+    "Einhaltung der Auflagen der integrierten Genehmigung"
+  ],
+  "Ke každé podmínce přiřaďte doklad a termín": [
+    "Match each condition to a record and a deadline",
+    "Jeder Auflage einen Nachweis und eine Frist zuordnen"
+  ],
+  "Jako provozovatel předávejte úřadu každý rok elektronickou zprávu o plnění podmínek. Rozsah stanoví integrované povolení. Vycházejte z jeho aktuálního znění včetně změn.": [
+    "As the operator, submit an electronic compliance report to the authority every year. The integrated permit sets the scope. Use the current version including all amendments.",
+    "Als Betreiber reichen Sie jährlich einen elektronischen Bericht über die Einhaltung der Auflagen bei der Behörde ein. Verwenden Sie für den Berichtsumfang die geltende integrierte Genehmigung einschließlich aller Änderungen."
+  ],
+  "Rozdělte podmínky podle zařízení a oblastí. K požadovaným měřením připojte protokoly a k hlášením potvrzení o podání. U chybějících záznamů zjistěte, jaké období nepokrývají, a projednejte další postup s příslušným úřadem.": [
+    "Group conditions by installation and topic. Attach test reports for required measurements and submission receipts for filings. Identify gaps in the records by period and discuss how to proceed with the competent authority.",
+    "Ordnen Sie die Auflagen nach Anlagen und Themen. Fügen Sie zu den geforderten Messungen die Berichte und zu den Meldungen die Eingangsbestätigungen bei. Ermitteln Sie bei Lücken die betroffenen Zeiträume und besprechen Sie die nächsten Schritte mit der zuständigen Behörde."
+  ],
+  "Úplné znění povolení, zprávu za minulé období, přehled monitorování a změny v provozu.": [
+    "Full permit, previous compliance report, monitoring summary and operational changes.",
+    "Vollständiger Genehmigungstext, letzter Bericht, Übersicht der Überwachung und betriebliche Änderungen."
+  ],
+  "Projdeme jednotlivé podmínky a pomůžeme s podklady ke splnění povinností.": [
+    "We will review each condition and help compile the supporting documents.",
+    "Wir gehen die Auflagen mit Ihnen durch und helfen beim Zusammenstellen der Nachweise."
+  ],
+  "Porovnejte kapacitu zařízení s hranicí pro Vaši činnost": [
+    "Compare capacity with the threshold for your activity",
+    "Anlagenkapazität mit dem Schwellenwert Ihrer Tätigkeit vergleichen"
+  ],
+  "Prověříme činnosti v areálu a pomůžeme Vám s žádostí o integrované povolení.": [
+    "We will review the activities on site and help with the integrated permit application.",
+    "Wir prüfen die Tätigkeiten am Standort und unterstützen Sie beim Antrag auf integrierte Genehmigung."
+  ],
+  "Spadá zařízení pod integrované povolování?": [
+    "Does the installation need an integrated permit?",
+    "Benötigt die Anlage eine integrierte Genehmigung?"
+  ],
+  "Rozhodují činnosti vymezené v příloze č. 1 zákona o integrované prevenci a případné kapacitní hranice. U více činností se uplatňují i pravidla pro sčítání.": [
+    "Check the activities in Annex 1 to the Integrated Pollution Prevention Act and any capacity thresholds. Aggregation rules may apply where there are several activities.",
+    "Maßgeblich sind die Tätigkeiten in Anlage 1 des tschechischen Gesetzes über die integrierte Vermeidung der Umweltverschmutzung und die jeweiligen Kapazitätsschwellen. Bei mehreren Tätigkeiten sind auch die Regeln zur Zusammenrechnung zu beachten."
+  ],
+  "Porovnejte činnosti a projektované kapacity v jednotkách dané položky. Do popisu zahrňte i technicky související procesy.": [
+    "Compare activities and design capacities in the units specified for each entry. Describe technically connected processes as well.",
+    "Vergleichen Sie Tätigkeiten und Auslegungskapazitäten in den Einheiten des jeweiligen Eintrags. Beschreiben Sie auch technisch verbundene Verfahren."
+  ],
+  "Umístění, seznam linek, technologické vazby, projektované výkony a povolení, pokud už byla vydána.": [
+    "Location, production lines, process connections, design capacities and any permits already issued.",
+    "Standort, Produktionslinien, technische Zusammenhänge, Auslegungskapazitäten und bereits erteilte Genehmigungen."
+  ]
+}

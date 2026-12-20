@@ -1,0 +1,114 @@
+{
+  "Tabulková vzdálenost je u tohoto kódu uvedena jen pro obalovnu a mísírnu živic. Ověřte druh činnosti, případný souběh a jiné podmínky umístění.": [
+    "For this code the table gives a distance only for asphalt coating and bituminous mixing plants. Check the type of activity, concurrent activities and other siting conditions.",
+    "Bei diesem Code nennt die Tabelle einen Abstand nur für Asphaltaufbereitungs- und Bitumenmischanlagen. Prüfen Sie die Tätigkeit, etwaige weitere Tätigkeiten und andere Standortbedingungen."
+  ],
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 50 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.1. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 50 mg/m³. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.1. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 50 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 3.3.1. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. U NOₓ porovnáno s přísnější tabulkou 2.3.2. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.3.1. Dry gas at standard conditions, reference O₂ 15%. The NOₓ value has been compared with the stricter Table 2.3.2. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.3.1. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Für NOₓ erfolgte ein Abgleich mit der strengeren Tabelle 2.3.2. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 3.3.1. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. Pod 70 % zatížení se tabulkový limit NOₓ neuplatní.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.3.1. Dry gas at standard conditions, reference O₂ 15%. The tabulated NOₓ limit does not apply below 70% load. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.3.1. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Bei weniger als 70 % Last gilt der NOₓ-Grenzwert der Tabelle nicht. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Příloha č. 2, tabulka 2.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. Pod 70 % zatížení se tabulkový limit NOₓ neuplatní.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.3.2. Dry gas at standard conditions, reference O₂ 15%. The tabulated NOₓ limit does not apply below 70% load. Check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 2.3.2. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Bei weniger als 70 % Last gilt der NOₓ-Grenzwert der Tabelle nicht. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Suchý plyn za normálních podmínek, O₂ 11 % (odpadní oleje 3 %). TZL 10, NOₓ 400, SO₂ 50, TOC 10, HCl 10, HF 1 a CO 50. Při jednorázovém měření látek z tabulky 1.1 platí hodnoty denních průměrů.": [
+    "Dry gas at standard conditions, O₂ 11% (waste oils 3%). Dust 10, NOₓ 400, SO₂ 50, TOC 10, HCl 10, HF 1 and CO 50. For individual measurements of the pollutants in Table 1.1, the daily average limits apply.",
+    "Trockenes Gas im Normzustand, O₂ 11 % (Altöle 3 %). Staub 10, NOₓ 400, SO₂ 50, TOC 10, HCl 10, HF 1 und CO 50. Für Einzelmessungen der Stoffe aus Tabelle 1.1 gelten die Grenzwerte für Tagesmittel."
+  ],
+  "TZL 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4. U zvolené výjimky se půlhodinové NOₓ neuplatní. CO 100 pro 100 % půlhodinových nebo 150 pro nejméně 95 % desetiminutových průměrů: vyhodnocení podle § 9, u fluidního lože ověřte povolení.": [
+    "Dust 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4. The selected exemption excludes half-hourly NOₓ limits. CO: 100 for all half-hourly averages or 150 for at least 95% of ten-minute averages. Assess under Section 9; for fluidised beds check the permit.",
+    "Staub 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4. Bei der gewählten Ausnahme entfallen die NOₓ-Halbstundengrenzwerte. CO: 100 für alle Halbstundenmittel oder 150 für mindestens 95 % der Zehnminutenmittel. Auswertung nach § 9, bei Wirbelschichtfeuerung Genehmigung prüfen."
+  ],
+  "Pro TZL, NOₓ, SO₂, TOC, HCl a HF se denní limit určuje vážením limitů podle objemů spalin z odpadu a paliva. Potřebujete oba objemy, výhřevnost, vztažný kyslík a nejnižší použitelný limit pro palivo podle bodu 2.2. Pro kovy a PCDD/F použijte suchý plyn za normálních podmínek, O₂ 6 % pro pevná a 3 % pro kapalná paliva. Cd + Tl 0,05, Hg 0,05 a součet Sb, As, Pb, Cr, Co, Cu, Mn, Ni a V 0,5 mg/m³ včetně sloučenin. PCDD/F 0,1 ng TEQ/m³.": [
+    "For dust, NOₓ, SO₂, TOC, HCl and HF, weight the limits by the volumes of flue gas from waste and fuel to derive the daily limit. You need both volumes, the net calorific value, reference oxygen and the lowest applicable fuel limit under point 2.2. For metals and PCDD/F use dry gas at standard conditions, O₂ 6% for solid and 3% for liquid fuels. Cd + Tl 0.05, Hg 0.05 and the sum of Sb, As, Pb, Cr, Co, Cu, Mn, Ni and V 0.5 mg/m³, including compounds. PCDD/F 0.1 ng TEQ/m³.",
+    "Für Staub, NOₓ, SO₂, TOC, HCl und HF ergibt sich der Tagesgrenzwert durch Gewichtung der Grenzwerte nach den Abgasvolumina aus Abfall und Brennstoff. Sie benötigen beide Volumina, Heizwert, Bezugssauerstoff und den niedrigsten anwendbaren Brennstoffgrenzwert nach Nr. 2.2. Für Metalle und PCDD/F gilt trockenes Gas im Normzustand, O₂ 6 % für feste und 3 % für flüssige Brennstoffe. Cd + Tl 0,05, Hg 0,05 und die Summe aus Sb, As, Pb, Cr, Co, Cu, Mn, Ni und V 0,5 mg/m³ einschließlich Verbindungen. PCDD/F 0,1 ng TEQ/m³."
+  ],
+  "Průměry bez přepočtu na referenční kyslík: Cd + Tl včetně sloučenin 0,05 mg/m³, Hg včetně sloučenin 0,05 mg/m³ a PCDD/F 0,1 ng TEQ/m³. NOₓ, CO, TZL, TOC, HCl, HF a SO₂ vyhledejte v rozhodnutí.": [
+    "Averages without correction to reference oxygen: Cd + Tl including compounds 0.05 mg/m³, Hg including compounds 0.05 mg/m³ and PCDD/F 0.1 ng TEQ/m³. For NOₓ, CO, dust, TOC, HCl, HF and SO₂ consult the decision.",
+    "Mittelwerte ohne Umrechnung auf Bezugssauerstoff: Cd + Tl einschließlich Verbindungen 0,05 mg/m³, Hg einschließlich Verbindungen 0,05 mg/m³ und PCDD/F 0,1 ng TEQ/m³. Angaben zu NOₓ, CO, Staub, TOC, HCl, HF und SO₂ finden Sie im Bescheid."
+  ],
+  "Chlor a plynné anorganické sloučeniny jako Cl: tok nepřekračuje 4 t/rok. Toto porovnání nevylučuje jinou podmínku ani povinnost podle povolení. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Chlorine and gaseous inorganic compounds expressed as Cl: mass flow does not exceed 4 t/year. Other conditions or permit obligations may still apply. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Chlor und gasförmige anorganische Verbindungen als Cl: Der Massenstrom überschreitet 4 t/Jahr nicht. Weitere Bedingungen oder Pflichten aus der Genehmigung können dennoch gelten. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Oxid siřičitý (SO₂): tok nepřekračuje 1000 t/rok. Toto porovnání nevylučuje jinou podmínku ani povinnost podle povolení. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Sulphur dioxide (SO₂): mass flow does not exceed 1000 t/year. Other conditions or permit obligations may still apply. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Schwefeldioxid (SO₂): Der Massenstrom überschreitet 1000 t/Jahr nicht. Weitere Bedingungen oder Pflichten aus der Genehmigung können dennoch gelten. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Oxidy dusíku vyjádřené jako NO₂: tok nepřekračuje 200 t/rok. Toto porovnání nevylučuje jinou podmínku ani povinnost podle povolení. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Nitrogen oxides expressed as NO₂: mass flow does not exceed 200 t/year. Other conditions or permit obligations may still apply. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Stickstoffoxide als NO₂: Der Massenstrom überschreitet 200 t/Jahr nicht. Weitere Bedingungen oder Pflichten aus der Genehmigung können dennoch gelten. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Oxid uhelnatý (CO): tok nepřekračuje 50 t/rok. Toto porovnání nevylučuje jinou podmínku ani povinnost podle povolení. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Carbon monoxide (CO): mass flow does not exceed 50 t/year. Other conditions or permit obligations may still apply. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Kohlenmonoxid (CO): Der Massenstrom überschreitet 50 t/Jahr nicht. Weitere Bedingungen oder Pflichten aus der Genehmigung können dennoch gelten. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Lázně s projektovaným objemem celkem nad 30 m³ bez oplachu. U kyseliny sírové ověřte samostatně také limit H₂SO₄ 2 mg/m³. Vyberte jednu látku a jeden výduch. Pokud podmínky nesplňujete, zvolte poslední možnost.": [
+    "Baths with a total design volume above 30 m³ excluding rinsing. For sulphuric acid also check the separate H₂SO₄ limit of 2 mg/m³. Select one pollutant and one outlet. If the conditions do not apply, choose the last option.",
+    "Bäder mit einem gesamten Auslegungsvolumen über 30 m³ ohne Spülbäder. Prüfen Sie bei Schwefelsäure auch den gesonderten H₂SO₄-Grenzwert von 2 mg/m³. Wählen Sie einen Stoff und einen Auslass. Treffen die Bedingungen nicht zu, wählen Sie die letzte Option."
+  ],
+  "Používejte linky umožňující odprašování a při vrtání pro odstřel odsávejte a odlučujte prach. Na pásy patří skrápěné kamenivo. Na nezakrytých a neodsávaných výsypkách omezte volný pád na 2 m, u frakce 0/2 mm na 1 m. Prašné úsypy nevracejte do drcení a třídění. Frakci 0/2 mm skladujte v silech či boxech uzavřených alespoň ze tří stran. Nákladní vozy před výjezdem z lomu očistěte tlakovou vodou nebo otřesem.": [
+    "Use crushing lines that allow dust collection equipment to be fitted. Extract and separate dust during blast-hole drilling. Convey only water-sprayed aggregate on belts. At uncovered discharge points without extraction limit free fall to 2 m, or 1 m for the 0/2 mm fraction. Do not return dusty spillage to crushing or screening. Store the 0/2 mm fraction in silos or bays enclosed on at least three sides. Clean trucks with pressurised water or by shaking before they leave the quarry.",
+    "Verwenden Sie Brechanlagen, die sich mit einer Entstaubung ausrüsten lassen. Saugen Sie beim Sprenglochbohren den Staub ab und scheiden Sie ihn ab. Fördern Sie auf Bändern nur mit Wasser besprühtes Gestein. Begrenzen Sie die freie Fallhöhe an offenen Abwurfstellen ohne Absaugung auf 2 m, für die Körnung 0/2 mm auf 1 m. Führen Sie staubiges Streugut nicht in die Brech- und Siebanlage zurück. Lagern Sie die Körnung 0/2 mm in Silos oder auf mindestens drei Seiten geschlossenen Boxen. Reinigen Sie Lkw vor der Ausfahrt aus dem Steinbruch mit Druckwasser oder durch Abrütteln."
+  ],
+  "Pro těžbu a zpracování takového kameniva platí další podmínky bodu 4.5. Ověřte původ a složení materiálu.": [
+    "Additional conditions in point 4.5 apply to extraction and processing of this aggregate. Check its origin and composition.",
+    "Für Abbau und Verarbeitung dieser Gesteinskörnung gelten zusätzliche Bedingungen nach Nr. 4.5. Prüfen Sie Herkunft und Zusammensetzung."
+  ],
+  "Řezání polymerů laserem nebo odporovým drátem samo neprokazuje mechanické zpracování od 1 000 t vstupu za rok. Ověřte samostatně charakter operace a podmínky bodu 5.1.4. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Laser or hot-wire cutting of polymers alone does not establish mechanical processing with an annual input of at least 1,000 t. Check the nature of the operation and the conditions in point 5.1.4 separately. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Das Schneiden von Polymeren mit Laser oder Widerstandsdraht allein belegt keine mechanische Verarbeitung ab 1 000 t Einsatzmaterial pro Jahr. Prüfen Sie die Art des Vorgangs und die Bedingungen unter Nr. 5.1.4 gesondert. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Rozlište koncentraci kyselého odpadu od rozkladu a kalcinace. Rozsah kontinuálního měření ověřte v povolení.": [
+    "Distinguish concentration of acidic waste from decomposition and calcination. Check the permit for the scope of continuous monitoring.",
+    "Unterscheiden Sie die Aufkonzentrierung saurer Abfälle von Aufschluss und Kalzinierung. Prüfen Sie den Umfang der kontinuierlichen Messung in der Genehmigung."
+  ],
+  "Souhrnný tok zvolené skupiny je pod hranicí pro koncentraci. V bilanci podle bodu 2.1 vyhodnoťte fugitivní podíl. Další skupiny látek posuďte samostatně.": [
+    "Total mass flow for this group is below the threshold for the concentration limit. Assess fugitive emissions as a share of the balance under point 2.1. Check other substance groups separately.",
+    "Der Gesamtmassenstrom dieser Gruppe liegt unter der Schwelle für den Konzentrationsgrenzwert. Ermitteln Sie den diffusen Anteil in der Bilanz nach Nr. 2.1. Prüfen Sie weitere Stoffgruppen gesondert."
+  ],
+  "U samostatných karoserií na podvozku zkontrolujte zvláštní řádek bodu 4.7.": [
+    "For separate vehicle bodies on a chassis check the special row in point 4.7.",
+    "Prüfen Sie für separate Karosserien auf einem Fahrgestell die besondere Zeile unter Nr. 4.7."
+  ],
+  "Bod 4.7. Zahrňte všechny předepsané fáze a plochu podle způsobu lakování včetně připojených dílů. U karoserií upevněných na podvozek ověřte zvláštní řádek nad 3 500 kusů.": [
+    "Point 4.7. Include all required stages and the surface area for the coating method, including attached parts. For bodies mounted on a chassis check the separate row above 3,500 units.",
+    "Nr. 4.7. Berücksichtigen Sie sämtliche vorgeschriebenen Phasen und die Fläche je nach Lackierverfahren einschließlich Anbauteilen. Prüfen Sie bei Karosserien auf einem Fahrgestell die besondere Zeile für mehr als 3 500 Stück."
+  ],
+  "Před plněním ověřte funkci parotěsného vracení par do cisterny. Bez funkčního systému plnění nezahajujte. Roční ztráty při plnění musí být pod 0,01 % hmotnosti ročního obratu benzinu.": [
+    "Before filling, check that the vapour-tight return system to the tanker works. Do not start filling if it does not. Annual filling losses must be below 0.01% by mass of annual petrol throughput.",
+    "Prüfen Sie vor der Befüllung die Funktion der gasdichten Gaspendelung zum Tankwagen. Ohne funktionsfähiges System dürfen Sie die Befüllung nicht beginnen. Die jährlichen Befüllverluste müssen unter 0,01 % der jährlich umgeschlagenen Benzinmasse liegen."
+  ],
+  "Pro stáčení z cisterny platí bod 5, pro kontrolu rekuperace při tankování body 6.1 a 6.2. U stanice s oběma činnostmi prověřte každou zvlášť.": [
+    "Point 5 covers unloading from tankers. Points 6.1 and 6.2 cover vapour recovery checks during vehicle refuelling. Assess each operation separately at stations doing both.",
+    "Nr. 5 gilt für die Entladung des Tankwagens, Nr. 6.1 und 6.2 für die Kontrolle der Gasrückführung beim Betanken von Fahrzeugen. Prüfen Sie an Tankstellen mit beiden Vorgängen jeden gesondert."
+  ],
+  "Výchozí řádek tabulky 3.1.2 pro zemní plyn. Normální stavové podmínky, suchý plyn, 3 % O₂. Poznámka k tabulce připouští pro NOₓ 200 mg/m³ pouze při doložení technické nedosažitelnosti nižšího limitu s nízkoemisním hořákem. Ověřte ji s úřadem. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Natural gas, Table 3.1.2. Dry gas at standard conditions, 3% O₂. The table note permits 200 mg/m³ for NOₓ only if technical inability to meet the lower limit with a low-emission burner is demonstrated. Check this with the authority. Compare with the current permit for this pollutant and outlet.",
+    "Erdgas, Tabelle 3.1.2. Trockenes Gas im Normzustand, 3 % O₂. Laut Tabellenanmerkung sind 200 mg/m³ für NOₓ nur zulässig, wenn nachweislich auch mit einem emissionsarmen Brenner der niedrigere Grenzwert technisch nicht erreichbar ist. Klären Sie dies mit der Behörde und vergleichen Sie den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Výchozí řádek tabulky 3.1.1 pro zemní plyn. Normální stavové podmínky, suchý plyn, 3 % O₂. Poznámka k tabulce připouští pro NOₓ 200 mg/m³ pouze při doložení technické nedosažitelnosti nižšího limitu s nízkoemisním hořákem. Ověřte ji s úřadem. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Natural gas, Table 3.1.1. Dry gas at standard conditions, 3% O₂. The table note permits 200 mg/m³ for NOₓ only if technical inability to meet the lower limit with a low-emission burner is demonstrated. Check this with the authority. Compare with the current permit for this pollutant and outlet.",
+    "Erdgas, Tabelle 3.1.1. Trockenes Gas im Normzustand, 3 % O₂. Laut Tabellenanmerkung sind 200 mg/m³ für NOₓ nur zulässig, wenn nachweislich auch mit einem emissionsarmen Brenner der niedrigere Grenzwert technisch nicht erreichbar ist. Klären Sie dies mit der Behörde und vergleichen Sie den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Výchozí řádek pro plynový olej podle tabulky 3.2.1. Normální stavové podmínky, suchý plyn, 5 % O₂. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Gas oil, Table 3.2.1. Dry gas at standard conditions, 5% O₂. Compare with the current permit for this pollutant and outlet.",
+    "Gasöl, Tabelle 3.2.1. Trockenes Gas im Normzustand, 5 % O₂. Vergleichen Sie den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Parametr podle tabulky: součinitel přebytku vzduchu λ nebo koncentrace kyslíku": [
+    "Parameter in the table: excess air ratio λ or oxygen concentration",
+    "Tabellenparameter: Luftüberschusszahl λ oder Sauerstoffkonzentration"
+  ],
+  "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 4.1.1. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
+    "Assess one pollutant and one outlet at a time. Compare the permit with Annex 8, Part II, point 4.1.1. Also check the conditions and notes for the applicable table.",
+    "Prüfen Sie jeweils einen Stoff und einen Auslass. Vergleichen Sie die Genehmigung mit Anlage 8 Teil II Nr. 4.1.1. Beachten Sie auch die Bedingungen und Anmerkungen zur jeweiligen Tabelle."
+  ]
+}

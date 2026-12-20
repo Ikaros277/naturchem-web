@@ -1,0 +1,30 @@
+{
+  "Pro zadané datum není úplný přehled ověřený": [
+    "The full set of rules has not been verified for that date",
+    "Für dieses Datum sind die Vorschriften noch nicht vollständig geprüft"
+  ],
+  "Četnost měření, provozní parametry a další povinnosti je třeba posoudit podle předpisů účinných k tomuto dni.": [
+    "Assess the measurement frequency, operating parameters and other obligations under the rules in force on that date.",
+    "Prüfen Sie Messhäufigkeit, Betriebsparameter und weitere Pflichten anhand der an diesem Tag geltenden Vorschriften."
+  ],
+  "Doplňte projektovanou spotřebu organických rozpouštědel. Teprve pak lze zvolit výchozí interval pro TZL.": [
+    "Enter the design consumption of organic solvents to determine the standard interval for dust measurements.",
+    "Geben Sie den Auslegungsverbrauch an organischen Lösemitteln an, um den Regelturnus für Staubmessungen zu bestimmen."
+  ],
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Doplňte projektovaný tepelný výkon. Jmenovitý tepelný příkon jej v této větvi nenahrazuje.": [
+    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. Check exemptions and any continuous monitoring requirement before choosing an interval. Enter the design thermal output. Rated thermal input cannot replace it here.",
+    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Prüfen Sie vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die ausgelegte Wärmeleistung an. Die Feuerungswärmeleistung ist hier kein Ersatz."
+  ],
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Doplňte příslušnou projektovanou roční kapacitu. Bez ní nelze zvolit režim.": [
+    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. Check exemptions and any continuous monitoring requirement before choosing an interval. Enter the applicable annual design capacity to determine the regime.",
+    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Prüfen Sie vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die jährliche Auslegungskapazität an, um die Regelung zu bestimmen."
+  ],
+  "Doplňte kapacitu tavení": [
+    "Enter the melting capacity",
+    "Schmelzkapazität angeben"
+  ],
+  "Rozhoduje celková roční kapacita tavení z projektu. Hranice mezi body 4.2.1 a 4.2.2 je 150 t/rok.": [
+    "Use total annual design melting capacity. The threshold between points 4.2.1 and 4.2.2 is 150 t/year.",
+    "Maßgeblich ist die gesamte jährliche Schmelzkapazität laut Planung. Die Schwelle zwischen Nr. 4.2.1 und 4.2.2 beträgt 150 t/Jahr."
+  ]
+}

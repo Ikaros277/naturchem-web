@@ -76,7 +76,7 @@ Ilustrace s vymyšlenými čísly, která neslouží k výpočtu poplatku: lakov
 
 ## Oprava jednoho výstupu
 
-Zjistíte-li chybu po podání, určete její příčinu a rozsah. Chyba v emisní bilanci se projeví v SPE i v poplatku, ověřte tedy oba výstupy. Postup podle stavu hlášení v ISPOP popisují články [ISPOP vrátil SPE k doplnění](/poradna/ispop-spe-vraceno-k-doplneni/) a [IRZ a SPE: dvě různá hlášení v ISPOP](/poradna/irz-a-spe-dve-hlaseni-v-ispop/). Termíny na celý rok shrnuje [kalendář povinností podnikového ekologa](/poradna/kalendar-povinnosti-podnikoveho-ekologa/).
+Zjistíte-li chybu po podání, určete její příčinu a rozsah. Chyba v emisní bilanci může ovlivnit oba výstupy, ověřte proto oba. Podle [stanoviska MŽP](https://mzp.gov.cz/system/files/2026-02/OOO-Poplatky_stanovisko_aktualizace_2026-20260213.pdf#page=9) se opravné i dodatečné poplatkové přiznání podává přes ISPOP i při částce pod hranicí pro řádné přiznání. Postup podle stavu hlášení v ISPOP popisují články [ISPOP vrátil SPE k doplnění](/poradna/ispop-spe-vraceno-k-doplneni/) a [IRZ a SPE: dvě různá hlášení v ISPOP](/poradna/irz-a-spe-dve-hlaseni-v-ispop/). Termíny na celý rok shrnuje [kalendář povinností podnikového ekologa](/poradna/kalendar-povinnosti-podnikoveho-ekologa/).
 
 ## Jak Vám pomůžeme
 

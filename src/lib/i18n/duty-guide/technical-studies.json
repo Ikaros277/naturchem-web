@@ -1,0 +1,274 @@
+{
+  "U každé varianty popište, co už v areálu běží a co přibude. Uveďte látky, provozní dobu a počet jízd. U předběžných údajů označte, kdy je budete moci potvrdit.": [
+    "For each option, describe what is already operating on site and what will be added. Include pollutants, operating hours and vehicle trips. For estimates, indicate when you can confirm them.",
+    "Beschreiben Sie für jede Variante den Bestand und die geplanten Ergänzungen. Geben Sie Schadstoffe, Betriebszeiten und Fahrtenzahl an. Vermerken Sie bei vorläufigen Daten, wann Sie diese bestätigen können."
+  ],
+  "Spočítáme očekávaný hluk u okolních budov a porovnáme navržené varianty.": [
+    "We will predict noise levels at nearby buildings and compare the proposed options.",
+    "Wir berechnen die zu erwartenden Schallpegel an den umliegenden Gebäuden und vergleichen die Varianten."
+  ],
+  "U budoucího provozu lze hluk předem posoudit výpočtem. Při výběru zařízení záleží na umístění vůči chráněným prostorům, překážkách a souběhu s dalšími zdroji.": [
+    "Noise from a planned operation can be predicted by modelling. When selecting equipment, consider its position relative to protected areas, any obstacles and simultaneous operation of other sources.",
+    "Die Geräusche eines geplanten Betriebs lassen sich vorab berechnen. Bei der Gerätewahl zählen die Lage zu schutzbedürftigen Bereichen, Hindernisse und der gleichzeitige Betrieb anderer Quellen."
+  ],
+  "Situační plán, umístění a výšky zdrojů, technické listy, provozní doba a varianty.": [
+    "Site plan, source locations and heights, data sheets, operating hours and alternatives.",
+    "Lageplan, Standorte und Höhen der Quellen, Datenblätter, Betriebszeiten und Varianten."
+  ],
+  "Potřebné vstupy se liší podle toho, zda posuzujete stavbu, běžný provoz, dopravu nebo jejich kombinaci. U každé varianty záleží také na denním a nočním režimu.": [
+    "The inputs depend on whether the assessment covers construction, routine operation, traffic or a combination. Daytime and night-time conditions matter for each option.",
+    "Die erforderlichen Angaben hängen davon ab, ob Bauarbeiten, Regelbetrieb, Verkehr oder eine Kombination beurteilt werden. Bei jeder Variante zählen auch die Verhältnisse am Tag und in der Nacht."
+  ],
+  "Situace a řezy, výšky a umístění zdrojů, technické listy, provozní časy a doprava.": [
+    "Site plan and sections, source heights and locations, data sheets, operating times and traffic.",
+    "Lageplan und Schnitte, Höhen und Standorte der Quellen, Datenblätter, Betriebszeiten und Verkehr."
+  ],
+  "Ujasněte si, pro která řízení studii využijete": [
+    "Identify the procedures the study will support",
+    "Verwendungszweck der Studie in den jeweiligen Verfahren klären"
+  ],
+  "Zpracujeme rozptylovou studii jako přílohu Vašeho projektu. Dohodneme s Vámi vstupy i podobu výstupů pro navazující dokumentaci.": [
+    "We will prepare an air dispersion study as an annex to your project and agree the inputs and format of the results with you for use in subsequent documents.",
+    "Wir erstellen die Ausbreitungsrechnung als Anlage zu Ihrem Projekt und stimmen die Eingangsdaten und die Darstellung der Ergebnisse für die weiteren Unterlagen mit Ihnen ab."
+  ],
+  "Obě studie můžete zadat společně": [
+    "You can commission both studies together",
+    "Sie können beide Gutachten gemeinsam beauftragen"
+  ],
+  "Do výkresu vyznačte výduchy, hlučná zařízení a místa nakládky. Uveďte počet jízd ve dne, v noci a celkem za rok.": [
+    "Mark outlets, noisy equipment and loading areas on the plan. Give the number of daytime and night-time trips and the annual total.",
+    "Markieren Sie Auslässe, laute Anlagen und Verladestellen im Plan. Geben Sie die Zahl der Fahrten tagsüber, nachts und insgesamt pro Jahr an."
+  ],
+  "Pro první konzultaci stačí situační výkres, účel studií a termín. U předběžných údajů označte, co se ještě může změnit.": [
+    "For an initial discussion, a site plan, the purpose of the studies and the deadline are enough. Flag any provisional details that may change.",
+    "Für ein erstes Gespräch genügen Lageplan, Zweck der Gutachten und Termin. Kennzeichnen Sie vorläufige Angaben, die sich noch ändern können."
+  ],
+  "Pošlete nám jeden soubor podkladů. Projdeme s Vámi chybějící údaje a zpracujeme hlukovou i rozptylovou studii.": [
+    "Send us one set of documents. We will discuss any gaps with you and prepare both the noise and air dispersion studies.",
+    "Schicken Sie uns einen gemeinsamen Unterlagensatz. Wir klären offene Punkte mit Ihnen und erstellen das Schallgutachten und die Ausbreitungsrechnung."
+  ],
+  "Hluková a rozptylová studie pro společný projekt": [
+    "Noise and air dispersion studies for the same project",
+    "Schallgutachten und Ausbreitungsrechnung für dasselbe Vorhaben"
+  ],
+  "Určete, která zařízení mohou běžet současně": [
+    "Identify which units can run at the same time",
+    "Gleichzeitig betreibbare Anlagen ermitteln"
+  ],
+  "Zpracujeme hlukovou studii pro dohodnuté varianty projektu, včetně denního a nočního provozu podle zadání.": [
+    "We will prepare a noise study for the agreed project options, covering day and night operation as specified in the brief.",
+    "Wir erstellen das Schallgutachten für die vereinbarten Varianten und berücksichtigen den Tag- und Nachtbetrieb gemäß Auftrag."
+  ],
+  "Porovnejte varianty, dokud lze návrh upravit": [
+    "Compare options while the design can still be changed",
+    "Varianten vergleichen, solange sich die Planung noch anpassen lässt"
+  ],
+  "Spočítáme, jak se změna polohy zařízení nebo dopravy projeví v okolí.": [
+    "We will calculate the impact of relocating equipment or changing traffic patterns on the surrounding area.",
+    "Wir berechnen, wie sich eine Verlagerung der Anlagen oder Änderungen der Verkehrsführung auf die Umgebung auswirken."
+  ],
+  "Vyberte rozhodnutí, které má výpočet usnadnit. Například zda přesunout chlazení na jinou stranu haly, nebo změnit trasu zásobování.": [
+    "Identify the decision the calculation should support, such as moving the cooling unit to the other side of the building or changing the delivery route.",
+    "Legen Sie fest, welche Entscheidung die Berechnung erleichtern soll, etwa die Verlegung der Kühlung auf die andere Hallenseite oder eine andere Lieferroute."
+  ],
+  "Hluk technického zařízení nebo provozovny u domu": [
+    "Noise from equipment or business premises near your home",
+    "Geräusche technischer Anlagen oder eines Betriebs in Wohnhausnähe"
+  ],
+  "Vymezte, které části dokumentace chybí": [
+    "Identify missing sections of the documentation",
+    "Fehlende Teile der Unterlagen festlegen"
+  ],
+  "S hlavním zpracovatelem sladíme podklady a zpracujeme dohodnutou část dokumentace.": [
+    "We will coordinate the inputs with the lead consultant and prepare the agreed section.",
+    "Wir stimmen die Grundlagen mit dem federführenden Fachbüro ab und erstellen den vereinbarten Teil der Unterlagen."
+  ],
+  "Technické přílohy k dokumentaci": [
+    "Technical annexes",
+    "Technische Anlagen zur Dokumentation"
+  ],
+  "Potřebný obsah se liší podle stupně projektu a řízení. Pro oznámení záměru a pro dokumentaci EIA se může lišit i podrobnost hodnocení vlivů.": [
+    "The required content depends on the design stage and procedure. The depth of impact assessment may differ between the project notification and the EIA documentation.",
+    "Der erforderliche Inhalt richtet sich nach Planungsstand und Verfahren. Der Umfang der Folgenabschätzung kann sich bei der Vorhabenanzeige und den UVP-Unterlagen unterscheiden."
+  ],
+  "Vyznačte části, které má dodat náš tým. Přiložte zadání hlavního zpracovatele a uveďte, které varianty a podklady už byly odsouhlaseny.": [
+    "Mark the sections you want us to supply. Attach the lead consultant’s brief and indicate which options and inputs have already been agreed.",
+    "Kennzeichnen Sie die Teile, die wir liefern sollen. Fügen Sie die Aufgabenstellung des federführenden Büros bei und geben Sie an, welche Varianten und Grundlagen bereits abgestimmt sind."
+  ],
+  "Osnova dokumentace, případná výzva úřadu, verze projektu, požadovaný formát a termín.": [
+    "Document outline, any notice from the authority, project revision, required format and deadline.",
+    "Gliederung, etwaiges Schreiben der Behörde, Planungsstand, gewünschtes Format und Termin."
+  ],
+  "Prověřte souběh zdrojů hluku a dopravy v okolí záměru": [
+    "Check which noise sources and traffic movements coincide near the project",
+    "Gleichzeitige Geräuschquellen und Verkehr im Umfeld des Vorhabens prüfen"
+  ],
+  "Hluk plánovaného provozu v okolí": [
+    "Noise from a planned operation in the surrounding area",
+    "Geräuscheinwirkungen eines geplanten Betriebs auf die Umgebung"
+  ],
+  "V situaci vyznačte nejbližší obytné domy, polohy zdrojů a trasy dopravy. Rozlište denní a noční provoz, souběh zařízení a časy zásobování. U strojů přiložte dostupné údaje o akustickém výkonu.": [
+    "Mark the nearest homes, source locations and traffic routes on the site plan. Specify day and night operation, which units run together and delivery times. For machinery, attach any available sound power data.",
+    "Markieren Sie die nächsten Wohnhäuser, die Schallquellen und die Verkehrswege im Lageplan. Geben Sie Tag- und Nachtbetrieb, gleichzeitig laufende Anlagen und Lieferzeiten an. Fügen Sie verfügbare Schallleistungsdaten der Maschinen bei."
+  ],
+  "Posudek hodnotí zdroj, rozptylová studie jeho vliv na okolí": [
+    "The expert opinion assesses the source; the dispersion study assesses its impact on the surrounding area",
+    "Das Fachgutachten beurteilt die Quelle, die Ausbreitungsrechnung ihre Auswirkungen auf die Umgebung"
+  ],
+  "Projdeme požadavek úřadu a připravíme odborný posudek pro dané řízení.": [
+    "We will review the authority’s request and prepare an expert opinion for the procedure.",
+    "Wir prüfen die Anforderung der Behörde und erstellen das Fachgutachten für das Verfahren."
+  ],
+  "Odborný posudek k ochraně ovzduší": [
+    "Expert opinion on air pollution control",
+    "Fachgutachten zur Luftreinhaltung"
+  ],
+  "Které dokumenty budete potřebovat, záleží na typu řízení, zařazení zdroje a rozsahu změny.": [
+    "The documents required depend on the procedure, source classification and extent of the change.",
+    "Die erforderlichen Unterlagen richten sich nach dem Verfahren, der Einstufung der Quelle und dem Umfang der Änderung."
+  ],
+  "Ve výzvě úřadu ověřte přesný název dokumentu. V zadání rozlište stávající a projektovaný stav a uveďte všechny související zdroje.": [
+    "Check the exact document title in the authority’s notice. In the brief, distinguish the existing and proposed configurations and list all associated sources.",
+    "Prüfen Sie die genaue Bezeichnung des Dokuments im Behördenschreiben. Unterscheiden Sie in der Aufgabenstellung Bestand und Planung und führen Sie alle zugehörigen Quellen auf."
+  ],
+  "Požadavek úřadu, popis zařízení a odlučování, kapacita a bilance surovin.": [
+    "Authority’s request, description of the equipment and abatement system, capacity and raw material balance.",
+    "Anforderung der Behörde, Beschreibung von Anlage und Abscheidung, Kapazität und Rohstoffbilanz."
+  ],
+  "Připravte podklady pro zjišťovací řízení": [
+    "Prepare the documents for screening",
+    "Unterlagen für die Vorprüfung vorbereiten"
+  ],
+  "Prověříme kapacitu a umístění záměru a připravíme oznámení včetně potřebných odborných příloh.": [
+    "We will check project capacity and location and prepare the notification with the necessary technical annexes.",
+    "Wir prüfen die Kapazität und den Standort des Vorhabens und erstellen die Anzeige einschließlich der erforderlichen Fachanlagen."
+  ],
+  "Podlimitní záměr v chráněném území nebo ochranném pásmu": [
+    "Project below the threshold in a protected area or buffer zone",
+    "Vorhaben unterhalb des Schwellenwerts in einem Schutzgebiet oder seiner Schutzzone"
+  ],
+  "Podle odpovědí nový podlimitní záměr dosahuje alespoň 25 % příslušného limitu a leží v uvedeném území nebo pásmu. Podle § 4 odst. 1 písm. d) se ve zjišťovacím řízení rozhodne, zda bude potřeba další posouzení EIA.": [
+    "Your answers indicate that the new project reaches at least 25% of the relevant threshold and lies in the specified area or buffer zone. Under Section 4(1)(d), screening determines whether a full EIA is required.",
+    "Nach Ihren Angaben erreicht das neue Vorhaben unterhalb des Schwellenwerts mindestens 25 % des maßgeblichen Schwellenwerts und liegt im genannten Gebiet oder seiner Schutzzone. Nach § 4 Abs. 1 Buchst. d entscheidet die Vorprüfung, ob eine weitere UVP erforderlich ist."
+  ],
+  "Ověřte s příslušným úřadem zařazení a připravte oznámení podle § 6. Prověřte také možné vlivy na evropsky významné lokality a ptačí oblasti.": [
+    "Confirm the classification with the competent authority and prepare a notification under Section 6. Check potential effects on sites of Community importance and special protection areas for birds as well.",
+    "Klären Sie die Einstufung mit der zuständigen Behörde und bereiten Sie eine Anzeige nach § 6 vor. Prüfen Sie auch mögliche Auswirkungen auf Gebiete von gemeinschaftlicher Bedeutung und Vogelschutzgebiete."
+  ],
+  "Hluková studie jako subdodávka": [
+    "Subcontracted noise study",
+    "Schallgutachten im Unterauftrag"
+  ],
+  "Rozptylová studie pro Váš záměr": [
+    "Air dispersion study for your project",
+    "Ausbreitungsrechnung für Ihr Vorhaben"
+  ],
+  "Upřesníme s Vámi potřebné vstupy, posuzované varianty a rozsah rozptylové studie.": [
+    "We will agree the inputs, options to assess and scope of the air dispersion study with you.",
+    "Wir klären mit Ihnen die Eingangsdaten, die zu untersuchenden Varianten und den Umfang der Ausbreitungsrechnung."
+  ],
+  "Poptat rozptylovou studii": [
+    "Request an air dispersion study",
+    "Ausbreitungsrechnung anfragen"
+  ],
+  "Ověřte kód zdroje i druh řízení": [
+    "Check the source code and type of procedure",
+    "Quellenkennziffer und Verfahrensart prüfen"
+  ],
+  "Prověříme zadání a zpracujeme rozptylovou studii pro příslušný zdroj.": [
+    "We will check the brief and prepare an air dispersion study for the source in question.",
+    "Wir prüfen die Aufgabenstellung und erstellen die Ausbreitungsrechnung für die betreffende Quelle."
+  ],
+  "Rozptylová studie pro povolování zdroje": [
+    "Air dispersion study for source permitting",
+    "Ausbreitungsrechnung für die Genehmigung einer Quelle"
+  ],
+  "Výchozím údajem je označení ve sloupci A přílohy č. 2 zákona o ochraně ovzduší. Podle § 11 odst. 8 záleží také na konkrétním řízení, druhu emisí a zákonných výjimkách.": [
+    "Start with the marking in column A of Annex 2 to the Czech Air Protection Act. Under Section 11(8), the procedure, type of emissions and statutory exceptions also matter.",
+    "Ausgangspunkt ist die Kennzeichnung in Spalte A des Anhangs 2 zum tschechischen Luftreinhaltegesetz. Nach § 11 Abs. 8 sind auch das konkrete Verfahren, die Art der Emissionen und gesetzliche Ausnahmen maßgeblich."
+  ],
+  "Popis zdroje, kapacita, látky a emise, souřadnice, výšky a parametry výduchů, situace a dostupné stanovisko úřadu.": [
+    "Source description, capacity, pollutants and emissions, outlet coordinates, heights and specifications, site plan and any opinion from the authority.",
+    "Quellenbeschreibung, Kapazität, Schadstoffe und Emissionen, Koordinaten, Höhen und Kenndaten der Auslässe, Lageplan und vorliegende Stellungnahme der Behörde."
+  ],
+  "Porovnejte, jak se liší emise a jejich odvádění u jednotlivých variant": [
+    "Compare emissions and discharge arrangements for each option",
+    "Emissionen und Abgasführung der Varianten vergleichen"
+  ],
+  "Porovnáme varianty umístění a parametrů výduchů a vysvětlíme, jak se liší jejich vliv na ovzduší v okolí.": [
+    "We will compare alternative outlet locations and specifications and explain how their effects on local air quality differ.",
+    "Wir vergleichen Standorte und Kenndaten der Auslässe und erläutern die unterschiedlichen Auswirkungen auf die Luftqualität in der Umgebung."
+  ],
+  "Do situace zakreslete výduchy a okolní zástavbu. Pro každou variantu uveďte vypouštěné látky, předpokládané emise, výšku výduchů a dobu provozu.": [
+    "Mark outlets and nearby buildings on the site plan. For each option, list pollutants released, expected emissions, outlet heights and operating hours.",
+    "Tragen Sie die Auslässe und die umliegende Bebauung in den Lageplan ein. Geben Sie je Variante die freigesetzten Schadstoffe, erwarteten Emissionen, Auslasshöhen und Betriebszeiten an."
+  ],
+  "Na hygienu se můžete obrátit i bez vlastního měření": [
+    "You can contact the regional public health authority without commissioning your own measurements",
+    "Sie können sich auch ohne eigene Messung an die regionale Gesundheitsbehörde wenden"
+  ],
+  "Poloha zařízení vůči domu, dotčená místnost, denní či noční provoz a doba největšího rušení.": [
+    "Equipment location relative to your home, room affected, day or night operation and when the disturbance is greatest.",
+    "Lage der Anlage zum Wohnhaus, betroffener Raum, Tag- oder Nachtbetrieb und Zeiten der stärksten Störung."
+  ],
+  "Předem si ujasněte, komu chcete výsledek předložit a jaký podklad potřebuje. Dodržení hygienických limitů v chráněných prostorech zajišťuje provozovatel zdroje.": [
+    "First establish who will receive the results and what evidence they require. The source operator is responsible for meeting statutory noise limits in protected spaces.",
+    "Klären Sie vorab, wem Sie das Ergebnis vorlegen möchten und welcher Nachweis verlangt wird. Für die Einhaltung der gesetzlich festgelegten Lärmgrenzwerte in geschützten Bereichen ist der Betreiber der Quelle verantwortlich."
+  ],
+  "Zjistěte, kudy se zvuk šíří do sousední místnosti": [
+    "Identify how sound reaches the adjoining room",
+    "Schallübertragungswege zum Nachbarraum ermitteln"
+  ],
+  "Projdeme výkresy a provoz zařízení a navrhneme vhodný rozsah akustického posouzení.": [
+    "We will review the drawings and equipment operation and suggest a suitable scope for the acoustic assessment.",
+    "Wir prüfen die Pläne und die Betriebsweise der Anlage und schlagen den Umfang der akustischen Untersuchung vor."
+  ],
+  "Přenos hluku uvnitř budovy": [
+    "Noise transmission within a building",
+    "Schallübertragung im Gebäude"
+  ],
+  "Zvuk ze strojovny se může šířit vzduchem, rozvody i přes uložení zařízení do konstrukce. Pro výběr řešení je podstatný účel sousední místnosti a způsob provozu.": [
+    "Sound from a plant room can travel through the air, along service lines or through equipment mounts into the building structure. The adjoining room’s use and operating conditions help determine the solution.",
+    "Schall aus dem Technikraum kann sich über die Luft, Leitungen oder die Gerätebefestigung in den Baukörper ausbreiten. Für die Lösung zählen die Nutzung des Nachbarraums und die Betriebsweise."
+  ],
+  "U nového návrhu porovnejte možné umístění a odpružení zařízení. U existujícího zdroje popište, jak se zvuk mění při zapnutí jednotlivých strojů.": [
+    "For a new design, compare equipment positions and vibration isolation options. For existing equipment, describe how the sound changes when individual machines start.",
+    "Vergleichen Sie bei der Neuplanung Standorte und Möglichkeiten der Schwingungsisolierung. Beschreiben Sie bei bestehenden Anlagen, wie sich das Geräusch beim Einschalten einzelner Maschinen verändert."
+  ],
+  "Půdorysy, řezy, skladby konstrukcí, údaje o zařízení a způsob uchycení.": [
+    "Floor plans, sections, construction details, equipment specifications and mounting method.",
+    "Grundrisse, Schnitte, Bauteilaufbauten, Gerätedaten und Befestigungsart."
+  ],
+  "Porovnejte požadavky úřadu se zadáním obou studií": [
+    "Compare the authority’s requirements with the briefs for both studies",
+    "Behördliche Anforderungen mit beiden Studienaufträgen abgleichen"
+  ],
+  "Rozsah doplnění vyčtete z výzvy. Pokud už jedna studie vznikla, zkontrolujte, zda počítá se stejnou verzí projektu jako druhá.": [
+    "The notice specifies what is missing. If one study is already complete, check that it uses the same design revision as the other.",
+    "Das Schreiben benennt den Ergänzungsbedarf. Liegt ein Gutachten bereits vor, prüfen Sie, ob beide vom gleichen Planungsstand ausgehen."
+  ],
+  "Vyznačte, pro které varianty úřad žádá posoudit hluk a pro které rozptyl emisí. U změn dopravy uveďte původní a nový počet jízd.": [
+    "Identify the options for which the authority requires noise assessment and those requiring air dispersion modelling. If traffic changes, give the previous and proposed numbers of trips.",
+    "Kennzeichnen Sie, für welche Varianten die Behörde eine Schalluntersuchung und für welche sie eine Ausbreitungsrechnung verlangt. Geben Sie bei Verkehrsänderungen die bisherige und die geplante Fahrtenzahl an."
+  ],
+  "Příslušná část výzvy bez osobních údajů, poslední situační výkres a případné starší studie.": [
+    "Relevant part of the notice without personal data, latest site plan and any earlier studies.",
+    "Betreffender Abschnitt des Schreibens ohne personenbezogene Daten, aktueller Lageplan und etwaige frühere Gutachten."
+  ],
+  "Porovnáme výzvu s dosavadními podklady a navrhneme, co lze převzít a které výpočty je potřeba doplnit.": [
+    "We will compare the request with the existing material and advise which results can be reused and which calculations need adding.",
+    "Wir gleichen die Anforderung mit den vorhandenen Unterlagen ab und erläutern, was sich übernehmen lässt und welche Berechnungen fehlen."
+  ],
+  "Doplnění hlukové a rozptylové studie": [
+    "Supplementing noise and air dispersion studies",
+    "Schallgutachten und Ausbreitungsrechnung ergänzen"
+  ],
+  "Probrat doplnění obou studií": [
+    "Discuss additions to both studies",
+    "Ergänzungen beider Gutachten besprechen"
+  ],
+  "Zjistěte, zda žádáte o vyjádření k záměru, povolení provozu nebo jeho změnu. Popište také změny kapacity, emisí a jejich odvádění. Pokud zákon studii vyžaduje, zajistěte autorizovaného zpracovatele.": [
+    "Establish whether you need an opinion on the project, an operating permit or an amendment. Describe changes in capacity, emissions and discharge arrangements. If a study is legally required, commission an authorised specialist.",
+    "Klären Sie, ob es um eine Stellungnahme zum Vorhaben, eine Betriebsgenehmigung oder deren Änderung geht. Beschreiben Sie Änderungen an Kapazität, Emissionen und Abgasführung. Ist die Studie gesetzlich vorgeschrieben, beauftragen Sie eine dafür zugelassene Fachperson."
+  ]
+}

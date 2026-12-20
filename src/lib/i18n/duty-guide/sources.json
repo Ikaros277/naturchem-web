@@ -1,0 +1,162 @@
+{
+  "K zadání přiložte přesné znění požadavku úřadu, lhůtu a číslo verze projektu. Při doplnění označte změny od posledního podání.": [
+    "Include the authority’s exact request, deadline and project revision number. For a supplementary submission, identify changes since the last filing.",
+    "Legen Sie den genauen Wortlaut der behördlichen Anforderung, die Frist und den Planungsstand mit Versionsnummer bei. Kennzeichnen Sie bei einer Ergänzung die Änderungen seit der letzten Einreichung."
+  ],
+  "Porovnáme obě varianty technologie a připravíme podklady pro případnou změnu povolení.": [
+    "We will compare the two process configurations and prepare supporting documents for any permit amendment required.",
+    "Wir vergleichen beide Verfahrensvarianten und erstellen die Unterlagen für eine gegebenenfalls erforderliche Genehmigungsänderung."
+  ],
+  "Změna technologie nebo kapacity": [
+    "Changes to the process or capacity",
+    "Änderung des Verfahrens oder der Kapazität"
+  ],
+  "Změna může zasáhnout do zařazení zdroje, rozsahu povolení i požadavků na rozptylovou studii. Rozhodující je také dopad na emise a napojení výduchů.": [
+    "A change may affect the source classification, the scope of the permit and the need for a dispersion study. Changes in emissions and exhaust connections also matter.",
+    "Die Änderung kann sich auf die Einstufung der Quelle, den Genehmigungsumfang und die Notwendigkeit einer Ausbreitungsrechnung auswirken. Auch die Auswirkungen auf die Emissionen und die Anbindung der Auslässe sind relevant."
+  ],
+  "Zařazení zdroje emisí": [
+    "Classifying an emission source",
+    "Einstufung einer Emissionsquelle"
+  ],
+  "Začněte činností a projektovanou kapacitou": [
+    "Start with the activity and design capacity",
+    "Tätigkeit und Auslegungskapazität feststellen"
+  ],
+  "U kotle opište jmenovitý tepelný příkon a palivo. U lakovny zjistěte projektovanou spotřebu organických rozpouštědel. U více zařízení popište jejich propojení a výduchy, aby šlo posoudit pravidla sčítání.": [
+    "For a boiler, note its rated thermal input and fuel. For a paint shop, find the design consumption of organic solvents. If there are several units, describe their connections and outlets so that the aggregation rules can be assessed.",
+    "Notieren Sie bei einem Kessel die Feuerungswärmeleistung und den Brennstoff. Ermitteln Sie bei einer Lackiererei den projektierten Verbrauch organischer Lösemittel. Beschreiben Sie bei mehreren Anlagen deren Verbindungen und Auslässe, damit wir die Regeln zur Zusammenrechnung prüfen können."
+  ],
+  "Technické listy, projektované kapacity, schéma odsávání a seznam zařízení v provozovně.": [
+    "Data sheets, design capacities, an extraction diagram and a list of equipment at the site.",
+    "Datenblätter, Auslegungskapazitäten, Absaugplan und Anlagenverzeichnis des Betriebsstandorts."
+  ],
+  "Prověřit zařazení zdroje": [
+    "Check source classification",
+    "Einstufung prüfen lassen"
+  ],
+  "Emisní limit pro konkrétní výduch": [
+    "Emission limit for a specific outlet",
+    "Emissionsgrenzwert für einen bestimmten Auslass"
+  ],
+  "Vyhledejte v rozhodnutí číslo výduchu a název látky": [
+    "Find the outlet number and pollutant name in the permit",
+    "Auslassnummer und Stoffbezeichnung im Bescheid nachschlagen"
+  ],
+  "V posledním protokolu označte odpovídající řádek. Pokud se liší jednotky nebo přepočet na referenční obsah kyslíku, nevyvozujte z prostého porovnání čísel, zda limit plníte.": [
+    "Mark the corresponding row in the latest measurement report. If the units or the correction to reference oxygen content differ, the figures cannot be compared directly to assess compliance.",
+    "Markieren Sie die zugehörige Zeile im letzten Messbericht. Bei unterschiedlichen Einheiten oder abweichender Umrechnung auf den Bezugssauerstoffgehalt lässt sich die Einhaltung des Grenzwerts nicht durch einen direkten Zahlenvergleich beurteilen."
+  ],
+  "Tabulka limitů z povolení včetně změn, označení výduchu, typ zařízení, palivo nebo surovina a dostupný protokol.": [
+    "The limit table from the permit and any amendments, outlet ID, equipment type, fuel or raw material and any available measurement report.",
+    "Grenzwerttabelle der Genehmigung einschließlich Änderungen, Kennzeichnung des Auslasses, Anlagentyp, Brennstoff oder Einsatzstoff und vorliegender Messbericht."
+  ],
+  "Prověřit limit výduchu": [
+    "Check the outlet limit",
+    "Grenzwert für den Auslass prüfen lassen"
+  ],
+  "Opakované měření emisí": [
+    "Periodic emission measurements",
+    "Wiederkehrende Emissionsmessungen"
+  ],
+  "Ověřte interval pro jednotlivé látky": [
+    "Check the interval for each pollutant",
+    "Messintervall für jeden Schadstoff prüfen"
+  ],
+  "K požadavkům v povolení přiřaďte skutečná data posledních měření. Označte změny paliva, výkonu nebo odlučování a datum, kdy k nim došlo.": [
+    "Match the permit requirements to the actual dates of the last measurements. Note any changes in fuel, output or abatement equipment and when they took effect.",
+    "Ordnen Sie den Vorgaben der Genehmigung die tatsächlichen letzten Messtermine zu. Vermerken Sie Änderungen bei Brennstoff, Leistung oder Abscheidung mit dem jeweiligen Datum."
+  ],
+  "Povolení se změnami, seznam výduchů a látek, data měření a poslední protokoly.": [
+    "Permit and amendments, list of outlets and pollutants, measurement dates and latest reports.",
+    "Genehmigung einschließlich Änderungen, Liste der Auslässe und Schadstoffe, Messtermine und letzte Messberichte."
+  ],
+  "Ověřit termín měření": [
+    "Check the next measurement date",
+    "Messtermin prüfen lassen"
+  ],
+  "Sledování provozního parametru": [
+    "Monitoring an operating parameter",
+    "Überwachung eines Betriebsparameters"
+  ],
+  "Ověřte kód zdroje, způsob čištění a měřenou látku": [
+    "Check the source code, treatment method and pollutant measured",
+    "Quellenkennziffer, Abgasreinigung und gemessenen Schadstoff prüfen"
+  ],
+  "V povolení vyhledejte podmínky pro konkrétní odlučovač. Pokud chybějí, prověřte s krajským úřadem, zda máte požádat o změnu povolení.": [
+    "Look up the conditions for the specific abatement device in the permit. If none are stated, ask the regional authority whether you need to apply for an amendment.",
+    "Prüfen Sie die Auflagen für den jeweiligen Abscheider in der Genehmigung. Fehlen diese, klären Sie mit der Regionalbehörde, ob Sie eine Änderung der Genehmigung beantragen müssen."
+  ],
+  "Kód zdroje, technický list odlučovače, příslušná část povolení a seznam pravidelně měřených látek.": [
+    "Source code, abatement device data sheet, relevant section of the permit and list of pollutants measured regularly.",
+    "Quellenkennziffer, Datenblatt des Abscheiders, einschlägiger Genehmigungsabschnitt und Liste der regelmäßig gemessenen Schadstoffe."
+  ],
+  "Prověřit provozní parametr": [
+    "Check the operating parameter",
+    "Betriebsparameter prüfen lassen"
+  ],
+  "Emisní limity a sledování provozu": [
+    "Emission limits and operational monitoring",
+    "Emissionsgrenzwerte und Betriebsüberwachung"
+  ],
+  "Přiřaďte každému výduchu jeho podmínky": [
+    "Match each outlet to its specific conditions",
+    "Auflagen den einzelnen Auslässen zuordnen"
+  ],
+  "K seznamu výduchů přiložte podmínky rozhodnutí a poslední protokoly. Zvlášť označte změny technologie nebo odlučování od posledního měření.": [
+    "Attach the permit conditions and latest measurement reports to the list of outlets. Highlight any changes to the process or abatement system since the last measurement.",
+    "Ergänzen Sie die Liste der Auslässe um die Auflagen des Bescheids und die letzten Messberichte. Heben Sie Änderungen am Verfahren oder an der Abscheidung seit der letzten Messung hervor."
+  ],
+  "Prověřit podmínky zdroje": [
+    "Check the conditions for the source",
+    "Auflagen für die Quelle prüfen lassen"
+  ],
+  "V příloze č. 2 zákona o ochraně ovzduší najděte činnost, kterou zařízení skutečně vykonává. Porovnejte jednotky, kapacitní hranice a případné výjimky pro danou položku.": [
+    "Find the activity the equipment actually performs in Annex 2 to the Czech Air Protection Act. Check the units, capacity thresholds and any exceptions for that entry.",
+    "Suchen Sie in Anhang 2 des tschechischen Luftreinhaltegesetzes die tatsächlich ausgeübte Tätigkeit. Prüfen Sie die Einheiten, Kapazitätsschwellen und etwaige Ausnahmen für diesen Eintrag."
+  ],
+  "Prověříme zařazení, potřebu povolení i způsob zjišťování emisí. Pokud zařízení už běží bez ověřeného oprávnění, řešte jeho stav s příslušným úřadem bez odkladu.": [
+    "We will check the classification, permit requirements and method for determining emissions. If the equipment is already operating and its authorisation is uncertain, contact the competent authority without delay.",
+    "Wir prüfen die Einstufung, die Genehmigungspflicht und das Verfahren zur Emissionsermittlung. Ist die Anlage bereits in Betrieb und die Zulassung ungeklärt, wenden Sie sich unverzüglich an die zuständige Behörde."
+  ],
+  "U stejné látky se mohou lišit podmínky pro různé části linky. Výsledek porovnávejte s limitem pro stejný výduch, jednotku a vztažné podmínky.": [
+    "Conditions for the same pollutant can vary along a production line. Compare the result with the limit for the same outlet, unit and reference conditions.",
+    "Für denselben Schadstoff können an verschiedenen Stellen der Anlage unterschiedliche Vorgaben gelten. Vergleichen Sie das Ergebnis mit dem Grenzwert für denselben Auslass bei gleicher Einheit und gleichen Bezugsbedingungen."
+  ],
+  "Porovnáme podmínky pro Váš výduch s protokolem. Vysvětlíme, ke kterému limitu se výsledek vztahuje a co případně potřebujete doplnit.": [
+    "We will compare the report with the conditions for your outlet, identify the applicable limit and explain what else you may need.",
+    "Wir vergleichen den Messbericht mit den Auflagen für Ihren Auslass und erläutern, welcher Grenzwert gilt und welche Angaben gegebenenfalls fehlen."
+  ],
+  "Pro stanovení termínu potřebujete znát předepsaný způsob zjišťování emisí. Ze samotného data posledního protokolu další termín neurčíte.": [
+    "To determine the next due date, you need to know the prescribed method for determining emissions. The date on the last report alone is insufficient.",
+    "Für die Terminplanung ist das vorgeschriebene Verfahren zur Emissionsermittlung maßgeblich. Aus dem Datum des letzten Messberichts allein ergibt sich kein Folgetermin."
+  ],
+  "Prověříme předpisy i podmínky povolení pro Váš zdroj. Navrhneme termíny a upřesníme, která měření lze spojit do jednoho výjezdu.": [
+    "We will check the statutory and permit requirements for your source, suggest dates and identify measurements we can combine in a single visit.",
+    "Wir prüfen die Vorschriften und Genehmigungsauflagen für Ihre Quelle, schlagen Termine vor und klären, welche Messungen wir bei einem Besuch bündeln können."
+  ],
+  "Samotný kód zdroje k rozhodnutí nestačí. Podstatné je i to, kterou látku zařízení zachycuje a jak u ní zjišťujete emise.": [
+    "In addition to the source code, you need to know which pollutant the device captures and how you determine its emissions.",
+    "Neben der Quellenkennziffer kommt es darauf an, welchen Schadstoff die Anlage abscheidet und wie Sie dessen Emissionen ermitteln."
+  ],
+  "Projdeme s Vámi podmínky sledování. Pokud je nutná změna povolení, připravíme podklady pro žádost.": [
+    "We will review the monitoring conditions with you. If the permit needs amending, we will prepare the documents for your application.",
+    "Wir besprechen mit Ihnen die Überwachungsvorgaben. Ist eine Genehmigungsänderung erforderlich, erstellen wir die Antragsunterlagen."
+  ],
+  "Pro zdroj s povolením porovnejte aktuální rozhodnutí včetně změn s předpisy pro konkrétní technologii. Kód zdroje sám neurčuje bezpečně všechny hodnoty ani termíny.": [
+    "For a permitted source, compare the current permit and all amendments with the rules for the specific process. The source code alone cannot reliably establish all values and deadlines.",
+    "Vergleichen Sie bei einer genehmigten Quelle den aktuellen Bescheid einschließlich Änderungen mit den Vorschriften für das jeweilige Verfahren. Aus der Quellenkennziffer allein lassen sich nicht alle Werte und Fristen zuverlässig ableiten."
+  ],
+  "Porovnejte změnu s podmínkami svého povolení": [
+    "Compare the proposed change with your permit conditions",
+    "Änderung mit den Genehmigungsauflagen abgleichen"
+  ],
+  "Vyznačte změny proti povolenému stavu u každé technologie a výduchu. Ještě před realizací projednejte potřebnou změnu s příslušným úřadem.": [
+    "Identify departures from the permitted configuration for each process and outlet. Discuss any necessary amendment with the competent authority before implementing the change.",
+    "Kennzeichnen Sie für jedes Verfahren und jeden Auslass die Abweichungen vom genehmigten Zustand. Stimmen Sie eine erforderliche Änderung vor der Umsetzung mit der zuständigen Behörde ab."
+  ],
+  "Platné rozhodnutí včetně změn, kapacity před úpravou a po ní, paliva a emise.": [
+    "Current permit and amendments, capacities before and after the change, fuels and emissions.",
+    "Geltender Bescheid einschließlich Änderungen, Kapazitäten vor und nach der Umstellung, Brennstoffe und Emissionen."
+  ]
+}

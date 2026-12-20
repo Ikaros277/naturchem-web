@@ -26,6 +26,17 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
     contactMessage: "Poptávám měření vibrací. Stroje nebo vozidla, pracovní činnosti a doba práce: ",
     articlePrompt: "Pro nabídku měření vibrací napište typy strojů nebo vozidel, pracovní činnosti a dobu práce s nimi.",
   },
+  "vypocty-osvetleni": {
+    heading: "Co porovnáme ve Vašem projektu",
+    features: [
+      { title: "Svítidla a pracovní místa", text: "Do výkresu zakreslíme rozložení světla u strojů, na stolech a mezi regály. Uvidíte, kde pomůže posun svítidla a kde místní přisvětlení." },
+      { title: "Denní osvětlení", text: "Porovnáme varianty oken a světlíků. V půdorysu uvidíte, kam denní světlo dosáhne a kde má smysl doplnit ho svítidly." },
+      { title: "Venkovní a rušivé světlo", text: "U rampy nebo parkoviště porovnáme sklon a clonění svítidel. Ukážeme, jak se změna projeví na ploše i u oken sousedních domů." },
+    ],
+    quoteBasis: "Cenu stanovíme podle počtu prostorů a variant. Pro první domluvu stačí stručně popsat záměr.",
+    contactMessage: "Poptávám výpočet osvětlení. Místo stavby, typ prostoru a co potřebujeme ověřit: ",
+    articlePrompt: "Před výběrem svítidel porovnáme varianty podle rozmístění pracovišť.",
+  },
   "mereni-osvetleni": {
     heading: "Měření osvětlení a protokol",
     features: [
@@ -115,6 +126,10 @@ export function getServiceCommercialIntent(slug: string): ServiceCommercialInten
 
 /** Inquiry context without adding another offer section to the service page. */
 const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
+  "eia-posudky-poradenstvi": {
+    contactMessage: "Potřebujeme sladit více podkladů pro jeden záměr. Místo, současná fáze a požadované dokumenty: ",
+    articlePrompt: "Uveďte místo, fázi záměru a podklady, které již máte.",
+  },
   "mereni-mikroklimatu": {
     quoteBasis: "Cenu určíme podle počtu prostorů, pracovních míst a účelu měření. Přiložte požadavek KHS nebo předchozí protokol, pokud je máte.",
     contactMessage: "Poptávám měření mikroklimatických podmínek. Provoz, pracovní místa a účel měření: ",

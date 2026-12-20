@@ -17,6 +17,18 @@ import type { FaqItem } from "@/lib/faq";
 import { getCzechServiceSearchSupport } from "@/lib/service-search-support";
 import { getServiceCommercialIntent, getServiceInquiryIntent } from "@/lib/service-commercial-intent";
 
+const inquiryLabels: Record<string, string> = {
+  "eia-posudky-poradenstvi": "Poptat koordinaci podkladů",
+  "mereni-tepelna-chladova-zatez": "Poptat měření tepelné a chladové zátěže",
+  "mereni-diisokyanatu": "Poptat měření diisokyanátů",
+  "akusticke-posudky": "Poptat akustický posudek",
+  "modelove-vypocty": "Poptat porovnání variant",
+  "imisni-dopady": "Poptat posouzení hluku a ovzduší",
+  "povoleni-provozu": "Poptat žádost o povolení provozu",
+  "zjistovaci-rizeni-eia": "Poptat podklady pro zjišťovací řízení",
+  "technicke-prilohy": "Poptat přílohy k projektu",
+};
+
 export type ServicePageProps = {
   locale: Locale;
   title: string;
@@ -55,7 +67,8 @@ export async function ServicePage(props: ServicePageProps) {
     .filter((s) => s.href !== `/${props.slug}` && getServiceCategoryFromHref(s.href) === category)
     .slice(0, 2);
   const contactServiceValue = props.contactService || serviceMeta?.contactService || props.title;
-  const contactCta = serviceMeta?.contactCta ?? ctaCopy.contactSubmitCta;
+  const contactCta = (locale === "cs" ? inquiryLabels[bareSlug] : undefined)
+    ?? serviceMeta?.contactCta ?? ctaCopy.contactSubmitCta;
   const contactMessage = searchSupport?.contactMessage ?? inquiryIntent?.contactMessage;
   const quickContactHref = link(contactUrl(contactServiceValue, contactMessage));
   const sectorMetaByHref = new Map(sectors.map((s) => [s.href, s]));
@@ -76,13 +89,6 @@ export async function ServicePage(props: ServicePageProps) {
       href: l.href,
       title: l.title,
       description: l.description,
-      cta: copy.viewService,
-      sectionLabel: undefined as string | undefined
-    })),
-    ...relatedServices.map((s) => ({
-      href: s.href,
-      title: s.title,
-      description: s.short,
       cta: copy.viewService,
       sectionLabel: undefined as string | undefined
     })),
@@ -109,7 +115,14 @@ export async function ServicePage(props: ServicePageProps) {
       description: s.description,
       cta: copy.viewService,
       sectionLabel: undefined as string | undefined
-    }))
+    })),
+    ...relatedServices.map((s) => ({
+      href: s.href,
+      title: s.title,
+      description: s.short,
+      cta: copy.viewService,
+      sectionLabel: undefined as string | undefined
+    })),
   ].filter((item, index, items) => items.findIndex(other => other.href === item.href) === index);
 
   const pageUrl = `${siteUrl}${link(`/${props.slug}`)}/`.replace(/([^:]\/)\/+/g, "$1");

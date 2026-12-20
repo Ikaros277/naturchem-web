@@ -50,7 +50,7 @@ export const serviceMegaGroups = [
   {
     id: "studie",
     title: "Studie a výpočty",
-    subtitle: "Rozptylové a hlukové studie, výpočty a posudky",
+    subtitle: "Hluk, rozptyl emisí a osvětlení",
     links: [
       {
         href: "/pro-stavebni-firmy",
@@ -66,6 +66,11 @@ export const serviceMegaGroups = [
         href: "/sluzby/hlukove-studie",
         label: "Hlukové studie",
         description: "Hlukové studie pro povolení staveb"
+      },
+      {
+        href: "/sluzby/vypocty-osvetleni",
+        label: "Výpočty osvětlení",
+        description: "Denní a umělé osvětlení pracovišť"
       },
       {
         href: "/sluzby/modelove-vypocty",

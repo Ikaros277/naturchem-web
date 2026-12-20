@@ -1,3 +1,4 @@
+import { PracticeNav } from "@/components/PracticeNav";
 import "@/app/cases.generated.css";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -87,6 +88,7 @@ export default async function TypickeZakazkyPage({ params }: Props) {
           <p className="page-lead">{content.typickeZakazkyHeroLead}</p>
         </header>
       </PageHeroBand>
+      {locale === "cs" && <PracticeNav current="typicke-zakazky" />}
 
       <section className="section content-block container page-first-section" aria-labelledby="case-studies-heading">
         <h2 id="case-studies-heading">{content.typickeZakazkyCasesHeading}</h2>

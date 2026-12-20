@@ -1781,6 +1781,13 @@ export const seoLandings: SeoLanding[] = [
         nextStep: { href: "/sluzby/technicke-prilohy", label: "Podklady pro projektanta" }
       },
       {
+        heading: "Osvětlení před objednávkou svítidel",
+        paragraphs: [
+          "Z půdorysu a údajů o svítidlech porovnáme, jak jednotlivé varianty osvětlí pracovní plochy a uličky mezi regály."
+        ],
+        nextStep: { href: "/sluzby/vypocty-osvetleni", label: "Výpočty osvětlení" }
+      },
+      {
         heading: "Ověření po realizaci",
         paragraphs: [
           "Před předáním haly s Vámi rozdělíme měření podle toho, co lze ověřit už nyní a co až po spuštění výroby."

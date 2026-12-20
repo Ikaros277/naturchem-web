@@ -943,6 +943,79 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       }
     ]
   },
+  "vypocty-osvetleni": {
+    slug: "sluzby/vypocty-osvetleni",
+    title: "Výpočty osvětlení a světelnětechnické studie",
+    description: "Výpočet umělého a denního osvětlení pro projektanty a investory. Porovnáme varianty pro haly, kanceláře i venkovní pracoviště a výsledky vyznačíme v půdorysu.",
+    intro: "Před nákupem svítidel nebo úpravou haly Vám ukážeme, **kolik světla dopadne na pracovní plochy**. Pro projektanty porovnáme varianty osvětlení podle dodaných výkresů.",
+    contactService: "Výpočty osvětlení",
+    scope: [
+      "Umělé osvětlení hal, skladů, dílen a kanceláří: osvětlenost, rovnoměrnost a podle zadání také oslnění.",
+      "Denní osvětlení a možnosti jeho doplnění umělým světlem v místech, kde se pracuje.",
+      "Venkovní pracoviště, nakládací rampy a parkoviště včetně světla dopadajícího na okolní okna."
+    ],
+    whenNeeded: [
+      "Před nákupem svítidel vybíráte mezi dvěma nabídkami s rozdílným počtem a rozmístěním světel.",
+      "Projektujete halu a vybíráte mezi dvěma variantami rozmístění světlíků.",
+      "V noci má být dobře vidět na rampu, ale světlo míří i do oken sousedního domu."
+    ],
+    docs: [
+      "Místo stavby, účel výpočtu a otázku, kterou potřebujete rozhodnout.",
+      "Půdorys a řez s rozměry, polohou pracovišť, oken a překážek.",
+      "Podle zadání situaci okolní zástavby nebo údaje o svítidlech. Pokud je teprve vybíráte, stačí popis provozu."
+    ],
+    outputs: [
+      "Výsledky pro jednotlivá pracoviště vyznačené v dodaném půdorysu.",
+      "Porovnání variant při stejných vstupních podmínkách a doporučení pro úpravu návrhu.",
+      "Výpočtovou zprávu pro projektanta s popisem použitých podkladů, předpokladů a omezení."
+    ],
+    practicalSituations: [
+      "Po přesunu linky zakrývá kryt stroje světlo nad kontrolním stolem. Porovnáme posun řady svítidel s místním přisvětlením.",
+      "U hluboké haly prověříme, kde pomůže změna polohy světlíků."
+    ],
+    commonMistakes: [
+      "Výpočet pro prázdnou halu opomíjí stín vysokých regálů.",
+      "Průměr za celou místnost může skrýt špatně osvětlenou pracovní plochu."
+    ],
+    faqItems: [
+      {
+        q: "Co dostane projektant?",
+        paragraphs: [
+          "V samostatné studii porovnáme dodané varianty, popíšeme předpoklady výpočtu a vyznačíme výsledky v půdorysu. Projektant získá podklad pro své rozhodnutí. Zpracování projektové dokumentace ani elektroprojektu není součástí služby."
+        ]
+      },
+      {
+        q: "Potřebuji výpočet, nebo měření osvětlení?",
+        paragraphs: [
+          "Výpočtem porovnáme plánované varianty. Pokud potřebujete protokol o skutečném stavu po montáži, změříme umělé osvětlení na místě. Akreditace naší laboratoře se vztahuje na toto měření, nikoli na výpočtovou studii."
+        ]
+      },
+      {
+        q: "Jak se posuzuje zastínění a proslunění?",
+        paragraphs: [
+          "Přístavba může omezit denní světlo u sousedních oken. U proslunění rozhoduje doba, po kterou do konkrétního místa dopadá přímé slunce. Pokud řešíte některou z těchto otázek, pošlete nám situaci se severkou a výškami okolních budov. Předem Vám potvrdíme, zda můžeme požadované posouzení zpracovat."
+        ]
+      },
+      {
+        q: "Můžete zpracovat studii i pro stavbu mimo Jihočeský kraj?",
+        paragraphs: [
+          "Ano. Z Českých Budějovic spolupracujeme s projektanty a provozovateli po celé ČR. Pro první konzultaci nám stačí půdorys, místo stavby a stručný popis práce, pro kterou osvětlení řešíte."
+        ]
+      }
+    ],
+    relatedLinks: [
+      {
+        title: "Měření osvětlení",
+        href: "/sluzby/mereni-osvetleni",
+        description: "Pro výběr svítidel nebo změnu dispozice zvolte výpočet. Pokud potřebujete doložit skutečný stav po montáži, objednejte měření na místě. Výpočet nenahrazuje protokol o měření."
+      },
+      {
+        title: "Technické přílohy pro investory",
+        href: "/sluzby/technicke-prilohy",
+        description: "Výpočtovou zprávu pro projektanta s popisem použitých podkladů, předpokladů a omezení."
+      }
+    ]
+  },
   "modelove-vypocty": {
     slug: "sluzby/modelove-vypocty",
     title: "Modelové výpočty imisí a hluku",

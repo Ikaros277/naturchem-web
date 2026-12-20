@@ -23,6 +23,15 @@ import type { SeoLanding } from "@/lib/seo-landings";
 import type { Locale } from "@/lib/i18n/locales";
 import styles from "./service-detail.module.css";
 
+const exampleBriefs: Record<string, string> = {
+  "mereni-emisi-kotelen": "Po výměně hořáku potřebujeme změřit jeden ze dvou kotlů. Druhý kotel zůstává v záloze.",
+  "mereni-emisi-lakoven": "V lakovně máme dvě kabiny se samostatnými výduchy. Druhá kabina se používá jen v ranní směně.",
+  "mereni-emisi-bioplynovych-stanic": "Kogenerační jednotky pracují střídavě. Potřebujeme domluvit měření obou ještě před plánovanou odstávkou.",
+  "mereni-emisi-dieselagregat": "Záložní agregát spouštíme jen při zkouškách. Potřebujeme sladit termín měření se zátěžovou zkouškou.",
+  "mereni-emisi-susaren": "V sušárně střídáme dva materiály. Potřebujeme určit, při kterém režimu naplánovat měření.",
+  "mereni-emisi-drevozpracujicich-provoze": "Po připojení nové brusky na společné odsávání potřebujeme změřit prašnost na výduchu za filtrem.",
+};
+
 type Props = { landing: SeoLanding; locale: Locale; schemas: ReactNode; contactHref: string; faq: { question: string; answer: string }[] };
 
 /** One visual system, while every approved technical paragraph stays server-rendered. */
@@ -42,11 +51,18 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const docsSection = landing.sections.find(section => /poslat|send|unterlagen/i.test(section.heading ?? ""))
     ?? landing.sections.find(section => /podklady|documents/i.test(section.heading ?? ""));
   const docsChecklist = locale === "cs" ? docsSection?.checklist : undefined;
-  const overview = landing.sections.filter(section => section !== docsSection).slice(0, 2);
+  const overview = landing.sections.filter(section => section !== docsSection)
+    .slice(0, locale === "cs" && landing.slug === "pro-stavebni-firmy" ? 3 : 2);
   const categorisation = locale === "cs" && landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci";
   const localNoise = locale === "cs" && landing.slug === "mereni-hluku-ceske-budejovice";
   const kolaudace = locale === "cs" && landing.slug === "mereni-pro-kolaudaci";
   const hall = locale === "cs" && landing.slug === "mereni-nove-haly";
+  // Keep the opening paragraph and its links together; disclose only the remaining text.
+  const sections = landing.sections.filter(section => section !== docsSection).flatMap(section => {
+    if (kolaudace || !overview.includes(section)) return [section];
+    const paragraphs = section.paragraphs.slice(1);
+    return paragraphs.length ? [{ ...section, paragraphs }] : [];
+  });
   const title = kolaudace ? "Měření pro kolaudaci"
     : hall ? "Měření nové výrobní haly" : landing.h1;
   const intro = kolaudace ? "Podle zadání změříme hluk, osvětlení nebo podmínky na pracovišti. Výsledky předáme v protokolech z měření."
@@ -89,7 +105,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
           <h2 id="service-overview-heading" className={!kolaudace && (!landing.overviewHeading || landing.overviewHeading === title) ? "sr-only" : undefined}>{kolaudace ? "Co při kolaudaci měříme" : landing.overviewHeading ?? title}</h2>
           {kolaudace ? <ApprovalMeasurementDiagram /> : <div className={styles.features}>{overview.map((section, index) => <div className={styles.feature} key={section.heading ?? index}>
             <ServiceDrawing slug={landing.slug} category={category} index={index} />
-            <div><h3>{section.heading}</h3><p>{splitLeadSentence(section.paragraphs[0] ?? "")?.lead ?? stripRichText(section.paragraphs[0] ?? "")}</p>
+            <div><h3>{section.heading}</h3><p>{renderRichText(section.paragraphs[0] ?? "")}</p>
               {categorisation && index === 0 ? <p className={styles.contextNote} data-service-context="workplace-factors">
                 Podle činností na pracovišti navrhneme i rozsah <a href={href("/sluzby/mereni-mikroklimatu")}>měření mikroklimatu</a> a <a href={href("/sluzby/mereni-vibraci")}>měření vibrací</a>.
               </p> : null}
@@ -97,6 +113,9 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             </div>
           </div>)}</div>}
           {!kolaudace ? <a href={href(landing.serviceHref)} className={styles.textLink}>{service?.title ?? copy.generalServicePage}</a> : null}
+          {locale === "cs" && exampleBriefs[landing.slug] && <p className={styles.situations}>
+            <strong>Příklad zadání</strong> „{exampleBriefs[landing.slug]}“
+          </p>}
           {hall ? <p className={styles.situations}>
             <a className={styles.textLink} href={href("/reference#reference-hala-pp")} data-landing-case-link="hala-pp">
               Ukázka měření ve výrobním provozu
@@ -124,6 +143,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
               <ul data-landing-docs-checklist>{docsSection.paragraphs.map(text => <li key={text}>{renderRichText(text)}</li>)}</ul>
               <p>{docsChecklist.note}</p>
             </> : docsSection ? docsSection.paragraphs.map(text => <p className={styles.docsParagraph} key={text}>{renderRichText(text)}</p>) : topic ? <p>{blocks.send[topic]}</p> : <p>{landing.intro}</p>}
+            {locale === "cs" && (sourceTest || hall || kolaudace) && <p className={styles.response}>Pokud termín spěchá, napište nám místo a datum. Další podklady můžete doplnit později.</p>}
           </div>
           <div className={styles.panelAction}>
             <a href={contactHref} className={styles.panelCta}>{contactLabel}</a><p className={styles.response}>{ui.responseFull}</p>
@@ -136,7 +156,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
         <div className={faq.length ? styles.detailsGrid : styles.detailsGridSolo}>
         <div className={styles.disclosures}>
-          {landing.sections.filter(section => section !== docsSection).map((section, index) => <details key={section.heading ?? index}>
+          {sections.map((section, index) => <details key={section.heading ?? index}>
             <summary><ServiceIcon icon={index === 0 ? "process-rozsah" : "process-posouzeni"} size={22} className={styles.disclosureIcon} /><span>{section.heading ?? title}</span></summary>
             <div className={styles.detailBody}>
               {section.paragraphs.map(text => <p key={text}>{renderRichText(text)}</p>)}

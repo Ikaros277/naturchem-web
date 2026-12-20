@@ -4,6 +4,17 @@ import { getReferencePhotographSources, referencePhotographs } from "@/lib/refer
 import { ServiceIcon } from "./ServiceIcon";
 import styles from "./accredited-scope.module.css";
 
+const factorLinks: Record<string, string> = {
+  dust: "/mereni-prasnosti/",
+  organic: "#podklady",
+  "detector-tubes": "#podklady",
+  microclimate: "/sluzby/mereni-mikroklimatu/",
+  vibration: "/sluzby/mereni-vibraci/",
+  lighting: "/sluzby/mereni-osvetleni/",
+  noise: "/sluzby/mereni-hluku/",
+  "filter-sampling": "#podklady",
+};
+
 const scopeVisuals: Record<string, { icon: ServiceIconKey; tone: "air" | "physical" | "sampling" }> = {
   dust: { icon: "rozptyl", tone: "air" },
   organic: { icon: "chemie", tone: "air" },
@@ -54,7 +65,12 @@ export function AccreditedScopeList({ kind, includeEmissionAuthorization = false
   return <div className={styles.accreditedScopeList} data-accredited-scope={kind}>
     <dl className={`${styles.accreditedGroups}${showTechnicalDetails ? "" : " " + styles.scopeCards}`}>
       {verifiedScopeGroups[kind].map(group => <div key={group.id} data-accredited-activities={group.activities.join(" ")} data-scope-tone={showTechnicalDetails ? undefined : scopeVisuals[group.id].tone}>
-        <dt>{!showTechnicalDetails ? <ServiceIcon icon={scopeVisuals[group.id].icon} size={22} className={styles.scopeIcon} /> : null}<span>{group.title}</span></dt>
+        <dt>
+          {!showTechnicalDetails ? <ServiceIcon icon={scopeVisuals[group.id].icon} size={22} className={styles.scopeIcon} /> : null}
+          {!showTechnicalDetails && kind === "workplace" && factorLinks[group.id]
+            ? <a href={factorLinks[group.id]}>{group.title}{factorLinks[group.id] === "#podklady" && <span className="sr-only"> – podklady pro nabídku</span>}</a>
+            : <span>{group.title}</span>}
+        </dt>
         <dd>
           <span className={styles.accreditedSummary}>{!showTechnicalDetails && group.serviceSummary ? group.serviceSummary : group.summary}</span>
           {showTechnicalDetails && group.qualification ? <small className={styles.scopeQualification}>{group.qualification}</small> : null}

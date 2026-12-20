@@ -48,6 +48,7 @@ The scope does not include waste collection, food testing, medical diagnostics o
 - https://www.naturchem.cz/sluzby/mereni-hluku/ — Noise measurement and acoustics
 - https://www.naturchem.cz/sluzby/rozptylove-studie/ — Dispersion studies
 - https://www.naturchem.cz/sluzby/hlukove-studie/ — Noise studies
+- https://www.naturchem.cz/sluzby/vypocty-osvetleni/ — Výpočty osvětlení a světelnětechnické studie
 - https://www.naturchem.cz/sluzby/odborne-posudky/ — Expert reports (air protection)
 - https://www.naturchem.cz/sluzby/provozni-rady/ — Operating rules for emission sources
 - https://www.naturchem.cz/sluzby/ippc-integrovana-povoleni/ — IPPC / integrated permits
@@ -160,6 +161,7 @@ https://www.naturchem.cz/akreditace-autorizace-dokumenty/
 - https://www.naturchem.cz/en/sluzby/mereni-hluku/ — Noise measurement and acoustics
 - https://www.naturchem.cz/en/sluzby/rozptylove-studie/ — Dispersion studies
 - https://www.naturchem.cz/en/sluzby/hlukove-studie/ — Noise studies
+- https://www.naturchem.cz/en/sluzby/vypocty-osvetleni/ — Lighting calculations and daylight studies
 - https://www.naturchem.cz/en/sluzby/odborne-posudky/ — Expert reports (air protection)
 - https://www.naturchem.cz/en/sluzby/provozni-rady/ — Operating rules for emission sources
 - https://www.naturchem.cz/en/sluzby/eia-oznameni-zameru/ — EIA and project notification
@@ -174,6 +176,7 @@ https://www.naturchem.cz/akreditace-autorizace-dokumenty/
 - https://www.naturchem.cz/de/sluzby/mereni-hluku/ — Lärmmessung und Akustik
 - https://www.naturchem.cz/de/sluzby/rozptylove-studie/ — Ausbreitungsstudien
 - https://www.naturchem.cz/de/sluzby/hlukove-studie/ — Lärmstudien
+- https://www.naturchem.cz/de/sluzby/vypocty-osvetleni/ — Lichtberechnungen und Tageslichtstudien
 - https://www.naturchem.cz/de/sluzby/odborne-posudky/ — Gutachten (Luftschutz)
 - https://www.naturchem.cz/de/sluzby/provozni-rady/ — Betriebsregeln für Emissionsquellen
 - https://www.naturchem.cz/de/sluzby/eia-oznameni-zameru/ — UVP und Projektanmeldung

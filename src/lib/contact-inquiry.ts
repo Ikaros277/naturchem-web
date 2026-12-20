@@ -33,6 +33,7 @@ const MEASUREMENT_SERVICES = new Set<ContactServiceOption>([
 ]);
 
 const STUDY_SERVICES = new Set<ContactServiceOption>([
+  "Výpočty osvětlení",
   "Modelové výpočty",
   "Imisní a hlukové dopady záměrů",
   "Rozptylové studie",

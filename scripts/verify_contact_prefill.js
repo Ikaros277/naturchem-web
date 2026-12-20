@@ -89,6 +89,7 @@ for (const language of ["", "-en", "-de"]) {
   const data = loadTypeScriptModule(path.join(projectRoot, "src/lib/dedicated-service-pages" + language + ".ts"));
   const catalog = data.dedicatedServicePages ?? data.dedicatedServicePagesEn ?? data.dedicatedServicePagesDe;
   for (const [slug, expected, category] of [
+    ["vypocty-osvetleni", "Výpočty osvětlení", "studie"],
     ["modelove-vypocty", "Modelové výpočty", "studie"],
     ["imisni-dopady", "Imisní a hlukové dopady záměrů", "studie"],
     ["povoleni-provozu", "Povolení provozu zdroje", "eia"],

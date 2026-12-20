@@ -1,3 +1,4 @@
+import { PracticeNav } from "@/components/PracticeNav";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { PageCtaStrip } from "@/components/PageCtaStrip";
 import { SectorGroupsIndex } from "@/components/SectorGroupsIndex";
@@ -71,6 +72,7 @@ export async function SectorIndexPage({ locale }: Props) {
           <p className="page-lead">{indexData.heroLead}</p>
         </header>
       </PageHeroBand>
+      {locale === "cs" && <PracticeNav current="provozy-a-technologie" />}
 
       <section
         className="section content-block container page-first-section"

@@ -48,6 +48,7 @@ export const serviceNav = [
   { href: "/sluzby/akusticke-posudky", label: "Akustické posudky" },
   { href: "/sluzby/rozptylove-studie", label: "Rozptylové studie" },
   { href: "/sluzby/hlukove-studie", label: "Hlukové studie" },
+  { href: "/sluzby/vypocty-osvetleni", label: "Výpočty osvětlení" },
   { href: "/sluzby/modelove-vypocty", label: "Modelové výpočty" },
   { href: "/sluzby/odborne-posudky", label: "Odborné posudky" },
   { href: "/sluzby/provozni-rady", label: "Provozní řády" },

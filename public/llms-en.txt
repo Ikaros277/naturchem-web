@@ -30,6 +30,7 @@ Services provided in the Czech Republic:
 - Workplace: https://www.naturchem.cz/en/sluzby/pracovni-prostredi/
 - Noise: https://www.naturchem.cz/en/sluzby/mereni-hluku/
 - Dispersion studies: https://www.naturchem.cz/en/sluzby/rozptylove-studie/
+- Lighting calculations and daylight studies: https://www.naturchem.cz/en/sluzby/vypocty-osvetleni/
 - Expert reports: https://www.naturchem.cz/en/sluzby/odborne-posudky/
 - EIA: https://www.naturchem.cz/en/sluzby/eia-oznameni-zameru/
 

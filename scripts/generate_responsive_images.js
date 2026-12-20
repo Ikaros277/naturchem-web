@@ -50,7 +50,7 @@ async function main() {
   const heroSources = new Set([...articleSources, ...getKnownHeroImageSources()]);
   for (const src of [...heroSources].sort()) {
     // Approved authentic photographs already have carefully prepared LCP variants.
-    if (getAuthenticPhotoBySrc(src)) continue;
+    if (getAuthenticPhotoBySrc(src) || src.endsWith(".svg")) continue;
     heroes[src] = await encode(src, [640, 1280]);
   }
   fs.writeFileSync(path.join(root, "src/lib/responsive-images.json"), JSON.stringify({ thumbs, heroes }, null, 2) + "\n");

@@ -21,6 +21,8 @@ const sourceLinks = [
   { title: "Kotelny", href: "/mereni-emisi-kotelen" },
   { title: "Bioplynové stanice", href: "/mereni-emisi-bioplynovych-stanic" },
   { title: "Dieselagregáty", href: "/mereni-emisi-dieselagregat" },
+  { title: "Sušárny", href: "/mereni-emisi-susaren" },
+  { title: "Dřevozpracující provozy", href: "/mereni-emisi-drevozpracujicich-provoze" },
 ];
 
 /** Local Czech prototype. Unique technical information stays in server HTML;

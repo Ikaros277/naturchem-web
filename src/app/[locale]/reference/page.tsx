@@ -1,3 +1,4 @@
+import { PracticeNav } from "@/components/PracticeNav";
 import "@/app/references.generated.css";
 import type { Metadata } from "next";
 import { PageHeroBand } from "@/components/PageHeroBand";
@@ -71,6 +72,7 @@ export default async function ReferencePage({ params }: Props) {
           <p className="page-lead">{reference.referenceIntro}</p>
         </header>
       </PageHeroBand>
+      {locale === "cs" && <PracticeNav current="reference" />}
 
       {locale === "cs" ? <ReferencePhotoShowcase examplesById={completeExamplesById} /> : null}
 

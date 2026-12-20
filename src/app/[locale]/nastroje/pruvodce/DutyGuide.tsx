@@ -25,6 +25,7 @@ const art: Record<string, [string, number]> = {
   hlukPrace: ["mereni-hluku", 0],
   vibrace: ["mereni-vibraci", 0],
   telo: ["mereni-vibraci", 1],
+  svetloNavrh: ["vypocty-osvetleni", 0],
   svetlo: ["mereni-osvetleni", 0],
   svetloVenku: ["mereni-osvetleni", 0],
   kolaudaceSvetlo: ["mereni-osvetleni", 0],
@@ -63,6 +64,7 @@ function Arrow({ back = false }: { back?: boolean }) {
 const requests = {
   kolaudace: "Poptat měření ke kolaudaci", hala: "Poptat měření v hale", prace: "Poptat měření pracoviště",
   teplo: "Probrat podmínky na pracovišti", iso: "Poptat měření diisokyanátů", hluk: "Probrat měření hluku",
+  svetloNavrh: "Poptat výpočet osvětlení",
   emise: "Poptat měření emisí", vibrace: "Poptat měření vibrací", svetlo: "Poptat měření osvětlení",
   klima: "Poptat měření mikroklimatu", rozptyl: "Poptat rozptylovou studii", studie: "Poptat hlukovou studii",
   akustika: "Probrat akustiku budovy", model: "Poptat porovnání variant", dopady: "Poptat obě studie",

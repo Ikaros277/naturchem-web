@@ -67,6 +67,7 @@ const heroSlugImages: Record<string, HeroImageConfig> = {
 
   "hlukove-studie": hero("hlukove-studie", "hlukove-studie-context"),
   "rozptylove-studie": hero("rozptylove-studie", "rozptylove-studie-context"),
+  "vypocty-osvetleni": { src: "/hero/vypocty-osvetleni.svg" },
   "modelove-vypocty": hero("modelove-vypocty", "modelove-vypocty-context"),
   "akusticke-posudky": hero("akusticke-posudky"),
 

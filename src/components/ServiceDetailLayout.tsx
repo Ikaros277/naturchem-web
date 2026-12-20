@@ -44,10 +44,16 @@ function DetailList({ items }: { items: string[] }) {
 
 const alternativeAssignments: Record<string, [string, string, string]> = {
   "sluzby/technicke-prilohy": ["Porovnáváte několik variant projektu?", "/sluzby/modelove-vypocty", "Modelové výpočty hluku a rozptylu"],
-  "sluzby/hlukove-studie": ["Hluk zařízení uvnitř budovy", "/sluzby/akusticke-posudky", "Akustické posudky"],
+  "sluzby/hlukove-studie": ["Další možnosti:", "/sluzby/akusticke-posudky", "akustický posudek uvnitř budovy"],
   "sluzby/rozptylove-studie": ["Řešíte u stejného záměru také hluk?", "/sluzby/imisni-dopady", "Společné posouzení hluku a imisí"],
+  "sluzby/vypocty-osvetleni": ["Potřebujete protokol po montáži?", "/sluzby/mereni-osvetleni", "Měření osvětlení na místě"],
   "sluzby/mereni-osvetleni": ["Předáváte novou halu?", "/mereni-pro-kolaudaci", "Měření pro kolaudaci"],
-  "sluzby/pracovni-prostredi": ["Zavádíte novou práci nebo měníte výrobu?", "/mereni-pracovniho-prostredi-kategorizace-praci", "Podklady pro kategorizaci prací"],
+  "sluzby/mereni-tepelna-chladova-zatez": ["Potřebujete znát teplotu, vlhkost a proudění vzduchu?", "/sluzby/mereni-mikroklimatu", "Měření mikroklimatu"],
+  "sluzby/odborne-posudky": ["Jak zdroj ovlivní ovzduší v okolí?", "/sluzby/rozptylove-studie", "Rozptylová studie"],
+  "sluzby/ippc-integrovana-povoleni": ["Řešíte samostatné povolení zdroje ovzduší?", "/sluzby/povoleni-provozu", "Povolení provozu zdroje"],
+  "sluzby/eia-oznameni-zameru": ["Oznámení už má svého zpracovatele?", "/sluzby/technicke-prilohy", "Jednotlivé přílohy k projektu a EIA"],
+  "sluzby/zjistovaci-rizeni-eia": ["Potřebujete zpracovat celé oznámení?", "/sluzby/eia-oznameni-zameru", "Oznámení záměru EIA"],
+  "sluzby/ispop": ["Připravujete roční hlášení za zdroje ovzduší?", "/ispop-rocni-hlaseni-emise", "Roční hlášení emisí"],
   "sluzby/mereni-mikroklimatu": ["Práce u pece nebo v chladu", "/sluzby/mereni-tepelna-chladova-zatez", "Tepelná a chladová zátěž"]
 };
 
@@ -111,9 +117,16 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         </div>
       </div>
       <div className={`container ${styles.body}`}>
-        {workplace ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření a odběry" /> : null}
+        {workplace ? <>
+          <nav className={styles.routes} aria-label="Výběr podle zadání">
+            <a href={href("/mereni-pracovniho-prostredi-kategorizace-praci")}>Potřebuji zařadit práci do kategorie</a>
+            <a href="#akreditovany-rozsah">Vím, co potřebuji změřit</a>
+            <a href={href("/podklady-pro-khs")}>Mám požadavek od hygieny</a>
+          </nav>
+          <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření a odběry" />
+        </> : null}
         <section className={styles.overview} aria-labelledby="service-overview-heading">
-          <div className={styles.offer}>
+          {workplace ? <h2 className="sr-only" id="service-overview-heading">Příklad měření a podklady k nabídce</h2> : <div className={styles.offer}>
             <h2 id="service-overview-heading">{decisionFirst ? "Měření a výstupy pro Váš provoz" : overview?.heading ?? (emissions ? "Měření, vyhodnocení a protokol." : copy.overviewHeading)}</h2>
             <div className={styles.features}>
               {decisionFirst ? <>
@@ -130,11 +143,22 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             </div>
             {alternative && <p className={styles.situations}>
               <strong>{alternative[0]}</strong><a href={href(alternative[1])}>{alternative[2]}</a>
+              {content.slug === "sluzby/hlukove-studie" && <> nebo <a href={href("/sluzby/mereni-hluku")}>měření současného stavu</a></>}
+              {content.slug === "sluzby/rozptylove-studie" && <>. Můžeme zajistit i <a href={href("/sluzby/povoleni-provozu")}>zpracování žádosti o povolení provozu</a>.</>}
+              {content.slug === "sluzby/mereni-osvetleni" && <>. Před montáží Vám pomůže <a href={href("/sluzby/vypocty-osvetleni")}>výpočet osvětlení</a>.</>}
             </p>}
-            {content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>
+            {locale === "cs" && content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>
+              U plánované změny můžeme měření současného stavu doplnit o <a href={href("/sluzby/hlukove-studie")}>hlukovou studii</a>. Pro hluk mezi místnostmi nabízíme <a href={href("/sluzby/akusticke-posudky")}>akustický posudek</a>.
+            </p> : content.slug === "sluzby/mereni-hluku" ? <p className={styles.situations}>
               <strong>{ui.noiseHint}</strong><a href={href("/sluzby/hlukove-studie")}>{ui.noiseLink} →</a>
             </p> : null}
-          </div>
+            {locale === "cs" && ["sluzby/chemicke-latky", "sluzby/mereni-diisokyanatu"].includes(content.slug) &&
+              <p className={styles.situations}>
+                <strong>Další služby pro práci s chemikáliemi</strong>
+                <a href={href("/sluzby/bezpecnostni-listy")}>Bezpečnostní listy</a>, <a href={href("/sluzby/skoleni-chemicke-legislativy")}>školení pracovníků</a>
+                {content.slug === "sluzby/chemicke-latky" && <>, <a href={href("/sluzby/pracovni-prostredi")}>měření expozice při práci</a></>}
+              </p>}
+          </div>}
           {evidence && !editorialEmissions ? <aside className={styles.evidence} aria-label="Ukázka realizace" data-service-evidence>
               {evidencePhoto && evidenceSources ? <figure className={styles.evidenceFigure} data-service-reference-photo={evidencePhoto.exampleId}>
                 <picture>
@@ -162,13 +186,13 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 <ServiceIcon icon="process-vystup" variant="plain" size={30} />
                 <h2 id="service-docs-heading">{ui.docs}</h2>
               </div>
-              <DetailList items={editorialEmissions || decisionFirst ? content.docs : content.docs.slice(0, 3)} />
+              <DetailList items={content.docs} />
               {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
             </div>
             <div className={styles.panelAction}>
               {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
               {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
-              <a className={styles.panelCta} href={contactHref}>{ui.inquiry}<span aria-hidden="true">→</span></a>
+              <a className={styles.panelCta} href={contactHref}>{contactLabel}<span aria-hidden="true">→</span></a>
               <p className={styles.response}>{ui.responseFull}</p>
             </div>
           </aside>
@@ -178,23 +202,20 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
           <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
           <div className={faqItems.length ? styles.detailsGrid : styles.detailsGridSolo}>
           <div className={styles.disclosures}>
-            {!decisionFirst ? <details><summary><ServiceIcon icon="process-rozsah" size={22} className={styles.disclosureIcon} /><span>{ui.scopeAndOutputs}</span></summary><div className={styles.detailColumns}>
+            {!decisionFirst || workplace ? <details><summary><ServiceIcon icon="process-rozsah" size={22} className={styles.disclosureIcon} /><span>{ui.scopeAndOutputs}</span></summary><div className={styles.detailColumns}>
               <div><h3>{content.scopeHeading ?? copy.scopeHeading}</h3><DetailList items={content.scope} /></div>
               <div><h3>{copy.outputsHeading}</h3><DetailList items={content.outputs} /></div>
             </div></details> : null}
             {content.whenNeeded.length ? <details><summary><ServiceIcon icon="process-posouzeni" size={22} className={styles.disclosureIcon} /><span>{copy.whenNeededHeading}</span></summary><div className={styles.detailBody}>
               {workplace ? <p className={styles.fullIntro}><InlineEmphasis text={content.intro} /></p> : null}
               <DetailList items={content.whenNeeded} /></div></details> : null}
-            {decisionFirst ? <details><summary><ServiceIcon icon="contact-building" size={22} className={styles.disclosureIcon} /><span>Další situace a příprava pracoviště</span></summary><div className={styles.detailColumns}>
-              <div><h3>{ui.situations}</h3><DetailList items={content.practicalSituations ?? []} /></div>
-              <div><h3>{copy.mistakesHeading}</h3><DetailList items={content.commonMistakes ?? []} /></div>
-            </div></details> : <>
-            <details><summary><ServiceIcon icon="contact-mail" size={22} className={styles.disclosureIcon} /><span>{ui.preparation}</span></summary><div className={styles.detailColumns}>
-              <div><h3>{ui.docs}</h3><DetailList items={content.docs} /></div>
-              {content.commonMistakes?.length ? <div><h3>{copy.mistakesHeading}</h3><DetailList items={content.commonMistakes} /></div> : null}
-            </div></details>
-            {content.practicalSituations?.length ? <details><summary><ServiceIcon icon="contact-building" size={22} className={styles.disclosureIcon} /><span>{ui.situations}</span></summary><div className={styles.detailBody}><DetailList items={content.practicalSituations} /></div></details> : null}
-            </>}
+            {content.practicalSituations?.length || content.commonMistakes?.length ? <details>
+              <summary><ServiceIcon icon="contact-building" size={22} className={styles.disclosureIcon} /><span>{decisionFirst ? "Další situace a příprava pracoviště" : ui.preparation}</span></summary>
+              <div className={styles.detailColumns}>
+                {content.practicalSituations?.length ? <div><h3>{ui.situations}</h3><DetailList items={content.practicalSituations} /></div> : null}
+                {content.commonMistakes?.length ? <div><h3>{copy.mistakesHeading}</h3><DetailList items={content.commonMistakes} /></div> : null}
+              </div>
+            </details> : null}
           </div>
           {faqItems.length ? <div className={styles.faq}>
             <h3><ServiceIcon icon="faq" size={24} className={styles.faqIcon} />{ui.faq}</h3>

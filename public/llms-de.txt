@@ -30,6 +30,7 @@ Leistungen in der Tschechischen Republik:
 - Arbeitsplatz: https://www.naturchem.cz/de/sluzby/pracovni-prostredi/
 - Lärm: https://www.naturchem.cz/de/sluzby/mereni-hluku/
 - Ausbreitungsstudien: https://www.naturchem.cz/de/sluzby/rozptylove-studie/
+- Lichtberechnungen und Tageslichtstudien: https://www.naturchem.cz/de/sluzby/vypocty-osvetleni/
 - Gutachten: https://www.naturchem.cz/de/sluzby/odborne-posudky/
 - UVP: https://www.naturchem.cz/de/sluzby/eia-oznameni-zameru/
 

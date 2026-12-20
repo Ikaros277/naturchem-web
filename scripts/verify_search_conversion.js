@@ -121,6 +121,7 @@ async function main() {
   assert.deepEqual(nextSteps, [
     ...approvalNextSteps.map(link => ({ slug: "mereni-pro-kolaudaci", link })),
     { slug: "pro-stavebni-firmy", link: { href: "/sluzby/technicke-prilohy", label: "Podklady pro projektanta" } },
+    { slug: "pro-stavebni-firmy", link: { href: "/sluzby/vypocty-osvetleni", label: "Výpočty osvětlení" } },
     { slug: "pro-stavebni-firmy", link: { href: "/mereni-nove-haly", label: "Měření před předáním haly" } },
     { slug: "mereni-hluku-praha", link: { href: "/sluzby/hlukove-studie", label: "Nabídka hlukových studií" } }
   ]);

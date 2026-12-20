@@ -65,7 +65,7 @@ export const serviceGroups: ServiceGroup[] = [
     id: "studie-vypocty",
     title: "Studien, Berechnungen und Modellierung",
     intro:
-      "Ausbreitungs- und Lärmstudien, Berechnungen und Folgenabschätzungen für Projekte und Betriebsänderungen.",
+      "Ausbreitungs-, Lärm- und Lichtstudien für Bauvorhaben und Betriebsänderungen.",
     items: [
       {
         title: "Ausbreitungsstudien",
@@ -81,6 +81,11 @@ export const serviceGroups: ServiceGroup[] = [
         title: "Akustische Berichte",
         href: "/sluzby/akusticke-posudky",
         text: "Wir beurteilen Lärm aus Anlagen und Technikräumen innerhalb von Gebäuden und empfehlen bei Bedarf Maßnahmen."
+      },
+      {
+        title: "Lichtberechnungen",
+        href: "/sluzby/vypocty-osvetleni",
+        text: "Wir vergleichen die Anordnung der Leuchten und den Lichteinfall durch Fenster und Oberlichter."
       },
       {
         title: "Modellberechnungen",

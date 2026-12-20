@@ -56,6 +56,7 @@ const hrefToIcon: Record<string, ServiceIconKey> = {
   "/sluzby/rozptylove-studie": "rozptyl",
   "/sluzby/hlukove-studie": "hlukova-studie",
   "/sluzby/akusticke-posudky": "akustika",
+  "/sluzby/vypocty-osvetleni": "osvetleni",
   "/sluzby/modelove-vypocty": "model",
   "/sluzby/imisni-dopady": "imis-hluk",
   "/sluzby/odborne-posudky": "posudek",

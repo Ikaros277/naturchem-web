@@ -4,6 +4,62 @@ type ServiceOverview = Pick<ServiceCommercialIntent, "heading" | "features">;
 
 /** Concise summaries of the existing scope; titles and full technical copy stay unchanged. */
 export const serviceOverviews: Record<string, ServiceOverview> = {
+  "mereni-hluku": {
+    heading: "Kde Vás hluk omezuje",
+    features: [
+      { title: "V okolí provozovny", text: "U běžící technologie změříme hluk v okolí. Pro výběr místa a času měření potřebujeme znát provozní režim." },
+      { title: "Na pracovišti", text: "Uveďte, u kterých strojů lidé pracují a jak dlouho. Podle průběhu směny navrhneme měření hluku při práci." },
+      { title: "V bytě nebo u domu", text: "Popište, odkud hluk přichází a kdy Vás ruší. Podle zdroje s Vámi nejprve ověříme, zda má měření smysl." },
+    ],
+  },
+  "odborne-posudky": {
+    heading: "Podklady k provozu zdroje",
+    features: [
+      { title: "Nový zdroj", text: "Z popisu technologie a její kapacity připravíme podklady k posouzení provozu." },
+      { title: "Změna technologie", text: "Porovnáme plánovanou úpravu se stávajícím povolením a dostupnými výsledky měření emisí." },
+      { title: "Požadavek úřadu", text: "Pošlete nám přesné znění požadavku. Ověříme s Vámi, zda potřebujete posudek zdroje, rozptylovou studii, nebo obojí." },
+    ],
+  },
+  "provozni-rady": {
+    heading: "Nový provozní řád nebo aktualizace",
+    features: [
+      { title: "Zahájení provozu", text: "Připravíme provozní řád podle technologie a podmínek provozu zdroje." },
+      { title: "Úprava zařízení", text: "U změny filtrace, výkonu nebo paliva vyjdeme ze stávajícího řádu a popisu úprav." },
+      { title: "Po změně povolení", text: "Projdeme podmínky rozhodnutí a zapracujeme je do pokynů pro obsluhu." },
+    ],
+  },
+  "skoleni-chemicke-legislativy": {
+    heading: "Chemické látky při každodenní práci",
+    features: [
+      { title: "Příjem a skladování", text: "Ukážeme, kde v bezpečnostním listu najít podmínky skladování konkrétní směsi." },
+      { title: "Označování obalů", text: "Probereme, které údaje na obalu zkontrolovat při používání přípravku." },
+      { title: "Práce ve výrobě", text: "Podle činností účastníků vybereme příklady z výroby, skladu nebo laboratoře." },
+    ],
+  },
+  "chemicke-latky": {
+    heading: "Od příjmu látky po použití ve výrobě",
+    features: [
+      { title: "Doklady od dodavatelů", text: "Projdeme bezpečnostní listy k látkám a směsím, které ve Vašem provozu používáte." },
+      { title: "Sklad a pracoviště", text: "Zkontrolujeme označení obalů a způsob skladování i přelévání přípravků." },
+      { title: "Pravidla pro obsluhu", text: "Navrhneme, jak zjištěné nedostatky řešit a které postupy s pracovníky projít." },
+    ],
+  },
+  "mereni-tepelna-chladova-zatez": {
+    heading: "Podmínky práce v teple a chladu",
+    features: [
+      { title: "Místo výkonu práce", text: "U pece nebo v chlazeném skladu vybereme místa, kde lidé skutečně pracují." },
+      { title: "Průběh směny", text: "Zohledníme dobu na jednotlivých stanovištích, fyzickou náročnost práce a pracovní oděv." },
+      { title: "Vyhodnocení zátěže", text: "Předáme protokol, který využijete při posuzování pracovního režimu a kategorizaci prací." },
+    ],
+  },
+  "mereni-diisokyanatu": {
+    heading: "Expozice při práci s pěnami, laky a lepidly",
+    features: [
+      { title: "Používané přípravky", text: "Podle bezpečnostních listů vybereme látky, na které se při měření zaměříme." },
+      { title: "Průběh práce", text: "Domluvíme měření v době, kdy pracovníci přípravky míchají, nanášejí nebo stříkají." },
+      { title: "Výsledky pro konkrétní práci", text: "V protokolu přiřadíme výsledky k posuzovaným činnostem jako podklad pro kategorizaci prací." },
+    ],
+  },
   "modelove-vypocty": {
     heading: "Výpočty pro porovnání variant",
     features: [

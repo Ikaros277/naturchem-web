@@ -117,6 +117,8 @@ const drawings = {
 type Motif = keyof typeof drawings;
 const themes: Record<string, readonly Motif[]> = {
   "mereni-vibraci": ["tool", "truck", "report"],
+  "vypocty-osvetleni": ["lamp", "hall", "plan"],
+  "pro-stavebni-firmy": ["plan", "lamp", "hall"],
   "mereni-osvetleni": ["lamp", "hall", "report"],
   "mereni-mikroklimatu": ["climate", "report"],
   "pracovni-prostredi": ["lab", "report"],

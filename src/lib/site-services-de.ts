@@ -64,6 +64,14 @@ export const services = [
     contactService: "Hlukové studie"
   },
   {
+    href: "/sluzby/vypocty-osvetleni",
+    title: "Lichtberechnungen",
+    short: "Kunstlicht und Tageslicht am Arbeitsplatz.",
+    cta: "Mehr zu Lichtberechnungen",
+    contactCta: "Lichtberechnung anfragen",
+    contactService: "Výpočty osvětlení"
+  },
+  {
     href: "/sluzby/odborne-posudky",
     title: "Gutachten",
     short: "Meldungen nach dem Luftschutzgesetz, Technikänderungen und Betriebsgenehmigungen.",

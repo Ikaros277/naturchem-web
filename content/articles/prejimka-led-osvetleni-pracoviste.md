@@ -31,7 +31,7 @@ Pokud se současně měnilo rozložení regálů či stolů, připojte nákres a
 
 ## Kdy se dokládá měření
 
-Podmínky pracovního osvětlení stanoví [nařízení vlády č. 361/2007 Sb.](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627). Pro konkrétní pracoviště záleží také na povaze změny, projektu a podmínkách případného řízení. Nařízení za vymezených podmínek připouští upuštění od měření; jedním z předpokladů je doložená shoda typů a rozmístění z návrhu se skutečnou soustavou. Posouzení se týká i požadované udržované osvětlenosti pro úkol. Ověřte použitelnost výjimky pro svou situaci, zejména pokud se při montáži měnil typ svítidla nebo uspořádání pracoviště.
+Podmínky pracovního osvětlení stanoví [nařízení vlády č. 361/2007 Sb.](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627). Podle § 45a odst. 4 se po realizaci záměru elektrické osvětlení měří. Od měření lze v tomto režimu upustit, pokud se typy i rozmístění instalovaných svítidel prokazatelně shodují s návrhem a vypočtená udržovaná osvětlenost dosahuje alespoň 1,2násobku hodnoty požadované českou technickou normou pro daný zrakový úkol a činnost. Pokud se při montáži změnil typ svítidla nebo uspořádání pracoviště, ověřte, zda návrh stále odpovídá skutečnému stavu.
 
 Podmínky podrobněji vysvětlujeme v přehledu [osvětlení pracoviště pro KHS a kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/). Pro vnitřní pracoviště je dostupná anotace v [katalogovém záznamu ČSN EN 12464-1](https://csnonline.agentura-cas.cz/Detailnormy.aspx?k=514798).
 

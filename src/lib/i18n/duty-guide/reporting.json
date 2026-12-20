@@ -1,0 +1,254 @@
+{
+  "Identifikace provozovny, seznam zdrojů, roční spotřeby, provozní hodiny, protokoly a výpočty emisí. Výpočet poplatků před případným snížením.": [
+    "Site identifier, sources, annual consumption, operating hours, reports, emission calculations and fees before any reduction.",
+    "Kennung der Betriebsstätte, Quellenliste, Jahresverbrauch, Betriebsstunden, Messberichte, Emissionsberechnungen und Berechnung der Abgaben vor einer etwaigen Ermäßigung."
+  ],
+  "Pomůžeme Vám zkontrolovat emisní údaje pro roční hlášení.": [
+    "We can check your emissions data for the annual report.",
+    "Wir helfen Ihnen, die Emissionsdaten für die Jahresmeldung zu prüfen."
+  ],
+  "Probrat podklady pro ISPOP": [
+    "Discuss documents for ISPOP",
+    "Unterlagen für ISPOP besprechen"
+  ],
+  "Za samotný chov souhrnnou provozní evidenci nehlásíte": [
+    "No annual operating summary is required for livestock farming alone",
+    "Für die Tierhaltung allein entfällt die jährliche Betriebsmeldung"
+  ],
+  "Samotný chov hospodářských zvířat": [
+    "Livestock farming only",
+    "Ausschließlich Nutztierhaltung"
+  ],
+  "Na provozovatele samotného chovu se podle § 17 odst. 4 zákona o ochraně ovzduší nevztahuje povinnost ohlásit souhrnnou provozní evidenci podle odst. 3 písm. c).": [
+    "Under Section 17(4) of the Air Protection Act, livestock farming itself is exempt from the annual reporting requirement in subsection 3(c).",
+    "Nach § 17 Abs. 4 des tschechischen Luftreinhaltegesetzes entfällt für die Nutztierhaltung selbst die Pflicht zur jährlichen Betriebsmeldung nach Abs. 3 Buchst. c."
+  ],
+  "Samostatně prověřte případnou kotelnu, sušárnu a další zdroje v areálu. Výjimku pro chov nelze automaticky vztáhnout na celou provozovnu nebo na jiná hlášení.": [
+    "Assess any boilers, dryers and other sources on site separately. The livestock exemption does not automatically cover the whole site or other reporting duties.",
+    "Prüfen Sie Heizungsanlagen, Trockner und andere Quellen am Standort gesondert. Die Ausnahme für Tierhaltung gilt nicht automatisch für die gesamte Betriebsstätte oder andere Meldepflichten."
+  ],
+  "Seznam ostatních technologií a jejich projektované kapacity.": [
+    "Other processes and their design capacities.",
+    "Weitere Anlagen und ihre Auslegungskapazitäten."
+  ],
+  "Za samotný chov kvůli této evidenci službu objednávat nemusíte.": [
+    "You do not need to order a reporting service for livestock farming alone.",
+    "Für die Tierhaltung allein brauchen Sie uns mit dieser Meldung nicht zu beauftragen."
+  ],
+  "Za nevyjmenovaný zdroj tuto evidenci nehlásíte": [
+    "No annual operating summary is due for an unlisted source",
+    "Für eine nicht gelistete Quelle entfällt diese Meldung"
+  ],
+  "Souhrnná evidence u nevyjmenovaného zdroje": [
+    "Annual reporting for an unlisted source",
+    "Jährliche Betriebsmeldung bei nicht gelisteten Quellen"
+  ],
+  "Povinnost ohlašovat souhrnnou provozní evidenci podle § 17 odst. 3 písm. c) se váže na vyjmenované zdroje.": [
+    "The annual reporting duty under Section 17(3)(c) applies to listed sources.",
+    "Die Pflicht zur jährlichen Betriebsmeldung nach § 17 Abs. 3 Buchst. c betrifft gelistete Quellen."
+  ],
+  "Pokud se technologie nebo výkon změnily, znovu prověřte zařazení včetně pravidel pro sčítání zdrojů. Ostatní zdroje a další povinnosti posuzujte samostatně.": [
+    "If the process or capacity has changed, reassess the classification, including the rules on aggregating sources. Consider other sources and obligations separately.",
+    "Bei geänderter Technik oder Leistung prüfen Sie die Einstufung erneut. Beachten Sie die Regeln zur Zusammenfassung von Quellen. Beurteilen Sie andere Quellen und Pflichten gesondert."
+  ],
+  "Popis technologie, kapacity a další zdroje v provozovně.": [
+    "Process description, capacities and other sources at the site.",
+    "Verfahrensbeschreibung, Kapazitäten und weitere Quellen am Standort."
+  ],
+  "Za potvrzený nevyjmenovaný zdroj tuto evidenci do ISPOP nezadávejte. Při pochybnostech znovu projděte zařazení.": [
+    "If you have confirmed the source is unlisted, do not enter it in ISPOP for this report. If in doubt, review its classification.",
+    "Ist die Quelle nachweislich nicht gelistet, erfassen Sie sie für diese Meldung nicht in ISPOP. Prüfen Sie im Zweifel die Einstufung erneut."
+  ],
+  "Výjimka závisí na tom, kdo objekt provozuje": [
+    "The exemption depends on who operates the facility",
+    "Die Ausnahme hängt vom Betreiber der Einrichtung ab"
+  ],
+  "Souhrnná evidence ve vojenském objektu": [
+    "Annual reporting at a military facility",
+    "Jährliche Betriebsmeldung in einer militärischen Einrichtung"
+  ],
+  "Výjimka z ohlašování se podle § 17 odst. 3 písm. c) týká zdroje ve vojenském objektu provozovaném Ministerstvem obrany nebo jím zřízenou organizací.": [
+    "The reporting exemption under Section 17(3)(c) covers a source in a military facility operated by the Ministry of Defence or an organisation it has established.",
+    "Die Ausnahme von der Meldepflicht nach § 17 Abs. 3 Buchst. c betrifft eine Quelle in einer militärischen Einrichtung, die das Verteidigungsministerium oder eine von ihm errichtete Organisation betreibt."
+  ],
+  "Ověřte provozovatele objektu. Rozlišujte vedení a uchovávání evidence od jejího ohlašování. U ostatních objektů ověřte běžné podmínky pro daný zdroj.": [
+    "Confirm who operates the facility. Distinguish keeping and retaining records from reporting them. At other facilities check the standard requirements for the source.",
+    "Klären Sie, wer die Einrichtung betreibt. Unterscheiden Sie die Führung und Aufbewahrung der Aufzeichnungen von der Meldepflicht. Prüfen Sie bei anderen Einrichtungen die üblichen Anforderungen für die jeweilige Quelle."
+  ],
+  "Zařazení zdroje a informace o provozovateli objektu.": [
+    "Source classification and details of the facility operator.",
+    "Einstufung der Quelle und Angaben zum Betreiber der Einrichtung."
+  ],
+  "Režim hlášení ověřte s osobou odpovědnou za ochranu ovzduší v objektu. Údaje o objektu neposílejte přes veřejný formulář.": [
+    "Check the reporting rules with the person responsible for air protection at the facility. Do not send facility details through a public form.",
+    "Klären Sie die Meldepflicht mit der für Luftreinhaltung zuständigen Person vor Ort. Übermitteln Sie keine Angaben zur Einrichtung über ein öffentliches Formular."
+  ],
+  "Probrat hlášení za rok 2026": [
+    "Discuss your 2026 filing",
+    "Meldung für 2026 besprechen"
+  ],
+  "Pro roční hlášení si pohlídejte 31. březen": [
+    "Note the annual reporting deadline of 31 March",
+    "Frist für die Jahresmeldung: 31. März"
+  ],
+  "Připravíme souhrnnou provozní evidenci a po dohodě za Vás hlášení podáme přes ISPOP.": [
+    "We can prepare the annual operating summary and, by agreement, submit it via ISPOP on your behalf.",
+    "Wir erstellen die jährliche Betriebsmeldung und reichen sie nach Absprache für Sie über ISPOP ein."
+  ],
+  "Souhrnná provozní evidence do ISPOP": [
+    "Annual operating summary in ISPOP",
+    "Jährliche Betriebsmeldung über ISPOP"
+  ],
+  "Ověřte zařazení každého zdroje v provozovně a případné výjimky podle § 17 odst. 3 a 4. Pro hlášení porovnejte evidenci se skutečnou spotřebou a dobou provozu za celý rok.": [
+    "Check each source’s classification and any exemptions under Section 17(3) and (4). Reconcile the records with actual consumption and operating hours for the whole year.",
+    "Prüfen Sie für jede Quelle die Einstufung und etwaige Ausnahmen nach § 17 Abs. 3 und 4. Gleichen Sie die Aufzeichnungen mit dem tatsächlichen Verbrauch und den Betriebsstunden des gesamten Jahres ab."
+  ],
+  "Identifikace provozovny, seznam zdrojů, roční spotřeby, provozní hodiny a výsledky měření nebo výpočtů emisí.": [
+    "Site identifier, sources, annual consumption, operating hours and results of emissions testing or calculations.",
+    "Kennung der Betriebsstätte, Quellenliste, Jahresverbrauch, Betriebsstunden und Ergebnisse der Emissionsmessungen oder -berechnungen."
+  ],
+  "Řádné poplatkové přiznání za rok 2026": [
+    "Regular air pollution fee return for 2026",
+    "Reguläre Erklärung zur Luftverschmutzungsabgabe für 2026"
+  ],
+  "Samostatně ověřte ohlášení souhrnné provozní evidence. Povinnost hlásit evidenci nezávisí na výši poplatku.": [
+    "Check the annual operating summary separately. The duty to file it does not depend on the fee amount.",
+    "Prüfen Sie die jährliche Betriebsmeldung gesondert. Die Meldepflicht hängt nicht von der Höhe der Abgabe ab."
+  ],
+  "Oprava podaného hlášení": [
+    "Correcting a report you have submitted",
+    "Korrektur einer eingereichten Meldung"
+  ],
+  "Zjistěte, ve kterém podání je chyba": [
+    "Identify the filing that contains the error",
+    "Welche Meldung enthält den Fehler?"
+  ],
+  "Například oprava spotřeby paliva může změnit také výpočet emisí. Ověřte dopad na oba formuláře.": [
+    "Correcting fuel consumption can change the emissions calculation. Check the effect on both forms.",
+    "Die Korrektur des Brennstoffverbrauchs kann auch die Emissionsberechnung ändern. Prüfen Sie die Auswirkungen auf beide Formulare."
+  ],
+  "Najděte potvrzení o podání, stav v ISPOP a případnou výzvu úřadu. U poplatkového přiznání ověřte postup s krajským úřadem. Hranici pro první řádné podání nepoužívejte k rozhodnutí, zda máte chybu opravit.": [
+    "Find the filing receipt, the status in ISPOP and any notice from the authority. For a fee return, check the correction procedure with the regional authority. The initial filing threshold does not determine whether an error must be corrected.",
+    "Suchen Sie die Eingangsbestätigung, den Status in ISPOP und eine etwaige behördliche Aufforderung heraus. Klären Sie bei der Abgabenerklärung die Berichtigung mit der Regionalbehörde. Die Schwelle für die erstmalige reguläre Abgabe entscheidet nicht darüber, ob Sie einen Fehler berichtigen müssen."
+  ],
+  "Původní potvrzení, opravené hodnoty, rozdíl ve výpočtu a případná lhůta ve výzvě.": [
+    "Original receipt, corrected values, change in the calculation and any deadline in the notice.",
+    "Ursprüngliche Bestätigung, korrigierte Werte, Differenz in der Berechnung und etwaige Frist in der Aufforderung."
+  ],
+  "Porovnáme podání s evidencí a pomůžeme s opravou.": [
+    "We can compare your filing with the records and help you correct it.",
+    "Wir gleichen die Meldung mit den Aufzeichnungen ab und helfen bei der Berichtigung."
+  ],
+  "Obě roční povinnosti za rok 2026": [
+    "Both annual filings for 2026",
+    "Beide Jahresmeldungen für 2026"
+  ],
+  "Porovnejte roční údaje ve výpočtu s provozní evidencí. U každého podaného formuláře zvlášť ověřte stav v ISPOP.": [
+    "Compare the annual figures in the calculation with the operating records. Check the status of each submitted form separately in ISPOP.",
+    "Vergleichen Sie die Jahreswerte der Berechnung mit den Betriebsaufzeichnungen. Prüfen Sie in ISPOP den Status jedes eingereichten Formulars einzeln."
+  ],
+  "Identifikace provozovny, seznam zdrojů, roční spotřeby, provozní hodiny, protokoly a výpočty emisí.": [
+    "Site identifier, sources, annual consumption, operating hours, reports and emissions calculations.",
+    "Kennung der Betriebsstätte, Quellenliste, Jahresverbrauch, Betriebsstunden, Messberichte und Emissionsberechnungen."
+  ],
+  "Částka za celou provozovnu je pod 50 000 Kč už před uplatněním snížení nebo nevyměření poplatku.": [
+    "The total for the site is below CZK 50 000 even before any reduction or non-assessment of the fee.",
+    "Der Gesamtbetrag für die Betriebsstätte liegt schon vor einer etwaigen Ermäßigung oder Nichtfestsetzung der Abgabe unter 50 000 CZK."
+  ],
+  "Při částce přesně 50 000 Kč se již výjimka pro nižší částky neuplatní. Povinnost podat přiznání posuzujte odděleně od výsledné částky k úhradě.": [
+    "At exactly CZK 50 000 the exemption for lower amounts no longer applies. Assess the filing requirement separately from the amount ultimately payable.",
+    "Bei genau 50 000 CZK gilt die Ausnahme für niedrigere Beträge nicht mehr. Prüfen Sie die Erklärungspflicht unabhängig vom letztlich zu zahlenden Betrag."
+  ],
+  "Přístup k hlášení v ISPOP": [
+    "Access to ISPOP reporting",
+    "Zugang zur Meldung in ISPOP"
+  ],
+  "Zkontrolujte, za který subjekt můžete hlášení podat": [
+    "Check which entity you can file for",
+    "Prüfen Sie, für wen Sie Meldungen einreichen dürfen"
+  ],
+  "Přihlášení uživatele a oprávnění jednat za konkrétní firmu jsou dva rozdílné kroky.": [
+    "Signing in to ISPOP does not by itself authorise you to act for a particular company.",
+    "Die Anmeldung bei ISPOP berechtigt Sie noch nicht, für ein bestimmtes Unternehmen zu handeln."
+  ],
+  "V CRŽP ověřte vazbu uživatele na správné IČO. Při externím zpracování zkontrolujte také rozsah a platnost zmocnění. Pokud v ISPOP chybí provozovna, porovnejte její identifikátor s posledním podáním a obraťte se na podporu systému.": [
+    "In CRŽP check that the user is linked to the correct company number (IČO). For an external representative, check the scope and validity of the authorisation. If the site is missing in ISPOP, compare its identifier with the last filing and contact support.",
+    "Prüfen Sie im CRŽP die Zuordnung zur richtigen Unternehmensnummer (IČO). Bei externer Vertretung prüfen Sie auch Umfang und Gültigkeit der Vollmacht. Fehlt die Betriebsstätte in ISPOP, vergleichen Sie ihre Kennung mit der letzten Meldung und wenden Sie sich an den Support."
+  ],
+  "IČO, identifikátor provozovny, ohlašovací rok a typ formuláře. Heslo ani přístupové kódy nesdílejte.": [
+    "Company number (IČO), site identifier, reporting year and form type. Do not share passwords or access codes.",
+    "Unternehmensnummer (IČO), Kennung der Betriebsstätte, Berichtsjahr und Formularart. Geben Sie keine Passwörter oder Zugangscodes weiter."
+  ],
+  "Upřesníme postup zastoupení a po domluvě hlášení zpracujeme i podáme.": [
+    "We can explain how to authorise us and, by agreement, prepare and file your report.",
+    "Wir klären mit Ihnen die Bevollmächtigung und erstellen und übermitteln nach Absprache die Meldung."
+  ],
+  "Probrat přístup a zastoupení": [
+    "Discuss access and authorisation",
+    "Zugang und Vertretung besprechen"
+  ],
+  "Souhrnná provozní evidence za rok 2026": [
+    "Annual operating summary for 2026",
+    "Jährliche Betriebsmeldung für 2026"
+  ],
+  "Ohlaste provozní údaje do 31. března 2027": [
+    "Report operating data by 31 March 2027",
+    "Betriebsdaten bis zum 31. März 2027 melden"
+  ],
+  "Jestliže v jedné provozovně pracuje lakovna i kotelna, zkontrolujte, že máte údaje o všech vyjmenovaných zdrojích.": [
+    "If a paint shop and boiler house share the site, check that you have data for every listed source.",
+    "Betreiben Sie am selben Standort eine Lackiererei und ein Heizhaus, prüfen Sie, ob Daten zu allen gelisteten Quellen vorliegen."
+  ],
+  "Porovnejte seznam zdrojů s údaji za uplynulý rok. Doplňte změny technologie, provozní dobu a skutečnou spotřebu paliv nebo surovin. Poplatkové přiznání posuďte zvlášť.": [
+    "Compare the source list with last year’s records. Include process changes, operating hours and actual fuel or raw material consumption. Assess the fee return separately.",
+    "Gleichen Sie die Quellenliste mit den Vorjahresdaten ab. Ergänzen Sie technische Änderungen, Betriebszeiten sowie den tatsächlichen Brennstoff- oder Rohstoffverbrauch. Prüfen Sie die Abgabenerklärung gesondert."
+  ],
+  "Připravíme souhrnnou provozní evidenci a po dohodě ji za Vás podáme přes ISPOP.": [
+    "We can prepare your annual operating summary and submit it via ISPOP on your behalf by agreement.",
+    "Wir erstellen Ihre jährliche Betriebsmeldung und reichen sie nach Absprache für Sie über ISPOP ein."
+  ],
+  "Řádné poplatkové přiznání podávat nemusíte": [
+    "No regular fee return is required",
+    "Keine reguläre Abgabenerklärung erforderlich"
+  ],
+  "Podejte řádné poplatkové přiznání": [
+    "Submit a regular fee return",
+    "Reguläre Abgabenerklärung einreichen"
+  ],
+  "Nejdřív dopočítejte částku za celou provozovnu": [
+    "Calculate the total fee for the entire site first",
+    "Zunächst den Gesamtbetrag für die Betriebsstätte ermitteln"
+  ],
+  "Podejte evidenci, přiznání není povinné": [
+    "Submit the operating summary; no fee return is required",
+    "Betriebsmeldung einreichen, keine Abgabenerklärung erforderlich"
+  ],
+  "Do 31. března 2027 podejte oba formuláře": [
+    "Submit both forms by 31 March 2027",
+    "Beide Formulare bis zum 31. März 2027 einreichen"
+  ],
+  "Ohlaste evidenci a ověřte částku poplatků": [
+    "Submit the operating summary and check the fee amount",
+    "Betriebsmeldung einreichen und Abgabenhöhe prüfen"
+  ],
+  "Nejasný rozsah ročního hlášení": [
+    "Uncertainty about the scope of annual reporting",
+    "Umfang der Jahresmeldung unklar"
+  ],
+  "Nejdřív upřesněte, kdo a které zdroje provozoval": [
+    "First identify who operated each source",
+    "Zunächst den Betreiber jeder Quelle ermitteln"
+  ],
+  "Při převzetí areálu v průběhu roku se mohou doklady týkat různých provozovatelů. Samotný název technologie pro rozhodnutí o hlášení nestačí.": [
+    "After a mid-year takeover, records may relate to different operators. The name of the process alone cannot establish the reporting duties.",
+    "Bei einer Übernahme im laufenden Jahr können sich die Belege auf verschiedene Betreiber beziehen. Die Verfahrensbezeichnung allein reicht zur Klärung der Meldepflicht nicht aus."
+  ],
+  "Ke každému zařízení uveďte kapacitu, období provozu a provozovatele. Pokud se měnilo IČO nebo zařazení zdroje, ověřte rozdělení podání s příslušným úřadem.": [
+    "For each unit, state the capacity, operating period and operator. If the company number (IČO) or source classification changed, ask the competent authority how to split the filings.",
+    "Erfassen Sie für jede Anlage die Kapazität, den Betriebszeitraum und den Betreiber. Bei geänderter IČO oder Quelleneinstufung klären Sie die Aufteilung der Meldungen mit der zuständigen Behörde."
+  ],
+  "Projdeme s Vámi podklady a pomůžeme vyjasnit rozsah hlášení.": [
+    "We will review your records with you and help establish what to report.",
+    "Wir prüfen mit Ihnen die Unterlagen und klären, was zu melden ist."
+  ]
+}

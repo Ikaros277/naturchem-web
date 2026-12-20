@@ -1,0 +1,306 @@
+{
+  "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí. K oznámení přiložte příslušné protokoly podle § 38. Tento postup platí pro běžnou druhou kategorii, nikoli pro práci, o jejíž rizikovosti rozhodla hygiena.": [
+    "Match each task to the available results and flag any gaps in the assessment. Start gathering missing documents now. If the deadline is close, discuss how to proceed directly with the public health authority. Attach the relevant reports under Section 38 to the notification. This procedure applies to the standard second category, not to work designated as hazardous by the public health authority.",
+    "Ordnen Sie jeder Tätigkeit die vorhandenen Ergebnisse zu und kennzeichnen Sie noch offene Punkte. Kümmern Sie sich umgehend um fehlende Unterlagen. Steht die Frist kurz bevor, besprechen Sie das Vorgehen direkt mit der Hygienebehörde. Fügen Sie der Meldung die einschlägigen Berichte nach § 38 bei. Das gilt für die reguläre zweite Kategorie und nicht für Tätigkeiten, die die Hygienebehörde als risikobehaftet eingestuft hat."
+  ],
+  "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí. V žádosti také navrhněte kategorii práce a přiložte příslušné protokoly podle § 38.": [
+    "Match each task to the available results and flag any gaps in the assessment. Start gathering missing documents now. If the deadline is close, discuss how to proceed directly with the public health authority. Also propose a work category in the application and attach the relevant reports under Section 38.",
+    "Ordnen Sie jeder Tätigkeit die vorhandenen Ergebnisse zu und kennzeichnen Sie noch offene Punkte. Kümmern Sie sich umgehend um fehlende Unterlagen. Steht die Frist kurz bevor, besprechen Sie das Vorgehen direkt mit der Hygienebehörde. Schlagen Sie im Antrag auch die Kategorie der Tätigkeit vor und fügen Sie die einschlägigen Berichte nach § 38 bei."
+  ],
+  "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce proto začněte tím, čemu je zaměstnanec vystaven a po jakou část směny.": [
+    "Employers identify and assess risks. For each job, first establish what the employee is exposed to and for how much of the shift.",
+    "Arbeitgeber ermitteln und beurteilen Gefährdungen. Klären Sie für jede Tätigkeit, welchen Einflüssen die Beschäftigten wie lange während der Schicht ausgesetzt sind."
+  ],
+  "Od teploty vzduchu k posouzení tepelné zátěže": [
+    "From air temperature to heat stress assessment",
+    "Von der Lufttemperatur zur Beurteilung der Wärmebelastung"
+  ],
+  "Podklady pro kategorizaci práce v horku": [
+    "Evidence for classifying work in hot conditions",
+    "Unterlagen zur Einstufung von Tätigkeiten bei Hitze"
+  ],
+  "Při hodnocení chemického rizika vycházejte ze složení používaných výrobků i ze způsobu práce. Při míchání, stříkání a čištění může být expozice rozdílná.": [
+    "Assess chemical risks using both product composition and work practices. Exposure may differ between mixing, spraying and cleaning.",
+    "Berücksichtigen Sie bei der Beurteilung chemischer Gefährdungen die Zusammensetzung der Produkte und die Arbeitsweise. Beim Mischen, Spritzen und Reinigen kann die Exposition unterschiedlich ausfallen."
+  ],
+  "Pro posouzení expozice je důležité složení materiálu a způsob, jakým prach nebo dým vzniká. Měření na výduchu popisuje emise ven, nikoli expozici pracovníka.": [
+    "Exposure depends on the material composition and how dust or fumes are generated. Measurements at the exhaust outlet describe emissions to the outside, not worker exposure.",
+    "Für die Expositionsbeurteilung zählen die Zusammensetzung des Materials und die Entstehung von Staub oder Rauch. Eine Messung am Abluftauslass erfasst die Emissionen nach außen, nicht die Exposition der Beschäftigten."
+  ],
+  "Expozice souvisí se složením výrobků, množstvím, větráním a dobou jednotlivých operací. Zohledněte také krátké úkony s otevřenými nádobami.": [
+    "Exposure depends on product composition, quantities, ventilation and the duration of each task. Include brief tasks involving open containers.",
+    "Die Exposition hängt von der Produktzusammensetzung, der Menge, der Lüftung und der Dauer der einzelnen Vorgänge ab. Berücksichtigen Sie auch kurze Arbeiten an offenen Behältern."
+  ],
+  "Sepište čas u zdroje tepla, v ostatních částech provozu i na přestávkách. Vyberte směnu odpovídající běžné zátěži.": [
+    "Record time spent near the heat source, in other work areas and on breaks. Choose a shift with a typical workload and exposure.",
+    "Erfassen Sie die Zeiten an der Wärmequelle, in anderen Betriebsbereichen und in den Pausen. Wählen Sie eine Schicht mit üblicher Belastung."
+  ],
+  "K záznamu teploty doplňte průběh typické směny. Podle pracoviště vybereme potřebná měření pro hodnocení zátěže.": [
+    "Add a description of a typical shift to the temperature record. We will identify the measurements needed to assess heat stress at your workplace.",
+    "Ergänzen Sie die Temperaturaufzeichnung um den Ablauf einer typischen Schicht. Anhand der Arbeitsplatzbedingungen wählen wir die nötigen Messungen zur Beurteilung der Wärmebelastung aus."
+  ],
+  "V charakteristické směně se hodnotí fyzická náročnost práce, podmínky prostředí a doba expozice. Pro rozlišení druhé a třetí kategorie při překročení přípustné teploty záleží i na tom, zda je nutné střídání práce a bezpečnostní přestávky.": [
+    "The assessment covers physical workload, environmental conditions and exposure time during a representative shift. If the permissible temperature is exceeded, the distinction between the second and third categories also depends on whether periods of work must alternate with safety breaks.",
+    "Beurteilt werden die körperliche Belastung, die Umgebungsbedingungen und die Expositionsdauer während einer typischen Schicht. Bei Überschreitung der zulässigen Temperatur hängt die Abgrenzung zwischen der zweiten und dritten Kategorie auch davon ab, ob Arbeitsphasen und Sicherheitspausen einander abwechseln müssen."
+  ],
+  "Při přecházení mezi halou, venkovním prostorem a dalšími místy záleží na průběhu směny. Hodnocení venkovního pracoviště se liší od hodnocení uvnitř budovy.": [
+    "If employees move between the production hall, outdoor areas and other workplaces, the sequence of tasks during the shift matters. Outdoor workplaces are assessed differently from indoor workplaces.",
+    "Bei Wechseln zwischen Halle, Außenbereich und weiteren Arbeitsorten kommt es auf den Schichtablauf an. Für Außenarbeitsplätze gelten andere Beurteilungskriterien als für Innenräume."
+  ],
+  "Zátěž chladem se posuzuje podle podmínek pracoviště, délky práce a druhu činnosti. Důležité jsou také ochranný oděv a možnosti zahřátí.": [
+    "Cold stress is assessed according to workplace conditions, task duration and type of work. Protective clothing and opportunities to warm up also matter.",
+    "Die Beurteilung der Kältebelastung richtet sich nach den Bedingungen am Arbeitsplatz, der Arbeitsdauer und der Art der Tätigkeit. Wichtig sind auch Schutzkleidung und Möglichkeiten zum Aufwärmen."
+  ],
+  "Pro expozici je podstatná velikost vibrací a skutečná doba práce s vibrujícím nástrojem. Celá směna může zahrnovat i dlouhé úseky bez vibrací.": [
+    "Exposure depends on vibration magnitude and the time actually spent using a vibrating tool. A shift may include long periods with no vibration exposure.",
+    "Für die Exposition zählen die Schwingungsstärke und die tatsächliche Einsatzdauer des vibrierenden Werkzeugs. Während einer Schicht kann es längere Abschnitte ohne Vibrationseinwirkung geben."
+  ],
+  "U řidiče rozhodují vibrace působící přes sedadlo, u stojící obsluhy přes podlahu. Výsledek souvisí s délkou expozice, povrchem a režimem jízdy.": [
+    "For drivers, vibration is transmitted through the seat; for standing operators, through the floor. Exposure duration, the surface and driving conditions affect the result.",
+    "Bei Fahrern werden Vibrationen über den Sitz übertragen, bei stehendem Bedienpersonal über den Boden. Expositionsdauer, Untergrund und Fahrweise beeinflussen das Ergebnis."
+  ],
+  "U lisu může obsluha stát na plošině, při kontrole výrobků zase u vedlejšího stolu. Pro posouzení je důležité, kde se člověk při jednotlivých úkonech nachází.": [
+    "A press operator may stand on a platform at the press and move to a nearby table to inspect parts. The assessment needs to account for the person’s location during each task.",
+    "An der Presse steht die Bedienperson vielleicht auf einer Plattform, zur Teileprüfung am Tisch daneben. Für die Beurteilung zählt der tatsächliche Standort bei jedem Arbeitsgang."
+  ],
+  "Přenos vibrací na ruce a na celé tělo se hodnotí odděleně. U jedné profese se mohou oba způsoby střídat.": [
+    "Hand-arm and whole-body vibration are assessed separately. A person may alternate between both types of exposure in the same job.",
+    "Hand-Arm- und Ganzkörpervibrationen werden getrennt beurteilt. Bei einer Tätigkeit können beide Expositionsarten abwechselnd auftreten."
+  ],
+  "Pro venkovní pracoviště platí samostatný způsob hodnocení. V protokolu ověřte, zda vychází z výsledné teploty kulového teploměru a odpovídá činnostem na Vašem pracovišti.": [
+    "Outdoor workplaces have a separate assessment method. Check whether the report uses the globe thermometer temperature and reflects the tasks performed at your workplace.",
+    "Für Arbeitsplätze im Freien gilt ein eigenes Beurteilungsverfahren. Prüfen Sie, ob der Bericht die mit dem Kugelthermometer ermittelte Temperatur zugrunde legt und die Tätigkeiten an Ihrem Arbeitsplatz abbildet."
+  ],
+  "Rozdělte směnu podle místa práce": [
+    "Break down the shift by work location",
+    "Schicht nach Arbeitsorten gliedern"
+  ],
+  "U každého rozhodujícího faktoru potřebujete znát míru a dobu expozice v charakteristické směně.": [
+    "For each relevant factor, establish the level and duration of exposure during a representative shift.",
+    "Ermitteln Sie für jeden maßgeblichen Faktor die Höhe und Dauer der Exposition während einer typischen Schicht."
+  ],
+  "Podívejte se, kterou část směny protokol zachycuje": [
+    "Check which part of the shift the report covers",
+    "Prüfen Sie, welchen Teil der Schicht der Bericht erfasst"
+  ],
+  "Porovnejte protokol s prací venku během celé směny": [
+    "Compare the report with outdoor work over the full shift",
+    "Bericht mit den Tätigkeiten im Freien während der gesamten Schicht vergleichen"
+  ],
+  "Začněte přehledem profesí a činností": [
+    "Start with an overview of jobs and tasks",
+    "Zunächst Berufe und Tätigkeiten erfassen"
+  ],
+  "Zahrňte i míchání a čištění nářadí": [
+    "Include mixing and tool cleaning",
+    "Mischen und Werkzeugreinigung einbeziehen"
+  ],
+  "Zjistěte, jaký prach lidé při práci vdechují": [
+    "Identify the dust employees breathe at work",
+    "Ermitteln Sie, welche Stäube die Beschäftigten bei der Arbeit einatmen"
+  ],
+  "Zapište i krátké práce s otevřenými nádobami": [
+    "Record even brief tasks involving open containers",
+    "Auch kurze Tätigkeiten mit offenen Behältern erfassen"
+  ],
+  "Naplánujte měření na typickou směnu": [
+    "Schedule measurements for a representative shift",
+    "Messung für eine typische Schicht planen"
+  ],
+  "Vedle teploty vzduchu zohledněte i sálavé teplo": [
+    "Consider radiant heat as well as air temperature",
+    "Neben der Lufttemperatur auch die Strahlungswärme berücksichtigen"
+  ],
+  "U pece může člověka výrazně zatěžovat sálavé teplo, které běžný teploměr nevystihne. Zohledňuje se také náročnost práce, proudění vzduchu, vlhkost a délka expozice.": [
+    "Near a furnace, radiant heat can place considerable strain on workers that an ordinary thermometer will not capture. The assessment also considers physical workload, air movement, humidity and exposure time.",
+    "An einem Ofen kann Strahlungswärme eine erhebliche Belastung verursachen, die ein gewöhnliches Thermometer nicht erfasst. Auch die körperliche Belastung, Luftbewegung, Luftfeuchtigkeit und Expositionsdauer fließen in die Beurteilung ein."
+  ],
+  "Zjistěte, jak dlouho lidé pracují v chladu": [
+    "Establish how long employees work in the cold",
+    "Dauer der Arbeit in der Kälte ermitteln"
+  ],
+  "Počítejte čas se zapnutým nářadím v rukou": [
+    "Count the time spent holding a running tool",
+    "Kontaktzeit mit dem laufenden Werkzeug erfassen"
+  ],
+  "U řidiče rozlište dobu jízdy a čekání": [
+    "Separate driving time from waiting time",
+    "Fahrzeit und Wartezeit getrennt erfassen"
+  ],
+  "Rozlište dobu u běžícího stroje a práci mimo něj": [
+    "Distinguish time at the running machine from work elsewhere",
+    "Zeit an der laufenden Maschine von anderen Arbeitszeiten trennen"
+  ],
+  "Zjistěte, kde je pracovník s vibrujícím zařízením v kontaktu": [
+    "Identify where the worker is in contact with vibrating equipment",
+    "Kontaktstellen zwischen Beschäftigten und vibrierendem Gerät ermitteln"
+  ],
+  "Z bezpečnostních listů vybereme diisokyanáty, které připadají v úvahu, a navrhneme odběry při konkrétních činnostech.": [
+    "We will identify the relevant diisocyanates from your safety data sheets and propose sampling during specific tasks.",
+    "Anhand der Sicherheitsdatenblätter ermitteln wir die infrage kommenden Diisocyanate und schlagen Probenahmen bei den jeweiligen Tätigkeiten vor."
+  ],
+  "Podle zpracovávaného materiálu a způsobu práce navrhneme odběry prachu v pracovním prostředí.": [
+    "We will propose a workplace dust sampling plan based on the material and how it is processed.",
+    "Anhand des Materials und des Bearbeitungsverfahrens planen wir die Staubprobenahme am Arbeitsplatz."
+  ],
+  "Pro zařazení práce do kategorie potřebujete vědět, jak náročná je práce a jak dlouho jsou lidé vystaveni teplu. Při překročení přípustné teploty záleží i na tom, zda musí práci střídat a dělat bezpečnostní přestávky.": [
+    "Classification depends on physical workload and time exposed to heat. If the permissible temperature is exceeded, it also matters whether employees must alternate work with safety breaks.",
+    "Für die Einstufung zählen die körperliche Belastung und die Dauer der Wärmeeinwirkung. Bei Überschreitung der zulässigen Temperatur ist auch entscheidend, ob sich Arbeit und Sicherheitspausen abwechseln müssen."
+  ],
+  "Navrhneme měření pro jednotlivá pracoviště podle toho, jak dlouho na nich lidé skutečně pracují.": [
+    "We will plan measurements for each work area based on the time employees actually spend there.",
+    "Wir planen die Messungen an den einzelnen Arbeitsplätzen entsprechend der tatsächlichen Einsatzdauer."
+  ],
+  "Podle průběhu směny navrhneme měření zátěže chladem a připravíme protokol.": [
+    "We will plan measurements of cold stress around the shift pattern and prepare a report.",
+    "Wir planen die Messung der Kältebelastung anhand des Schichtablaufs und erstellen einen Bericht."
+  ],
+  "Změříme vibrace u používaného nářadí při práci s Vaším materiálem.": [
+    "We will measure vibration while your staff use their normal tools on your material.",
+    "Wir messen die Vibrationen beim Bearbeiten Ihres Materials mit den eingesetzten Werkzeugen."
+  ],
+  "Změříme vibrace přenášené na celé tělo při běžné jízdě nebo obsluze stroje.": [
+    "We will measure whole-body vibration during normal driving or machine operation.",
+    "Wir messen die Ganzkörpervibrationen beim üblichen Fahren oder Bedienen der Maschine."
+  ],
+  "Projdeme s Vámi způsob přenosu vibrací na obsluhu a navrhneme místa a dobu měření při běžné práci.": [
+    "We will review how vibration reaches the operator and recommend where and when to measure during normal work.",
+    "Wir klären mit Ihnen, wie die Schwingungen auf das Bedienpersonal übertragen werden, und schlagen Messorte und Messzeiten im regulären Betrieb vor."
+  ],
+  "Podle popisu práce rozlišíme, zda má smysl měřit vibrace na ruce, na celé tělo nebo oba způsoby přenosu.": [
+    "We will use the job description to determine whether measurements should cover hand-arm vibration, whole-body vibration or both.",
+    "Anhand der Tätigkeitsbeschreibung klären wir, ob Hand-Arm-Vibrationen, Ganzkörpervibrationen oder beide zu messen sind."
+  ],
+  "U každého rizika sledujte dobu, po kterou působí": [
+    "Record the exposure time for each hazard",
+    "Expositionsdauer für jeden Risikofaktor erfassen"
+  ],
+  "Porovnáme podklady s dnešními podmínkami. Pokud některá část směny chybí, navrhneme cílené doplnění.": [
+    "We will compare the evidence with current working conditions and suggest targeted additions for any part of the shift not covered.",
+    "Wir vergleichen die Unterlagen mit den heutigen Bedingungen und schlagen gezielte Ergänzungen für fehlende Schichtabschnitte vor."
+  ],
+  "Projdeme rozsah měření a navrhneme doplnění pouze u podmínek, které protokol nevystihuje.": [
+    "We will check the scope of the measurements and suggest additions only for conditions the report does not cover.",
+    "Wir prüfen den Messumfang und schlagen Ergänzungen nur für die im Bericht nicht erfassten Bedingungen vor."
+  ],
+  "Posouzení zátěže při práci venku": [
+    "Assessing heat stress outdoors",
+    "Beurteilung der Wärmebelastung im Freien"
+  ],
+  "Rozlište práci na slunci a ve stínu, její náročnost a dobu pobytu venku. Při hodnocení tepelné zátěže podle § 3b odst. 5 se zde proudění vzduchu ani relativní vlhkost nezohledňují.": [
+    "Distinguish work in sunlight from work in the shade. Record physical effort and time spent outdoors. Under Section 3b(5), this assessment of outdoor heat stress does not take account of air movement or relative humidity.",
+    "Unterscheiden Sie zwischen Arbeit in der Sonne und im Schatten und erfassen Sie die körperliche Belastung und die Aufenthaltsdauer im Freien. Bei dieser Beurteilung der Wärmebelastung nach § 3b Abs. 5 bleiben Luftbewegung und relative Luftfeuchtigkeit unberücksichtigt."
+  ],
+  "Pro každou profesi navrhneme rozsah měření podle činností, které zaměstnanci během směny vykonávají.": [
+    "We will recommend measurements for each job based on what employees do during the shift.",
+    "Wir schlagen für jede Tätigkeit einen Messumfang vor, der die tatsächlichen Arbeitsgänge während der Schicht berücksichtigt."
+  ],
+  "Rozlište práci na slunci a ve stínu": [
+    "Distinguish work in direct sunlight from work in the shade",
+    "Arbeit in der Sonne und im Schatten unterscheiden"
+  ],
+  "Na venkovním pracovišti se tepelná zátěž hodnotí podle výsledné teploty kulového teploměru. Předpověď počasí ani běžný teploměr nevystihnou například účinek přímého slunce.": [
+    "Outdoor heat stress is assessed using the temperature measured by a globe thermometer. A weather forecast or an ordinary thermometer cannot capture the effect of direct sunlight, for example.",
+    "Für die Beurteilung der Wärmebelastung im Freien zählt die mit dem Kugelthermometer gemessene Temperatur. Eine Wettervorhersage oder ein gewöhnliches Thermometer bildet beispielsweise die Wirkung direkter Sonneneinstrahlung nicht ab."
+  ],
+  "Druh práce, střídání míst, doba expozice, pracovní oděv, zastínění a přestávky.": [
+    "Type of work, changes of location, exposure duration, work clothing, shade and breaks.",
+    "Art der Arbeit, Ortswechsel, Expositionsdauer, Arbeitskleidung, Verschattung und Pausen."
+  ],
+  "Z bezpečnostních listů a popisu práce vybereme látky pro měření v pracovním ovzduší.": [
+    "We will use the safety data sheets and task descriptions to select the substances to measure in workplace air.",
+    "Anhand der Sicherheitsdatenblätter und der Tätigkeitsbeschreibung wählen wir die in der Arbeitsplatzluft zu messenden Stoffe aus."
+  ],
+  "Posoudíme, kde má na pracovníky vliv sálavé teplo, a navrhneme rozsah měření pro Vaše pracoviště.": [
+    "We will assess where radiant heat affects employees and recommend measurements for your workplace.",
+    "Wir prüfen, wo die Beschäftigten Strahlungswärme ausgesetzt sind, und schlagen den Messumfang für Ihren Arbeitsplatz vor."
+  ],
+  "Projdeme s Vámi, kde lidé během směny pracují. Podle toho navrhneme místa a dobu měření tepelné zátěže.": [
+    "We will review where staff work during the shift and recommend where and when to measure heat stress.",
+    "Wir besprechen mit Ihnen, wo die Beschäftigten während der Schicht arbeiten. Danach schlagen wir geeignete Orte und Zeiten für die Messung der Wärmebelastung vor."
+  ],
+  "Navrhneme společný termín pro měření hluku, vibrací nebo prašnosti podle průběhu směny.": [
+    "We will suggest a joint appointment for the relevant noise, vibration or dust measurements to fit the shift schedule.",
+    "Wir schlagen passend zum Schichtablauf einen gemeinsamen Termin für die erforderlichen Lärm-, Vibrations- oder Staubmessungen vor."
+  ],
+  "Změříme podmínky tam, kde lidé pracují. Dostanete protokol jako podklad pro kategorizaci práce.": [
+    "We will measure conditions where employees work and give you a report for work classification.",
+    "Wir messen die Bedingungen an den tatsächlichen Arbeitsplätzen. Sie erhalten einen Messbericht als Grundlage für die Einstufung der Tätigkeit."
+  ],
+  "Určete, který provozní režim má měření zachytit": [
+    "Identify the operating mode the measurement should cover",
+    "Für die Messung maßgeblichen Betriebszustand festlegen"
+  ],
+  "Situace areálu, seznam zdrojů, denní a noční provoz, případně požadavek úřadu.": [
+    "Site plan, list of sources, daytime and night-time operations and any request from the authority.",
+    "Lageplan, Quellenliste, Angaben zu Tag- und Nachtbetrieb und gegebenenfalls die behördliche Aufforderung."
+  ],
+  "Navrhneme, na kterých místech a během kterých úkonů ověřit podmínky práce v horku.": [
+    "We will suggest where and during which tasks to assess working conditions in the heat.",
+    "Wir schlagen vor, an welchen Orten und bei welchen Tätigkeiten die Arbeitsbedingungen bei Hitze zu prüfen sind."
+  ],
+  "Ochrana při práci v horku": [
+    "Protecting employees who work in hot conditions",
+    "Schutz bei der Arbeit in Hitze"
+  ],
+  "Pro posouzení zátěže je důležité, jak je práce namáhavá, kde se lidé pohybují a jak dlouho jsou vystaveni teplu.": [
+    "The assessment depends on physical effort, where employees work and move around and how long they are exposed to heat.",
+    "Für die Beurteilung zählen die körperliche Anstrengung, die Aufenthaltsorte und die Dauer der Wärmeeinwirkung."
+  ],
+  "Zkontrolujte, zda změna ovlivní kategorii práce": [
+    "Check whether the change affects the work category",
+    "Auswirkungen der Änderung auf die Einstufung prüfen"
+  ],
+  "Změna podmínek u stávající práce": [
+    "Changed conditions for an existing job",
+    "Geänderte Bedingungen bei einer bestehenden Tätigkeit"
+  ],
+  "Pokud má změna vliv na zařazení do druhé rizikové, třetí nebo čtvrté kategorie, předložte bezodkladně žádost příslušnému orgánu ochrany veřejného zdraví, zpravidla krajské hygienické stanici (KHS). O vyřazení z rizikových prací rozhoduje tento orgán.": [
+    "If the change affects classification in the second category with hazardous status or in the third or fourth category, apply without delay to the competent public health authority, usually the regional public health authority (KHS). This authority decides whether to remove the hazardous designation.",
+    "Wirkt sich die Änderung auf die Einstufung in die zweite Kategorie mit Risikostatus oder in die dritte oder vierte Kategorie aus, stellen Sie unverzüglich einen Antrag bei der zuständigen Gesundheitsschutzbehörde, in der Regel der regionalen Hygienebehörde (KHS). Diese entscheidet auch über die Aufhebung des Risikostatus."
+  ],
+  "Dosavadní rozhodnutí nebo oznámení, protokoly, datum a popis změny, časy expozice před změnou a po ní.": [
+    "Previous decision or notification, reports, date and description of the change, exposure times before and after the change.",
+    "Bisheriger Bescheid oder bisherige Meldung, Messberichte, Datum und Beschreibung der Änderung sowie Expositionszeiten vor und nach der Änderung."
+  ],
+  "Porovnáme dosavadní protokoly se změnami v provozu a navrhneme, která měření doplnit.": [
+    "We will compare previous reports with the operational changes and suggest which measurements to add.",
+    "Wir vergleichen die bisherigen Messberichte mit den Veränderungen im Betrieb und schlagen ergänzende Messungen vor."
+  ],
+  "Porovnejte původní hodnocení s nynější směnou. Pokud změna odůvodňuje běžné zařazení z první do druhé kategorie, zaměstnavatel ho provede do 30 kalendářních dnů od změny a neprodleně oznámí KHS. Při novém rozhodnutí podle § 37 odst. 5 se pro zařazení do druhé kategorie počítá 10 dnů od vykonatelnosti rozhodnutí.": [
+    "Compare the original assessment with the current shift. If the change warrants moving from the first to the standard second category, the employer must do so within 30 calendar days of the change and notify the KHS without delay. For a new decision under Section 37(5), the employer has 10 days from the date the decision becomes enforceable to assign the work to the second category.",
+    "Vergleichen Sie die ursprüngliche Beurteilung mit dem heutigen Schichtablauf. Rechtfertigt die Änderung den Wechsel von der ersten in die reguläre zweite Kategorie, nimmt der Arbeitgeber die Einstufung innerhalb von 30 Kalendertagen ab der Änderung vor und meldet sie unverzüglich der KHS. Bei einem neuen Bescheid nach § 37 Abs. 5 beträgt die Frist für die Einstufung in die zweite Kategorie 10 Tage ab Vollstreckbarkeit des Bescheids."
+  ],
+  "Pro fyzickou zátěž a pracovní polohu potřebujete jiné posouzení": [
+    "Physical workload and posture require a different assessment",
+    "Körperliche Belastung und Arbeitshaltung gesondert beurteilen"
+  ],
+  "Určení odbornosti pro posouzení práce": [
+    "Expertise needed to assess the work",
+    "Benötigte Fachkunde für die Beurteilung"
+  ],
+  "Fyzická zátěž a pracovní poloha mají vlastní kritéria. Měření hluku nebo mikroklimatu je nenahrazuje. U druhé kategorie zařazuje práci zaměstnavatel a neprodleně ji oznámí krajské hygienické stanici (KHS). O třetí a čtvrté kategorii rozhoduje příslušný orgán ochrany veřejného zdraví.": [
+    "Physical workload and posture have their own assessment criteria. Noise or indoor climate measurements cannot replace that assessment. The employer assigns work to the second category and notifies the regional public health authority (KHS) without delay. The competent public health authority decides on classification in the third and fourth categories.",
+    "Für körperliche Belastung und Arbeitshaltung gelten eigene Kriterien. Lärm- oder Raumklimamessungen ersetzen diese Beurteilung nicht. Die Einstufung in die zweite Kategorie nimmt der Arbeitgeber vor und meldet sie unverzüglich der regionalen Hygienebehörde (KHS). Über die dritte und vierte Kategorie entscheidet die zuständige Gesundheitsschutzbehörde."
+  ],
+  "Rozlište manipulaci s břemeny, opakované pohyby a dlouhé setrvání v poloze. Ověřte, jaké odborné hodnocení nebo měření pro daný faktor potřebujete.": [
+    "Distinguish manual handling, repetitive movements and prolonged postures. Check which specialist assessment or measurement the factor requires.",
+    "Unterscheiden Sie zwischen Lastenhandhabung, wiederholten Bewegungen und längerem Verharren in einer Körperhaltung. Klären Sie, welche fachliche Beurteilung oder Messung für den jeweiligen Faktor erforderlich ist."
+  ],
+  "Popis operací a délka cyklů, hmotnosti břemen a požadavek KHS.": [
+    "Tasks, cycle times, weights of loads and the KHS request.",
+    "Beschreibung der Arbeitsgänge, Zyklusdauer, Lastgewichte und Anforderung der KHS."
+  ],
+  "Upřesníme, které faktory spadají do našich měření. U ostatních si nejprve ověřte potřebnou odbornost pracoviště.": [
+    "We will clarify which factors our measurements cover. For other factors, first check what qualifications the provider must hold.",
+    "Wir klären, welche Faktoren unsere Messungen abdecken. Prüfen Sie bei den übrigen Faktoren zunächst, welche Fachkunde die beauftragte Stelle benötigt."
+  ],
+  "Popište novou operaci, používané materiály a ochranná opatření. Porovnejte původní hodnocení s nynější směnou. Pokud změna odůvodňuje běžné zařazení z první do druhé kategorie, zaměstnavatel ho provede do 30 kalendářních dnů od změny a neprodleně oznámí KHS. Při novém rozhodnutí podle § 37 odst. 5 se pro zařazení do druhé kategorie počítá 10 dnů od vykonatelnosti rozhodnutí.": [
+    "Describe the new task, materials and protective measures. Compare the original assessment with the current shift. If the change warrants moving from the first to the standard second category, the employer must do so within 30 calendar days of the change and notify the KHS without delay. For a new decision under Section 37(5), the employer has 10 days from the date the decision becomes enforceable to assign the work to the second category.",
+    "Beschreiben Sie den neuen Arbeitsgang, die Materialien und die Schutzmaßnahmen. Vergleichen Sie die ursprüngliche Beurteilung mit dem heutigen Schichtablauf. Rechtfertigt die Änderung den Wechsel von der ersten in die reguläre zweite Kategorie, nimmt der Arbeitgeber die Einstufung innerhalb von 30 Kalendertagen ab der Änderung vor und meldet sie unverzüglich der KHS. Bei einem neuen Bescheid nach § 37 Abs. 5 beträgt die Frist für die Einstufung in die zweite Kategorie 10 Tage ab Vollstreckbarkeit des Bescheids."
+  ],
+  "U každého stanoviště zapište původní a současnou dobu práce v průběhu směny. Porovnejte původní hodnocení s nynější směnou. Pokud změna odůvodňuje běžné zařazení z první do druhé kategorie, zaměstnavatel ho provede do 30 kalendářních dnů od změny a neprodleně oznámí KHS. Při novém rozhodnutí podle § 37 odst. 5 se pro zařazení do druhé kategorie počítá 10 dnů od vykonatelnosti rozhodnutí.": [
+    "For each workstation, note how much time employees spent there per shift before and after the change. Compare the original assessment with the current shift. If the change warrants moving from the first to the standard second category, the employer must do so within 30 calendar days of the change and notify the KHS without delay. For a new decision under Section 37(5), the employer has 10 days from the date the decision becomes enforceable to assign the work to the second category.",
+    "Erfassen Sie für jeden Arbeitsplatz die frühere und heutige Arbeitsdauer je Schicht. Vergleichen Sie die ursprüngliche Beurteilung mit dem heutigen Schichtablauf. Rechtfertigt die Änderung den Wechsel von der ersten in die reguläre zweite Kategorie, nimmt der Arbeitgeber die Einstufung innerhalb von 30 Kalendertagen ab der Änderung vor und meldet sie unverzüglich der KHS. Bei einem neuen Bescheid nach § 37 Abs. 5 beträgt die Frist für die Einstufung in die zweite Kategorie 10 Tage ab Vollstreckbarkeit des Bescheids."
+  ]
+}

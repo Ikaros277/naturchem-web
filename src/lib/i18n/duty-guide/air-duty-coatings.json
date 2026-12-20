@@ -1,0 +1,118 @@
+{
+  "Použijte postup pro TZL z platného povolení. Průvodce tento individuální postup nedoplňuje.": [
+    "Use the procedure for particulate matter (TZL) in the current permit. The guide cannot supply this site-specific procedure.",
+    "Verwenden Sie für Staub (TZL) das Verfahren aus der geltenden Genehmigung. Der Leitfaden kann dieses anlagenspezifische Verfahren nicht vorgeben."
+  ],
+  "Z rozhodnutí ověřte způsob a četnost zjišťování TZL pro tento výduch. Režim TOC je neurčuje.": [
+    "Check the decision for the method and frequency of determining particulate emissions (TZL) at this outlet. The TOC rules do not determine either.",
+    "Entnehmen Sie dem Bescheid, wie und wie oft die Staubemissionen (TZL) an diesem Auslass zu ermitteln sind. Die TOC-Regelung legt dies nicht fest."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 11. Jde o podíl hmotnosti VOC k počtu vyrobených párů. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 11: VOC mass per pair produced. Check these values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 11: VOC-Masse je hergestelltem Paar. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Nejprve upřesněte variantu zdroje. Příloha č. 20 se u tohoto kódu nevztahuje na všechny činnosti.": [
+    "Identify the precise source type first. Annex 20 does not cover every activity under this code.",
+    "Bestimmen Sie zunächst die genaue Anlagenart. Anhang 20 erfasst nicht alle Tätigkeiten unter diesem Code."
+  ],
+  "Pokud jsou splněné všechny podmínky § 6 odst. 8, na tuto zálohu se podle výkladu MŽP nevztahuje povinnost prvního jednorázového měření. Změna využití nebo překročení hodin vyžaduje nové posouzení.": [
+    "According to the Czech Ministry of the Environment, this standby unit is exempt from the initial one-off measurement if all conditions of Section 6(8) are met. Reassess if its use changes or operating hours exceed the threshold.",
+    "Nach Auslegung des tschechischen Umweltministeriums entfällt bei diesem Reserveaggregat die erste Einzelmessung, wenn alle Voraussetzungen des § 6 Abs. 8 erfüllt sind. Eine geänderte Nutzung oder eine Überschreitung der Betriebsstundengrenze erfordert eine neue Prüfung."
+  ],
+  "U této varianty se nepoužije tabulková vzdálenost uvedená pro jiný typ činnosti pod stejným kódem. Jiné zdroje a podmínky umístění posuďte zvlášť.": [
+    "The distance listed for a different activity under the same code does not apply here. Assess other sources and siting conditions separately.",
+    "Der Tabellenabstand für eine andere Tätigkeit unter demselben Code gilt hier nicht. Prüfen Sie weitere Quellen und Standortbedingungen gesondert."
+  ],
+  "Ověřte sloupec A u přesné varianty kódu, druh řízení, změnu kapacity nebo emisí a zákonné výjimky.": [
+    "Check column A for the exact entry, the type of proceedings, any change in capacity or emissions and statutory exemptions.",
+    "Prüfen Sie Spalte A für den genauen Eintrag, die Verfahrensart, Änderungen der Kapazität oder der Emissionen und gesetzliche Ausnahmen."
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 3 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Dry gas at standard conditions, reference O₂ 3%. Check the decision for stricter requirements.",
+    "Anhang 2, Tabelle 2.1.2. Trockenes Gas im Normzustand, Bezugssauerstoff 3 %. Prüfen Sie den Bescheid auf strengere Vorgaben."
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 6 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Dry gas at standard conditions, reference O₂ 6%. Check the decision for stricter requirements.",
+    "Anhang 2, Tabelle 2.1.2. Trockenes Gas im Normzustand, Bezugssauerstoff 6 %. Prüfen Sie den Bescheid auf strengere Vorgaben."
+  ],
+  "Tabulka 3.4.2 se použije až od 1 MW celkového jmenovitého tepelného příkonu. Nezaměňujte jej s tepelným výkonem. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Table 3.4.2 applies from a total rated thermal input of 1 MW. Use input, not output. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Tabelle 3.4.2 gilt ab 1 MW Gesamtfeuerungswärmeleistung. Maßgeblich ist die zugeführte Leistung, nicht die Nutzwärmeleistung. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Kód začíná na 50 kg/den, tabulka 3.7.4 až na 200 kg slitiny denně. Při roztavování hliníku nepoužívejte organické sloučeniny s chlorem. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "The code starts at 50 kg/day, but Table 3.7.4 applies from 200 kg of alloy per day. Do not use chlorinated organic compounds when melting aluminium. If only the permit sets a specific limit for the pollutant, the regional authority also sets the measurement method, conditions and interval in the decision (Section 3(7)).",
+    "Der Code greift ab 50 kg/Tag, Tabelle 3.7.4 erst ab 200 kg Legierung pro Tag. Verwenden Sie beim Schmelzen von Aluminium keine chlorhaltigen organischen Verbindungen. Legt nur die Genehmigung einen spezifischen Grenzwert für den Stoff fest, bestimmt die Regionalbehörde im Bescheid auch Messverfahren, Bedingungen und Turnus (§ 3 Abs. 7)."
+  ],
+  "Pro zvolenou položku je hranice 100 kW. Bez jejího potvrzení nepřiřazujeme tabulkové hodnoty. Ověřte i společné posouzení zařízení.": [
+    "The threshold for this entry is 100 kW. We show no table values until this is confirmed. Check whether equipment must be assessed together.",
+    "Die Schwelle für diesen Eintrag beträgt 100 kW. Erst nach Bestätigung zeigen wir die Tabellenwerte an. Prüfen Sie auch, ob Anlagen gemeinsam zu beurteilen sind."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.1. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.1. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.1. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.2. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.2. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.2. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Při spotřebě nad 15 t/rok ovlivňuje typ činnosti hodnotu pro fugitivní emise.": [
+    "Above 15 t/year of consumption, the type of activity affects the value for fugitive emissions.",
+    "Bei einem Verbrauch über 15 t/Jahr hängt der Wert für diffuse Emissionen von der Art der Tätigkeit ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.3. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.3. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.3. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 1.4. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 1.4. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 1.4. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Výchozí hodnota části II bodu 4.4 při projektované spotřebě práškových plastů nejméně 10 t/rok. Normální stavové podmínky, vlhký plyn. Limity a podmínky dalších látek posuďte zvlášť.": [
+    "Part II, point 4.4 applies from a design consumption of 10 t/year of plastic powder. Wet gas at standard conditions. Assess limits and conditions for other pollutants separately.",
+    "Teil II Nr. 4.4 gilt ab einem Auslegungsverbrauch von 10 t Kunststoffpulver pro Jahr. Feuchtes Gas im Normzustand. Prüfen Sie Grenzwerte und Bedingungen für weitere Stoffe gesondert."
+  ],
+  "Příloha 5, bod 4.5. Porovnejte název činnosti s výrokem povolení.": [
+    "Annex 5, point 4.5. Compare the activity name with the operative part of the permit.",
+    "Anhang 5 Nr. 4.5. Gleichen Sie die Tätigkeitsbezeichnung mit dem verfügenden Teil der Genehmigung ab."
+  ],
+  "Bod 4.5 podle názvu činnosti. Vztáhněte emise VOC na celou plochu výrobku. Číselný odkaz na kód se liší od zákona; přiřazení ověřte v povolení.": [
+    "Point 4.5, by activity name. Relate VOC emissions to the entire surface area of the product. The code reference differs from the Act; check the classification in the permit.",
+    "Nr. 4.5 nach Tätigkeitsbezeichnung. Beziehen Sie die VOC-Emissionen auf die gesamte Produktoberfläche. Der Codeverweis weicht vom Gesetz ab. Prüfen Sie die Zuordnung in der Genehmigung."
+  ],
+  "Bod 4.6 podle názvu činnosti, vlhký plyn za normálních podmínek. Ověřte nesoulad číselného odkazu s povolením.": [
+    "Point 4.6 by activity name, wet gas at standard conditions. Check the conflicting numerical reference against the permit.",
+    "Nr. 4.6 nach Tätigkeitsbezeichnung, feuchtes Gas im Normzustand. Klären Sie den abweichenden Zahlenverweis anhand der Genehmigung."
+  ],
+  "Fugitivní emise VOC: 45 %. Pouze při zjišťování výpočtem místo měření platí měrný limit 11 kg VOC na m³ impregnovaného dřeva. Ověřte v rozhodnutí způsob zjišťování a další látky.": [
+    "Fugitive VOC emissions: 45%. The specific limit of 11 kg VOC per m³ of impregnated wood applies only when emissions are calculated instead of measured. Check the decision for the method and other pollutants.",
+    "Diffuse VOC-Emissionen: 45 %. Der spezifische Grenzwert von 11 kg VOC je m³ imprägniertem Holz gilt nur bei Berechnung anstelle einer Messung. Prüfen Sie im Bescheid das Ermittlungsverfahren und weitere Stoffe."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 13. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Při zjišťování emisí výpočtem namísto měření tabulka uvádí také VOCE 25 %. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 13. TOC refers to wet gas at standard conditions. VOCF is the percentage of fugitive emissions calculated under the Annex, not an outlet concentration. For calculation instead of measurement the table also lists VOCE of 25%. Check the values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 13. TOC bezieht sich auf feuchtes Gas im Normzustand. VOCF bezeichnet den nach dem Anhang berechneten prozentualen Anteil diffuser Emissionen, keine Konzentration am Auslass. Bei Berechnung statt Messung nennt die Tabelle zusätzlich einen VOCE-Wert von 25 %. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "Tabulka má různé hodnoty na tunu zpracované suroviny. U kombinovaných provozů posuďte každou činnost zvlášť.": [
+    "The table gives different values per tonne of raw material processed. Assess each activity separately at mixed sites.",
+    "Die Tabelle nennt unterschiedliche Werte je Tonne verarbeitetem Rohstoff. Prüfen Sie bei kombinierten Betrieben jede Tätigkeit einzeln."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 14. Zvolená činnost: Živočišný tuk. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Annex 5, Part II, point 14: animal fat. Check these values against the permit and the scope of the activity.",
+    "Anhang 5 Teil II Nr. 14: Tierfett. Gleichen Sie die Werte mit der Genehmigung und dem Tätigkeitsumfang ab."
+  ],
+  "U meziskladování ověřte přípustnost náhrady podle ročního obratu a účinnost vedení par alespoň 99 %. Na jiná zařízení nepřenášejte limit výduchu rekuperace.": [
+    "For intermediate storage, check whether substitution is permitted for the annual throughput and whether vapour transfer efficiency is at least 99%. The recovery unit outlet limit does not carry over to other equipment.",
+    "Prüfen Sie bei der Zwischenlagerung anhand des Jahresdurchsatzes, ob der Ersatz zulässig ist und die Dämpfe mit mindestens 99 % Wirkungsgrad abgeleitet werden. Übertragen Sie den Grenzwert am Auslass der Rückgewinnungsanlage nicht auf andere Einrichtungen."
+  ],
+  "Parametr podle tabulky: napětí a proud na elektrodách, obojí pro každou sekci": [
+    "Parameter in the table: electrode voltage and current, both for each section",
+    "Tabellenparameter: Spannung und Strom an den Elektroden, jeweils für jede Sektion"
+  ],
+  "Parametr podle tabulky: výška hladiny nebo nátok pracího média": [
+    "Parameter in the table: scrubbing liquid level or inlet flow",
+    "Tabellenparameter: Füllstand oder Zulauf der Waschflüssigkeit"
+  ],
+  "Parametr podle tabulky: proud, napětí nebo spotřeba elektrické energie": [
+    "Parameter in the table: current, voltage or electricity consumption",
+    "Tabellenparameter: Stromstärke, Spannung oder Stromverbrauch"
+  ]
+}

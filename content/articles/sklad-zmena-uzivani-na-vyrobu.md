@@ -30,7 +30,7 @@ Jestliže je současný doklad ke skladu starý a chybí podklady o konstrukci n
 
 ## Vlastník a budoucí provozovatel
 
-Podle [Portálu veřejné správy](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-rozhodnuti-o-povoleni-zmeny-v-uzivani-stavby-S47230) podává žádost o povolení změny v užívání vlastník. Vyžaduje-li změna i povolovanou stavební úpravu, řeší se příslušné povolení záměru. Konkrétní postup doporučujeme ověřit se stavebním úřadem. Přípravu dokumentů a měření může nájemce organizačně zajistit po domluvě s vlastníkem; povinnosti provozovatele technologie se posuzují samostatně. Případy změny v užívání upravuje [stavební zákon](https://e-sbirka.gov.cz/sb/2021/283?odkazId=215247737&predmetneDatum=2026-11-30).
+Postup pro změnu v užívání popisuje [Portál veřejné správy](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-rozhodnuti-o-povoleni-zmeny-v-uzivani-stavby-S47230). Podle § 239 odst. 1 může žádost podat vlastník stavby nebo stavebník se souhlasem vlastníka stavby. Pokud je změna podmíněna stavební úpravou vyžadující povolení, řeší se úprava v řízení o povolení záměru (§ 242 odst. 2). Konkrétní postup si ověřte se stavebním úřadem. Nájemce může po dohodě s vlastníkem zajistit dokumentaci a měření. Samotný nájem mu nedává postavení žadatele. Rozhodující je [stavební zákon](https://e-sbirka.gov.cz/sb/2021/283). Povinnosti provozovatele technologie se posuzují samostatně.
 
 Praktická dohoda k nájmu by měla určit, kdo dodá stávající doklady, kdo zajistí projekt změny, co má být splněno před provozem a kdo uhradí potřebné ověření. U poptávky uveďte i termín, kdy se o pronájmu rozhoduje. Pro přípravu dokladů využijte přehled [měření, která mohou být potřeba při kolaudaci provozovny](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
 

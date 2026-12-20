@@ -1,0 +1,334 @@
+{
+  "Sloupec A u této položky označený není. Zkontrolujte souběh s jiným zdrojem nebo dalším řízením.": [
+    "Column A is unmarked for this entry. Check for other sources or concurrent proceedings.",
+    "Spalte A ist hier nicht markiert. Prüfen Sie weitere Quellen oder parallel laufende Verfahren."
+  ],
+  "Ověřte rozsah zdroje": [
+    "Check the scope of the source",
+    "Umfang der Quelle prüfen"
+  ],
+  "Připravte schéma odtahů a parametry každého zařízení. U společného odvodu může o četnosti měření rozhodovat součet příkonů, zatímco limit se může vztahovat na jednotlivou jednotku.": [
+    "Prepare an exhaust diagram and the specifications of each unit. For a common outlet the sum of rated inputs may determine frequency, while limits may apply to individual units.",
+    "Erstellen Sie ein Abluftschema und erfassen Sie die Daten jeder Einheit. Bei gemeinsamer Ableitung kann die Summe der Eingangsleistungen den Messturnus bestimmen, während der Grenzwert für die einzelne Einheit gelten kann."
+  ],
+  "U ostatních zdrojů záleží na dosažení limitu pomocí čištění či řízení a projektovaném toku konkrétní látky.": [
+    "For other sources, check whether compliance depends on treatment or process control and check the pollutant's design mass flow.",
+    "Bei sonstigen Quellen kommt es auf die Grenzwerteinhaltung durch Reinigung oder Prozesssteuerung und den ausgelegten Massenstrom des Stoffes an."
+  ],
+  "Prověřte podmínky § 11 odst. 4, především dotčený roční imisní limit v místě. Značka B sama neznamená, že musíte opatření provést.": [
+    "Check Section 11(4), especially the relevant local annual ambient air limit. A B marking alone does not require the measures.",
+    "Prüfen Sie § 11 Abs. 4, besonders den örtlich betroffenen Jahresimmissionsgrenzwert. Die Markierung B allein verpflichtet nicht zur Umsetzung."
+  ],
+  "Minimální vzdálenost": [
+    "Minimum distance",
+    "Mindestabstand"
+  ],
+  "Ke kterému dni posuzujete změnu?": [
+    "On what date does the change take effect?",
+    "Wann wird die Änderung wirksam?"
+  ],
+  "Uveďte den, kdy se změna projeví v provozu nebo kdy nastala. Podle data vybíráme znění předpisů.": [
+    "Enter the date the change affects or affected operations. This determines the version of the legislation.",
+    "Geben Sie das Datum der betrieblichen Wirksamkeit an, auch bei bereits erfolgten Änderungen. Es bestimmt die Fassung der Vorschriften."
+  ],
+  "Co se u povoleného zdroje změní?": [
+    "What will change at the permitted source?",
+    "Was ändert sich an der genehmigten Quelle?"
+  ],
+  "Vycházejte z projektovaného výkonu, kapacity a emisí. Od odpovědi se odvíjejí podklady k povolení.": [
+    "Use design output, capacity and emissions. Your answer determines the permit documents needed.",
+    "Maßgeblich sind ausgelegte Leistung, Kapazität und Emissionen. Davon hängen die Genehmigungsunterlagen ab."
+  ],
+  "Zvýší se výkon, kapacita nebo emise": [
+    "Output, capacity or emissions will increase",
+    "Leistung, Kapazität oder Emissionen steigen"
+  ],
+  "Nic z toho se nezvýší": [
+    "None will increase",
+    "Keine Erhöhung"
+  ],
+  "Nic se nezvýší, řešíme ale technickou podmínku místo emisního limitu": [
+    "No increase, but a technical condition instead of an emission limit is under consideration",
+    "Keine Erhöhung, aber eine technische Bedingung statt eines Emissionsgrenzwerts steht zur Prüfung"
+  ],
+  "Porovnejte změnu s povoleným popisem a projednejte případnou změnu povolení s krajským úřadem. Zařazení v řízení provádí krajský úřad. Sčítání a souběh zdrojů tento jednotlivý výsledek nenahrazuje.": [
+    "Check the change against the permitted description and discuss any permit amendment with the regional authority. It classifies the source in the proceedings. This assessment excludes aggregation and concurrent operation.",
+    "Änderung mit der genehmigten Beschreibung vergleichen und etwaige Anpassung mit der Regionalbehörde klären. Sie stuft die Quelle im Verfahren ein. Zusammenrechnung und gleichzeitiger Betrieb sind hier nicht erfasst."
+  ],
+  "Další krok · Stav povolení neznámý": [
+    "Next step when permit status is unclear",
+    "Nächster Schritt bei unklarem Genehmigungsstatus"
+  ],
+  "Zjistěte, zda je zdroj povolený": [
+    "Check whether the source is permitted",
+    "Genehmigungsstatus der Quelle prüfen"
+  ],
+  "Ověřte, zda je pro tento zdroj vydané platné povolení provozu nebo integrované povolení. Pokud žádný doklad nemáte, projednejte zařazení a další postup s krajským úřadem.": [
+    "Check whether a valid operating or integrated permit covers this source. If you have no documentation, discuss classification and the next steps with the regional authority.",
+    "Prüfen Sie, ob eine gültige Betriebs- oder integrierte Genehmigung die Quelle umfasst. Fehlen Unterlagen, klären Sie Einstufung und weiteres Vorgehen mit der Regionalbehörde."
+  ],
+  "Vydané povolení": [
+    "Issued permit",
+    "Erteilte Genehmigung"
+  ],
+  "Otevřete výrok rozhodnutí včetně posledních změn. Samotný kód z projektu k určení limitů a četnosti měření nestačí.": [
+    "Read the operative part of the decision including recent amendments. A design code alone cannot establish limits or measurement frequency.",
+    "Lesen Sie den verfügenden Teil des Bescheids samt letzten Änderungen. Der Code aus der Planung allein bestimmt weder Grenzwerte noch Messturnus."
+  ],
+  "Popis zdroje": [
+    "Source description",
+    "Beschreibung der Quelle"
+  ],
+  "Výduchy a látky": [
+    "Outlets and pollutants",
+    "Austrittsstellen und Stoffe"
+  ],
+  "U každého výduchu si poznamenejte látky, jejich limity, jednotky a podmínky, za kterých platí.": [
+    "For each outlet note the pollutants, limits, units and conditions of applicability.",
+    "Notieren Sie je Auslass Stoffe, Grenzwerte, Einheiten und Geltungsbedingungen."
+  ],
+  "Kontrola emisí": [
+    "Emission checks",
+    "Emissionskontrolle"
+  ],
+  "Vyhledejte způsob zjišťování emisí, četnost a případné požadavky na sledování provozního parametru. Připravte i poslední protokol, pokud už měření proběhlo.": [
+    "Identify the determination method, frequency and any operating parameter monitoring requirements. If measurements have been taken, have the latest report ready.",
+    "Ermitteln Sie Verfahren, Turnus und etwaige Pflichten zur Überwachung des Betriebsparameters. Falls schon gemessen wurde, halten Sie das letzte Protokoll bereit."
+  ],
+  "Porovnejte kód, technologii a projektovanou kapacitu s údaji o provozu.": [
+    "Compare the code, technology and design capacity with operating data.",
+    "Vergleichen Sie Code, Technik und Auslegungskapazität mit den Betriebsdaten."
+  ],
+  "Ověřte látku a konkrétní část technologie": [
+    "Check the pollutant and specific process stage",
+    "Stoff und Verfahrensstufe prüfen"
+  ],
+  "Fáze zdroje": [
+    "Source status",
+    "Stand der Anlage"
+  ],
+  "Upřesněte, v jaké fázi je zdroj": [
+    "Specify the stage of your installation",
+    "Stand der Anlage angeben"
+  ],
+  "Rozlište přípravu nového zdroje, provoz nebo změnu technologie. Od toho se odvíjí použitelné předpisy i lhůty.": [
+    "Distinguish planning a new source from operation and modifications. This determines applicable rules and deadlines.",
+    "Unterscheiden Sie Planung einer neuen Quelle, Betrieb und technische Änderung. Davon hängen Vorschriften und Fristen ab."
+  ],
+  "Tabulka uvádí 200 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 200 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 200 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Zadaný kód je předběžný. Pokud je zdroj vyjmenovaný, potřebujete povolení před jeho spuštěním. Zařazení a podmínky řeší krajský úřad.": [
+    "The code is provisional. Listed sources require a permit before start-up. The regional authority deals with classification and conditions.",
+    "Der Code ist vorläufig. Gelistete Quellen benötigen vor Betriebsbeginn eine Genehmigung. Die Regionalbehörde klärt Einstufung und Bedingungen."
+  ],
+  "Potvrďte projektovanou spotřebu a případný zvláštní režim používaných látek.": [
+    "Confirm design consumption and any special regime for the substances used.",
+    "Auslegungsverbrauch und etwaige Sonderregelungen für die eingesetzten Stoffe bestätigen."
+  ],
+  "Použijte tok při maximálním projektovaném výkonu a koncentraci odpovídající specifickému emisnímu limitu. Nezadávejte loňské emise. Použijte přepočet na Cl.": [
+    "Use flow at maximum design capacity and a concentration equal to the specific limit. Do not enter last year's emissions. Express as Cl.",
+    "Verwenden Sie den Massenstrom bei maximaler Auslegungsleistung und einer Konzentration in Höhe des spezifischen Grenzwerts. Keine Vorjahresemissionen eingeben. Auf Cl umrechnen."
+  ],
+  "Jak zjišťujete emise těkavých organických látek?": [
+    "How do you determine volatile organic compound emissions?",
+    "Wie ermitteln Sie Emissionen flüchtiger organischer Verbindungen?"
+  ],
+  "Výpočet namísto pravidelného měření TOC/VOC vyžaduje splnění podmínek a příslušné rozhodnutí úřadu.": [
+    "Replacing regular TOC/VOC measurement with calculation requires meeting the conditions and obtaining the relevant authority decision.",
+    "Berechnung statt regelmäßiger TOC/VOC-Messung setzt die Erfüllung der Bedingungen sowie einen entsprechenden Behördenbescheid voraus."
+  ],
+  "Pravidelným jednorázovým měřením / posuzuji výchozí pravidlo": [
+    "Regular periodic measurement or checking the baseline rule",
+    "Regelmäßige Einzelmessung oder Prüfung der Grundregel"
+  ],
+  "Výpočtem podle rozhodnutí úřadu": [
+    "Calculation under the authority's decision",
+    "Berechnung laut Behördenbescheid"
+  ],
+  "Povolení stanoví jiný postup": [
+    "The permit specifies a different method",
+    "Die Genehmigung legt ein anderes Verfahren fest"
+  ],
+  "Použijte tok při maximálním projektovaném výkonu a koncentraci odpovídající specifickému emisnímu limitu. Nezadávejte loňské emise. Použijte přepočet na F.": [
+    "Use flow at maximum design capacity and a concentration equal to the specific limit. Do not enter last year's emissions. Express as F.",
+    "Massenstrom bei maximaler Auslegungsleistung und einer Konzentration in Höhe des spezifischen Grenzwerts verwenden. Keine Vorjahresemissionen eingeben. Auf F umrechnen."
+  ],
+  "Ověřte používání rozpouštědel, zda je splnění limitu závislé na čištění, a projektovaný hodinový tok TOC. Bez těchto údajů nelze určit interval jednorázového měření TOC.": [
+    "Check solvent use, whether compliance depends on abatement and the design hourly TOC flow. These determine the periodic TOC measurement interval.",
+    "Lösungsmitteleinsatz, Abhängigkeit der Grenzwerteinhaltung von der Reinigung und ausgelegten stündlichen TOC-Massenstrom prüfen. Diese Angaben sind für den TOC-Messturnus erforderlich."
+  ],
+  "Emise a měření": [
+    "Emissions and measurements",
+    "Emissionen und Messungen"
+  ],
+  "Samotný bod neurčuje koncentraci ani periodu": [
+    "This point alone gives no concentration or interval",
+    "Diese Nummer allein nennt keine Konzentration und keinen Turnus"
+  ],
+  "Porovnejte konkrétní odtah s dalšími částmi technologie. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "Compare this exhaust with other process stages. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Abluft mit anderen Verfahrensstufen vergleichen. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "U vyjmenovaného zdroje se vede provozní evidence a uchovává se v místě provozu nejméně 6 let. Souhrnná provozní evidence se ohlašuje přes ISPOP do 31. března za předchozí kalendářní rok. Výjimka z ohlášení se vztahuje na zdroj ve vojenském objektu provozovaném Ministerstvem obrany nebo jeho zřízenou organizací. Pro zdroj s organickými rozpouštědly prověřte také roční hmotnostní bilanci VOC.": [
+    "For a listed source, keep operating records on site for at least 6 years. Submit the summary via ISPOP by 31 March for the preceding calendar year. The reporting exemption covers a source on military premises operated by the Ministry of Defence or an organisation it has established. For sources using organic solvents, also check the annual VOC mass balance.",
+    "Führen Sie für eine gelistete Quelle Betriebsaufzeichnungen und bewahren Sie diese mindestens 6 Jahre am Betriebsort auf. Melden Sie die Zusammenfassung für das Vorjahr bis zum 31. März über ISPOP. Von der Meldung ausgenommen sind Quellen in militärischen Einrichtungen, die das Verteidigungsministerium oder eine von ihm errichtete Organisation betreibt. Prüfen Sie bei Quellen mit organischen Lösungsmitteln auch die jährliche VOC-Massenbilanz."
+  ],
+  "Doplňte údaje k posuzované látce": [
+    "Add details for the pollutant assessed",
+    "Angaben zum geprüften Stoff ergänzen"
+  ],
+  "Projděte podmínky pro celý zdroj. Pro obecný limit potřebujete hodinový tok, u specifického limitu způsob jeho dodržení a případně projektovaný roční tok. Pošlete nám příslušnou část rozhodnutí, pomůžeme Vám rozlišit oba případy.": [
+    "Check conditions for the whole source. A general limit needs hourly mass flow; a specific limit requires the compliance method and possibly design annual mass flow. Send us the relevant decision section for help distinguishing these cases.",
+    "Bedingungen für die gesamte Quelle prüfen. Bei einem allgemeinen Grenzwert ist der stündliche Massenstrom erforderlich, bei einem spezifischen das Einhaltungsverfahren und gegebenenfalls der ausgelegte Jahresmassenstrom. Schicken Sie uns den betreffenden Abschnitt des Bescheids zur Einordnung."
+  ],
+  "§ 6 odst. 1 zákona": [
+    "Section 6(1) of the Act",
+    "§ 6 Abs. 1 des Gesetzes"
+  ],
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Ověřte látku, výduch a použitelný limit v příloze č. 8 nebo v povolení. Technická podmínka či povinnost z přílohy č. 4 zákona může mít vlastní režim.": [
+    "Check operating regime, pollutants, design parameters, valid permit, exemptions and any continuous measurements before choosing an interval. Check pollutant, outlet and applicable limit under Annex 8 or the permit. Technical conditions and duties under Annex 4 to the Act may have their own rules.",
+    "Vor der Wahl des Turnus Betriebsweise, Stoffe, Auslegungsdaten, gültige Genehmigung, Ausnahmen und kontinuierliche Messung prüfen. Stoff, Auslass und Grenzwert nach Anlage 8 oder Genehmigung prüfen. Für technische Bedingungen und Pflichten nach Anlage 4 des Gesetzes können eigene Regeln gelten."
+  ],
+  "Prověřte tabulku pro skutečný režim": [
+    "Check the table for actual operation",
+    "Tabelle für den tatsächlichen Betrieb prüfen"
+  ],
+  "Pro omezený provoz uvádí vyhláška další tabulky. Nejdříve upřesněte palivo, účel a dobu provozu.": [
+    "The decree contains separate tables for limited operation. Check fuel, purpose and hours first.",
+    "Die Verordnung enthält weitere Tabellen für eingeschränkten Betrieb. Zuerst Brennstoff, Zweck und Betriebsstunden klären."
+  ],
+  "Pro minimální vzdálenosti vyhláška zahrnuje jen určité činnosti pod tímto kódem.": [
+    "For minimum distances the decree covers only certain activities under this code.",
+    "Für Mindestabstände erfasst die Verordnung nur bestimmte Tätigkeiten unter diesem Code."
+  ],
+  "Projektovaná spotřeba je pod hranicí 5 t/rok": [
+    "Design consumption is below 5 t/year",
+    "Auslegungsverbrauch unter 5 t/Jahr"
+  ],
+  "U tohoto kódu se požadavek podle bodu 3 přílohy č. 19 posuzuje od 5 t organických rozpouštědel ročně včetně. Ověřte ještě samostatné podmínky svého povolení.": [
+    "Under this code, check Annex 19 point 3 from 5 t of organic solvents per year inclusive. Check separate permit conditions too.",
+    "Bei diesem Code ist Anlage 19 Nr. 3 ab einschließlich 5 t organischer Lösungsmittel jährlich zu prüfen. Zusätzliche Auflagen beachten."
+  ],
+  "Tabulka uvádí 300 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 300 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 300 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Tabulka uvádí 150 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 150 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 150 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Tabulka uvádí 100 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 100 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 100 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Tabulka uvádí 400 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 400 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 400 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Tabulka uvádí 500 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 500 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 500 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Tabulka uvádí 250 m vůči určeným plochám územního plánu. Ověřte, zda zdroj může emitovat prach či pachové látky, jaké plochy jsou dotčené a zda se použije výjimka podle § 12a; nejde o posouzení konkrétního umístění.": [
+    "The table specifies 250 m to designated planning areas. Check potential dust or odour emissions, the areas affected and any exception under Section 12a. This does not assess a specific site.",
+    "Die Tabelle nennt 250 m zu bestimmten Flächen des Flächennutzungsplans. Staub- oder Geruchspotenzial, betroffene Flächen und Ausnahmen nach § 12a prüfen. Dies ist keine Standortprüfung."
+  ],
+  "Přesně 15 t/rok: ověřte zařazení výroby vozidel": [
+    "Exactly 15 t/year: verify the vehicle manufacturing classification",
+    "Genau 15 t/Jahr: Einstufung der Fahrzeugherstellung prüfen"
+  ],
+  "Na hranici 15 t/rok se překrývá vymezení kódů 9.10 a 9.14. Porovnejte výrok rozhodnutí s body 4.3 a 4.7 a při nejasnosti požádejte krajský úřad o upřesnění. Limity mají různé jednotky.": [
+    "Codes 9.10 and 9.14 overlap at 15 t/year. Check the operative part of the decision against points 4.3 and 4.7. Ask the regional authority to clarify any uncertainty. The units of the limits differ.",
+    "Bei 15 t/Jahr überschneiden sich die Codes 9.10 und 9.14. Vergleichen Sie den verfügenden Teil des Bescheids mit Nr. 4.3 und 4.7. Fragen Sie bei Unklarheiten die Regionalbehörde. Die Grenzwerte haben unterschiedliche Einheiten."
+  ],
+  "Má alespoň jedno zařízení samostatný příkon 50 MW nebo více?": [
+    "Does any single unit have a rated input of at least 50 MW?",
+    "Hat mindestens eine einzelne Anlage eine Feuerungswärmeleistung ab 50 MW?"
+  ],
+  "Použijte jmenovitý tepelný příkon zařízení, nikoli součet celé provozovny. Souhrnný režim se ověřuje zvlášť.": [
+    "Use the unit's rated thermal input, not the site total. Check aggregation separately.",
+    "Maßgeblich ist die Feuerungswärmeleistung der einzelnen Anlage, nicht die Summe am Standort. Zusammenrechnung gesondert prüfen."
+  ],
+  "Je zdroj v povolení vedený jako záložní zdroj energie?": [
+    "Does the permit identify this as a standby energy source?",
+    "Ist die Quelle als Reserveenergiequelle genehmigt?"
+  ],
+  "Pro výjimku podle části B bodu 2 je podstatný účel zdroje a skutečné hodiny v kalendářním roce.": [
+    "For the exemption in Part B point 2, check purpose and actual hours in the calendar year.",
+    "Für die Ausnahme nach Teil B Nr. 2 zählen Zweck und tatsächliche Betriebsstunden im Kalenderjahr."
+  ],
+  "Nepřekročí zdroj 300 provozních hodin v kalendářním roce?": [
+    "Will the source operate for at most 300 hours this calendar year?",
+    "Bleibt die Quelle in diesem Kalenderjahr bei höchstens 300 Betriebsstunden?"
+  ],
+  "Počítá se posuzovaný kalendářní rok. Nejde o tříletý průměr.": [
+    "Use the calendar year under review, not a three-year average.",
+    "Es zählt das geprüfte Kalenderjahr, kein Dreijahresmittel."
+  ],
+  "Spaluje zdroj výhradně zemní plyn?": [
+    "Does the plant burn natural gas only?",
+    "Verbrennt die Anlage ausschließlich Erdgas?"
+  ],
+  "Druh paliva mění rozsah měřených látek. Zohledněte všechna povolená paliva.": [
+    "Fuel type affects the pollutants measured. Include all permitted fuels.",
+    "Der Brennstoff beeinflusst den Messumfang. Alle genehmigten Brennstoffe berücksichtigen."
+  ],
+  "Do kterého období patří zdroj?": [
+    "Which period applies to the source?",
+    "In welchen Zeitraum fällt die Quelle?"
+  ],
+  "Ověřte úplnou žádost o první povolení, datum spuštění a změny s možným dopadem na životní prostředí podle § 14.": [
+    "Check the complete application for the first permit, start date and changes with potential environmental impact under Section 14.",
+    "Prüfen Sie den vollständigen Erstantrag, die Inbetriebnahme und Änderungen mit möglichen Umweltauswirkungen nach § 14."
+  ],
+  "Žádost před 7. 1. 2013, spuštění nejpozději 7. 1. 2014, bez takové změny": [
+    "Application before 7 January 2013, start by 7 January 2014 inclusive, no such change",
+    "Antrag vor dem 7. Januar 2013, Inbetriebnahme spätestens am 7. Januar 2014, keine solche Änderung"
+  ],
+  "Pozdější žádost nebo spuštění, případně změna podle § 14 odst. 2": [
+    "Later application or start, or a change under Section 14(2)",
+    "Späterer Antrag oder Betriebsbeginn oder Änderung nach § 14 Abs. 2"
+  ],
+  "Výjimka nebo nevím": [
+    "Exemption or unsure",
+    "Ausnahme oder unklar"
+  ],
+  "Platí běžný režim tabulky 1?": [
+    "Do the standard Table 1 rules apply?",
+    "Gilt die Grundregel der Tabelle 1?"
+  ],
+  "Vylučte výjimky v poznámkách, zálohu, kombinaci paliv, odsíření místo limitu a zvláštní účinnosti turbíny. U staršího režimu ověřte také 1 500 hodin za rok v pětiletém průměru. U turbíny musí zatížení překročit 70 %.": [
+    "Rule out exceptions in the notes, standby use, fuel combinations, desulphurisation in lieu of a limit and special turbine efficiencies. For the older regime also check 1 500 hours/year averaged over five years. Turbine load must exceed 70 %.",
+    "Ausnahmen in den Anmerkungen, Reservebetrieb, Brennstoffkombinationen, Entschwefelung statt Grenzwert und besondere Turbinenwirkungsgrade ausschließen. Bei älteren Anlagen auch 1 500 Stunden/Jahr im Fünfjahresmittel prüfen. Die Turbinenlast muss über 70 % liegen."
+  ],
+  "Ano, bez výjimek a zvláštních poznámek": [
+    "Yes, no exceptions or special notes",
+    "Ja, ohne Ausnahmen oder besondere Anmerkungen"
+  ],
+  "Potřebujeme ověřit příkon a režim": [
+    "Check rated input and operating regime",
+    "Feuerungswärmeleistung und Betriebsweise prüfen"
+  ],
+  "Povolení, sčítání příkonů a režim větších spalovacích zdrojů posuďte individuálně.": [
+    "Assess the permit, aggregation and rules for larger combustion plants individually.",
+    "Genehmigung, Zusammenrechnung der Feuerungswärmeleistungen und Regelung für größere Feuerungsanlagen einzeln prüfen."
+  ],
+  "Látky s jednorázovým měřením u velkého spalovacího zdroje": [
+    "Pollutants measured periodically at a large combustion plant",
+    "Stoffe mit Einzelmessung an einer Großfeuerungsanlage"
+  ],
+  "Při celkovém jmenovitém tepelném příkonu alespoň 50 MW se pro látky v režimu § 3 odst. 3 písm. c) bodu 2 měří dvakrát za kalendářní rok. Měření se provádí nejméně jednou za 6 měsíců, nejdříve po 3 měsících od předchozího. Ověřte, které látky zůstávají v tomto režimu; nelze jej použít místo povinného kontinuálního měření ani pro látky s výjimkou podle § 3 odst. 5.": [
+    "At a total rated thermal input of at least 50 MW, measure pollutants under Section 3(3)(c), point 2 twice per calendar year. Measure at least once every 6 months and no sooner than 3 months after the previous measurement. Check which pollutants remain covered. This cannot replace mandatory continuous monitoring or apply to pollutants exempt under Section 3(5).",
+    "Ab 50 MW Gesamtfeuerungswärmeleistung Stoffe nach § 3 Abs. 3 Buchst. c Nr. 2 zweimal je Kalenderjahr messen. Mindestens alle 6 Monate und frühestens 3 Monate nach der letzten Messung. Prüfen Sie die erfassten Stoffe. Kein Ersatz für vorgeschriebene kontinuierliche Messungen und nicht für Stoffe mit Ausnahme nach § 3 Abs. 5."
+  ],
+  "Přesná hranice 300 kW": [
+    "Exactly 300 kW",
+    "Genau 300 kW"
+  ],
+  "Položka zákona zařazuje tento příkon, ale část třetí vyhlášky se podle § 13 písm. k) na zdroje do 300 kW včetně nevztahuje. Individuální podmínky ověřte v povolení.": [
+    "The Act lists this input, but Section 13(k) excludes sources up to and including 300 kW from Part Three of the decree. Check individual permit conditions.",
+    "Das Gesetz erfasst diese Leistung. Nach § 13 Buchst. k gilt der dritte Teil der Verordnung jedoch nicht für Quellen bis einschließlich 300 kW. Individuelle Auflagen prüfen."
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "Číselné limity tabulky začínají nad 2 t/rok. Neuplatňují se při výhradním používání prostředků s průměrným obsahem rozpouštědel nejvýše 30 % hmotnosti. Technické podmínky prověřte podle přílohy č. 5. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "The numerical table limits apply above 2 t/year. They do not apply if only products averaging at most 30 % solvents by mass are used. Check the technical conditions in Annex 5 against the valid permit for this pollutant and outlet.",
+    "Die Zahlenwerte der Tabelle gelten über 2 t/Jahr. Sie gelten nicht bei ausschließlicher Verwendung von Mitteln mit durchschnittlich höchstens 30 Massenprozent Lösungsmitteln. Vergleichen Sie die technischen Vorgaben der Anlage 5 mit der gültigen Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 3. Příloha vyžaduje také záchyt par s úplnou recyklací rozpouštědel. Pravidelné zjišťování je výpočtem podle § 3 odst. 6 písm. b). Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline values under Annex 5 Part II point 3. Vapours must also be captured and the solvents fully recycled. Regular determination is by calculation under Section 3(6)(b). Compare with the permit and scope of activity.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 3. Dämpfe sind zu erfassen und Lösungsmittel vollständig zurückzugewinnen. Die regelmäßige Ermittlung erfolgt rechnerisch nach § 3 Abs. 6 Buchst. b. Prüfen Sie Genehmigung und Tätigkeitsumfang."
+  ],
+  "Limit TOC v této položce se vztahuje na vypalování a chlazení.": [
+    "This TOC limit covers baking and cooling.",
+    "Dieser TOC-Grenzwert gilt für Einbrennen und Kühlen."
+  ],
+  "Zadaná spotřeba nedosahuje pásma tabulky. Body 4.5 a 4.6 odkazují na jiný kód než příloha č. 2 zákona. Porovnejte název činnosti a podmínky v rozhodnutí.": [
+    "Consumption is below the table range. Points 4.5 and 4.6 refer to a code different from Annex 2 to the Act. Compare the activity name and conditions in the decision.",
+    "Der Verbrauch liegt unter dem Tabellenbereich. Nr. 4.5 und 4.6 verweisen auf einen anderen Code als Anlage 2 des Gesetzes. Vergleichen Sie die Tätigkeitsbezeichnung und die Auflagen im Bescheid."
+  ],
+  "Pro zařízení s kreosotem se tabulkový limit TOC podle poznámky nepoužije.": [
+    "Under the note, the table TOC limit does not apply to equipment using creosote.",
+    "Bei Anlagen mit Kreosot gilt der TOC-Tabellenwert laut Anmerkung nicht."
+  ],
+  "U kompozitů se započítává i styren obsažený ve vstupních surovinách.": [
+    "For composites, include styrene contained in the raw materials.",
+    "Bei Verbundwerkstoffen zählt auch das Styrol in den Einsatzstoffen."
+  ],
+  "Odvádíte organické emise z výroby jedním posuzovaným výduchem?": [
+    "Are organic emissions from production discharged through the single outlet assessed?",
+    "Werden organische Produktionsemissionen über den einen geprüften Auslass abgeführt?"
+  ],
+  "Brousíte nebo řežete kompozitové výrobky ve stejném zdroji?": [
+    "Do you sand or cut composite products at the same source?",
+    "Schleifen oder schneiden Sie Verbundprodukte an derselben Quelle?"
+  ],
+  "Pro broušení a řezání v rámci výroby kompozitů uvádí vyhláška také limit prachu.": [
+    "The decree also sets a dust limit for sanding and cutting in composite production.",
+    "Für das Schleifen und Schneiden bei der Verbundwerkstoffherstellung gilt auch ein Staubgrenzwert der Verordnung."
+  ],
+  "Kolik organických rozpouštědel máte projektováno za rok?": [
+    "What is your design annual consumption of organic solvents?",
+    "Wie hoch ist der ausgelegte Jahresverbrauch organischer Lösungsmittel?"
+  ],
+  "Tento údaj určuje výchozí interval a je důležitý pro provozní parametr. Nepřebírejte automaticky celkovou spotřebu VOC včetně styrenu.": [
+    "This figure determines the baseline interval and matters for parameter monitoring. Do not automatically use total VOC consumption including styrene.",
+    "Dieser Wert bestimmt den Regelturnus und ist für die Parameterüberwachung wichtig. Übernehmen Sie nicht automatisch den gesamten VOC-Verbrauch einschließlich Styrol."
+  ],
+  "Touto otázkou posuzujeme prach (TZL), nikoli výduch organických emisí. Více různých výduchů je potřeba prověřit jednotlivě.": [
+    "This question covers dust (TZL), not the organic emission outlet. Check different outlets individually.",
+    "Hier geht es um Staub (TZL), nicht um den Auslass organischer Emissionen. Prüfen Sie mehrere Auslässe einzeln."
+  ],
+  "Pro režim z bodu 11 závisí plnění limitu TZL na řízení výroby nebo na čištění a povolení ukládá nepřetržité měření i záznam příslušného parametru.": [
+    "Point 11 requires compliance with the dust limit to depend on process control or abatement and the permit to require continuous measurement and recording of the relevant parameter.",
+    "Für Nr. 11 muss die Einhaltung des Staubgrenzwerts von Prozesssteuerung oder Abgasreinigung abhängen und die Genehmigung die laufende Messung und Aufzeichnung des Parameters verlangen."
+  ],
+  "Jednorázovým měřením bez zvláštního intervalu a bez režimu podle bodu 11": [
+    "Periodic measurement without a special interval or point 11 regime",
+    "Einzelmessung ohne Sonderturnus und ohne Regelung nach Nr. 11"
+  ],
+  "Jednorázovým měřením a pro tento výduch platí obě podmínky bodu 11": [
+    "Periodic measurement with both point 11 conditions met for this outlet",
+    "Einzelmessung mit beiden Voraussetzungen der Nr. 11 für diesen Auslass"
+  ],
+  "Jiným potvrzeným postupem nebo v individuálním intervalu": [
+    "Other confirmed method or individual interval",
+    "Anderes bestätigtes Verfahren oder individueller Turnus"
+  ],
+  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline values under Annex 5 Part II point 9. VOCₑ refers to VOC-containing raw materials consumed. Compare with the valid permit for this pollutant and outlet.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 9. VOCₑ bezieht sich auf verbrauchte VOC-haltige Einsatzstoffe. Vergleichen Sie die gültige Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Jde o hmotnost emisí VOC vztaženou ke spotřebovaným vstupním surovinám s VOC. Hodnota nevyjadřuje koncentraci ve výduchu.": [
+    "Mass of VOC emitted per quantity of VOC-containing raw materials consumed, not the outlet concentration.",
+    "Masse der VOC-Emissionen bezogen auf verbrauchte VOC-haltige Einsatzstoffe, keine Konzentration am Auslass."
+  ],
+  "Závěr vychází z projektované spotřeby rozpouštědel, nikoli ze spotřeby VOC. Další pravidelné měření nejdříve po 18 měsících.": [
+    "Based on design solvent consumption rather than VOC consumption. Next periodic measurement after at least 18 months.",
+    "Maßgeblich ist der ausgelegte Lösungsmittelverbrauch, nicht der VOC-Verbrauch. Nächste Einzelmessung frühestens nach 18 Monaten."
+  ],
+  "Rozsah závisí na zařízení, odpadu a provozní fázi. Prověřte přílohu č. 4 vyhlášky a výčet pro kontinuální měření v příloze č. 4 zákona. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Scope depends on equipment, waste and operating phase. Check Annex 4 to the decree and the continuous monitoring list in Annex 4 to the Act against the permit for this pollutant and outlet.",
+    "Der Umfang hängt von Anlage, Abfall und Betriebsphase ab. Vergleichen Sie Anlage 4 der Verordnung und die Liste kontinuierlicher Messungen in Anlage 4 des Gesetzes mit der Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Pro jednorázové měření podle § 3 odst. 1 zde platí tříměsíční lhůta od uvedení do provozu nebo od změny uvedené v tomto ustanovení. Tato lhůta nenahrazuje samostatnou kontrolu četnosti a kontinuálního režimu jednotlivých látek.": [
+    "For the measurement under Section 3(1), the deadline here is 3 months from commissioning or a change specified there. Check frequency and continuous monitoring separately for each pollutant.",
+    "Für die Einzelmessung nach § 3 Abs. 1 beträgt die Frist hier 3 Monate ab Inbetriebnahme oder der dort genannten Änderung. Prüfen Sie Turnus und kontinuierliche Messung für jeden Stoff gesondert."
+  ],
+  "Zkontrolujte příslušný bod přílohy č. 6 podle zařízení a způsobu skladování nebo výdeje. Podmínky se neurčují obecnou tabulkou pro jiné stacionární zdroje.": [
+    "Check Annex 6 for the equipment and method of storage or dispensing. The general table for other stationary sources does not determine these conditions.",
+    "Prüfen Sie Anlage 6 für die jeweilige Anlage und Art der Lagerung oder Abgabe. Die allgemeine Tabelle für andere stationäre Quellen bestimmt diese Bedingungen nicht."
+  ],
+  "Zkontrolujte výjimky, zejména přímý ohřev materiálu, sušení a dopalování. Nejde o motor ani turbínu.": [
+    "Check exclusions, particularly direct material heating, drying and post-combustion. This is neither an engine nor a turbine.",
+    "Prüfen Sie Ausnahmen, besonders direkte Materialerwärmung, Trocknung und Nachverbrennung. Es handelt sich weder um einen Motor noch um eine Turbine."
+  ],
+  "Pro výjimku NOₓ podle poznámky 2 k tabulce 1.1 musí být kapacita pod 6 t/h a povolení před 28. 12. 2002 se spuštěním do 28. 12. 2003 včetně, nebo úplná žádost před 28. 12. 2002 se spuštěním do 28. 12. 2004 včetně.": [
+    "For the NOₓ provision in Table 1.1 note 2, capacity must be below 6 t/h. Either the permit predates 28 December 2002 and operation began by 28 December 2003 inclusive, or the complete application predates 28 December 2002 and operation began by 28 December 2004 inclusive.",
+    "Die NOₓ-Regelung in Tabelle 1.1 Anmerkung 2 setzt eine Kapazität unter 6 t/h voraus. Entweder Genehmigung vor dem 28.12.2002 und Inbetriebnahme bis einschließlich 28.12.2003 oder vollständiger Antrag vor dem 28.12.2002 und Inbetriebnahme bis einschließlich 28.12.2004."
+  ],
+  "Suchý plyn za normálních podmínek, O₂ 11 % (odpadní oleje 3 %). TZL 10, NOₓ 200, SO₂ 50, TOC 10, HCl 10, HF 1 a CO 50. Při jednorázovém měření látek z tabulky 1.1 platí hodnoty denních průměrů.": [
+    "Dry gas at normal conditions, O₂ 11 % (waste oils 3 %). Dust 10, NOₓ 200, SO₂ 50, TOC 10, HCl 10, HF 1 and CO 50. For individual measurements of Table 1.1 pollutants, daily average limits apply.",
+    "Trockenes Gas im Normzustand, O₂ 11 % (Altöle 3 %). Staub 10, NOₓ 200, SO₂ 50, TOC 10, HCl 10, HF 1 und CO 50. Bei Einzelmessungen der Stoffe aus Tabelle 1.1 gelten die Tagesmittelgrenzwerte."
+  ],
+  "TZL 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4, NOₓ 200/400. CO 100 pro 100 % půlhodinových nebo 150 pro nejméně 95 % desetiminutových průměrů: vyhodnocení podle § 9, u fluidního lože ověřte povolení.": [
+    "Dust 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4, NOₓ 200/400. For CO: 100 for all half-hour averages or 150 for at least 95 % of ten-minute averages. Assess under Section 9. Check the permit for fluidised beds.",
+    "Staub 10/30, SO₂ 50/200, TOC 10/20, HCl 10/60, HF 2/4, NOₓ 200/400. Für CO: 100 für 100 % der Halbstundenmittel oder 150 für mindestens 95 % der Zehnminutenmittel. Bewertung nach § 9. Bei Wirbelschichtfeuerung Genehmigung prüfen."
+  ],
+  "Cd + Tl 0,05, Hg 0,05 a součet Sb, As, Pb, Cr, Co, Cu, Mn, Ni a V 0,5 mg/m³ včetně sloučenin. PCDD/F 0,1 ng TEQ/m³.": [
+    "Cd + Tl 0.05, Hg 0.05 and the sum of Sb, As, Pb, Cr, Co, Cu, Mn, Ni and V 0.5 mg/m³ including compounds. PCDD/F 0.1 ng TEQ/m³.",
+    "Cd + Tl 0,05, Hg 0,05 und die Summe aus Sb, As, Pb, Cr, Co, Cu, Mn, Ni und V 0,5 mg/m³ einschließlich Verbindungen. PCDD/F 0,1 ng TEQ/m³."
+  ],
+  "Od ledna 2027 zajistěte pravidelný úklid a skrápění komunikací, zvlhčování prašného odpadu při manipulaci a při vzniku skládkového plynu jeho jímání a využití nebo odbourání. U komunálních či nebezpečných odpadů sledujte aktivní etapy IR kamerou nebo obdobnou technikou a uchovejte data alespoň 10 pracovních dnů. Tento bod nestanoví číselný limit ani interval. Samostatně posuďte navazující zařízení a povolení.": [
+    "From January 2027, regularly clean and spray roads and dampen dusty waste during handling. Collect landfill gas where generated and use it for energy or treat it. Monitor active municipal or hazardous waste sections with IR cameras or equivalent equipment and retain data for at least 10 working days. This point sets no numerical limit or interval. Assess associated equipment and permits separately.",
+    "Ab Januar 2027 Verkehrswege regelmäßig reinigen und besprengen, staubende Abfälle beim Umschlag befeuchten. Anfallendes Deponiegas erfassen und energetisch nutzen oder abbauen. Aktive Abschnitte mit Siedlungs- oder gefährlichen Abfällen per IR-Kamera oder vergleichbarer Technik überwachen und Daten mindestens 10 Arbeitstage aufbewahren. Diese Bestimmung legt weder Zahlenwert noch Turnus fest. Nachgeschaltete Anlagen und Genehmigung gesondert prüfen."
+  ],
+  "Při sušení čistírenských kalů se limit prachu z této tabulky neuplatní.": [
+    "The dust limit in this table does not apply to sewage sludge drying.",
+    "Der Staubgrenzwert dieser Tabelle gilt nicht für die Klärschlammtrocknung."
+  ],
+  "Mechanické zpracování elektroodpadu s celkovou projektovanou kapacitou od 50 tun denně.": [
+    "Mechanical processing of electrical waste with a total design capacity of at least 50 tonnes per day.",
+    "Mechanische Verarbeitung von Elektroschrott ab einer Gesamtauslegungskapazität von 50 Tonnen täglich."
+  ],
+  "Kyslíkový konvertor.": [
+    "Oxygen converter.",
+    "Sauerstoffkonverter."
+  ],
+  "Válcovny. Pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Rolling mills. Furnaces with direct process heating or a special protective atmosphere.",
+    "Walzwerke. Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "Kovárny, celkový jmenovitý tepelný příkon od 1 MW. Pece s přímým procesním ohřevem nebo se speciální ochrannou atmosférou.": [
+    "Forges with total rated thermal input of at least 1 MW. Furnaces with direct process heating or a special protective atmosphere.",
+    "Schmieden ab 1 MW Gesamtfeuerungswärmeleistung. Öfen mit direkter Prozessbeheizung oder spezieller Schutzatmosphäre."
+  ],
+  "U slévárny železných kovů vycházejte z celkové projektované výrobní kapacity. Limit TOC pro výrobu forem a jader se v roce 2027 ještě nepoužije.": [
+    "Use the total design production capacity of the ferrous foundry. The TOC limit for mould and core production does not yet apply in 2027.",
+    "Maßgeblich ist die gesamte ausgelegte Produktionskapazität der Eisenmetallgießerei. Der TOC-Grenzwert für die Form- und Kernherstellung gilt 2027 noch nicht."
+  ],
+  "Spalovací jednotky žíhacích nebo sušicích pecí, celkový jmenovitý tepelný příkon od 0,3 MW.": [
+    "Combustion units of annealing or drying furnaces with a total rated thermal input of at least 0.3 MW.",
+    "Feuerungen von Glüh- oder Trockenöfen ab 0,3 MW Gesamtfeuerungswärmeleistung."
+  ],
+  "U sléváren neželezných kovů vycházejte z celkové projektované kapacity tavení. Při spalování výhradně zemního plynu v peci se uvedený limit SO₂ nepoužije.": [
+    "Use total design melting capacity for non-ferrous foundries. This SO₂ limit does not apply when the furnace burns only natural gas.",
+    "Bei Nichteisenmetallgießereien zählt die gesamte ausgelegte Schmelzkapazität. Bei reiner Erdgasfeuerung des Ofens gilt der genannte SO₂-Grenzwert nicht."
+  ],
+  "Mimo nanášení nátěrů. U kyselin ověřte alespoň 1 m³ u jednotlivé lázně a celkem nejvýše 30 m³ bez oplachu.": [
+    "Excluding paint application. For acids, check for at least 1 m³ in an individual bath and a total of at most 30 m³ excluding rinsing.",
+    "Ohne Lackauftrag. Prüfen Sie bei Säuren mindestens 1 m³ im Einzelbad und insgesamt höchstens 30 m³ ohne Spülung."
+  ],
+  "Manipulace a skladování. U hydratace páleného vápna platí podmínky C.": [
+    "Handling and storage. Reference conditions C apply to quicklime hydration.",
+    "Umschlag und Lagerung. Für das Löschen von Branntkalk gelten die Bezugsbedingungen C."
+  ],
+  "Tavení do 150 t/rok včetně. Referenční O₂ 13 %. Přepočet na kyslík ověřte podle poznámky 15 (zejména kyslíkové tavení, elektrický otop a chlazení přisáváním vzduchu).": [
+    "Melting up to and including 150 t/year. Reference O₂ 13 %. Check oxygen correction under note 15, particularly for oxy-fuel melting, electric heating and cooling by air intake.",
+    "Schmelzen bis einschließlich 150 t/Jahr. Bezugs-O₂ 13 %. Sauerstoffkorrektur nach Anmerkung 15 prüfen, insbesondere bei Sauerstoffschmelzen, Elektrobeheizung und Kühlung durch angesaugte Luft."
+  ],
+  "Výroba dichlorethanu nebo vinylchloridu.": [
+    "Production of dichloroethane or vinyl chloride.",
+    "Herstellung von Dichlorethan oder Vinylchlorid."
+  ],
+  "Mimo kapalné epoxidy zpracovávané přímo na místě konečného použití.": [
+    "Excludes liquid epoxies processed directly at the point of final use.",
+    "Ausgenommen sind flüssige Epoxidharze, die direkt am endgültigen Einsatzort verarbeitet werden."
+  ],
+  "Současně 50 g/t z měsíčního průměru výroby přepočtené na kyselinu o koncentraci 36 %.": [
+    "The simultaneous limit of 50 g/t refers to monthly average production converted to 36 % acid.",
+    "Gleichzeitig gelten 50 g/t bezogen auf die mittlere Monatsproduktion umgerechnet auf 36%ige Säure."
+  ],
+  "Clausův proces. Výkon v tunách síry za den je projektovaný. Plyn se sulfanem se spaluje.": [
+    "Claus process. Use design capacity in tonnes of sulphur per day. Gas containing hydrogen sulphide is incinerated.",
+    "Claus-Verfahren. Auslegungsleistung in Tonnen Schwefel pro Tag. Schwefelwasserstoffhaltiges Gas wird verbrannt."
+  ],
+  "Měsíční průměr výroby v přepočtu na 100% kyselinu sírovou.": [
+    "Monthly average output as 100 % sulphuric acid.",
+    "Monatsmittel der Produktion umgerechnet auf 100%ige Schwefelsäure."
+  ],
+  "Vztaženo k měsíčnímu průměru výroby amoniaku.": [
+    "Based on monthly average ammonia output.",
+    "Bezogen auf die mittlere monatliche Ammoniakproduktion."
+  ],
+  "Sulfátová výroba TiO₂. U SO₂ zahrňte i SO₃ a kapky kyseliny z rozkladu a kalcinace v přepočtu na SO₂.": [
+    "Sulphate process for TiO₂. Include SO₃ and acid droplets from digestion and calcination as SO₂ in the SO₂ figure.",
+    "TiO₂ im Sulfatverfahren. Bei SO₂ auch SO₃ und Säuretröpfchen aus Aufschluss und Kalzinierung als SO₂ einbeziehen."
+  ],
+  "Chloridová výroba TiO₂.": [
+    "Chloride process for TiO₂.",
+    "TiO₂ im Chloridverfahren."
+  ],
+  "Výroba ostatních pigmentů.": [
+    "Other pigment production.",
+    "Herstellung sonstiger Pigmente."
+  ],
+  "Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posuďte změnu podmínek podle poznámky 4 a integrované povolení.": [
+    "Wood panel production up to 600 m³/day. Above this capacity check the changed conditions in note 4 and the integrated permit.",
+    "Holzplattenherstellung bis 600 m³/Tag. Prüfen Sie darüber die geänderten Bedingungen nach Anmerkung 4 und die integrierte Genehmigung."
+  ],
+  "Hmotnost síry včetně sloučenin se vztahuje na tunu absolutně suché vařákové buničiny.": [
+    "Sulphur mass including compounds per tonne of absolutely dry digester pulp.",
+    "Schwefelmasse einschließlich Verbindungen je Tonne absolut trockenen Kocherzellstoffs."
+  ],
+  "Celková projektovaná kapacita musí dosahovat nejméně 10 000 hl bezvodého lihu za rok.": [
+    "Total design capacity of at least 10 000 hl of anhydrous alcohol per year.",
+    "Gesamtauslegungskapazität mindestens 10 000 hl wasserfreier Alkohol jährlich."
+  ],
+  "Peletizace rudy. Rozlište přípravu a vytvrzování.": [
+    "Ore pelletisation. Distinguish preparation and induration.",
+    "Erzpelletierung. Unterscheiden Sie Aufbereitung und Härtung."
+  ],
+  "Rozhoduje účel zpracování rudy neželezného kovu.": [
+    "The purpose of non-ferrous ore processing is decisive.",
+    "Maßgeblich ist der Zweck der Aufbereitung von Nichteisenmetallerz."
+  ],
+  "Pecní agregát pro výrobu neželezných kovů.": [
+    "Furnace unit for non-ferrous metal production.",
+    "Ofenaggregat zur Herstellung von Nichteisenmetallen."
+  ],
+  "Jen tavení polotovarů nebo střepů s ohřevem spalováním paliv.": [
+    "Only fuel-fired melting of semi-finished products or cullet.",
+    "Nur brennstoffbeheiztes Einschmelzen von Halbzeugen oder Scherben."
+  ],
+  "Magnezit a bazické žáruvzdorné výrobky.": [
+    "Magnesite and basic refractories.",
+    "Magnesit und basische Feuerfesterzeugnisse."
+  ],
+  "Akrylonitril. Vybírejte podle výrobku a místa odběru.": [
+    "Acrylonitrile. Select by product and sampling point.",
+    "Acrylnitril. Wählen Sie nach Produkt und Probenahmestelle."
+  ],
+  "Výroba kyseliny dusičné a jejích solí.": [
+    "Production of nitric acid and its salts.",
+    "Herstellung von Salpetersäure und ihren Salzen."
+  ],
+  "PVC. Zvlášť zkontrolujte obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).": [
+    "PVC. Also check vinyl chloride in the finished product (10 g/t PVC) and the monthly average in suspension at transfer to open processing or drying (100 g/t PVC).",
+    "PVC. Prüfen Sie gesondert Vinylchlorid im Fertigprodukt (10 g/t PVC) und das Monatsmittel in der Suspension beim Übergang zur offenen Verarbeitung oder Trocknung (100 g/t PVC)."
+  ],
+  "Viskóza. U střiže a textilního hedvábí ověřte také měrnou výrobní emisi sirouhlíku 200 000 g/t.": [
+    "Viscose. For staple fibre and textile rayon, also check the specific carbon disulphide emission of 200 000 g/t.",
+    "Viskose. Prüfen Sie für Stapelfasern und Textilseide auch die spezifische Schwefelkohlenstoffemission von 200 000 g/t."
+  ],
+  "Regenerace nebo aktivace katalyzátorů, referenční obsah kyslíku 17 %.": [
+    "Catalyst regeneration or activation, reference O₂ 17 %.",
+    "Regeneration oder Aktivierung von Katalysatoren, Bezugs-O₂ 17 %."
+  ]
+}

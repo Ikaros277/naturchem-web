@@ -1,0 +1,574 @@
+{
+  "Co přesně posuzujete?": [
+    "What are you assessing?",
+    "Was möchten Sie prüfen?"
+  ],
+  "Použijte kód z platného povolení. U samostatného zařízení musí být jasné, že se jeho parametry nesčítají s jinými zdroji. U spalování ověřte také působnost § 13 vyhlášky.": [
+    "Use the code in the valid permit. For a single unit, first rule out aggregation with other sources. For combustion plants, check the scope of § 13 of the Decree.",
+    "Verwenden Sie den Code aus der gültigen Genehmigung. Schließen Sie bei einer Einzelanlage eine Zusammenrechnung mit anderen Quellen aus. Prüfen Sie bei Feuerungen auch den Anwendungsbereich von § 13 der Verordnung."
+  ],
+  "Jeden provozovaný zdroj beze změny, znám výduch a látku": [
+    "One unchanged source in operation, outlet and pollutant known",
+    "Eine unveränderte Quelle in Betrieb, Auslass und Schadstoff bekannt"
+  ],
+  "Více zařízení, společný výduch nebo sčítání": [
+    "Several units, a common outlet or aggregation",
+    "Mehrere Anlagen, gemeinsamer Auslass oder Zusammenrechnung"
+  ],
+  "První spuštění nebo změna zařízení": [
+    "Commissioning or a modification",
+    "Inbetriebnahme oder Änderung der Anlage"
+  ],
+  "Nemám platné povolení": [
+    "I have no valid permit",
+    "Ich habe keine gültige Genehmigung"
+  ],
+  "Nejsem si jistý rozsahem nebo kódem": [
+    "Scope or code uncertain",
+    "Umfang oder Code unklar"
+  ],
+  "Nevím / potřebuji ověřit": [
+    "I need to check",
+    "Ich muss das prüfen"
+  ],
+  "Co o povolení víte?": [
+    "Which permit conditions apply?",
+    "Welche Genehmigungsauflagen gelten?"
+  ],
+  "Pro rozhodování jsou důležité vlastní limity, četnost měření a případné výjimky. Zkontrolujte také, zda je zdroj uvedený pod zadaným kódem. Nejasný kód prověřte podle činnosti.": [
+    "Check for specific limits, measurement frequencies and exemptions. Confirm the source code in the permit. If in doubt, identify the activity first.",
+    "Prüfen Sie besondere Grenzwerte, Messintervalle und Ausnahmen sowie den Code in der Genehmigung. Bei unklarem Code bestimmen Sie zuerst die Tätigkeit."
+  ],
+  "Máme povolení a ověřili jsme, že nemění výchozí režim": [
+    "We checked the permit. The standard rules apply.",
+    "Wir haben die Genehmigung geprüft. Die allgemeinen Regelungen gelten."
+  ],
+  "Povolení má vlastní limit, postup či výjimku": [
+    "The permit specifies a different limit, procedure or exemption",
+    "Die Genehmigung enthält einen eigenen Grenzwert, ein besonderes Verfahren oder eine Ausnahme"
+  ],
+  "Máme integrované povolení (IPPC)": [
+    "Integrated permit (IPPC)",
+    "Integrierte Genehmigung (IPPC)"
+  ],
+  "Podmínky povolení zatím neznám": [
+    "Permit conditions unknown",
+    "Genehmigungsauflagen unbekannt"
+  ],
+  "Jaký je celkový jmenovitý tepelný příkon?": [
+    "What is the total rated thermal input?",
+    "Wie hoch ist die gesamte Feuerungswärmeleistung?"
+  ],
+  "Použijte příkon uvedený pro tento zdroj v povolení nebo projektu. Elektrický ani tepelný výkon není totéž.": [
+    "Use the fuel input in the permit or design documents, not the electrical or useful heat output.",
+    "Entnehmen Sie die Brennstoffwärmeleistung der Genehmigung oder den Planungsunterlagen. Elektrische Leistung und Nutzwärmeleistung sind andere Größen."
+  ],
+  "Které jediné palivo spalujete?": [
+    "Which single fuel do you burn?",
+    "Welchen einzelnen Brennstoff setzen Sie ein?"
+  ],
+  "U směsí nebo střídání paliv zvolte poslední možnost. Ověřte též výjimky v § 13.": [
+    "For mixtures or alternating fuels choose the last option. Check the exclusions under § 13.",
+    "Bei Mischungen oder Brennstoffwechsel wählen Sie die letzte Option. Prüfen Sie die Ausnahmen nach § 13."
+  ],
+  "Zemní plyn": [
+    "Natural gas",
+    "Erdgas"
+  ],
+  "Plynový olej": [
+    "Gas oil",
+    "Gasöl"
+  ],
+  "Jiné plynné nebo kapalné palivo": [
+    "Other gaseous or liquid fuel",
+    "Anderer gasförmiger oder flüssiger Brennstoff"
+  ],
+  "Pevné palivo včetně biomasy": [
+    "Solid fuel including biomass",
+    "Fester Brennstoff einschließlich Biomasse"
+  ],
+  "K čemu zařízení používáte?": [
+    "How is the unit used?",
+    "Wofür nutzen Sie die Anlage?"
+  ],
+  "U zálohy rozhoduje skutečné využití i údaj v povolení. Samotné označení agregátu nestačí.": [
+    "For standby units, check actual use and the permit, not just the equipment designation.",
+    "Bei Reserveanlagen zählen die tatsächliche Nutzung und die Genehmigung. Die Gerätebezeichnung allein ist nicht maßgeblich."
+  ],
+  "Běžný provoz": [
+    "Normal operation",
+    "Normalbetrieb"
+  ],
+  "Záložní zdroj energie výslovně uvedený v povolení": [
+    "Standby energy source explicitly listed as such in the permit",
+    "Ausdrücklich als Reserveenergiequelle genehmigt"
+  ],
+  "Záloha, ale režim v povolení nemám potvrzený": [
+    "Standby use not confirmed in the permit",
+    "Reservebetrieb in der Genehmigung nicht bestätigt"
+  ],
+  "Výhradně pohon požárního čerpadla": [
+    "Exclusively driving a fire pump",
+    "Ausschließlich zum Antrieb einer Feuerlöschpumpe"
+  ],
+  "Jaký je průměr provozních hodin?": [
+    "What are the average annual operating hours?",
+    "Wie viele Stunden läuft die Anlage im Jahresmittel?"
+  ],
+  "Použijte klouzavý průměr za tři kalendářní roky podle provozní evidence.": [
+    "Use the rolling average over three calendar years from the operating records.",
+    "Verwenden Sie den gleitenden Durchschnitt aus den Betriebsaufzeichnungen über drei Kalenderjahre."
+  ],
+  "Nejvýše 500 hodin ročně v průměru": [
+    "Up to 500 hours per year on average",
+    "Im Mittel höchstens 500 Stunden pro Jahr"
+  ],
+  "Více než 500 hodin ročně v průměru": [
+    "More than 500 hours per year on average",
+    "Im Mittel mehr als 500 Stunden pro Jahr"
+  ],
+  "Kdy byl zdroj uveden do provozu?": [
+    "When was the unit commissioned?",
+    "Wann wurde die Anlage in Betrieb genommen?"
+  ],
+  "Podle tohoto data se vybírá tabulka emisních limitů.": [
+    "This date determines which emission limit table applies.",
+    "Dieses Datum bestimmt, welche Grenzwerttabelle gilt."
+  ],
+  "20. prosince 2018 nebo později": [
+    "On or after 20 December 2018",
+    "Ab dem 20. Dezember 2018"
+  ],
+  "Před 20. prosincem 2018": [
+    "Before 20 December 2018",
+    "Vor dem 20. Dezember 2018"
+  ],
+  "Co zachycuje nebo omezuje Vaše zařízení?": [
+    "Which emissions does the equipment control?",
+    "Welche Emissionen mindert die Anlage?"
+  ],
+  "Posuzujte jeden výduch. Při více stupních čištění zvolte společnou možnost.": [
+    "Assess one outlet. For multiple treatment stages, choose the combined option.",
+    "Betrachten Sie jeweils einen Auslass. Bei mehrstufiger Reinigung wählen Sie die kombinierte Option."
+  ],
+  "Bez zařízení ke snižování emisí": [
+    "No abatement equipment",
+    "Keine Abgasreinigung"
+  ],
+  "Prach": [
+    "Dust",
+    "Staub"
+  ],
+  "Organické látky": [
+    "Organic compounds",
+    "Organische Stoffe"
+  ],
+  "Oxidy dusíku nebo řízení motoru": [
+    "Nitrogen oxides or engine control",
+    "Stickoxide oder Motorsteuerung"
+  ],
+  "Více zařízení nebo jiný typ": [
+    "Several systems or another type",
+    "Mehrere Einrichtungen oder anderer Typ"
+  ],
+  "Emisní limity": [
+    "Emission limits",
+    "Emissionsgrenzwerte"
+  ],
+  "NOₓ 100, CO 50 mg/m³": [
+    "NOₓ 100, CO 50 mg/m³",
+    "NOₓ 100, CO 50 mg/m³"
+  ],
+  "Příloha č. 2, tabulka 3.1.1. Normální stavové podmínky, suchý plyn, referenční O₂ 3 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.1.1. Dry gas at normal conditions, reference O₂ 3 %. Check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.1.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 3 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  ],
+  "Zjišťování emisí": [
+    "Determining emissions",
+    "Ermittlung der Emissionen"
+  ],
+  "Jednorázové měření jednou za 3 kalendářní roky": [
+    "One periodic measurement every 3 calendar years",
+    "Eine Einzelmessung alle 3 Kalenderjahre"
+  ],
+  "Výchozí interval. Další pravidelné měření nejdříve po 18 měsících od předchozího jednorázového měření. Ověřte rozhodné látky a povolení.": [
+    "Standard interval. Allow at least 18 months after the previous individual measurement. Check the pollutants covered and the permit conditions.",
+    "Regelintervall. Die nächste regelmäßige Messung ist frühestens nach Ablauf von 18 Monaten seit der letzten Einzelmessung möglich. Prüfen Sie die relevanten Schadstoffe und die Genehmigung."
+  ],
+  "Provozní parametr": [
+    "Operating parameter",
+    "Betriebsparameter"
+  ],
+  "Nezadali jste technologii ke snižování emisí": [
+    "No abatement equipment specified",
+    "Keine Abgasreinigung angegeben"
+  ],
+  "Sledování podle tabulky v příloze č. 19 je vázáno na konkrétní čisticí technologii a pravidelné měření příslušné látky. Ostatní technické podmínky ověřte v povolení.": [
+    "Monitoring under the table in Annex 19 depends on the specific abatement technology and periodic measurement of the pollutant concerned. Check the permit for other technical conditions.",
+    "Die Überwachung nach der Tabelle in Anhang 19 hängt von der jeweiligen Reinigungstechnik und der regelmäßigen Messung des betreffenden Schadstoffs ab. Weitere technische Auflagen finden Sie in der Genehmigung."
+  ],
+  "Je motor dvoupalivový?": [
+    "Is this a dual-fuel engine?",
+    "Ist dies ein Zweistoffmotor?"
+  ],
+  "Zde posuzujete provoz výhradně na zemní plyn.": [
+    "This assessment covers operation on natural gas only.",
+    "Hier wird ausschließlich der Erdgasbetrieb bewertet."
+  ],
+  "Ne, jednopalivový": [
+    "No, single-fuel",
+    "Nein, Einstoffmotor"
+  ],
+  "Ano, dvoupalivový": [
+    "Yes, dual-fuel",
+    "Ja, Zweistoffmotor"
+  ],
+  "Jiný režim nebo nevím": [
+    "Other operating conditions or uncertain",
+    "Andere Betriebsbedingungen oder unklar"
+  ],
+  "NOₓ 253, CO 650 mg/m³": [
+    "NOₓ 253, CO 650 mg/m³",
+    "NOₓ 253, CO 650 mg/m³"
+  ],
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.1. Dry gas at normal conditions, reference O₂ 5 %. Check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.2.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 5 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  ],
+  "Jaké je zatížení turbíny?": [
+    "What is the turbine load?",
+    "Wie hoch ist die Turbinenlast?"
+  ],
+  "Zatížení ovlivní použitelnost limitu NOₓ.": [
+    "The load affects whether the NOₓ limit applies.",
+    "Die Last beeinflusst die Anwendbarkeit des NOₓ-Grenzwerts."
+  ],
+  "Alespoň 70 %": [
+    "At least 70 %",
+    "Mindestens 70 %"
+  ],
+  "Pod 70 %": [
+    "Below 70 %",
+    "Unter 70 %"
+  ],
+  "NOₓ 50, CO 100 mg/m³": [
+    "NOₓ 50, CO 100 mg/m³",
+    "NOₓ 50, CO 100 mg/m³"
+  ],
+  "Příloha č. 2, tabulka 3.3.1. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.3.1. Dry gas at normal conditions, reference O₂ 15 %. Check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.3.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 15 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  ],
+  "Jaká je projektovaná spotřeba organických rozpouštědel?": [
+    "What is the design consumption of organic solvents?",
+    "Wie hoch ist der ausgelegte Verbrauch organischer Lösemittel?"
+  ],
+  "Uveďte projektovaný údaj za rok z povolení nebo projektu, nikoli loňskou skutečnou spotřebu.": [
+    "Use the annual design value in the permit or project documents, not actual consumption last year.",
+    "Verwenden Sie den Jahreswert aus der Genehmigung oder Planung, nicht den tatsächlichen Vorjahresverbrauch."
+  ],
+  "Potřebujete čištění k dodržení limitu TOC?": [
+    "Do you need abatement to meet the TOC limit?",
+    "Ist zur Einhaltung des TOC-Grenzwerts eine Abgasreinigung erforderlich?"
+  ],
+  "TOC znamená celkový organický uhlík. V povolení nebo projektu najděte popis čištění plynů z posuzovaného výduchu.": [
+    "TOC means total organic carbon. Check the permit or design documents for the treatment system serving this outlet.",
+    "TOC steht für den gesamten organischen Kohlenstoff. Prüfen Sie die Beschreibung der Abgasreinigung für diesen Auslass in Genehmigung oder Planung."
+  ],
+  "Ano": [
+    "Yes",
+    "Ja"
+  ],
+  "Ne": [
+    "No",
+    "Nein"
+  ],
+  "Nevím": [
+    "I don’t know",
+    "Unbekannt"
+  ],
+  "Jaký je projektovaný hodinový tok TOC?": [
+    "What is the design hourly TOC mass flow?",
+    "Wie hoch ist der ausgelegte stündliche TOC-Massenstrom?"
+  ],
+  "V projektu hledejte hmotnostní tok při projektovaných parametrech v kg/h. Roční spotřeba rozpouštědel je jiný údaj.": [
+    "Use the design mass flow in kg/h, not annual solvent consumption.",
+    "Verwenden Sie den Massenstrom bei Auslegungsbedingungen in kg/h, nicht den jährlichen Lösemittelverbrauch."
+  ],
+  "Jsou emise odváděny výduchem?": [
+    "Are emissions discharged through an outlet?",
+    "Werden die Emissionen über einen Auslass abgeleitet?"
+  ],
+  "Rozlišujte řízený odvod plynu z technologie a úniky mimo výduch.": [
+    "Distinguish a controlled discharge from fugitive emissions.",
+    "Unterscheiden Sie die gefasste Ableitung von diffusen Emissionen."
+  ],
+  "Ano, technologie má určený výduch": [
+    "Yes, the process has a designated outlet",
+    "Ja, das Verfahren hat einen eigenen Auslass"
+  ],
+  "Ne, emise nejsou soustředěné do výduchu": [
+    "No, emissions are not ducted to an outlet",
+    "Nein, die Emissionen werden nicht gefasst abgeleitet"
+  ],
+  "Máte ověřený režim používaných rozpouštědel?": [
+    "Have you checked the applicable solvent requirements?",
+    "Haben Sie die Anforderungen für Ihre Lösemittel geprüft?"
+  ],
+  "Zkontrolujte bezpečnostní listy a podmínky povolení. Některé látky podléhají zvláštním požadavkům.": [
+    "Check the safety data sheets and the permit. Special requirements apply to some substances.",
+    "Prüfen Sie die Sicherheitsdatenblätter und die Genehmigung. Für bestimmte Stoffe gelten besondere Anforderungen."
+  ],
+  "Ano, posuzuji běžnou aplikaci bez dodatečného režimu látek": [
+    "Yes, standard application without extra substance-specific requirements",
+    "Ja, übliche Anwendung ohne zusätzliche stoffspezifische Anforderungen"
+  ],
+  "Používáme látky se zvláštními podmínkami": [
+    "We use substances subject to special conditions",
+    "Wir verwenden Stoffe mit besonderen Auflagen"
+  ],
+  "TOC 100 mg/m³": [
+    "TOC 100 mg/m³",
+    "TOC 100 mg/m³"
+  ],
+  "Výchozí tabulková koncentrace ve vlhkém plynu za normálních stavových podmínek. Pro toto pásmo tabulka neuvádí samostatný limit VOCF. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Standard concentration for wet gas at normal conditions. The table gives no separate VOCF limit for this band. Compare with the permit for this pollutant and outlet.",
+    "Tabellenwert für feuchtes Abgas im Normzustand. Für diesen Bereich enthält die Tabelle keinen eigenen VOCF-Grenzwert. Vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  ],
+  "TOC": [
+    "TOC",
+    "TOC"
+  ],
+  "Posuzovaný výduch lakovny": [
+    "Paint shop outlet under assessment",
+    "Bewerteter Auslass der Lackieranlage"
+  ],
+  "100 mg/m³": [
+    "100 mg/m³",
+    "100 mg/m³"
+  ],
+  "Kontinuální měření TOC.": [
+    "Continuous TOC monitoring.",
+    "Kontinuierliche TOC-Messung."
+  ],
+  "Kontinuální měření TOC": [
+    "Continuous TOC monitoring",
+    "Kontinuierliche TOC-Messung"
+  ],
+  "Zadaný projektovaný hodinový tok TOC překračuje 10 kg/h a limit je dodržován pomocí zařízení ke snižování emisí. Závěr platí pro TOC; jiné látky a výduchy posuďte samostatně. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "The design TOC mass flow exceeds 10 kg/h and abatement is used to meet the limit. Check other pollutants and outlets separately. An authorised provider verifies the continuous TOC measurement once per calendar year. Calibrate every 3 calendar years. Calibration under the designated standards can replace that year’s verification.",
+    "Der ausgelegte TOC-Massenstrom liegt über 10 kg/h und der Grenzwert wird durch Abgasreinigung eingehalten. Prüfen Sie andere Stoffe und Auslässe getrennt. Eine autorisierte Messstelle überprüft die kontinuierliche TOC-Messung einmal pro Kalenderjahr. Kalibrieren Sie alle 3 Kalenderjahre. Die Kalibrierung nach den festgelegten Normen kann die jeweilige Jahresprüfung ersetzen."
+  ],
+  "Jaký je celkový elektrický příkon této činnosti?": [
+    "What is the total electrical input for this activity?",
+    "Wie hoch ist die gesamte elektrische Leistungsaufnahme dieser Tätigkeit?"
+  ],
+  "Použijte elektrický příkon podle projektu. U více zařízení nejprve zkontrolujte, která se posuzují společně.": [
+    "Use the electrical input in the design documents. For several units, first check which ones must be assessed together.",
+    "Verwenden Sie die elektrische Leistungsaufnahme laut Planung. Prüfen Sie bei mehreren Anlagen zuerst, welche gemeinsam zu betrachten sind."
+  ],
+  "Jak dodržujete emisní limit?": [
+    "How is the emission limit met?",
+    "Wie halten Sie den Emissionsgrenzwert ein?"
+  ],
+  "V povolení nebo projektu hledejte, zda je pro dodržení limitu nutné čištění odpadního plynu nebo úprava řízení výroby.": [
+    "Check the permit or design documents to see whether waste gas treatment or adjustments to process control are necessary to meet the limit.",
+    "Prüfen Sie in der Genehmigung oder den Planungsunterlagen, ob zur Einhaltung des Grenzwerts eine Abgasreinigung oder eine Anpassung der Prozesssteuerung nötig ist."
+  ],
+  "Dodržení limitu závisí na čištění nebo řízení výroby": [
+    "Compliance depends on abatement or process control",
+    "Die Einhaltung hängt von Abgasreinigung oder Prozesssteuerung ab"
+  ],
+  "Dodržení limitu na tom nezávisí": [
+    "Neither is needed to comply",
+    "Beides ist zur Einhaltung nicht erforderlich"
+  ],
+  "Brousíte za sucha?": [
+    "Do you use dry grinding?",
+    "Schleifen Sie trocken?"
+  ],
+  "Pro mokré broušení neplatí stejný výchozí limit podle bodu 3.8.3.": [
+    "The default limit in point 3.8.3 does not apply in the same way to wet grinding.",
+    "Der Regelwert nach Punkt 3.8.3 gilt nicht in gleicher Weise für Nassschleifen."
+  ],
+  "Ano, brousíme za sucha": [
+    "Yes, dry grinding",
+    "Ja, Trockenschleifen"
+  ],
+  "Ne, používáme mokré broušení": [
+    "No, wet grinding",
+    "Nein, Nassschleifen"
+  ],
+  "Je odsávaný vzduch odváděn určeným výduchem?": [
+    "Does the extracted air leave through a designated outlet?",
+    "Wird die abgesaugte Luft über einen festgelegten Auslass abgeleitet?"
+  ],
+  "Ověřte skutečné uspořádání odvodu. Při recirkulaci, více výduších nebo bez výduchu si nechte podmínky posoudit.": [
+    "Check the actual ductwork. Recirculation, multiple outlets or no outlet require separate assessment.",
+    "Prüfen Sie die tatsächliche Luftführung. Umluftbetrieb, mehrere Auslässe oder fehlende Ableitung sind gesondert zu beurteilen."
+  ],
+  "Ano, posuzujeme jeden určený výduch do ovzduší": [
+    "Yes, one designated outlet to the atmosphere",
+    "Ja, ein festgelegter Auslass ins Freie"
+  ],
+  "Ne, jde o jiné uspořádání": [
+    "No, a different arrangement",
+    "Nein, andere Luftführung"
+  ],
+  "TZL 50 mg/m³ pro broušení za sucha": [
+    "Particulate matter (TZL): 50 mg/m³ for dry grinding",
+    "Staub (TZL): 50 mg/m³ beim Trockenschleifen"
+  ],
+  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 1. 1. 2027. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Standard limit under Annex 8, Part II, point 3.8.3, reference conditions C, as at 1 January 2027. Compare with the permit for this pollutant and outlet.",
+    "Regelwert nach Anhang 8 Teil II Punkt 3.8.3, Bezugsbedingungen C, Stand 1. Januar 2027. Prüfen Sie die Genehmigung für diesen Schadstoff und Auslass."
+  ],
+  "Pravidelné zjišťování výpočtem": [
+    "Periodic determination by calculation",
+    "Regelmäßige Ermittlung durch Berechnung"
+  ],
+  "Podle § 3 odst. 6 se v této větvi pravidelné měření podle odst. 3 nahrazuje výpočtem. Pro látky, u kterých máte povinnost zjišťovat emise, se výpočet provádí jednou za kalendářní rok. První měření a změny posuďte zvlášť.": [
+    "Under § 3(6), calculation replaces the periodic measurements in paragraph 3 in this case. Calculate emissions once per calendar year for the pollutants you must monitor. Check initial measurements and modifications separately.",
+    "In diesem Fall tritt nach § 3 Abs. 6 die Berechnung an die Stelle der regelmäßigen Messung nach Abs. 3. Berechnen Sie die Emissionen der betreffenden Schadstoffe einmal pro Kalenderjahr. Prüfen Sie Erstmessung und Änderungen getrennt."
+  ],
+  "Jak svařujete?": [
+    "Which welding process do you use?",
+    "Welches Schweißverfahren verwenden Sie?"
+  ],
+  "Výchozí tabulkový limit má výjimku pro odporové svařování.": [
+    "The tabulated limit has an exception for resistance welding.",
+    "Für Widerstandsschweißen gilt eine Ausnahme vom Tabellenwert."
+  ],
+  "Jiným způsobem než odporovým svařováním": [
+    "A process other than resistance welding",
+    "Anderes Verfahren als Widerstandsschweißen"
+  ],
+  "Pouze odporovým svařováním": [
+    "Resistance welding only",
+    "Ausschließlich Widerstandsschweißen"
+  ],
+  "TZL 50 mg/m³ pro zadaný typ svařování": [
+    "Particulate matter (TZL): 50 mg/m³ for the selected welding process",
+    "Staub (TZL): 50 mg/m³ beim gewählten Schweißverfahren"
+  ],
+  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.4, vztažné podmínky C. Tento řádek se nepoužije na odporové svařování.": [
+    "Standard limit under Annex 8, Part II, point 3.8.4, reference conditions C. This entry does not apply to resistance welding.",
+    "Regelwert nach Anhang 8 Teil II Punkt 3.8.4, Bezugsbedingungen C. Dieser Eintrag gilt nicht für Widerstandsschweißen."
+  ],
+  "Jaká je projektovaná roční spotřeba materiálu?": [
+    "What is the design annual material consumption?",
+    "Wie hoch ist der geplante Materialverbrauch pro Jahr?"
+  ],
+  "Použijte objem vstupního materiálu z projektu nebo povolení.": [
+    "Use the input volume in the design documents or permit.",
+    "Verwenden Sie das Einsatzvolumen aus der Planung oder Genehmigung."
+  ],
+  "Jakou činnost se dřevem posuzujete?": [
+    "Which woodworking activity are you assessing?",
+    "Welche Holzbearbeitung möchten Sie prüfen?"
+  ],
+  "Krácení kmenů v manipulačním či expedičním skladu má odlišný režim. Sušení a další navazující technologie mohou mít vlastní podmínky.": [
+    "Different rules apply to cutting logs to length in handling or dispatch yards. Drying and downstream processes may have separate conditions.",
+    "Für das Ablängen von Stämmen im Umschlag- oder Versandlager gelten andere Regeln. Für Trocknung und Folgeprozesse können eigene Bedingungen gelten."
+  ],
+  "Řezání či obrábění bez broušení a sušení na pevné lince": [
+    "Fixed line for sawing or machining without sanding or drying",
+    "Stationäres Sägen oder Bearbeiten ohne Schleifen und Trocknen"
+  ],
+  "Broušení dřeva na pevné lince": [
+    "Sanding wood on a fixed line",
+    "Holzschleifen auf stationärer Anlage"
+  ],
+  "Sušení třísek nebo dřevních vláken": [
+    "Drying wood chips or fibres",
+    "Trocknen von Spänen oder Holzfasern"
+  ],
+  "Krácení kmenů v manipulačním nebo expedičním skladu": [
+    "Cutting logs to length in a handling or dispatch yard",
+    "Ablängen von Stämmen im Umschlag- oder Versandlager"
+  ],
+  "Mobilní linka nebo jiný či kombinovaný provoz": [
+    "Mobile line, other or combined process",
+    "Mobile Anlage, anderes oder kombiniertes Verfahren"
+  ],
+  "Jde o vedlejší výduch obslužné části technologie?": [
+    "Is this a secondary outlet serving an auxiliary part of the process?",
+    "Ist dies ein Nebenauslass einer Hilfseinrichtung?"
+  ],
+  "Výjimka se týká pouze vedlejších výduchů odvádějících emise z dílčí obslužné části podle bodu 4 přílohy č. 19.": [
+    "The exception applies only to secondary outlets carrying emissions from an auxiliary part under Annex 19, point 4.",
+    "Die Ausnahme gilt nur für Nebenauslässe, die Emissionen aus einer Hilfseinrichtung nach Anhang 19 Punkt 4 ableiten."
+  ],
+  "Je projektovaná emise z tohoto výduchu menší než 1 t za rok?": [
+    "Are the design emissions from this outlet below 1 t per year?",
+    "Liegen die projektierten Emissionen dieses Auslasses unter 1 t pro Jahr?"
+  ],
+  "Posuzujte jeden výduch, projektované parametry a koncentraci na úrovni specifického limitu. Přesně 1 t podmínku nesplňuje.": [
+    "Assess one outlet at design conditions and a concentration equal to the specific limit. Exactly 1 t does not qualify.",
+    "Beurteilen Sie einen Auslass bei Auslegungsbedingungen und einer Konzentration in Höhe des spezifischen Grenzwerts. Genau 1 t erfüllt die Bedingung nicht."
+  ],
+  "Ano, je nižší než 1 t/rok": [
+    "Yes, below 1 t/year",
+    "Ja, unter 1 t/Jahr"
+  ],
+  "Ne, dosahuje 1 t/rok nebo ji překračuje": [
+    "No, 1 t/year or more",
+    "Nein, 1 t/Jahr oder mehr"
+  ],
+  "TZL 30 mg/m³": [
+    "Particulate matter (TZL) 30 mg/m³",
+    "Staub (TZL) 30 mg/m³"
+  ],
+  "Výchozí hodnota přílohy č. 8 části II bodu 6.6 pro zvolenou činnost na pevné lince, vztažné podmínky C. Navazující proces a společný výduch posuďte zvlášť. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Standard value for the selected fixed line under Annex 8, Part II, point 6.6, reference conditions C. Check downstream processes and shared outlets separately. Compare the permit for this pollutant and outlet.",
+    "Regelwert für die gewählte stationäre Anlage nach Anhang 8 Teil II Punkt 6.6, Bezugsbedingungen C. Prüfen Sie Folgeprozesse und gemeinsame Auslässe gesondert. Vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  ],
+  "Výjimka pro zadaný vedlejší výduch": [
+    "Exception for this secondary outlet",
+    "Ausnahme für diesen Nebenauslass"
+  ],
+  "Podle odpovědí jde o vedlejší výduch obslužné části s projektovanou emisí pod 1 t/rok při koncentraci na úrovni specifického limitu. Výsledek se netýká jiných výduchů; zkontrolujte ještě povolení.": [
+    "Your answers indicate an auxiliary outlet with design emissions below 1 t/year at the specific limit concentration. Check the permit. The result does not cover other outlets.",
+    "Ihre Angaben sprechen für einen Nebenauslass einer Hilfseinrichtung mit weniger als 1 t/Jahr bei Auslegung und Konzentration in Höhe des spezifischen Grenzwerts. Prüfen Sie die Genehmigung. Andere Auslässe sind nicht erfasst."
+  ],
+  "Další postup": [
+    "Next step",
+    "Weiteres Vorgehen"
+  ],
+  "Nejprve ověřte zařazení a povolení": [
+    "Confirm classification and permit first",
+    "Zuerst Einstufung und Genehmigung klären"
+  ],
+  "Pro výpočet potřebujeme potvrdit kód, platné povolení a rok provozu. Pokud vyjmenovaný zdroj provozujete bez povolení, řešte jeho stav s krajským úřadem.": [
+    "Confirm the code, valid permit and operating year before calculating. If you operate a listed source without a permit, contact the regional authority.",
+    "Bestätigen Sie vor der Berechnung Code, gültige Genehmigung und Betriebsjahr. Betreiben Sie eine gelistete Quelle ohne Genehmigung, wenden Sie sich an die Regionalbehörde."
+  ],
+  "Posuďte první měření samostatně": [
+    "Check the initial measurement separately",
+    "Erstmessung gesondert prüfen"
+  ],
+  "Připravte datum spuštění nebo zásahu a popis jeho vlivu na emise. U případů podle § 3 odst. 1 platí lhůta do čtyř měsíců, při tepelném zpracování odpadu podle odst. 2 do tří měsíců. Pravidelný interval tuto lhůtu nenahrazuje.": [
+    "Provide the date of start-up or modification and the impact on emissions. The deadline is four months in cases under § 3(1) and three months for thermal waste treatment under paragraph 2. The regular interval does not replace this deadline.",
+    "Nennen Sie den Zeitpunkt der Inbetriebnahme oder Änderung und deren Einfluss auf die Emissionen. In den Fällen nach § 3 Abs. 1 beträgt die Frist vier Monate, bei thermischer Abfallbehandlung nach Abs. 2 drei Monate. Das reguläre Intervall ersetzt diese Frist nicht."
+  ],
+  "V jaké fázi je zdroj?": [
+    "What stage is the installation at?",
+    "In welcher Phase befindet sich die Anlage?"
+  ],
+  "Novou samostatnou technologii posuďte jako nový zdroj i ve stávajícím areálu.": [
+    "Assess a new independent process as a new source even at an existing site.",
+    "Beurteilen Sie ein neues eigenständiges Verfahren auch an einem bestehenden Standort als neue Quelle."
+  ],
+  "Zdroj teprve připravujeme": [
+    "Planning a new source",
+    "Neue Quelle in Planung"
+  ],
+  "Zdroj provozujeme": [
+    "Source in operation",
+    "Quelle in Betrieb"
+  ],
+  "Měníme stávající zdroj": [
+    "Changing an existing source",
+    "Änderung einer bestehenden Quelle"
+  ]
+}

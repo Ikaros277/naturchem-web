@@ -133,7 +133,7 @@ async function main() {
   const cardStyles = fs.readFileSync(path.join(root, "src/components/reference-photo-showcase.module.css"), "utf8");
   assert.match(cardStyles, /@media \(min-width: 768px\)\s*\{\s*\.figure figcaption \{ min-block-size: calc\(3em \+ 20px\); \}/, "Multi-column captions reserve two lines without clipping longer text or adding empty height on mobile");
   assert.doesNotMatch(source, /(?:from ["']next\/link|<Link\b)/, "Static photo-card navigation must not add hydrated router instances");
-  assert.ok(source.includes('href={example.href}') && source.includes('href={contactUrl(example.contactService)}'), "Keep contextual service and inquiry native links");
+  assert.ok(source.includes('href={localizeHref(example.href, locale)}') && source.includes('href={localizeHref(contactUrl(example.contactService), locale)}'), "Keep contextual service and inquiry native links");
   const more = html.slice(html.indexOf('<details id="dalsi-fotograficke-reference"'));
   assert.equal((more.match(/data-photographic-reference=/g) || []).length, 6, "Six further photographed cases remain in native disclosure");
   assert.equal((html.slice(0, html.indexOf('<details id="dalsi-fotograficke-reference"')).match(/data-photographic-reference=/g) || []).length, 3, "Lead with three different specialisms");
@@ -148,7 +148,14 @@ async function main() {
   assert.ok(logosSource.includes('aria-label={moreLabel}'), "Accessible name includes the visible customer-expansion label");
   assert.ok(!overview.includes('aria-label="Měření emisí,'), "Native summaries expose their complete visible name");
   const page = fs.readFileSync(path.join(root, "src/app/[locale]/reference/page.tsx"), "utf8");
-  assert.ok(page.includes('locale === "cs" ? <ReferencePhotoShowcase'), "No Czech content leaked to EN/DE");
+  for (const locale of ["en", "de"]) {
+    const localized = load(path.join(root, "src/lib/reference-content-" + locale + ".ts")).getReferenceExamplesById();
+    assert.deepEqual([...localized.keys()].sort(), [...examplesById.keys()].sort());
+    const localHtml = renderToStaticMarkup(React.createElement(ReferencePhotoShowcase, { examplesById: localized, locale }));
+    assert.equal(localHtml.split("data-photographic-reference=").length - 1, 9);
+    assert.ok(localHtml.includes('href="/' + locale + '/kontakt/'));
+    assert.doesNotMatch(localHtml, /Průběh a výstup|O službě|Poptat podobnou|Jihočeský kraj|Fotografické reference/);
+  }
   assert.ok(page.indexOf('id="zakaznici"') > page.indexOf("<ReferencePhotoShowcase"), "Czech visitors see the reviewed cases before the customer-logo directory");
   assert.ok(page.includes("<ClientLogosGrid expandable />"), "More customers must expand, not link back to its own anchor");
   assert.doesNotMatch(page, /page-below-fold[^"\n]*" id="priklady"|satisfaction-survey-teaser page-below-fold/, "Native reference controls keep stable geometry during audit and deep-link traversal");

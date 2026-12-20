@@ -60,18 +60,18 @@ export async function NastrojShell({
       <section className="nastroj-tool-section">
         <div className="container page-first-section nastroj-layout">
           {children}
-          {tool.id !== "utlum-hluku-vzdalenost" && <NastrojDisclaimer compact />}
+          {tool.id !== "utlum-hluku-vzdalenost" && <NastrojDisclaimer locale={locale} compact />}
           <p className="nastroj-back">
-            {locale === "cs" && tool.id !== "utlum-hluku-vzdalenost" && (
+            {tool.id !== "utlum-hluku-vzdalenost" && (
               <a
                 href={link(tool.id === "jak-cist-merici-protokol" ? contactFormHref : tool.serviceHref)}
                 className="button nastroj-btn nastroj-btn--accent"
               >
-                {tool.id === "jak-cist-merici-protokol" ? "Probrat výsledky měření" : tool.serviceLabel}
+                {tool.id === "jak-cist-merici-protokol" ? ({ cs: "Probrat výsledky měření", en: "Discuss your results", de: "Messergebnisse besprechen" })[locale] : tool.serviceLabel}
               </a>
             )}
             <a href={link("/nastroje")} className="button nastroj-btn nastroj-btn--ghost">
-              ← Přehled nástrojů
+              ← {{ cs: "Přehled nástrojů", en: "All tools", de: "Alle Werkzeuge" }[locale]}
             </a>
           </p>
         </div>

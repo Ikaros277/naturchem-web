@@ -54,7 +54,7 @@ export async function Header({ locale }: Props) {
       <HeaderClient
         labels={t}
         experienceMegaGroups={experienceMegaGroups}
-        careerNavLink={locale === "cs" ? careerNavLink : undefined}
+        careerNavLink={careerNavLink(locale)}
         salesNavLink={salesNavLink}
         serviceMegaGroups={serviceMegaGroups}
         oNasMegaGroups={oNasMegaGroups}

@@ -1,0 +1,202 @@
+{
+  "U každé varianty popište, co už v areálu běží a co přibude. Uveďte látky, provozní dobu a počet jízd. U předběžných údajů označte, kdy je budete moci potvrdit. S hlavním zpracovatelem EIA sjednoťte označení variant, kapacity a dopravní údaje.": [
+    "For each option, describe existing and additional operations. Give pollutants, operating hours and vehicle trips. For estimates, indicate when you can confirm them. Agree the option labels, capacities and traffic figures with the lead EIA consultant.",
+    "Beschreiben Sie je Variante Bestand und geplante Ergänzungen. Geben Sie Schadstoffe, Betriebszeiten und Fahrtenzahl an. Vermerken Sie bei vorläufigen Daten, wann Sie diese bestätigen können. Stimmen Sie Variantenbezeichnungen, Kapazitäten und Verkehrsdaten mit dem federführenden UVP-Büro ab."
+  ],
+  "Rozptylová studie jako subdodávka – podklad pro EIA": [
+    "Subcontracted air dispersion study for an EIA",
+    "Ausbreitungsrechnung im Unterauftrag für die UVP"
+  ],
+  "Sjednoťte zadání studií s podklady pro EIA": [
+    "Align the study briefs with the EIA inputs",
+    "Studienaufträge mit den UVP-Grundlagen abstimmen"
+  ],
+  "S hlavním zpracovatelem EIA potvrďte varianty a výhledový rok. Pro každou variantu odlište současný a plánovaný počet jízd a souběh technologií.": [
+    "Confirm the alternatives and forecast year with the lead EIA consultant. For each option, distinguish existing and planned vehicle trips and identify which processes run together.",
+    "Bestätigen Sie mit dem federführenden UVP-Büro die Varianten und das Prognosejahr. Unterscheiden Sie je Variante die bisherigen und geplanten Fahrtenzahlen sowie die gleichzeitig laufenden Verfahren."
+  ],
+  "Zadání pro EIA, označení variant, výkres areálu a dostupné údaje o zdrojích hluku a emisí.": [
+    "EIA brief, option labels, site plan and available noise and emission source data.",
+    "UVP-Aufgabenstellung, Variantenbezeichnungen, Lageplan und verfügbare Angaben zu Schall- und Emissionsquellen."
+  ],
+  "Obě studie připravíme jako podklady pro EIA. S hlavním zpracovatelem dohodneme podobu příloh a termín předání.": [
+    "We will prepare both studies for the EIA and agree the format of the annexes and delivery date with the lead consultant.",
+    "Wir erstellen beide Gutachten als Grundlage für die UVP. Form der Anlagen und Liefertermin stimmen wir mit dem federführenden Büro ab."
+  ],
+  "Hluková a rozptylová studie pro EIA": [
+    "Noise and air dispersion studies for an EIA",
+    "Schallgutachten und Ausbreitungsrechnung für die UVP"
+  ],
+  "Poptat obě studie pro EIA": [
+    "Request both studies for an EIA",
+    "Beide Gutachten für die UVP anfragen"
+  ],
+  "Do výkresu zakreslete polohu zdrojů a nejbližší zástavbu. Rozlište denní a noční chod zařízení. U dodavatelů ověřte, pro jaký výkon stroje platí uvedené akustické údaje.": [
+    "Mark sources and nearby buildings on the drawing. Distinguish day and night operation. Ask suppliers which equipment output the acoustic data refer to.",
+    "Tragen Sie die Quellen und die nächste Bebauung in den Plan ein. Unterscheiden Sie Tag- und Nachtbetrieb. Fragen Sie die Lieferanten, für welche Maschinenleistung die akustischen Daten gelten."
+  ],
+  "Stačí popsat, co se u Vás děje": [
+    "Start by describing your situation",
+    "Beschreiben Sie kurz Ihre Situation"
+  ],
+  "Konzultace k Vaší situaci": [
+    "Advice on your situation",
+    "Beratung zu Ihrer Situation"
+  ],
+  "Popište, co se změnilo, kde problém vzniká a komu má výsledek sloužit. Odborný název služby můžete nechat na nás.": [
+    "Tell us what changed, where the issue arises and who needs the result. We can identify the service for you.",
+    "Beschreiben Sie, was sich geändert hat, wo das Problem auftritt und wer das Ergebnis benötigt. Die passende Leistung klären wir mit Ihnen."
+  ],
+  "Obec, stručný popis situace a případný termín.": [
+    "Municipality, brief description of the situation and any deadline.",
+    "Gemeinde, kurze Situationsbeschreibung und gegebenenfalls Frist."
+  ],
+  "Výběr vhodného postupu": [
+    "Choosing the right approach",
+    "Geeignetes Vorgehen auswählen"
+  ],
+  "S technikem upřesníte, jestli pomůže měření, výpočet nebo jiný odborný podklad.": [
+    "Our technician will discuss whether you need measurements, calculations or another type of technical assessment.",
+    "Mit unserer Fachkraft klären Sie, ob eine Messung, eine Berechnung oder ein anderer Fachnachweis weiterhilft."
+  ],
+  "Ověřte přesný řádek přílohy, druh žádosti a změny emisí i způsobu jejich odvádění. Pokud úřad studii vyžaduje podle zákona, zajistěte autorizovaného zpracovatele.": [
+    "Check the exact entry in the annex, type of application and changes to emissions and discharge arrangements. If the authority requires a study under the law, commission an authorised specialist.",
+    "Prüfen Sie den genauen Eintrag im Anhang, die Art des Antrags und Änderungen an Emissionen und Abgasführung. Verlangt die Behörde die Studie aufgrund gesetzlicher Vorgaben, beauftragen Sie eine dafür zugelassene Fachperson."
+  ],
+  "Kontrola po protihlukové úpravě": [
+    "Checks after noise control measures",
+    "Kontrolle nach einer Schallschutzmaßnahme"
+  ],
+  "Porovnejte podmínky před úpravou a po ní": [
+    "Compare conditions before and after the change",
+    "Bedingungen vor und nach der Maßnahme vergleichen"
+  ],
+  "Pokud při druhém měření běží méně strojů nebo se měří jinde, rozdíl ve výsledcích může mít jinou příčinu než samotná úprava.": [
+    "If fewer machines run during the second measurement or the location changes, the difference in results may have another cause.",
+    "Laufen bei der zweiten Messung weniger Maschinen oder liegt der Messpunkt an anderer Stelle, kann der Unterschied andere Ursachen als die Maßnahme selbst haben."
+  ],
+  "V původním protokolu vyhledejte měřicí místa, dobu a režim provozu. Jestli původní měření nemáte, ujasněte si, zda potřebujete doložit současný stav, nebo účinek konkrétního opatření.": [
+    "Find the measurement locations, times and operating mode in the original report. If no earlier measurement is available, clarify whether you need evidence of current conditions or of the effect of a specific measure.",
+    "Suchen Sie im ursprünglichen Messbericht die Messorte, Zeiten und Betriebszustände. Liegt keine frühere Messung vor, klären Sie, ob der aktuelle Zustand oder die Wirkung einer bestimmten Maßnahme nachzuweisen ist."
+  ],
+  "Popis úpravy, polohu zdroje a dotčených domů, provozní časy a případný původní protokol.": [
+    "Description of the change, locations of the source and affected homes, operating times and any previous report.",
+    "Beschreibung der Maßnahme, Lage der Quelle und der betroffenen Häuser, Betriebszeiten und gegebenenfalls früherer Messbericht."
+  ],
+  "Prověříme, co lze s původním měřením porovnat, a navrhneme kontrolní měření hluku.": [
+    "We will check what can be compared with the original results and propose a follow-up noise measurement.",
+    "Wir prüfen, was mit der ursprünglichen Messung vergleichbar ist, und schlagen eine Kontrollmessung des Lärms vor."
+  ],
+  "Probrat kontrolní měření": [
+    "Discuss follow-up measurements",
+    "Kontrollmessung besprechen"
+  ],
+  "Ověřte, pro který provozní stav úřad žádá výpočet": [
+    "Check which operating conditions the authority wants modelled",
+    "Geforderten Betriebszustand für die Berechnung klären"
+  ],
+  "Projdeme požadavek úřadu a připravíme hlukovou studii nebo doplnění dosavadního výpočtu.": [
+    "We will review the authority’s request and prepare a noise study or supplement the existing calculation.",
+    "Wir prüfen die behördliche Anforderung und erstellen ein Schallgutachten oder ergänzen die vorhandene Berechnung."
+  ],
+  "Ve výkresu označte dotčené domy a zdroje hluku. U každého zdroje uveďte dobu chodu ve dne a v noci. Pokud už studie existuje, vyznačte změny projektu od jejího zpracování.": [
+    "Mark affected homes and noise sources on the drawing. Indicate the daytime and night-time running hours for each source. If a study exists, identify any design changes since it was prepared.",
+    "Markieren Sie betroffene Wohnhäuser und Schallquellen im Plan. Geben Sie je Quelle die Laufzeit am Tag und in der Nacht an. Liegt ein Gutachten vor, kennzeichnen Sie die seitherigen Planungsänderungen."
+  ],
+  "Upřesnit rozsah hlukové studie": [
+    "Clarify the scope of the noise study",
+    "Umfang des Schallgutachtens klären"
+  ],
+  "Nový provoz": [
+    "New operation",
+    "Neuer Betrieb"
+  ],
+  "Oddělte předání stavby od zahájení výroby": [
+    "Distinguish building handover from the start of production",
+    "Gebäudeübergabe und Produktionsbeginn unterscheiden"
+  ],
+  "U nové haly mohou mít stavebník, zaměstnavatel a provozovatel technologie rozdílné úkoly. Níže si vyberte ty, které se Vás týkají.": [
+    "For a new production hall, the developer, employer and equipment operator may have different responsibilities. Select those that apply to you below.",
+    "Bei einer neuen Halle können Bauherr, Arbeitgeber und Anlagenbetreiber unterschiedliche Aufgaben haben. Wählen Sie unten die für Sie relevanten Bereiche aus."
+  ],
+  "Vypište podmínky pro užívání stavby. Ke každé přiřaďte doklad a termín. U zařízení označte, kdy půjde vyzkoušet skutečný provoz a kdy nastoupí zaměstnanci.": [
+    "List the conditions for using the building, with a document and deadline for each. Note when the equipment can be tested in actual operation and when employees start work.",
+    "Listen Sie die Auflagen zur Gebäudenutzung mit dem jeweiligen Nachweis und Termin auf. Vermerken Sie, wann ein Test unter realen Betriebsbedingungen möglich ist und wann die Beschäftigten ihre Arbeit aufnehmen."
+  ],
+  "Situace haly, podmínky úřadů, přehled strojů, plán směn a předpokládané datum spuštění.": [
+    "Site plan, conditions imposed by the authorities, machinery list, shift schedule and expected start date.",
+    "Lageplan der Halle, behördliche Auflagen, Maschinenliste, Schichtplan und voraussichtlicher Inbetriebnahmetermin."
+  ],
+  "Rozdělíme měření podle etap montáže. Navrhneme, která lze při společné návštěvě spojit.": [
+    "We will plan measurements by installation stage and suggest which ones can be combined in a single visit.",
+    "Wir ordnen die Messungen den einzelnen Montagephasen zu und schlagen vor, welche sich bei einem Termin bündeln lassen."
+  ],
+  "Domluvit plán měření": [
+    "Agree a measurement plan",
+    "Messplan abstimmen"
+  ],
+  "Změna výroby": [
+    "Change in production",
+    "Produktionsänderung"
+  ],
+  "Porovnejte dnešní a plánovaný provoz": [
+    "Compare existing and planned operations",
+    "Bestehenden und geplanten Betrieb vergleichen"
+  ],
+  "Například druhá směna může změnit dobu chodu odsávání i časy nákladní dopravy. Nové měření všech pracovišť z této informace automaticky nevyplývá.": [
+    "For example, adding a second shift can change extraction hours and delivery times. This alone does not automatically require fresh measurements at every workstation.",
+    "Eine zweite Schicht kann etwa die Laufzeit der Absaugung und die Zeiten des Lkw-Verkehrs verändern. Daraus allein folgt keine Pflicht zur erneuten Messung an allen Arbeitsplätzen."
+  ],
+  "V jediném plánku vyznačte nové stroje, pracoviště, výduchy a trasy dopravy. Doplňte, co poběží současně nebo v noci. Vyberte níže oblast, kterou se změna dotkne.": [
+    "Mark new machinery, workstations, outlets and traffic routes on one plan. Indicate what will run simultaneously or at night. Select the affected area below.",
+    "Tragen Sie neue Maschinen, Arbeitsplätze, Auslässe und Verkehrswege in einen gemeinsamen Plan ein. Ergänzen Sie, was gleichzeitig oder nachts läuft. Wählen Sie unten den betroffenen Bereich aus."
+  ],
+  "Původní a návrhová kapacita, plán směn, popis technologie, dosavadní rozhodnutí a protokoly, pokud je máte.": [
+    "Original and proposed capacities, shift schedule, process description and any existing decisions and reports.",
+    "Bisherige und geplante Kapazität, Schichtplan, Verfahrensbeschreibung sowie vorliegende Bescheide und Messberichte."
+  ],
+  "Projdeme změny a připravíme společné zadání pro potřebné studie a měření.": [
+    "We will review the changes and prepare a joint brief for the necessary studies and measurements.",
+    "Wir prüfen die Änderungen und erstellen eine gemeinsame Aufgabenstellung für die erforderlichen Gutachten und Messungen."
+  ],
+  "Změna výroby a rozsah odborných podkladů": [
+    "Production changes and supporting documents required",
+    "Produktionsänderung und Umfang der Fachunterlagen"
+  ],
+  "Probrat změnu provozu": [
+    "Discuss operational changes",
+    "Betriebsänderung besprechen"
+  ],
+  "Převzetí provozovny": [
+    "Taking over a site",
+    "Übernahme einer Betriebsstätte"
+  ],
+  "Ujasněte si, kdo za provoz odpovídá a od kdy": [
+    "Establish who is responsible for operations and from what date",
+    "Zuständigkeit für den Betrieb und Beginn der Verantwortung klären"
+  ],
+  "Při výměně podnikového ekologa se může měnit jen kontaktní osoba. Při převzetí celého závodu ověřte, na koho jsou vydaná rozhodnutí a kdo zajišťuje jednotlivá hlášení.": [
+    "When a new environmental manager takes over, only the contact person may change. When taking over an entire plant, check who holds each permit or decision and who handles each report.",
+    "Beim Wechsel der Umweltfachkraft ändert sich möglicherweise nur die Ansprechperson. Prüfen Sie bei Übernahme eines ganzen Werks, auf wen die Bescheide ausgestellt sind und wer die einzelnen Meldungen übernimmt."
+  ],
+  "U každého zdroje nebo pracoviště si poznamenejte poslední kontrolu, další termín a odpovědnou osobu. Pokud se mění provozovatel, ověřte návaznost oprávnění s příslušným úřadem ještě před převzetím.": [
+    "For each source or workplace, record the last check, next due date and person responsible. If the operator changes, check the continuity of authorisations with the competent authority before the takeover.",
+    "Notieren Sie für jede Quelle oder jeden Arbeitsplatz die letzte Kontrolle, den nächsten Termin und die verantwortliche Person. Klären Sie bei Betreiberwechsel vor der Übernahme mit der zuständigen Behörde die Fortgeltung der Genehmigungen."
+  ],
+  "Datum předání, seznam zařízení a pracovišť, platná rozhodnutí, poslední protokoly a potvrzení o podaných hlášeních.": [
+    "Handover date, list of equipment and workplaces, current decisions, latest measurement reports and filing receipts.",
+    "Übergabedatum, Anlagen- und Arbeitsplatzliste, gültige Bescheide, letzte Messberichte und Eingangsbestätigungen der Meldungen."
+  ],
+  "Společně projdeme předané podklady a vytipujeme chybějící údaje pro měření a hlášení.": [
+    "We will review the documents handed over with you and identify missing information for measurements and reporting.",
+    "Wir prüfen gemeinsam die übergebenen Unterlagen und ermitteln fehlende Angaben für Messungen und Meldungen."
+  ],
+  "Předání provozní evidence a podkladů": [
+    "Handover of operating records and supporting documents",
+    "Übergabe der Betriebsaufzeichnungen und Unterlagen"
+  ],
+  "Probrat předání agendy": [
+    "Discuss the handover",
+    "Übergabe besprechen"
+  ]
+}

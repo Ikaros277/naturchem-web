@@ -1,0 +1,206 @@
+{
+  "Probrat podklady k měření": [
+    "Discuss the documents for measurement",
+    "Unterlagen für die Messung besprechen"
+  ],
+  "Výzva úřadu": [
+    "Request from the authority",
+    "Behördliche Aufforderung"
+  ],
+  "Přiřaďte požadavek hygieny ke konkrétní profesi a směně. Vyznačte lhůtu a rozlište, zda chybí protokol, nebo údaje v podání.": [
+    "Match the public health authority’s request to a specific job and shift. Note the deadline and check whether a report is missing or the submission lacks information.",
+    "Ordnen Sie die Aufforderung der Hygienebehörde einer konkreten Tätigkeit und Schicht zu. Markieren Sie die Frist und klären Sie, ob ein Messbericht oder Angaben in der Meldung fehlen."
+  ],
+  "Prověříme, zda výsledky vystihují celou směnu. Pokud některá činnost chybí, navrhneme, jak hodnocení doplnit.": [
+    "We will check whether the results cover the entire shift. If any tasks are missing, we will suggest how to complete the assessment.",
+    "Wir prüfen, ob die Ergebnisse die gesamte Schicht abbilden. Fehlen einzelne Tätigkeiten, schlagen wir vor, wie sich die Beurteilung ergänzen lässt."
+  ],
+  "Za těchto podmínek se práce do kategorie nezařazuje": [
+    "Under these conditions, the work is exempt from classification",
+    "Unter diesen Voraussetzungen entfällt die Einstufung der Tätigkeit"
+  ],
+  "Projdeme požadavky na měření pro stavbu i pro pracoviště a navrhneme jejich načasování.": [
+    "We will review the measurement requirements for both the building and the workplaces and suggest a timetable.",
+    "Wir prüfen die Messanforderungen für das Bauwerk und die Arbeitsplätze und schlagen geeignete Termine vor."
+  ],
+  "Pracoviště ve zkušebním provozu stavby": [
+    "Workplace in a building approved for trial operation",
+    "Arbeitsplatz in einem für den Probebetrieb zugelassenen Bauwerk"
+  ],
+  "Výjimka podle § 37 odst. 1 platí pro práce na pracovištích staveb prozatímně užívaných ke zkušebnímu provozu, který nepřekročí jeden rok. Samotné zkoušení nového stroje v běžném provozu nestačí.": [
+    "The exemption under Section 37(1) applies to work at workplaces in buildings provisionally used for trial operation lasting no more than one year. Testing a new machine during normal operations does not qualify on its own.",
+    "Die Ausnahme nach § 37 Abs. 1 gilt für Tätigkeiten an Arbeitsplätzen in Bauwerken, die vorläufig für einen Probebetrieb von höchstens einem Jahr genutzt werden. Das Erproben einer neuen Maschine im regulären Betrieb reicht dafür nicht aus."
+  ],
+  "Nejdřív ověřte, jak je povoleno užívání stavby": [
+    "First check the authorised use of the building",
+    "Prüfen Sie zuerst die genehmigte Nutzung des Bauwerks"
+  ],
+  "Pomůžeme rozlišit měření pro stavbu a pro jednotlivé profese.": [
+    "We can distinguish the measurements required for the building from those needed for individual jobs.",
+    "Wir klären mit Ihnen, welche Messungen das Bauwerk und welche die einzelnen Tätigkeiten betreffen."
+  ],
+  "Ověření režimu pracoviště": [
+    "Checking the status of the workplace",
+    "Nutzungsstatus des Arbeitsplatzes klären"
+  ],
+  "Výjimka z kategorizace se týká pracovišť staveb prozatímně užívaných ke zkušebnímu provozu nejvýše na jeden rok. Ze samotného názvu „zkušební výroba“ to nepoznáte.": [
+    "The exemption from classification applies to workplaces in buildings provisionally used for trial operation for up to one year. The term “trial production” alone does not establish that the exemption applies.",
+    "Die Ausnahme von der Einstufung betrifft Arbeitsplätze in Bauwerken, die vorläufig für einen Probebetrieb von höchstens einem Jahr genutzt werden. Die Bezeichnung „Probeproduktion“ allein gibt darüber keinen Aufschluss."
+  ],
+  "Podívejte se do rozhodnutí o užívání stavby. Pokud práce už probíhá, ověřte režim bez odkladu s krajskou hygienickou stanicí. Mezitím zajistěte vyhodnocení rizik a ochranu pracovníků.": [
+    "Read the decision on the use of the building. If work has already started, clarify its status with the regional public health authority without delay. Assess risks and protect employees in the meantime.",
+    "Prüfen Sie den Bescheid zur Nutzung des Bauwerks. Läuft die Arbeit bereits, klären Sie den Status unverzüglich mit der regionalen Hygienebehörde. Sorgen Sie in der Zwischenzeit für die Gefährdungsbeurteilung und den Schutz der Beschäftigten."
+  ],
+  "Rozsah měření pracovního prostředí": [
+    "Scope of workplace measurements",
+    "Umfang der Arbeitsplatzmessungen"
+  ],
+  "Expozice zaměstnanců hluku": [
+    "Occupational noise exposure",
+    "Lärmexposition der Beschäftigten"
+  ],
+  "Expozice diisokyanátům": [
+    "Exposure to diisocyanates",
+    "Exposition gegenüber Diisocyanaten"
+  ],
+  "Prach, aerosoly a dýmy na pracovišti": [
+    "Dust, aerosols and fumes at work",
+    "Stäube, Aerosole und Rauche am Arbeitsplatz"
+  ],
+  "Chemické látky v pracovním ovzduší": [
+    "Chemicals in workplace air",
+    "Chemische Stoffe in der Arbeitsplatzluft"
+  ],
+  "Zařazení nové práce": [
+    "Classification of a new job",
+    "Einstufung einer neuen Tätigkeit"
+  ],
+  "Jak využít protokol při kategorizaci": [
+    "Using an existing report for work classification",
+    "Messberichte für die Einstufung nutzen"
+  ],
+  "Práce v několika tepelných podmínkách": [
+    "Work in different thermal environments",
+    "Arbeit unter wechselnden thermischen Bedingungen"
+  ],
+  "Práce v chladírně nebo venku": [
+    "Work in cold stores or outdoors",
+    "Arbeit im Kühlraum oder im Freien"
+  ],
+  "Vibrace přenášené na ruce": [
+    "Hand-arm vibration",
+    "Hand-Arm-Vibrationen"
+  ],
+  "Celkové vibrace u řidičů a obsluhy": [
+    "Whole-body vibration for drivers and operators",
+    "Ganzkörpervibrationen bei Fahrern und Bedienpersonal"
+  ],
+  "Celkové vibrace u pevného stroje": [
+    "Whole-body vibration at a stationary machine",
+    "Ganzkörpervibrationen an einer ortsfesten Maschine"
+  ],
+  "Vibrace na ruce i celé tělo": [
+    "Hand-arm and whole-body vibration",
+    "Hand-Arm- und Ganzkörpervibrationen"
+  ],
+  "Sestavte přehled profesí a běžných operací. Zahrňte i údržbu, čištění a zásobování, pokud jsou součástí práce. K němu přiřaďte dostupná měření.": [
+    "List job roles and routine tasks. Include maintenance, cleaning and supply duties where relevant. Match the available measurements to these tasks.",
+    "Listen Sie Berufe und übliche Arbeitsgänge auf. Beziehen Sie auch Wartung, Reinigung und Materialversorgung ein, soweit sie zur Arbeit gehören. Ordnen Sie die vorhandenen Messungen zu."
+  ],
+  "Přiřaďte požadavek ke správné provozovně, zdroji a období. Ve výzvě zkontrolujte lhůtu a způsob předání dokladů.": [
+    "Identify the site, source and period covered by the request. Check the submission deadline and how to send the documents.",
+    "Ordnen Sie die Aufforderung der richtigen Betriebsstätte, Quelle und dem richtigen Zeitraum zu. Prüfen Sie Frist und Übermittlungsweg für die Unterlagen."
+  ],
+  "Kategorizace venkovní práce": [
+    "Classification of outdoor work",
+    "Einstufung von Tätigkeiten im Freien"
+  ],
+  "Rozdělte směnu podle pracovišť a doby používání jednotlivých zařízení. Poznamenejte také nárazy, rázy a krátké hlučné operace.": [
+    "Break down the shift by work area and time spent using each piece of equipment. Note impacts, sudden bursts of noise and brief noisy tasks.",
+    "Gliedern Sie die Schicht nach Arbeitsplätzen und Einsatzdauer der einzelnen Geräte. Notieren Sie auch Schläge, Stöße und kurze lärmintensive Arbeitsgänge."
+  ],
+  "Zařazení do druhé kategorie oznamte hygieně": [
+    "Notify the public health authority of the second-category classification",
+    "Einstufung in die zweite Kategorie der Hygienebehörde melden"
+  ],
+  "Nově zahájená práce ve druhé kategorii": [
+    "New work in the second category",
+    "Neu aufgenommene Tätigkeit der zweiten Kategorie"
+  ],
+  "Podejte žádost o zařazení práce": [
+    "Apply for classification of the work",
+    "Einstufung der Tätigkeit beantragen"
+  ],
+  "Žádost o zařazení nové práce do třetí nebo čtvrté kategorie": [
+    "Application to classify new work in the third or fourth category",
+    "Antrag auf Einstufung einer neuen Tätigkeit in die dritte oder vierte Kategorie"
+  ],
+  "O zařazení obvykle rozhoduje krajská hygienická stanice. Zaměstnavatel musí ve standardním režimu předložit žádost do 30 kalendářních dnů od zahájení výkonu práce.": [
+    "The regional public health authority normally decides the classification. Under the standard rules, the employer must apply within 30 calendar days of the start of the work.",
+    "In der Regel entscheidet die regionale Hygienebehörde über die Einstufung. Der Arbeitgeber muss den Antrag im Regelfall innerhalb von 30 Kalendertagen ab Aufnahme der Tätigkeit stellen."
+  ],
+  "V bezpečnostních listech vyhledejte složky a údaje o omezování expozice. Ke každé operaci doplňte délku, způsob aplikace a odsávání.": [
+    "Check the ingredients and exposure controls in the safety data sheets. For each task, note the duration, application method and extraction system.",
+    "Entnehmen Sie den Sicherheitsdatenblättern die Bestandteile und die Angaben zur Expositionsbegrenzung. Ergänzen Sie für jeden Vorgang Dauer, Auftragsverfahren und Absaugung."
+  ],
+  "Ke každé operaci přiřaďte materiál, povrchovou úpravu, spotřební materiál a dobu práce s odsáváním i bez něj.": [
+    "For each task, list the material, surface treatment, consumables and time spent working with and without extraction.",
+    "Erfassen Sie für jeden Arbeitsgang Werkstoff, Oberflächenbehandlung, Verbrauchsmaterial sowie Arbeitszeiten mit und ohne Absaugung."
+  ],
+  "Přiřaďte ke každému výrobku činnost během směny. Zahrňte i odmašťování, čištění a údržbu.": [
+    "Identify the task during which each product is used. Include degreasing, cleaning and maintenance.",
+    "Ordnen Sie jedem Produkt den Arbeitsschritt während der Schicht zu. Berücksichtigen Sie auch Entfettung, Reinigung und Wartung."
+  ],
+  "Výběr látek pro měření": [
+    "Selecting substances to measure",
+    "Auswahl der zu messenden Stoffe"
+  ],
+  "Ke každé činnosti přiřaďte používaný výrobek nebo materiál. Uveďte, zda se například míchá, stříká nebo zahřívá, jak dlouho práce trvá a jak je místo odvětrané. Pokud názvy látek neznáte, začněte názvem z etikety a dostupným bezpečnostním listem.": [
+    "List the product or material used in each task. Describe whether it is mixed, sprayed or heated, how long the task takes and how the area is ventilated. If you do not know the substance names, start with the product label and any available safety data sheet.",
+    "Ordnen Sie jeder Tätigkeit das Produkt oder Material zu. Geben Sie an, ob es beispielsweise gemischt, versprüht oder erhitzt wird, wie lange der Vorgang dauert und wie der Bereich belüftet wird. Sind die Stoffnamen unbekannt, reichen zunächst die Bezeichnung auf dem Etikett und das verfügbare Sicherheitsdatenblatt."
+  ],
+  "Porovnejte výsledky s popisem práce. Označte, které úkony a rizikové faktory už hodnocení zahrnuje a které zbývá posoudit. Zjistěte datum prvního výkonu práce a podle něj zkontrolujte lhůtu pro zařazení nebo podání žádosti.": [
+    "Compare the results with the job description. Identify which tasks and hazards the assessment covers and which still need attention. Check the date the work first took place to establish the deadline for classification or application.",
+    "Vergleichen Sie die Ergebnisse mit der Tätigkeitsbeschreibung. Kennzeichnen Sie die bereits erfassten und die noch zu beurteilenden Tätigkeiten und Risikofaktoren. Prüfen Sie anhand des ersten Arbeitstags die Frist für die Einstufung oder Antragstellung."
+  ],
+  "Několik rizik během jedné směny": [
+    "Several hazards in a single shift",
+    "Mehrere Gefährdungen in einer Schicht"
+  ],
+  "V protokolu ověřte, jaké činnosti, délky expozice a pracovní režimy zahrnuje. Závěr pro teplo posuďte společně s ostatními faktory práce.": [
+    "Check the report for the tasks, exposure durations and work patterns covered. Assess the findings on heat alongside other occupational risk factors.",
+    "Prüfen Sie, welche Tätigkeiten, Expositionszeiten und Arbeitsabläufe der Bericht erfasst. Bewerten Sie die Wärmebelastung zusammen mit den übrigen Risikofaktoren."
+  ],
+  "Zapište u každé činnosti místo, dobu, fyzickou náročnost a zdroje sálavého tepla. S odborným pracovištěm ověřte, podle jakého režimu se jednotlivé úseky posuzují.": [
+    "For each task, record the location, duration, physical demands and radiant heat sources. Ask a specialist which assessment rules apply to each part of the shift.",
+    "Erfassen Sie je Tätigkeit den Ort, die Dauer, die körperliche Belastung und die Strahlungswärmequellen. Klären Sie mit einer Fachstelle, nach welchen Kriterien die einzelnen Abschnitte zu beurteilen sind."
+  ],
+  "Rozlište práci uvnitř a venku. Zapište jednotlivé pobyty v chladu i přechody mezi teplotními pásmy. Pro kategorizaci posuzujte typickou směnu.": [
+    "Distinguish indoor from outdoor work. Record each period in the cold and each move between temperature zones. Base classification on a typical shift.",
+    "Trennen Sie Innen- und Außenarbeit. Notieren Sie jeden Aufenthalt in der Kälte und jeden Wechsel zwischen Temperaturbereichen. Legen Sie für die Einstufung eine typische Schicht zugrunde."
+  ],
+  "Rozlište nástroje, materiál a čas, kdy má pracovník ruce v kontaktu s běžícím nářadím.": [
+    "Record each tool, the material and how long the worker’s hands are in contact with the running tool.",
+    "Erfassen Sie Werkzeug, Material und die Zeit, in der die Hände das laufende Werkzeug berühren."
+  ],
+  "Rozdělte směnu na jízdu s nákladem, bez nákladu, čekání a další činnosti. Pokud řidič také obsluhuje pevný stroj, uveďte zvlášť, kde a jak dlouho u něj pracuje.": [
+    "Break down the shift into driving with and without a load, waiting and other tasks. If the driver also operates stationary machinery, record the location and time spent there separately.",
+    "Unterteilen Sie die Schicht in Fahrten mit und ohne Last, Wartezeiten und andere Tätigkeiten. Bedient der Fahrer auch eine ortsfeste Maschine, erfassen Sie Einsatzort und Dauer gesondert."
+  ],
+  "U každého stanoviště uveďte, zda obsluha sedí nebo stojí. Zapište délku pracovního cyklu, dobu u stroje a to, které další stroje běží současně.": [
+    "Note whether the operator sits or stands at each station. Record the cycle time, time spent at the machine and other machines running simultaneously.",
+    "Geben Sie für jeden Arbeitsplatz an, ob die Bedienung im Sitzen oder Stehen erfolgt. Notieren Sie Zyklusdauer, Zeit an der Maschine und gleichzeitig laufende Maschinen."
+  ],
+  "Vypište, kdy pracovník řídí vozidlo, obsluhuje stroj nebo používá ruční nástroj.": [
+    "List the times when the worker drives a vehicle, operates a machine or uses a hand tool.",
+    "Notieren Sie, wann die Person ein Fahrzeug fährt, eine Maschine bedient oder ein Handwerkzeug benutzt."
+  ],
+  "Zahrňte i ostatní rizikové faktory práce.": [
+    "Include other occupational risk factors as well.",
+    "Berücksichtigen Sie auch die übrigen Risikofaktoren der Tätigkeit."
+  ],
+  "Například u broušení zaznamenejte dobu práce s nářadím, pobyt u hlučných strojů i dobu v prašném prostředí. Tyto časy se mohou překrývat. Pokud už máte protokoly, ověřte, které činnosti zachycují.": [
+    "For grinding, for example, note how long the worker uses the tool, stays near noisy machines and spends in dusty areas. These periods may overlap. Check which tasks any existing reports cover.",
+    "Erfassen Sie beim Schleifen beispielsweise die Einsatzzeit des Werkzeugs und die Aufenthaltsdauer an lauten Maschinen und in staubigen Bereichen. Die Zeiten können sich überschneiden. Prüfen Sie, welche Tätigkeiten vorhandene Messberichte abdecken."
+  ]
+}

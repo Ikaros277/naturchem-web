@@ -1,0 +1,842 @@
+{
+  "Roční práh pro zařazení není emisní limit": [
+    "The annual classification threshold is not an emission limit",
+    "Die jährliche Einstufungsschwelle ist kein Emissionsgrenzwert"
+  ],
+  "Číselná hodnota závisí na projektované spotřebě": [
+    "The value depends on design consumption",
+    "Der Wert hängt vom Auslegungsverbrauch ab"
+  ],
+  "Příloha č. 5, část II": [
+    "Annex 5, Part II",
+    "Anlage 5 Teil II"
+  ],
+  "Prověřte podmínky pro tuto činnost s rozpouštědly": [
+    "Check the conditions for this use of solvents",
+    "Bedingungen für diesen Lösungsmitteleinsatz prüfen"
+  ],
+  "Výjimku pro tyto látky nemáme": [
+    "No exemption for these pollutants",
+    "Keine Ausnahme für diese Stoffe"
+  ],
+  "Máme zvláštní režim pouze pro fluorovodík (HF)": [
+    "Special regime for hydrogen fluoride (HF) only",
+    "Sonderregelung nur für Fluorwasserstoff (HF)"
+  ],
+  "Je zdroj v prvních 12 měsících provozu?": [
+    "Is the source in its first 12 months of operation?",
+    "Befindet sich die Quelle in den ersten 12 Betriebsmonaten?"
+  ],
+  "Kontinuální měření při tepelném zpracování odpadu": [
+    "Continuous measurement during thermal waste treatment",
+    "Kontinuierliche Messung bei thermischer Abfallbehandlung"
+  ],
+  "Souběžné jednorázové měření": [
+    "Additional periodic measurement",
+    "Zusätzliche Einzelmessung"
+  ],
+  "Plánované náběhy a odstávky": [
+    "Planned start-ups and shutdowns",
+    "Geplante An- und Abfahrvorgänge"
+  ],
+  "Kterou část tabulky potřebujete?": [
+    "Which part of the table do you need?",
+    "Welchen Tabellenteil benötigen Sie?"
+  ],
+  "Nevím nebo jiná možnost": [
+    "Other or unsure",
+    "Andere Variante oder unklar"
+  ],
+  "Jaký je projektovaný tepelný výkon pece?": [
+    "What is the design thermal output of the furnace?",
+    "Welche Wärmeleistung hat der Ofen laut Auslegung?"
+  ],
+  "Kontinuální měření při výrobě oxidu titaničitého": [
+    "Continuous measurement in titanium dioxide production",
+    "Kontinuierliche Messung bei der Titandioxidherstellung"
+  ],
+  "Tabulkový limit platí až nad 5 t/rok": [
+    "The table limit applies only above 5 t/year",
+    "Der Tabellenwert gilt erst über 5 t/Jahr"
+  ],
+  "Technické podmínky pro omezení zápachu": [
+    "Technical requirements for odour control",
+    "Technische Anforderungen zur Geruchsminderung"
+  ],
+  "Palivo jiné než výhradně zemní plyn – SO₂": [
+    "Fuel other than natural gas alone – SO₂",
+    "Nicht ausschließlich Erdgas – SO₂"
+  ],
+  "Příloha č. 4 vyhlášky": [
+    "Annex 4 to the decree",
+    "Anlage 4 der Verordnung"
+  ],
+  "Technické podmínky": [
+    "Technical conditions",
+    "Technische Bedingungen"
+  ],
+  "NOₓ 400 mg/m³ · CO 800 mg/m³": [
+    "NOₓ 400 mg/m³ · CO 800 mg/m³",
+    "NOₓ 400 mg/m³ · CO 800 mg/m³"
+  ],
+  "NO₂": [
+    "NO₂",
+    "NO₂"
+  ],
+  "Zemní plyn – SO₂": [
+    "Natural gas – SO₂",
+    "Erdgas – SO₂"
+  ],
+  "Ano, posuzuji výduch s HF z chemického leštění": [
+    "Yes, an outlet carrying HF from chemical polishing",
+    "Ja, ein Austritt mit HF aus chemischer Politur"
+  ],
+  "Technická podmínka: omezení prašnosti": [
+    "Technical requirement: dust control",
+    "Technische Anforderung: Staubminderung"
+  ],
+  "Zjišťování znečišťování výpočtem": [
+    "Determining emissions by calculation",
+    "Rechnerische Emissionsermittlung"
+  ],
+  "Sledování provozního parametru": [
+    "Monitoring the operating parameter",
+    "Überwachung des Betriebsparameters"
+  ],
+  "Prověřte každý stupeň čištění": [
+    "Check each treatment stage",
+    "Jede Reinigungsstufe prüfen"
+  ],
+  "Jakou činnost se živicemi provozujete?": [
+    "Which bitumen activity do you operate?",
+    "Welches Verfahren mit Bitumen betreiben Sie?"
+  ],
+  "Obalovna živičných směsí": [
+    "Asphalt mixing plant",
+    "Asphaltmischanlage"
+  ],
+  "Mísírna živic": [
+    "Bitumen mixing plant",
+    "Bitumenmischanlage"
+  ],
+  "Recyklace asfaltových povrchů nebo jiná činnost": [
+    "Asphalt pavement recycling or another activity",
+    "Asphaltbelagsrecycling oder andere Tätigkeit"
+  ],
+  "Má posuzovaná technologie určený výduch?": [
+    "Does the process have a designated outlet?",
+    "Hat das Verfahren eine festgelegte Austrittsstelle?"
+  ],
+  "TZL 20 · NOₓ 400 · CO 600 mg/m³": [
+    "Dust 20 · NOₓ 400 · CO 600 mg/m³",
+    "Staub 20 · NOₓ 400 · CO 600 mg/m³"
+  ],
+  "Hlavní výpust, hodinový průměr – TZL": [
+    "Main discharge, hourly average – dust",
+    "Hauptauslass, Stundenmittel – Staub"
+  ],
+  "Vedlejší výpust, hodinový průměr – TZL": [
+    "Secondary discharge, hourly average – dust",
+    "Nebenauslass, Stundenmittel – Staub"
+  ],
+  "Příloha č. 5": [
+    "Annex 5",
+    "Anlage 5"
+  ],
+  "Ověřte technické podmínky čištění a výjimku": [
+    "Check technical cleaning requirements and the exemption",
+    "Technische Reinigungsanforderungen und Ausnahme prüfen"
+  ],
+  "VOCE 20 g/kg vyčištěného a vysušeného výrobku": [
+    "VOCₑ 20 g/kg of cleaned and dried product",
+    "VOCₑ 20 g/kg gereinigtes und getrocknetes Produkt"
+  ],
+  "Posuzovaný výduch nátěrů dřeva": [
+    "Wood coating outlet under assessment",
+    "Geprüfte Austrittsstelle der Holzbeschichtung"
+  ],
+  "Jaká je projektovaná spotřeba práškových plastů?": [
+    "What is the design consumption of plastics in powder form?",
+    "Wie hoch ist der Auslegungsverbrauch an Kunststoffpulver?"
+  ],
+  "Vypalují se a chladí výrobky v této technologii?": [
+    "Are products baked and cooled in this process?",
+    "Werden Produkte bei diesem Verfahren eingebrannt und gekühlt?"
+  ],
+  "Spotřeba neodpovídá zvolenému kódu": [
+    "Consumption does not match the selected code",
+    "Verbrauch passt nicht zum gewählten Code"
+  ],
+  "Používáte k impregnaci dřeva kreosot?": [
+    "Do you use creosote to impregnate wood?",
+    "Verwenden Sie Kreosot zur Holzimprägnierung?"
+  ],
+  "Jaká je celková projektovaná roční spotřeba VOC?": [
+    "What is the total design annual VOC consumption?",
+    "Wie hoch ist der gesamte jährliche VOC-Verbrauch laut Auslegung?"
+  ],
+  "Kudy se odvádí prach z broušení a řezání?": [
+    "Where is dust from sanding and cutting discharged?",
+    "Wo wird der Staub aus Schleifen und Schneiden abgeführt?"
+  ],
+  "Samostatným výduchem broušení nebo řezání": [
+    "Separate sanding or cutting outlet",
+    "Separater Auslass für Schleifen oder Schneiden"
+  ],
+  "Stejným výduchem jako organické emise": [
+    "Same outlet as organic emissions",
+    "Derselbe Auslass wie für organische Emissionen"
+  ],
+  "Jiným způsobem, bez výduchu nebo více výduchy": [
+    "Other arrangement, no outlet or several outlets",
+    "Andere Anordnung, kein Auslass oder mehrere Auslässe"
+  ],
+  "Jak se pro tento výduch zjišťuje prach (TZL)?": [
+    "How is dust (TZL) determined at this outlet?",
+    "Wie wird Staub (TZL) an diesem Auslass ermittelt?"
+  ],
+  "Kontinuálním měřením podle povolení": [
+    "Continuous measurement under the permit",
+    "Kontinuierliche Messung laut Genehmigung"
+  ],
+  "TOC 85 mg/m³ · VOCE 180 kg/t · TZL 3 mg/m³": [
+    "TOC 85 mg/m³ · VOCₑ 180 kg/t · dust 3 mg/m³",
+    "TOC 85 mg/m³ · VOCₑ 180 kg/t · Staub 3 mg/m³"
+  ],
+  "Výduch s organickými emisemi": [
+    "Outlet for organic emissions",
+    "Auslass für organische Emissionen"
+  ],
+  "85 mg/m³": [
+    "85 mg/m³",
+    "85 mg/m³"
+  ],
+  "VOCₑ": [
+    "VOCₑ",
+    "VOCₑ"
+  ],
+  "Celý posuzovaný zdroj": [
+    "Entire source assessed",
+    "Gesamte geprüfte Quelle"
+  ],
+  "180 kg/t vstupních surovin s VOC": [
+    "180 kg/t of VOC-containing raw materials",
+    "180 kg/t VOC-haltige Einsatzstoffe"
+  ],
+  "Měrná výrobní emise za celý zdroj.": [
+    "Specific production emission for the entire source.",
+    "Spezifische Produktionsemission der gesamten Quelle."
+  ],
+  "TZL (prach)": [
+    "Particulate matter (dust)",
+    "Partikel (Staub)"
+  ],
+  "Výduch broušení a řezání kompozitů": [
+    "Composite sanding and cutting outlet",
+    "Auslass beim Schleifen und Schneiden von Verbundwerkstoffen"
+  ],
+  "3 mg/m³": [
+    "3 mg/m³",
+    "3 mg/m³"
+  ],
+  "Jednorázové měření jednou za 3 kalendářní roky.": [
+    "One periodic measurement every 3 calendar years.",
+    "Eine Einzelmessung alle 3 Kalenderjahre."
+  ],
+  "Spalujete výlučně zemní plyn?": [
+    "Do you burn only natural gas?",
+    "Verbrennen Sie ausschließlich Erdgas?"
+  ],
+  "Tento údaj je důležitý pro podklady k povolení.": [
+    "This matters for the permit documents.",
+    "Das ist für die Genehmigungsunterlagen wichtig."
+  ],
+  "Ano, používáme jen zemní plyn": [
+    "Yes, natural gas only",
+    "Ja, ausschließlich Erdgas"
+  ],
+  "Ne, používáme jiné nebo více paliv": [
+    "No, other or multiple fuels",
+    "Nein, andere oder mehrere Brennstoffe"
+  ],
+  "Ověřte podmínky tepelného zpracování odpadu": [
+    "Check thermal waste treatment requirements",
+    "Bedingungen für thermische Abfallbehandlung prüfen"
+  ],
+  "Lhůta pro tepelné zpracování odpadu: 3 měsíce": [
+    "Thermal waste treatment deadline: 3 months",
+    "Frist bei thermischer Abfallbehandlung: 3 Monate"
+  ],
+  "Prověřte podmínky nakládání s benzinem": [
+    "Check petrol handling requirements",
+    "Bedingungen für den Umgang mit Benzin prüfen"
+  ],
+  "Platí pro zařízení § 13 vyhlášky?": [
+    "Does Section 13 of the decree apply to the equipment?",
+    "Gilt § 13 der Verordnung für die Anlage?"
+  ],
+  "Ano, spadá pod § 13": [
+    "Yes, Section 13 applies",
+    "Ja, § 13 gilt"
+  ],
+  "Ne, jde o výjimku": [
+    "No, an exemption applies",
+    "Nein, es gilt eine Ausnahme"
+  ],
+  "Jakou spalovnu posuzujete?": [
+    "What type of incinerator are you assessing?",
+    "Welche Abfallverbrennungsanlage prüfen Sie?"
+  ],
+  "Běžná spalovna bez této výjimky": [
+    "Standard incinerator without this exemption",
+    "Übliche Verbrennungsanlage ohne diese Ausnahme"
+  ],
+  "Spalovna splňující podmínky výjimky NOₓ": [
+    "Incinerator meeting the NOₓ exemption conditions",
+    "Verbrennungsanlage mit erfüllten NOₓ-Ausnahmebedingungen"
+  ],
+  "Spalovna: denní průměry v mg/m³": [
+    "Incinerator: daily averages in mg/m³",
+    "Verbrennungsanlage: Tagesmittel in mg/m³"
+  ],
+  "Půlhodinové průměry (97 % / 100 %)": [
+    "Half-hour averages (97 % / 100 %)",
+    "Halbstundenmittel (97 % / 100 %)"
+  ],
+  "Tabulka 1.2": [
+    "Table 1.2",
+    "Tabelle 1.2"
+  ],
+  "Skládky": [
+    "Landfills",
+    "Deponien"
+  ],
+  "Bod 1.0 stanoví technické podmínky": [
+    "Point 1.0 specifies technical requirements",
+    "Nr. 1.0 legt technische Anforderungen fest"
+  ],
+  "Sušení čistírenských kalů – TOC": [
+    "Sewage sludge drying – TOC",
+    "Klärschlammtrocknung – TOC"
+  ],
+  "Sušení čistírenských kalů": [
+    "Sewage sludge drying",
+    "Klärschlammtrocknung"
+  ],
+  "Ostatní výduchy s emisemi prachu – TZL": [
+    "Other outlets emitting dust – particulate matter",
+    "Sonstige Auslässe mit Staubemissionen – Staub"
+  ],
+  "Který režim z přílohy č. 4 odpovídá zařízení?": [
+    "Which regime in Annex 4 applies?",
+    "Welche Regelung der Anlage 4 gilt für die Anlage?"
+  ],
+  "Nepřebírejte hodnoty samostatné spalovny.": [
+    "Do not apply stand-alone incinerator values.",
+    "Übernehmen Sie keine Werte für reine Abfallverbrennungsanlagen."
+  ],
+  "Cementářská pec s odpadem a palivem (2.1)": [
+    "Cement kiln using waste and fuel (2.1)",
+    "Zementofen mit Abfall und Brennstoff (2.1)"
+  ],
+  "Spalovací zdroj (2.2)": [
+    "Combustion plant (2.2)",
+    "Feuerungsanlage (2.2)"
+  ],
+  "Ostatní zdroje (2.3)": [
+    "Other sources (2.3)",
+    "Sonstige Quellen (2.3)"
+  ],
+  "Cementářská pec s odpadem a palivem": [
+    "Cement kiln using waste and fuel",
+    "Zementofen mit Abfall und Brennstoff"
+  ],
+  "Prach a oxidy síry, dusíku a uhlíku": [
+    "Dust and oxides of sulphur, nitrogen and carbon",
+    "Staub sowie Schwefel-, Stickstoff- und Kohlenstoffoxide"
+  ],
+  "Sulfan a amoniak": [
+    "Hydrogen sulphide and ammonia",
+    "Schwefelwasserstoff und Ammoniak"
+  ],
+  "Plynné sloučeniny rtuti – Hg": [
+    "Gaseous mercury compounds – Hg",
+    "Gasförmige Quecksilberverbindungen – Hg"
+  ],
+  "PCDD/F": [
+    "PCDD/F",
+    "PCDD/F"
+  ],
+  "Drcení nebo sušení – TZL": [
+    "Crushing or drying – dust",
+    "Zerkleinern oder Trocknen – Staub"
+  ],
+  "Vytvrzovací pás – TZL": [
+    "Induration strand – dust",
+    "Härteband – Staub"
+  ],
+  "Vytvrzovací pás – SO₂": [
+    "Induration strand – SO₂",
+    "Härteband – SO₂"
+  ],
+  "Vytvrzovací pás – HF": [
+    "Induration strand – HF",
+    "Härteband – HF"
+  ],
+  "Vytvrzovací pás – HCl": [
+    "Induration strand – HCl",
+    "Härteband – HCl"
+  ],
+  "Mimo sekundární odprášení – TZL": [
+    "Excluding secondary dedusting – dust",
+    "Ohne Sekundärentstaubung – Staub"
+  ],
+  "Sekundární odprášení – TZL": [
+    "Secondary dedusting – dust",
+    "Sekundärentstaubung – Staub"
+  ],
+  "Nejvýše 20 tun denně – TZL": [
+    "Up to 20 tonnes per day – dust",
+    "Bis zu 20 Tonnen täglich – Staub"
+  ],
+  "Více než 20 tun denně – TZL": [
+    "Over 20 tonnes per day – dust",
+    "Über 20 Tonnen täglich – Staub"
+  ],
+  "Horkovětrná kuplovna, komín za rekuperátorem – CO": [
+    "Hot-blast cupola, stack after recuperator – CO",
+    "Heißwindkupolofen, Kamin nach Rekuperator – CO"
+  ],
+  "Studenovětrná kuplovna – TOC": [
+    "Cold-blast cupola – TOC",
+    "Kaltwindkupolofen – TOC"
+  ],
+  "Získávání olova – TZL": [
+    "Lead recovery – dust",
+    "Bleigewinnung – Staub"
+  ],
+  "Získávání jiného kovu – TZL": [
+    "Recovery of another metal – dust",
+    "Gewinnung eines anderen Metalls – Staub"
+  ],
+  "Slévárna nad 4 tuny tavení denně – TZL": [
+    "Foundry melting over 4 tonnes/day – dust",
+    "Gießerei mit über 4 Tonnen Schmelzleistung täglich – Staub"
+  ],
+  "Ostatní uzly mimo tyto slévárny – TZL": [
+    "Other process units outside these foundries – dust",
+    "Andere Verfahrensstufen außerhalb dieser Gießereien – Staub"
+  ],
+  "Spalovací proces – NOₓ": [
+    "Combustion process – NOₓ",
+    "Verbrennungsprozess – NOₓ"
+  ],
+  "Spalovací proces – CO": [
+    "Combustion process – CO",
+    "Verbrennungsprozess – CO"
+  ],
+  "Olovo – TZL": [
+    "Lead – dust",
+    "Blei – Staub"
+  ],
+  "Měď nebo zinek včetně Imperial Smelting – TZL": [
+    "Copper or zinc including Imperial Smelting – dust",
+    "Kupfer oder Zink einschließlich Imperial Smelting – Staub"
+  ],
+  "Ostatní výroby – TZL": [
+    "Other production – dust",
+    "Sonstige Herstellung – Staub"
+  ],
+  "Kolik slitiny denně lze podle projektu zpracovat?": [
+    "What is the design daily alloy processing capacity?",
+    "Wie viel Legierung kann laut Auslegung täglich verarbeitet werden?"
+  ],
+  "Alespoň 200 kg za den": [
+    "At least 200 kg/day",
+    "Mindestens 200 kg/Tag"
+  ],
+  "Méně než 200 kg za den": [
+    "Less than 200 kg/day",
+    "Unter 200 kg/Tag"
+  ],
+  "Mimo elektrický otop – NOₓ": [
+    "Excluding electric heating – NOₓ",
+    "Ohne Elektrobeheizung – NOₓ"
+  ],
+  "Zinek a jeho slitiny – Zn": [
+    "Zinc and its alloys – Zn",
+    "Zink und seine Legierungen – Zn"
+  ],
+  "Použití kyseliny chlorovodíkové – HCl": [
+    "Use of hydrochloric acid – HCl",
+    "Einsatz von Salzsäure – HCl"
+  ],
+  "Zn": [
+    "Zn",
+    "Zn"
+  ],
+  "Mimo hydrataci – TZL": [
+    "Excluding hydration – dust",
+    "Ohne Hydratation – Staub"
+  ],
+  "Hydratace páleného vápna – TZL": [
+    "Quicklime hydration – dust",
+    "Löschen von Branntkalk – Staub"
+  ],
+  "Pouze šachtová koksová pec – CO": [
+    "Coke-fired shaft kiln only – CO",
+    "Nur koksbeheizter Schachtofen – CO"
+  ],
+  "Azbest": [
+    "Asbestos",
+    "Asbest"
+  ],
+  "Azbest 0,1 mg/m³": [
+    "Asbestos 0.1 mg/m³",
+    "Asbest 0,1 mg/m³"
+  ],
+  "Jaká je celková projektovaná kapacita tavení?": [
+    "What is the total design melting capacity?",
+    "Wie hoch ist die gesamte ausgelegte Schmelzkapazität?"
+  ],
+  "Tok pod 2,5 kg/h – TZL": [
+    "Mass flow below 2.5 kg/h – dust",
+    "Massenstrom unter 2,5 kg/h – Staub"
+  ],
+  "Tok od 2,5 kg/h – TZL": [
+    "Mass flow from 2.5 kg/h – dust",
+    "Massenstrom ab 2,5 kg/h – Staub"
+  ],
+  "Jiné palivo – SO₂": [
+    "Other fuel – SO₂",
+    "Anderer Brennstoff – SO₂"
+  ],
+  "Skleněná vlákna s organickými pojivy.": [
+    "Glass fibres with organic binders.",
+    "Glasfasern mit organischen Bindemitteln."
+  ],
+  "Prach a oxid siřičitý": [
+    "Dust and sulphur dioxide",
+    "Staub und Schwefeldioxid"
+  ],
+  "Oxidy dusíku a VOC": [
+    "Nitrogen oxides and VOCs",
+    "Stickoxide und VOC"
+  ],
+  "Usazování, vytvrzování či sušení s pojivy – TZL": [
+    "Deposition, curing or drying with binders – dust",
+    "Abscheidung, Härtung oder Trocknung mit Bindemitteln – Staub"
+  ],
+  "Ostatní paliva – SO₂": [
+    "Other fuels – SO₂",
+    "Andere Brennstoffe – SO₂"
+  ],
+  "Jiné palivo než zemní plyn – TZL": [
+    "Fuel other than natural gas – dust",
+    "Anderer Brennstoff als Erdgas – Staub"
+  ],
+  "Výpal nebo sušení – TZL": [
+    "Firing or drying – dust",
+    "Brennen oder Trocknen – Staub"
+  ],
+  "Jiná operace – TZL": [
+    "Other operation – dust",
+    "Anderer Vorgang – Staub"
+  ],
+  "Výpal nebo sušení – SO₂": [
+    "Firing or drying – SO₂",
+    "Brennen oder Trocknen – SO₂"
+  ],
+  "Do 1 300 °C včetně – NOₓ": [
+    "Up to and including 1 300 °C – NOₓ",
+    "Bis einschließlich 1 300 °C – NOₓ"
+  ],
+  "Výpal z hmoty nad 1 300 °C – NOₓ": [
+    "Firing material above 1 300 °C – NOₓ",
+    "Brennen der Masse über 1 300 °C – NOₓ"
+  ],
+  "Obě výroby – 1,2-dichlorethan": [
+    "Both processes – 1,2-dichloroethane",
+    "Beide Verfahren – 1,2-Dichlorethan"
+  ],
+  "Jen výroba vinylchloridu – Vinylchlorid": [
+    "Vinyl chloride production only – vinyl chloride",
+    "Nur Vinylchloridherstellung – Vinylchlorid"
+  ],
+  "1,2-dichlorethan 5 mg/m³": [
+    "1,2-Dichloroethane 5 mg/m³",
+    "1,2-Dichlorethan 5 mg/m³"
+  ],
+  "Vlákna za čištěním a ACN polymery": [
+    "Fibres after abatement and ACN polymers",
+    "Fasern nach Abgasreinigung und ACN-Polymere"
+  ],
+  "Zvlákňování a ABS": [
+    "Fibre spinning and ABS",
+    "Faserspinnen und ABS"
+  ],
+  "Vlákna, za jiným čištěním – Akrylonitril": [
+    "Fibres after other abatement – acrylonitrile",
+    "Fasern nach anderer Abgasreinigung – Acrylnitril"
+  ],
+  "ACN polymery, za čištěním – Akrylonitril": [
+    "ACN polymers after abatement – acrylonitrile",
+    "ACN-Polymere nach Abgasreinigung – Acrylnitril"
+  ],
+  "ACN polymery, ze sušárny – Akrylonitril": [
+    "ACN polymers from dryer – acrylonitrile",
+    "ACN-Polymere aus dem Trockner – Acrylnitril"
+  ],
+  "Akrylonitril 0,2 mg/m³": [
+    "Acrylonitrile 0.2 mg/m³",
+    "Acrylnitril 0,2 mg/m³"
+  ],
+  "Odpadní plyn – Vinylchlorid": [
+    "Waste gas – vinyl chloride",
+    "Abgas – Vinylchlorid"
+  ],
+  "Vinylchlorid 5 mg/m³": [
+    "Vinyl chloride 5 mg/m³",
+    "Vinylchlorid 5 mg/m³"
+  ],
+  "Kapalné epoxidy s aminy – TOC": [
+    "Liquid epoxies with amines – TOC",
+    "Flüssige Epoxidharze mit Aminen – TOC"
+  ],
+  "Mimo kordové hedvábí – H₂S": [
+    "Excluding cord rayon – H₂S",
+    "Ohne Cordseide – H₂S"
+  ],
+  "Kordové hedvábí – H₂S": [
+    "Cord rayon – H₂S",
+    "Cordseide – H₂S"
+  ],
+  "Mimo kordové hedvábí – CS₂": [
+    "Excluding cord rayon – CS₂",
+    "Ohne Cordseide – CS₂"
+  ],
+  "Kordové hedvábí – CS₂": [
+    "Cord rayon – CS₂",
+    "Cordseide – CS₂"
+  ],
+  "Střiž a textilní hedvábí, součet – H₂S+CS₂": [
+    "Staple fibre and textile rayon, sum – H₂S+CS₂",
+    "Stapelfasern und Textilseide, Summe – H₂S+CS₂"
+  ],
+  "Výroba kyseliny chlorovodíkové – HCl": [
+    "Hydrochloric acid production – HCl",
+    "Salzsäureherstellung – HCl"
+  ],
+  "Sulfan – H₂S": [
+    "Hydrogen sulphide – H₂S",
+    "Schwefelwasserstoff – H₂S"
+  ],
+  "Sloučeniny jako S, do 20 t/den včetně – Síra": [
+    "Compounds as S, up to 20 t/day inclusive – sulphur",
+    "Verbindungen als S, bis einschließlich 20 t/Tag – Schwefel"
+  ],
+  "Jako S, nad 20 až 50 t/den včetně – Síra": [
+    "As S, over 20 and up to 50 t/day inclusive – sulphur",
+    "Als S, über 20 bis einschließlich 50 t/Tag – Schwefel"
+  ],
+  "Výroba kyseliny sírové – SO₂": [
+    "Sulphuric acid production – SO₂",
+    "Schwefelsäureherstellung – SO₂"
+  ],
+  "SO₂ 2,2 kg/t": [
+    "SO₂ 2.2 kg/t",
+    "SO₂ 2,2 kg/t"
+  ],
+  "Výroba amoniaku – NH₃": [
+    "Ammonia production – NH₃",
+    "Ammoniakherstellung – NH₃"
+  ],
+  "NH₃ 0,2 kg/t": [
+    "NH₃ 0.2 kg/t",
+    "NH₃ 0,2 kg/t"
+  ],
+  "Mimo jednotky pro úpravu koncentrace – NO₂": [
+    "Excluding concentration adjustment units – NO₂",
+    "Ohne Anlagen zur Konzentrationsanpassung – NO₂"
+  ],
+  "V přepočtu na 65% kyselinu – NO₂": [
+    "As 65 % acid – NO₂",
+    "Umgerechnet auf 65%ige Säure – NO₂"
+  ],
+  "Selektivní redukce oxidů dusíku amoniakem – NH₃": [
+    "Selective reduction of nitrogen oxides with ammonia – NH₃",
+    "Selektive Reduktion der Stickoxide mit Ammoniak – NH₃"
+  ],
+  "NO₂ 350 mg/m³": [
+    "NO₂ 350 mg/m³",
+    "NO₂ 350 mg/m³"
+  ],
+  "Výroba hnojiv.": [
+    "Fertiliser production.",
+    "Düngemittelherstellung."
+  ],
+  "Prach a oxidy síry a dusíku": [
+    "Dust, sulphur and nitrogen oxides",
+    "Staub, Schwefel- und Stickoxide"
+  ],
+  "Amoniak, HCl a HF": [
+    "Ammonia, HCl and HF",
+    "Ammoniak, HCl und HF"
+  ],
+  "Drcení fosfátové horniny – TZL": [
+    "Phosphate rock crushing – dust",
+    "Zerkleinern von Phosphatgestein – Staub"
+  ],
+  "Ostatní operace – TZL": [
+    "Other operations – dust",
+    "Andere Vorgänge – Staub"
+  ],
+  "Použití kyseliny sírové – SO₂": [
+    "Use of sulphuric acid – SO₂",
+    "Einsatz von Schwefelsäure – SO₂"
+  ],
+  "Jiné pigmenty v bodu 5.2.11 – TZL": [
+    "Other pigments under point 5.2.11 – dust",
+    "Sonstige Pigmente nach Nr. 5.2.11 – Staub"
+  ],
+  "Broušení – TZL": [
+    "Sanding – dust",
+    "Schleifen – Staub"
+  ],
+  "Mimo broušení a sušení třísek a vláken – TZL": [
+    "Excluding sanding and drying of chips and fibres – dust",
+    "Ohne Schleifen und Trocknen von Spänen und Fasern – Staub"
+  ],
+  "Sušení třísek a vláken – TZL": [
+    "Drying chips and fibres – dust",
+    "Trocknen von Spänen und Fasern – Staub"
+  ],
+  "Sušení třísek a vláken – TOC": [
+    "Drying chips and fibres – TOC",
+    "Trocknen von Spänen und Fasern – TOC"
+  ],
+  "Sulfitový regenerační kotel, O₂ 5 % – TZL": [
+    "Sulphite recovery boiler, O₂ 5 % – dust",
+    "Sulfit-Rückgewinnungskessel, O₂ 5 % – Staub"
+  ],
+  "Sulfitová výroba včetně spalování výluhů – Síra": [
+    "Sulphite process including liquor combustion – sulphur",
+    "Sulfitverfahren einschließlich Laugenverbrennung – Schwefel"
+  ],
+  "Kruhová pec pro elektrody či uhlíkové cihly – TOC": [
+    "Ring kiln for electrodes or carbon bricks – TOC",
+    "Ringofen für Elektroden oder Kohlenstoffsteine – TOC"
+  ],
+  "Regenerace nebo aktivace katalyzátorů – TZL": [
+    "Catalyst regeneration or activation – dust",
+    "Regeneration oder Aktivierung von Katalysatoren – Staub"
+  ],
+  "Regenerace nebo aktivace katalyzátorů – SO₂": [
+    "Catalyst regeneration or activation – SO₂",
+    "Regeneration oder Aktivierung von Katalysatoren – SO₂"
+  ],
+  "Regenerace nebo aktivace katalyzátorů – NOₓ": [
+    "Catalyst regeneration or activation – NOₓ",
+    "Regeneration oder Aktivierung von Katalysatoren – NOₓ"
+  ],
+  "Drcení a skladování obilí – TZL": [
+    "Grain crushing and storage – dust",
+    "Zerkleinerung und Lagerung von Getreide – Staub"
+  ],
+  "Výroba ethanolu – TOC": [
+    "Ethanol production – TOC",
+    "Ethanolherstellung – TOC"
+  ],
+  "Zpracování lihovarských výpalků – TOC": [
+    "Processing distillery stillage – TOC",
+    "Verarbeitung von Brennereischlempe – TOC"
+  ],
+  "Drcení a skladování obilí": [
+    "Grain crushing and storage",
+    "Zerkleinerung und Lagerung von Getreide"
+  ],
+  "Jak je látka označena v bezpečnostním listu?": [
+    "How is the substance labelled in the safety data sheet?",
+    "Wie ist der Stoff im Sicherheitsdatenblatt gekennzeichnet?"
+  ],
+  "H340, H350, H350i, H360D nebo H360F": [
+    "H340, H350, H350i, H360D or H360F",
+    "H340, H350, H350i, H360D oder H360F"
+  ],
+  "Halogenované VOC s H341 nebo H351": [
+    "Halogenated VOCs with H341 or H351",
+    "Halogenierte VOC mit H341 oder H351"
+  ],
+  "Jaký je souhrnný tok vybrané skupiny?": [
+    "What is the total mass flow of the selected group?",
+    "Wie hoch ist der gesamte Massenstrom der gewählten Gruppe?"
+  ],
+  "Alespoň 10 g/h": [
+    "At least 10 g/h",
+    "Mindestens 10 g/h"
+  ],
+  "Pod 10 g/h": [
+    "Below 10 g/h",
+    "Unter 10 g/h"
+  ],
+  "VOC 2 mg/m³, fugitivní VOC 15 %": [
+    "VOC 2 mg/m³, fugitive VOC 15 %",
+    "VOC 2 mg/m³, diffuse VOC 15 %"
+  ],
+  "Odmašťování a čištění": [
+    "Degreasing and cleaning",
+    "Entfettung und Reinigung"
+  ],
+  "Vymezte prostor pro čištění": [
+    "Define the cleaning area",
+    "Reinigungsbereich abgrenzen"
+  ],
+  "Jaké nátěry provádíte?": [
+    "Which coatings do you apply?",
+    "Welche Beschichtungen tragen Sie auf?"
+  ],
+  "Nátěry přívěsů nebo návěsů": [
+    "Coating trailers or semi-trailers",
+    "Beschichten von Anhängern oder Sattelanhängern"
+  ],
+  "Výroba nových silničních nebo kolejových vozidel": [
+    "Manufacture of new road or rail vehicles",
+    "Herstellung neuer Straßen- oder Schienenfahrzeuge"
+  ],
+  "Rozhodují použité nátěrové výrobky": [
+    "The coating products used determine what applies",
+    "Die verwendeten Beschichtungsstoffe sind maßgeblich"
+  ],
+  "Způsob kontroly": [
+    "Verification method",
+    "Prüfverfahren"
+  ],
+  "Bod 4.3 písm. a) sám neurčuje interval měření TOC": [
+    "Point 4.3(a) alone gives no TOC interval",
+    "Nr. 4.3 Buchst. a allein legt keinen TOC-Turnus fest"
+  ],
+  "Spotřeba práškových plastů je pod 10 t/rok": [
+    "Powder consumption below 10 t/year",
+    "Kunststoffpulververbrauch unter 10 t/Jahr"
+  ],
+  "Nátěry kůže: tabulka začíná na 5 t/rok": [
+    "Leather coatings: table starts at 5 t/year",
+    "Lederbeschichtung: Tabelle ab 5 t/Jahr"
+  ],
+  "Pásy a svitky: tabulka platí až nad 5 t/rok": [
+    "Strips and coils: table applies above 5 t/year",
+    "Bänder und Coils: Tabelle erst über 5 t/Jahr"
+  ],
+  "Tabulkový limit platí až nad 50 t/rok": [
+    "Table limit applies only above 50 t/year",
+    "Tabellenwert erst über 50 t/Jahr"
+  ],
+  "Tabulkový limit platí až nad 15 t/rok": [
+    "Table limit applies only above 15 t/year",
+    "Tabellenwert erst über 15 t/Jahr"
+  ],
+  "Kód 9.23": [
+    "Code 9.23",
+    "Code 9.23"
+  ]
+}

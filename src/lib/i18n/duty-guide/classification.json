@@ -1,0 +1,226 @@
+{
+  "Připravte popis směny a domluvte termín hodnocení": [
+    "Describe a shift and schedule the assessment",
+    "Schicht beschreiben und Beurteilung vereinbaren"
+  ],
+  "Pro zařazení práce je důležité, co zaměstnanci skutečně dělají a jak dlouho. Lhůty u nové práce v běžném provozu se počítají od zahájení jejího výkonu.": [
+    "Classification depends on what employees actually do and for how long. In normal operations, the deadlines for new work run from the date the work starts.",
+    "Für die Einstufung zählen die tatsächlichen Tätigkeiten der Beschäftigten und deren Dauer. Im regulären Betrieb beginnen die Fristen für eine neue Tätigkeit mit ihrer Aufnahme."
+  ],
+  "Ověřte datum první směny a rozsah hodnocení": [
+    "Check the date of the first shift and the scope of the assessment",
+    "Datum der ersten Schicht und Umfang der Beurteilung prüfen"
+  ],
+  "Pro lhůtu v běžném provozu je rozhodující den, kdy zaměstnanci začali práci vykonávat. Datum vystavení protokolu ji neurčuje.": [
+    "In normal operations, the deadline runs from the date employees started doing the work, not the date the report was issued.",
+    "Im regulären Betrieb zählt der Tag, an dem die Beschäftigten die Tätigkeit aufgenommen haben. Das Ausstellungsdatum des Messberichts ist dafür unerheblich."
+  ],
+  "Lhůta běží od chvíle, kdy zaměstnanci začnou práci vykonávat": [
+    "The deadline runs from the date employees start the work",
+    "Die Frist beginnt mit der Aufnahme der Tätigkeit durch die Beschäftigten"
+  ],
+  "Zjistěte, zda a odkdy lidé práci vykonávají. U nové práce v běžném provozu od tohoto dne počítáte lhůtu pro zařazení nebo podání žádosti.": [
+    "Establish whether the work has started and, if so, when. In normal operations, the time allowed to classify new work or apply for classification runs from that date.",
+    "Klären Sie, ob und seit wann die Tätigkeit ausgeübt wird. Im regulären Betrieb läuft ab diesem Tag die Frist für die Einstufung der neuen Tätigkeit oder die Antragstellung."
+  ],
+  "Porovnejte výsledky s popisem práce. Označte, které úkony a rizikové faktory už hodnocení zahrnuje a které zbývá posoudit. Před první směnou si naplánujte, co ověříte při běžném provozu.": [
+    "Compare the results with the job description. Identify which tasks and hazards the assessment covers and which remain open. Before the first shift, plan what to check during normal operation.",
+    "Vergleichen Sie die Ergebnisse mit der Tätigkeitsbeschreibung. Kennzeichnen Sie bereits erfasste und noch offene Tätigkeiten und Risikofaktoren. Planen Sie vor der ersten Schicht, was im regulären Betrieb zu prüfen ist."
+  ],
+  "Činnosti a jejich délka, zdroje tepla, oděv, přestávky a chlazení pracoviště.": [
+    "Tasks and duration, heat sources, clothing, breaks and workplace cooling.",
+    "Tätigkeiten und Dauer, Wärmequellen, Kleidung, Pausen und Kühlung des Arbeitsplatzes."
+  ],
+  "Průběh směny, používané látky a stroje, hygienické podmínky a případné dřívější hodnocení.": [
+    "Shift pattern, substances and machines used, workplace hygiene conditions and any previous assessment.",
+    "Schichtablauf, eingesetzte Stoffe und Maschinen, arbeitshygienische Bedingungen und etwaige frühere Beurteilungen."
+  ],
+  "Do hodnocení hluku zahrňte celou směnu": [
+    "Cover the entire shift when assessing noise",
+    "Die gesamte Schicht in die Lärmbeurteilung einbeziehen"
+  ],
+  "Profese, stroje, časy jednotlivých operací a používané chrániče sluchu.": [
+    "Job roles, machines, duration of each task and hearing protection used.",
+    "Berufe, Maschinen, Dauer der einzelnen Tätigkeiten und verwendeter Gehörschutz."
+  ],
+  "Aktuální bezpečnostní listy složek, pracovní postup, doby operací a ochranné prostředky.": [
+    "Current safety data sheets for the components, work process, task durations and protective equipment.",
+    "Aktuelle Sicherheitsdatenblätter der Komponenten, Arbeitsverfahren, Dauer der Arbeitsschritte und Schutzausrüstung."
+  ],
+  "Druhy materiálů, operace, délka práce, odsávání a případné protokoly.": [
+    "Materials, tasks, working time, extraction and any previous reports.",
+    "Materialarten, Arbeitsgänge, Arbeitsdauer, Absaugung und vorhandene Messberichte."
+  ],
+  "Bezpečnostní listy, spotřeby, doby expozice a způsob odsávání.": [
+    "Safety data sheets, quantities used, exposure times and extraction method.",
+    "Sicherheitsdatenblätter, Verbrauchsmengen, Expositionszeiten und Art der Absaugung."
+  ],
+  "Změříme hluk při jednotlivých činnostech a připravíme protokol pro kategorizaci práce.": [
+    "We will measure noise during each task and prepare a report for work classification.",
+    "Wir messen den Lärm bei den einzelnen Tätigkeiten und erstellen einen Messbericht für die Einstufung."
+  ],
+  "Rozhodnutí o zkušebním provozu, dobu jeho trvání, seznam pracovišť a požadavky na měření.": [
+    "Trial operation decision, duration of the trial, list of workplaces and measurement requirements.",
+    "Bescheid zum Probebetrieb, dessen Dauer, Liste der Arbeitsplätze und Messanforderungen."
+  ],
+  "Probrat měření ve zkušebním provozu": [
+    "Discuss measurements during trial operation",
+    "Messungen im Probebetrieb besprechen"
+  ],
+  "Rozhodnutí stavebního úřadu, datum zahájení práce a popis provozu.": [
+    "Building authority decision, start date of the work and description of operations.",
+    "Bescheid der Baubehörde, Beginn der Tätigkeit und Betriebsbeschreibung."
+  ],
+  "Probrat rozsah měření": [
+    "Discuss the scope of measurements",
+    "Messumfang besprechen"
+  ],
+  "Teploty pracovišť, délka jednotlivých pobytů, oděv a režim přestávek.": [
+    "Workplace temperatures, time spent in each area, clothing and break schedule.",
+    "Temperaturen an den Arbeitsplätzen, jeweilige Aufenthaltsdauer, Kleidung und Pausenregelung."
+  ],
+  "Typy nástrojů, činnosti, doby používání a počty pracovníků.": [
+    "Types of tools, tasks, operating times and number of workers.",
+    "Werkzeugarten, Tätigkeiten, Einsatzzeiten und Anzahl der Beschäftigten."
+  ],
+  "Druh vozidla nebo stroje, povrch, trasa a doba práce.": [
+    "Vehicle or machine type, surface, route and working time.",
+    "Fahrzeug- oder Maschinentyp, Untergrund, Fahrstrecke und Arbeitsdauer."
+  ],
+  "Typ stroje, rozmístění stanovišť, průběh cyklu a čas obsluhy na každém místě.": [
+    "Machine type, workstation layout, operating cycle and time spent at each station.",
+    "Maschinentyp, Anordnung der Arbeitsplätze, Zyklusablauf und Einsatzdauer an jedem Platz."
+  ],
+  "Stroje, nástroje, časy a kontaktní místa při práci.": [
+    "Machines, tools, exposure times and points of contact during work.",
+    "Maschinen, Werkzeuge, Zeiten und Kontaktstellen bei der Arbeit."
+  ],
+  "Protokol, pracovní režim, časy venku a výsledky hodnocení dalších faktorů.": [
+    "Report, work schedule, time spent outdoors and results for other risk factors.",
+    "Messbericht, Arbeitsablauf, Aufenthaltszeiten im Freien und Ergebnisse zu anderen Risikofaktoren."
+  ],
+  "Přehled činností s délkou trvání, používané stroje a materiály, délka a střídání směn, ochranná opatření a případné protokoly.": [
+    "Tasks and duration, machinery and materials, shift length and rotation, protective measures and any reports.",
+    "Tätigkeiten mit Dauer, Maschinen und Materialien, Schichtlänge und Schichtwechsel, Schutzmaßnahmen und etwaige Messberichte."
+  ],
+  "Domluvit měření pro kategorizaci": [
+    "Arrange measurements for work classification",
+    "Messungen für die Einstufung vereinbaren"
+  ],
+  "Probrat neznámý zdroj hluku": [
+    "Discuss noise from an unidentified source",
+    "Unbekannte Lärmquelle besprechen"
+  ],
+  "Datum zahájení práce, pracoviště, směnnost, počty pracovníků, ochranná opatření a dostupné podklady o expozici.": [
+    "Work start date, workplaces, shift pattern, staffing levels, protective measures and available exposure information.",
+    "Beginn der Tätigkeit, Arbeitsplätze, Schichtsystem, Beschäftigtenzahlen, Schutzmaßnahmen und vorhandene Expositionsdaten."
+  ],
+  "Ve výzvě označte dotčená místa, posuzovanou část dne a lhůtu. Podle požadovaného výstupu s Vámi upřesníme zadání výpočtu nebo měření.": [
+    "Mark the locations, time of day and deadline in the authority’s request. We will agree the scope of the calculation or measurement with you based on the output required.",
+    "Markieren Sie in der Aufforderung die betroffenen Orte, den Beurteilungszeitraum im Tagesverlauf und die Frist. Anhand des geforderten Ergebnisses klären wir mit Ihnen den Umfang der Berechnung oder Messung."
+  ],
+  "Rozepište plánované úkony, stroje a materiály. Například u pájení uveďte i případné čištění desek a způsob odsávání. S měřením počítejte na dobu, kdy směna odpovídá obvyklé práci.": [
+    "List the planned tasks, machines and materials. For soldering, include any board cleaning and the extraction method. Schedule measurements for a shift that reflects normal work.",
+    "Beschreiben Sie die geplanten Tätigkeiten, Maschinen und Materialien. Nennen Sie beim Löten auch eine etwaige Reinigung der Leiterplatten und die Art der Absaugung. Planen Sie die Messung für eine Schicht mit üblichem Arbeitsablauf."
+  ],
+  "Plánovaný začátek práce, popis profesí a směn, délku úkonů, seznam zařízení a používaných látek.": [
+    "Planned start date, roles and shifts, task durations, equipment and substances used.",
+    "Geplanter Beginn, Tätigkeits- und Schichtbeschreibung, Dauer der Arbeitsgänge sowie verwendete Geräte und Stoffe."
+  ],
+  "Podle popisu práce navrhneme, co bude třeba změřit a kdy bude provoz pro měření připravený.": [
+    "We will use the job description to recommend what to measure and when the workplace will be ready for testing.",
+    "Anhand der Tätigkeitsbeschreibung schlagen wir vor, was zu messen ist und wann die Betriebsbedingungen dafür geeignet sind."
+  ],
+  "Zapište, které úkony pracovník během směny střídá a jak dlouho trvají. Ve slévárně může jít například o práci u pece, odlévání a začišťování odlitků. Porovnejte je s dostupnými výsledky. Pokud lhůta už uplynula, řešte podání bez odkladu s hygienickou stanicí.": [
+    "Record the tasks employees alternate between and their duration. In a foundry these might include furnace work, casting and fettling. Compare the tasks with the available results. If the deadline has passed, contact the public health authority about filing without delay.",
+    "Erfassen Sie die wechselnden Tätigkeiten und ihre Dauer je Schicht. In einer Gießerei können das Arbeiten am Ofen, das Gießen und das Putzen der Gussteile sein. Vergleichen Sie die Tätigkeiten mit den vorliegenden Ergebnissen. Ist die Frist bereits abgelaufen, klären Sie die Einreichung unverzüglich mit der Hygienebehörde."
+  ],
+  "Projdeme dostupné výsledky, vybereme činnosti k doměření a připravíme protokoly pro kategorizaci.": [
+    "We will review your results, identify tasks that need further measurements and prepare reports for classification.",
+    "Wir prüfen die Ergebnisse, wählen die noch zu messenden Tätigkeiten aus und erstellen die Berichte für die Einstufung."
+  ],
+  "Sepište činnosti během charakteristické směny, jak dlouho trvají a čemu jsou při nich zaměstnanci vystaveni. Posouzení si domluvte včas, aby byly k dispozici potřebné protokoly.": [
+    "Describe a representative shift, how long each task takes and what employees are exposed to. Arrange an assessment early enough for the required reports to be ready.",
+    "Beschreiben Sie die Tätigkeiten einer typischen Schicht, deren Dauer und die Exposition der Beschäftigten. Vereinbaren Sie die Beurteilung rechtzeitig, damit die nötigen Berichte vorliegen."
+  ],
+  "Projdeme s Vámi průběh směny a navrhneme, která měření budete pro kategorizaci potřebovat.": [
+    "We will review the shift with you and suggest the measurements needed for classification.",
+    "Wir besprechen mit Ihnen den Schichtablauf und schlagen die für die Einstufung nötigen Messungen vor."
+  ],
+  "Domluvit měření hluku zařízení": [
+    "Arrange equipment noise measurements",
+    "Geräuschmessung an der Anlage vereinbaren"
+  ],
+  "Projdeme s Vámi, co se na pracovišti změnilo. Navrhneme, která měření doplnit a které dosavadní výsledky lze využít.": [
+    "We will review changes at your workplace with you and identify which measurements to add and which results you can reuse.",
+    "Wir besprechen mit Ihnen die Änderungen am Arbeitsplatz und klären, welche Messungen noch nötig und welche Ergebnisse weiterhin verwendbar sind."
+  ],
+  "Posoudit změnu pracoviště": [
+    "Assess a workplace change",
+    "Änderung am Arbeitsplatz beurteilen"
+  ],
+  "Ověřte, zda protokol odpovídá dnešní směně": [
+    "Check whether the report reflects the current shift",
+    "Prüfen Sie, ob der Bericht den heutigen Schichtablauf abbildet"
+  ],
+  "Porovnáme výsledky s dnešním provozem. Pokud některá činnost v protokolu chybí, navrhneme cílené doplnění.": [
+    "We will compare the results with current operations and recommend targeted measurements for any tasks missing from the report.",
+    "Wir vergleichen die Ergebnisse mit dem heutigen Betrieb und schlagen gezielte Ergänzungen für nicht erfasste Tätigkeiten vor."
+  ],
+  "Poslední protokol bez osobních údajů, případné rozhodnutí hygieny a přehled změn od měření.": [
+    "Latest report with personal details removed, any public health authority decision and changes since the measurement.",
+    "Letzter Messbericht ohne personenbezogene Daten, etwaiger Bescheid der Hygienebehörde und Übersicht der Änderungen seit der Messung."
+  ],
+  "Probrat stávající protokol": [
+    "Discuss an existing report",
+    "Vorhandenen Messbericht besprechen"
+  ],
+  "Probrat stávající pracoviště": [
+    "Discuss an existing workplace",
+    "Bestehenden Arbeitsplatz besprechen"
+  ],
+  "Protokol, popis profesí, přijatá opatření a případné dosavadní zařazení práce.": [
+    "Report, job descriptions, measures taken and any current work classification.",
+    "Messbericht, Tätigkeitsbeschreibungen, getroffene Maßnahmen und gegebenenfalls bisherige Einstufung."
+  ],
+  "Datum zahájení práce, přehled směn a pracovníků, hodnocení jednotlivých faktorů a protokoly.": [
+    "Work start date, shift and staffing details, assessments of individual factors and reports.",
+    "Beginn der Tätigkeit, Schicht- und Personalübersicht, Beurteilung der einzelnen Faktoren und Messberichte."
+  ],
+  "Prověříme dostupné podklady a doplníme chybějící měření pro kategorizaci.": [
+    "We will review your documents and perform any measurements still needed for classification.",
+    "Wir prüfen Ihre Unterlagen und ergänzen die für die Einstufung fehlenden Messungen."
+  ],
+  "Ověřit rozsah měření": [
+    "Check the scope of measurements",
+    "Messumfang prüfen"
+  ],
+  "Datum zahájení práce, přehled činností, dosavadní hodnocení a seznam chybějících podkladů.": [
+    "Work start date, task list, existing assessments and list of missing documents.",
+    "Beginn der Tätigkeit, Übersicht der Arbeitsgänge, bisherige Beurteilung und Liste fehlender Unterlagen."
+  ],
+  "Domluvit doplnění podkladů": [
+    "Arrange to complete the documentation",
+    "Ergänzung der Unterlagen vereinbaren"
+  ],
+  "Změříme dohodnuté faktory pracovního prostředí a předáme Vám protokoly k žádosti.": [
+    "We will measure the agreed workplace factors and provide the reports for your application.",
+    "Wir messen die vereinbarten Arbeitsplatzfaktoren und übergeben Ihnen die Berichte für den Antrag."
+  ],
+  "K oznámení přiložte příslušné protokoly podle § 38. Tento postup platí pro běžnou druhou kategorii, nikoli pro práci, o jejíž rizikovosti rozhodla hygiena.": [
+    "Attach the relevant reports under Section 38 to the notification. This procedure applies to the standard second category, not to work designated as hazardous by the public health authority.",
+    "Fügen Sie der Meldung die einschlägigen Berichte nach § 38 bei. Das gilt für die reguläre zweite Kategorie und nicht für Tätigkeiten, die die Hygienebehörde als risikobehaftet eingestuft hat."
+  ],
+  "V žádosti také navrhněte kategorii práce a přiložte příslušné protokoly podle § 38.": [
+    "Also propose a work category in the application and attach the relevant reports under Section 38.",
+    "Schlagen Sie im Antrag auch die Kategorie der Tätigkeit vor und fügen Sie die einschlägigen Berichte nach § 38 bei."
+  ],
+  "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí. K oznámení přiložte příslušné protokoly podle § 38. Tento postup platí pro běžnou druhou kategorii, nikoli pro práci, o jejíž rizikovosti rozhodla hygiena.": [
+    "Match each task to the available results and flag any gaps in the assessment. Start gathering missing documents now. If the deadline is close, discuss how to proceed directly with the public health authority. Attach the relevant reports under Section 38 to the notification. This procedure applies to the standard second category, not to work designated as hazardous by the public health authority.",
+    "Ordnen Sie jeder Tätigkeit die vorhandenen Ergebnisse zu und kennzeichnen Sie noch offene Punkte. Kümmern Sie sich umgehend um fehlende Unterlagen. Steht die Frist kurz bevor, besprechen Sie das Vorgehen direkt mit der Hygienebehörde. Fügen Sie der Meldung die einschlägigen Berichte nach § 38 bei. Das gilt für die reguläre zweite Kategorie und nicht für Tätigkeiten, die die Hygienebehörde als risikobehaftet eingestuft hat."
+  ],
+  "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí. V žádosti také navrhněte kategorii práce a přiložte příslušné protokoly podle § 38.": [
+    "Match each task to the available results and flag any gaps in the assessment. Start gathering missing documents now. If the deadline is close, discuss how to proceed directly with the public health authority. Also propose a work category in the application and attach the relevant reports under Section 38.",
+    "Ordnen Sie jeder Tätigkeit die vorhandenen Ergebnisse zu und kennzeichnen Sie noch offene Punkte. Kümmern Sie sich umgehend um fehlende Unterlagen. Steht die Frist kurz bevor, besprechen Sie das Vorgehen direkt mit der Hygienebehörde. Schlagen Sie im Antrag auch die Kategorie der Tätigkeit vor und fügen Sie die einschlägigen Berichte nach § 38 bei."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "src/app/[locale]/nastroje/pruvodce/annual.ts": [
+    "Pokud Vám po snížení vyšlo například 42 000 Kč, stále potřebujete znát výši před snížením. Podle konečné částky nelze povinnost podat přiznání určit."
+  ],
+  "src/app/[locale]/nastroje/pruvodce/brief.ts": [
+    "U každého zařízení rozlište tepelný příkon a výkon. Uveďte palivo, rok zahájení provozu a počet hodin chodu. U zálohy doplňte také zkušební běhy."
+  ],
+  "src/app/[locale]/nastroje/pruvodce/context.ts": [
+    "Vypište z výzvy požadované výsledky a dotčená místa. Pokud z ní není jasné, při jakém provozu měřit, ověřte to před objednáním s úřadem."
+  ],
+  "src/app/[locale]/nastroje/pruvodce/DutyGuide.tsx": [
+    "Tento odkaz na průvodce není platný"
+  ],
+  "src/app/[locale]/nastroje/pruvodce/journey.ts": [
+    "V běžném režimu zařaďte novou práci do 30 kalendářních dnů od zahájení jejího výkonu. Potom ji neprodleně oznamte příslušnému orgánu ochrany veřejného zdraví, zpravidla KHS."
+  ],
+  "src/app/[locale]/nastroje/pruvodce/results.ts": [
+    "V běžném režimu máte na zařazení nové práce do druhé kategorie 30 kalendářních dnů od zahájení jejího výkonu. Zařazení pak neprodleně oznamte příslušnému orgánu ochrany veřejného zdraví, zpravidla krajské hygienické stanici.",
+    "V běžném režimu máte od zahájení výkonu práce 30 kalendářních dnů na zařazení do druhé kategorie nebo na podání žádosti o zařazení do třetí či čtvrté kategorie. Druhou kategorii po zařazení neprodleně oznamte krajské hygienické stanici (KHS).",
+    "Pro kategorizaci se hodnotí hluk, kterému je pracovník vystaven při jednotlivých činnostech v průběhu směny. Hladina u jednoho stroje nemusí vystihnout jeho celou práci.",
+    "Pokud máte povinnost hlásit souhrnnou provozní evidenci, podáváte přes ISPOP údaje za předchozí kalendářní rok. U samotného chovu hospodářských zvířat platí výjimka.",
+    "U změn zákon rozlišuje například rozsah samotného navýšení, nové technologie a možnost významných negativních vlivů. Dřívější závěr pro původní záměr nemusí pokrýt novou variantu.",
+    "Přesný rozsah povinností zatím nelze určit. Pro výběr postupu je důležité, zda řešíte připravovaný projekt, běžný provoz, podnět z okolí nebo požadavek úřadu."
+  ],
+  "src/app/[locale]/nastroje/pruvodce/situations.ts": [
+    "Štítky kotlů, jmenovité tepelné příkony, paliva a zapojení spalinových cest."
+  ],
+  "src/app/[locale]/nastroje/pruvodce-plynovou-kotelnou/BoilerGuide.tsx": [
+    "Příkon",
+    "Povolení může stanovit vlastní podmínky. Nemusíte sem vkládat žádný dokument.",
+    "Ověřte, zda se příkony sčítají",
+    "Připravte jmenovité příkony jednotlivých zařízení a informace o odvodu spalin. Zařazení více zdrojů tento průvodce neposuzuje.",
+    "K zařazení potřebujete příkon",
+    "Příkon je mimo rozsah průvodce",
+    "Příkon neznám"
+  ],
+  "src/app/[locale]/nastroje/pruvodce-stacionarnim-zdrojem/UnlistedGuide.tsx": [
+    "Jaký je jmenovitý tepelný příkon v kW?",
+    "Zadejte příkon nebo zvolte, že jej neznáte."
+  ],
+  "src/lib/air-annex-eligibility.ts": [
+    "Jaký je celkový elektrický příkon této činnosti?"
+  ],
+  "src/lib/air-operator-rules.ts": [
+    "Jaký je celkový elektrický příkon této činnosti?",
+    "Podle zadaného nepřetržitého záznamu se uplatní výjimka z dodatečného sledování příkonu ventilátoru podle poznámky k bodu 5.",
+    "Ověřte nepřetržitý záznam průtoku nebo jiný důvod výjimky. Bez tohoto údaje nelze rozhodnout o záznamu příkonu ventilátoru.",
+    "Počítá se i platné integrované povolení, pokud se vztahuje na tento zdroj. Podaná žádost není povolení.",
+    "Nejdřív ověřte elektrický příkon",
+    "Položka zákona zařazuje tento příkon, ale část třetí vyhlášky se podle § 13 písm. k) na zdroje do 300 kW včetně nevztahuje.",
+    "Potřebujeme ověřit příkon a režim",
+    "Povolení, sčítání příkonů a režim větších spalovacích zdrojů posuďte individuálně.",
+    "Nelze vybrat spolehlivý limit nátěrové linky",
+    "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.",
+    "Příloha č. 19 má vlastní výčet technologií a výjimky. Zkontrolujte, zda Vaše povolení nevyžaduje sledování či jinou technickou podmínku.",
+    "jmenovitý tepelný příkon a palivo.",
+    "Pokud je zdroj účinně povolen jako záložní a nepřekračuje uvedený tříletý průměr, zjišťování se provádí výpočtem u látek, pro které povinnost vznikla podle § 6 odst. 1. Ověřte příkon, hodiny a povolení; režim zálohy neruší podmínky provozu."
+  ],
+  "src/lib/air-continuous-rules.ts": [
+    "Má alespoň jedno zařízení samostatný příkon 50 MW nebo více?",
+    "Použijte jmenovitý tepelný příkon zařízení, nikoli součet celé provozovny. Souhrnný režim se ověřuje zvlášť.",
+    "Doplňte příkon jednotlivé jednotky i rozhodný součet.",
+    "Pro plánovanou zálohu prověřte v řízení podmínky části B bodu 2. Z projektovaných hodin nelze výjimku pro konkrétní provoz potvrdit.",
+    "U potvrzené jednotky s příkonem alespoň 50 MW se provádí kontinuální měření zejména NOₓ a CO.",
+    "U potvrzené skupiny s příkonem alespoň 100 MW se podle bodu 1.2 provádí kontinuální měření zejména NOₓ a CO."
+  ],
+  "src/lib/air-permit-checklist.ts": [
+    "Zadaný malý plynový nebo potvrzený záložní zdroj odpovídá výjimce podle § 11 odst. 7. Zkontrolujte palivo, příkon a účel v dokumentaci."
+  ],
+  "src/lib/air-permit-context.ts": [
+    "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích."
+  ],
+  "src/lib/air-source-codes.ts": [
+    "Broušení kovů nebo plastů s celkovým elektrickým příkonem 100 kW a více",
+    "Svařování kovových materiálů s celkovým elektrickým příkonem 1 000 kW a více"
+  ],
+  "src/lib/air-special-2027.ts": [
+    "U látky s emisním stropem zjišťujte emise postupem z rozhodnutí. Z množství v tunách za rok nelze odvodit koncentraci v mg/m³ ani interval měření."
+  ],
+  "src/lib/air-unlisted-source.ts": [
+    "Doplňující pravidla při malém příkonu",
+    "Ověřte příkon a zařazení zdroje"
+  ],
+  "src/lib/stationary-source-guide.ts": [
+    "Jaký je celkový elektrický příkon této technologie?",
+    "Připravte typ zařízení, palivo, jmenovitý tepelný příkon, provozní hodiny a způsob odvodu spalin."
+  ]
+}

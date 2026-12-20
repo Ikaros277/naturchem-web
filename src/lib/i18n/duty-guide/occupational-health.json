@@ -1,0 +1,286 @@
+{
+  "Druhá riziková kategorie (2R)": [
+    "Second category with hazardous status (2R)",
+    "Zweite Kategorie mit Risikostatus (2R)"
+  ],
+  "Zjistěte, pro které práce a faktory platí rizikový režim": [
+    "Check which jobs and factors carry hazardous status",
+    "Betroffene Tätigkeiten und Risikofaktoren ermitteln"
+  ],
+  "U práce ve druhé kategorii může o rizikovosti rozhodnout příslušný orgán ochrany veřejného zdraví nebo ji stanoví zvláštní předpis. Samotný údaj „2“ v protokolu o jednom faktoru režim celé práce neurčuje.": [
+    "The competent public health authority or a special regulation may designate second-category work as hazardous. A “2” in a report on a single factor does not establish the status of the entire job.",
+    "Bei Tätigkeiten der zweiten Kategorie kann die zuständige Gesundheitsschutzbehörde oder eine besondere Vorschrift den Risikostatus festlegen. Eine „2“ im Bericht zu einem einzelnen Faktor bestimmt noch nicht den Status der gesamten Tätigkeit."
+  ],
+  "Vycházejte z rozhodnutí nebo příslušného předpisu. Veďte u zaměstnanců evidenci rizikových prací podle § 40. Ověřte termíny kontrolních měření a s poskytovatelem pracovnělékařských služeb projděte režim prohlídek. Pokud se podmínky mění a změna má vliv na zařazení, bezodkladně předložte žádost příslušnému orgánu ochrany veřejného zdraví.": [
+    "Follow the decision or applicable regulation. Keep employee records of hazardous work under Section 40. Check the dates for follow-up measurements and discuss medical examinations with your occupational health provider. If changed conditions affect classification, apply to the competent public health authority without delay.",
+    "Richten Sie sich nach dem Bescheid oder der einschlägigen Vorschrift. Führen Sie für die Beschäftigten Aufzeichnungen über Risikotätigkeiten nach § 40. Prüfen Sie die Kontrollmesstermine und klären Sie die Untersuchungen mit dem arbeitsmedizinischen Dienst. Wirken sich geänderte Bedingungen auf die Einstufung aus, stellen Sie unverzüglich einen Antrag bei der zuständigen Gesundheitsschutzbehörde."
+  ],
+  "Pro první kategorii se běžné oznámení nepodává": [
+    "No routine notification is required for the first category",
+    "Keine reguläre Meldung für die erste Kategorie"
+  ],
+  "Práce v první kategorii": [
+    "First-category work",
+    "Tätigkeiten der ersten Kategorie"
+  ],
+  "Pokud jste posoudili všechny rozhodující faktory a práce nespadá do vyšší kategorie, považuje se za práci kategorie první. Nadále vyhodnocujte rizika a chraňte zaměstnance.": [
+    "If you have assessed all relevant factors and the work falls into no higher category, it is treated as first-category work. Continue to assess risks and protect employees.",
+    "Sind alle maßgeblichen Faktoren beurteilt und fällt die Tätigkeit in keine höhere Kategorie, gilt sie als Tätigkeit der ersten Kategorie. Beurteilen Sie weiterhin die Gefährdungen und schützen Sie die Beschäftigten."
+  ],
+  "Uložte podklady k hodnocení. Při změně technologie, používaných látek nebo délky expozice se k němu vraťte.": [
+    "Keep the assessment records. Review them if the process, substances or exposure times change.",
+    "Bewahren Sie die Beurteilungsunterlagen auf. Prüfen Sie diese bei Änderungen des Verfahrens, der Stoffe oder der Expositionsdauer erneut."
+  ],
+  "Jestliže hodnocení odpovídá provozu a žádný rozhodující faktor nechybí, kvůli samotnému oznámení další měření neobjednávejte.": [
+    "If the assessment reflects actual operations and covers every relevant factor, there is no need to order another measurement just for notification purposes.",
+    "Entspricht die Beurteilung den tatsächlichen Bedingungen und erfasst sie alle maßgeblichen Faktoren, brauchen Sie allein für eine Meldung keine weitere Messung zu beauftragen."
+  ],
+  "Porovnejte tepelnou zátěž před změnou a po ní": [
+    "Compare heat stress before and after the change",
+    "Wärmebelastung vor und nach der Änderung vergleichen"
+  ],
+  "Přehodnocení po změně práce v horku": [
+    "Reassessing work in hot conditions",
+    "Erneute Beurteilung der Arbeit bei Hitze"
+  ],
+  "Po změně technologie, fyzické náročnosti nebo délky práce u zdroje tepla mohou původní výsledky popisovat jiné podmínky, než jaké mají zaměstnanci dnes.": [
+    "Earlier results may no longer reflect employees’ exposure if the process, physical demands or time spent near a heat source have changed.",
+    "Nach Änderungen des Verfahrens, der körperlichen Belastung oder der Arbeitsdauer an einer Wärmequelle bilden frühere Ergebnisse die heutigen Bedingungen möglicherweise nicht mehr ab."
+  ],
+  "Projdeme s Vámi změny práce a zdrojů tepla. Podle dostupných podkladů navrhneme, co potřebujete změřit.": [
+    "We will review changes to tasks and heat sources with you and use existing records to identify the measurements you need.",
+    "Wir besprechen mit Ihnen die Änderungen bei Tätigkeiten und Wärmequellen und schlagen anhand der Unterlagen die nötigen Messungen vor."
+  ],
+  "Datum změny, původní a nový průběh směny, případné dřívější protokoly a rozhodnutí.": [
+    "Date of the change, previous and current shift patterns, any earlier reports and decisions.",
+    "Datum der Änderung, früherer und heutiger Schichtablauf sowie etwaige frühere Messberichte und Bescheide."
+  ],
+  "Porovnejte stav před změnou a po ní. Ověřte, zda se změnila expozice a je nutné upravit opatření nebo kategorizaci. Pokud má změna vliv na zařazení do druhé rizikové, třetí nebo čtvrté kategorie, podejte bezodkladně žádost příslušnému orgánu ochrany veřejného zdraví.": [
+    "Compare conditions before and after the change. Check whether exposure has changed and safeguards or classification need updating. If the change affects the second category with hazardous status or the third or fourth category, apply to the competent public health authority without delay.",
+    "Vergleichen Sie die Bedingungen vor und nach der Änderung. Prüfen Sie, ob sich die Exposition geändert hat und Schutzmaßnahmen oder Einstufung anzupassen sind. Betrifft die Änderung die Einstufung in die zweite Kategorie mit Risikostatus oder in die dritte oder vierte Kategorie, stellen Sie unverzüglich einen Antrag bei der zuständigen Gesundheitsschutzbehörde."
+  ],
+  "Ve výzvě označte požadované prostory, podmínky zkoušky a termín doložení. Mezi měřením a odevzdáním nechte čas na zpracování protokolu.": [
+    "Mark the rooms, test conditions and submission deadline in the notice. Allow time between testing and submission to prepare the report.",
+    "Markieren Sie in der Aufforderung die betreffenden Räume, Prüfbedingungen und die Vorlagefrist. Planen Sie zwischen Messung und Abgabe Zeit für den Bericht ein."
+  ],
+  "Rozhodnutí, označení prací a faktorů, přehled změn a poslední protokoly. Osobní evidenci zaměstnanců nám neposílejte.": [
+    "Decision, jobs and factors concerned, changes and latest reports. Do not send us personal employee records.",
+    "Bescheid, betroffene Tätigkeiten und Faktoren, Übersicht der Änderungen und letzte Messberichte. Schicken Sie uns keine personenbezogenen Aufzeichnungen über Beschäftigte."
+  ],
+  "Podle rozhodujících faktorů domluvíme potřebná měření a připravíme podklady pro hygienickou stanici.": [
+    "We will arrange the measurements for the relevant factors and prepare the documents for the public health authority.",
+    "Wir vereinbaren die nötigen Messungen für die maßgeblichen Faktoren und erstellen die Unterlagen für die Hygienebehörde."
+  ],
+  "Osvětlení posuzujte přímo v místě práce": [
+    "Assess lighting where the work takes place",
+    "Beleuchtung direkt am Arbeitsort beurteilen"
+  ],
+  "Změříme umělé osvětlení tam, kde zaměstnanci pracují, a předáme Vám protokol s výsledky.": [
+    "We will measure electric lighting where employees work and provide a report with the results.",
+    "Wir messen die elektrische Beleuchtung an den Arbeitsplätzen und übergeben Ihnen einen Bericht mit den Ergebnissen."
+  ],
+  "Osvětlení pracovních míst": [
+    "Workstation lighting",
+    "Beleuchtung der Arbeitsplätze"
+  ],
+  "Pro posouzení osvětlení rozhoduje skutečný zrakový úkol. Montáž drobných dílů vyžaduje jiné podmínky než pohyb po chodbě. Samotná osvětlenost neurčuje kategorii práce pro zrakovou zátěž.": [
+    "The actual visual task determines the lighting requirements. Assembling small parts calls for different conditions from walking along a corridor. Illuminance alone does not determine the work category for visual strain.",
+    "Entscheidend ist die tatsächliche Sehaufgabe. Die Montage kleiner Teile stellt andere Anforderungen als das Gehen im Flur. Aus der Beleuchtungsstärke allein ergibt sich keine Einstufung der Tätigkeit nach visueller Belastung."
+  ],
+  "Vyznačte místa práce, roviny úkonů a provozní režimy svítidel. Odlište umělé osvětlení od požadavku na denní světlo.": [
+    "Mark the work areas, task planes and lighting modes. Distinguish electric lighting from daylight requirements.",
+    "Kennzeichnen Sie Arbeitsbereiche, Arbeitsebenen und Schaltzustände der Leuchten. Unterscheiden Sie elektrische Beleuchtung und Anforderungen an das Tageslicht."
+  ],
+  "Plánek místností, popis práce, druh osvětlení a účel protokolu.": [
+    "Room plan, task description, lighting type and purpose of the report.",
+    "Raumplan, Tätigkeitsbeschreibung, Beleuchtungsart und Zweck des Berichts."
+  ],
+  "Osvětlení venkovního pracoviště": [
+    "Outdoor workplace lighting",
+    "Beleuchtung von Arbeitsplätzen im Freien"
+  ],
+  "Vyznačte, kde lidé pracují a kudy se pohybují": [
+    "Mark work areas and walking routes",
+    "Arbeitsbereiche und Gehwege einzeichnen"
+  ],
+  "Na nakládací rampě potřebují lidé dobře vidět na štítky i na cestu mezi vozidly. Uveďte, kde čtou drobný tisk, kde manipulují s nákladem a kudy procházejí.": [
+    "On a loading dock, workers need to read labels and see the route between vehicles. Mark where they read small print, handle loads and walk.",
+    "An einer Laderampe müssen Beschäftigte Etiketten lesen und die Wege zwischen den Fahrzeugen erkennen können. Kennzeichnen Sie, wo sie Kleingedrucktes lesen, Lasten bewegen und entlanggehen."
+  ],
+  "Zakreslete nakládací místa, trasy a překážky, které stíní svítidlům. Domluvte termín za tmy při běžném nastavení osvětlení. Uveďte, pokud se část světel v noci vypíná.": [
+    "Mark loading areas, routes and obstructions that block light. Arrange a visit after dark with the usual lighting settings. Note which lights are switched off at night.",
+    "Zeichnen Sie Ladestellen, Verkehrswege und Hindernisse ein, die Licht abschirmen. Vereinbaren Sie eine Messung bei Dunkelheit mit der üblichen Beleuchtung. Geben Sie an, welche Leuchten nachts abgeschaltet werden."
+  ],
+  "Situaci areálu, provozní dobu a projekt osvětlení, případně požadavek úřadu.": [
+    "Site plan, operating hours, lighting design and any request from the authority.",
+    "Lageplan, Betriebszeiten, Beleuchtungsplanung und etwaige behördliche Aufforderung."
+  ],
+  "Změříme umělé osvětlení na venkovních pracovištích a zpracujeme protokol.": [
+    "We will measure electric lighting at outdoor workplaces and prepare a report.",
+    "Wir messen die elektrische Beleuchtung an Arbeitsplätzen im Freien und erstellen einen Messbericht."
+  ],
+  "Probrat výsledek měření": [
+    "Discuss a measurement result",
+    "Messergebnis besprechen"
+  ],
+  "Popis směny, výsledky hodnocení, datum a přijatá opatření.": [
+    "Shift description, assessment results, date and measures taken.",
+    "Schichtbeschreibung, Beurteilungsergebnisse, Datum und getroffene Maßnahmen."
+  ],
+  "Popište novou operaci, používané materiály a ochranná opatření. Porovnejte stav před změnou a po ní. Ověřte, zda se změnila expozice a je nutné upravit opatření nebo kategorizaci. Pokud má změna vliv na zařazení do druhé rizikové, třetí nebo čtvrté kategorie, podejte bezodkladně žádost příslušnému orgánu ochrany veřejného zdraví.": [
+    "Describe the new task, materials and protective measures. Compare conditions before and after the change. Check whether exposure has changed and safeguards or classification need updating. If the change affects the second category with hazardous status or the third or fourth category, apply to the competent public health authority without delay.",
+    "Beschreiben Sie den neuen Arbeitsgang, die Materialien und die Schutzmaßnahmen. Vergleichen Sie die Bedingungen vor und nach der Änderung. Prüfen Sie, ob sich die Exposition geändert hat und Schutzmaßnahmen oder Einstufung anzupassen sind. Betrifft die Änderung die Einstufung in die zweite Kategorie mit Risikostatus oder in die dritte oder vierte Kategorie, stellen Sie unverzüglich einen Antrag bei der zuständigen Gesundheitsschutzbehörde."
+  ],
+  "U každého stanoviště zapište původní a současnou dobu práce v průběhu směny. Porovnejte stav před změnou a po ní. Ověřte, zda se změnila expozice a je nutné upravit opatření nebo kategorizaci. Pokud má změna vliv na zařazení do druhé rizikové, třetí nebo čtvrté kategorie, podejte bezodkladně žádost příslušnému orgánu ochrany veřejného zdraví.": [
+    "For each workstation, note how much time employees spent there per shift before and after the change. Compare conditions before and after the change. Check whether exposure has changed and safeguards or classification need updating. If the change affects the second category with hazardous status or the third or fourth category, apply to the competent public health authority without delay.",
+    "Erfassen Sie für jeden Arbeitsplatz die frühere und heutige Arbeitsdauer je Schicht. Vergleichen Sie die Bedingungen vor und nach der Änderung. Prüfen Sie, ob sich die Exposition geändert hat und Schutzmaßnahmen oder Einstufung anzupassen sind. Betrifft die Änderung die Einstufung in die zweite Kategorie mit Risikostatus oder in die dritte oder vierte Kategorie, stellen Sie unverzüglich einen Antrag bei der zuständigen Gesundheitsschutzbehörde."
+  ],
+  "Další faktory pracovních podmínek": [
+    "Other workplace factors",
+    "Weitere Arbeitsplatzfaktoren"
+  ],
+  "Určete faktor, který je pro práci rozhodující": [
+    "Identify the factor that determines the assessment",
+    "Maßgeblichen Faktor für die Tätigkeit ermitteln"
+  ],
+  "Například zraková zátěž a osvětlení jsou dvě odlišné otázky. Samotná hodnota osvětlenosti neurčí kategorii práce z hlediska zrakové zátěže.": [
+    "Visual strain and lighting are separate issues. Illuminance alone does not determine the category of work for visual strain.",
+    "Visuelle Belastung und Beleuchtung sind getrennt zu beurteilen. Die Beleuchtungsstärke allein bestimmt nicht die Kategorie der Tätigkeit hinsichtlich der visuellen Belastung."
+  ],
+  "Sepište pracovní úkony, jejich četnost a trvání. Podle kritérií vyhlášky o kategorizaci prací určete, který faktor se na práci vztahuje. Nejasný rozsah hodnocení proberte s hygienickou stanicí.": [
+    "List tasks, frequency and duration. Use the criteria in the Czech decree on work classification to identify the relevant factor. If the assessment scope is unclear, discuss it with the public health authority.",
+    "Erfassen Sie die Tätigkeiten, ihre Häufigkeit und Dauer. Bestimmen Sie den zutreffenden Faktor anhand der tschechischen Verordnung zur Einstufung von Tätigkeiten. Klären Sie offene Fragen zum Beurteilungsumfang mit der Hygienebehörde."
+  ],
+  "Popis směny a pracoviště, dostupná hodnocení a případný požadavek úřadu.": [
+    "Shift and workplace description, available assessments and any request from the authority.",
+    "Beschreibung der Schicht und des Arbeitsplatzes, vorhandene Beurteilungen und etwaige behördliche Aufforderung."
+  ],
+  "Ověřte, zda potřebujete specializované posouzení. Rozsah měření s Vámi můžeme upřesnit podle konkrétního faktoru.": [
+    "Check whether specialist assessment is required. We can help define the measurement scope for the factor in question.",
+    "Prüfen Sie, ob eine spezielle Beurteilung erforderlich ist. Wir können mit Ihnen den Messumfang für den betreffenden Faktor klären."
+  ],
+  "Rozsah hodnocení pracovních podmínek": [
+    "Scope of the workplace assessment",
+    "Umfang der Arbeitsplatzbeurteilung"
+  ],
+  "Omezte působení tepla už během směny": [
+    "Reduce heat exposure during the shift",
+    "Wärmeeinwirkung bereits während der Schicht begrenzen"
+  ],
+  "Změříme tepelnou zátěž a připravíme podklady pro nastavení práce a přestávek.": [
+    "We will measure heat stress and provide the data needed to plan work periods and breaks.",
+    "Wir messen die Wärmebelastung und erstellen die Grundlagen für die Planung der Arbeitszeiten und Pausen."
+  ],
+  "Pracovní režim v horku": [
+    "Work schedules in hot conditions",
+    "Arbeitsablauf bei Hitze"
+  ],
+  "Zaměstnavatel musí vyhodnotit riziko a chránit zaměstnance. Potřeba přestávek, úpravy doby práce a ochranných nápojů závisí na podmínkách a pracovní zátěži.": [
+    "The employer must assess the risks and protect employees. The need for breaks, changes to working time and protective drinks depends on the conditions and workload.",
+    "Der Arbeitgeber muss die Gefährdungen beurteilen und die Beschäftigten schützen. Ob Pausen, angepasste Arbeitszeiten oder Schutzgetränke erforderlich sind, hängt von den Bedingungen und der Arbeitsbelastung ab."
+  ],
+  "Prověřte možnosti omezit sálání, střídat pracovní místa a zajistit odpočinek v chladnějším prostředí. Při akutním přehřívání řešte ochranu pracovníků ihned.": [
+    "Check whether you can reduce radiant heat, rotate staff between workstations and provide a cooler rest area. Take immediate protective action if workers are overheating.",
+    "Prüfen Sie, wie sich Strahlungswärme begrenzen, Arbeitsplätze wechseln und Erholung in einem kühleren Bereich ermöglichen lassen. Schützen Sie die Beschäftigten bei akuter Überhitzung sofort."
+  ],
+  "Vyberte pracovní místa a dobu, kdy podmínky potřebujete ověřit": [
+    "Choose the workstations and times to assess",
+    "Arbeitsplätze und Messzeiten auswählen"
+  ],
+  "Mikroklima pracovního místa": [
+    "Workplace microclimate",
+    "Mikroklima am Arbeitsplatz"
+  ],
+  "Pro hodnocení podmínek potřebujete znát druh práce i režim větrání. Stejné teplotě může odpovídat jiná zátěž při práci vsedě než při ruční manipulaci.": [
+    "Consider both the type of work and how the space is ventilated. At the same temperature, seated work and manual handling can place different demands on the body.",
+    "Berücksichtigen Sie die Tätigkeit und die Art der Lüftung. Bei gleicher Temperatur kann die Belastung bei sitzender Arbeit anders ausfallen als beim Bewegen von Lasten."
+  ],
+  "Vyznačte, kde lidé sedí nebo stojí, jak dlouho tam pracují a jak se prostor větrá či vytápí. Pokud se potíže objevují jen někdy, poznamenejte si čas a nastavení zařízení v tu chvíli.": [
+    "Mark where employees sit or stand, how long they work there and how the area is ventilated or heated. For intermittent problems, record the time and equipment settings when they occur.",
+    "Markieren Sie, wo Beschäftigte sitzen oder stehen, wie lange sie dort arbeiten und wie der Bereich belüftet oder beheizt wird. Bei zeitweisen Problemen notieren Sie Uhrzeit und Geräteeinstellungen zum betreffenden Zeitpunkt."
+  ],
+  "Plánek, profese, pracovní doba, způsob vytápění a větrání.": [
+    "Floor plan, job roles, working hours, heating and ventilation arrangements.",
+    "Grundriss, Tätigkeiten, Arbeitszeiten, Heizung und Lüftung."
+  ],
+  "Změříme teplotu, vlhkost a rychlost proudění vzduchu na vybraných pracovních místech.": [
+    "We will measure temperature, humidity and air velocity at selected workstations.",
+    "Wir messen Temperatur, Luftfeuchtigkeit und Luftgeschwindigkeit an ausgewählten Arbeitsplätzen."
+  ],
+  "Doplnění podkladů pro hygienu": [
+    "Additional evidence for the public health authority",
+    "Ergänzende Unterlagen für die Hygienebehörde"
+  ],
+  "Porovnejte výzvu s rozsahem původního měření": [
+    "Compare the request with the scope of the original tests",
+    "Aufforderung mit dem bisherigen Messumfang vergleichen"
+  ],
+  "Dva lidé se stejnou profesí mohou pracovat na odlišných strojích. Důležité je, koho a kterou směnu protokol skutečně popisuje.": [
+    "Two employees with the same job title may operate different machines. Identify whose working conditions and which shift the report describes.",
+    "Zwei Beschäftigte mit derselben Berufsbezeichnung können an unterschiedlichen Maschinen arbeiten. Prüfen Sie, wessen Arbeitsbedingungen und welche Schicht der Bericht beschreibt."
+  ],
+  "Ke každému požadavku označte stránku protokolu, kde je výsledek uvedený. Poznamenejte si, co se od měření změnilo. Pokud výzva žádá nové měření, ověřte jeho rozsah a termín přímo s KHS.": [
+    "For each requirement, note the report page showing the result. List changes since testing. If new tests are requested, confirm the scope and deadline with the regional public health authority (KHS).",
+    "Ordnen Sie jeder Anforderung die Berichtsseite mit dem Ergebnis zu. Notieren Sie Änderungen seit der Messung. Verlangt die Behörde eine neue Messung, klären Sie Umfang und Termin direkt mit der regionalen Hygienebehörde (KHS)."
+  ],
+  "Požadovaná část výzvy bez osobních údajů, původní protokol a dnešní rozpis činností ve směně.": [
+    "Relevant extract from the request without personal data, original report and current shift tasks.",
+    "Betreffender Auszug aus der Aufforderung ohne personenbezogene Daten, ursprünglicher Bericht und aktueller Tätigkeitsplan der Schicht."
+  ],
+  "Porovnáme požadavek s protokolem a navrhneme, která pracoviště nebo úkony doměřit.": [
+    "We will compare the request with the report and identify the tasks or workstations that need further testing.",
+    "Wir vergleichen die Aufforderung mit dem Bericht und schlagen vor, an welchen Arbeitsplätzen oder bei welchen Tätigkeiten ergänzende Messungen nötig sind."
+  ],
+  "Probrat doplnění protokolu": [
+    "Discuss additions to the report",
+    "Ergänzung des Messberichts besprechen"
+  ],
+  "Výsledky měření na pracovišti": [
+    "Workplace measurement results",
+    "Messergebnisse am Arbeitsplatz"
+  ],
+  "Najděte v protokolu svou profesi, činnost a dobu měření": [
+    "Find your job, task and measurement period in the report",
+    "Beruf, Tätigkeit und Messzeitraum im Bericht finden"
+  ],
+  "Výsledek pro jednu operaci může popisovat jen část směny. Zkontrolujte, ke které době se vztahuje závěr protokolu.": [
+    "A result for a single task may cover only part of the shift. Check the period covered by the report’s conclusion.",
+    "Das Ergebnis für einen Arbeitsgang kann nur einen Teil der Schicht abbilden. Prüfen Sie, auf welchen Zeitraum sich die Schlussfolgerung im Bericht bezieht."
+  ],
+  "Porovnejte popsanou směnu se skutečnou prací. Například u broušení zjistěte, zda se hodnocení týká samotného broušení, nebo zahrnuje i přípravu materiálu a úklid. Nejasný řádek si nejprve nechte vysvětlit zpracovatelem.": [
+    "Compare the shift described with actual work. For grinding, for example, check whether the assessment covers grinding alone or also material preparation and cleaning. Ask the report author to explain any unclear entries.",
+    "Vergleichen Sie die beschriebene Schicht mit der tatsächlichen Arbeit. Prüfen Sie beim Schleifen zum Beispiel, ob auch Materialvorbereitung und Reinigung erfasst sind. Lassen Sie sich unklare Angaben zunächst vom Verfasser des Berichts erläutern."
+  ],
+  "Označení měřeného faktoru, číslo tabulky, posuzovanou dobu a popis činnosti bez jmen pracovníků.": [
+    "Factor measured, table number, assessment period and task description without employee names.",
+    "Messfaktor, Tabellennummer, Beurteilungszeitraum und Tätigkeitsbeschreibung ohne Namen der Beschäftigten."
+  ],
+  "Vysvětlíme výsledky našeho měření. Pokud se podmínky změnily, probereme s Vámi, zda původní rozsah ještě odpovídá práci.": [
+    "We will explain our results. If conditions have changed, we can check whether the original scope still reflects the work.",
+    "Wir erläutern unsere Messergebnisse. Bei geänderten Bedingungen prüfen wir mit Ihnen, ob der ursprüngliche Messumfang die Arbeit noch abbildet."
+  ],
+  "Podmínky na Vašem pracovišti": [
+    "Conditions at your workplace",
+    "Bedingungen an Ihrem Arbeitsplatz"
+  ],
+  "Popište vedoucímu, při které práci a kdy potíže vznikají": [
+    "Tell your supervisor when the problem occurs and during which task",
+    "Der Führungskraft Tätigkeit und Zeitpunkt der Beschwerden schildern"
+  ],
+  "Pro posouzení je užitečnější konkrétní situace než odhad hodnoty hluku, teploty nebo prašnosti. Hodnocení pracovních rizik řeší zaměstnavatel.": [
+    "A specific example is more useful than an estimate of noise, temperature or dust levels. The employer is responsible for assessing occupational risks.",
+    "Ein konkretes Beispiel hilft mehr als eine Schätzung von Lärm, Temperatur oder Staubbelastung. Der Arbeitgeber ist für die Beurteilung der Gefährdungen zuständig."
+  ],
+  "Uveďte místo, činnost, dobu trvání a co se v provozu změnilo. Zeptejte se, zda už zaměstnavatel podmínky při této činnosti hodnotil a jaká opatření pro ni platí.": [
+    "Describe the location, task, duration and any changes at work. Ask whether the employer has assessed conditions during this task and which safeguards apply.",
+    "Beschreiben Sie Ort, Tätigkeit, Dauer und Veränderungen im Betrieb. Fragen Sie, ob der Arbeitgeber die Bedingungen bei dieser Tätigkeit bereits beurteilt hat und welche Schutzmaßnahmen gelten."
+  ],
+  "Popis běžné směny a konkrétní příklad, třeba odkdy po přesunu stolu fouká vzduch přímo na pracovní místo.": [
+    "Describe a typical shift and give an example, such as a draught blowing directly onto your workstation since your desk was moved.",
+    "Beschreiben Sie eine typische Schicht und nennen Sie ein Beispiel, etwa seit wann nach dem Umstellen des Tisches Zugluft direkt am Arbeitsplatz spürbar ist."
+  ],
+  "Obraťte se na vedoucího nebo na osobu, která ve firmě řeší bezpečnost práce. Soukromé měření si kvůli prvnímu upozornění objednávat nemusíte.": [
+    "Contact your supervisor or the person responsible for occupational safety. You do not need to commission a private measurement to raise the issue.",
+    "Wenden Sie sich an Ihre Führungskraft oder an die für Arbeitssicherheit zuständige Person. Für den ersten Hinweis brauchen Sie keine private Messung zu beauftragen."
+  ]
+}

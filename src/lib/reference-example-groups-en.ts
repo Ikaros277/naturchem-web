@@ -11,33 +11,39 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise"]
   },
   {
+    id: "osvetleni",
+    title: "Lighting and occupancy approval",
+    intro: "Measurements in new production halls, shops and warehouses.",
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady"]
+  },
+  {
     id: "pracovni-prostredi",
     title: "Workplace environment measurements",
     intro: "Production halls, welding shops and workplace exposure — supporting documentation for KHS and job categorisation.",
-    exampleIds: ["hala-pp", "svarovna-pp"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
   },
   {
     id: "hluk-akustika",
     title: "Noise and acoustics",
     intro: "Outdoor units, HVAC and technology near residential areas — measurements and noise studies.",
-    exampleIds: ["tcp-hluk", "vzt-hluk-studie"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie"]
   },
   {
     id: "studie-posudky",
     title: "Studies and expert reports",
     intro: "Dispersion, noise and combined assessment of projects before permitting proceedings.",
-    exampleIds: ["rozptyl-kotelna", "kompost-studie"]
+    exampleIds: ["rozptyl-recyklace", "terenni-upravy-studie", "rozptyl-kotelna", "kompost-studie"]
   },
   {
     id: "eia-povolovani",
     title: "EIA and permitting",
     intro: "Industrial and agricultural projects and technology changes — notifications and annexes for authorities.",
-    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi"]
+    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator"]
   },
   {
     id: "evidence-dokumentace",
     title: "Records and operating documentation",
     intro: "ISPOP, GHG and operating rules when capacity or operational obligations change.",
-    exampleIds: ["provozni-rad-odpady", "ispop-vice", "ghg-overovani"]
+    exampleIds: ["ispop-vice", "ispop-kotelna-obce", "provozni-rad-odpady", "ghg-overovani", "bezpecnostni-listy-smesi", "chemie-lepidla"]
   }
 ];

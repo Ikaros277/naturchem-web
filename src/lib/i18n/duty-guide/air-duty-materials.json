@@ -1,0 +1,598 @@
+{
+  "Kontinuální měření: Oxid siřičitý (SO₂)": [
+    "Continuous measurement: sulphur dioxide (SO₂)",
+    "Kontinuierliche Messung: Schwefeldioxid (SO₂)"
+  ],
+  "Jaké je konkrétní palivo?": [
+    "Which fuel exactly?",
+    "Welcher Brennstoff genau?"
+  ],
+  "Posuzujeme jediné palivo, nikoli směs.": [
+    "Assess one fuel, not a blend.",
+    "Ein Brennstoff, kein Gemisch."
+  ],
+  "Bioplyn mimo skládkový plyn": [
+    "Biogas other than landfill gas",
+    "Biogas außer Deponiegas"
+  ],
+  "Jiný plyn mimo zemní, skládkový a nízkovýhřevný hutní": [
+    "Other gas excluding natural gas, landfill gas and low-calorific metallurgical gas",
+    "Sonstiges Gas außer Erdgas, Deponiegas und heizwertarmem Hüttengas"
+  ],
+  "Těžký topný olej": [
+    "Heavy fuel oil",
+    "Schweres Heizöl"
+  ],
+  "Skládkový plyn": [
+    "Landfill gas",
+    "Deponiegas"
+  ],
+  "Doplňte příkon jednotlivé jednotky i rozhodný součet.": [
+    "Enter the unit input and the applicable total.",
+    "Eingangsleistung der Einheit und maßgebliche Summe angeben."
+  ],
+  "50 mg/m³": [
+    "50 mg/m³",
+    "50 mg/m³"
+  ],
+  "VOCꜰ": [
+    "VOCꜰ",
+    "VOCꜰ"
+  ],
+  "Emise neodváděné výduchem": [
+    "Emissions not discharged via an outlet",
+    "Nicht über einen Auslass abgeleitete Emissionen"
+  ],
+  "20 %": [
+    "20 %",
+    "20 %"
+  ],
+  "Samostatná bilance fugitivních emisí.": [
+    "Separate fugitive emission balance.",
+    "Gesonderte Bilanz diffuser Emissionen."
+  ],
+  "Režim záložního zdroje podle § 6 odst. 8": [
+    "Standby source under Section 6(8)",
+    "Reservequelle nach § 6 Abs. 8"
+  ],
+  "Jakou technologii používáte?": [
+    "Which technology do you use?",
+    "Welche Technik verwenden Sie?"
+  ],
+  "Vyberte zařízení podle technického listu.": [
+    "Select the equipment from the data sheet.",
+    "Wählen Sie das Gerät laut Datenblatt."
+  ],
+  "Nevím, potřebuji ověřit způsob měření": [
+    "Unsure, I need to check the method",
+    "Unklar, ich muss das Messverfahren prüfen"
+  ],
+  "TOC 50 mg/m³ · VOCF 20 %": [
+    "TOC 50 mg/m³ · VOCF 20 %",
+    "TOC 50 mg/m³ · VOCF 20 %"
+  ],
+  "TOC 50 mg/m³, fugitivní VOC 25 %": [
+    "TOC 50 mg/m³, fugitive VOC 25 %",
+    "TOC 50 mg/m³, diffuse VOC 25 %"
+  ],
+  "Způsob měření": [
+    "Measurement method",
+    "Messverfahren"
+  ],
+  "Rozhoduje konkrétní výduch a rozsah měření": [
+    "The outlet and measurement scope matter",
+    "Auslass und Messumfang sind maßgeblich"
+  ],
+  "Příloha č. 8": [
+    "Annex 8",
+    "Anlage 8"
+  ],
+  "Zařazení má jiný práh než emisní limit": [
+    "Classification and limit thresholds differ",
+    "Einstufungs- und Grenzwertschwellen unterscheiden sich"
+  ],
+  "Které pevné palivo spalujete?": [
+    "Which solid fuel do you burn?",
+    "Welchen Festbrennstoff verwenden Sie?"
+  ],
+  "Jiné pevné palivo než biomasa": [
+    "Solid fuel other than biomass",
+    "Festbrennstoff außer Biomasse"
+  ],
+  "Pouze dřevní biomasa": [
+    "Woody biomass only",
+    "Nur holzartige Biomasse"
+  ],
+  "Sláma": [
+    "Straw",
+    "Stroh"
+  ],
+  "Jiná biomasa": [
+    "Other biomass",
+    "Andere Biomasse"
+  ],
+  "Parametr podle tabulky: tlaková ztráta filtru": [
+    "Table parameter: filter pressure drop",
+    "Tabellenparameter: Druckverlust am Filter"
+  ],
+  "Parametr podle tabulky: teplota nebo výška hladiny": [
+    "Table parameter: temperature or liquid level",
+    "Tabellenparameter: Temperatur oder Füllstand"
+  ],
+  "NO₂ 400 mg/m³": [
+    "NO₂ 400 mg/m³",
+    "NO₂ 400 mg/m³"
+  ],
+  "TOC 250 mg/m³ pro sušení třísek a vláken": [
+    "TOC 250 mg/m³ for drying chips and fibres",
+    "TOC 250 mg/m³ beim Trocknen von Spänen und Fasern"
+  ],
+  "Ano, používáme výhradně takové prostředky": [
+    "Yes, we only use these products",
+    "Ja, ausschließlich solche Mittel"
+  ],
+  "Ne, tato výjimka se na naše prostředky nevztahuje": [
+    "No, this exemption does not cover our products",
+    "Nein, die Ausnahme gilt nicht für unsere Mittel"
+  ],
+  "TOC 50 / 75 mg/m³ · VOCF 20 %": [
+    "TOC 50 / 75 mg/m³ · VOCF 20 %",
+    "TOC 50 / 75 mg/m³ · VOCF 20 %"
+  ],
+  "Výduch ze sušení dřevěných povrchů": [
+    "Wood surface drying outlet",
+    "Auslass der Holzoberflächentrocknung"
+  ],
+  "Výduch z nanášení na dřevo": [
+    "Wood coating application outlet",
+    "Auslass beim Beschichten von Holz"
+  ],
+  "75 mg/m³": [
+    "75 mg/m³",
+    "75 mg/m³"
+  ],
+  "Je průměr natíraného drátu menší než 0,1 mm?": [
+    "Is the coated wire diameter below 0.1 mm?",
+    "Liegt der Durchmesser des zu beschichtenden Drahts unter 0,1 mm?"
+  ],
+  "VOCE 10 g/kg výrobku": [
+    "VOCₑ 10 g/kg of product",
+    "VOCₑ 10 g/kg Produkt"
+  ],
+  "TOC 150 mg/m³ · VOCF 25 %": [
+    "TOC 150 mg/m³ · VOCF 25 %",
+    "TOC 150 mg/m³ · VOCF 25 %"
+  ],
+  "Brousíte nebo řežete lamináty v rámci zdroje?": [
+    "Do you sand or cut laminates at the source?",
+    "Schleifen oder schneiden Sie Laminate an der Quelle?"
+  ],
+  "Pro tuto část procesu tabulka samostatně uvádí limit TZL.": [
+    "The table sets a separate dust limit for this step.",
+    "Die Tabelle enthält für diesen Schritt einen eigenen Staubgrenzwert."
+  ],
+  "VOCE 30 g/m² finální nalaminované plochy · TZL 3 mg/m³": [
+    "VOCₑ 30 g/m² of finished laminated area · dust 3 mg/m³",
+    "VOCₑ 30 g/m² fertige Laminatfläche · Staub 3 mg/m³"
+  ],
+  "Společný posuzovaný výduch": [
+    "Common outlet assessed",
+    "Geprüfter gemeinsamer Auslass"
+  ],
+  "VOCE 25 g/pár obuvi": [
+    "VOCₑ 25 g/pair of shoes",
+    "VOCₑ 25 g/Paar Schuhe"
+  ],
+  "Samostatný režim povolené zálohy": [
+    "Separate regime for permitted standby equipment",
+    "Gesonderte Regelung für genehmigte Reserveanlagen"
+  ],
+  "SO₂ 100, NOₓ 100, CO 50 mg/m³": [
+    "SO₂ 100, NOₓ 100, CO 50 mg/m³",
+    "SO₂ 100, NOₓ 100, CO 50 mg/m³"
+  ],
+  "SO₂ 400, NOₓ 500, TZL 50, CO 500 mg/m³": [
+    "SO₂ 400, NOₓ 500, dust 50, CO 500 mg/m³",
+    "SO₂ 400, NOₓ 500, Staub 50, CO 500 mg/m³"
+  ],
+  "NOₓ 600, TZL 100, CO 400 mg/m³": [
+    "NOₓ 600, dust 100, CO 400 mg/m³",
+    "NOₓ 600, Staub 100, CO 400 mg/m³"
+  ],
+  "Hg 0,05 mg/m³": [
+    "Hg 0.05 mg/m³",
+    "Hg 0,05 mg/m³"
+  ],
+  "PCDD/F 0,4 ng I-TEQ/Nm³": [
+    "PCDD/F 0.4 ng I-TEQ/Nm³",
+    "PCDD/F 0,4 ng I-TEQ/Nm³"
+  ],
+  "Zn 10 mg/m³": [
+    "Zn 10 mg/m³",
+    "Zn 10 mg/m³"
+  ],
+  "Zn 5 mg/m³": [
+    "Zn 5 mg/m³",
+    "Zn 5 mg/m³"
+  ],
+  "Akrylonitril 10 mg/m³": [
+    "Acrylonitrile 10 mg/m³",
+    "Acrylnitril 10 mg/m³"
+  ],
+  "H₂S+CS₂ 200 mg/m³": [
+    "H₂S+CS₂ 200 mg/m³",
+    "H₂S+CS₂ 200 mg/m³"
+  ],
+  "Síra 4 %": [
+    "Sulphur 4 %",
+    "Schwefel 4 %"
+  ],
+  "Síra 2 %": [
+    "Sulphur 2 %",
+    "Schwefel 2 %"
+  ],
+  "Síra 1,5 %": [
+    "Sulphur 1.5 %",
+    "Schwefel 1,5 %"
+  ],
+  "Síra 0,5 %": [
+    "Sulphur 0.5 %",
+    "Schwefel 0,5 %"
+  ],
+  "NO₂ 1,6 kg/t": [
+    "NO₂ 1.6 kg/t",
+    "NO₂ 1,6 kg/t"
+  ],
+  "NPK hnojiva – HCl": [
+    "NPK fertilisers – HCl",
+    "NPK-Dünger – HCl"
+  ],
+  "Hnojiva z fosfátové horniny – HF": [
+    "Phosphate rock fertilisers – HF",
+    "Dünger aus Phosphatgestein – HF"
+  ],
+  "Formaldehyd 15 mg/m³": [
+    "Formaldehyde 15 mg/m³",
+    "Formaldehyd 15 mg/m³"
+  ],
+  "Síra 2000 g/t": [
+    "Sulphur 2000 g/t",
+    "Schwefel 2000 g/t"
+  ],
+  "Síra 350 g/t": [
+    "Sulphur 350 g/t",
+    "Schwefel 350 g/t"
+  ],
+  "PAH 0,2 mg/m³": [
+    "PAH 0.2 mg/m³",
+    "PAK 0,2 mg/m³"
+  ],
+  "Výroba ethanolu": [
+    "Ethanol production",
+    "Ethanolherstellung"
+  ],
+  "Zpracování lihovarských výpalků": [
+    "Processing distillery stillage",
+    "Verarbeitung von Brennereischlempe"
+  ],
+  "TOC 20 mg/m³ · VOCF 30 %": [
+    "TOC 20 mg/m³ · VOCF 30 %",
+    "TOC 20 mg/m³ · VOCF 30 %"
+  ],
+  "TOC 50 mg/m³ · VOCF 10 %": [
+    "TOC 50 mg/m³ · VOCF 10 %",
+    "TOC 50 mg/m³ · VOCF 10 %"
+  ],
+  "Kterou tiskařskou činnost posuzujete?": [
+    "Which printing activity are you assessing?",
+    "Welches Druckverfahren prüfen Sie?"
+  ],
+  "Rotační sítotisk na textil nebo lepenku": [
+    "Rotary screen printing on textiles or cardboard",
+    "Rotationssiebdruck auf Textilien oder Karton"
+  ],
+  "Jiná činnost uvedená v druhé skupině bodu 1.3": [
+    "Other activity in the second group of point 1.3",
+    "Andere Tätigkeit der zweiten Gruppe nach Nr. 1.3"
+  ],
+  "TOC 50 mg/m³ · VOCF 15 %": [
+    "TOC 50 mg/m³ · VOCF 15 %",
+    "TOC 50 mg/m³ · VOCF 15 %"
+  ],
+  "Alespoň 100 g/h": [
+    "At least 100 g/h",
+    "Mindestens 100 g/h"
+  ],
+  "Pod 100 g/h": [
+    "Under 100 g/h",
+    "Unter 100 g/h"
+  ],
+  "VOC 2 mg/m³, fugitivní VOC 10 %": [
+    "VOC 2 mg/m³, fugitive VOC 10 %",
+    "VOC 2 mg/m³, diffuse VOC 10 %"
+  ],
+  "TOC 50 mg/m³ při vypalování a chlazení": [
+    "TOC 50 mg/m³ for baking and cooling",
+    "TOC 50 mg/m³ beim Einbrennen und Kühlen"
+  ],
+  "Co opatřujete nátěrem?": [
+    "What do you coat?",
+    "Was beschichten Sie?"
+  ],
+  "Bytové doplňky nebo drobné kožené předměty": [
+    "Furnishings or small leather goods",
+    "Wohnaccessoires oder Lederkleinwaren"
+  ],
+  "Ostatní nátěry kůže": [
+    "Other leather coating",
+    "Sonstige Lederbeschichtung"
+  ],
+  "VOC 150 g/m²": [
+    "VOC 150 g/m²",
+    "VOC 150 g/m²"
+  ],
+  "Využíváte regenerovaná rozpouštědla opakovaně?": [
+    "Do you reuse recovered solvents?",
+    "Verwenden Sie zurückgewonnene Lösungsmittel erneut?"
+  ],
+  "Posuzujeme souvislý nátěr pásů a svitků.": [
+    "This covers continuous strip and coil coating.",
+    "Hier geht es um die kontinuierliche Beschichtung von Bändern und Coils."
+  ],
+  "TOC 50 mg/m³, fugitivní VOC 5 %": [
+    "TOC 50 mg/m³, fugitive VOC 5 %",
+    "TOC 50 mg/m³, diffuse VOC 5 %"
+  ],
+  "TOC 150 mg/m³ · VOCF 20 %": [
+    "TOC 150 mg/m³ · VOCF 20 %",
+    "TOC 150 mg/m³ · VOCF 20 %"
+  ],
+  "TOC 85 mg/m³ · VOCE 140 kg/t · TZL 3 mg/m³": [
+    "TOC 85 mg/m³ · VOCₑ 140 kg/t · dust 3 mg/m³",
+    "TOC 85 mg/m³ · VOCₑ 140 kg/t · Staub 3 mg/m³"
+  ],
+  "140 kg/t vstupních surovin s VOC": [
+    "140 kg/t of VOC-containing raw materials",
+    "140 kg/t VOC-haltige Einsatzstoffe"
+  ],
+  "TOC 85 mg/m³ · VOCE 100 kg/t · TZL 3 mg/m³": [
+    "TOC 85 mg/m³ · VOCₑ 100 kg/t · dust 3 mg/m³",
+    "TOC 85 mg/m³ · VOCₑ 100 kg/t · Staub 3 mg/m³"
+  ],
+  "100 kg/t vstupních surovin s VOC": [
+    "100 kg/t of VOC-containing raw materials",
+    "100 kg/t VOC-haltige Einsatzstoffe"
+  ],
+  "Co zpracováváte?": [
+    "What do you process?",
+    "Was verarbeiten Sie?"
+  ],
+  "Příloha č. 5, část II, bod 14.": [
+    "Annex 5, Part II, point 14.",
+    "Anlage 5 Teil II Nr. 14."
+  ],
+  "Živočišný tuk, ricin, řepku, slunečnici nebo sóju": [
+    "Animal fat, castor seeds, rapeseed, sunflower seeds or soya",
+    "Tierfett, Rizinussamen, Raps, Sonnenblumenkerne oder Soja"
+  ],
+  "Ostatní semena nebo jiný rostlinný materiál": [
+    "Other seeds or plant material",
+    "Andere Samen oder anderes Pflanzenmaterial"
+  ],
+  "Jaký proces nebo surovinu posuzujete?": [
+    "Which process or raw material are you assessing?",
+    "Welches Verfahren oder welchen Rohstoff prüfen Sie?"
+  ],
+  "Živočišný tuk": [
+    "Animal fat",
+    "Tierfett"
+  ],
+  "Ricin": [
+    "Castor seeds",
+    "Rizinussamen"
+  ],
+  "Řepková nebo slunečnicová semena": [
+    "Rapeseed or sunflower seeds",
+    "Raps oder Sonnenblumenkerne"
+  ],
+  "Sójové boby – normální drť": [
+    "Soya beans – normal crush",
+    "Sojabohnen – Normalschrot"
+  ],
+  "Sójové boby – bílé vločky": [
+    "Soya beans – white flakes",
+    "Sojabohnen – weiße Flocken"
+  ],
+  "VOCE 1,5 kg/t zpracované suroviny": [
+    "VOCₑ 1.5 kg/t of raw material processed",
+    "VOCₑ 1,5 kg/t verarbeiteter Rohstoff"
+  ],
+  "Terminál": [
+    "Terminal",
+    "Terminal"
+  ],
+  "Prověřte použitý způsob zachycení par": [
+    "Check the vapour capture method",
+    "Art der Dampferfassung prüfen"
+  ],
+  "Parametr podle tabulky: výška hladiny nebo nátok vody": [
+    "Table parameter: liquid level or water inflow",
+    "Tabellenparameter: Füllstand oder Wasserzulauf"
+  ],
+  "Parametr podle tabulky: teplota oxidace": [
+    "Table parameter: oxidation temperature",
+    "Tabellenparameter: Oxidationstemperatur"
+  ],
+  "Parametr podle tabulky: teplota nebo tlaková ztráta": [
+    "Table parameter: temperature or pressure drop",
+    "Tabellenparameter: Temperatur oder Druckverlust"
+  ],
+  "Parametr podle tabulky: hmotnost nebo odezva detektoru VOC": [
+    "Table parameter: mass or VOC detector response",
+    "Tabellenparameter: Masse oder VOC-Detektorsignal"
+  ],
+  "SO₂ 107, NOₓ 500, CO 650 mg/m³": [
+    "SO₂ 107, NOₓ 500, CO 650 mg/m³",
+    "SO₂ 107, NOₓ 500, CO 650 mg/m³"
+  ],
+  "SO₂ 40, NOₓ 50, CO 100 mg/m³": [
+    "SO₂ 40, NOₓ 50, CO 100 mg/m³",
+    "SO₂ 40, NOₓ 50, CO 100 mg/m³"
+  ],
+  "Společné spalování odpadu s palivem": [
+    "Co-incineration of waste with fuel",
+    "Mitverbrennung von Abfällen mit Brennstoff"
+  ],
+  "Ostatní tepelné zpracování podle bodu 2.3": [
+    "Other thermal treatment under point 2.3",
+    "Sonstige thermische Behandlung nach Nr. 2.3"
+  ],
+  "Použití kyseliny sírové – H₂SO₄": [
+    "Sulphuric acid use – H₂SO₄",
+    "Einsatz von Schwefelsäure – H₂SO₄"
+  ],
+  "Použití kyseliny dusičné – NOₓ": [
+    "Nitric acid use – NOₓ",
+    "Einsatz von Salpetersäure – NOₓ"
+  ],
+  "Použití kyseliny fluorovodíkové – HF": [
+    "Hydrofluoric acid use – HF",
+    "Einsatz von Flusssäure – HF"
+  ],
+  "CO 3 % obj.": [
+    "CO 3 % by volume",
+    "CO 3 Vol.-%"
+  ],
+  "Kamenivo s azbestovými vlákny": [
+    "Aggregate containing asbestos fibres",
+    "Gesteinskörnung mit Asbestfasern"
+  ],
+  "Zkontrolujte drcení, vrtání, pásy a expedici": [
+    "Check crushing, drilling, conveyors and dispatch",
+    "Zerkleinern, Bohren, Förderbänder und Versand prüfen"
+  ],
+  "Složení materiálu": [
+    "Material composition",
+    "Materialzusammensetzung"
+  ],
+  "Prověřte přítomnost azbestových vláken": [
+    "Check for asbestos fibres",
+    "Auf Asbestfasern prüfen"
+  ],
+  "Mokré zvlákňování, za čištěním – Akrylonitril": [
+    "Wet spinning after abatement – acrylonitrile",
+    "Nassspinnen nach Abgasreinigung – Acrylnitril"
+  ],
+  "Suché zvlákňování, za čištěním – Akrylonitril": [
+    "Dry spinning after abatement – acrylonitrile",
+    "Trockenspinnen nach Abgasreinigung – Acrylnitril"
+  ],
+  "ABS, ze sušárny – Akrylonitril": [
+    "ABS dryer exhaust – acrylonitrile",
+    "ABS-Trocknerabluft – Acrylnitril"
+  ],
+  "Akrylonitril 5 mg/m³": [
+    "Acrylonitrile 5 mg/m³",
+    "Acrylnitril 5 mg/m³"
+  ],
+  "Akrylonitril 20 mg/m³": [
+    "Acrylonitrile 20 mg/m³",
+    "Acrylnitril 20 mg/m³"
+  ],
+  "SO₂ 6 kg/t": [
+    "SO₂ 6 kg/t",
+    "SO₂ 6 kg/t"
+  ],
+  "VOC 20 mg/m³, fugitivní VOC 15 %": [
+    "VOC 20 mg/m³, fugitive VOC 15 %",
+    "VOC 20 mg/m³, diffuse VOC 15 %"
+  ],
+  "Fugitivní VOC: 15 %": [
+    "Fugitive VOC: 15 %",
+    "Diffuse VOC: 15 %"
+  ],
+  "Co lakujete při výrobě?": [
+    "What do you coat during production?",
+    "Was lackieren Sie bei der Herstellung?"
+  ],
+  "Při přesně 15 t/rok ověřte i zařazení v povolení.": [
+    "At exactly 15 t/year also check the permit classification.",
+    "Bei genau 15 t/Jahr auch die Einstufung in der Genehmigung prüfen."
+  ],
+  "Osobní automobily": [
+    "Passenger cars",
+    "Pkw"
+  ],
+  "Kabiny nákladních aut a dodávek": [
+    "Truck and van cabs",
+    "Fahrerhäuser von Lkw und Lieferwagen"
+  ],
+  "Nákladní automobily": [
+    "Trucks",
+    "Lastkraftwagen"
+  ],
+  "Autobusy, trolejbusy či kolejová vozidla": [
+    "Buses, trolleybuses or rail vehicles",
+    "Busse, Oberleitungsbusse oder Schienenfahrzeuge"
+  ],
+  "Jaká je roční produkce v kusech?": [
+    "How many units are produced per year?",
+    "Wie viele Einheiten werden jährlich hergestellt?"
+  ],
+  "Nad 5000": [
+    "Over 5000",
+    "Über 5000"
+  ],
+  "Nejvýše 5000 samonosných karoserií": [
+    "At most 5000 self-supporting bodies",
+    "Höchstens 5000 selbsttragende Karosserien"
+  ],
+  "VOC 45 g/m²": [
+    "VOC 45 g/m²",
+    "VOC 45 g/m²"
+  ],
+  "Tabulkový limit platí až nad 100 t/rok": [
+    "Table limit applies only above 100 t/year",
+    "Tabellenwert erst über 100 t/Jahr"
+  ],
+  "Při stáčení zkontrolujte zpětné vedení par": [
+    "Check vapour return during unloading",
+    "Gaspendelung beim Entladen prüfen"
+  ],
+  "Čerpací stanice": [
+    "Filling station",
+    "Tankstelle"
+  ],
+  "Rozlište stojan a zásobník benzinu": [
+    "Distinguish the dispenser from the petrol storage tank",
+    "Zapfsäule und Benzintank unterscheiden"
+  ],
+  "NOₓ 400 mg/m³ · CO 450 mg/m³": [
+    "NOₓ 400 mg/m³ · CO 450 mg/m³",
+    "NOₓ 400 mg/m³ · CO 450 mg/m³"
+  ],
+  "Značka B má u této položky výjimku pro spalování zemního plynu.": [
+    "This entry exempts natural gas combustion from the B marking.",
+    "Bei diesem Eintrag ist die Erdgasverbrennung von der Kennzeichnung B ausgenommen."
+  ],
+  "Kapalné palivo mimo plynový a těžký topný olej i podobná paliva": [
+    "Liquid fuel other than gas oil, heavy fuel oil and similar fuels",
+    "Flüssiger Brennstoff außer Gasöl, Schweröl und ähnlichen Brennstoffen"
+  ],
+  "Příloha č. 2, tabulka 2.1.2. Normální stavové podmínky, suchý plyn, referenční O₂ 3 %. Pro NOₓ ověřte podmínky výjimky při prokázané technické nedosažitelnosti s nízkoemisními hořáky. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.1.2. Dry gas at normal conditions, reference O₂ 3 %. For NOₓ, check the provisions for demonstrated technical infeasibility with low-NOₓ burners. Check for stricter permit conditions.",
+    "Anlage 2, Tabelle 2.1.2. Trockenes Gas im Normzustand, Bezugs-O₂ 3 %. Bei NOₓ die Bedingungen bei nachgewiesener technischer Nichterreichbarkeit mit emissionsarmen Brennern prüfen. Strengere Auflagen beachten."
+  ],
+  "Spalovací zařízení s jmenovitým tepelným příkonem nejméně 50 MW, které spaluje tuhá nebo kapalná paliva. Ověřte příkon a palivo konkrétního zdroje, ne prostý součet v areálu. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Combustion unit with at least 50 MW rated thermal input burning solid or liquid fuel. Check individual input and fuel, not the simple site total. Check this separate measurement scope for sources under Annex 4 Part A to the Act.",
+    "Feuerungsanlage ab 50 MW Feuerungswärmeleistung für feste oder flüssige Brennstoffe. Einzelleistung und Brennstoff prüfen, nicht bloß die Standortsumme. Bei Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang prüfen."
+  ],
+  "Na tyto látky se u zdrojů v části A neuplatní pravidelný interval podle § 3 odst. 3 vyhlášky. U spalování uhlí platí výjimka: rtuť a její sloučeniny se měří jednou za kalendářní rok.": [
+    "For these pollutants at Part A sources the regular interval in Section 3(3) does not apply. Exception for coal combustion: measure mercury and its compounds once per calendar year.",
+    "Bei diesen Stoffen an Quellen nach Teil A gilt der Turnus nach § 3 Abs. 3 der Verordnung nicht. Ausnahme bei Kohle: Quecksilber und seine Verbindungen einmal je Kalenderjahr messen."
+  ],
+  "Ověřte, zda jde o chemické čištění využívající organická rozpouštědla.": [
+    "Check whether this is dry cleaning using organic solvents.",
+    "Prüfen Sie, ob eine chemische Reinigung mit organischen Lösungsmitteln vorliegt."
+  ]
+}

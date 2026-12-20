@@ -1,0 +1,54 @@
+{
+  "Zařazení, emisní limity a četnost měření podle kódu": [
+    "Classification, emission limits and measurement frequency by code",
+    "Einstufung, Emissionsgrenzwerte und Messhäufigkeit nach Code"
+  ],
+  "Co potřebujete u zdroje ověřit?": [
+    "What do you need to check for this source?",
+    "Was möchten Sie bei dieser Quelle prüfen?"
+  ],
+  "Pro kontrolu limitu nebo termínu si vyberte konkrétní výduch a látku.": [
+    "To check a limit or date, select the specific outlet and pollutant.",
+    "Wählen Sie für die Prüfung des Grenzwerts oder Termins die konkrete Austrittsstelle und den Stoff aus."
+  ],
+  "Neznám kód zdroje ani jeho zařazení": [
+    "I don’t know the source code or classification",
+    "Quellencode und Zuordnung sind mir unbekannt"
+  ],
+  "Zařízení teprve připravujeme": [
+    "The installation is still at the planning stage",
+    "Die Anlage ist noch in Planung"
+  ],
+  "Zařízení běží a nemáme povolení": [
+    "The installation is operating without a permit",
+    "Die Anlage läuft ohne Genehmigung"
+  ],
+  "Který limit platí pro náš výduch?": [
+    "Which limit applies to our outlet?",
+    "Welcher Grenzwert gilt an unserer Austrittsstelle?"
+  ],
+  "Kdy máme znovu měřit emise?": [
+    "When is our next emission measurement due?",
+    "Wann ist die nächste Emissionsmessung fällig?"
+  ],
+  "Musíme sledovat provozní parametr?": [
+    "Do we need to monitor an operating parameter?",
+    "Müssen wir einen Betriebsparameter überwachen?"
+  ],
+  "Chceme projít všechny podmínky povolení": [
+    "We want to review all permit conditions",
+    "Wir möchten alle Genehmigungsauflagen prüfen"
+  ],
+  "Máme povolení": [
+    "We have a permit",
+    "Wir haben eine Genehmigung"
+  ],
+  "Limity, měření a provozní parametr": [
+    "Limits, measurements and operating parameter",
+    "Grenzwerte, Messungen und Betriebsparameter"
+  ],
+  "Kterou podmínku povolení řešíte?": [
+    "Which permit condition do you need to check?",
+    "Welche Genehmigungsauflage möchten Sie prüfen?"
+  ]
+}

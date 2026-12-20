@@ -1,0 +1,174 @@
+{
+  "Fugitivní emise posuďte podle přílohy č. 5. Interval měření TOC zde neplatí.": [
+    "Assess fugitive emissions under Annex 5. The TOC measurement interval does not apply here.",
+    "Diffuse Emissionen nach Anlage 5 prüfen. Der TOC-Messturnus gilt hier nicht."
+  ],
+  "Určete, kudy se odvádí prach. Posuďte odsávání, společný výduch nebo emise bez odvádění.": [
+    "Identify the dust discharge route. Check extraction, any common outlet or unducted emissions.",
+    "Staubableitung bestimmen. Absaugung, gemeinsamen Auslass oder nicht gefasste Emissionen prüfen."
+  ],
+  "Pokud je zdroj účinně povolen jako záložní a nepřekračuje uvedený tříletý průměr, zjišťování se provádí výpočtem u látek, pro které povinnost vznikla podle § 6 odst. 1. Ověřte příkon, hodiny a povolení; režim zálohy neruší podmínky provozu.": [
+    "If a valid permit designates standby use and the stated three-year average is not exceeded, use calculation for pollutants subject to Section 6(1). Verify rated input, hours and permit. Standby status does not cancel operating conditions.",
+    "Bei wirksamer Genehmigung als Reservequelle und Einhaltung des genannten Dreijahresmittels sind Stoffe mit Ermittlungspflicht nach § 6 Abs. 1 rechnerisch zu bestimmen. Feuerungswärmeleistung, Stunden und Genehmigung prüfen. Betriebsauflagen gelten weiterhin."
+  ],
+  "Ověřte tok pro každou z látek TZL, SO₂ a NOₓ; povinnost se posuzuje zvlášť.": [
+    "Check flows separately for dust, SO₂ and NOₓ. Duties are assessed individually.",
+    "Massenströme und Pflichten für Staub, SO₂ und NOₓ einzeln prüfen."
+  ],
+  "U těžkých kovů, PCDD/PCDF a při příslušné výjimce také u HCl, HF či SO₂: V prvních 12 měsících čtyřikrát, poté dvakrát ročně. Ověřte datum uvedení do provozu.": [
+    "Heavy metals, PCDD/PCDF and, with the relevant exemption, HCl, HF or SO₂: four measurements in the first 12 months, then twice a year. Verify commissioning date.",
+    "Schwermetalle, PCDD/PCDF und bei entsprechender Ausnahme HCl, HF oder SO₂: vier Messungen in den ersten 12 Monaten, danach zweimal jährlich. Inbetriebnahmedatum prüfen."
+  ],
+  "Bod 4.3, vlhký plyn za normálních podmínek. Fugitivní podíl ověřte z bilance.": [
+    "Point 4.3, wet gas at normal conditions. Check the fugitive fraction in the balance.",
+    "Nr. 4.3, feuchtes Gas im Normzustand. Diffusen Anteil anhand der Bilanz prüfen."
+  ],
+  "Používáte v této technologii znovu regenerovaná rozpouštědla?": [
+    "Do you reuse recovered solvents in this process?",
+    "Verwenden Sie bei diesem Verfahren zurückgewonnene Lösungsmittel erneut?"
+  ],
+  "Poznámka k tabulce rozlišuje právě opětovné využití regenerovaných rozpouštědel.": [
+    "The table note distinguishes reuse of recovered solvents.",
+    "Die Tabellenanmerkung unterscheidet nach der Wiederverwendung regenerierter Lösungsmittel."
+  ],
+  "Výchozí hodnoty z tabulky 2.1.2 pro zadaný omezený provoz. Normální stavové podmínky, suchý plyn, 3 % O₂. Zvláštní hodnotu NOₓ lze posoudit pouze při doložení podmínek v poznámce k tabulce. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline values in Table 2.1.2 for the limited operation described. Dry gas at normal conditions, 3 % O₂. Assess the special NOₓ value only with evidence for the conditions in the table note. Check the permit for this pollutant and outlet.",
+    "Ausgangswerte aus Tabelle 2.1.2 für den eingeschränkten Betrieb. Trockenes Gas im Normzustand, 3 % O₂. Besonderen NOₓ-Wert nur bei Nachweis der Voraussetzungen der Tabellenanmerkung prüfen. Genehmigung für Stoff und Auslass beachten."
+  ],
+  "U biomasy ověřte její vymezení podle § 2 a u lepeného či ošetřeného dřeva také § 14.": [
+    "Check the biomass definition in Section 2 and for glued or treated wood also Section 14.",
+    "Definition der Biomasse in § 2 prüfen, bei verleimtem oder behandeltem Holz auch § 14."
+  ],
+  "Tkaninový nebo keramický filtr · TZL. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Fabric or ceramic filter · dust. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Gewebe- oder Keramikfilter · Staub. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Mokrá pračka pro organické látky · TOC/VOC. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Wet scrubber for organic compounds · TOC/VOC. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Nasswäscher für organische Stoffe · TOC/VOC. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "SCR nebo SNCR pro oxidy dusíku · NOₓ. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "SCR or SNCR for nitrogen oxides · NOₓ. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "SCR oder SNCR für Stickoxide · NOₓ. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Elektrostatický odlučovač · TZL. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Electrostatic precipitator · dust. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Elektrofilter · Staub. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Mokrá pračka pro prach · TZL. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Wet scrubber for dust · dust. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Nasswäscher für Staub · Staub. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Hladinový odlučovač pro prach · TZL. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Liquid-bath dust collector · dust. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Flüssigkeitsbadabscheider für Staub · Staub. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Tepelná nebo katalytická oxidace · TOC/VOC. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Thermal or catalytic oxidation · TOC/VOC. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Thermische oder katalytische Oxidation · TOC/VOC. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Biofiltr na organické látky · TOC/VOC. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Biofilter for organic compounds · TOC/VOC. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Biofilter für organische Stoffe · TOC/VOC. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Adsorpce na aktivním uhlí nebo zeolitu · TOC/VOC. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Adsorption on activated carbon or zeolite · TOC/VOC. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Adsorption an Aktivkohle oder Zeolith · TOC/VOC. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Ionizace, plazma nebo ozonizace · TOC/VOC. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Ionisation, plasma or ozonation · TOC/VOC. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Ionisation, Plasma oder Ozonierung · TOC/VOC. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Nastavení poměru vzduchu a paliva u pístového motoru · NOₓ, CO a TZL. Pro zadaný režim platí povinnost nepřetržitého sledování a záznamu. Konkrétní parametr, způsob záznamu, případnou náhradní podmínku a termín zavedení ověřte v povolení.": [
+    "Air-to-fuel ratio adjustment on a reciprocating engine · NOₓ, CO and dust. Continuous monitoring and recording are required under the stated conditions. Check the permit for parameter, recording method, any alternative condition and implementation deadline.",
+    "Einstellung des Luft-Kraftstoff-Verhältnisses am Kolbenmotor · NOₓ, CO und Staub. Für die angegebene Betriebsweise sind fortlaufende Überwachung und Aufzeichnung vorgeschrieben. Prüfen Sie Parameter, Aufzeichnungsverfahren, etwaige Ersatzbedingungen und Umsetzungsfrist in der Genehmigung."
+  ],
+  "Parametr podle tabulky: teplota odpadního plynu a spotřeba činidla za jednotku času": [
+    "Table parameter: waste gas temperature and reagent consumption per unit time",
+    "Tabellenparameter: Abgastemperatur und Reagenzverbrauch je Zeiteinheit"
+  ],
+  "Příloha č. 2, tabulka 2.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.2.2. Dry gas at normal conditions, reference O₂ 5 %. Check for stricter permit conditions.",
+    "Anlage 2, Tabelle 2.2.2. Trockenes Gas im Normzustand, Bezugs-O₂ 5 %. Strengere Auflagen prüfen."
+  ],
+  "Příloha č. 2, tabulka 2.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 2.3.2. Dry gas at normal conditions, reference O₂ 15 %. Check for stricter permit conditions.",
+    "Anlage 2, Tabelle 2.3.2. Trockenes Gas im Normzustand, Bezugs-O₂ 15 %. Strengere Auflagen prüfen."
+  ],
+  "U těžkých kovů, PCDD/PCDF a při příslušné výjimce také u HCl, HF či SO₂: Dvakrát za kalendářní rok, nejméně jednou za 6 měsíců a ne dříve než 3 měsíce po předchozím měření.": [
+    "Heavy metals, PCDD/PCDF and where exempt HCl, HF or SO₂: twice per calendar year, at least once every 6 months and no sooner than 3 months after the last measurement.",
+    "Schwermetalle, PCDD/PCDF und bei entsprechender Ausnahme HCl, HF oder SO₂: zweimal pro Kalenderjahr, mindestens alle 6 Monate und frühestens 3 Monate nach der letzten Messung."
+  ],
+  "Sušení znečištěného skla nebo opalování znečištěných kovů či skla": [
+    "Drying contaminated glass or flame cleaning contaminated metals or glass",
+    "Trocknen von verschmutztem Glas oder Abflammen verschmutzter Metalle oder Gläser"
+  ],
+  "Ověřte kapacitu a surovinu podle části A přílohy č. 4 zákona a § 3 odst. 5 vyhlášky.": [
+    "Check capacity and raw material under Annex 4 Part A to the Act and Section 3(5) of the decree.",
+    "Kapazität und Rohstoff nach Anlage 4 Teil A des Gesetzes und § 3 Abs. 5 der Verordnung prüfen."
+  ],
+  "Pro TOC platí vztažné podmínky B podle bodu 6.6. Příloha také ukládá omezit teplotu sušení, aby materiál nedoutnal. Zvlášť ověřte TZL, typ sušárny a podmínky všech výduchů.": [
+    "TOC uses reference conditions B under point 6.6. The annex requires limiting drying temperature to prevent smouldering. Check dust, dryer type and conditions at all outlets separately.",
+    "Für TOC gelten Bezugsbedingungen B nach Nr. 6.6. Die Anlage verlangt eine Temperaturbegrenzung beim Trocknen gegen Schwelen. Staub, Trocknertyp und Bedingungen aller Auslässe gesondert prüfen."
+  ],
+  "Používáte pouze prostředky s průměrným obsahem rozpouštědel do 30 % hmotnosti?": [
+    "Do you use only products with an average solvent content of at most 30 % by mass?",
+    "Verwenden Sie ausschließlich Mittel mit durchschnittlich höchstens 30 Massenprozent Lösungsmitteln?"
+  ],
+  "Ověřte složení čisticích prostředků v podkladech výrobce. Hranice 30 % se týká obsahu rozpouštědel, ne jejich roční spotřeby.": [
+    "Check the manufacturer's cleaning product data. The 30 % threshold refers to solvent content, not annual consumption.",
+    "Herstellerangaben zur Zusammensetzung der Reinigungsmittel prüfen. Die 30 % betreffen den Lösungsmittelanteil, nicht den Jahresverbrauch."
+  ],
+  "Výchozí hodnoty pro spotřebu nad 5 t/rok podle části II bodu 4.1. TOC platí ve vlhkém plynu za normálních stavových podmínek. VOCF označuje fugitivní emise, které neodcházejí výduchem; posuzují se podle přílohy č. 5, nikoli jako koncentrace ve výduchu.": [
+    "Baseline values above 5 t/year under Part II point 4.1. TOC in wet gas at normal conditions. VOCF denotes fugitive emissions not discharged via an outlet. Assess these under Annex 5, not as an outlet concentration.",
+    "Ausgangswerte über 5 t/Jahr nach Teil II Nr. 4.1. TOC in feuchtem Gas im Normzustand. VOCF bezeichnet diffuse Emissionen, die nicht über den Auslass abgeführt werden. Nach Anlage 5 bewerten, nicht als Auslasskonzentration."
+  ],
+  "U dřevěných povrchů platí výchozích 50 mg/m³ pro sušení a 75 mg/m³ pro nanášení. TOC je ve vlhkém plynu za normálních stavových podmínek. Pro společný výduch ověřte použitelné podmínky.": [
+    "For wood surfaces the baseline is 50 mg/m³ for drying and 75 mg/m³ for application. TOC in wet gas at normal conditions. Check applicable conditions for a common outlet.",
+    "Für Holzoberflächen gelten als Ausgangswerte 50 mg/m³ beim Trocknen und 75 mg/m³ beim Auftrag. TOC in feuchtem Gas im Normzustand. Bei gemeinsamem Auslass geltende Bedingungen prüfen."
+  ],
+  "U sušení ověřte vlastní režim pro daný výduch. Společný odvod s nanášením vyžaduje samostatné posouzení.": [
+    "Check the drying outlet separately. A common outlet with coating application requires its own assessment.",
+    "Trocknungsauslass einzeln prüfen. Eine gemeinsame Ableitung mit dem Beschichtungsauftrag ist gesondert zu beurteilen."
+  ],
+  "U nanášení ověřte vlastní režim pro daný výduch. Výsledek neurčuje režim společného odvodu.": [
+    "Check the application outlet separately. This does not assess a shared exhaust.",
+    "Auslass des Beschichtungsauftrags gesondert prüfen. Das Ergebnis gilt nicht für eine gemeinsame Ableitung."
+  ],
+  "Pokud povrchově upravujete více průměrů, posuzujte je zvlášť.": [
+    "Assess different wire diameters separately.",
+    "Unterschiedliche Drahtdurchmesser einzeln prüfen."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 5. Výpočet vychází z hmotnosti výrobku a celkových emisí VOC. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline under Annex 5 Part II point 5. Calculation uses product mass and total VOC emissions. Compare with permit and activity scope.",
+    "Grundwerte nach Anlage 5 Teil II Nr. 5. Die Berechnung nutzt Produktmasse und gesamte VOC-Emissionen. Mit Genehmigung und Tätigkeit abgleichen."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 6. TOC se uvádí za normálních podmínek ve vlhkém plynu. VOCF je procentní podíl fugitivních emisí počítaný podle přílohy, ne koncentrace ve výduchu. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline under Annex 5 Part II point 6. TOC in wet gas at normal conditions. VOCF is the percentage of fugitive emissions calculated under the annex, not an outlet concentration. Check permit and scope.",
+    "Grundwerte nach Anlage 5 Teil II Nr. 6. TOC in feuchtem Gas im Normzustand. VOCF ist der nach der Anlage berechnete prozentuale Anteil diffuser Emissionen, keine Auslasskonzentration. Genehmigung und Umfang prüfen."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 7. TOC se uvádí za normálních podmínek ve vlhkém plynu. Pro zjišťování výpočtem místo měření tabulka uvádí VOCE 11 kg/m³ impregnovaného dřeva. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline under Annex 5 Part II point 7. TOC in wet gas at normal conditions. For calculation instead of measurement the table gives VOCₑ 11 kg/m³ of impregnated wood. Check permit and activity scope.",
+    "Grundwerte nach Anlage 5 Teil II Nr. 7. TOC in feuchtem Gas im Normzustand. Bei Berechnung statt Messung nennt die Tabelle VOCₑ 11 kg/m³ imprägniertes Holz. Genehmigung und Tätigkeit prüfen."
+  ],
+  "Výchozí hodnoty přílohy č. 5 části II bodu 8. Limit TZL se vztahuje na broušení a řezání laminátů v rámci zdroje. Ověřte příslušné výduchy, zvlášť pokud se nedají vyhodnotit společně. Porovnejte je s povolením a rozsahem činnosti.": [
+    "Baseline under Annex 5 Part II point 8. The dust limit covers sanding and cutting laminates at the source. Check the outlets, particularly when they cannot be assessed together. Check permit and scope.",
+    "Grundwerte nach Anlage 5 Teil II Nr. 8. Der Staubgrenzwert gilt für Schleifen und Schneiden von Laminaten an der Quelle. Auslässe prüfen, besonders bei getrennter Beurteilung. Genehmigung und Umfang beachten."
+  ],
+  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Prověřte také limit TZL při broušení a řezání kompozitů v rámci zdroje. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Baseline under Annex 5 Part II point 9. VOCₑ refers to VOC-containing feedstock consumed. Check the dust limit when sanding and cutting composites at the source. Check the permit for this pollutant and outlet.",
+    "Grundwerte nach Anlage 5 Teil II Nr. 9. VOCₑ bezieht sich auf verbrauchte VOC-haltige Einsatzstoffe. Beim Schleifen und Schneiden von Verbundwerkstoffen auch Staubgrenzwert prüfen. Genehmigung für Stoff und Auslass beachten."
+  ],
+  "Zjistěte, zda se ve stejném zdroji také brousí nebo řeže. U těchto činností vyhláška uvádí samostatný limit.": [
+    "Check whether sanding or cutting occurs at the same source. The decree sets a separate limit for these activities.",
+    "Schleifen oder Schneiden an derselben Quelle prüfen. Die Verordnung setzt dafür einen eigenen Grenzwert."
+  ],
+  "Platí při splnění obou podmínek § 3 odst. 3 písm. b) bodu 11 pro tento výduch. Další pravidelné měření nejdříve po 18 měsících.": [
+    "Applicable if both conditions in Section 3(3)(b), point 11 are met at this outlet. Next periodic measurement after at least 18 months.",
+    "Gilt bei Erfüllung beider Bedingungen nach § 3 Abs. 3 Buchst. b Nr. 11 an diesem Auslass. Nächste Einzelmessung frühestens nach 18 Monaten."
+  ],
+  "Podle Vaší odpovědi stanoví povolení kontinuální měření TZL. Ověření měření a kalibraci řešte pro tuto látku podle § 6 odst. 5.": [
+    "Your answer indicates continuous dust measurement under the permit. Check verification and calibration for this pollutant under Section 6(5).",
+    "Laut Ihrer Angabe ist kontinuierliche Staubmessung vorgeschrieben. Überprüfung und Kalibrierung für diesen Stoff nach § 6 Abs. 5 prüfen."
+  ]
+}

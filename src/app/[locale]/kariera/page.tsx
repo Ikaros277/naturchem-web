@@ -9,39 +9,31 @@ import {
   careerApplicationHref,
   careerEmail,
   careerLocation,
-  careerOpenings,
   careerPagePath,
   type CareerOpening
 } from "@/lib/careers";
 import { localizedCanonical, pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
-import { company, siteUrl } from "@/lib/site";
+import { company } from "@/lib/site";
 import styles from "./career.module.css";
 
 type Props = { params: Promise<{ locale: string }> };
 
-const description = "Měřicí technik a odborná práce na studiích v Českých Budějovicích. Přehled práce, zaškolení technika a kontakt pro přihlášení.";
+import { careerContent, type CareerContent } from "@/lib/i18n/careers";
+import { locales, isLocale } from "@/lib/i18n/locales";
 
 export const revalidate = false;
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return [{ locale: "cs" }];
+  return locales.map(locale => ({ locale }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  if ((await params).locale !== "cs") notFound();
-  const metadata = pageMetadata({
-    locale: "cs",
-    path: careerPagePath,
-    absoluteTitle: "Volné pozice v Českých Budějovicích | NATURCHEM",
-    description,
-    availableLocales: ["cs"]
-  });
-  return {
-    ...metadata,
-    openGraph: metadata.openGraph ? { ...metadata.openGraph, alternateLocale: undefined } : undefined
-  };
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const ui = careerContent[locale];
+  return pageMetadata({ locale, path: careerPagePath, absoluteTitle: ui.title, description: ui.description });
 }
 
 function Arrow({ down = false }: { down?: boolean }) {
@@ -53,7 +45,7 @@ function Arrow({ down = false }: { down?: boolean }) {
   );
 }
 
-function JobCard({ opening, featured }: { opening: CareerOpening; featured: boolean }) {
+function JobCard({ opening, featured, ui }: { ui: CareerContent; opening: CareerOpening; featured: boolean }) {
   const headingId = `${opening.id}-heading`;
   return (
     <article id={opening.id} tabIndex={-1} aria-labelledby={headingId} className={featured ? styles.featured : styles.opening}>
@@ -72,24 +64,24 @@ function JobCard({ opening, featured }: { opening: CareerOpening; featured: bool
         </section>
       ) : null}
       <div className={styles.roleBody}>
-        <section aria-label="Náplň práce">
-          <h4>Náplň práce</h4>
+        <section aria-label={ui.work}>
+          <h4>{ui.work}</h4>
           <ul>{opening.work.map((item) => <li key={item}>{item}</li>)}</ul>
         </section>
-        <section aria-label="Předpoklady pro pozici">
-          <h4>Předpoklady pro pozici</h4>
+        <section aria-label={ui.requirements}>
+          <h4>{ui.requirements}</h4>
           <ul>{opening.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
         </section>
       </div>
       <div className={styles.roleFooter}>
         <span className={styles.roleLocation}>{careerLocation}</span>
         <a
-          href={careerApplicationHref(opening)}
+          href={careerApplicationHref(opening, ui.label)}
           data-contact-context="recruitment"
           className={featured ? styles.primaryLink : styles.secondaryLink}
-          aria-label={`Poslat životopis – ${opening.title}`}
+          aria-label={`${ui.send} – ${opening.title}`}
         >
-          Poslat životopis <Arrow />
+          {ui.send} <Arrow />
         </a>
       </div>
     </article>
@@ -97,9 +89,11 @@ function JobCard({ opening, featured }: { opening: CareerOpening; featured: bool
 }
 
 export default async function CareerPage({ params }: Props) {
-  if ((await params).locale !== "cs") notFound();
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const ui = careerContent[locale];
   const heroPhoto = getAuthenticPhoto("homepage-mereni");
-  const pageUrl = localizedCanonical(careerPagePath, "cs");
+  const pageUrl = localizedCanonical(careerPagePath, locale);
 
   return (
     <main className={styles.page} aria-labelledby="kariera-heading">
@@ -107,20 +101,20 @@ export default async function CareerPage({ params }: Props) {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Úvod", item: `${siteUrl}/` },
-          { "@type": "ListItem", position: 2, name: "Kariéra", item: pageUrl }
+          { "@type": "ListItem", position: 1, name: ui.home, item: localizedCanonical("/", locale) },
+          { "@type": "ListItem", position: 2, name: ui.label, item: pageUrl }
         ]
       }} />
 
       <section className={styles.hero}>
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroCopy}>
-            <Breadcrumbs items={[{ name: "Úvod", href: "/" }, { name: "Kariéra" }]} breadcrumbsAria="Drobečková navigace" />
-            <p className={styles.eyebrow}>Kariéra · {careerLocation}</p>
-            <h1 id="kariera-heading">Volné pracovní pozice</h1>
-            <p className={styles.intro}>Hledáme posilu pro měření v průmyslových provozech a pro práci na odborných studiích v oblasti životního prostředí.</p>
-            <nav className={styles.jumpLinks} aria-label="Přejít na pracovní pozici">
-              {careerOpenings.map((opening, index) => (
+            <Breadcrumbs items={[{ name: ui.home, href: "/" }, { name: ui.label }]} breadcrumbsAria={ui.crumbs} />
+            <p className={styles.eyebrow}>{ui.label} · {careerLocation}</p>
+            <h1 id="kariera-heading">{ui.heading}</h1>
+            <p className={styles.intro}>{ui.intro}</p>
+            <nav className={styles.jumpLinks} aria-label={ui.jump}>
+              {ui.openings.map((opening, index) => (
                 <a key={opening.id} href={`#${opening.id}`} className={index === 0 ? styles.heroLink : styles.heroSecondary}>
                   {opening.jumpLabel} <Arrow down />
                 </a>
@@ -132,7 +126,7 @@ export default async function CareerPage({ params }: Props) {
               <div className={styles.photoFrame}>
                 <AuthenticPhoto src={heroPhoto.src} position={heroPhoto.position} priority />
               </div>
-              <figcaption>{heroPhoto.caption.cs} · Fotografie NATURCHEM</figcaption>
+              <figcaption>{heroPhoto.caption[locale]} · {ui.photo}</figcaption>
             </figure>
           ) : null}
         </div>
@@ -141,24 +135,24 @@ export default async function CareerPage({ params }: Props) {
       <div className={`container ${styles.pageBody}`}>
         <section aria-labelledby="volne-pozice" className={styles.positions}>
           <div className={styles.sectionHeading}>
-            <h2 id="volne-pozice" tabIndex={-1}>Koho hledáme</h2>
+            <h2 id="volne-pozice" tabIndex={-1}>{ui.roles}</h2>
             <p>{company.labAddress.street}, {careerLocation}</p>
           </div>
           <div className={styles.openings}>
-            {careerOpenings.map((opening) => (
-              <JobCard key={opening.id} opening={opening} featured={opening.id === "merici-technik"} />
+            {ui.openings.map((opening) => (
+              <JobCard ui={ui} key={opening.id} opening={opening} featured={opening.id === "merici-technik"} />
             ))}
           </div>
         </section>
 
         <section className={styles.contact} aria-labelledby="nabor-heading">
           <div>
-            <h2 id="nabor-heading">Přihláška e-mailem</h2>
-            <p>Pošlete nám krátké představení a životopis. Tlačítko u každé nabídky předvyplní název pozice do předmětu e-mailu.</p>
+            <h2 id="nabor-heading">{ui.apply}</h2>
+            <p>{ui.instructions}</p>
           </div>
           <div className={styles.contactLinks}>
             <a href={`mailto:${careerEmail}`} data-contact-context="recruitment">{careerEmail}</a>
-            <a href={localizeHref("/o-spolecnosti-naturchem", "cs")}>O společnosti NATURCHEM <Arrow /></a>
+            <a href={localizeHref("/o-spolecnosti-naturchem", locale)}>{ui.about} <Arrow /></a>
           </div>
         </section>
       </div>

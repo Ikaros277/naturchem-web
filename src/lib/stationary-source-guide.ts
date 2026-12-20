@@ -46,7 +46,7 @@ const quantities = {
   },
   depositArea: {
     title: "Jaká je celková projektovaná plocha otevřených deponií?",
-    help: "Použijte součet projektovaných ploch deponií v této činnosti, nikoli rozlohu celého areálu.",
+    help: "Započtěte celou projektovanou otevřenou plochu, kde se sypký materiál skladuje a manipuluje se s ním, i sezónně. Vynechte místa určená výhradně pro kusové nebo balené zboží. Nerozhoduje plocha, kterou dnes zabírají hromady.",
     units: { "m²": 3 }
   },
   inhabitants: {
@@ -81,7 +81,7 @@ const quantities = {
   }
 } as const;
 
-type QuantityId = keyof typeof quantities;
+export type QuantityId = keyof typeof quantities;
 type Threshold = { quantity: QuantityId; minimum: number; label: string };
 type Rule = { code: string; name: string; gasBoiler?: boolean; threshold?: Threshold; alternative?: Threshold };
 
@@ -225,7 +225,7 @@ function selectedRule(answers: SourceAnswers): Rule | undefined {
 export function getSourceQuantity(answers: SourceAnswers, alternate = false) {
   const rule = selectedRule(answers);
   const threshold = alternate ? rule?.alternative : rule?.threshold;
-  return threshold ? quantities[threshold.quantity] : undefined;
+  return threshold ? { ...quantities[threshold.quantity], id: threshold.quantity } : undefined;
 }
 
 export function needsIndustrialScope(answers: SourceAnswers) {

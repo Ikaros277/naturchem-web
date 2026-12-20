@@ -1,0 +1,194 @@
+{
+  "Ověřte kapacitu zpracování": [
+    "Check processing capacity",
+    "Verarbeitungskapazität prüfen"
+  ],
+  "Tabulkový limit platí až nad 10 t/rok": [
+    "Table limit applies only above 10 t/year",
+    "Tabellenwert erst über 10 t/Jahr"
+  ],
+  "Co posuzujete v terminálu?": [
+    "What are you assessing at the terminal?",
+    "Was prüfen Sie am Terminal?"
+  ],
+  "Příloha č. 6, body 2 a 3.": [
+    "Annex 6, points 2 and 3.",
+    "Anlage 6 Nr. 2 und 3."
+  ],
+  "Výduch rekuperace par I. etapy": [
+    "Stage I vapour recovery outlet",
+    "Auslass der Gasrückgewinnung Stufe I"
+  ],
+  "Meziskladování par nebo jiný systém": [
+    "Intermediate vapour storage or another system",
+    "Dampfzwischenlagerung oder anderes System"
+  ],
+  "Výduch rekuperace I. etapy": [
+    "Stage I recovery outlet",
+    "Auslass der Rückgewinnung Stufe I"
+  ],
+  "TOC bez methanu 150 mg/m³": [
+    "Non-methane TOC 150 mg/m³",
+    "TOC ohne Methan 150 mg/m³"
+  ],
+  "Co potřebujete ověřit?": [
+    "What do you need to check?",
+    "Was möchten Sie prüfen?"
+  ],
+  "Rozlište výdej paliva a plnění nádrží.": [
+    "Distinguish fuel dispensing from filling storage tanks.",
+    "Unterscheiden Sie Kraftstoffabgabe und Befüllung der Lagertanks."
+  ],
+  "Výdej benzinu u stojanu s rekuperací II. etapy": [
+    "Petrol dispensing with Stage II vapour recovery",
+    "Benzinabgabe an der Zapfsäule mit Gasrückführung Stufe II"
+  ],
+  "Stáčení do nádrže čerpací stanice": [
+    "Delivery to a filling station storage tank",
+    "Befüllung des Lagertanks einer Tankstelle"
+  ],
+  "Příloha č. 6": [
+    "Annex 6",
+    "Anlage 6"
+  ],
+  "Rekuperace II. etapy: nejméně 85 %": [
+    "Stage II vapour recovery: at least 85 %",
+    "Gasrückführung Stufe II: mindestens 85 %"
+  ],
+  "Každou směnu": [
+    "Every shift",
+    "Jede Schicht"
+  ],
+  "Automatické monitorování": [
+    "Automatic monitoring",
+    "Automatische Überwachung"
+  ],
+  "Odborná kontrola": [
+    "Specialist inspection",
+    "Fachprüfung"
+  ],
+  "Určete použitelný režim spalování": [
+    "Identify the applicable combustion regime",
+    "Einschlägige Verbrennungsregelung bestimmen"
+  ],
+  "Jaká je projektovaná kapacita tavení?": [
+    "What is the design melting capacity?",
+    "Wie hoch ist die ausgelegte Schmelzkapazität?"
+  ],
+  "Chov má výjimku z obecné evidence a hlášení": [
+    "Livestock farming is exempt from general records and reporting",
+    "Tierhaltung ist von der allgemeinen Aufzeichnungs- und Meldepflicht ausgenommen"
+  ],
+  "Prověřte spotřebu a fáze procesu": [
+    "Check consumption and process stages",
+    "Verbrauch und Prozessstufen prüfen"
+  ],
+  "Ověřte použitelnou hodnotu pro tuto činnost": [
+    "Check the applicable value for this activity",
+    "Einschlägigen Wert für diese Tätigkeit prüfen"
+  ],
+  "Technické podmínky pro otevřené deponie": [
+    "Technical conditions for open stockpiles",
+    "Technische Anforderungen an offene Halden"
+  ],
+  "Sušení znečištěného skla nebo opalování znečištěných kovů či skla – TOC": [
+    "Drying contaminated glass or flame cleaning contaminated metals or glass – TOC",
+    "Trocknen von verschmutztem Glas oder Abflammen verschmutzter Metalle oder Gläser – TOC"
+  ],
+  "Sušení znečištěného skla nebo opalování znečištěných kovů či skla – TZL": [
+    "Drying contaminated glass or flame cleaning contaminated metals or glass – dust",
+    "Trocknen von verschmutztem Glas oder Abflammen verschmutzter Metalle oder Gläser – Staub"
+  ],
+  "Odvětrání vnitřního prostoru mletí a drcení elektromateriálu – TZL": [
+    "Ventilation of enclosed electrical material grinding and crushing area – dust",
+    "Innenraumentlüftung beim Mahlen und Zerkleinern von Elektromaterial – Staub"
+  ],
+  "Elektroodpad obsahující těkavou organickou látku – TOC": [
+    "Electrical waste containing a volatile organic compound – TOC",
+    "Elektroschrott mit flüchtigem organischem Stoff – TOC"
+  ],
+  "Spalovací proces mimo pece výhradně na zemní plyn – SO₂": [
+    "Combustion except furnaces fired exclusively with natural gas – SO₂",
+    "Verbrennung außer ausschließlich erdgasbeheizten Öfen – SO₂"
+  ],
+  "Suchá úprava bez lázní a bez vodného prostředí – TZL": [
+    "Dry treatment without baths or aqueous media – dust",
+    "Trockenbehandlung ohne Bäder oder wässrige Medien – Staub"
+  ],
+  "Kyselina dusičná v zařízení pro kontinuální provoz – NOₓ": [
+    "Nitric acid in continuous operation equipment – NOₓ",
+    "Salpetersäure in Anlagen für kontinuierlichen Betrieb – NOₓ"
+  ],
+  "Odsávání, doprava, manipulace a ostatní zdroje prachu – TZL": [
+    "Extraction, transport, handling and other dust sources – dust",
+    "Absaugung, Transport, Handhabung und sonstige Staubquellen – Staub"
+  ],
+  "Vlákna, za spalovacím zařízením na snížení emisí – Akrylonitril": [
+    "Fibres after combustion for abatement – acrylonitrile",
+    "Fasern nach Verbrennung zur Emissionsminderung – Acrylnitril"
+  ],
+  "Mechanické zpracování od 1 000 t vstupu za rok podle projektu – TZL": [
+    "Mechanical processing, design input at least 1 000 t/year – dust",
+    "Mechanische Bearbeitung ab 1 000 t ausgelegtem Einsatz pro Jahr – Staub"
+  ],
+  "PUR dílce a stavebniny bez nadouvání uhlovodíkem – TOC": [
+    "PUR parts and building materials without hydrocarbon blowing agents – TOC",
+    "PUR-Teile und Baustoffe ohne Aufschäumen mit Kohlenwasserstoffen – TOC"
+  ],
+  "Tepelné zpracování aminoplastů či fenoplastů – NH₃": [
+    "Thermal processing of aminoplastics or phenoplastics – NH₃",
+    "Thermische Verarbeitung von Amino- oder Phenoplasten – NH₃"
+  ],
+  "Spalování odpadních plynů mimo fléru a mimo výrobu sazí – NOₓ": [
+    "Waste gas combustion excluding flares and carbon black production – NOₓ",
+    "Abgasverbrennung außer Fackeln und Rußherstellung – NOₓ"
+  ],
+  "Jako S, nad 50 t/den, povoleno nejpozději 1. 1. 2007 – Síra": [
+    "As S, over 50 t/day, permitted by 1 January 2007 inclusive – sulphur",
+    "Als S, über 50 t/Tag, bis einschließlich 1. Januar 2007 genehmigt – Schwefel"
+  ],
+  "Jako S, nad 50 t/den, povoleno po 1. 1. 2007 – Síra": [
+    "As S, over 50 t/day, permitted after 1 January 2007 – sulphur",
+    "Als S, über 50 t/Tag, nach dem 1. Januar 2007 genehmigt – Schwefel"
+  ],
+  "Koncentrace kyselého odpadu, hodinový průměr – SO₂": [
+    "Acid waste concentration, hourly average – SO₂",
+    "Aufkonzentrierung saurer Abfälle, Stundenmittel – SO₂"
+  ],
+  "Rozklad a kalcinace, roční průměr na tunu TiO₂ – SO₂": [
+    "Digestion and calcination, annual average per tonne of TiO₂ – SO₂",
+    "Aufschluss und Kalzinierung, Jahresmittel je Tonne TiO₂ – SO₂"
+  ],
+  "Denní průměr, žádný minutový průměr nad 40 mg/m³ – Cl₂": [
+    "Daily average, no one-minute average above 40 mg/m³ – Cl₂",
+    "Tagesmittel, kein Minutenmittel über 40 mg/m³ – Cl₂"
+  ],
+  "Litopon, stálá běloba nebo železité pigmenty – TZL": [
+    "Lithopone, blanc fixe or iron oxide pigments – dust",
+    "Lithopone, Blanc fixe oder Eisenoxidpigmente – Staub"
+  ],
+  "Lisování s pryskyřicí na bázi formaldehydu – Formaldehyd": [
+    "Pressing with formaldehyde-based resin – formaldehyde",
+    "Pressen mit Harz auf Formaldehydbasis – Formaldehyd"
+  ],
+  "Sulfátový regenerační kotel či vápenná pec, O₂ 6 % – TZL": [
+    "Kraft recovery boiler or lime kiln, O₂ 6 % – dust",
+    "Sulfat-Rückgewinnungskessel oder Kalkofen, O₂ 6 % – Staub"
+  ],
+  "Sulfátová výroba, centrální odstraňování zápachu – Síra": [
+    "Kraft process, central deodorisation – sulphur",
+    "Sulfatverfahren, zentrale Geruchsbeseitigung – Schwefel"
+  ],
+  "Míchání a formování s kapalnými pojivy za tepla – TOC": [
+    "Hot mixing and moulding with liquid binders – TOC",
+    "Heißmischen und Formen mit flüssigen Bindemitteln – TOC"
+  ],
+  "Komorové a tunelové pece impregnace na bázi dehtu – TOC": [
+    "Chamber and tunnel kilns for tar-based impregnation – TOC",
+    "Kammer- und Tunnelöfen für die Imprägnierung auf Teerbasis – TOC"
+  ],
+  "Pevný dehet, surová pasta a bloky, výpal a impregnace uhlíku či grafitu – PAH": [
+    "Solid tar, raw paste and blocks, firing and impregnation of carbon or graphite – PAH",
+    "Fester Teer, Rohpaste und Blöcke, Brennen und Imprägnieren von Kohlenstoff oder Graphit – PAH"
+  ]
+}

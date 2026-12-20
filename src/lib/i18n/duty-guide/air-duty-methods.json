@@ -1,0 +1,114 @@
+{
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Poznámka 3 uvádí 507 mg/m³ pro NOₓ, ale srovnávací tabulka 2.2.2 uvádí přísnější hodnotu 500 mg/m³. Ověřte v rozhodnutí. Zkontrolujte přísnější podmínky v rozhodnutí.": [
+    "Annex 2, Table 3.2.1. Normal conditions, dry gas, reference O₂ 5 %. Note 3 gives 507 mg/m³ for NOₓ. The comparison with Table 2.2.2 yields the stricter value of 500 mg/m³. Check the decision for any stricter conditions.",
+    "Anlage 2, Tabelle 3.2.1. Normzustand, trockenes Abgas, Bezugs-O₂ 5 %. Anmerkung 3 nennt 507 mg/m³ für NOₓ. Der Vergleich mit Tabelle 2.2.2 ergibt den strengeren Wert von 500 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  ],
+  "Sloupec A je označený, ale pro zadané podmínky lze prověřit výjimku podle § 11 odst. 8. Krajský úřad může studii vyžádat kvůli místním podmínkám.": [
+    "Column A is marked, but an exemption under Section 11(8) may apply. The regional authority may require a study because of local conditions.",
+    "Spalte A ist markiert, aber eine Ausnahme nach § 11 Abs. 8 kommt in Betracht. Die Regionalbehörde kann wegen örtlicher Gegebenheiten eine Studie verlangen."
+  ],
+  "Doplňte technologii a podmínky zjišťování emisí": [
+    "Add details of the technology and emission determination conditions",
+    "Technologie und Bedingungen der Emissionsermittlung ergänzen"
+  ],
+  "Ověřte spotřebu, procesní ohřev nebo jednotlivé odlučovače a výduchy podle přílohy č. 19. U více zařízení se podmínky posuzují jednotlivě.": [
+    "Check consumption, process heating or individual separators and outlets under Annex 19. Assess multiple units individually.",
+    "Verbrauch, Prozessbeheizung oder einzelne Abscheider und Auslässe nach Anlage 19 prüfen. Mehrere Einheiten einzeln beurteilen."
+  ],
+  "Nejdřív ověřte povinnost kontinuálního měření": [
+    "Check the continuous measurement duty first",
+    "Zuerst die Pflicht zur kontinuierlichen Messung prüfen"
+  ],
+  "U ostatních zdrojů záleží na dosažení limitu pomocí čištění či řízení a projektovaném toku konkrétní látky. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "For other sources check whether compliance depends on treatment or control and check design mass flow for the pollutant. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
+    "Bei anderen Quellen Einhaltung durch Reinigung oder Prozesssteuerung und ausgelegten Massenstrom des Stoffes prüfen. Gilt der spezifische Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Při změně povolení již povoleného zdroje se podle § 12a odst. 5 minimální vzdálenosti neuplatní. Samostatný nový zdroj posuďte zvlášť.": [
+    "Minimum distances do not apply to a permit amendment for an already permitted source under Section 12a(5). Assess a separate new source independently.",
+    "Bei Änderung der Genehmigung einer bereits genehmigten Quelle gelten die Mindestabstände nach § 12a Abs. 5 nicht. Eine eigenständige neue Quelle getrennt beurteilen."
+  ],
+  "Které emise ověřujete?": [
+    "Which emissions are you checking?",
+    "Welche Emissionen prüfen Sie?"
+  ],
+  "Použijte hmotnostní tok v g/h, nikoli roční emisi ani koncentraci.": [
+    "Use mass flow in g/h, not annual emissions or concentration.",
+    "Verwenden Sie den Massenstrom in g/h, nicht Jahresemission oder Konzentration."
+  ],
+  "Prach, oxidy síry a dusíku, TOC, amoniak": [
+    "Dust, sulphur and nitrogen oxides, TOC, ammonia",
+    "Staub, Schwefel- und Stickoxide, TOC, Ammoniak"
+  ],
+  "Sulfan, sirouhlík, chlor, fluor, CO": [
+    "Hydrogen sulphide, carbon disulphide, chlorine, fluorine, CO",
+    "Schwefelwasserstoff, Schwefelkohlenstoff, Chlor, Fluor, CO"
+  ],
+  "Pro kterou látku znáte hodinový tok?": [
+    "For which pollutant do you know the hourly flow?",
+    "Für welchen Stoff kennen Sie den stündlichen Massenstrom?"
+  ],
+  "Zkontrolujte formu vyjádření v protokolu.": [
+    "Check how the report expresses the pollutant.",
+    "Prüfen Sie die Bezugsform des Stoffes im Protokoll."
+  ],
+  "Oxidy síry jako SO₂": [
+    "Sulphur oxides as SO₂",
+    "Schwefeloxide als SO₂"
+  ],
+  "Oxidy dusíku jako NO₂": [
+    "Nitrogen oxides as NO₂",
+    "Stickoxide als NO₂"
+  ],
+  "Organické látky jako TOC": [
+    "Organic compounds as TOC",
+    "Organische Stoffe als TOC"
+  ],
+  "Amoniak a amonné soli jako NH₃": [
+    "Ammonia and ammonium salts as NH₃",
+    "Ammoniak und Ammoniumsalze als NH₃"
+  ],
+  "Jaký je hmotnostní tok?": [
+    "What is the mass flow?",
+    "Wie hoch ist der Massenstrom?"
+  ],
+  "Příloha č. 9: TZL": [
+    "Annex 9: dust",
+    "Anlage 9: Staub"
+  ],
+  "Více než 1250 g/h": [
+    "Over 1250 g/h",
+    "Über 1250 g/h"
+  ],
+  "Nejvýše 1250 g/h": [
+    "At most 1250 g/h",
+    "Höchstens 1250 g/h"
+  ],
+  "Příloha č. 9": [
+    "Annex 9",
+    "Anlage 9"
+  ],
+  "TZL: 100 mg/m³": [
+    "Dust: 100 mg/m³",
+    "Staub: 100 mg/m³"
+  ],
+  "Hodnota 100 mg/m³ platí pouze nad 1250 g/h ve vlhkém plynu při 101,325 kPa a 273,15 K. Z obecného limitu samotného neplyne pravidelné měření podle § 3. Zkontrolujte i samostatné povinnosti z přílohy č. 4 zákona.": [
+    "100 mg/m³ applies only above 1250 g/h in wet gas at 101.325 kPa and 273.15 K. A general limit alone does not require periodic measurements under Section 3. Check separate Annex 4 duties under the Act.",
+    "100 mg/m³ gilt nur über 1250 g/h in feuchtem Gas bei 101,325 kPa und 273,15 K. Der allgemeine Grenzwert allein verpflichtet nicht zur regelmäßigen Messung nach § 3. Gesonderte Pflichten nach Anlage 4 des Gesetzes prüfen."
+  ],
+  "Vyhodnoťte množství za období emisního stropu": [
+    "Assess emissions over the period covered by the ceiling",
+    "Menge im Zeitraum der Emissionsobergrenze bewerten"
+  ],
+  "U látky s emisním stropem zjišťujte emise postupem z rozhodnutí. Z množství v tunách za rok nelze odvodit koncentraci v mg/m³ ani interval měření.": [
+    "Use the method in the decision for pollutants with an emission ceiling. Tonnes per year do not establish concentration in mg/m³ or a measurement interval.",
+    "Bei Emissionsobergrenze Verfahren laut Bescheid anwenden. Aus Tonnen pro Jahr folgen weder Konzentration in mg/m³ noch Messturnus."
+  ],
+  "Ověřte samostatné požadavky na vybranou látku": [
+    "Check separate requirements for this pollutant",
+    "Gesonderte Anforderungen für diesen Stoff prüfen"
+  ],
+  "Projděte technické podmínky ve vyhlášce i v rozhodnutí a přílohu č. 4 zákona. Povinnost zjišťovat emise může vzniknout i bez vlastního specifického limitu.": [
+    "Check technical conditions in the decree and decision and Annex 4 to the Act. Emission determination may be mandatory even without a specific limit for that pollutant.",
+    "Technische Bedingungen der Verordnung und des Bescheids sowie Anlage 4 des Gesetzes prüfen. Eine Ermittlungspflicht kann auch ohne eigenen spezifischen Grenzwert bestehen."
+  ]
+}

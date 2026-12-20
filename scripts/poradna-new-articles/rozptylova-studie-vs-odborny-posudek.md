@@ -63,13 +63,13 @@ Emisní limit splněný na výduchu popisuje zdroj. Vliv u nejbližších domů 
 | Variantní umístění výduchu | Studie už ve fázi projektu |
 | Stávající povolení bez změny emisí | Zda je nutné podklady aktualizovat |
 
-Výjimky se posuzují zvlášť. U studie se sleduje kód zdroje, sloupec A přílohy č. 2 a u vybraných spalovacích zdrojů tepelný příkon, u posudku výjimky podle odstavce 7. Že odpadá jeden podklad, o druhém nerozhoduje. Krajský úřad navíc může studii s ohledem na místní podmínky vyžádat i tam, kde by výjimka jinak platila.
+Výjimky se posuzují zvlášť. U studie se sleduje kód zdroje, sloupec A přílohy č. 2 a u vybraných spalovacích zdrojů tepelný příkon, u posudku výjimky podle odstavce 7. Že odpadá jeden podklad, o druhém nerozhoduje. U vymezených spalovacích zdrojů může krajský úřad studii vyžádat s ohledem na místní podmínky i při splnění podmínek výjimky. Při zvýšení projektovaného výkonu nebo kapacity se samostatně prověřuje, zda se příspěvek zdroje k úrovni znečištění nepochybně nezvýší. V pochybnostech je závazné vyjádření krajského úřadu.
 
 ## Společné vstupy
 
-Oba dokumenty potřebují shodný popis provozu: kapacitu, provozní dobu, výduchy, paliva, dopravu a opatření. Vychází-li každý z jiné varianty, úřad rozdíl vysvětluje a řízení se prodlužuje. Při změně dodavatele, filtrace nebo polohy výduchu proto předejte aktuální projekt oběma zpracovatelům.
+Oba dokumenty potřebují shodný popis provozu: kapacitu, provozní dobu, výduchy, paliva, dopravu a opatření. Vychází-li každý z jiné varianty, může si úřad vyžádat vysvětlení a řízení se tím prodlouží. Při změně dodavatele, filtrace nebo polohy výduchu proto předejte aktuální projekt oběma zpracovatelům.
 
-Firma, která zvyšuje výrobu bez nového komína, ale přechází na dvě směny a přidává odvoz expedice, potřebuje obojí. Posudek ověří zařazení a podmínky změny, studie porovná imisní příspěvek při novém režimu včetně dopravy. Změní-li se během přípravy provozní doba nebo poloha výduchu, aktualizujte oba podklady současně.
+Představte si provoz, který přidává druhou směnu a další jízdy nákladních aut, ale nestaví nový komín. Nejprve porovnejte plánovaný provoz s povolením. Změní se projektovaná kapacita, výkon nebo emise? Samotné zavedení druhé směny ještě neurčuje, které podklady budete potřebovat. Pokud jsou nutné oba, v posudku popíšeme změnu zdroje a ve studii vyčíslíme její vliv na okolí včetně dopravy. Změní-li se provozní doba nebo poloha výduchu, předejte nové údaje oběma zpracovatelům.
 
 ## Nedorozumění v zadání
 

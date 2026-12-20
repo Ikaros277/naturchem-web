@@ -1,5 +1,8 @@
 "use client";
 
+import { useToolText } from "./use-tool-text";
+import { emissionsText } from "./text/emissions";
+
 import { useId, useState } from "react";
 import { NastrojFormula } from "@/components/nastroje/NastrojFormula";
 import {
@@ -61,6 +64,7 @@ function parseOptional(
 }
 
 export function O2Calculator() {
+  const tx = useToolText(emissionsText);
   const id = useId();
   const [cm, setCm] = useState("120");
   const [unit, setUnit] = useState<Unit>("mg/m³");
@@ -72,15 +76,15 @@ export function O2Calculator() {
   const [hours, setHours] = useState("");
 
   const substance = SUBSTANCES.find((s) => s.id === substanceId) ?? SUBSTANCES[0];
-  const customMolar = parseOptional(molarMass, 1000, "Molární hmotnost zadejte v g/mol, např. 46,01 pro NO₂.", 1);
+  const customMolar = parseOptional(molarMass, 1000, tx("Molární hmotnost zadejte v g/mol, např. 46,01 pro NO₂."), 1);
   const molar = substance.molarMass ?? customMolar.value;
   const mgPerM3PerUnit = unit === "mg/m³" ? 1 : molar === null ? null : ppmToMgPerM3(1, molar);
 
-  const flowInput = parseOptional(flow, 1e9, "Průtok zadejte jako nezáporné číslo v m³/h.");
+  const flowInput = parseOptional(flow, 1e9, tx("Průtok zadejte jako nezáporné číslo v m³/h."));
   const hoursInput = parseOptional(
     hours,
     MAX_HOURS_PER_YEAR,
-    `Provozní hodiny zadejte v rozsahu 0 až ${formatPlain(MAX_HOURS_PER_YEAR)} h.`
+    `${tx("Provozní hodiny zadejte v rozsahu 0 až")} ${formatPlain(MAX_HOURS_PER_YEAR)} h.`
   );
 
   const measuredConcentration = parseDecimalInput(cm);
@@ -104,21 +108,21 @@ export function O2Calculator() {
   const direction =
     "error" in result
       ? null
-      : measuredConcentration === 0 ? "Při nulové koncentraci zůstává výsledek nulový."
+      : measuredConcentration === 0 ? tx("Při nulové koncentraci zůstává výsledek nulový.")
       : measuredO2 > referenceO2
-        ? "Naměřený O₂ je vyšší než referenční: spaliny jsou víc zředěné vzduchem, proto je přepočtená koncentrace vyšší než naměřená."
+        ? tx("Naměřený O₂ je vyšší než referenční: spaliny jsou víc zředěné vzduchem, proto je přepočtená koncentrace vyšší než naměřená.")
         : measuredO2 < referenceO2
-          ? "Naměřený O₂ je nižší než referenční, proto je přepočtená koncentrace nižší než naměřená."
-          : "Naměřený a referenční O₂ se shodují, koncentrace se nemění.";
+          ? tx("Naměřený O₂ je nižší než referenční, proto je přepočtená koncentrace nižší než naměřená.")
+          : tx("Naměřený a referenční O₂ se shodují, koncentrace se nemění.");
 
   return (
     <div className="nastroj-panel">
-      <p className="nastroj-guide-lead">Zadejte koncentraci i obsah O₂ pro suchý plyn za stejných podmínek. Referenční O₂ převezměte z podmínek konkrétního emisního limitu.</p>
+      <p className="nastroj-guide-lead">{tx("Zadejte koncentraci i obsah O₂ pro suchý plyn za stejných podmínek. Referenční O₂ převezměte z podmínek konkrétního emisního limitu.")}</p>
       <div className="nastroj-grid">
         <form className="nastroj-form" onSubmit={(e) => e.preventDefault()} noValidate>
           <div className="nastroj-field emission-wide">
             <label htmlFor={`${id}-cm`}>
-              Naměřená koncentrace c<sub>m</sub>
+              {tx("Naměřená koncentrace c")}<sub>m</sub>
             </label>
             <div className="nastroj-input-row">
               <input
@@ -129,21 +133,21 @@ export function O2Calculator() {
                 onChange={(e) => setCm(e.target.value)}
                 {...fieldA11y("concentration")}
               />
-              <select value={unit} onChange={(e) => setUnit(e.target.value as Unit)} aria-label="Jednotka koncentrace">
+              <select value={unit} onChange={(e) => setUnit(e.target.value as Unit)} aria-label={tx("Jednotka koncentrace")}>
                 <option value="mg/m³">mg/m³</option>
                 <option value="ppm">ppm</option>
               </select>
             </div>
-            <p className="nastroj-field-hint">Suchý plyn za normálních podmínek, při naměřeném O₂.</p>
+            <p className="nastroj-field-hint">{tx("Suchý plyn za normálních podmínek, při naměřeném O₂.")}</p>
           </div>
 
           {unit === "ppm" ? (
             <div className="nastroj-field emission-wide">
-              <label htmlFor={`${id}-substance`}>Látka pro převod ppm na mg/m³</label>
+              <label htmlFor={`${id}-substance`}>{tx("Látka pro převod ppm na mg/m³")}</label>
               <select id={`${id}-substance`} value={substanceId} onChange={(e) => setSubstanceId(e.target.value as SubstanceId)}>
                 {SUBSTANCES.filter(s => s.id !== "o2").map((s) => (
                   <option key={s.id} value={s.id}>
-                    {s.label}
+                    {tx(s.label)}
                   </option>
                 ))}
               </select>
@@ -154,8 +158,8 @@ export function O2Calculator() {
                       id={`${id}-molar`}
                       inputMode="decimal"
                       autoComplete="off"
-                      aria-label="Molární hmotnost látky"
-                      placeholder="např. 46,01"
+                      aria-label={tx("Molární hmotnost látky")}
+                      placeholder={tx("např. 46,01")}
                       value={molarMass}
                       onChange={(e) => setMolarMass(e.target.value)}
                       aria-invalid={customMolar.error ? true : undefined}
@@ -175,7 +179,7 @@ export function O2Calculator() {
 
           <div className="nastroj-field">
             <label htmlFor={`${id}-o2m`}>
-              Naměřený O<sub>2,m</sub>
+              {tx("Naměřený O")}<sub>2,m</sub>
             </label>
             <div className="nastroj-input-row">
               <input
@@ -186,13 +190,13 @@ export function O2Calculator() {
                 onChange={(e) => setO2m(e.target.value)}
                 {...fieldA11y("measuredO2")}
               />
-              <span className="nastroj-unit">% obj.</span>
+              <span className="nastroj-unit">{tx("% obj.")}</span>
             </div>
           </div>
 
           <div className="nastroj-field">
             <label htmlFor={`${id}-o2ref`}>
-              Referenční O<sub>2,ref</sub>
+              {tx("Referenční O")}<sub>2,ref</sub>
             </label>
             <div className="nastroj-input-row">
               <input
@@ -203,11 +207,11 @@ export function O2Calculator() {
                 onChange={(e) => setO2ref(e.target.value)}
                 {...fieldA11y("referenceO2")}
               />
-              <span className="nastroj-unit">% obj.</span>
+              <span className="nastroj-unit">{tx("% obj.")}</span>
             </div>
           </div>
           <div className="emission-wide">
-            <div className="nastroj-preset-grid" role="group" aria-label="Typický referenční O₂ podle druhu zdroje">
+            <div className="nastroj-preset-grid" role="group" aria-label={tx("Typický referenční O₂ podle druhu zdroje")}>
               {PRESETS.map((p) => (
                 <button
                   key={p.value}
@@ -217,27 +221,25 @@ export function O2Calculator() {
                   onClick={() => setO2ref(String(p.value))}
                 >
                   <strong>{p.value} %</strong>
-                  <span>{p.label}</span>
+                  <span>{tx(p.label)}</span>
                 </button>
               ))}
             </div>
             <p className="nastroj-field-hint">
-              Typické hodnoty podle{" "}
+              {tx("Typické hodnoty podle")}{" "}
               <a href={`${DECREE_HREF}#pril_2`} target="_blank" rel="noreferrer">
-                vyhlášky č. 415/2012 Sb. <span aria-hidden="true">↗</span>
+                {tx("vyhlášky č. 415/2012 Sb.")} <span aria-hidden="true">↗</span>
               </a>{" "}
-              pro spalovací zdroje nad 0,3 MW a pod 50 MW a pro spalovny odpadu. U zdrojů od 50 MW platí 6 % pro pevná
-              paliva včetně biomasy a 15 % pro pístové motory i plynové turbíny. Závazný referenční O₂ najdete u emisního
-              limitu Vašeho zdroje ve vyhlášce nebo v povolení provozu.
+              {tx("pro spalovací zdroje nad 0,3 MW a pod 50 MW a pro spalovny odpadu. U zdrojů od 50 MW platí 6 % pro pevná paliva včetně biomasy a 15 % pro pístové motory i plynové turbíny. Závazný referenční O₂ najdete u emisního limitu Vašeho zdroje ve vyhlášce nebo v povolení provozu.")}
             </p>
           </div>
 
           <details className="nastroj-more">
-            <summary>Hmotnostní tok a roční emise (volitelné)</summary>
+            <summary>{tx("Hmotnostní tok a roční emise (volitelné)")}</summary>
           <fieldset className="nastroj-fieldset">
-            <legend className="sr-only">Hmotnostní tok a roční emise</legend>
+            <legend className="sr-only">{tx("Hmotnostní tok a roční emise")}</legend>
             <div className="nastroj-field">
-              <label htmlFor={`${id}-flow`}>Průtok suchých spalin V̇</label>
+              <label htmlFor={`${id}-flow`}>{tx("Průtok suchých spalin V̇")}</label>
               <div className="nastroj-input-row">
                 <input
                   id={`${id}-flow`}
@@ -245,14 +247,14 @@ export function O2Calculator() {
                   autoComplete="off"
                   value={flow}
                   onChange={(e) => setFlow(e.target.value)}
-                  placeholder="např. 4 500"
+                  placeholder={tx("např. 4 500")}
                   aria-invalid={flowInput.error ? true : undefined}
                   aria-describedby={`${id}-flow-hint${flowInput.error ? ` ${id}-flow-error` : ""}`}
                 />
                 <span className="nastroj-unit">m³/h</span>
               </div>
               <p className="nastroj-field-hint" id={`${id}-flow-hint`}>
-                Skutečný průtok za normálních podmínek při naměřeném O₂, jak ho uvádí protokol.
+                {tx("Skutečný průtok za normálních podmínek při naměřeném O₂, jak ho uvádí protokol.")}
               </p>
               {flowInput.error ? (
                 <p className="nastroj-field-error" id={`${id}-flow-error`}>
@@ -261,7 +263,7 @@ export function O2Calculator() {
               ) : null}
             </div>
             <div className="nastroj-field">
-              <label htmlFor={`${id}-hours`}>Provozní hodiny za rok</label>
+              <label htmlFor={`${id}-hours`}>{tx("Provozní hodiny za rok")}</label>
               <div className="nastroj-input-row">
                 <input
                   id={`${id}-hours`}
@@ -269,7 +271,7 @@ export function O2Calculator() {
                   autoComplete="off"
                   value={hours}
                   onChange={(e) => setHours(e.target.value)}
-                  placeholder="např. 6 000"
+                  placeholder={tx("např. 6 000")}
                   aria-invalid={hoursInput.error ? true : undefined}
                   aria-describedby={hoursInput.error ? `${id}-hours-error` : undefined}
                 />
@@ -288,27 +290,27 @@ export function O2Calculator() {
         <div className="nastroj-result" aria-live="polite">
           {"error" in result ? (
             <p className="nastroj-result-error" id={errorId}>
-              {result.error}
+              {tx(result.error)}
             </p>
           ) : (
             <>
-              <p className="nastroj-result-label">Koncentrace při referenčním O₂ {formatPlain(referenceO2)} %</p>
+              <p className="nastroj-result-label">{tx("Koncentrace při referenčním O₂")} {formatPlain(referenceO2)} %</p>
               <p className="nastroj-result-value">
                 {formatMeasure(result.referenceValue)} <span>{unit}</span>
               </p>
               {unit === "ppm" ? (
                 result.referenceMgPerM3 !== null ? (
                   <p className="nastroj-result-value nastroj-result-value--sm">
-                    ≈ {formatMeasure(result.referenceMgPerM3)} <span>mg/m³ ({substance.short})</span>
+                    ≈ {formatMeasure(result.referenceMgPerM3)} <span>mg/m³ ({tx(substance.short)})</span>
                   </p>
                 ) : (
-                  <p className="nastroj-result-meta">Pro převod na mg/m³ zadejte molární hmotnost látky.</p>
+                  <p className="nastroj-result-meta">{tx("Pro převod na mg/m³ zadejte molární hmotnost látky.")}</p>
                 )
               ) : null}
 
               <div className="nastroj-result-block">
                 <p className="nastroj-result-meta">
-                  Přepočítací faktor <strong>{formatNumber(result.factor, 3)}</strong> = (21 − {formatPlain(referenceO2)}) / (21 −{" "}
+                  {tx("Přepočítací faktor")} <strong>{formatNumber(result.factor, 3)}</strong> = (21 − {formatPlain(referenceO2)}) / (21 −{" "}
                   {formatPlain(measuredO2)}) = {formatPlain(21 - referenceO2)} / {formatPlain(21 - measuredO2)}
                 </p>
                 <p className="nastroj-result-meta">{direction}</p>
@@ -316,18 +318,18 @@ export function O2Calculator() {
 
               {result.o2SensitivityPct === null ? (
                 <p className="nastroj-result-warning">
-                  O₂ je příliš blízko 21 %. Při zvýšení o 0,1 procentního bodu už přepočet nelze použít. Ověřte vstupy.
+                  {tx("O₂ je příliš blízko 21 %. Při zvýšení o 0,1 procentního bodu už přepočet nelze použít. Ověřte vstupy.")}
                 </p>
               ) : result.o2SensitivityPct >= 2 && measuredConcentration > 0 ? (
                 <p className="nastroj-result-warning">
-                  Při zvýšení naměřeného O₂ o 0,1 procentního bodu by přepočtená koncentrace vzrostla o{" "}
+                  {tx("Při zvýšení naměřeného O₂ o 0,1 procentního bodu by přepočtená koncentrace vzrostla o")}{" "}
                   {formatPlain(result.o2SensitivityPct, 1)} %.
                 </p>
               ) : null}
 
               {flowInput.value !== null ? (
                 <div className="nastroj-result-block">
-                  <p className="nastroj-result-label">Hmotnostní tok</p>
+                  <p className="nastroj-result-label">{tx("Hmotnostní tok")}</p>
                   {result.massFlowGPerH !== null && result.measuredMgPerM3 !== null ? (
                     <>
                       <p className="nastroj-result-value nastroj-result-value--sm">
@@ -339,14 +341,14 @@ export function O2Calculator() {
                       </p>
                       {result.annualEmissionKg !== null && hoursInput.value !== null ? (
                         <p className="nastroj-result-meta">
-                          Roční emise při {formatPlain(hoursInput.value)} h provozu:{" "}
+                          {tx("Roční emise při")} {formatPlain(hoursInput.value)} {tx("h provozu:")}{" "}
                           <strong>{formatMeasure(result.annualEmissionKg)} kg</strong>
                           {result.annualEmissionKg >= 1000 ? ` (${formatMeasure(result.annualEmissionKg / 1000)} t)` : ""}
                         </p>
                       ) : null}
                     </>
                   ) : (
-                    <p className="nastroj-result-meta">Pro hmotnostní tok z ppm zvolte látku nebo zadejte její molární hmotnost.</p>
+                    <p className="nastroj-result-meta">{tx("Pro hmotnostní tok z ppm zvolte látku nebo zadejte její molární hmotnost.")}</p>
                   )}
                 </div>
               ) : null}
@@ -355,17 +357,16 @@ export function O2Calculator() {
         </div>
       </div>
 
-      <NastrojFormula note="Vzorec platí pro suchý plyn; 21 % obj. je zaokrouhlený obsah kyslíku v suchém vzduchu. U tepelného zpracování odpadu stanoví vyhláška případy, kdy se přepočet na referenční O₂ neprovádí, například při spalování v atmosféře obohacené kyslíkem.">
+      <NastrojFormula note={tx("Vzorec platí pro suchý plyn; 21 % obj. je zaokrouhlený obsah kyslíku v suchém vzduchu. U tepelného zpracování odpadu stanoví vyhláška případy, kdy se přepočet na referenční O₂ neprovádí, například při spalování v atmosféře obohacené kyslíkem.")}>
         <p>
-          Čím víc vzduchu se do spalin dostane, tím vyšší je obsah kyslíku a tím víc jsou škodliviny zředěné. Emisní limity
-          proto platí pro stanovený referenční obsah kyslíku a naměřenou koncentraci na něj přepočítáme:
+          {tx("Čím víc vzduchu se do spalin dostane, tím vyšší je obsah kyslíku a tím víc jsou škodliviny zředěné. Emisní limity proto platí pro stanovený referenční obsah kyslíku a naměřenou koncentraci na něj přepočítáme:")}
         </p>
-        <p className="nastroj-eq" role="math" aria-label="c ref rovná se c m krát (21 minus O2 ref) děleno (21 minus O2 m)">
+        <p className="nastroj-eq" role="math" aria-label={tx("c ref rovná se c m krát (21 minus O2 ref) děleno (21 minus O2 m)")}>
           c<sub>ref</sub> = c<sub>m</sub> · (21 − O<sub>2,ref</sub>) / (21 − O<sub>2,m</sub>)
         </p>
         {"error" in result ? null : (
           <p>
-            S Vašimi hodnotami: {formatPlain(measuredConcentration)} · (21 − {formatPlain(referenceO2)}) / (21 −{" "}
+            {tx("S Vašimi hodnotami:")} {formatPlain(measuredConcentration)} · (21 − {formatPlain(referenceO2)}) / (21 −{" "}
             {formatPlain(measuredO2)}) = {formatPlain(measuredConcentration)} · {formatNumber(result.factor, 3)} ={" "}
             <strong>
               {formatMeasure(result.referenceValue)} {unit}
@@ -374,24 +375,20 @@ export function O2Calculator() {
           </p>
         )}
         <p>
-          Hmotnostní tok počítáme z naměřené koncentrace a skutečného průtoku: ṁ = c<sub>m</sub> · V̇. Obě hodnoty musí
-          platit pro stejný plyn, tedy suchý, za normálních podmínek a při naměřeném O₂. Přepočtená koncentrace patří
-          k průtoku přepočtenému na referenční O₂ (c<sub>ref</sub> · V̇<sub>ref</sub> dává stejný hmotnostní tok), proto ji
-          se skutečným průtokem nenásobíme.
+          {tx("Hmotnostní tok počítáme z naměřené koncentrace a skutečného průtoku: ṁ = c")}<sub>m</sub> {tx("· V̇. Obě hodnoty musí platit pro stejný plyn, tedy suchý, za normálních podmínek a při naměřeném O₂. Přepočtená koncentrace patří k průtoku přepočtenému na referenční O₂ (c")}<sub>ref</sub> · V̇<sub>ref</sub> {tx("dává stejný hmotnostní tok), proto ji se skutečným průtokem nenásobíme.")}
         </p>
         <p>
-          Roční emise = hmotnostní tok × provozní hodiny.{" "}
+          {tx("Roční emise = hmotnostní tok × provozní hodiny.")}{" "}
           <a href={`${DECREE_HREF}#par_12`} target="_blank" rel="noreferrer">
-            Vyhláška č. 415/2012 Sb., § 12 odst. 1 písm. d) <span aria-hidden="true">↗</span>
+            {tx("Vyhláška č. 415/2012 Sb., § 12 odst. 1 písm. d)")} <span aria-hidden="true">↗</span>
           </a>{" "}
-          uvádí tento součin s hmotnostním tokem z jednorázového autorizovaného měření jako jeden ze způsobů výpočtu
-          ročních emisí, pokud vystihuje znečišťování lépe než výpočet z měrné výrobní emise.
+          {tx("uvádí tento součin s hmotnostním tokem z jednorázového autorizovaného měření jako jeden ze způsobů výpočtu ročních emisí, pokud vystihuje znečišťování lépe než výpočet z měrné výrobní emise.")}
         </p>
         {unit === "ppm" ? (
           <p>
-            Převod ppm na mg/m³ za normálních podmínek (0 °C, 101,325 kPa): c [mg/m³] = c [ppm] · M /{" "}
-            {formatPlain(MOLAR_VOLUME_NORMAL_L)}, kde M je molární hmotnost v g/mol a {formatPlain(MOLAR_VOLUME_NORMAL_L)}{" "}
-            l/mol je molární objem ideálního plynu. Oxidy dusíku vyhláška vyjadřuje jako NO₂.
+            {tx("Převod ppm na mg/m³ za normálních podmínek (0 °C, 101,325 kPa): c [mg/m³] = c [ppm] · M /")}{" "}
+            {formatPlain(MOLAR_VOLUME_NORMAL_L)}{tx(", kde M je molární hmotnost v g/mol a")} {formatPlain(MOLAR_VOLUME_NORMAL_L)}{" "}
+            {tx("l/mol je molární objem ideálního plynu. Oxidy dusíku vyhláška vyjadřuje jako NO₂.")}
           </p>
         ) : null}
       </NastrojFormula>

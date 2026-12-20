@@ -1,0 +1,246 @@
+{
+  "V povolení přiřaďte každému výduchu předepsané látky a provozní režim. U posledního protokolu zkontrolujte, zda zachycuje i změny technologie.": [
+    "Match each outlet in the permit to the specified pollutants and operating mode. Check whether the latest report reflects any process changes.",
+    "Ordnen Sie jeder Austrittsstelle die im Bescheid genannten Schadstoffe und Betriebszustände zu. Prüfen Sie, ob der letzte Messbericht technische Änderungen berücksichtigt."
+  ],
+  "Podle Vašeho povolení upřesníme rozsah měření a navrhneme termín podle chodu zařízení.": [
+    "We will use your permit to define the scope of testing and suggest a date that fits your operating schedule.",
+    "Wir klären anhand Ihrer Genehmigung den Messumfang und schlagen einen Termin passend zum Anlagenbetrieb vor."
+  ],
+  "Rozhodnutí se změnami, seznam technologií a výduchů, provozní evidence a poslední protokoly.": [
+    "Decision and amendments, list of processes and outlets, operating records and latest reports.",
+    "Bescheid mit Änderungen, Übersicht der Verfahren und Austrittsstellen, Betriebsaufzeichnungen und letzte Messberichte."
+  ],
+  "Projdeme s Vámi podklady a navrhneme, kde je potřeba doplnit údaje nebo řešit změnu povolení.": [
+    "We will review your documents and identify any missing information or potential need to amend the permit.",
+    "Wir prüfen mit Ihnen die Unterlagen und klären, welche Angaben fehlen und wo eine Genehmigungsänderung zu prüfen ist."
+  ],
+  "Probrat výsledky měření": [
+    "Discuss test results",
+    "Messergebnisse besprechen"
+  ],
+  "Povinnost měřit, rozsah látek a termín závisí na zařazení a režimu konkrétního zdroje. Pokud máte povolení nebo poslední protokol, přiložte je k zadání.": [
+    "Whether testing is required, which pollutants it covers and when it is due depend on the source classification and operating regime. Include the permit or latest report if available.",
+    "Ob, wann und welche Schadstoffe zu messen sind, hängt von der Einstufung und Betriebsweise der Quelle ab. Fügen Sie nach Möglichkeit die Genehmigung oder den letzten Bericht bei."
+  ],
+  "Upřesníme, které výduchy a látky připadají v úvahu, a domluvíme podmínky měření.": [
+    "We will identify the relevant outlets and pollutants and agree the test conditions with you.",
+    "Wir klären die relevanten Austrittsstellen und Schadstoffe und stimmen die Messbedingungen mit Ihnen ab."
+  ],
+  "Před spuštěním ověřte, zda potřebujete povolení": [
+    "Check permit requirements before starting up",
+    "Genehmigungspflicht vor der Inbetriebnahme prüfen"
+  ],
+  "Prověříme zařazení technologie a připravíme potřebné podklady i žádost o povolení provozu.": [
+    "We will check the classification and prepare the supporting documents and operating permit application.",
+    "Wir prüfen die Einstufung und erstellen die erforderlichen Unterlagen und den Antrag auf Betriebsgenehmigung."
+  ],
+  "Povolení nového stacionárního zdroje": [
+    "Permitting a new stationary source",
+    "Genehmigung einer neuen stationären Quelle"
+  ],
+  "U zdroje vyjmenovaného v příloze č. 2 je k provozu třeba povolení. U zařízení v režimu IPPC prověřte rozsah integrovaného povolení.": [
+    "Operating a source listed in Annex 2 requires a permit. For an IPPC installation check what the integrated permit covers.",
+    "Der Betrieb einer in Anlage 2 gelisteten Quelle erfordert eine Genehmigung. Prüfen Sie bei IPPC-Anlagen den Umfang der integrierten Genehmigung."
+  ],
+  "Nejdříve ověřte činnost, projektovanou kapacitu a případné sčítání zdrojů. Poté zjistěte, jaké podklady jsou potřeba už pro povolení záměru a které pro provoz.": [
+    "Check the activity, design capacity and whether sources must be aggregated. Identify which documents you need for project approval and which for operation.",
+    "Prüfen Sie Tätigkeit, Auslegungskapazität und eine mögliche Zusammenfassung von Quellen. Klären Sie, welche Unterlagen bereits für die Zulassung des Vorhabens nötig sind und welche für den Betrieb."
+  ],
+  "Popis technologie, kapacity, paliva či suroviny, výduchy a ostatní zdroje v provozovně.": [
+    "Process description, capacities, fuels or raw materials, outlets and other sources on site.",
+    "Verfahrensbeschreibung, Kapazitäten, Brennstoffe oder Rohstoffe, Austrittsstellen und weitere Quellen am Standort."
+  ],
+  "Nejprve ověřte oprávnění k provozu": [
+    "First confirm your authority to operate",
+    "Zuerst die Berechtigung zum Betrieb klären"
+  ],
+  "Pomůžeme určit kód zdroje a připravit žádost o povolení provozu.": [
+    "We can identify the source code and help prepare the operating permit application.",
+    "Wir helfen bei der Zuordnung des Quellencodes und beim Antrag auf Betriebsgenehmigung."
+  ],
+  "Zdroj v provozu bez doloženého povolení": [
+    "Operating source with no permit on file",
+    "Quelle in Betrieb ohne Genehmigungsnachweis"
+  ],
+  "Vyjmenovaný zdroj smíte provozovat jen s potřebným povolením. Nejdřív zjistěte, zda už technologii zahrnuje integrované povolení celého zařízení.": [
+    "You may operate a listed source only with the required permit. First check whether the integrated permit for the installation already covers the process.",
+    "Eine gelistete Quelle dürfen Sie nur mit der erforderlichen Genehmigung betreiben. Prüfen Sie zunächst, ob die integrierte Genehmigung der Gesamtanlage das Verfahren bereits abdeckt."
+  ],
+  "Pokud oprávnění k provozu nemůžete ověřit, obraťte se hned na krajský úřad. Popište technologii a její kapacitu. Samotné měření ani podaná žádost povolení nenahradí.": [
+    "If you cannot confirm authority to operate, contact the regional authority immediately. Describe the process and capacity. Neither testing nor a pending application replaces a permit.",
+    "Können Sie die Berechtigung zum Betrieb nicht klären, wenden Sie sich sofort an die Regionalbehörde. Beschreiben Sie Verfahren und Kapazität. Weder eine Messung noch ein eingereichter Antrag ersetzt die Genehmigung."
+  ],
+  "Datum zahájení provozu, technické listy, celkové kapacity, suroviny, výduchy a přehled dalších zdrojů.": [
+    "Start date, equipment data sheets, total capacities, materials, outlets and other sources.",
+    "Betriebsbeginn, technische Datenblätter, Gesamtkapazitäten, Rohstoffe, Austrittsstellen und Übersicht weiterer Quellen."
+  ],
+  "Prověření zařazení zdroje a povolení provozu": [
+    "Check source classification and permit status",
+    "Quelleneinstufung und Genehmigungsstand prüfen"
+  ],
+  "Porovnejte výsledky pro každý výduch zvlášť": [
+    "Compare results separately for each outlet",
+    "Ergebnisse je Austrittsstelle vergleichen"
+  ],
+  "Vysvětlíme Vám vyhodnocení našeho protokolu a ukážeme, které údaje využijete v provozní evidenci.": [
+    "We will explain the assessment in our report and identify the figures you need for your operating records.",
+    "Wir erläutern die Auswertung in unserem Messbericht und zeigen, welche Angaben Sie für die Betriebsaufzeichnungen brauchen."
+  ],
+  "Vyhodnocení protokolu o emisích": [
+    "Interpreting the emissions test report",
+    "Auswertung des Emissionsmessberichts"
+  ],
+  "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. U dvou výduchů stejné linky se podmínky mohou lišit.": [
+    "Check the unit, reference conditions and operating mode for each pollutant. Two outlets on one line may have different requirements.",
+    "Prüfen Sie für jeden Schadstoff Einheit, Bezugsbedingungen und Betriebsweise. Für zwei Austrittsstellen derselben Linie können unterschiedliche Vorgaben gelten."
+  ],
+  "Označte konkrétní řádek protokolu a odpovídající podmínku rozhodnutí, pokud ji máte. Při nejasnostech si nechte vysvětlit způsob vyhodnocení od zpracovatele protokolu.": [
+    "Mark the relevant line in the report and the matching permit condition if available. If the assessment is unclear, ask the report author to explain the method used.",
+    "Markieren Sie die betreffende Zeile im Messbericht und die zugehörige Auflage im Bescheid, sofern vorhanden. Lassen Sie sich bei Unklarheiten das Auswertungsverfahren vom Verfasser des Berichts erläutern."
+  ],
+  "Protokol s výsledky, popis provozu během měření a případné rozhodnutí včetně změn.": [
+    "Results report, operating conditions during testing and any decision with its amendments.",
+    "Messbericht, Betriebsbedingungen während der Messung und gegebenenfalls Bescheid mit Änderungen."
+  ],
+  "Měření emisí: Kotelna": [
+    "Emissions testing: boiler house",
+    "Emissionsmessung im Heizhaus"
+  ],
+  "Ke každému kotli přiřaďte jeho palivo a komín": [
+    "Identify the fuel and stack for each boiler",
+    "Jedem Kessel Brennstoff und Schornstein zuordnen"
+  ],
+  "Uveďte, které kotle mohou běžet současně a při jakém zatížení. Pokud měníte palivo, popište i původní stav.": [
+    "Specify which boilers can run together and at what load. For a fuel change, include the previous operating conditions.",
+    "Geben Sie an, welche Kessel gleichzeitig mit welcher Last laufen können. Beschreiben Sie bei einem Brennstoffwechsel auch den vorherigen Zustand."
+  ],
+  "Termín ohlaste nejméně 5 pracovních dní před měřením": [
+    "Give at least 5 working days’ notice of the test date",
+    "Messtermin mindestens 5 Arbeitstage im Voraus melden"
+  ],
+  "Domluvíme s Vámi termín podle plánu výroby, upřesníme údaje pro hlášení a provedeme autorizované měření emisí.": [
+    "We will agree a date around production, clarify the notification details and carry out authorised emissions testing.",
+    "Wir stimmen den Termin mit Ihrer Produktionsplanung ab, klären die Angaben zur Meldung und führen die autorisierte Emissionsmessung durch."
+  ],
+  "Jednorázové měření emisí": [
+    "One-off emissions test",
+    "Emissionseinzelmessung"
+  ],
+  "Jako provozovatel hlásíte termín přes ISPOP. Provozovna musí být před podáním registrovaná v CRŽP.": [
+    "As the operator you report the date via ISPOP. The site must be registered in CRŽP before filing.",
+    "Als Betreiber melden Sie den Termin über ISPOP. Die Betriebsstätte muss vor der Meldung im CRŽP registriert sein."
+  ],
+  "Vyberte den, kdy zařízení poběží v požadovaném režimu. Dohodněte, kdo za Vaši firmu hlášení podá, a zkontrolujte stav podání v ISPOP.": [
+    "Choose a day when the plant will run in the required mode. Agree who will file for your company and check the status in ISPOP.",
+    "Wählen Sie einen Tag mit dem erforderlichen Betriebszustand der Anlage. Klären Sie, wer für Ihr Unternehmen meldet, und prüfen Sie den Status in ISPOP."
+  ],
+  "Identifikátor provozovny, zdroj, výduchy, měřené látky, údaje o autorizované osobě a navržený termín.": [
+    "Site identifier, source, outlets, pollutants, authorised provider details and proposed date.",
+    "Kennung der Betriebsstätte, Quelle, Austrittsstellen, zu messende Schadstoffe, Angaben zur autorisierten Messstelle und Terminvorschlag."
+  ],
+  "Domluvit měření emisí": [
+    "Arrange emissions testing",
+    "Emissionsmessung vereinbaren"
+  ],
+  "V ISPOP nejprve zrušte původní termín": [
+    "Cancel the original date in ISPOP first",
+    "Zunächst den ursprünglichen Termin in ISPOP stornieren"
+  ],
+  "Domluvíme s Vámi náhradní měření s ohledem na režim zdroje a čas pro ohlášení.": [
+    "We will agree a new date allowing for operating conditions and the notification period.",
+    "Wir vereinbaren einen Ersatztermin unter Berücksichtigung der Betriebsweise und der Meldefrist."
+  ],
+  "Změna termínu jednorázového měření": [
+    "Rescheduling a one-off test",
+    "Terminänderung bei einer Einzelmessung"
+  ],
+  "Při předem předvídatelné změně nebo zrušení ohlaste jako provozovatel změnu přes ISPOP nejméně 1 pracovní den před původním termínem.": [
+    "For a foreseeable change or cancellation, the operator must notify ISPOP at least 1 working day before the original date.",
+    "Bei vorhersehbarer Verschiebung oder Absage melden Sie dies als Betreiber mindestens 1 Arbeitstag vor dem ursprünglichen Termin über ISPOP."
+  ],
+  "Pokud máte měření objednané u nás, dejte nám o změně vědět hned, abychom upravili plán výjezdu. V ISPOP si uschovejte potvrzení o podání.": [
+    "If you booked us, let us know immediately so we can adjust our visit. Keep the ISPOP receipt.",
+    "Haben Sie uns beauftragt, informieren Sie uns sofort, damit wir den Einsatz umplanen können. Bewahren Sie die ISPOP-Eingangsbestätigung auf."
+  ],
+  "Číslo podání, zdroj, původní termín, důvod změny a případný náhradní den.": [
+    "Filing number, source, original date, reason for the change and any proposed new date.",
+    "Meldungsnummer, Quelle, ursprünglicher Termin, Änderungsgrund und gegebenenfalls Ersatztermin."
+  ],
+  "Probrat náhradní termín": [
+    "Discuss a new date",
+    "Ersatztermin besprechen"
+  ],
+  "Zaznamenejte čas a důvod výpadku": [
+    "Record when the outage started and why",
+    "Zeitpunkt und Grund des Ausfalls festhalten"
+  ],
+  "Pokud máte výjezd domluvený s námi, zavolejte nám. Náhradní termín zvolíme podle obnovení výroby a času potřebného k ohlášení.": [
+    "If we are due to visit, call us. We will choose a new date allowing for production to restart and for the notice period.",
+    "Ist ein Einsatz mit uns vereinbart, rufen Sie uns an. Beim Ersatztermin berücksichtigen wir den Wiederanlauf der Produktion und die Meldefrist."
+  ],
+  "Neplánovaná odstávka před měřením": [
+    "Unplanned shutdown before testing",
+    "Ungeplanter Stillstand vor der Messung"
+  ],
+  "Lhůta jednoho pracovního dne se vztahuje na předvídatelné změny. U náhlé poruchy si bez odkladu ověřte postup u České inspekce životního prostředí.": [
+    "The one-working-day notice period applies to foreseeable changes. For a sudden breakdown, check the procedure immediately with the Czech Environmental Inspectorate.",
+    "Die Frist von einem Arbeitstag gilt für vorhersehbare Änderungen. Klären Sie bei einer plötzlichen Störung das Vorgehen unverzüglich mit der tschechischen Umweltinspektion."
+  ],
+  "Informujte ihned toho, kdo má měření provést. Připravte původní hlášení a záznam o poruše. Nový termín ohlaste přes ISPOP nejméně 5 pracovních dní před měřením.": [
+    "Notify the testing provider immediately. Have the original notification and breakdown record ready. Report the new date via ISPOP at least 5 working days before testing.",
+    "Informieren Sie sofort die Messstelle. Halten Sie die ursprüngliche Meldung und den Störungsnachweis bereit. Melden Sie den neuen Termin mindestens 5 Arbeitstage vor der Messung über ISPOP."
+  ],
+  "Číslo původního hlášení, čas odstávky, postižené zařízení a předpokládané obnovení provozu.": [
+    "Original notification number, shutdown time, affected equipment and expected restart.",
+    "Nummer der ursprünglichen Meldung, Zeitpunkt des Stillstands, betroffene Anlage und voraussichtlicher Wiederanlauf."
+  ],
+  "Probrat náhradní měření": [
+    "Discuss a replacement test",
+    "Ersatzmessung besprechen"
+  ],
+  "Údaje z protokolu hlásí autorizovaná osoba": [
+    "The authorised provider reports the test data",
+    "Die autorisierte Messstelle meldet die Daten aus dem Bericht"
+  ],
+  "Pokud jsme u Vás měřili my, projdeme s Vámi výsledky a jejich využití pro provozní evidenci.": [
+    "If we conducted the tests, we can explain the results and how to use them in your operating records.",
+    "Haben wir die Messung durchgeführt, erläutern wir Ihnen die Ergebnisse und ihre Verwendung in den Betriebsaufzeichnungen."
+  ],
+  "Protokol z jednorázového měření": [
+    "One-off emissions test report",
+    "Bericht zur Emissionseinzelmessung"
+  ],
+  "U povinného jednorázového měření hlásí autorizovaná osoba údaje z protokolu přes ISPOP formulářem F_OVZ_JME do 60 dnů od měření. Tato lhůta neurčuje, kdy Vám má dodat protokol.": [
+    "For a mandatory one-off test, the authorised provider submits report data via ISPOP on form F_OVZ_JME within 60 days of the measurement. This does not set the deadline for sending you the report.",
+    "Bei einer vorgeschriebenen Einzelmessung meldet die autorisierte Messstelle die Berichtsdaten innerhalb von 60 Tagen nach der Messung über ISPOP mit dem Formular F_OVZ_JME. Diese Frist bestimmt nicht, wann Sie den Bericht erhalten."
+  ],
+  "S osobou, která měření provedla, si potvrďte termín předání protokolu. Pokud už protokol máte, porovnejte seznam výduchů a látek se zadáním.": [
+    "Confirm the delivery date with the testing provider. If you have the report, compare its outlets and pollutants with your order.",
+    "Vereinbaren Sie den Liefertermin für den Bericht mit der Messstelle. Liegt der Bericht vor, vergleichen Sie die Austrittsstellen und Schadstoffe mit dem Auftrag."
+  ],
+  "Datum měření, identifikace zdroje, ohlášení termínu a dostupné výsledky.": [
+    "Test date, source identifier, notification of the date and available results.",
+    "Messdatum, Quellenkennung, Terminmeldung und vorhandene Ergebnisse."
+  ],
+  "Kontrola povolení provozu": [
+    "Operating permit review",
+    "Prüfung der Betriebsgenehmigung"
+  ],
+  "Porovnejte seznam povolených zdrojů se skutečným provozem": [
+    "Check the list of permitted sources against actual operations",
+    "Genehmigte Quellen mit dem tatsächlichen Betrieb abgleichen"
+  ],
+  "V jedné hale mohou být například dvě lakovací kabiny se společným výduchem. V rozhodnutí proto hledejte označení obou kabin, jejich kapacitu a popis odsávání.": [
+    "Two spray booths in one hall might share a single outlet. Check that the decision identifies both booths, their capacity and the extraction system.",
+    "Zwei Lackierkabinen in einer Halle können eine gemeinsame Austrittsstelle haben. Prüfen Sie im Bescheid die Bezeichnungen beider Kabinen, ihre Kapazität und die Beschreibung der Absaugung."
+  ],
+  "Ke každému zařízení přiřaďte příslušnou část rozhodnutí. Pokud některý údaj nesouhlasí, popište rozdíl a ověřte další postup s úřadem, který rozhodnutí vydal.": [
+    "Match each unit to the relevant section of the decision. Describe any discrepancy and ask the issuing authority how to proceed.",
+    "Ordnen Sie jeder Anlage den betreffenden Abschnitt im Bescheid zu. Beschreiben Sie Abweichungen und klären Sie das Vorgehen mit der ausstellenden Behörde."
+  ],
+  "Probrat podmínky povolení": [
+    "Discuss permit conditions",
+    "Genehmigungsauflagen besprechen"
+  ]
+}

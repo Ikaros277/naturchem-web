@@ -1,0 +1,266 @@
+{
+  "t/rok": [
+    "t/year",
+    "t/Jahr"
+  ],
+  "kg/rok": [
+    "kg/year",
+    "kg/Jahr"
+  ],
+  "Jaký je roční hmotnostní tok této látky při projektovaném výkonu?": [
+    "What is the annual mass flow of this pollutant at design capacity?",
+    "Wie hoch ist der jährliche Massenstrom dieses Stoffes bei Auslegungsleistung?"
+  ],
+  "Použijte tok při maximálním projektovaném výkonu a koncentraci odpovídající specifickému emisnímu limitu. Nezadávejte loňské emise.": [
+    "Use the flow at maximum design capacity and a concentration equal to the specific emission limit. Do not enter last year's emissions.",
+    "Verwenden Sie den Massenstrom bei maximaler Auslegungsleistung und einer Konzentration in Höhe des spezifischen Emissionsgrenzwerts. Tragen Sie keine Vorjahresemissionen ein."
+  ],
+  "Kterou látku chcete ověřit?": [
+    "Which pollutant do you want to check?",
+    "Welchen Schadstoff möchten Sie prüfen?"
+  ],
+  "Tuhé znečišťující látky (TZL)": [
+    "Particulate matter (TZL)",
+    "Staub (TZL)"
+  ],
+  "Oxid siřičitý (SO₂)": [
+    "Sulphur dioxide (SO₂)",
+    "Schwefeldioxid (SO₂)"
+  ],
+  "Oxidy dusíku vyjádřené jako NO₂": [
+    "Nitrogen oxides expressed as NO₂",
+    "Stickoxide als NO₂"
+  ],
+  "Oxid uhelnatý (CO)": [
+    "Carbon monoxide (CO)",
+    "Kohlenmonoxid (CO)"
+  ],
+  "Jiný případ nebo nevím": [
+    "Other case or unsure",
+    "Anderer Fall oder unsicher"
+  ],
+  "U každé látky rozhoduje její vlastní hmotnostní tok. Další látky posuďte zvlášť.": [
+    "Use the individual mass flow of each pollutant. Assess other pollutants separately.",
+    "Der jeweilige Massenstrom ist maßgeblich. Prüfen Sie weitere Stoffe einzeln."
+  ],
+  "Chlor a plynné anorganické sloučeniny jako Cl": [
+    "Chlorine and gaseous inorganic chlorine compounds as Cl",
+    "Chlor und gasförmige anorganische Chlorverbindungen als Cl"
+  ],
+  "Plynné anorganické sloučeniny fluoru jako F": [
+    "Gaseous inorganic fluorine compounds as F",
+    "Gasförmige anorganische Fluorverbindungen als F"
+  ],
+  "Těkavé organické látky vyjádřené jako TOC": [
+    "Volatile organic compounds as TOC",
+    "Flüchtige organische Verbindungen als TOC"
+  ],
+  "Sulfan": [
+    "Hydrogen sulphide",
+    "Schwefelwasserstoff"
+  ],
+  "Interval zatím nelze spolehlivě určit": [
+    "The interval cannot yet be reliably determined",
+    "Das Intervall lässt sich noch nicht zuverlässig bestimmen"
+  ],
+  "Číselný limit je potřeba ověřit": [
+    "Verify the numerical limit",
+    "Zahlenwert des Grenzwerts prüfen"
+  ],
+  "Ověřte konkrétní činnost a látky v příslušné příloze vyhlášky. U zdrojů s individuálními technickými podmínkami samotný kód nestačí. Porovnejte s platným povolením pro tuto látku a výduch.": [
+    "Check the activity and pollutants in the applicable annex to the decree. For sites with individual technical conditions the code alone is insufficient. Compare with the valid permit for this pollutant and outlet.",
+    "Prüfen Sie Tätigkeit und Stoffe in der einschlägigen Anlage der Verordnung. Bei individuellen technischen Auflagen reicht der Code allein nicht aus. Vergleichen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  ],
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření.": [
+    "Specify the operating regime, relevant pollutants, design parameters and valid permit. Check exemptions and any continuous measurements before choosing the interval.",
+    "Ergänzen Sie Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und gültige Genehmigung. Prüfen Sie vor der Wahl des Intervalls Ausnahmen und etwaige kontinuierliche Messungen."
+  ],
+  "Specifický limit stanoví jen naše povolení": [
+    "Only our permit sets the specific limit",
+    "Nur unsere Genehmigung legt den spezifischen Grenzwert fest"
+  ],
+  "Kde najdete limit pro tuto látku a výduch?": [
+    "Where is the limit for this pollutant and outlet specified?",
+    "Wo ist der Grenzwert für diesen Stoff und diese Austrittsstelle festgelegt?"
+  ],
+  "Na tento výduch a látku se vztahuje specifický limit z uvedeného bodu vyhlášky": [
+    "The specific limit in the cited provision of the decree applies to this outlet and pollutant",
+    "Für diese Austrittsstelle und diesen Stoff gilt der spezifische Grenzwert aus der genannten Bestimmung der Verordnung"
+  ],
+  "Kdy plánujete zahájit provoz?": [
+    "When do you plan to start operating?",
+    "Wann ist die Inbetriebnahme geplant?"
+  ],
+  "Vyplňte plánované datum zahájení. Předpis se může do spuštění změnit, i když už je povolení vydané.": [
+    "Enter the planned start date. Rules may change before start-up even if a permit has already been issued.",
+    "Geben Sie das geplante Datum ein. Die Vorschriften können sich bis dahin auch bei bereits erteilter Genehmigung ändern."
+  ],
+  "U vyjmenovaného zdroje řešte povolení před zahájením provozu. Zařazení v řízení provádí krajský úřad. Sčítání a souběh zdrojů tento jednotlivý výsledek nenahrazuje.": [
+    "Obtain a permit before operating a listed source. The regional authority classifies it during the proceedings. This single-source assessment excludes aggregation and concurrent operation.",
+    "Für eine gelistete Quelle benötigen Sie vor Betriebsbeginn eine Genehmigung. Die Regionalbehörde stuft sie im Verfahren ein. Diese Einzelprüfung umfasst weder Zusammenrechnung noch gleichzeitigen Betrieb."
+  ],
+  "Co si připravit pro řízení": [
+    "Documents for the proceedings",
+    "Unterlagen für das Verfahren"
+  ],
+  "Odborný posudek": [
+    "Expert report",
+    "Fachgutachten"
+  ],
+  "Rozptylová studie (A)": [
+    "Dispersion study (A)",
+    "Ausbreitungsstudie (A)"
+  ],
+  "Kompenzační opatření (B)": [
+    "Compensatory measures (B)",
+    "Ausgleichsmaßnahmen (B)"
+  ],
+  "Pro příslušné řízení ověřte odborný posudek podle § 11 odst. 7 včetně výjimek. Záleží na typu řízení a na tom, co se mění.": [
+    "Check the expert report requirement and exemptions under Section 11(7). The procedure and the change in question matter.",
+    "Prüfen Sie die Gutachtenpflicht samt Ausnahmen nach § 11 Abs. 7. Entscheidend sind Verfahrensart und Gegenstand der Änderung."
+  ],
+  "Kterou činnost a látku posuzujete?": [
+    "Which activity and pollutant are you assessing?",
+    "Welche Tätigkeit und welchen Stoff prüfen Sie?"
+  ],
+  "Jiná kombinace nebo si nejsem jistý zařazením": [
+    "Other combination or unsure of classification",
+    "Andere Kombination oder Einstufung unklar"
+  ],
+  "kg/h": [
+    "kg/h",
+    "kg/h"
+  ],
+  "Sloupec B u této položky označený není.": [
+    "Column B is unmarked for this entry.",
+    "Spalte B ist bei diesem Eintrag nicht markiert."
+  ],
+  "Zadaný projektovaný hodinový tok TOC překračuje 10 kg/h a limit je dodržován pomocí zařízení ke snižování emisí. Závěr platí pro TOC; jiné látky a výduchy posuďte samostatně.": [
+    "The design TOC flow exceeds 10 kg/h and abatement is used to meet the limit. This finding applies to TOC; assess other pollutants and outlets separately.",
+    "Der Auslegungsmassenstrom für TOC übersteigt 10 kg/h und eine Abgasreinigung sichert die Einhaltung des Grenzwerts. Diese Aussage betrifft TOC. Prüfen Sie weitere Stoffe und Austrittsstellen getrennt."
+  ],
+  "Sloupec A je označený. Pro příslušné řízení prověřte rozptylovou studii, dotčené látky s imisními limity a výjimky podle § 11 odst. 8.": [
+    "Column A is marked. Check the dispersion study requirement, pollutants subject to ambient air limits and exemptions under Section 11(8).",
+    "Spalte A ist markiert. Prüfen Sie die Ausbreitungsstudie, Stoffe mit Immissionsgrenzwerten und Ausnahmen nach § 11 Abs. 8."
+  ],
+  "Vyžaduje povolení nepřetržitý záznam parametru?": [
+    "Does the permit require continuous parameter recording?",
+    "Verlangt die Genehmigung eine kontinuierliche Aufzeichnung des Parameters?"
+  ],
+  "Odpovězte Ano, pokud na řízení procesu nebo čisticím zařízení závisí dodržení úrovně znečišťování a povolení ukládá nepřetržité měření i záznam parametru pro tuto látku.": [
+    "Choose Yes if compliance depends on process control or abatement and the permit requires continuous measurement and recording of the parameter for this pollutant.",
+    "Wählen Sie Ja, wenn die Einhaltung von der Prozesssteuerung oder Abgasreinigung abhängt und die Genehmigung für diesen Stoff kontinuierliche Messung und Aufzeichnung des Parameters verlangt."
+  ],
+  "Ano, obě podmínky jsou splněné": [
+    "Yes, both conditions are met",
+    "Ja, beide Voraussetzungen sind erfüllt"
+  ],
+  "Ne, tento režim se neuplatní": [
+    "No, this regime does not apply",
+    "Nein, diese Regelung gilt nicht"
+  ],
+  "Nevím, ověřím v povolení": [
+    "Unsure, I will check the permit",
+    "Unklar, ich prüfe die Genehmigung"
+  ],
+  "Platí při potvrzeném nepřetržitém měření a záznamu parametru podle § 3 odst. 3 písm. b) bodu 11. Další měření nejdříve po 18 měsících.": [
+    "Applies if continuous measurement and recording of the parameter under Section 3(3)(b), point 11 is confirmed. Next measurement after at least 18 months.",
+    "Gilt bei bestätigter kontinuierlicher Messung und Aufzeichnung des Parameters nach § 3 Abs. 3 Buchst. b Nr. 11. Nächste Messung frühestens nach 18 Monaten."
+  ],
+  "Máte pro zdroj specifický limit nebo emisní strop?": [
+    "Is there a specific emission limit or ceiling for the source?",
+    "Gilt für die Quelle ein spezifischer Emissionsgrenzwert oder eine Emissionsobergrenze?"
+  ],
+  "Zohledněte všechny látky celého zdroje, vyhlášku i rozhodnutí. Technická podmínka sama o sobě není emisní strop.": [
+    "Consider all pollutants for the whole source, the decree and the decision. A technical condition alone is not an emission ceiling.",
+    "Prüfen Sie alle Stoffe der gesamten Quelle, die Verordnung und den Bescheid. Eine technische Auflage allein ist keine Emissionsobergrenze."
+  ],
+  "Ano, alespoň jeden": [
+    "Yes, at least one",
+    "Ja, mindestens einer oder eine"
+  ],
+  "Nemáme žádný a ověřili jsme to pro celý zdroj": [
+    "None, confirmed for the whole source",
+    "Keine, für die gesamte Quelle geprüft"
+  ],
+  "Co platí pro posuzovanou látku?": [
+    "What applies to this pollutant?",
+    "Was gilt für diesen Stoff?"
+  ],
+  "Porovnejte výrok rozhodnutí s tabulkou emisních limitů. Emisní strop omezuje množství za danou dobu.": [
+    "Compare the operative part of the decision with the emission limit table. A ceiling restricts the quantity over a specified period.",
+    "Vergleichen Sie den verfügenden Teil des Bescheids mit der Grenzwerttabelle. Eine Obergrenze begrenzt die Menge in einem bestimmten Zeitraum."
+  ],
+  "Má specifický emisní limit": [
+    "A specific emission limit",
+    "Ein spezifischer Emissionsgrenzwert"
+  ],
+  "Má pouze emisní strop": [
+    "An emission ceiling only",
+    "Nur eine Emissionsobergrenze"
+  ],
+  "Limit nebo strop platí pro jinou látku": [
+    "A limit or ceiling applies to a different pollutant",
+    "Grenzwert oder Obergrenze gilt für einen anderen Stoff"
+  ],
+  "Obecné limity se na tento zdroj neuplatní": [
+    "General limits do not apply to this source",
+    "Allgemeine Grenzwerte gelten für diese Quelle nicht"
+  ],
+  "Máte nejméně jeden specifický limit nebo emisní strop. Pro další látky nepřebírejte hodnoty z přílohy č. 9.": [
+    "There is at least one specific limit or ceiling. Do not apply Annex 9 values to other pollutants.",
+    "Mindestens ein spezifischer Grenzwert oder eine Emissionsobergrenze gilt. Übernehmen Sie für andere Stoffe keine Werte aus Anlage 9."
+  ],
+  "§ 4 odst. 3 zákona": [
+    "Section 4(3) of the Act",
+    "§ 4 Abs. 3 des Gesetzes"
+  ],
+  "Bod 1.7 pro zadané podmínky neukládá kontinuální měření": [
+    "Point 1.7 does not require continuous measurement under these conditions",
+    "Nr. 1.7 verlangt bei diesen Angaben keine kontinuierliche Messung"
+  ],
+  "Příloha č. 4, část B bod 1.7": [
+    "Annex 4, Part B, point 1.7",
+    "Anlage 4 Teil B Nr. 1.7"
+  ],
+  "Rozhodují konkrétní podmínky povolení": [
+    "The specific permit conditions govern",
+    "Die individuellen Auflagen sind maßgeblich"
+  ],
+  "Označte v rozhodnutí výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.": [
+    "Identify the outlet, pollutant, unit, reference conditions and determination method in the decision. Where only the permit sets a limit, find the interval there too (Section 3(7)). We can check it against the applicable rules.",
+    "Suchen Sie im Bescheid Austrittsstelle, Stoff, Einheit, Bezugsbedingungen und Ermittlungsverfahren. Bei Grenzwerten allein aus der Genehmigung entnehmen Sie ihr auch den Turnus (§ 3 Abs. 7). Wir vergleichen ihn mit den einschlägigen Vorschriften."
+  ],
+  "Kterou skupinu látek ověřujete?": [
+    "Which group of pollutants are you checking?",
+    "Welche Stoffgruppe prüfen Sie?"
+  ],
+  "Příloha č. 4 část B bod 1.7 zákona pracuje s ročním tokem při maximálním projektovaném výkonu.": [
+    "Annex 4, Part B, point 1.7 of the Act uses annual mass flow at maximum design capacity.",
+    "Anlage 4 Teil B Nr. 1.7 des Gesetzes bezieht sich auf den jährlichen Massenstrom bei maximaler Auslegungsleistung."
+  ],
+  "Prach, SO₂, oxidy dusíku nebo CO": [
+    "Dust, SO₂, nitrogen oxides or CO",
+    "Staub, SO₂, Stickoxide oder CO"
+  ],
+  "Chlor, fluor, těkavé organické látky nebo sulfan": [
+    "Chlorine, fluorine, volatile organic compounds or hydrogen sulphide",
+    "Chlor, Fluor, flüchtige organische Verbindungen oder Schwefelwasserstoff"
+  ],
+  "Porovnávejte každou látku zvlášť.": [
+    "Compare each pollutant separately.",
+    "Vergleichen Sie jeden Stoff einzeln."
+  ],
+  "TZL": [
+    "Particulate matter (TZL)",
+    "Staub (TZL)"
+  ],
+  "Prověřte měření i pro látky bez specifického limitu": [
+    "Check measurements for pollutants without a specific limit too",
+    "Messpflichten auch für Stoffe ohne spezifischen Grenzwert prüfen"
+  ],
+  "Zvláštní jednorázová měření": [
+    "Special periodic measurements",
+    "Besondere Einzelmessungen"
+  ]
+}

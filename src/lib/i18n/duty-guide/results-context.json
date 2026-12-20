@@ -1,0 +1,46 @@
+{
+  "Poznamenejte si, kdy zvuk začíná a ustává, kde je nejsilnější a zda je slyšet i venku. V domě zkuste porovnat časy s chodem ventilátorů nebo vytápění.": [
+    "Record when the noise starts and stops, where it is loudest and whether it is audible outside. Compare these times with the operating hours of fans or heating in the building.",
+    "Notieren Sie, wann das Geräusch einsetzt und aufhört, wo es am lautesten ist und ob es auch draußen hörbar ist. Vergleichen Sie die Zeiten mit dem Betrieb von Lüftern oder Heizung im Haus."
+  ],
+  "Zjistěte, v jakém režimu zařízení při stížnosti běželo": [
+    "Find out how the equipment was running when the noise was reported",
+    "Ermitteln Sie, in welchem Betriebszustand sich die Anlage zum gemeldeten Zeitpunkt befand"
+  ],
+  "Porovnejte časy rušení se spínáním ventilátorů, čerpadla nebo chlazení. Poznamenejte si nastavení výkonu a souběh s dalšími jednotkami.": [
+    "Compare the times of the disturbance with the switching cycles of the fans, pump or cooling system. Record the power settings and which other units were running at the same time.",
+    "Vergleichen Sie die Zeiten der Störung mit den Schaltzeiten der Lüfter, der Pumpe oder der Kühlung. Notieren Sie die Leistungsstufe und welche weiteren Geräte gleichzeitig liefen."
+  ],
+  "Umístění jednotek a nejbližších domů, provozní režimy a časy rušení.": [
+    "Identify the locations of the units and nearest homes, the operating modes and the times of the disturbance.",
+    "Geben Sie die Standorte der Geräte und der nächsten Wohnhäuser, die Betriebszustände und die Zeiten der Störung an."
+  ],
+  "Domluvíme s Vámi měření u dotčeného domu v době, kdy zařízení pracuje v popsaném režimu.": [
+    "We can arrange to measure noise at the affected home when the equipment is running in the conditions you described.",
+    "Wir vereinbaren mit Ihnen eine Messung am betroffenen Wohnhaus, wenn die Anlage im beschriebenen Betriebszustand läuft."
+  ],
+  "Před prodloužením zkušebního provozu nebo přechodem na běžný provoz ověřte další postup u krajské hygienické stanice (KHS).": [
+    "Check with the regional public health authority (KHS) how to proceed before extending trial operation or switching to regular operation.",
+    "Klären Sie vor einer Verlängerung des Probebetriebs oder dem Übergang zum Regelbetrieb das weitere Vorgehen mit der regionalen Gesundheitsbehörde (KHS)."
+  ],
+  "Ke každé činnosti přiřaďte dostupné výsledky a označte, co dosud nebylo posouzeno. Chybějící podklady začněte řešit hned. Pokud se blíží lhůta, projednejte postup přímo s hygienickou stanicí.": [
+    "Match the available results to each task and flag any tasks that have yet to be assessed. Start gathering missing records straight away. If a deadline is approaching, discuss the next steps directly with the public health authority.",
+    "Ordnen Sie jeder Tätigkeit die vorliegenden Ergebnisse zu und kennzeichnen Sie noch offene Beurteilungen. Kümmern Sie sich umgehend um fehlende Unterlagen. Falls eine Frist bevorsteht, stimmen Sie das weitere Vorgehen direkt mit der Gesundheitsbehörde ab."
+  ],
+  "Vyznačte zdroje hluku a nejbližší obytné domy. Sepište, co běží současně, kdy probíhá expedice a která zařízení zůstávají v chodu v noci. Pokud máte zadání od úřadu, porovnejte s ním plánovaný režim měření.": [
+    "Mark the noise sources and the nearest homes. List which units run together, when goods are dispatched and which equipment runs at night. If an authority has specified requirements, compare these with the operating conditions planned for the survey.",
+    "Markieren Sie die Schallquellen und die nächstgelegenen Wohnhäuser. Halten Sie fest, welche Anlagen gleichzeitig laufen, wann der Versand stattfindet und welche Geräte nachts in Betrieb bleiben. Gleichen Sie die für die Messung vorgesehenen Betriebszustände mit etwaigen Vorgaben der Behörde ab."
+  ],
+  "Ověřte, zda výpočet končí expedicí, nebo zahrnuje i další fáze životního cyklu. U společné linky zjistěte, jak lze rozdělit spotřebu mezi výrobky. Pouhé dělení emisí celé firmy počtem kusů může výsledek zkreslit.": [
+    "Check whether the calculation ends at dispatch or includes later life cycle stages. If products share a production line, determine how to allocate consumption to each product. Simply dividing total company emissions by the number of units produced may distort the result.",
+    "Klären Sie, ob die Berechnung beim Versand endet oder weitere Lebenszyklusphasen umfasst. Prüfen Sie bei einer gemeinsamen Fertigungslinie, wie sich der Verbrauch den Produkten zuordnen lässt. Die Gesamtemissionen des Unternehmens durch die Stückzahl zu teilen, kann das Ergebnis verzerren."
+  ],
+  "Datum zahájení práce, pracoviště, směnnost, počty pracovníků, ochranná opatření a dostupné podklady o expozici.": [
+    "Start date of the work, workplace, shift pattern, staffing levels, protective measures and available exposure data.",
+    "Beginn der Tätigkeit, Arbeitsplatz, Schichtsystem, Beschäftigtenzahl, Schutzmaßnahmen und verfügbare Angaben zur Exposition."
+  ],
+  "Zkontrolujte drcení, vrtání, pásy a expedici": [
+    "Check crushing, drilling, conveyor belts and dispatch",
+    "Prüfen Sie Brechvorgänge, Bohrarbeiten, Förderbänder und Versand"
+  ]
+}

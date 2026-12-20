@@ -1,7 +1,9 @@
 import { company } from "@/lib/site";
 
 export const careerPagePath = "/kariera";
-export const careerNavLink = { href: careerPagePath, label: "Kariéra" } as const;
+export function careerNavLink(locale: "cs" | "en" | "de") {
+  return { href: careerPagePath, label: { cs: "Kariéra", en: "Careers", de: "Karriere" }[locale] };
+}
 export const careerLocation = company.labAddress.city;
 export const careerEmail = company.email;
 
@@ -59,7 +61,7 @@ export const careerOpenings: readonly CareerOpening[] = [
   }
 ];
 
-export function careerApplicationHref(opening: CareerOpening) {
-  const subject = encodeURIComponent(`Kariéra NATURCHEM – ${opening.title}`);
+export function careerApplicationHref(opening: CareerOpening, label = "Kariéra") {
+  const subject = encodeURIComponent(`${label} NATURCHEM – ${opening.title}`);
   return `mailto:${careerEmail}?subject=${subject}`;
 }

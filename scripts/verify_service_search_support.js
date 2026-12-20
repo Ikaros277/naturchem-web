@@ -132,7 +132,7 @@ async function main() {
     const groupModule = load(path.join(root, "src/lib/reference-example-groups" + (locale === "cs" ? "" : "-" + locale) + ".ts"));
     const groups = locale === "cs" ? groupModule.referenceExampleGroups : groupModule.referenceExampleGroupsEn;
     const examples = reference.referenceExamples;
-    assert.equal(examples.length, locale === "cs" ? 33 : 16, "Seven additional Czech cases; translated counts stay unchanged");
+    assert.equal(examples.length, 33, "All three locales include the same 33 projects");
     const ids = groups.flatMap(group => group.exampleIds);
     assert.equal(new Set(ids).size, ids.length, "Each case belongs to one reference group, not several projects");
     assert.deepEqual([...ids].sort(), examples.map(item => item.id).sort(), "Every reference is reachable");

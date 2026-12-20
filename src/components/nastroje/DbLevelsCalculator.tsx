@@ -1,5 +1,8 @@
 "use client";
 
+import { useToolText } from "./use-tool-text";
+import { levelsText } from "./text/levels";
+
 import { useRef, useState } from "react";
 import { NastrojFormula } from "@/components/nastroje/NastrojFormula";
 import {
@@ -58,8 +61,8 @@ function levelsWord(n: number): string {
   return n >= 2 && n <= 4 ? "hladiny" : "hladin";
 }
 
-function rowName(row: LevelRow | undefined, index: number): string {
-  return row?.label.trim() || `řádek ${index + 1}`;
+function getRowName(tx: (s: string) => string, row: LevelRow | undefined, index: number): string {
+  return row?.label.trim() || `${tx("řádek")} ${index + 1}`;
 }
 
 function sharePct(value: number): string {
@@ -83,11 +86,13 @@ function ExampleTerms({ levels, weights }: { levels: number[]; weights?: number[
 }
 
 export function DbLevelsCalculator() {
+  const tx = useToolText(levelsText);
+  const rowName = (row: LevelRow | undefined, index: number) => getRowName(tx, row, index);
   const nextId = useRef(3);
   const [mode, setMode] = useState<Mode>("sum");
   const [rows, setRows] = useState<LevelRow[]>([
-    { id: "r1", label: "Zdroj A", value: "48", hours: "" },
-    { id: "r2", label: "Zdroj B", value: "45", hours: "" }
+    { id: "r1", label: tx("Zdroj A"), value: "48", hours: "" },
+    { id: "r2", label: tx("Zdroj B"), value: "45", hours: "" }
   ]);
   const [totalForSubtract, setTotalForSubtract] = useState("55");
   const [partForSubtract, setPartForSubtract] = useState("50");
@@ -97,7 +102,7 @@ export function DbLevelsCalculator() {
   }
 
   function applyPreset(preset: Preset) {
-    if (preset.rows) setRows(preset.rows.map(([label, value, hours = ""]) => makeRow(label, value, hours)));
+    if (preset.rows) setRows(preset.rows.map(([label, value, hours = ""]) => makeRow(tx(label), value, hours)));
     if (preset.total !== undefined) setTotalForSubtract(preset.total);
     if (preset.part !== undefined) setPartForSubtract(preset.part);
   }
@@ -121,16 +126,16 @@ export function DbLevelsCalculator() {
     if (parsed.invalidRows.length > 0) {
       const i = parsed.invalidRows[0];
       error = rows[i].value.trim()
-        ? `Hladina u „${rowName(rows[i], i)}“ není číslo. Opravte ji, nebo řádek odeberte.`
-        : `U „${rowName(rows[i], i)}“ je vyplněna pouze doba. Doplňte hladinu, nebo dobu vymažte.`;
+        ? `${tx("Hladina u „")}${rowName(rows[i], i)}${tx("“ není číslo. Opravte ji, nebo řádek odeberte.")}`
+        : `${tx("U „")}${rowName(rows[i], i)}${tx("“ je vyplněna pouze doba. Doplňte hladinu, nebo dobu vymažte.")}`;
     } else if (levels.length === 0) {
-      error = "Zadejte alespoň jednu hladinu.";
+      error = tx("Zadejte alespoň jednu hladinu.");
     } else if (invalidHoursAt >= 0) {
       const name = rowName(levelRows[invalidHoursAt], parsed.rowIndex[invalidHoursAt]);
       error =
         hoursText[invalidHoursAt] === ""
-          ? `Doplňte dobu u „${name}“, nebo dobu vymažte u všech řádků.`
-          : `Doba u „${name}“ musí být kladné číslo v hodinách.`;
+          ? `${tx("Doplňte dobu u „")}${name}${tx("“, nebo dobu vymažte u všech řádků.")}`
+          : `${tx("Doba u „")}${name}${tx("“ musí být kladné číslo v hodinách.")}`;
     }
   }
 
@@ -148,7 +153,7 @@ export function DbLevelsCalculator() {
     (timedAverage && "error" in timedAverage && timedAverage.error) ||
     (subtraction && "error" in subtraction && subtraction.error) ||
     null;
-  const shownError = error ?? mathError;
+  const shownError = error ?? (mathError ? tx(mathError) : null);
   const invalidRowSet = new Set(mode === "subtract" ? [] : parsed.invalidRows);
   const invalidHoursRow = invalidHoursAt >= 0 ? parsed.rowIndex[invalidHoursAt] : -1;
   const contrib = !shownError && contributions && !("error" in contributions) ? contributions : null;
@@ -157,13 +162,13 @@ export function DbLevelsCalculator() {
   const arithmeticMean = levels.length > 0 ? levels.reduce((a, l) => a + l, 0) / levels.length : 0;
   const blankNote =
     parsed.blankRows.length > 0
-      ? ` Prázdné řádky (${parsed.blankRows.length}) nezapočítáváme.`
+      ? ` ${tx("Prázdné řádky (")}${parsed.blankRows.length}${tx(") nezapočítáváme.")}`
       : "";
   const levelGap = parseDecimalInput(totalForSubtract) - parseDecimalInput(partForSubtract);
 
   return (
     <div className="nastroj-panel">
-      <div className="nastroj-mode-tabs" role="group" aria-label="Režim výpočtu">
+      <div className="nastroj-mode-tabs" role="group" aria-label={tx("Režim výpočtu")}>
         {MODES.map(([id, label]) => (
           <button
             key={id}
@@ -172,18 +177,18 @@ export function DbLevelsCalculator() {
             className={mode === id ? "is-active" : undefined}
             onClick={() => setMode(id)}
           >
-            {label}
+            {tx(label)}
           </button>
         ))}
       </div>
 
-      <div className="nastroj-chip-row" role="group" aria-label="Příklady k vyzkoušení">
+      <div className="nastroj-chip-row" role="group" aria-label={tx("Příklady k vyzkoušení")}>
         <span className="nastroj-chip-row-label" aria-hidden="true">
-          Příklady:
+          {tx("Příklady:")}
         </span>
         {PRESETS[mode].map((preset) => (
           <button key={preset.label} type="button" className="nastroj-chip" onClick={() => applyPreset(preset)}>
-            {preset.label}
+            {tx(preset.label)}
           </button>
         ))}
       </div>
@@ -195,9 +200,9 @@ export function DbLevelsCalculator() {
               className={`nastroj-level-row nastroj-level-head${mode === "average" ? " nastroj-level-row--timed" : ""}`}
               aria-hidden="true"
             >
-              <span>Název</span>
-              <span>Hladina</span>
-              {mode === "average" ? <span>Doba</span> : null}
+              <span>{tx("Název")}</span>
+              <span>{tx("Hladina")}</span>
+              {mode === "average" ? <span>{tx("Doba")}</span> : null}
             </div>
             {rows.map((row, index) => (
               <div
@@ -205,15 +210,15 @@ export function DbLevelsCalculator() {
                 className={`nastroj-level-row${mode === "average" ? " nastroj-level-row--timed" : ""}`}
               >
                 <input
-                  aria-label={`Název řádku ${index + 1}`}
+                  aria-label={`${tx("Název řádku")} ${index + 1}`}
                   value={row.label}
                   maxLength={40}
                   onChange={(e) => updateRow(row.id, { label: e.target.value })}
-                  placeholder={`Zdroj ${index + 1}`}
+                  placeholder={`${tx("Zdroj")} ${index + 1}`}
                 />
                 <div className="nastroj-input-row">
                   <input
-                    aria-label={`Hladina v dB, ${rowName(row, index)}`}
+                    aria-label={`${tx("Hladina v dB,")} ${rowName(row, index)}`}
                     inputMode="decimal"
                     autoComplete="off"
                     value={row.value}
@@ -226,7 +231,7 @@ export function DbLevelsCalculator() {
                 {mode === "average" ? (
                   <div className="nastroj-input-row">
                     <input
-                      aria-label={`Doba v hodinách, ${rowName(row, index)}`}
+                      aria-label={`${tx("Doba v hodinách,")} ${rowName(row, index)}`}
                       inputMode="decimal"
                       autoComplete="off"
                       value={row.hours}
@@ -240,7 +245,7 @@ export function DbLevelsCalculator() {
                 <button
                   type="button"
                   className="nastroj-icon-btn"
-                  aria-label={`Odebrat ${rowName(row, index)}`}
+                  aria-label={`${tx("Odebrat")} ${rowName(row, index)}`}
                   disabled={rows.length <= 1}
                   onClick={() => setRows((prev) => prev.filter((r) => r.id !== row.id))}
                 >
@@ -255,16 +260,15 @@ export function DbLevelsCalculator() {
               onClick={() =>
                 setRows((prev) => [
                   ...prev,
-                  makeRow(mode === "average" ? `Měření ${prev.length + 1}` : `Zdroj ${String.fromCharCode(65 + prev.length)}`)
+                  makeRow(mode === "average" ? `${tx("Měření")} ${prev.length + 1}` : `${tx("Zdroj")} ${String.fromCharCode(65 + prev.length)}`)
                 ])
               }
             >
-              + Přidat hladinu
+              {tx("+ Přidat hladinu")}
             </button>
             {mode === "average" ? (
               <p className="nastroj-field-hint">
-                Bez doby počítáme průměr stejně dlouhých intervalů. Když vyplníte dobu u všech řádků, vyjde ekvivalentní
-                hladina za celou dobu a přepočet na osmihodinovou směnu.
+                {tx("Bez doby počítáme průměr stejně dlouhých intervalů. Když vyplníte dobu u všech řádků, vyjde ekvivalentní hladina za celou dobu a přepočet na osmihodinovou směnu.")}
               </p>
             ) : null}
           </div>
@@ -272,7 +276,7 @@ export function DbLevelsCalculator() {
           <form className="nastroj-form" onSubmit={(e) => e.preventDefault()} noValidate>
             <label className="nastroj-field">
               <span>
-                Celková hladina L<sub>tot</sub> (zdroj i pozadí)
+                {tx("Celková hladina L")}<sub>tot</sub> {tx("(zdroj i pozadí)")}
               </span>
               <div className="nastroj-input-row">
                 <input
@@ -286,7 +290,7 @@ export function DbLevelsCalculator() {
             </label>
             <label className="nastroj-field">
               <span>
-                Odečítaná hladina L<sub>part</sub> (např. pozadí bez zdroje)
+                {tx("Odečítaná hladina L")}<sub>part</sub> {tx("(např. pozadí bez zdroje)")}
               </span>
               <div className="nastroj-input-row">
                 <input
@@ -299,8 +303,7 @@ export function DbLevelsCalculator() {
               </div>
             </label>
             <p className="nastroj-field-hint">
-              Typické použití je odečet hluku pozadí: celková hladina se měří se zdrojem v provozu, pozadí při vypnutém
-              zdroji.
+              {tx("Typické použití je odečet hluku pozadí: celková hladina se měří se zdrojem v provozu, pozadí při vypnutém zdroji.")}
             </p>
           </form>
         )}
@@ -310,63 +313,62 @@ export function DbLevelsCalculator() {
             <p className="nastroj-result-error">{shownError}</p>
           ) : mode === "sum" && contrib && loudest ? (
             <>
-              <p className="nastroj-result-label">Celková hladina</p>
+              <p className="nastroj-result-label">{tx("Celková hladina")}</p>
               <p className="nastroj-result-value">{formatDb(contrib.totalDb)}</p>
               {levels.length >= 2 ? (
                 <p className="nastroj-result-meta">
-                  O {formatNumber(contrib.totalDb - loudest.levelDb, 1)} dB víc než nejhlasitější zdroj (
+                  O {formatNumber(contrib.totalDb - loudest.levelDb, 1)} {tx("dB víc než nejhlasitější zdroj (")}
                   {rowName(loudestRow, parsed.rowIndex[contrib.loudestIndex])}, {formatDb(loudest.levelDb)}).
                 </p>
               ) : null}
               <p className="nastroj-result-meta">
-                Sčítáme {levels.length} {levelsWord(levels.length)}.{blankNote}
+                {tx("Sčítáme")} {levels.length} {tx(levelsWord(levels.length))}.{blankNote}
               </p>
             </>
           ) : mode === "average" && timedAverage && !("error" in timedAverage) ? (
             <>
               <p className="nastroj-result-label nastroj-result-label--plain">
-                Ekvivalentní hladina za {formatPlain(timedAverage.totalHours, 2)} h
+                {tx("Ekvivalentní hladina za")} {formatPlain(timedAverage.totalHours, 2)} h
               </p>
               <p className="nastroj-result-value">{formatDb(timedAverage.equivalentDb)}</p>
               <div className="nastroj-result-block">
                 <p className="nastroj-result-label nastroj-result-label--plain">
-                  Přepočet na 8 h, L<sub>EX,8h</sub>
+                  {tx("Přepočet na 8 h, L")}<sub>EX,8h</sub>
                 </p>
                 <p className="nastroj-result-value nastroj-result-value--sm">{formatDb(timedAverage.normalizedDb)}</p>
-                <p className="nastroj-result-meta">Pro denní expozici zadejte ekvivalentní hladiny vážené A a dobu všech činností za pracovní den.</p>
+                <p className="nastroj-result-meta">{tx("Pro denní expozici zadejte ekvivalentní hladiny vážené A a dobu všech činností za pracovní den.")}</p>
               </div>
               <p className="nastroj-result-meta">
-                Průměrujeme {levels.length} {levelsWord(levels.length)} podle doby trvání.{blankNote}
+                {tx("Průměrujeme")} {levels.length} {tx(levelsWord(levels.length))} {tx("podle doby trvání.")}{blankNote}
               </p>
             </>
           ) : mode === "average" && average && !("error" in average) ? (
             <>
-              <p className="nastroj-result-label">Energetický průměr</p>
+              <p className="nastroj-result-label">{tx("Energetický průměr")}</p>
               <p className="nastroj-result-value">{formatDb(average.value)}</p>
               {average.value - arithmeticMean >= 0.05 ? (
                 <p className="nastroj-result-meta">
-                  Aritmetický průměr {formatDb(arithmeticMean)} je o {formatNumber(average.value - arithmeticMean, 1)} dB
-                  nižší: hlasitější hodnoty mají v energetickém průměru větší váhu.
+                  {tx("Aritmetický průměr")} {formatDb(arithmeticMean)} {tx("je o")} {formatNumber(average.value - arithmeticMean, 1)} {tx("dB nižší: hlasitější hodnoty mají v energetickém průměru větší váhu.")}
                 </p>
               ) : null}
               <p className="nastroj-result-meta">
-                Průměrujeme {levels.length} {levelsWord(levels.length)} stejné délky.{blankNote}
+                {tx("Průměrujeme")} {levels.length} {tx(levelsWord(levels.length))} {tx("stejné délky.")}{blankNote}
               </p>
             </>
           ) : mode === "subtract" && subtraction && !("error" in subtraction) ? (
             <>
-              <p className="nastroj-result-label">Hladina po odečtení</p>
+              <p className="nastroj-result-label">{tx("Hladina po odečtení")}</p>
               <p className="nastroj-result-value">{formatDb(subtraction.value)}</p>
               <p className="nastroj-result-meta">
-                Korekce −{formatNumber(subtraction.correctionDb, 1)} dB při rozdílu hladin {formatNumber(levelGap, 1)} dB.
+                {tx("Korekce −")}{formatNumber(subtraction.correctionDb, 1)} {tx("dB při rozdílu hladin")} {formatNumber(levelGap, 1)} dB.
               </p>
               {levelGap < 3 ? (
                 <p className="nastroj-result-warning">
-                  Rozdíl hladin je jen {formatNumber(levelGap, 1)} dB. Odchylka celkové hladiny se ve výsledku zvětší asi{" "}
-                  {formatNumber(subtraction.sensitivity, 1)}×, výsledek proto berte jako hrubý odhad.
+                  {tx("Rozdíl hladin je jen")} {formatNumber(levelGap, 1)} {tx("dB. Odchylka celkové hladiny se ve výsledku zvětší asi")}{" "}
+                  {formatNumber(subtraction.sensitivity, 1)}{tx("×, výsledek proto berte jako hrubý odhad.")}
                 </p>
               ) : levelGap >= 10 ? (
-                <p className="nastroj-result-meta">Při rozdílu hladin 10 dB a více je korekce menší než 0,5 dB.</p>
+                <p className="nastroj-result-meta">{tx("Při rozdílu hladin 10 dB a více je korekce menší než 0,5 dB.")}</p>
               ) : null}
             </>
           ) : null}
@@ -374,28 +376,28 @@ export function DbLevelsCalculator() {
       </div>
 
       {contrib && levels.length >= 2 ? (
-        <section className="nastroj-contrib" aria-label="Příspěvky jednotlivých hladin">
-          <h3>{mode === "sum" ? "Příspěvky zdrojů k součtu" : timed ? "Podíl činností na expozici" : "Podíl hodnot na průměru"}</h3>
+        <section className="nastroj-contrib" aria-label={tx("Příspěvky jednotlivých hladin")}>
+          <h3>{mode === "sum" ? tx("Příspěvky zdrojů k součtu") : timed ? tx("Podíl činností na expozici") : tx("Podíl hodnot na průměru")}</h3>
           <div className="nastroj-applet-table-wrap">
             <table className="nastroj-table">
               <thead>
                 <tr>
-                  <th scope="col">{mode === "sum" ? "Zdroj" : "Řádek"}</th>
+                  <th scope="col">{mode === "sum" ? tx("Zdroj") : tx("Řádek")}</th>
                   <th scope="col" className="num">
-                    Hladina
+                    {tx("Hladina")}
                   </th>
                   {timed ? (
                     <th scope="col" className="num">
-                      Doba
+                      {tx("Doba")}
                     </th>
                   ) : null}
-                  <th scope="col">Podíl zvukové energie</th>
+                  <th scope="col">{tx("Podíl zvukové energie")}</th>
                   <th scope="col" className="num">
-                    Proti nejhlasitějšímu
+                    {tx("Proti nejhlasitějšímu")}
                   </th>
                   {mode === "sum" ? (
                     <th scope="col" className="num">
-                      Součet bez zdroje
+                      {tx("Součet bez zdroje")}
                     </th>
                   ) : null}
                 </tr>
@@ -418,7 +420,7 @@ export function DbLevelsCalculator() {
                         </span>
                       </td>
                       <td className="num">
-                        {item.deltaToLoudestDb === 0 ? "nejhlasitější" : `−${formatNumber(-item.deltaToLoudestDb, 1)} dB`}
+                        {item.deltaToLoudestDb === 0 ? tx("nejhlasitější") : `−${formatNumber(-item.deltaToLoudestDb, 1)} dB`}
                       </td>
                       {mode === "sum" ? (
                         <td className="num">
@@ -435,62 +437,60 @@ export function DbLevelsCalculator() {
           </div>
           {mode === "sum" ? (
             <p className="nastroj-field-hint">
-              Sloupec „Součet bez zdroje“ ukazuje, o kolik celková hladina klesne, když zdroj odstavíte nebo odstíníte.
+              {tx("Sloupec „Součet bez zdroje“ ukazuje, o kolik celková hladina klesne, když zdroj odstavíte nebo odstíníte.")}
             </p>
           ) : null}
         </section>
       ) : null}
 
-      <NastrojFormula note="Pracujte s hladinami stejného druhu, se stejnou frekvenční váhou (např. vše v dB(A)). Kalkulačka nepřevádí spektra ani váhové filtry. Decibely se nesčítají aritmeticky: 50 dB + 50 dB je 53 dB, ne 100 dB.">
+      <NastrojFormula note={tx("Pracujte s hladinami stejného druhu, se stejnou frekvenční váhou (např. vše v dB(A)). Kalkulačka nepřevádí spektra ani váhové filtry. Decibely se nesčítají aritmeticky: 50 dB + 50 dB je 53 dB, ne 100 dB.")}>
         {mode === "sum" ? (
           <>
-            <p>Každou hladinu převedeme na zvukovou energii, energie sečteme a výsledek vrátíme do decibelů:</p>
+            <p>{tx("Každou hladinu převedeme na zvukovou energii, energie sečteme a výsledek vrátíme do decibelů:")}</p>
             <p className="nastroj-eq" role="math">
-              L<sub>celk</sub> = 10 · log<sub>10</sub>( Σ 10<sup>Lᵢ/10</sup> )
+              L<sub>{tx("celk")}</sub> = 10 · log<sub>10</sub>( Σ 10<sup>Lᵢ/10</sup> )
             </p>
             {contrib ? (
               <p>
-                S Vašimi hodnotami: 10 · log<sub>10</sub>( <ExampleTerms levels={levels} /> ) ={" "}
+                {tx("S Vašimi hodnotami: 10 · log")}<sub>10</sub>( <ExampleTerms levels={levels} /> ) ={" "}
                 <strong>{formatDb(contrib.totalDb)}</strong>.
               </p>
             ) : null}
             <p>
-              Dva stejné zdroje dají o 3 dB víc než jeden, čtyři stejné o 6 dB. Zdroj o 10 dB slabší přidá jen 0,4 dB,
-              proto snížení hluku přinese nejvíc u nejhlasitějšího zdroje.
+              {tx("Dva stejné zdroje dají o 3 dB víc než jeden, čtyři stejné o 6 dB. Zdroj o 10 dB slabší přidá jen 0,4 dB, proto snížení hluku přinese nejvíc u nejhlasitějšího zdroje.")}
             </p>
           </>
         ) : null}
         {mode === "subtract" ? (
           <>
-            <p>Z celkové zvukové energie odebereme energii odečítané hladiny:</p>
+            <p>{tx("Z celkové zvukové energie odebereme energii odečítané hladiny:")}</p>
             <p className="nastroj-eq" role="math">
-              L<sub>zbytek</sub> = 10 · log<sub>10</sub>( 10<sup>L<sub>tot</sub>/10</sup> − 10<sup>L<sub>part</sub>/10</sup> )
+              L<sub>{tx("zbytek")}</sub> = 10 · log<sub>10</sub>( 10<sup>L<sub>tot</sub>/10</sup> − 10<sup>L<sub>part</sub>/10</sup> )
             </p>
             <p>
-              Čím menší je rozdíl obou hladin, tím víc se ve výsledku projeví nejistota měření. Při rozdílu 3 dB se
-              odchylka celkové hladiny ve výsledku zvětší asi dvakrát, při rozdílu 1 dB téměř pětkrát.
+              {tx("Čím menší je rozdíl obou hladin, tím víc se ve výsledku projeví nejistota měření. Při rozdílu 3 dB se odchylka celkové hladiny ve výsledku zvětší asi dvakrát, při rozdílu 1 dB téměř pětkrát.")}
             </p>
           </>
         ) : null}
         {mode === "average" ? (
           <>
-            <p>Energetický průměr odpovídá průměrné zvukové energii, ne průměru čísel v dB:</p>
+            <p>{tx("Energetický průměr odpovídá průměrné zvukové energii, ne průměru čísel v dB:")}</p>
             <p className="nastroj-eq" role="math">
               L<sub>avg</sub> = 10 · log<sub>10</sub>( (1/n) · Σ 10<sup>Lᵢ/10</sup> )
             </p>
-            <p>Když zadáte doby trvání tᵢ, vážíme každou hladinu svou dobou:</p>
+            <p>{tx("Když zadáte doby trvání tᵢ, vážíme každou hladinu svou dobou:")}</p>
             <p className="nastroj-eq" role="math">
               L<sub>T</sub> = 10 · log<sub>10</sub>( Σ tᵢ · 10<sup>Lᵢ/10</sup> / Σ tᵢ ), L<sub>EX,8h</sub> = 10 ·
               log<sub>10</sub>( Σ tᵢ · 10<sup>Lᵢ/10</sup> / 8 h )
             </p>
             {timedAverage && !("error" in timedAverage) ? (
               <p>
-                S Vašimi hodnotami: L<sub>EX,8h</sub> = 10 · log<sub>10</sub>( (<ExampleTerms levels={levels} weights={hours} />) / 8 ) ={" "}
+                {tx("S Vašimi hodnotami: L")}<sub>EX,8h</sub> = 10 · log<sub>10</sub>( (<ExampleTerms levels={levels} weights={hours} />) / 8 ) ={" "}
                 <strong>{formatDb(timedAverage.normalizedDb)}</strong>.
               </p>
             ) : average && !("error" in average) ? (
               <p>
-                S Vašimi hodnotami: 10 · log<sub>10</sub>( (<ExampleTerms levels={levels} />) / {levels.length} ) ={" "}
+                {tx("S Vašimi hodnotami: 10 · log")}<sub>10</sub>( (<ExampleTerms levels={levels} />) / {levels.length} ) ={" "}
                 <strong>{formatDb(average.value)}</strong>.
               </p>
             ) : null}

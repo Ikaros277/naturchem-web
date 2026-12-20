@@ -1,0 +1,226 @@
+{
+  "Jednorázové měření jednou za kalendářní rok": [
+    "One periodic measurement per calendar year",
+    "Eine Einzelmessung je Kalenderjahr"
+  ],
+  "Podle odpovědi dosažení limitu nezávisí na čištění ani na zmíněném řízení procesu. Zvláštní režim nebo povolení tím nejsou vyloučeny. Pokud specifický limit pro látku stanoví pouze povolení, určuje krajský úřad v rozhodnutí také způsob, podmínky a interval měření (§ 3 odst. 7).": [
+    "According to your answer, compliance does not depend on abatement or the process control described. Special rules or permit conditions may still apply. If only the permit sets the specific limit, the regional authority also sets the method, conditions and interval in the decision (Section 3(7)).",
+    "Nach Ihrer Angabe ist die Einhaltung unabhängig von der Abgasreinigung und der genannten Prozesssteuerung. Sonderregelungen und Auflagen bleiben möglich. Steht der spezifische Grenzwert nur in der Genehmigung, legt die Regionalbehörde im Bescheid auch Verfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
+  ],
+  "Zahrnuje proces přímý nebo nepřímý ohřev?": [
+    "Does the process involve direct or indirect heating?",
+    "Umfasst der Prozess eine direkte oder indirekte Beheizung?"
+  ],
+  "Počítá se záměrně dodaná energie nebo teplo z chemické reakce jako součást procesu.": [
+    "Include energy deliberately supplied or heat from a chemical reaction as part of the process.",
+    "Berücksichtigen Sie gezielt zugeführte Energie oder Wärme aus einer chemischen Reaktion als Teil des Prozesses."
+  ],
+  "Ano, součástí technologie je procesní ohřev": [
+    "Yes, the process includes heating",
+    "Ja, das Verfahren umfasst Prozesswärme"
+  ],
+  "Látky podle části A": [
+    "Pollutants under Part A",
+    "Stoffe nach Teil A"
+  ],
+  "Kadmium, rtuť, olovo a arsen včetně sloučenin, PCDD/PCDF, vybrané PCB a vybrané polycyklické aromatické uhlovodíky. Přesný rozsah a vztažné podmínky stanoví předpis.": [
+    "Cadmium, mercury, lead and arsenic including compounds, PCDD/PCDF, selected PCBs and selected polycyclic aromatic hydrocarbons. The legislation specifies the precise scope and reference conditions.",
+    "Cadmium, Quecksilber, Blei und Arsen einschließlich ihrer Verbindungen, PCDD/PCDF, ausgewählte PCB und ausgewählte polyzyklische aromatische Kohlenwasserstoffe. Den genauen Umfang und die Bezugsbedingungen regelt die Vorschrift."
+  ],
+  "Odlišný interval": [
+    "Different interval",
+    "Abweichender Turnus"
+  ],
+  "Na tyto látky se u zdrojů v části A neuplatní pravidelný interval podle § 3 odst. 3 vyhlášky.": [
+    "The regular interval under Section 3(3) of the decree does not apply to these pollutants at sources in Part A.",
+    "Für diese Stoffe an Quellen nach Teil A gilt der reguläre Turnus nach § 3 Abs. 3 der Verordnung nicht."
+  ],
+  "TZL 20 mg/m³": [
+    "Dust 20 mg/m³",
+    "Staub 20 mg/m³"
+  ],
+  "NOₓ": [
+    "NOₓ",
+    "NOₓ"
+  ],
+  "Tento bod ukládá technická opatření": [
+    "This provision requires technical measures",
+    "Diese Bestimmung verlangt technische Maßnahmen"
+  ],
+  "Podmínky pro Vaši technologii": [
+    "Requirements for your process",
+    "Anforderungen an Ihr Verfahren"
+  ],
+  "Ze samotného kódu nelze odvodit limit": [
+    "The code alone does not determine a limit",
+    "Der Code allein bestimmt keinen Grenzwert"
+  ],
+  "Používáte při této činnosti organická rozpouštědla?": [
+    "Do you use organic solvents in this activity?",
+    "Verwenden Sie bei dieser Tätigkeit organische Lösungsmittel?"
+  ],
+  "Jde o jejich použití ve zdroji, ne o přítomnost organických látek obecně.": [
+    "Consider their use at this source, not the mere presence of organic compounds.",
+    "Entscheidend ist der Einsatz an der Quelle, nicht das bloße Vorhandensein organischer Stoffe."
+  ],
+  "TZL 50 mg/m³": [
+    "Dust 50 mg/m³",
+    "Staub 50 mg/m³"
+  ],
+  "Která varianta tohoto kódu odpovídá Vašemu zdroji?": [
+    "Which variant of this code applies to your source?",
+    "Welche Variante dieses Codes trifft auf Ihre Quelle zu?"
+  ],
+  "Pod jedním kódem je více položek s různým rozsahem. Pokud odpovídá více popisů nebo si nejste jistí hraniční hodnotou, zvolte Nevím.": [
+    "The code covers several entries with different scopes. If several descriptions fit or a threshold is unclear, choose Unsure.",
+    "Der Code umfasst mehrere Einträge mit unterschiedlichem Geltungsbereich. Treffen mehrere zu oder ist eine Schwelle unklar, wählen Sie „Unklar“."
+  ],
+  "Nevím, která varianta odpovídá": [
+    "Unsure which variant applies",
+    "Unklar, welche Variante zutrifft"
+  ],
+  "Slévárna železných kovů s projektovanou výrobní kapacitou nad 20 t/den. Ověřte kapacitu slévárny a to, kterých výduchů se měření týká. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
+    "Ferrous metal foundry with a design production capacity above 20 t/day. Check the capacity and outlets covered. For a source under Annex 4 Part A to the Act, check this separate measurement scope.",
+    "Eisenmetallgießerei mit einer ausgelegten Produktionskapazität über 20 t/Tag. Prüfen Sie Kapazität und betroffene Austrittsstellen. Bei einer Quelle nach Anlage 4 Teil A des Gesetzes prüfen Sie diesen gesonderten Messumfang."
+  ],
+  "Jde o výrobu cementu či vápna nebo zpracování magnezitu?": [
+    "Does the activity involve cement or lime production or magnesite processing?",
+    "Geht es um die Herstellung von Zement oder Kalk oder die Verarbeitung von Magnesit?"
+  ],
+  "Odpovězte za posuzovaný zdroj a jeho výduch. Samotná manipulace, sklad nebo jiný typ výroby mohou mít odlišný režim.": [
+    "Consider this source and outlet. Handling alone, storage or another manufacturing process may be subject to different rules.",
+    "Beziehen Sie sich auf diese Quelle und Austrittsstelle. Für reinen Umschlag, Lagerung oder eine andere Herstellung können abweichende Regeln gelten."
+  ],
+  "Jaký je hodinový hmotnostní tok této látky?": [
+    "What is the hourly mass flow of this pollutant?",
+    "Wie hoch ist der stündliche Massenstrom dieses Stoffes?"
+  ],
+  "Použijte odpovídající údaj pro tuto látku, zdroj a provoz podle dokumentace.": [
+    "Use the documented figure for this pollutant, source and operating mode.",
+    "Verwenden Sie den dokumentierten Wert für diesen Stoff, diese Quelle und Betriebsweise."
+  ],
+  "Kontinuální měření: Tuhé znečišťující látky (TZL)": [
+    "Continuous measurement: particulate matter (TZL)",
+    "Kontinuierliche Messung: Staub (TZL)"
+  ],
+  "Hodinový hmotnostní tok zvolené látky překračuje 15 kg/h. Tento výsledek se netýká dalších látek. U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření.": [
+    "The hourly mass flow exceeds 15 kg/h for the selected pollutant only. Verify continuous results by authorised measurement once per calendar year and calibrate every 3 calendar years. Calibration under the designated standards can replace the corresponding annual verification.",
+    "Der stündliche Massenstrom des gewählten Stoffes übersteigt 15 kg/h. Die Aussage gilt nur für diesen Stoff. Kontinuierliche Messergebnisse sind einmal je Kalenderjahr durch eine autorisierte Messung zu überprüfen. Alle 3 Kalenderjahre ist zu kalibrieren. Die Kalibrierung nach den festgelegten Normen kann die entsprechende Jahresprüfung ersetzen."
+  ],
+  "SO₂": [
+    "SO₂",
+    "SO₂"
+  ],
+  "CO": [
+    "CO",
+    "CO"
+  ],
+  "TOC 50 mg/m³": [
+    "TOC 50 mg/m³",
+    "TOC 50 mg/m³"
+  ],
+  "sanační zařízení provozované ex situ.": [
+    "Ex situ remediation equipment.",
+    "Ex situ betriebene Sanierungsanlage."
+  ],
+  "rozmrazovna s přímým procesním ohřevem.": [
+    "Thawing facility with direct process heating.",
+    "Auftauanlage mit direkter Prozessbeheizung."
+  ],
+  "třídění nebo jiná studená úprava uhlí.": [
+    "Sorting or other cold treatment of coal.",
+    "Sortierung oder sonstige Kaltaufbereitung von Kohle."
+  ],
+  "výduch odvádějící fluorovodík z chemického leštění skla.": [
+    "Outlet carrying hydrogen fluoride from chemical glass polishing.",
+    "Austrittsstelle für Fluorwasserstoff aus der chemischen Glaspolitur."
+  ],
+  "odpadní plyn z elektrolýzy a katalytické oxidace při výrobě chloru.": [
+    "Waste gas from electrolysis and catalytic oxidation in chlorine production.",
+    "Abgas aus Elektrolyse und katalytischer Oxidation bei der Chlorherstellung."
+  ],
+  "Sušení čistírenských kalů. Při sušení čistírenských kalů se limit prachu z této tabulky neuplatní.": [
+    "Sewage sludge drying. The dust limit in this table does not apply to sewage sludge drying.",
+    "Klärschlammtrocknung. Der Staubgrenzwert dieser Tabelle gilt nicht für die Klärschlammtrocknung."
+  ],
+  "Odvětrání vnitřního prostoru mletí a drcení elektromateriálu. Mechanické zpracování elektroodpadu s celkovou projektovanou kapacitou od 50 tun denně.": [
+    "Ventilation of the internal grinding and crushing area for electrical materials. Mechanical processing of electrical waste with a total design capacity of at least 50 tonnes per day.",
+    "Entlüftung des Innenraums beim Mahlen und Zerkleinern von Elektromaterial. Mechanische Verarbeitung von Elektroschrott ab einer Gesamtauslegungskapazität von 50 Tonnen täglich."
+  ],
+  "Briketování, sušení nebo nízkoteplotní karbonizace uhlí.": [
+    "Coal briquetting, drying or low-temperature carbonisation.",
+    "Brikettierung, Trocknung oder Schwelung von Kohle."
+  ],
+  "Otop koksárenské baterie, referenční O₂ 5 %.": [
+    "Heating coke oven batteries, reference O₂ 5 %.",
+    "Beheizung der Koksofenbatterie, Bezugs-O₂ 5 %."
+  ],
+  "Příprava uhelné vsázky.": [
+    "Preparation of the coal charge.",
+    "Vorbereitung des Kohleeinsatzes."
+  ],
+  "Vytlačování koksu s odsáváním do odprašovacího zařízení.": [
+    "Coke pushing with extraction to a dust collector.",
+    "Koksausdrücken mit Absaugung zur Entstaubungsanlage."
+  ],
+  "Třídění koksu s odsáváním.": [
+    "Coke screening with extraction.",
+    "Kokssiebung mit Absaugung."
+  ],
+  "Jen zplyňování a zkapalňování uhlí podle poznámky 1, mimo kód 2.1.": [
+    "Only coal gasification and liquefaction under note 1, excluding code 2.1.",
+    "Nur Kohlevergasung und -verflüssigung gemäß Anmerkung 1, ausgenommen Code 2.1."
+  ],
+  "Příprava vsázky pro pražení nebo slinování rudy.": [
+    "Charge preparation for ore roasting or sintering.",
+    "Einsatzvorbereitung für das Rösten oder Sintern von Erz."
+  ],
+  "Spékací pás aglomerace. U Hg a PCDD/F zkontrolujte také část A přílohy č. 4 zákona.": [
+    "Sinter strand. For Hg and PCDD/F, also check Annex 4 Part A to the Act.",
+    "Sinterband. Prüfen Sie für Hg und PCDD/F auch Anlage 4 Teil A des Gesetzes."
+  ],
+  "Manipulace se spečencem, jeho chlazení, drcení, mletí či třídění.": [
+    "Handling, cooling, crushing, grinding or sorting sinter.",
+    "Handhabung, Kühlung, Zerkleinerung, Mahlung oder Sortierung des Sinters."
+  ],
+  "Drcení nebo sušení. Peletizace rudy. Rozlište přípravu a vytvrzování.": [
+    "Crushing or drying in ore pelletisation. Distinguish preparation from induration.",
+    "Zerkleinern oder Trocknen bei der Erzpelletierung. Unterscheiden Sie Aufbereitung und Härtung."
+  ],
+  "Doprava a manipulace s vysokopecní vsázkou.": [
+    "Transport and handling of blast furnace charge.",
+    "Transport und Handhabung der Hochofenbeschickung."
+  ],
+  "Odlévání z vysoké pece.": [
+    "Blast furnace casting.",
+    "Hochofenabstich."
+  ],
+  "Ohřívač větru, referenční O₂ 3 %.": [
+    "Hot blast stove, reference O₂ 3 %.",
+    "Winderhitzer, Bezugs-O₂ 3 %."
+  ],
+  "Doprava či manipulace při výrobě oceli, také mletí a třídění strusky.": [
+    "Transport or handling in steelmaking, including slag grinding and sorting.",
+    "Transport oder Handhabung bei der Stahlherstellung, auch Mahlen und Sortieren von Schlacke."
+  ],
+  "Nístějová pec s intenzifikací kyslíkem.": [
+    "Open-hearth furnace with oxygen enrichment.",
+    "Herdofen mit Sauerstoffanreicherung."
+  ],
+  "Mimo sekundární odprášení. Kyslíkový konvertor.": [
+    "Excluding secondary dedusting. Oxygen converter.",
+    "Ohne Sekundärentstaubung. Sauerstoffkonverter."
+  ],
+  "Elektrická oblouková pec v ocelárně.": [
+    "Electric arc furnace at a steelworks.",
+    "Elektrolichtbogenofen im Stahlwerk."
+  ],
+  "Pánvová pec.": [
+    "Ladle furnace.",
+    "Pfannenofen."
+  ],
+  "Indukční pece v ocelárně, projektovaná kapacita celkem od 2,5 t/h.": [
+    "Induction furnaces in a steelworks, total design capacity of at least 2.5 t/h.",
+    "Induktionsöfen im Stahlwerk ab einer Gesamtauslegungskapazität von 2,5 t/h."
+  ]
+}

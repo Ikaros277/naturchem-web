@@ -11,33 +11,39 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise"]
   },
   {
+    id: "osvetleni",
+    title: "Beleuchtung und Nutzungsfreigabe",
+    intro: "Messungen in neuen Hallen, im Einzelhandel und im Lager.",
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady"]
+  },
+  {
     id: "pracovni-prostredi",
     title: "Messungen der Arbeitsplatzumgebung",
     intro: "Produktionshallen, Schweißereien und Exposition am Arbeitsplatz – unterstützende Dokumentation für KHS und Arbeitsplatzkategorisierung.",
-    exampleIds: ["hala-pp", "svarovna-pp"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
   },
   {
     id: "hluk-akustika",
     title: "Lärm und Akustik",
     intro: "Außengeräte, HVAC und Technik in der Nähe von Wohngebieten – Messungen und Lärmstudien.",
-    exampleIds: ["tcp-hluk", "vzt-hluk-studie"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie"]
   },
   {
     id: "studie-posudky",
     title: "Studien und Gutachten",
     intro: "Streuung, Lärm und kombinierte Bewertung von Projekten vor Genehmigungsverfahren.",
-    exampleIds: ["rozptyl-kotelna", "kompost-studie"]
+    exampleIds: ["rozptyl-recyklace", "terenni-upravy-studie", "rozptyl-kotelna", "kompost-studie"]
   },
   {
     id: "eia-povolovani",
     title: "UVP und Genehmigung",
     intro: "Industrielle und landwirtschaftliche Projekte und Technologieänderungen – Meldungen und Anhänge für Behörden.",
-    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi"]
+    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator"]
   },
   {
     id: "evidence-dokumentace",
     title: "Aufzeichnungen und Betriebsdokumentation",
     intro: "ISPOP-, Treibhausgas- und Betriebsregeln, wenn sich Kapazität oder betriebliche Verpflichtungen ändern.",
-    exampleIds: ["provozni-rad-odpady", "ispop-vice", "ghg-overovani"]
+    exampleIds: ["ispop-vice", "ispop-kotelna-obce", "provozni-rad-odpady", "ghg-overovani", "bezpecnostni-listy-smesi", "chemie-lepidla"]
   }
 ];

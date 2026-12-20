@@ -1,23 +1,39 @@
 import "@/app/other.generated.css";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { boilerGuidePath } from "@/lib/stationary-source-guide";
 import { airRegulationVersion, airSources } from "@/lib/air-regulation-sources";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
 import { SourceGuide } from "./SourceGuide";
+import { AirGuidePeriod } from "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod";
+import { AirGuideIntl } from "../pruvodce-stacionarnim-zdrojem/AirGuideIntl";
 import { GuideIcon } from "./GuideInterface";
 import ui from "./flow.module.css";
 
-export const metadata: Metadata = {
-  title: "Zařazení a povinnosti stacionárního zdroje",
-  description: "Průvodce zařazením, emisními limity a povinnostmi provozovatele stacionárního zdroje.",
-  robots: { index: false, follow: true }
-};
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  if (locale === "en" || locale === "de") {
+    return {
+      title: locale === "en" ? "Stationary emission sources in Czechia" : "Ortsfeste Emissionsquellen in Tschechien",
+      description: locale === "en"
+        ? "Check source classification, emission limits and measurement intervals under Czech law."
+        : "Prüfen Sie die Einstufung Ihrer Anlage, Emissionsgrenzwerte und Messintervalle nach tschechischem Recht.",
+      robots: { index: false, follow: true }
+    };
+  }
+  return {
+    title: "Zařazení a povinnosti stacionárního zdroje",
+    description: "Průvodce zařazením, emisními limity a povinnostmi provozovatele stacionárního zdroje.",
+    robots: { index: false, follow: true }
+  };
+}
 
 export default async function StationarySourceGuidePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  if (locale === "en" || locale === "de") redirect(`/${locale}/poradna/`);
+  if (locale === "en" || locale === "de") {
+    return <AirGuideIntl locale={locale} mode="source" />;
+  }
   if (locale !== "cs") notFound();
 
   return (
@@ -43,7 +59,7 @@ export default async function StationarySourceGuidePage({ params }: { params: Pr
         </div>
       </header>
       <div className={ui.workspace}>
-        <SourceGuide />
+        <AirGuidePeriod><SourceGuide /></AirGuidePeriod>
         <aside className={ui.sidebar} aria-label="Podklady a rozsah průvodce">
           <section className={ui.asideCard}>
             <div className={ui.asideTitle}><GuideIcon name="permit" /><h2>Co si připravit</h2></div>

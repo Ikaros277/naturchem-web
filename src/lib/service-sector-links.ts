@@ -10,7 +10,7 @@
  *   3) fallback z site.ts — jiné služby
  * Popis u provozu není generovaný copy — bere se z `sectors.ts` (stejný text jako na indexu provozů).
  */
-export type SectorLink = { title: string; href: string; sectorId?: string };
+export type SectorLink = { title: string; href: string; sectorId?: string; labels?: { en: string; de: string } };
 
 const P = {
   kotelny: { title: "Kotelny a spalovací zdroje", href: "/provozy-a-technologie/kotelny" },
@@ -28,6 +28,7 @@ const P = {
   vzt: { title: "VZT, chlazení a tepelná čerpadla", href: "/provozy-a-technologie/tepelna-cerpadla-vzt" },
   ciste: {
     title: "Čisté prostory a laboratoře",
+    labels: { en: "Cleanrooms and laboratories", de: "Reinräume und Labore" },
     href: "/sluzby/pracovni-prostredi"
   }
 } satisfies Record<string, SectorLink>;

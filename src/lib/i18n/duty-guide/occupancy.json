@@ -1,0 +1,254 @@
+{
+  "Hluk během výstavby": [
+    "Noise during construction",
+    "Baulärm"
+  ],
+  "Rozdělte stavbu na etapy s odlišným hlukem": [
+    "Identify construction phases with different noise profiles",
+    "Bauphasen nach Lärmbelastung unterscheiden"
+  ],
+  "Demolice, zemní práce a dokončování stavby se liší hlučností, dobou trvání i polohou strojů. Studie plánované stavby a měření probíhajících prací odpovídají na různé otázky.": [
+    "Demolition, excavation and finishing work differ in noise levels, duration and machinery locations. A study of planned construction and measurements during works answer different questions.",
+    "Abbruch, Erdarbeiten und Ausbau unterscheiden sich in Lautstärke, Dauer und Maschinenstandorten. Eine Prognose für das Bauvorhaben und Messungen während der Arbeiten beantworten unterschiedliche Fragen."
+  ],
+  "Vyznačte nejbližší obytné domy, polohu strojů a trasy nákladních aut. Uveďte, které činnosti poběží současně, v jaké denní době a jak dlouho. Se zadavatelem ověřte, které etapy má studie posoudit.": [
+    "Mark the nearest homes, machinery positions and lorry routes. Specify which tasks will overlap, at what times and for how long. Confirm with the client which phases the study should assess.",
+    "Markieren Sie die nächsten Wohnhäuser, Maschinenstandorte und Lkw-Routen. Geben Sie an, welche Arbeiten wann und wie lange gleichzeitig stattfinden. Klären Sie mit dem Auftraggeber die zu untersuchenden Bauphasen."
+  ],
+  "Situaci stavby, harmonogram, technické listy strojů a předpokládanou dopravu.": [
+    "Site plan, schedule, machinery data sheets and expected traffic.",
+    "Baustellenplan, Zeitplan, Maschinendatenblätter und erwartetes Verkehrsaufkommen."
+  ],
+  "Zpracujeme hlukovou studii pro plánované stavební práce a posoudíme varianty organizace stavby.": [
+    "We will prepare a noise study for the planned works and assess alternative site arrangements.",
+    "Wir erstellen eine Schallimmissionsprognose für die geplanten Bauarbeiten und bewerten Varianten der Baustellenorganisation."
+  ],
+  "Pokud stavba podléhá kolaudaci, dokládáte mimo jiné vyhodnocení zkoušek a měření stanovených jinými předpisy. Konkrétní rozsah ověřte také v podmínkách povolení a stanovisek.": [
+    "If occupancy approval is required, the evidence includes assessments of tests and measurements prescribed by other legislation. Check the permit conditions and authority opinions for the exact scope.",
+    "Ist eine Nutzungsfreigabe erforderlich, gehören die Auswertungen der nach anderen Vorschriften vorgeschriebenen Prüfungen und Messungen zu den Nachweisen. Prüfen Sie den genauen Umfang auch anhand der Genehmigung und der behördlichen Stellungnahmen."
+  ],
+  "Naplánujte měření na dobu, kdy bude zařízení v požadovaném režimu": [
+    "Schedule the test for the required operating conditions",
+    "Messung für den geforderten Betriebszustand planen"
+  ],
+  "Domluvíme měřicí místa u okolních domů a změříme hluk za podmínek, které úřad požaduje.": [
+    "We will agree measurement points near neighbouring homes and measure noise under the conditions specified by the authority.",
+    "Wir stimmen die Messpunkte an benachbarten Wohnhäusern ab und messen den Lärm unter den behördlich geforderten Bedingungen."
+  ],
+  "Hluk u sousedních domů při kolaudaci": [
+    "Noise at neighbouring homes for occupancy approval",
+    "Lärm an benachbarten Wohnhäusern vor der Nutzungsfreigabe"
+  ],
+  "Výpočet pro projekt popisuje očekávaný stav. Pokud úřad žádá protokol z měření skutečného provozu, bude potřeba ověřit hluk po instalaci zařízení.": [
+    "Design calculations predict the expected conditions. If the authority requests measurements of actual operations, noise must be checked after installation.",
+    "Die Berechnung in der Planung beschreibt die erwartete Situation. Verlangt die Behörde einen Messbericht zum tatsächlichen Betrieb, ist der Lärm nach der Installation zu prüfen."
+  ],
+  "Upřesněte chráněná místa, požadované provozní režimy a případné noční měření. Ověřte, kdy bude možné zajistit odpovídající provoz zařízení a přístup k místům měření.": [
+    "Identify the protected locations, operating modes and any night-time testing required. Check when the equipment can operate as specified and when the measurement points will be accessible.",
+    "Klären Sie die geschützten Orte, Betriebszustände und etwaige Nachtmessungen. Prüfen Sie, wann der geforderte Betrieb und der Zugang zu den Messpunkten möglich sind."
+  ],
+  "Přesné znění podmínky, hluková studie, pokud vznikla, a situace zdrojů hluku.": [
+    "Exact wording of the condition, any noise study and a plan showing noise sources.",
+    "Genauer Wortlaut der Auflage, etwaiges Schallgutachten und Lageplan der Geräuschquellen."
+  ],
+  "Osvětlení pracovišť pro kolaudaci": [
+    "Workplace lighting for occupancy approval",
+    "Arbeitsplatzbeleuchtung zur Nutzungsfreigabe"
+  ],
+  "Porovnejte instalovaná svítidla s projektem osvětlení": [
+    "Compare installed luminaires with the lighting design",
+    "Installierte Leuchten mit der Planung vergleichen"
+  ],
+  "U vnitřních pracovišť s trvalou prací se elektrické osvětlení po instalaci zpravidla ověřuje měřením. Pokud máte od úřadu výslovný požadavek na protokol, vyjasněte s ním případnou změnu dokladu předem.": [
+    "For indoor workplaces with permanent work, electric lighting is normally checked by measurement after installation. If an authority expressly requires a test report, agree any alternative evidence with it beforehand.",
+    "An Innenarbeitsplätzen mit dauerhafter Tätigkeit wird die elektrische Beleuchtung nach der Installation in der Regel durch Messung geprüft. Verlangt die Behörde ausdrücklich einen Messbericht, klären Sie abweichende Nachweise vorab mit ihr."
+  ],
+  "V půdorysu označte místa práce a popište, co na nich lidé dělají. Pokud se po montáži změnil typ svítidel nebo jejich poloha, počítejte s měřením. Uveďte i regály či stroje, které mohou stínit.": [
+    "Mark workstations on the floor plan and describe the tasks. If the installed luminaires differ in type or position from the design, plan for measurements. Include shelves and machinery that may cast shadows.",
+    "Markieren Sie die Arbeitsplätze im Grundriss und beschreiben Sie die Tätigkeiten. Weichen Leuchtentyp oder Position von der Planung ab, rechnen Sie mit einer Messung. Berücksichtigen Sie auch Regale oder Maschinen, die Schatten werfen."
+  ],
+  "Požadavek úřadu, návrh osvětlení s výpočtem, skutečné rozmístění svítidel a pracovišť.": [
+    "Authority request, lighting design and calculations, actual layout of luminaires and workstations.",
+    "Behördliche Anforderung, Lichtplanung mit Berechnung und tatsächliche Anordnung der Leuchten und Arbeitsplätze."
+  ],
+  "Projdeme s Vámi projekt i požadavky úřadu. Pokud potřebujete měření elektrického osvětlení, domluvíme vhodný termín a předáme Vám protokol.": [
+    "We will review the design and the authority’s requirements with you. If electric lighting needs testing, we will arrange a suitable time and provide a report.",
+    "Wir prüfen mit Ihnen die Lichtplanung und die behördlichen Anforderungen. Falls eine Messung der elektrischen Beleuchtung nötig ist, vereinbaren wir einen passenden Termin und erstellen einen Bericht."
+  ],
+  "Mikroklima před kolaudací": [
+    "Indoor climate before occupancy approval",
+    "Raumklima vor der Nutzungsfreigabe"
+  ],
+  "Ověřte, pro které místnosti a podmínky úřad žádá měření": [
+    "Check which rooms and conditions the authority wants assessed",
+    "Geforderte Räume und Messbedingungen klären"
+  ],
+  "Požadavek na teplotu, vlhkost nebo proudění vzduchu se může týkat konkrétních pracovišť. Hodnocení zátěže zaměstnanců teplem má jiné zadání.": [
+    "A request for temperature, humidity or air velocity readings may refer to particular workstations. Assessing employee heat stress requires a different approach.",
+    "Die Anforderung zu Temperatur, Luftfeuchtigkeit oder Luftgeschwindigkeit kann bestimmte Arbeitsplätze betreffen. Die Beurteilung der Wärmebelastung der Beschäftigten hat ein anderes Ziel."
+  ],
+  "V půdorysu označte místa práce, přívody vzduchu a zdroje tepla. S technikem domluvte, zda má při měření běžet výroba a jak nastavit větrání. Pokud část technologie chybí, ověřte předem, co lze doložit nyní.": [
+    "Mark workstations, air inlets and heat sources on the plan. Agree with the technician whether production must run and how to set ventilation. If equipment is missing, check what you can demonstrate at this stage.",
+    "Markieren Sie Arbeitsplätze, Luftdurchlässe und Wärmequellen im Grundriss. Klären Sie mit dem Messtechniker, ob die Produktion laufen muss und wie die Lüftung einzustellen ist. Fehlen noch Anlagen, prüfen Sie vorab, welche Nachweise bereits möglich sind."
+  ],
+  "Podmínku úřadu, půdorys, popis činností a stav vytápění, chlazení a větrání.": [
+    "Authority condition, floor plan, tasks and status of heating, cooling and ventilation.",
+    "Behördliche Auflage, Grundriss, Tätigkeiten und Stand der Heizungs-, Kühl- und Lüftungstechnik."
+  ],
+  "Upřesníme s Vámi podmínky měření mikroklimatu a v protokolu popíšeme i provoz během měření.": [
+    "We will agree the conditions for the indoor climate measurements and document operations during testing in the report.",
+    "Wir klären die Bedingungen der Raumklimamessung und dokumentieren im Bericht auch den Betrieb während der Messung."
+  ],
+  "Hluk uvnitř provozu před kolaudací": [
+    "Indoor workplace noise before occupancy approval",
+    "Lärm im Betrieb vor der Nutzungsfreigabe"
+  ],
+  "Přiřaďte stroje a hlučné operace ke konkrétním profesím": [
+    "Link machines and noisy tasks to the jobs involved",
+    "Maschinen und laute Arbeitsgänge den Tätigkeiten zuordnen"
+  ],
+  "Při hodnocení hluku u zaměstnanců záleží na tom, kde a jak dlouho pracují. Měření před fasádou sousedního domu tuto otázku neřeší.": [
+    "Employee noise exposure depends on where and for how long people work. Measurements outside a neighbouring home do not establish this.",
+    "Für die Lärmexposition der Beschäftigten zählen Arbeitsort und Dauer. Eine Messung vor der Fassade des Nachbarhauses beantwortet diese Frage nicht."
+  ],
+  "Sepište, které stroje běží současně, kdy obsluha střídá pracoviště a zda při zkouškách dosáhnete obvyklé zátěže. Znění podmínky porovnejte s plánovaným režimem směny.": [
+    "List machines that run together, when operators change stations and whether trials can reproduce the usual workload. Compare the condition in the decision with the planned shift.",
+    "Notieren Sie, welche Maschinen gleichzeitig laufen, wann das Personal die Arbeitsplätze wechselt und ob im Test die übliche Auslastung erreicht wird. Vergleichen Sie die Auflage mit dem geplanten Schichtablauf."
+  ],
+  "Požadavek na hluk, půdorys haly, stroje a časový rozpis směny.": [
+    "Noise requirement, floor plan, machinery and shift timetable.",
+    "Lärmschutzauflage, Hallengrundriss, Maschinen und Schichtplan."
+  ],
+  "Domluvíme měření hluku při práci a předáme protokol s popisem provozních podmínek.": [
+    "We will arrange workplace noise measurements and issue a report describing the operating conditions.",
+    "Wir vereinbaren eine Arbeitsplatzlärmmessung und erstellen einen Bericht mit den Betriebsbedingungen."
+  ],
+  "Prach a chemické látky před kolaudací": [
+    "Dust and chemicals before occupancy approval",
+    "Staub und chemische Stoffe vor der Nutzungsfreigabe"
+  ],
+  "Rozlište měření na pracovišti od měření na výduchu": [
+    "Distinguish workplace sampling from stack testing",
+    "Arbeitsplatzmessung und Messung am Abluftauslass unterscheiden"
+  ],
+  "Expozici zaměstnance posuzujeme při práci. Protokol o emisích z odsávání do venkovního ovzduší vypovídá o jiném místě i účelu měření.": [
+    "We assess employee exposure during work. An emissions report for extracted air discharged outdoors concerns a different location and purpose.",
+    "Wir beurteilen die Exposition der Beschäftigten bei der Arbeit. Ein Bericht über Emissionen der Abluft ins Freie betrifft einen anderen Messort und Zweck."
+  ],
+  "Označte operace, při kterých se látky uvolňují, a dobu, kterou u nich lidé stráví. Pokud výroba ještě neběží, vyjasněte s úřadem, za jakého provozu bude možné požadované hodnoty doložit.": [
+    "Identify tasks that release substances and the time people spend on them. If production has not started, agree with the authority which operating conditions will allow you to demonstrate the required values.",
+    "Erfassen Sie die Arbeitsgänge, bei denen Stoffe frei werden, und die jeweilige Arbeitsdauer. Läuft die Produktion noch nicht, klären Sie mit der Behörde, unter welchen Betriebsbedingungen Sie die geforderten Werte nachweisen können."
+  ],
+  "Znění podmínky, seznam profesí, materiály, bezpečnostní listy a popis odsávání.": [
+    "Wording of the condition, jobs, materials, safety data sheets and extraction details.",
+    "Wortlaut der Auflage, Tätigkeiten, Materialien, Sicherheitsdatenblätter und Beschreibung der Absaugung."
+  ],
+  "Navrhneme odběry podle používaných látek a připravíme protokol pro požadovaná pracoviště.": [
+    "We will plan sampling for the substances in use and prepare a report covering the specified workplaces.",
+    "Wir planen die Probenahmen für die eingesetzten Stoffe und erstellen einen Bericht für die geforderten Arbeitsplätze."
+  ],
+  "Ujasněte si, která měření lze spojit do jednoho výjezdu": [
+    "Check which tests can share a site visit",
+    "Messungen für einen gemeinsamen Ortstermin auswählen"
+  ],
+  "Projdeme podmínky kolaudace a navrhneme společný termín pro měření, která lze provést současně.": [
+    "We will review the occupancy conditions and suggest a joint visit for tests that can run together.",
+    "Wir prüfen die Auflagen zur Nutzungsfreigabe und schlagen einen gemeinsamen Termin für gleichzeitig mögliche Messungen vor."
+  ],
+  "Soubor měření pro kolaudaci": [
+    "Combined testing for occupancy approval",
+    "Mehrere Messungen für die Nutzungsfreigabe"
+  ],
+  "U každého požadavku označte místo, provozní podmínky a termín doložení. Lze tak naplánovat společný výjezd pro zkoušky, které mají stejné podmínky.": [
+    "For each requirement, note the location, operating conditions and submission deadline. Tests with the same conditions can then be planned for one visit.",
+    "Notieren Sie zu jeder Anforderung Ort, Betriebsbedingungen und Vorlagefrist. So lassen sich Prüfungen unter gleichen Bedingungen für einen Ortstermin planen."
+  ],
+  "Přehled podmínek, projekt, stanoviska, přístup na stavbu a termín kolaudace.": [
+    "List of conditions, design documents, official opinions, site access and occupancy approval date.",
+    "Übersicht der Auflagen, Planung, Stellungnahmen, Baustellenzugang und Termin der Nutzungsfreigabe."
+  ],
+  "Upřesnit měření ke kolaudaci": [
+    "Discuss tests for occupancy approval",
+    "Messungen für die Nutzungsfreigabe klären"
+  ],
+  "Jak zjistit rozsah měření ke kolaudaci": [
+    "Determining which tests are needed for occupancy approval",
+    "Messumfang für die Nutzungsfreigabe bestimmen"
+  ],
+  "Požadovaná měření hledejte v povolení a stanoviscích": [
+    "Check the permit and official opinions for the tests required",
+    "Geforderte Messungen in Genehmigung und Stellungnahmen nachlesen"
+  ],
+  "Popište nám stavbu a plánovaný provoz. Připravíme seznam otázek pro úřad a po upřesnění podmínek navrhneme rozsah měření.": [
+    "Describe the building and planned operations. We will prepare questions for the authority and recommend tests once the conditions are clear.",
+    "Beschreiben Sie das Bauwerk und den geplanten Betrieb. Wir stellen Fragen für die Behörde zusammen und schlagen nach Klärung der Auflagen den Messumfang vor."
+  ],
+  "Pokud podklady nemáte, vyžádejte si je od stavebníka nebo projektanta. Před objednáním si s úřadem potvrďte, které výsledky chce doložit a při jakém provozu.": [
+    "If you lack the documents, request them from the developer or designer. Before ordering, confirm which results the authority wants and under what operating conditions.",
+    "Fordern Sie fehlende Unterlagen beim Bauherrn oder Planer an. Bestätigen Sie vor der Beauftragung mit der Behörde, welche Ergebnisse unter welchen Betriebsbedingungen nachzuweisen sind."
+  ],
+  "Účel stavby, dostupná rozhodnutí, stanoviska a popis zařízení.": [
+    "Building use, available decisions and opinions, and equipment description.",
+    "Nutzungszweck, vorhandene Bescheide und Stellungnahmen sowie Anlagenbeschreibung."
+  ],
+  "Oddělte kolaudaci haly od posouzení práce zaměstnanců": [
+    "Distinguish occupancy approval from employee risk assessment",
+    "Nutzungsfreigabe der Halle und Beurteilung der Tätigkeiten trennen"
+  ],
+  "Navrhneme, která měření lze spojit při jedné návštěvě a která vyžadují běžící výrobu.": [
+    "We will identify tests that can share a visit and those requiring production to be running.",
+    "Wir klären, welche Messungen sich bei einem Besuch verbinden lassen und welche eine laufende Produktion erfordern."
+  ],
+  "Nová hala a zahájení výroby": [
+    "New production hall and start-up",
+    "Neue Halle und Produktionsbeginn"
+  ],
+  "Pro užívání stavby vycházejte z podmínek jejího povolení. Jako zaměstnavatel zvlášť posuďte rizika pro jednotlivé profese. Pro kategorizaci ověřte, zda se na Vaši stavbu vztahuje výjimka pro zkušební provoz podle § 37 odst. 1.": [
+    "Check the conditions in the building permit for use of the premises. As the employer, assess the risks of each job separately. For work classification, check whether the trial operation exemption in Section 37(1) applies to your building.",
+    "Beachten Sie für die Nutzung des Bauwerks die Auflagen der Genehmigung. Beurteilen Sie als Arbeitgeber die Risiken der einzelnen Tätigkeiten gesondert. Prüfen Sie für die Einstufung, ob die Ausnahme für den Probebetrieb nach § 37 Abs. 1 für Ihr Bauwerk gilt."
+  ],
+  "Rozdělte požadavky na měření pro stavbu, vlivy na okolí a expozici zaměstnanců. Technologii, obsazení pracovišť a provozní režimy sladíme s účelem každého měření.": [
+    "Separate tests for the building, effects on neighbours and employee exposure. We will agree the equipment, staffing and operating modes needed for each test.",
+    "Trennen Sie Messungen für das Bauwerk, Auswirkungen auf die Umgebung und Exposition der Beschäftigten. Wir stimmen Anlagenbetrieb und Besetzung der Arbeitsplätze auf den Zweck jeder Messung ab."
+  ],
+  "Podmínky povolení, vyjádření hygieny, půdorys, seznam profesí a plán spouštění výroby.": [
+    "Permit conditions, public health authority statement, floor plan, jobs and production start-up plan.",
+    "Genehmigungsauflagen, Stellungnahme der Hygienebehörde, Grundriss, Tätigkeiten und Anlaufplan der Produktion."
+  ],
+  "Připravte vyhodnocení zkušebního provozu pro kolaudaci": [
+    "Prepare the trial operation assessment for occupancy approval",
+    "Auswertung des Probebetriebs für die Nutzungsfreigabe vorbereiten"
+  ],
+  "Projdeme s Vámi rozhodnutí, domluvíme měření při požadovaném zatížení a předáme Vám protokoly ke kolaudaci.": [
+    "We will review the decision with you, arrange measurements at the required load and provide the reports for occupancy approval.",
+    "Wir prüfen mit Ihnen den Bescheid, vereinbaren Messungen bei der erforderlichen Last und erstellen die Berichte für die Nutzungsfreigabe."
+  ],
+  "Vyhodnocení zkušebního provozu": [
+    "Assessing trial operation",
+    "Auswertung des Probebetriebs"
+  ],
+  "Platí to, pokud Vám stavební úřad zkušební provoz povolil nebo nařídil. V rozhodnutí najdete, co máte ověřit a za jakých podmínek.": [
+    "This applies if the building authority authorised or ordered trial operation. The decision specifies what to check and under which conditions.",
+    "Dies gilt, wenn die Baubehörde den Probebetrieb genehmigt oder angeordnet hat. Im Bescheid steht, was unter welchen Bedingungen zu prüfen ist."
+  ],
+  "U každé podmínky si poznamenejte termín a doklad, který úřad požaduje. Máte například doložit hluk při současném chodu linky a odsávání? Domluvte měření na směnu, kdy obě zařízení poběží společně.": [
+    "Note the deadline and evidence for each condition. If you need noise results for a production line and extraction running together, book a shift when both will be operating.",
+    "Notieren Sie für jede Auflage Frist und geforderten Nachweis. Ist der Lärm bei gleichzeitig laufender Linie und Absaugung nachzuweisen, vereinbaren Sie eine Messung während des gemeinsamen Betriebs."
+  ],
+  "Rozhodnutí o zkušebním provozu, termín jeho ukončení a plán směn s přehledem zapnutých zařízení.": [
+    "Trial operation decision, end date and shift plan showing the equipment in operation.",
+    "Bescheid zum Probebetrieb, Endtermin und Schichtplan mit den jeweils laufenden Anlagen."
+  ],
+  "Upřesněte, co má měření doložit": [
+    "Clarify what the measurement must demonstrate",
+    "Zweck des Messnachweises klären"
+  ],
+  "Projdeme s Vámi výzvu a navrhneme, která měření lze provést společně a kdy.": [
+    "We will review the notice and suggest which measurements to combine and when.",
+    "Wir prüfen die Aufforderung und schlagen vor, welche Messungen wann zusammen möglich sind."
+  ],
+  "Příslušná část výzvy bez osobních údajů, termín, půdorys a plán spouštění zařízení.": [
+    "Relevant extract from the notice without personal data, deadline, floor plan and equipment start-up schedule.",
+    "Betreffender Auszug aus der Aufforderung ohne personenbezogene Daten, Frist, Grundriss und Inbetriebnahmeplan."
+  ]
+}

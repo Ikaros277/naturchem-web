@@ -37,7 +37,7 @@ const inquiryHrefs = html => [...html.matchAll(/href="([^"]*kontakt[^"]*)"/g)].m
 const escape = value => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
 
 async function main() {
-  assert.equal(Object.keys(serviceCommercialIntent).length, 8);
+  assert.equal(Object.keys(serviceCommercialIntent).length, 9);
   for (const [slug, intent] of Object.entries(serviceCommercialIntent)) {
     const content = slug === "rozptylove-studie"
       ? load(path.join(root, "src/app/[locale]/sluzby", slug, "page.tsx")).default()
@@ -171,6 +171,6 @@ async function main() {
   for (const { file, data } of drafts) assert.ok(!indexes.listings.cs.some(article => article.slug === (data.slug ?? file.slice(0, -3))), "No draft in public indexes");
   assert.ok(!indexes.listings.cs.some(article => article.slug === "uhlikova-stopa-firmy-podklady-pro-odberatele"));
   assert.ok(!/use client|next\/image|useEffect|fetch\(/.test(fs.readFileSync(path.join(root, "src/lib/service-commercial-intent.ts"), "utf8")), "Static content without client JS or runtime requests");
-  console.log("PASS commercial intent: 8 concise offers, exact prefilled inquiries, 14 article paths without duplicate inquiries, editorial dates and translation protection");
+  console.log("PASS commercial intent: 9 concise offers, exact prefilled inquiries, 14 article paths without duplicate inquiries, editorial dates and translation protection");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

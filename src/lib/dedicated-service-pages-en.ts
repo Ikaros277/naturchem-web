@@ -877,6 +877,70 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       }
     ]
   },
+  "vypocty-osvetleni": {
+    slug: "sluzby/vypocty-osvetleni",
+    title: "Lighting calculations and daylight studies",
+    description: "Compare electric lighting layouts and daylight at workstations for a planned building or a change to an existing workplace in Czechia.",
+    intro: "We show how machinery and shelving affect light at workstations before you order luminaires. We compare daylight from different window and rooflight layouts.",
+    contactService: "Výpočty osvětlení",
+    scope: [
+      "Indoor and outdoor lighting, uniformity, glare and light spill at nearby windows",
+      "Daylight and supplementary lighting at workstations"
+    ],
+    whenNeeded: [
+      "You are comparing two lighting layouts or selecting rooflight positions."
+    ],
+    docs: [
+      "Site, intended use and the decision you need to make.",
+      "Dimensioned plans and sections showing windows, equipment and workstations.",
+      "A site plan or luminaire data, if available."
+    ],
+    outputs: [
+      "Plans showing the results at the selected points",
+      "Comparison of options and recommended adjustments",
+      "A calculation report for the designer with assumptions and limitations."
+    ],
+    practicalSituations: [
+      "We compare moving a row of lights with adding a task light above a workbench shaded by a machine.",
+      "For a loading bay, we compare beam angles to reduce light spill at nearby windows."
+    ],
+    commonMistakes: [
+      "An empty warehouse model misses shadows cast by tall racks.",
+      "A room average can hide a poorly lit work surface."
+    ],
+    faqItems: [
+      {
+        q: "What can my designer use the study for?",
+        paragraphs: [
+          "We agree the scope and format with your designer. The calculation is a separate technical input, not an accredited measurement or an architectural or electrical design."
+        ]
+      },
+      {
+        q: "Do I need calculations or measurements?",
+        paragraphs: [
+          "Use calculations to compare proposals. To document conditions after installation, request an on-site measurement."
+        ]
+      },
+      {
+        q: "How does sunlight differ from daylight?",
+        paragraphs: [
+          "Daylight studies assess natural light inside a room, including under an overcast sky. Sunlight studies look at when and for how long direct sun reaches a particular point. For shading or sunlight studies, send us a site plan with building heights and north marked so we can confirm whether we can carry out the assessment."
+        ]
+      }
+    ],
+    relatedLinks: [
+      {
+        title: "Lighting measurements",
+        href: "/sluzby/mereni-osvetleni",
+        description: "Use calculations to compare proposals. To document conditions after installation, request an on-site measurement."
+      },
+      {
+        title: "Technical annexes for investors",
+        href: "/sluzby/technicke-prilohy",
+        description: "A calculation report for the designer with assumptions and limitations."
+      }
+    ]
+  },
   "modelove-vypocty": {
     slug: "sluzby/modelove-vypocty",
     title: "Modelling calculations",

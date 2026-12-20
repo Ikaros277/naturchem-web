@@ -145,6 +145,14 @@ export const services = [
     contactService: "Hlukové studie"
   },
   {
+    href: "/sluzby/vypocty-osvetleni",
+    title: "Výpočty osvětlení",
+    short: "Umělé a denní osvětlení pracovišť.",
+    cta: "Výpočty osvětlení pro projekt",
+    contactCta: "Poptat výpočet osvětlení",
+    contactService: "Výpočty osvětlení"
+  },
+  {
     href: "/sluzby/odborne-posudky",
     title: "Odborné posudky",
     short: "Posudky podle zákona o ochraně ovzduší, změny technologií a povolení provozu.",

@@ -13,6 +13,7 @@ export const routing = {
   hluk: ["/sluzby/mereni-hluku", "Měření hluku a akustika"],
   emise: ["/sluzby/mereni-emisi", "Měření emisí"],
   vibrace: ["/sluzby/mereni-vibraci", "Měření vibrací"],
+  svetloNavrh: ["/sluzby/vypocty-osvetleni", "Výpočty osvětlení"],
   svetlo: ["/sluzby/mereni-osvetleni", "Měření osvětlení"],
   klima: ["/sluzby/mereni-mikroklimatu", "Měření mikroklimatu"],
   rozptyl: ["/sluzby/rozptylove-studie", "Rozptylové studie"],

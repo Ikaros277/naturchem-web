@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#081e34"/><stop offset="1" stop-color="#175568"/></linearGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#fffad0" stop-opacity=".87"/><stop offset="1" stop-color="#ffc058" stop-opacity=".12"/></linearGradient>
+    <radialGradient id="lit"><stop stop-color="#fffcd1"/><stop offset=".33" stop-color="#ffc75b"/><stop offset=".64" stop-color="#d28236" stop-opacity=".76"/><stop offset="1" stop-color="#a44d14" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 30 0 60 15 30 30Z" fill="none" stroke="#99d7db" stroke-opacity=".23"/></pattern>
+    <g id="window" stroke="#112f43" stroke-width="5"><path d="M0 0h90v90H0z" fill="#87bfca"/><path d="M30 0v90M60 0v90M0 45h90"/></g>
+    <g id="lamp">
+      <path d="M-25 0 -162 215Q0 324 162 215L25 0" fill="url(#beam)"/>
+      <path d="M0-87V-15" stroke="#76a4ac" stroke-width="4"/>
+      <path d="M-34 0 -14-23H14L34 0Z" fill="#133247" stroke="#77a8b1" stroke-width="3"/>
+      <ellipse rx="34" ry="7" fill="#fffcdc"/>
+    </g>
+    <g id="pool">
+      <ellipse rx="203" ry="102" fill="url(#lit)"/>
+      <g fill="none" stroke="#fff9cd" stroke-width="1.8" opacity=".8"><ellipse rx="155" ry="77"/><ellipse rx="112" ry="56"/><ellipse rx="65" ry="32"/></g>
+    </g>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <path d="M0 0H1200V675H0Z" fill="url(#grid)" opacity=".29"/>
+  <path d="M90 390 630 120 1110 360 570 630Z" fill="#154251" stroke="#8ac4c8" stroke-width="3"/>
+  <path d="M90 390V174L630-96V120Z" fill="#225262"/>
+  <path d="M630 120V-96L1110 144V360Z" fill="#173c50"/>
+  <g transform="matrix(1 -.5 0 1 90 174)">
+    <use href="#window" x="9" y="29"/><use href="#window" x="117" y="29"/><use href="#window" x="225" y="29"/><use href="#window" x="333" y="29"/><use href="#window" x="441" y="29"/>
+    <path d="M0 216V0H540V216M108 0V216M216 0V216M324 0V216M432 0V216" fill="none" stroke="#7ab4c2" stroke-width="5"/>
+  </g>
+  <path d="M90 390 630 120 1110 360 570 630Z" fill="url(#grid)"/>
+  <g stroke="#78b3bf" stroke-width="4" fill="none" opacity=".7">
+    <path d="m306 66 480 240m-372-294 480 240M522-42l480 240M90 174 570 414 1110 144V360"/>
+  </g>
+  <use href="#pool" x="615" y="257"/><use href="#pool" x="833" y="366"/><use href="#pool" x="370" y="379"/><use href="#pool" x="588" y="488"/>
+  <use href="#lamp" x="615" y="25"/><use href="#lamp" x="833" y="134"/><use href="#lamp" x="370" y="147"/><use href="#lamp" x="588" y="256"/>
+  <path d="M90 390 570 630 1110 360M90 400l480 240 540-270" stroke="#8bc8ce" stroke-width="3" fill="none"/>
+</svg>

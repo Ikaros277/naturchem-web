@@ -65,7 +65,7 @@ export const serviceGroups: ServiceGroup[] = [
     id: "studie-vypocty",
     title: "Studies, calculations and modelling",
     intro:
-      "Dispersion and noise studies, calculations and impact assessments for projects and operational changes.",
+      "Dispersion, noise and lighting studies for construction projects and changes to existing operations.",
     items: [
       {
         title: "Dispersion studies",
@@ -81,6 +81,11 @@ export const serviceGroups: ServiceGroup[] = [
         title: "Acoustic reports",
         href: "/sluzby/akusticke-posudky",
         text: "We assess noise from plant rooms and equipment within buildings and recommend measures where the assessment calls for them."
+      },
+      {
+        title: "Lighting calculations",
+        href: "/sluzby/vypocty-osvetleni",
+        text: "Compare lighting layouts and daylight from windows and rooflights at workstations."
       },
       {
         title: "Modelling calculations",

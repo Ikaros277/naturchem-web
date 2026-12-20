@@ -877,6 +877,70 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       }
     ]
   },
+  "vypocty-osvetleni": {
+    slug: "sluzby/vypocty-osvetleni",
+    title: "Lichtberechnungen und Tageslichtstudien",
+    description: "Wir vergleichen Kunst- und Tageslicht am Arbeitsplatz für Planer und Bauherren in Tschechien.",
+    intro: "Wir berechnen vor der Bestellung der Leuchten, wie Maschinen und Regale das Licht am Arbeitsplatz beeinflussen. Wir vergleichen auch den Tageslichteinfall bei verschiedenen Fenster- und Oberlichtanordnungen.",
+    contactService: "Výpočty osvětlení",
+    scope: [
+      "Innen- und Außenbeleuchtung, Gleichmäßigkeit, Blendung und Licht an Nachbarfenstern",
+      "Tageslicht und ergänzende Beleuchtung am Arbeitsplatz"
+    ],
+    whenNeeded: [
+      "Sie vergleichen Leuchtenanordnungen oder prüfen verschiedene Positionen für Oberlichter."
+    ],
+    docs: [
+      "Standort, Nutzung und konkrete Fragestellung.",
+      "Bemaßte Grundrisse und Schnitte mit Fenstern, Maschinen und Arbeitsplätzen.",
+      "Je nach Aufgabe einen Lageplan oder vorhandene Leuchtendaten."
+    ],
+    outputs: [
+      "Pläne mit Ergebnissen für die untersuchten Bereiche",
+      "Variantenvergleich und Empfehlungen",
+      "Berechnungsbericht mit Annahmen und Grenzen für die weitere Planung."
+    ],
+    practicalSituations: [
+      "Eine Maschine wirft Schatten auf den Prüftisch. Wir vergleichen die Verschiebung der Leuchtenreihe mit einer zusätzlichen Arbeitsplatzleuchte.",
+      "An der Laderampe prüfen wir, wie sich die Lichtausrichtung auf benachbarte Fenster auswirkt."
+    ],
+    commonMistakes: [
+      "Im Modell einer leeren Halle fehlen die Schatten hoher Regale.",
+      "Der Mittelwert eines Raumes kann dunkle Arbeitsflächen verdecken."
+    ],
+    faqItems: [
+      {
+        q: "Was erhält mein Planer?",
+        paragraphs: [
+          "Wir stimmen Umfang und Format vorab mit dem Planer ab. Die Berechnung ist eine eigenständige Fachgrundlage und ersetzt weder eine akkreditierte Messung noch die Gebäude- oder Elektroplanung."
+        ]
+      },
+      {
+        q: "Berechnung oder Messung?",
+        paragraphs: [
+          "Mit einer Berechnung vergleichen Sie Entwürfe. Für den Nachweis der tatsächlichen Beleuchtung nach der Montage bieten wir eine Messung vor Ort an."
+        ]
+      },
+      {
+        q: "Was unterscheidet Tageslicht und Besonnung?",
+        paragraphs: [
+          "Wir untersuchen den Tageslichteinfall auch bei bedecktem Himmel. Bei der Besonnung ermitteln wir, wann und wie lange direkte Sonne einen bestimmten Punkt erreicht. Für Verschattung und Besonnung klären wir vorab anhand eines Lageplans mit Nordpfeil und Gebäudehöhen, ob wir die Untersuchung übernehmen können."
+        ]
+      }
+    ],
+    relatedLinks: [
+      {
+        title: "Beleuchtungsmessung",
+        href: "/sluzby/mereni-osvetleni",
+        description: "Mit einer Berechnung vergleichen Sie Entwürfe. Für den Nachweis der tatsächlichen Beleuchtung nach der Montage bieten wir eine Messung vor Ort an."
+      },
+      {
+        title: "Technische Anlagen für Investoren",
+        href: "/sluzby/technicke-prilohy",
+        description: "Berechnungsbericht mit Annahmen und Grenzen für die weitere Planung."
+      }
+    ]
+  },
   "modelove-vypocty": {
     slug: "sluzby/modelove-vypocty",
     title: "Modellberechnungen",

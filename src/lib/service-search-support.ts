@@ -63,6 +63,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
       }
     ],
     relatedLinks: [
+      { title: "Výpočty osvětlení před montáží", href: "/sluzby/vypocty-osvetleni", description: "Porovnání variant umělého a denního osvětlení pracovišť." },
       { title: "Osvětlení pracoviště: co připravit", href: "/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady", description: "Podklady, pracovní činnosti a skutečný stav osvětlení." }
     ]
   },

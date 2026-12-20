@@ -1,0 +1,18 @@
+.cases, .training {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.cases > article { min-width: 0; border-top: 3px solid #347363; }
+.cases > article h2, .training h2 { font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.2; text-wrap: pretty; }
+.training { padding: clamp(20px, 4vw, 44px); background: #f9f4e9; border-top: 3px solid #8a6424; align-items: center; }
+.training p { max-width: 49ch; line-height: 1.6; }
+.training ol { list-style: decimal-leading-zero; padding-left: 2rem; }
+.training li { padding: 8px; }
+.training li::marker { font-weight: 700; color: #825c1b; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 1.25rem; }
+@media (max-width: 760px) {
+  .cases, .training { grid-template-columns: minmax(0, 1fr); }
+}

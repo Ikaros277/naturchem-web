@@ -55,6 +55,7 @@ export const CONTACT_SERVICE_LABELS_EN: Record<ContactServiceOption, string> = {
   "Školení chemického zákona / chemické legislativy": "Chemical legislation training",
   "Bezpečnostní listy": "Safety data sheets",
   "Chemické látky v provozu": "Chemical substances in operations",
+  "Výpočty osvětlení": "Lighting calculations",
   "Modelové výpočty": "Modelling",
   "Imisní a hlukové dopady záměrů": "Air quality and noise impacts",
   "Povolení provozu zdroje": "Source operating permit",

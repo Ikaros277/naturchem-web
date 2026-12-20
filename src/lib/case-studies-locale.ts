@@ -25,7 +25,7 @@ const CATEGORY_SLUG_MAP: Record<string, CaseStudyCategoryId | CaseStudyCategoryI
   "hlukove-studie": ["hlukove-studie", "hluk-vibrace"],
   "odborne-posudky": "odborne-posudky",
   eia: "eia-jes",
-  "skoleni-chemicke-legislativy": "pracovni-prostredi",
+  "skoleni-chemicke-legislativy": [],
   dalsi: ["provozni-rady", "ispop-evidence", "odborne-posudky", "specificke-technologie"]
 };
 

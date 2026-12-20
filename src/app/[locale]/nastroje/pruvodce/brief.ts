@@ -203,6 +203,7 @@ function requestText(id: string, subject: string) {
     case "limitVyduchu": return "Prosíme o kontrolu použitelného limitu a vztažných podmínek pro náš výduch.";
     case "terminZdroje": return "Potřebujeme ověřit termín dalšího měření pro jednotlivé látky.";
     case "bezPovoleni": return "Potřebujeme ověřit zařazení zařízení a postup k vyřízení případného povolení.";
+    case "svetloNavrh": return "Prosíme o nabídku výpočtu osvětlení a upřesnění potřebných výkresů.";
     case "dopady": return "Prosíme o nabídku hlukové a rozptylové studie pro stejné varianty projektu.";
     case "subHluk":
     case "subRozptyl": return "Prosíme o nabídku zpracování studie a upřesnění potřebných podkladů.";

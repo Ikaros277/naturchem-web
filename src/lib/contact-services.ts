@@ -23,6 +23,7 @@ export const CONTACT_SERVICE_OPTIONS = [
   "Školení chemického zákona / chemické legislativy",
   "Bezpečnostní listy",
   "Chemické látky v provozu",
+  "Výpočty osvětlení",
   "Modelové výpočty",
   "Imisní a hlukové dopady záměrů",
   "Povolení provozu zdroje",

@@ -1,4 +1,5 @@
 import "@/app/catalogue.generated.css";
+import styles from "./catalog.module.css";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/Schema";
 import { PageCtaStrip } from "@/components/PageCtaStrip";
@@ -66,7 +67,9 @@ export default async function Page({ params }: Props) {
         </header>
       </PageHeroBand>
 
-      <ServiceGroupsIndex groups={serviceGroups} locale={locale} />
+      <div className={styles.catalog}>
+        <ServiceGroupsIndex groups={serviceGroups} locale={locale} />
+      </div>
 
       <section className="section container">
         <PageCtaStrip {...pageCtaPresets.servicesIndex} primaryHref={link(pageCtaPresets.servicesIndex.primaryHref)} />

@@ -800,7 +800,7 @@ const tips: Record<string, string> = {
   vyzvaHluk: "Hledejte v dopise slova „protokol z měření“ nebo „hluková studie“. Rozlišují skutečný provoz a výpočet předpokládaného hluku.",
   povoleni: "Zjistěte, zda se dokument týká stavby, nebo provozu zařízení. Pomůže název rozhodnutí, vydávající úřad a popis technologie.",
   mereni: "Pokud už máte domluvený den měření, vyberte ohlášení termínu. Jestli hledáte technika pro konkrétní provoz, vyberte poptávku měření.",
-  studie: "Určete, jestli zadání řeší hluk u domů, znečištění ovzduší nebo obě témata současně.",
+  studie: "Vyberte podklad, který Vám v projektu chybí: posouzení hluku, rozptylu emisí, osvětlení nebo další odbornou přílohu.",
   vibrace: "Rozhoduje místo kontaktu s vibracemi. U ručního nářadí je to rukojeť, u vozíku sedadlo, u stojící obsluhy například plošina pod nohama.",
   stanoviste: "Popište místo obsluhy při chodu stroje a při ostatních úkonech. Uveďte, kdy pracovník přechází na jiné stanoviště.",
   hlukProvoz: "Při stížnosti vycházejte z konkrétních časů rušení. Před instalací zařízení lze pracovat s výpočtem, po spuštění se dá skutečný stav ověřit měřením.",

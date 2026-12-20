@@ -42,10 +42,43 @@ const groupIcons: Record<string, ServiceIconKey> = {
 };
 
 const categoryNavigation = {
-  cs: { label: "Kategorie služeb", categories: ["Měření", "Studie a výpočty", "Dokumentace a povolení"], hints: ["Emise, hluk a pracovní prostředí", "Rozptyl, hluk a varianty záměrů"], titles: ["Měření", "Studie a výpočty", "Povolovací podklady", "EIA", "Evidence a chemie", "Školení"] },
+  cs: { label: "Kategorie služeb", categories: ["Měření", "Studie a výpočty", "Dokumentace a povolení"], hints: ["Pracoviště, hluk a emise", "Hluk, ovzduší a osvětlení"], titles: ["Měření", "Studie a výpočty", "Povolení a IPPC", "EIA a projekty", "Evidence a chemie", "Školení a listy"] },
   en: { label: "Service categories", categories: ["Measurements", "Studies and calculations", "Documentation and permits"], hints: ["Emissions, noise and workplace conditions", "Dispersion, noise and project alternatives"], titles: ["Measurements", "Studies", "Permitting", "EIA", "Reporting and chemicals", "Training"] },
   de: { label: "Leistungskategorien", categories: ["Messungen", "Studien und Berechnungen", "Dokumentation und Genehmigungen"], hints: ["Emissionen, Lärm und Arbeitsumgebung", "Ausbreitung, Lärm und Projektvarianten"], titles: ["Messungen", "Studien", "Genehmigungen", "UVP", "Berichte und Chemikalien", "Schulungen"] }
 };
+
+type Section = { label: string; paths: string[] };
+const catalogSections: Record<string, Section[]> = {
+  "mericke-sluzby": [
+    { label: "Provoz a jeho okolí", paths: ["pracovni-prostredi", "mereni-hluku", "mereni-emisi"] },
+    { label: "Podmínky na pracovišti", paths: ["mereni-vibraci", "mereni-osvetleni", "mereni-mikroklimatu", "mereni-tepelna-chladova-zatez", "mereni-diisokyanatu"] },
+  ],
+  "studie-vypocty": [
+    { label: "Studie pro projekt", paths: ["hlukove-studie", "rozptylove-studie", "vypocty-osvetleni"] },
+    { label: "Specializované posouzení", paths: ["akusticke-posudky", "modelove-vypocty", "imisni-dopady"] },
+  ],
+  "povolovaci-podklady": [
+    { label: "Žádosti a změny povolení", paths: ["povoleni-provozu", "ippc-integrovana-povoleni"] },
+    { label: "Samostatné dokumenty", paths: ["odborne-posudky", "provozni-rady"] },
+  ],
+};
+
+function sectionsFor(group: ServiceGroup, locale: Locale) {
+  const sections = locale === "cs" && catalogSections[group.id];
+  if (!sections) return [{ label: "", items: group.items }];
+  const remaining = new Map(group.items.map(item => [item.href, item]));
+  const rows = sections.map(section => ({
+    label: section.label,
+    items: section.paths.flatMap(slug => {
+      const key = "/sluzby/" + slug;
+      const item = remaining.get(key);
+      remaining.delete(key);
+      return item ? [item] : [];
+    }),
+  })).filter(row => row.items.length);
+  if (remaining.size) rows.push({ label: "", items: [...remaining.values()] });
+  return rows;
+}
 
 const primaryCategories = [
   { id: "measurement", icon: "pillar-mereni" },
@@ -173,6 +206,11 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
             </div>;
           })}
         </nav>
+        {locale === "cs" ? <div data-catalog-help="">
+          <a href={localizeHref("/nastroje/pruvodce", locale)}>Pomoc s výběrem služby</a>
+          <a href={localizeHref("/provozy-a-technologie", locale)}>Výběr podle provozu</a>
+          <a href={localizeHref("/sluzby/eia-posudky-poradenstvi", locale)}>Více podkladů pro jeden záměr</a>
+        </div> : null}
         {catalog.groups.map((group) => {
           const ariaVerb = ariaVerbs[group.id] ?? group.title;
           const groupCategory = getServiceCategoryFromServiceGroupId(group.id);
@@ -197,11 +235,12 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
               open={isOpen(group.id)}
               onToggle={(open) => onToggle(group.id, open)}
             >
-              <ServiceCards
-                items={group.items}
-                locale={locale}
-                viewServiceLabel={common.viewService}
-              />
+              {sectionsFor(group, locale).map((section, index) => (
+                <div key={section.label} data-catalog-tier={index ? "specific" : "main"} data-count={section.items.length}>
+                  {section.label ? <p data-catalog-label="">{section.label}</p> : null}
+                  <ServiceCards items={section.items} locale={locale} viewServiceLabel={common.viewService} />
+                </div>
+              ))}
             </AccordionIndexDetails>
           );
         })}

@@ -30,6 +30,16 @@ const solutions: Record<string, Guidance> = {
     offer: "Domluvíme měření hluku při práci a předáme protokol s popisem provozních podmínek.",
     service: "hluk", sources: ["building", "workplace", "risk"]
   },
+  svetloNavrh: {
+    title: "Výpočty osvětlení",
+    answer: "Označte ve výkresu místa, kde potřebujete světlo ověřit",
+    rule: "Při výběru svítidel nebo změně dispozice porovnejte varianty výpočtem. Pokud potřebujete protokol o skutečném osvětlení po montáži, zvolte měření na místě.",
+    action: "U pracovišť zakreslete stroje, regály a výšku pracovních ploch. Pro posouzení denního světla a zastínění vyznačte okna, světové strany a okolní budovy.",
+    docs: "Půdorys, řez, účel výpočtu a dostupné údaje o svítidlech nebo zasklení.",
+    offer: "Porovnáme varianty osvětlení a výsledky vyznačíme v půdorysu. U zastínění a proslunění nejprve ověříme, zda můžeme požadované posouzení zpracovat.",
+    contactLabel: "Poptat výpočet osvětlení",
+    service: "svetloNavrh", sources: []
+  },
   svetloVenku: {
     title: "Osvětlení venkovního pracoviště",
     answer: "Vyznačte, kde lidé pracují a kudy se pohybují",
@@ -160,6 +170,9 @@ export function extendSituations(questions: Record<string, Question>, results: R
   insert("emise", "hlaseni", ["kontrolaCizp", "Kontrola ČIŽP nebo doplnění dokladů"]);
   insert("vyzvaOvzdusi", "zadani", ["kontrolaCizp", "Podklady ke kontrole ČIŽP"]);
   insert("hlaseni", "zadani", ["pristupIspop", "Přístup do ISPOP nebo zastoupení firmy"], ["overeniEts", "Nezávislé akreditované ověření EU ETS"]);
+  insert("projekt", "priprava", ["svetloNavrh", "Výpočet osvětlení, zastínění nebo proslunění"]);
+  insert("studie", "priloha", ["svetloNavrh", "Světelnětechnický výpočet"]);
+  insert("prace", "svetlo", ["svetloNavrh", "Výpočet osvětlení před montáží nebo změnou dispozice"]);
   insert("projekt", "priprava", ["stavbaHluk", "Hluk během plánované výstavby"]);
   insert("projekt", "priprava", ["ghg", "Uhlíková stopa pro odběratele"]);
   insert("projekt", "rozptyl", ["dopady", "Hluková i rozptylová studie pro jeden projekt"]);

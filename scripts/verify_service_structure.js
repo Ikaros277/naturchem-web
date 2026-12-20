@@ -38,6 +38,7 @@ const expectedIndexHrefs = [
   "/sluzby/mereni-tepelna-chladova-zatez", "/sluzby/mereni-diisokyanatu", "/sluzby/mereni-hluku",
   "/sluzby/mereni-emisi", "/sluzby/mereni-vibraci", "/sluzby/mereni-osvetleni", "/sluzby/mereni-mikroklimatu",
   "/sluzby/rozptylove-studie", "/sluzby/hlukove-studie", "/sluzby/akusticke-posudky",
+  "/sluzby/vypocty-osvetleni",
   "/sluzby/modelove-vypocty", "/sluzby/imisni-dopady", "/sluzby/odborne-posudky", "/sluzby/provozni-rady",
   "/sluzby/povoleni-provozu", "/sluzby/ippc-integrovana-povoleni", "/sluzby/eia-oznameni-zameru",
   "/sluzby/zjistovaci-rizeni-eia", "/sluzby/technicke-prilohy", "/sluzby/ispop", "/sluzby/ghg-overovani",
@@ -81,9 +82,10 @@ async function main() {
       "Keep the exact example fragment in structured data: " + locale);
   }
   currentLocale = "cs";
-  assert.equal(Object.keys(serviceOverviews).length, 8);
+  assert.equal(Object.keys(serviceOverviews).length, 15);
+  const inline = new Set(["eia-posudky-poradenstvi", "mereni-hluku"]);
   for (const [slug, overview] of Object.entries(serviceOverviews)) {
-    const content = slug === "eia-posudky-poradenstvi"
+    const content = inline.has(slug)
       ? load(path.join(root, "src/app/[locale]/sluzby", slug, "page.tsx")).default()
       : await getDedicatedService(slug, "cs");
     const html = renderToStaticMarkup(await ServicePage({ ...content, locale: "cs" }));
@@ -97,6 +99,8 @@ async function main() {
       assert.ok(feature.title.length <= 44 && feature.text.length <= 155, "Concise summary: " + slug);
       assert.ok(plain.includes(feature.title) && plain.includes(feature.text));
     }
+    assert.equal((body.match(/<h2 id="service-docs-heading"/g) ?? []).length, 1);
+    assert.ok(!body.includes("<h3>Podklady pro nabídku</h3>"), "Do not repeat the document list in a second section");
     for (const field of ["scope", "outputs", "docs", "whenNeeded", "commonMistakes", "practicalSituations"]) {
       for (const original of content[field] ?? []) assert.ok(plain.includes(stripInlineMarkdown(original)), "Retain approved technical copy: " + slug + " / " + field);
     }
@@ -111,7 +115,7 @@ async function main() {
     if (slug === "eia-posudky-poradenstvi") {
       for (const target of ["eia-oznameni-zameru", "ippc-integrovana-povoleni", "ispop", "rozptylove-studie", "hlukove-studie", "odborne-posudky"]) assert.ok(body.includes('href="' + localizeHref("/sluzby/" + target, "cs") + '"'), "Coordinated-service hub retains existing and adds specific path: " + target);
     }
-    const translated = slug === "eia-posudky-poradenstvi"
+    const translated = inline.has(slug)
       ? load(path.join(root, "src/lib/inline-service-pages-en.ts")).inlineServicePagesEn[slug]
       : await getDedicatedService(slug, "en");
     if (translated) {
@@ -154,6 +158,6 @@ async function main() {
   assert.deepEqual(serviceMegaGroups.map(group => group.id), ["mereni", "studie", "dokumentace"]);
   const source = fs.readFileSync(path.join(root, "src/lib/service-overviews.ts"), "utf8");
   assert.doesNotMatch(source, /use client|fetch\(|useEffect|next\/image/, "Static server-rendered summaries, no new requests or images");
-  console.log("PASS service structure: 3 categories / 6 native subgroups; all 27 CS and 25 EN/DE destinations; 8 concise summaries, technical copy, two CTAs and 3 contextual article links preserved");
+  console.log("PASS service structure: 3 categories / 6 native subgroups; all 28 CS and 26 EN/DE destinations; 15 concise summaries, technical copy, two CTAs and 3 contextual article links preserved");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

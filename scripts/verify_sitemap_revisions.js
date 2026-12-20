@@ -14,6 +14,7 @@ for (const [block] of xml.matchAll(/<url>[\s\S]*?<\/url>/g)) {
 
 const labAndReferenceDate = "2026-11-10T00:00:00.000Z";
 const expected = [
+  ...["", "/en", "/de"].map(prefix => [prefix + "/sluzby/vypocty-osvetleni/", "2026-12-20T00:00:00.000Z"]),
   ["/mereni-pro-kolaudaci/", labAndReferenceDate],
   ["/akreditace-autorizace-dokumenty/", labAndReferenceDate],
   ["/en/akreditace-autorizace-dokumenty/", labAndReferenceDate],

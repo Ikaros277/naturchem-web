@@ -1,0 +1,20 @@
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  margin-block: 20px 0;
+}
+.tabs a {
+  display: grid;
+  place-items: center;
+  font-size: clamp(14px, 2vw, 17px);
+  text-align: center;
+  color: #16374b;
+  background: #eaf1f3;
+  font-weight: 650;
+  padding: 12px 6px;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.tabs a:hover, .tabs a:focus-visible { background: #d7e8e4; text-decoration: underline; }
+.tabs a[aria-current] { background: #174e43; color: white; }

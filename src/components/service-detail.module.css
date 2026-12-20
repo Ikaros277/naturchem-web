@@ -38,6 +38,9 @@
 .seal { border: 1px solid #b9d6c6; color: #247151; border-radius: 50%; width: 30px; height: 30px; display: inline-grid; place-items: center; flex-shrink: 0; }
 .body { padding-block: clamp(30px, 3.75vw, 52px) 48px; }
 .body > section[id="akreditovany-rozsah"]:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.routes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.routes a { flex: 1 1 240px; padding: 14px 18px; font-size: 17px; font-weight: 650; color: var(--ink); background: var(--detail-soft); border-left: 3px solid var(--detail-accent, #286952); text-decoration: underline; text-underline-offset: 4px; }
+.routes a:hover, .routes a:focus-visible { background: var(--ink); color: white; }
 .body > section[id="akreditovany-rozsah"] + .overview { margin-top: 40px; }
 .overview { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 3.2vw, 44px); align-items: start; }
 .offer { grid-column: 1 / -1; min-width: 0; }
@@ -52,6 +55,10 @@
 .feature p { margin: 0; color: #355260; font-size: 17px; line-height: 1.5; max-width: 50ch; }
 .offer > .textLink { margin-top: 7px; }
 .offer > .situations { margin-top: 8px; padding-top: 0; border-top: 0; }
+.offer > .situations a { color: #155945; text-decoration: underline; text-underline-offset: 3px; font-weight: 650; }
+.offer > .situations { font-size: 16px; }
+.offer > .situations strong { display: inline; margin-right: .5em; }
+.detailColumns > :only-child { grid-column: 1 / -1; }
 .offer + .inquiryPanel { grid-column: 1 / -1; }
 .evidence + .inquiryPanel { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
 @media (min-width: 900px) {

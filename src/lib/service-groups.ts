@@ -22,27 +22,27 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Měření pro kolaudaci",
         href: "/mereni-pro-kolaudaci",
-        text: "Měření hluku, osvětlení, mikroklimatu a dalších faktorů podle projektu či požadavku úřadu."
+        text: "Potřebujete protokoly podle požadavku úřadu? Rozsah určíme podle projektu a podmínek kolaudace."
       },
       {
         title: "Měření nové haly",
         href: "/mereni-nove-haly",
-        text: "Sjednotíme měření nových pracovišť pro uvedení haly do provozu a kategorizaci prací."
+        text: "Spouštíte výrobu? Naplánujeme měření před instalací strojů i za provozu pro kategorizaci prací."
       },
       {
         title: "Měření pracovního prostředí",
         href: "/sluzby/pracovni-prostredi",
-        text: "Měříme prašnost, chemické látky, hluk, mikroklima, osvětlení a vibrace. Protokol využijete pro kategorizaci prací nebo pro KHS."
+        text: "Měření pro kategorizaci prací, BOZP a požadavky hygieny. Pomůžeme Vám vybrat faktory podle činnosti."
       },
       {
         title: "Měření tepelné a chladové zátěže",
         href: "/sluzby/mereni-tepelna-chladova-zatez",
-        text: "Hodnotíme horko a chlad s ohledem na náročnost práce a dobu, kterou zaměstnanci v těchto podmínkách tráví."
+        text: "Práce u pece nebo v chladu. Zohledníme fyzickou náročnost práce a dobu expozice."
       },
       {
         title: "Měření diisokyanátů (MDI, TDI, HDI)",
         href: "/sluzby/mereni-diisokyanatu",
-        text: "Při práci s PUR pěnami, dvousložkovými laky a lepidly měříme expozici pomocí osobních i stacionárních odběrů."
+        text: "Expozice při práci s PUR pěnami, dvousložkovými laky a lepidly."
       },
       {
         title: "Měření hluku a akustika",
@@ -52,22 +52,22 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Měření emisí ze stacionárních zdrojů",
         href: "/sluzby/mereni-emisi",
-        text: "Měříme emise z kotelen, lakoven, kogeneračních jednotek a výrobních linek. Podle zdroje stanovíme NOx, CO, TOC/VOC, TZL a další látky."
+        text: "Měříme emise z kotelen, lakoven, kogeneračních jednotek a výrobních linek."
       },
       {
         title: "Měření vibrací",
         href: "/sluzby/mereni-vibraci",
-        text: "Hodnotíme vibrace z nářadí i vibrace působící na řidiče strojů a vozíků. Výsledky využijete při kategorizaci prací."
+        text: "Vibrace z ručního nářadí i celkové vibrace u řidičů strojů a vozíků."
       },
       {
         title: "Měření osvětlení",
         href: "/sluzby/mereni-osvetleni",
-        text: "Změříme osvětlení pracovišť uvnitř i venku. Připravíme protokol pro KHS, kategorizaci prací nebo kolaudaci."
+        text: "Skutečný stav po instalaci svítidel. Protokol pro kolaudaci nebo kategorizaci prací."
       },
       {
         title: "Měření mikroklimatu",
         href: "/sluzby/mereni-mikroklimatu",
-        text: "Teplota, vlhkost a proudění vzduchu na pracovištích."
+        text: "Teplota, vlhkost a proudění vzduchu u pracovních míst."
       }
     ]
   },
@@ -75,7 +75,7 @@ export const serviceGroups: ServiceGroup[] = [
     id: "studie-vypocty",
     title: "Studie, výpočty a modelování",
     intro:
-      "Rozptylové a hlukové studie pro projekty, nové technologie a změny provozu.",
+      "Posoudíme hluk, rozptyl emisí i osvětlení při přípravě staveb a změnách provozu.",
     items: [
       {
         title: "Rozptylové studie",
@@ -88,17 +88,22 @@ export const serviceGroups: ServiceGroup[] = [
         text: "Posoudíme, jak se hluk plánované technologie, areálu nebo dopravy projeví v okolí stavby."
       },
       {
-        title: "Akustické posudky",
+        title: "Akustické posudky uvnitř budov",
         href: "/sluzby/akusticke-posudky",
         text: "Posoudíme hluk strojoven a zařízení uvnitř budov. Podle výsledku navrhneme opatření."
       },
       {
-        title: "Modelové výpočty",
+        title: "Výpočty osvětlení",
+        href: "/sluzby/vypocty-osvetleni",
+        text: "Porovnáme rozmístění svítidel, oken a světlíků. Výsledky vyznačíme v půdorysu pracoviště."
+      },
+      {
+        title: "Modelové výpočty pro porovnání variant",
         href: "/sluzby/modelove-vypocty",
         text: "Výpočtem porovnáme umístění technologie nebo odlišné režimy provozu. Výsledky lze využít v navazujících studiích."
       },
       {
-        title: "Imisní a hlukové dopady záměrů",
+        title: "Hluk a ovzduší pro jeden záměr",
         href: "/sluzby/imisni-dopady",
         text: "Hluk a ovzduší posoudíme pro stejnou variantu projektu. Investor dostane společné shrnutí obou výsledků."
       }
@@ -144,7 +149,7 @@ export const serviceGroups: ServiceGroup[] = [
         text: "Vypracujeme oznámení záměru a sladíme odborné přílohy podle podoby projektu."
       },
       {
-        title: "Zjišťovací řízení EIA",
+        title: "Podklady pro zjišťovací řízení EIA",
         href: "/sluzby/zjistovaci-rizeni-eia",
         text: "Zpracovatelům EIA dodáme dílčí posouzení pro zjišťovací řízení."
       },
@@ -157,7 +162,7 @@ export const serviceGroups: ServiceGroup[] = [
   },
   {
     id: "evidence-reporting",
-    title: "Provozní evidence, vykazování a legislativní poradenství",
+    title: "Evidence, hlášení a chemické látky",
     intro:
       "ISPOP, emisní údaje a pravidla pro chemické látky v provozu.",
     items: [
@@ -167,7 +172,7 @@ export const serviceGroups: ServiceGroup[] = [
         text: "Zkontrolujeme provozní evidenci a vyplníme hlášení. Na základě zmocnění je za Vás podáme v ISPOP."
       },
       {
-        title: "GHG a skleníkové plyny",
+        title: "Uhlíková stopa a emisní data (GHG)",
         href: "/sluzby/ghg-overovani",
         text: "Vypočteme emise skleníkových plynů, zkontrolujeme vstupní data a připravíme podklad k vykázání."
       },
@@ -180,7 +185,7 @@ export const serviceGroups: ServiceGroup[] = [
   },
   {
     id: "skoleni-podpora",
-    title: "Školení a odborná podpora",
+    title: "Školení a bezpečnostní listy",
     intro:
       "Chemická legislativa, bezpečnostní listy a označování látek a směsí.",
     items: [

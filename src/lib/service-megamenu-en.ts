@@ -67,6 +67,11 @@ export const serviceMegaGroupsEn = [
         description: "Noise studies for building permits"
       },
       {
+        href: "/sluzby/vypocty-osvetleni",
+        label: "Lighting calculations",
+        description: "Daylight and electric lighting at workstations"
+      },
+      {
         href: "/sluzby/modelove-vypocty",
         label: "Modelling",
         description: "Atmospheric and acoustic models"

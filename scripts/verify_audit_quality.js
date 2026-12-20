@@ -73,7 +73,7 @@ for (const [src, thumbnail] of Object.entries(homeArticleThumbnails)) {
 for (const locale of ["cs", "en", "de"]) {
   const { serviceGroups } = load(path.join(root, "src/lib/service-groups" + (locale === "cs" ? "" : "-" + locale) + ".ts"));
   const hrefs = serviceGroups.flatMap(group => group.items.map(item => item.href));
-  const expectedCards = locale === "cs" ? 27 : 25; // Czech-only campaign URLs have no invented translations.
+  const expectedCards = locale === "cs" ? 28 : 26; // Czech-only campaign URLs have no invented translations.
   assert.equal(hrefs.length, expectedCards);
   assert.equal(new Set(hrefs).size, hrefs.length, "No repeated service cards");
   const themes = hrefs.map(getPageHeroTheme);
@@ -81,8 +81,9 @@ for (const locale of ["cs", "en", "de"]) {
   const thumbnailHashes = [];
   for (const theme of themes) {
     const photo = getAuthenticPhoto(theme);
-    for (const width of [320, 640]) {
-      const url = photo ? photo.base + "-card-" + width + ".webp" : "/hero/service-cards-2026-10/" + theme + "-" + width + ".webp";
+    const vector = getHeroImageSrc(theme).endsWith(".svg");
+    for (const width of vector ? [640] : [320, 640]) {
+      const url = vector ? getHeroImageSrc(theme) : photo ? photo.base + "-card-" + width + ".webp" : "/hero/service-cards-2026-10/" + theme + "-" + width + ".webp";
       const file = path.join(root, "public", url);
       assert.ok(fs.existsSync(file), file);
       assert.ok(fs.statSync(file).size < 80000, "Catalog image budget: " + file);
@@ -217,4 +218,4 @@ const globalCss = fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8"
 assert.match(globalCss, /@media \(min-width: 768px\) and \(max-width: 1023px\)\s*\{\s*\.page-hero-band > \.hero-photo-frame::after\s*\{[^}]*background: rgba\(7, 24, 39, 0\.82\)/, "Protect full-width tablet titles from bright photographs without changing mobile/desktop crops");
 const contactPage = fs.readFileSync(path.join(root, "src/app/[locale]/kontakt/page.tsx"), "utf8");
 assert.ok(contactPage.indexOf("<ContactQuickLinks") < contactPage.indexOf("<ContactFormSection"), "Direct contact must appear before the inquiry form");
-console.log("PASS audit quality: distinct catalog images (27 CS, 25 EN/DE), accessible category navigation, four article illustrations, small homepage thumbnails, title protection and consent-scoped service navigation");
+console.log("PASS audit quality: distinct catalog images (28 CS, 26 EN/DE), accessible category navigation, four article illustrations, small homepage thumbnails, title protection and consent-scoped service navigation");

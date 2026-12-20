@@ -64,6 +64,14 @@ export const services = [
     contactService: "Hlukové studie"
   },
   {
+    href: "/sluzby/vypocty-osvetleni",
+    title: "Lighting calculations",
+    short: "Workplace lighting and daylight studies.",
+    cta: "Explore lighting calculations",
+    contactCta: "Request a lighting study",
+    contactService: "Výpočty osvětlení"
+  },
+  {
     href: "/sluzby/odborne-posudky",
     title: "Expert reports",
     short: "Reports under the Air Protection Act, technology changes and operating permits.",

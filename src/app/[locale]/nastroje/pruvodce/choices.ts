@@ -21,7 +21,7 @@ const layouts: Record<string, Layout> = {
   prace: [
     "kategorie", "posouzeni",
     group("Hluk a vibrace", "Co na zaměstnance působí?", ["hlukPrace", "vibrace"], "hluk"),
-    group("Teplota, mikroklima a osvětlení", "Které podmínky potřebujete posoudit?", ["teplo", "svetlo", "svetloVenku"], "mikroklima"),
+    group("Teplota, mikroklima a osvětlení", "Které podmínky potřebujete posoudit?", ["teplo", "svetlo", "svetloVenku", "svetloNavrh"], "mikroklima"),
     "ovzdusi",
     group("Protokol, požadavek hygieny nebo podnět zaměstnance", "S čím potřebujete pomoci?", ["vysvetleniPrace", "protokolPrace", "zamestnanec"], "posudek")
   ],
@@ -40,8 +40,8 @@ const layouts: Record<string, Layout> = {
     "teploProtokol", "teploProtokol-kontrola", "teploZmena"
   ],
   projekt: [
-    group("Hluková nebo rozptylová studie", "Kterou studii potřebujete?", ["hlukProjekt", "rozptyl", "dopady", "studie"], "imis-hluk", "Také obě studie společně nebo subdodávka"),
-    "eia", "povoleni", "priprava", "stavbaHluk", "ghg"
+    group("Hluková nebo rozptylová studie", "Kterou studii potřebujete?", ["hlukProjekt", "rozptyl", "dopady", "stavbaHluk", "studie"], "imis-hluk", "Hluk při výstavbě, souběh studií nebo subdodávka"),
+    "svetloNavrh", "eia", "povoleni", "priprava", "ghg"
   ],
   kolaudace: [
     "kolaudaceMereni", "kolaudaceNevim",
@@ -112,6 +112,7 @@ function workLayout(id: string): Layout {
 }
 
 const icons: Record<string, ServiceIconKey> = {
+  svetloNavrh: "osvetleni",
   protokolPrace: "process-vystup", svetloVenku: "osvetleni", svetlo: "osvetleni", hlukPrace: "hluk",
   vibrace: "vibrace", ovzdusi: "chemie", horko: "mikroklima", chlad: "mikroklima", kategorieVic: "pracovni-prostredi",
   rizikovaDva: "posudek", kategorieJine: "process-posouzeni", jinyFaktor: "faq",

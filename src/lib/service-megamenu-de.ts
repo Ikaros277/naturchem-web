@@ -67,6 +67,11 @@ export const serviceMegaGroupsDe = [
         description: "Lärmstudien für Baugenehmigungen"
       },
       {
+        href: "/sluzby/vypocty-osvetleni",
+        label: "Lichtberechnungen",
+        description: "Tageslicht und Kunstlicht am Arbeitsplatz"
+      },
+      {
         href: "/sluzby/modelove-vypocty",
         label: "Modellierung",
         description: "Atmosphärische und akustische Modelle"

@@ -44,16 +44,37 @@
 .hero h1 { margin: 14px 0; max-width: 650px; font-size: clamp(36px, 3.65vw, 52px); font-weight: 750; line-height: 1.08; letter-spacing: -.04em; color: #fff; text-wrap: balance; overflow-wrap: anywhere; }
 .heroLead { max-width: 510px; margin: 0; color: #e2ecf0; font-size: 18px; line-height: 1.5; }
 .hero .guideLink {
-  display: inline-flex; align-items: center; gap: 11px; margin-top: 18px; padding: 12px 19px;
-  background: #ffce76; color: #102d40; border-radius: var(--radius-sharp); text-decoration: none;
-  font-size: 18px; font-weight: 720; line-height: 1.35;
+  display: inline-flex; align-items: center; gap: 14px; margin-top: 18px; padding: 11px 20px 11px 16px;
+  max-width: 100%; background: linear-gradient(110deg, #fff4 0%, transparent 80%), #ffc65d;
+  color: #102d40; border-radius: var(--radius-sharp); text-decoration: none;
+  box-shadow: inset 0 1px #fff5, 0 4px 12px #05192633;
+  font-size: 19px; font-weight: 720; line-height: 1.18;
 }
-.guideLink svg:last-child { margin-left: 12px; }
+.guideLink svg { flex: none; }
+/* Keep the decorative tree out of both HTML and the serialized page data. */
+.guideLink::before {
+  content: ""; flex: 0 0 42px; height: 38px;
+  background:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 38' fill='none' stroke='%23102d40' stroke-width='2' stroke-linecap='round'><path d='M9 19h3q5 0 5 5v2q0 5 5 5h6' opacity='.62'/><circle cx='32' cy='31' r='3.5'/><circle cx='5' cy='19' r='3.5' fill='%23102d40'/></svg>") center / contain no-repeat;
+}
+.guideLink::after {
+  content: ""; position: absolute; left: 16px; width: 42px; height: 38px;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 38' fill='none' stroke='%23102d40' stroke-width='2' stroke-linecap='round'><path d='M9 19h3q5 0 5-5v-1q0-5 5-5h3'/><circle cx='32' cy='8' r='7' fill='%23102d40'/><path d='m28.6 8 2.3 2.3 4.5-4.6' stroke='%23fff1cd' stroke-linejoin='round'/></svg>") center / contain no-repeat;
+}
+.guideLink { position: relative; }
+.guideLabel { display: grid; gap: 3px; text-align: left; }
+.guideLabel small { font-size: 14px; font-weight: 550; color: #31424a; }
+.guideLink svg:last-child { margin-left: 10px; }
+@media (max-width: 520px) {
+  .hero .guideLink { width: 100%; }
+  .guideLink svg:last-child { margin-left: auto; }
+}
 @media (max-width: 359px) {
-  .hero .guideLink { gap: 7px; padding-inline: 11px; font-size: 17px; }
-  .guideLink svg:last-child { margin-left: 0; }
+  .hero .guideLink { gap: 10px; padding-inline: 12px; font-size: 17px; }
+  .guideLink::before { flex-basis: 34px; }
+  .guideLink::after { left: 12px; width: 34px; }
 }
-.hero .guideLink:is(:hover, :focus-visible) { background: #ffdf9f; }
+.hero .guideLink:is(:hover, :focus-visible) { background-color: #ffda8e; }
 .hero .guideLink:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 @media (prefers-reduced-motion: no-preference) {
   .guideLink, .guideLink svg { transition: background-color .18s ease, transform .18s ease; }
@@ -137,7 +158,7 @@
   .audienceLink:is(:hover, :focus-visible) .audienceIcon svg:has([data-motif="case"]) { animation: liftCase .62s ease-out; }
   .audienceLink:is(:hover, :focus-visible) .audienceIcon [data-motif="windows"] { animation: windows .9s ease 2; }
   .audienceLink:is(:hover, :focus-visible) .audienceIcon [data-motif="entries"] { stroke-dasharray: 1; animation: drawMark .78s ease both; }
-  .guideLink:is(:hover, :focus-visible) svg:first-child path { transform-origin: 12px 12px; animation: compass .9s ease-in-out; }
+  .guideLink:is(:hover, :focus-visible)::after { animation: revealRoute .55s ease-out both; }
   .labLocation:is(:hover, :focus-visible) [data-motif="pin"] { animation: liftCase .72s ease-out; }
 }
 
@@ -158,10 +179,10 @@
   100% { opacity: 0; transform: translate(156px,var(--drift)); }
 }
 @keyframes drawMark { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes revealRoute { from { clip-path: inset(0 82% 0 0); } to { clip-path: inset(0); } }
 
 @keyframes liftCase { 45% { transform: translateY(-4px); } 78% { transform: translateY(1px); } }
 @keyframes windows { 50% { stroke: #fff; stroke-width: 3; } }
-@keyframes compass { 32% { transform: rotate(38deg); } 67% { transform: rotate(-12deg); } }
 
 .serviceCard { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--home-line); border-radius: var(--radius-sharp); color: var(--home-ink); text-decoration: none; background: #fff; transition: border-color .18s, box-shadow .18s; }
 .serviceCard:hover { border-color: #78a998; box-shadow: 0 8px 24px #143d3312; }

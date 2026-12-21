@@ -24,7 +24,7 @@ const load = require("./lib/load-typescript.js")({
 });
 const { DutyGuide } = load(path.join(folder, "DutyGuide.tsx"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
-const { choiceMenu } = load(path.join(folder, "choices.ts"));
+const { customerScreen } = load(path.join(folder, "customer-menu.ts"));
 const { getService, routing } = load(path.join(folder, "results.ts"));
 const { sectionsFor } = load(path.join(folder, "brief.ts"));
 function render(date, hash) {
@@ -59,14 +59,21 @@ function visit(date, hash = "") {
   const view = resolveGuide(hash, date);
   const html = render(date, hash);
   if (view.question) {
-    const key = view.path.at(-1) ?? "start";
-    for (const item of choiceMenu(key, view.question.options)) {
-      assert.ok(html.includes(item.label), hash + ": " + item.label);
-      const screen = item.followUp ? render(date, hash + "!" + item.next) : html;
-      for (const child of item.followUp?.items ?? [item]) {
-        assert.ok(screen.includes(child.label), hash + ": " + child.label);
-        if (child.next !== "zdroj") visit(date, [...view.path, child.next].join("/"));
+    const panels = new Set();
+    function checkPanel(section, output) {
+      if (panels.has(section)) return;
+      panels.add(section);
+      const screen = customerScreen(view, section);
+      assert.ok(output.includes(screen.title), hash + ": " + screen.title);
+      for (const item of [...screen.items, ...(screen.extra ? [screen.extra] : [])]) {
+        assert.ok(output.includes(item.label), hash + ": " + item.label);
+        if (item.panel && !item.via) checkPanel(item.panel, render(date, hash + "!" + item.panel));
       }
+    }
+    checkPanel("", html);
+    // Keep checking every original deep link as well as the new UI.
+    for (const o of view.question.options) {
+      if (o.next !== "zdroj") visit(date, [...view.path,o.next].join("/"));
     }
     return;
   }
@@ -79,7 +86,7 @@ function visit(date, hash = "") {
     assert.ok(html.includes(getService(result.service).href + "/"), hash);
   }
   const first = sectionsFor(view.path, result)[0];
-  if (first) assert.ok(html.includes(first.title), hash);
+  if (first) assert.ok(html.includes(first.title) && html.indexOf(result.action) < html.indexOf(first.title), hash);
   if (view.path.includes("stanoviste")) assert.doesNotMatch(html, /jízdu s nákladem|U řidiče|pájení|slévárně/);
   if (view.path.at(-1) === "zamestnanec") assert.doesNotMatch(html, /objednat měření|Poptat měření|návrh zadání/i);
   if (view.path.at(-1) === "vysvetleniHluk") assert.match(html, /jak-cist-merici-protokol/);
@@ -110,3 +117,4 @@ try {
   else global.window = previousWindow;
 }
 console.log("Obsah obrazovek: " + total + " průchodů ve třech termínech, " + seen.size + " služeb.");
+require("./verify_customer_menu.js");

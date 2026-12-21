@@ -65,7 +65,8 @@ function visit(date, hash = "") {
       panels.add(section);
       const screen = customerScreen(view, section);
       assert.ok(output.includes(screen.title), hash + ": " + screen.title);
-      for (const item of [...screen.items, ...(screen.extra ? [screen.extra] : [])]) {
+      if (screen.quick) assert.ok(output.includes(screen.quick.title),hash);
+      for (const item of [...screen.items, ...(screen.extra ? [screen.extra] : []), ...(screen.quick?.links ?? [])]) {
         assert.ok(output.includes(item.label), hash + ": " + item.label);
         if (item.panel && !item.via) checkPanel(item.panel, render(date, hash + "!" + item.panel));
       }

@@ -300,7 +300,9 @@ export function DutyGuide() {
 
   useEffect(() => {
     if (previous.current === fragment) return;
+    const changedPeriod = ["", "#", "#2027"].includes(previous.current) && ["", "#", "#2027"].includes(fragment);
     previous.current = fragment;
+    if (changedPeriod) return;
     title.current?.focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [fragment]);
@@ -337,6 +339,9 @@ export function DutyGuide() {
   const drawing = art[path.slice().reverse().find(id => Object.hasOwn(art, id)) ?? "pomoc"];
   const screen = customerScreen(state, section);
   const { items, extra, returnLabel } = screen;
+  const selectionHelp = returnLabel
+    ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení."
+    : screen.tip || helpFor(path);
   const start = current === "start" && !section;
   function choose(item: typeof items[number]) {
     const next = item.parent ? path.slice(0, -1) :
@@ -398,15 +403,26 @@ export function DutyGuide() {
 
         {start && !invalid && (canPlan || shortcut) && (
           <div className={styles.period}>
+            {canPlan && <fieldset className={styles.year}>
+              <legend>Pro které období potřebujete zjistit povinnosti?</legend>
+              <div>
+                {[false, true].map(nextYear => (
+                  <label key={String(nextYear)}>
+                    <input type="radio" name="guide-year" value={nextYear ? "2027" : "2026"}
+                      checked={planning === nextYear} onChange={() => go([], undefined, nextYear)} />
+                    {nextYear ? "Rok 2027" : "Současný provoz (2026)"}
+                  </label>
+                ))}
+              </div>
+            </fieldset>}
             {shortcut}
-            {canPlan && <button type="button" onClick={() => go([], undefined, !planning)}>
-              {planning ? "Zpět k současnému provozu" : "Plánuji rok 2027"} <Arrow />
-            </button>}
           </div>
         )}
         {year2027 && !invalid && !path.includes("rocni") && (
           <p role="status" className={styles.notice}>
-            {canPlan ? "Plánování roku 2027" : "Rok 2027"} – stav k 16. 12. 2026.
+            {canPlan && start
+              ? "Průvodce nyní zohledňuje pravidla pro rok 2027 podle stavu k 16. 12. 2026. U ročních hlášení zůstává rozhodující ohlašovací rok."
+              : "Rok 2027 – stav k 16. 12. 2026."}
             {path.some(key => ["emise", "zdrojRok", "vyzvaOvzdusi", "povoleni", "mereni"].includes(key)) &&
               " Pro přesný rozsah zohledněte také individuální podmínky provozu."}
           </p>
@@ -511,7 +527,7 @@ export function DutyGuide() {
                   {!start && !returnLabel && !items.some(o=>/nevím|nevíme|nejist|neznám|nejasn|nedokáž/i.test(o.label)) &&
                     <details className={styles.unsure}>
                       <summary>Nevím, kterou možnost vybrat</summary>
-                      <p>{screen.hint || helpFor(path)}</p>
+                      <p>{selectionHelp}</p>
                       <Request result={results.konzultace} label="Upřesnit situaci s námi"
                         draft={prepareDraft(results.konzultace, labels, [], year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     </details>}
@@ -520,7 +536,7 @@ export function DutyGuide() {
                   <aside className={styles.rescue}>
                     <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>
                     <h2>Jak vybrat odpověď</h2>
-                    <p>{returnLabel ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení." : helpFor(path)}</p>
+                    <p>{selectionHelp}</p>
                     <Request result={results.konzultace} label="Upřesnit zadání s námi" draft={prepareDraft(results.konzultace, labels, [],
                       year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     <Link prefetch={false} href="/sluzby/">Přehled všech služeb</Link>

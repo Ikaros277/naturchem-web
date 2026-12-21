@@ -28,10 +28,11 @@ for (const [day,prefix] of [["2026-12-21",""],["2026-12-21","2027/"],["2027-01-0
       return;
     }
     const screen = original ? {items:s.question.options} : customerScreen(s,panel);
-    const entries = [...screen.items,...(screen.extra?[screen.extra]:[])];
+    const entries = [...screen.items,...(screen.extra?[screen.extra]:[]),...(screen.quick?.links??[])];
     assert.ok(entries.every(Boolean),key);
     if(!original) {
       assert.ok(screen.title && screen.items.length>=2 && screen.items.length<=6,key);
+      assert.ok(!(screen.extra && screen.quick) && entries.length<=8,key);
       assert.equal(new Set(entries.map(o=>(o.via?.join("/")??o.next)+"!"+(o.panel??"")+(o.codeEntry?"#kod":""))).size,entries.length,key);
     }
     for (const e of entries) {
@@ -56,11 +57,11 @@ for (const [day,prefix] of [["2026-12-21",""],["2026-12-21","2027/"],["2027-01-0
   assert.ok([...reached].every(answer=>expected.has(answer)));
   console.log("Contextual answers over six", [...contextual.values()].filter(x=>x>6).length, "max", Math.max(...contextual.values()));
   assert.ok(Math.max(...minimum.values()) <= 6);
-  assert.ok(Math.max(...contextual.values()) <= 7);
+  assert.ok(Math.max(...contextual.values()) <= 6);
   for (const id of ["teploProtokol-stavba","teploProtokol-overit","uzemiAno","natura","podPrahem","eiaMaly"])
     assert.ok(minimum.get(id)<=5, id);
   const notice = "vyzva/vyzvaPrace/kategorie/vibrace/ruce/vysledekPrace/prvni/";
   for (const suffix of ["bezny","zkusebni","overit"])
-    assert.ok(visited.get("false"+notice+"prvni-"+suffix+"!")<=7,suffix);
+    assert.ok(visited.get("false"+notice+"prvni-"+suffix+"!")<=6,suffix);
   assert.equal(minimum.get("kategorieNova-bezi"),4);
 }

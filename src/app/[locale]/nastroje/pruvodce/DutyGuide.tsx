@@ -338,7 +338,7 @@ export function DutyGuide() {
   const area = path.find(id => Object.hasOwn(art, id) && id !== "pomoc") ?? path[0];
   const drawing = art[path.slice().reverse().find(id => Object.hasOwn(art, id)) ?? "pomoc"];
   const screen = customerScreen(state, section);
-  const { items, extra, returnLabel } = screen;
+  const { items, extra, quick, returnLabel } = screen;
   const selectionHelp = returnLabel
     ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení."
     : screen.tip || helpFor(path);
@@ -352,7 +352,10 @@ export function DutyGuide() {
   function editAnswer(index: number) {
     const parent = path.slice(0, index);
     const parentState = resolveGuide([...(planning ? ["2027"] : []), ...parent].join("/"), date);
-    const branch = choiceMenu(parent.at(-1) ?? "start", parentState.question?.options ?? [])
+    const parentMenu = customerScreen(parentState);
+    const direct = [...parentMenu.items, ...(parentMenu.quick?.links ?? [])]
+      .some(o => !o.panel && !o.parent && o.next === path[index]);
+    const branch = direct ? undefined : choiceMenu(parent.at(-1) ?? "start", parentState.question?.options ?? [])
       .find(item => item.followUp?.items.some(child => child.next === path[index]));
     go(parent, origin, planning, branch?.next, parent.includes("kolaudace") || (parent[0] === "prace" && parent.length > 1) ? profile : "");
   }
@@ -368,7 +371,14 @@ export function DutyGuide() {
     .filter(({id, i}) => !(id === "kategorieVic" && path[i - 1] === "kategorie"));
   const labels = invalid || preparationOnly ? [] : answers.flatMap(a => a.label ? [a.label] : []);
   if (profile) labels.splice(1, 0, profile);
-  const shortcut = extra && (extra.codeEntry ? (
+  const shortcut = quick ? (
+    <div className={styles.quick} role="group" aria-label={quick.title}>
+      <strong>{quick.title}</strong>
+      <div>{quick.links.map(item => (
+        <button type="button" key={item.next} onClick={() => choose(item)}>{item.label}</button>
+      ))}</div>
+    </div>
+  ) : extra && (extra.codeEntry ? (
     <a className={styles.shortcut} href={airGuidePath + "#kod"}>{extra.label} <Arrow /></a>
   ) : (
     <button className={styles.shortcut} type="button" onClick={() => choose(extra)}>{extra.label}
@@ -524,7 +534,7 @@ export function DutyGuide() {
                     </button>}
                   </div>
                   {!start && shortcut}
-                  {!start && !returnLabel && !items.some(o=>/nevím|nevíme|nejist|neznám|nejasn|nedokáž/i.test(o.label)) &&
+                  {!start && !quick && !returnLabel && ![...items, ...(extra ? [extra] : [])].some(o=>/nevím|nevíme|nejist|neznám|nejasn|nedokáž/i.test(o.label)) &&
                     <details className={styles.unsure}>
                       <summary>Nevím, kterou možnost vybrat</summary>
                       <p>{selectionHelp}</p>

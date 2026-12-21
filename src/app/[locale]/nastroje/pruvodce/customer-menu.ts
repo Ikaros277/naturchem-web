@@ -11,7 +11,10 @@ type Entry = Question["options"][number] & {
   profile?: string;
   parent?: boolean;
 };
-type Screen = { title: string; items: Entry[]; hint?: string; tip?: string; returnLabel?: string; extra?: Entry };
+type Screen = {
+  title: string; items: Entry[]; hint?: string; tip?: string; returnLabel?: string; extra?: Entry;
+  quick?: { title: string; links: [Entry, Entry] };
+};
 
 // Give the visitor a way to identify the right document without suggesting a legal conclusion.
 const tips: Record<string, string> = {
@@ -59,7 +62,30 @@ export function customerScreen(state: State, section = ""): Screen {
   if (!question || limited) return follow ?? base;
   const opt = (key: string) => items.find(i => i.next === key)!;
   // Keep archived links to the old grouped menus usable.
+  if (follow && id === "vyzvaOvzdusi" && section === "povoleni") return {
+    ...follow, items: [
+      { ...follow.items.find(o => o.next === "povoleni")!, label: "Povolení provozu nebo provozní řád" },
+      route("povoleni/ippc", "Integrované povolení (IPPC)"),
+      ...follow.items.filter(o => o.next !== "povoleni")
+    ]
+  };
   if (follow) return follow;
+  if (id === "hlaseni") {
+    const reporting = question.options.filter(o => o.next === "ets" || o.next === "overeniEts");
+    if (section === "etsVolba") return { title: "Co potřebujete pro EU ETS?", items: reporting };
+    return { ...base,
+      items: items.filter(o => o.next !== "zadani").flatMap(o => o.next === "ghg"
+        ? [route("ghg", "Uhlíková stopa nebo přehled pro odběratele"), panel("etsVolba", "Vykazování a ověření EU ETS")]
+        : [o]),
+      extra: opt("zadani")
+    };
+  }
+  if (id === "kontrolaPovoleni") return { ...base,
+    extra: route("mereni/mereniDruh", "Domluvit termín měření pro konkrétní technologii") };
+  if (id === "vyzvaPrace") return { ...base, items: [
+    ...items.filter(o => o.next !== "zadani"),
+    route("prace/posouzeni", "Úřad žádá měření, rozsah není jasný")
+  ], extra: opt("zadani") };
   // Only fold selections which the visitor explicitly makes in the new label.
   // In particular, keep the two uncertain EIA cases separate in the answer trail.
   if (id === "eia") return { ...base, items: [
@@ -123,7 +149,13 @@ export function customerScreen(state: State, section = ""): Screen {
     }
   }
   if (id === "start") {
-    return { ...base, extra: route("vyzva", "Mám výzvu úřadu", "Vybrat požadovaný doklad") };
+    return { ...base,
+      items: items.map(o => o.panel === "vyzva"
+        ? { ...o, label: "Jiná situace", note: "Více témat nebo nejasné zadání" } : o),
+      quick: { title: "Mám výzvu úřadu", links: [
+        route("vyzva/vyzvaPrace/kategorie", "Kategorizace prací"), route("vyzva", "Jiný požadavek")
+      ] }
+    };
   }
   if (id === "prace" && !path.includes("vyzvaPrace")) {
     if (section === "profese") return {
@@ -159,21 +191,31 @@ export function customerScreen(state: State, section = ""): Screen {
       route("teplo", "Teplo, chlad a mikroklima"), panel("osvetleni","Osvětlení"),
       route("posouzeni", "Rozsah potřebujeme upřesnit")
     ] };
+    const requested = path.includes("vyzvaPrace");
     if (section === "prostredi") return { title: "Co potřebujete posoudit?", items: [
+      ...(!requested ? [route("hlukPrace", "Hluk při práci")] : []),
       route("teplo/ochrana", "Ochrana při práci v horku"),
       route("teplo/chlad", "Zátěž chladem"), route("teplo/klima", "Teplota, vlhkost a proudění vzduchu"),
       panel("osvetleni", "Osvětlení a výpočty") ] };
     if (section === "osvetleni") return { title: "Kde potřebujete ověřit osvětlení?",
       items: question.options.filter(o => o.next.startsWith("svetlo")) };
-    const factors = [panel("rizika","Hluk, vibrace a pracovní ovzduší","Také prach, výpary a chemické látky"),
-      route("teplo/horko","Zátěž teplem při kategorizaci"),
-      panel("prostredi","Mikroklima a osvětlení","Také chlad a ochrana při práci v horku")];
-    if (path.includes("vyzvaPrace")) return { title: "Které měření úřad žádá?",
-      items: [...factors, route("posouzeni", "Rozsah z výzvy není jasný")] };
+    const heat = route("teplo/horko","Zátěž teplem při kategorizaci");
+    const climate = panel("prostredi", requested ? "Mikroklima a osvětlení" : "Hluk, mikroklima a osvětlení",
+      "Také chlad a ochrana při práci v horku");
+    if (requested) return { title: "Které měření úřad žádá?", items: [
+      panel("rizika","Hluk, vibrace a pracovní ovzduší","Také prach, výpary a chemické látky"),
+      heat, climate, route("posouzeni", "Rozsah z výzvy není jasný")
+    ] };
     return { ...base, items: [
       route("kategorie/kategorieVic","Kategorizace prací","Nová práce, změna nebo podání na hygienu"),
-      opt("posouzeni"), ...factors, opt("vysvetleniPrace") ],
-      extra: panel("profese","Vybrat podle profese","Například svářeč, lakýrník nebo řidič VZV") };
+      climate,
+      { ...route("vibrace", "Vibrace", "Nářadí, vozidla a stroje"), icon: "vibrace" },
+      { ...opt("ovzdusi"), label: "Prach, výpary a chemické látky" },
+      heat, opt("vysvetleniPrace") ],
+      quick: { title: "Nevím, co měřit", links: [
+        panel("profese","Vybrat podle profese"), route("posouzeni","Upřesnit rozsah měření")
+      ] }
+    };
   }
   if (id === "kategorieVic") return { ...base,
     extra: { next: "kategorie", label: "Řeším jeden konkrétní faktor", parent: true } };

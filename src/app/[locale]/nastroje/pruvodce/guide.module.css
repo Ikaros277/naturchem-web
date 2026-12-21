@@ -347,3 +347,39 @@
   .main .trail button { text-decoration: none; }
   .main .sources:not([open]) { display: none; }
 }
+
+/* Orienting links are visually distinct from answers that determine a result. */
+.main .shortcut, .profile {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 5px 12px;
+  padding: 12px 16px; color: var(--ink); background: #e4eff8;
+  font-size: 1.03rem; font-weight: 700; line-height: 1.32; text-decoration: none;
+}
+.main .shortcut { border-left: 4px solid #255880; }
+.main .shortcut span, .extras > summary span { font-size: .94rem; font-weight: 500; }
+.main .shortcut svg, .profile button { margin-left: auto; }
+.main .shortcut:is(:hover,:focus-visible) { background: #cfe4f4; }
+.main .period .shortcut { background: var(--wash); border-color: var(--tone); }
+.main .profile { margin: 0 0 16px; }
+.profile button { text-decoration: underline; }
+.choices { gap: 14px; }
+.unsure summary, .extras > summary { cursor: pointer; font-weight: 650; color: var(--green); padding-block: 12px; }
+.unsure p { max-width: 62ch; margin-bottom: 10px; }
+.extras { margin-top: 16px; border-left: 4px solid var(--tone); background: var(--wash); }
+.extras > summary { padding: 16px; }
+.extras > summary span { margin-left: 10px; }
+.extras .brief { margin: 0; }
+.offer h2 { scroll-margin-top: 155px; }
+.main .offer .customize {
+  display: block; min-height: 44px; margin-top: 10px; color: #a6f2cf;
+  font-size: 1rem; font-weight: 650; text-decoration: underline; text-underline-offset: .22em;
+}
+.main .offer .customize:focus-visible { outline-color: white; }
+@media (max-width: 640px) {
+  .main .shortcut { width: 100%; padding: 12px; }
+  .main .shortcut span { display: none; }
+  .choices .group { margin-top: 0; }
+  .extras > summary span { display: block; margin: 4px 0 0 17px; }
+}
+@media print {
+  .main .customize, .extras > summary, .profile button { display: none; }
+}

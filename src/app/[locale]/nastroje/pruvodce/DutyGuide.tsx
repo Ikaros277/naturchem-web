@@ -9,6 +9,7 @@ import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { resolveGuide } from "./period";
+import { customerScreen } from "./customer-menu";
 import { choiceMenu } from "./choices";
 import { airGuidePath } from "./questions";
 import { checklists, helpFor, results, readGuidePath, relatedQuestion } from "./journey";
@@ -118,7 +119,8 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
     }, "");
   }
   const section = sections[step];
-  const actionHeading = useRef<HTMLHeadingElement>(null);
+  const offerHeading = useRef<HTMLHeadingElement>(null);
+  const extras = useRef<HTMLDetailsElement>(null);
   const pickerHeading = useRef<HTMLHeadingElement>(null);
   function showStep(index: number) {
     remember(selected, index);
@@ -126,8 +128,8 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
     pickerHeading.current?.scrollIntoView({ block: "start" });
   }
   function showAdvice() {
-    actionHeading.current?.focus({ preventScroll: true });
-    actionHeading.current?.scrollIntoView({ block: "start" });
+    offerHeading.current?.focus({ preventScroll: true });
+    offerHeading.current?.scrollIntoView({ block: "start" });
   }
   const draft = prepareDraft(result, labels, selected, year2027, origin, path.at(-1));
   // The detailed check can invalidate the original assumption about a permit.
@@ -159,42 +161,22 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
         <p>Pro samostatný zdroj v běžném provozu ověříme výchozí hodnoty. U individuálního režimu Vám ukážeme, které údaje rozhodují.</p></div>
       <button ref={entryButton} type="button" onClick={() => setChecking(true)}>Zjistit limit a četnost pro rok 2027 <Arrow /></button>
     </section>}
-    {section && <section className={styles.brief}>
-      <div className={styles.picker}>
-        <p className={styles.kicker}>Upřesnit zadání{sections.length > 1 && " (" + (step + 1) + " z " + sections.length + ")"}</p>
-        <h2 ref={pickerHeading} tabIndex={-1} aria-live="polite">{section.title}</h2>
-        <p>Můžete označit více možností. <button className={styles.skip} onClick={showAdvice} type="button">Přejít k postupu</button></p>
-        <div className={styles.picks} role="group" aria-label={section.title}>
-          {section.options.map(option => <button key={option.label} type="button" aria-pressed={selected.includes(option)}
-            onClick={() => remember(selected.includes(option) ? selected.filter(x => x !== option) : [...selected, option], step)}>
-            <span aria-hidden="true">{selected.includes(option) ? "✓" : "+"}</span>{option.label}
-          </button>)}
-        </div>
-        <div className={styles.pager}>
-          {step > 0 && <button type="button" onClick={() => showStep(step - 1)}>Předchozí oblast</button>}
-          {step < sections.length - 1 ? <button type="button" onClick={() => showStep(step + 1)}>Další oblast <Arrow /></button> :
-            <button type="button" onClick={showAdvice}>Postup a poptávka <Arrow /></button>}
-        </div>
-      </div>
-      <div className={styles.briefResult} aria-live="polite">
-        <h2>{selected.length ? "Váš návrh zadání" : "Co pro Vás prověříme"}</h2>
-        {!selected.length ? <p>Po výběru zde uvidíte konkrétní doporučení. Zvolené body Vám přeneseme do jedné poptávky.</p> :
-          <><p>Podle těchto údajů s Vámi ověříme potřebný rozsah služeb.</p>
-          {selected.map(detail => <div key={detail.label}>
-            <strong>{detail.topic}</strong><p>{detail.advice}</p>
-            <button type="button" aria-label={"Odebrat: " + detail.label}
-              onClick={() => remember(selected.filter(x => x !== detail), step)}>Odebrat</button>
-          </div>)}</>}
-      </div>
-    </section>}
     <div className={styles.summary}>
       <article className={styles.nextStep}>
+        {result.duties && (
+          <section className={styles.duties}>
+            <h2>{result.dutiesTitle ?? "Vaše povinnosti"}</h2>
+            <dl>{result.duties.map(([label, text]) => (
+              <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
+            ))}</dl>
+          </section>
+        )}
         <section className={styles.advice}>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <circle cx="12" cy="12" r="9.5" /><path d="m8 16 2-6 6-2-2 6z" />
           </svg>
           <div>
-            <h2 ref={actionHeading} tabIndex={-1}>Jak postupovat</h2>
+            <h2>Jak postupovat</h2>
             <p>{result.action}</p>
             {["vysvetleniPrace", "vysvetleniHluk", "mereni-vysledky", "protokolPrace"].includes(path.at(-1) ?? "") &&
               <Link prefetch={false} className={styles.deep} href="/nastroje/jak-cist-merici-protokol/">Jak číst měřicí protokol <Arrow /></Link>}
@@ -204,21 +186,17 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
             {result.airGuide && <Link prefetch={false} className={styles.deep} href={airGuidePath}>Prověřit povinnosti podle zdroje <Arrow /></Link>}
           </div>
         </section>
-        {result.duties && (
-          <section className={styles.duties}>
-            <h2>{result.dutiesTitle ?? "Vaše povinnosti"}</h2>
-            <dl>{result.duties.map(([label, text]) => (
-              <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
-            ))}</dl>
-          </section>
-        )}
       </article>
       <aside className={showContact ? styles.offer : styles.tip}>
-        <h2>{showContact ? "Co pro Vás zajistíme" : "Naše doporučení"}</h2>
+        <h2 ref={offerHeading} tabIndex={-1}>{showContact ? "Co pro Vás zajistíme" : "Naše doporučení"}</h2>
         <p>{result.offer}</p>
         {showContact && <>
           <Request result={result} draft={draft} primary label={draft.services.length > 1 ? "Poptat společný rozsah" :
             result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} />
+          {section && <button className={styles.customize} type="button" onClick={() => {
+            if (extras.current) extras.current.open = true;
+            showStep(step);
+          }}>Upřesnit poptávku{selected.length ? " (" + selected.length + ")" : ""}</button>}
           <details className={styles.preview}>
             <summary>Náhled poptávky</summary>
             <p>{draft.message}</p><small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small>
@@ -241,6 +219,37 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
         )}
       </div>
     </div>
+    {section && <details ref={extras} className={styles.extras}>
+      <summary>Upřesnit poptávku <span>{selected.length ? "Vybráno: " + selected.length : "Nepovinné"}</span></summary>
+      <section className={styles.brief}>
+      <div className={styles.picker}>
+        <p className={styles.kicker}>Upřesnit zadání{sections.length > 1 && " (" + (step + 1) + " z " + sections.length + ")"}</p>
+        <h2 ref={pickerHeading} tabIndex={-1} aria-live="polite">{section.title}</h2>
+        <p>Můžete označit více možností. <button className={styles.skip} onClick={showAdvice} type="button">Přejít k poptávce</button></p>
+        <div className={styles.picks} role="group" aria-label={section.title}>
+          {section.options.map(option => <button key={option.label} type="button" aria-pressed={selected.includes(option)}
+            onClick={() => remember(selected.includes(option) ? selected.filter(x => x !== option) : [...selected, option], step)}>
+            <span aria-hidden="true">{selected.includes(option) ? "✓" : "+"}</span>{option.label}
+          </button>)}
+        </div>
+        <div className={styles.pager}>
+          {step > 0 && <button type="button" onClick={() => showStep(step - 1)}>Předchozí oblast</button>}
+          {step < sections.length - 1 ? <button type="button" onClick={() => showStep(step + 1)}>Další oblast <Arrow /></button> :
+            <button type="button" onClick={showAdvice}>Zpět k poptávce <Arrow /></button>}
+        </div>
+      </div>
+      <div className={styles.briefResult} aria-live="polite">
+        <h2>{selected.length ? "Váš návrh zadání" : "Co pro Vás prověříme"}</h2>
+        {!selected.length ? <p>Po výběru zde uvidíte konkrétní doporučení. Zvolené body Vám přeneseme do jedné poptávky.</p> :
+          <><p>Podle těchto údajů s Vámi ověříme potřebný rozsah služeb.</p>
+          {selected.map(detail => <div key={detail.label}>
+            <strong>{detail.topic}</strong><p>{detail.advice}</p>
+            <button type="button" aria-label={"Odebrat: " + detail.label}
+              onClick={() => remember(selected.filter(x => x !== detail), step)}>Odebrat</button>
+          </div>)}</>}
+      </div>
+      </section>
+    </details>}
     </>
   );
 }
@@ -284,8 +293,8 @@ export function DutyGuide() {
   const fragment = snapshot.slice(10);
   const [hash, section] = fragment.split("!");
   const date = snapshot.slice(0, 10);
-  const { path, origin, invalid, planning, limited, year2027, graph: questions, airAvailable, canPlan, annual, annualResult, preparationOnly, question, result } =
-    resolveGuide(hash, date);
+  const state = resolveGuide(hash, date);
+  const { path, origin, invalid, planning, limited, year2027, graph: questions, airAvailable, canPlan, annual, annualResult, preparationOnly, result } = state;
   const title = useRef<HTMLHeadingElement>(null);
   const previous = useRef("");
 
@@ -296,14 +305,15 @@ export function DutyGuide() {
     window.scrollTo({ top: 0, behavior: "instant" });
   }, [fragment]);
 
-  function go(next: string[], from = origin, plan = planning, branch = "") {
+  const profile = snapshot && typeof window.history.state?.guideProfile === "string" ? window.history.state.guideProfile : "";
+  function go(next: string[], from = origin, plan = planning, branch = "", profileName = "") {
     // Native fragment changes create history entries without Next's route state.
     // Use the App Router's patched History API, including when resetting to step one.
     const url = new URL(window.location.href);
     const route = plan ? ["2027", ...next] : next;
     url.hash = route.join("/") + (from && next.length && next[0] !== "soubeh" ? "~" + from : "");
     if (branch) url.hash += "!" + branch;
-    window.history.pushState(null, "", url);
+    window.history.pushState({ guideParent: true, guideProfile: profileName }, "", url);
     window.dispatchEvent(new Event("guide:step"));
   }
 
@@ -325,29 +335,43 @@ export function DutyGuide() {
     && !(path.includes("eia") && related[1] === "projekt/eia/zamer");
   const area = path.find(id => Object.hasOwn(art, id) && id !== "pomoc") ?? path[0];
   const drawing = art[path.slice().reverse().find(id => Object.hasOwn(art, id)) ?? "pomoc"];
-  const menu = choiceMenu(current, question?.options ?? []);
-  const followUp = menu.find(item => item.next === section)?.followUp;
-  const start = current === "start" && !followUp;
-  const items: typeof menu = followUp?.items ?? menu;
+  const screen = customerScreen(state, section);
+  const { items, extra, returnLabel } = screen;
+  const start = current === "start" && !section;
+  function choose(item: typeof items[number]) {
+    const next = item.parent ? path.slice(0, -1) :
+      item.via ? [...path, ...item.via] : item.panel ? path : [...path, item.next];
+    go(next, origin, planning, item.panel, item.profile ?? profile);
+  }
 
   function editAnswer(index: number) {
     const parent = path.slice(0, index);
     const parentState = resolveGuide([...(planning ? ["2027"] : []), ...parent].join("/"), date);
     const branch = choiceMenu(parent.at(-1) ?? "start", parentState.question?.options ?? [])
       .find(item => item.followUp?.items.some(child => child.next === path[index]));
-    go(parent, origin, planning, branch?.next);
+    go(parent, origin, planning, branch?.next, parent.includes("kolaudace") || (parent[0] === "prace" && parent.length > 1) ? profile : "");
   }
 
   function back() {
-    if (followUp) return go(path);
+    if (window.history.state?.guideParent && window.history.length > 1) return window.history.back();
+    if (section) return go(path);
     if (!annual && path.includes("rocni")) return go(path.slice(0, path.indexOf("rocni")));
     editAnswer(path.length - 1);
   }
   const choice = (i: number) => questions[path[i - 1] ?? "start"].options.find(item => item.next === path[i]);
-  const labels = invalid || preparationOnly ? [] : path.map((_, i) => choice(i)?.label ?? "").filter(Boolean);
+  const answers = path.map((id, i) => ({ id, i, label: choice(i)?.label }))
+    .filter(({id, i}) => !(id === "kategorieVic" && path[i - 1] === "kategorie"));
+  const labels = invalid || preparationOnly ? [] : answers.flatMap(a => a.label ? [a.label] : []);
+  if (profile) labels.splice(1, 0, profile);
+  const shortcut = extra && (extra.codeEntry ? (
+    <a className={styles.shortcut} href={airGuidePath + "#kod"}>{extra.label} <Arrow /></a>
+  ) : (
+    <button className={styles.shortcut} type="button" onClick={() => choose(extra)}>{extra.label}
+      {extra.note && <span>{extra.note}</span>} <Arrow /></button>
+  ));
   const trail = path.length > 0 && (
     <div className={styles.trail} aria-label="Změnit odpověď">
-      {path.map((id, i) => <button key={id} type="button" onClick={() => editAnswer(i)}
+      {answers.map(({id, i}) => <button key={id} type="button" onClick={() => editAnswer(i)}
         aria-label={"Změnit odpověď: " + choice(i)?.label}>
         {choice(i)?.label}
       </button>)}
@@ -365,18 +389,19 @@ export function DutyGuide() {
           {!start && <button type="button" onClick={() => go([])}>Začít znovu</button>}
           {path.length > 0 && showTrail && !invalid && (
             <details className={styles.editChoices} key={snapshot}>
-              <summary>Upravit odpovědi ({path.length})</summary>
+              <summary>Upravit odpovědi</summary>
               {trail}
             </details>
           )}
           <span>Orientační posouzení</span>
         </nav>
 
-        {start && !invalid && canPlan && (
+        {start && !invalid && (canPlan || shortcut) && (
           <div className={styles.period}>
-            <button type="button" onClick={() => go([], undefined, !planning)}>
+            {shortcut}
+            {canPlan && <button type="button" onClick={() => go([], undefined, !planning)}>
               {planning ? "Zpět k současnému provozu" : "Plánuji rok 2027"} <Arrow />
-            </button>
+            </button>}
           </div>
         )}
         {year2027 && !invalid && !path.includes("rocni") && (
@@ -386,6 +411,9 @@ export function DutyGuide() {
               " Pro přesný rozsah zohledněte také individuální podmínky provozu."}
           </p>
         )}
+        {profile && !invalid && <p className={styles.profile}>{profile}
+          <button type="button" onClick={() => go(path.slice(0, path.indexOf("kolaudace") >= 0 ? path.indexOf("kolaudace")+1 : 1), origin, planning, path.includes("kolaudace") ? "objekt" : "profese")}>Změnit výběr</button>
+        </p>}
         {invalid ? (
           <section>
             <h1 ref={title} tabIndex={-1}>Tento odkaz na průvodce není platný</h1>
@@ -397,6 +425,7 @@ export function DutyGuide() {
         ) : (
           <>
             {result ? (
+              <>
               <Summary key={snapshot} result={result} preview2027={canPlan && year2027 && !annualResult}
                 labels={labels} path={path} year2027={year2027 && !annualResult && !preparationOnly}
                 origin={origin && results[origin].title} refine={!preparationOnly}>
@@ -410,30 +439,32 @@ export function DutyGuide() {
                     <ServiceDrawing slug={drawing[0]} index={drawing[1]} />
                   </span>
                 </header>
-                {showTrail && <p className={styles.printPath}>Vaše odpovědi: {path.map((_, i) => choice(i)?.label).join(" / ")}</p>}
+                {showTrail && <p className={styles.printPath}>Vaše odpovědi: {labels.join(" / ")}</p>}
                 {annualResult && !preparationOnly && <p className={styles.printPath}>Roční podání za rok 2026.</p>}
-                {checklist && (
-                  <section className={styles.plan}>
-                    <h2>Kterou oblast chcete prověřit?</h2>
-                    <div>
-                      {checklist.map(([label, target]) => (
-                        <button key={target} type="button" className={styles.option} onClick={() => go(readGuidePath(target), current)}>
-                          <span>{label}</span><span className={styles.arrow}><Arrow /></span>
-                        </button>
-                      ))}
-                    </div>
-                  </section>
-                )}
               </Summary>
+              {checklist && (
+                <section className={styles.plan}>
+                  <h2>Kterou oblast chcete prověřit?</h2>
+                  <div>
+                    {checklist.map(([label, target]) => (
+                      <button key={target} type="button" className={styles.option} onClick={() => go(readGuidePath(target), current)}>
+                        <span>{label}</span><span className={styles.arrow}><Arrow /></span>
+                      </button>
+                    ))}
+                  </div>
+                </section>
+              )}
+
+              </>
             ) : (
               <header>
                 <p className={styles.kicker}>{choice(0)?.label ?? "Průvodce povinnostmi"}</p>
-                <h1 ref={title} tabIndex={-1}>{followUp?.title ?? question?.title}</h1>
+                <h1 ref={title} tabIndex={-1}>{screen.title}</h1>
                 {start && <p className={styles.intro}>{limited
                   ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
                   : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
-                {followUp?.returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
-                {!followUp && question?.help && <p className={styles.intro}>{question.help}</p>}
+                {returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
+                {screen.hint && <p className={styles.intro}>{screen.hint}</p>}
               </header>
             )}
             {result ? (
@@ -445,8 +476,9 @@ export function DutyGuide() {
             ) : (
               <div className={start ? styles.overview : path.length ? styles.questionLayout : styles.refine}>
                 <div className={start ? styles.topics : styles.choices}>
-                  <div className={styles.group} role="group" aria-label={followUp?.title ?? question?.title}>
-                    {items.map(({ label, note, icon, next, followUp: branch }) => {
+                  <div className={styles.group} role="group" aria-label={screen.title}>
+                    {items.map(item => {
+                      const { label, note, icon, next, panel: branch } = item;
                       if (!branch && next === "zdroj" && !airAvailable) return (
                         <Link key={next} prefetch={false} href="/sluzby/povoleni-provozu/" className={styles.option}>
                           <span className={styles.words}><strong>Zařazení zdroje a povolení</strong>
@@ -466,21 +498,29 @@ export function DutyGuide() {
                       return !branch && next === "zdroj" ? (
                         <Link prefetch={false} key={next} href={airGuidePath} className={styles.option}>{contents}</Link>
                       ) : (
-                        <button type="button" key={next} data-area={next} onClick={() => branch ? go(path, origin, planning, next) : go([...path, next])}
+                        <button type="button" key={item.via?.join("/") ?? next} data-area={next} onClick={() => choose(item)}
                           className={start && icon ? styles.help : styles.option}>{contents}</button>
                       );
                     })}
-                    {followUp?.returnLabel && <button type="button" className={styles.option} onClick={back}>
-                      <span className={styles.words}><strong>{followUp.returnLabel}</strong></span>
+                    {returnLabel && <button type="button" className={styles.option} onClick={back}>
+                      <span className={styles.words}><strong>{returnLabel}</strong></span>
                       <span className={styles.arrow}><Arrow back /></span>
                     </button>}
                   </div>
+                  {!start && shortcut}
+                  {!start && !returnLabel && !items.some(o=>/nevím|nevíme|nejist|neznám|nejasn|nedokáž/i.test(o.label)) &&
+                    <details className={styles.unsure}>
+                      <summary>Nevím, kterou možnost vybrat</summary>
+                      <p>{screen.hint || helpFor(path)}</p>
+                      <Request result={results.konzultace} label="Upřesnit situaci s námi"
+                        draft={prepareDraft(results.konzultace, labels, [], year2027 && !path.includes("rocni"), origin && results[origin].title)} />
+                    </details>}
                 </div>
                 {path.length > 0 && (
                   <aside className={styles.rescue}>
                     <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>
                     <h2>Jak vybrat odpověď</h2>
-                    <p>{followUp?.returnLabel ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení." : helpFor(path)}</p>
+                    <p>{returnLabel ? "Ověřte v rozhodnutí, zda se vztahuje právě na toto pracoviště. Započítejte i případné prodloužení." : helpFor(path)}</p>
                     <Request result={results.konzultace} label="Upřesnit zadání s námi" draft={prepareDraft(results.konzultace, labels, [],
                       year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     <Link prefetch={false} href="/sluzby/">Přehled všech služeb</Link>

@@ -108,7 +108,7 @@ export function SourceGuide() {
   const [answers, setAnswers] = useState<SourceAnswers>({});
   const [result, setResult] = useState<SourceResult>();
   const [dutyCase, setDutyCase] = useState<AirCase>();
-  const [permitCodeEntry, setPermitCodeEntry] = useState(false);
+  const [permitCodeEntry, setPermitCodeEntry] = useState(() => typeof window !== "undefined" && window.location.hash === "#kod");
   const [showCatalogue, setShowCatalogue] = useState(false);
   const [showUnlisted, setShowUnlisted] = useState(false);
   const [error, setError] = useState("");

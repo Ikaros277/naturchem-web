@@ -101,6 +101,13 @@ function visit(date, hash = "") {
 const previousWindow = global.window;
 try {
   global.window = { history: { state: {} } };
+  assert.match(render("2026-12-31", ""), /checked=""[^>]*value="2026"/);
+  assert.match(render("2026-12-31", "2027"), /checked=""[^>]*value="2027"/);
+  assert.match(render("2026-12-31", "2027/emise"), /Znám kód zdroje z platného povolení/);
+  assert.doesNotMatch(render("2027-01-01",""), /name="guide-year"/);
+  assert.doesNotMatch(render("2026-12-31","2027/rocni"), /Rok 2027 – stav/);
+  assert.doesNotMatch(render("2026-12-31","prace/teplo/horko/uvnitr!bezHodnoceni"), /Máme protokol s hodnocením tepelné zátěže/);
+  assert.match(render("2026-12-31","prace/teplo/horko/uvnitr/zaverTeplo/teploProtokol!teploProtokol-stavba"), /Na jak dlouho/);
   for (const date of ["2026-12-19", "2027-01-01", "2027-04-01"]) {
     seen.clear();
     visit(date);

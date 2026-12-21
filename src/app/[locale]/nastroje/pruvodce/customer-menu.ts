@@ -11,7 +11,18 @@ type Entry = Question["options"][number] & {
   profile?: string;
   parent?: boolean;
 };
-type Screen = { title: string; items: Entry[]; hint?: string; returnLabel?: string; extra?: Entry };
+type Screen = { title: string; items: Entry[]; hint?: string; tip?: string; returnLabel?: string; extra?: Entry };
+
+// Give the visitor a way to identify the right document without suggesting a legal conclusion.
+const tips: Record<string, string> = {
+  eia: "Máte už vyjádření úřadu? Podívejte se do nadpisu a posledního odstavce. Rozlište žádost o doplnění a závěr zjišťovacího řízení.",
+  novyEia: "Podíl zjistíte tak, že kapacitu záměru vydělíte limitem a výsledek vynásobíte stem. Při limitu 100 jednotek odpovídá 25 jednotek přesně 25 %.",
+  uzemi: "Porovnejte hranice záměru s hranicemi území i ochranného pásma. Pokud je nemáte ověřené, vyberte poslední možnost.",
+  jineVlivy: "Ve stanovisku hledejte, zda orgán ochrany přírody významný vliv výslovně vyloučil. Pokud stanovisko chybí, zvolte poslední možnost.",
+  vysledekPrace: "V podkladech vyhledejte zařazení celé práce. Máte-li jen údaj o jednom faktoru, můžete pokračovat i bez znalosti výsledné kategorie.",
+  zaverTeplo: "V protokolu rozlište hodnocení tepelné zátěže od výsledku pro celou práci. Pokud máte pouze výsledek pro teplo, vyberte druhou možnost.",
+  teploProtokol: "Zkušební provoz stavby ověřte v rozhodnutí stavebního úřadu. Zkoušení stroje ve stávající hale patří do běžného provozu."
+};
 
 const jobs = [
   ["Svářeč", "prach", "hlukPrace", "vibrace"],
@@ -44,11 +55,73 @@ export function customerScreen(state: State, section = ""): Screen {
   const menu = choiceMenu(id, question?.options ?? []);
   const follow = menu.find(item => item.next === section)?.followUp;
   const items: Entry[] = menu.map(({ followUp, ...item }) => followUp ? { ...item, panel: item.next } : item);
-  const base = { title: question?.title ?? "", items, hint: question?.help };
+  const base = { title: question?.title ?? "", items, hint: question?.help, tip: tips[id] };
   if (!question || limited) return follow ?? base;
   const opt = (key: string) => items.find(i => i.next === key)!;
   // Keep archived links to the old grouped menus usable.
   if (follow) return follow;
+  // Only fold selections which the visitor explicitly makes in the new label.
+  // In particular, keep the two uncertain EIA cases separate in the answer trail.
+  if (id === "eia") return { ...base, items: [
+    route("zamer/novyEia", "Zjistit, zda nový záměr spadá pod EIA"),
+    route("zamer/eiaZmena", "Prověřit změnu stávajícího záměru", "Kapacita, technologie, rozsah nebo umístění"),
+    ...items.filter(i => i.next !== "zamer")
+  ] };
+  if (id === "novyEia") return { ...base,
+    title: "Jak je nový záměr zařazen podle přílohy č. 1 zákona o EIA?",
+    hint: "Porovnejte kapacitu ve stejné jednotce jako v příloze. Pokud zařazení neznáte, vyberte poslední možnost.",
+    items: [
+      opt("eiaJedna"), opt("eiaDva"),
+      route("podlimit/uzemi", "Alespoň 25 % limitu, ale méně než celý limit"),
+      route("podlimit/jineVlivy", "Méně než 25 % limitu"),
+      route("podlimit/eiaNovy", "Jsme pod limitem, ale nevíme, kterou kapacitu použít"),
+      opt("eiaNovy")
+    ] };
+  if (id === "vyzva") return { ...base, items: [
+    route("vyzvaPrace/kategorie", "Kategorizaci prací nebo podklady k ní"),
+    { ...opt("vyzvaPrace"), label: "Měření na pracovišti nebo doplnění protokolu", note: "Také práce v kategorii 2R" },
+    ...items.filter(i => i.next !== "vyzvaPrace" && i.next !== "zadani")
+  ], extra: opt("zadani") };
+  if (id === "vyzvaOvzdusi") return { ...base,
+    extra: route("povoleni/kontrolaPovoleni", "Zkontrolovat podmínky platného povolení provozu") };
+  if (id === "kategorie") {
+    const direct = ["kategorieVic", "hlukPrace", "vibrace", "ovzdusi", "horko"];
+    if (section === "dalsiFaktory") return {
+      title: "Který další faktor nebo režim práce řešíte?",
+      items: question.options.filter(o => !direct.includes(o.next))
+    };
+    return { ...base, items: [
+      ...direct.map(key => question.options.find(o => o.next === key)!),
+      panel("dalsiFaktory", "Další faktory nebo práce v kategorii 2R", "Chlad, osvětlení, fyzická zátěž a další")
+    ] };
+  }
+  if (id === "horko") return { ...base,
+    title: "Kde lidé pracují a máte už hodnocení tepelné zátěže?",
+    hint: "Máte-li jen teplotu vzduchu nebo se podmínky od měření změnily, zvolte možnost bez aktuálního hodnocení.",
+    items: [
+      { ...route("uvnitr", "Uvnitř budovy, bez aktuálního hodnocení"), panel: "bezHodnoceni" },
+      route("uvnitr/zaverTeplo", "Uvnitř budovy, máme aktuální protokol pro typickou směnu"),
+      { ...route("venku", "Venku, bez aktuálního hodnocení"), panel: "bezHodnoceni" },
+      route("venku/teploVenkovniProtokol", "Venku, máme hodnocení pro současný provoz"),
+      opt("stridani")
+    ] };
+  if ((id === "uvnitr" || id === "venku") && section === "bezHodnoceni") return {
+    title: "Jaké podklady máte k dispozici?",
+    items: items.filter(o => !["zaverTeplo","teploVenkovniProtokol"].includes(o.next))
+  };
+  if (["prvni", "kategorieDva", "kategorieTri", "teploBez", "teploTeplomer", "teploVenku", "teploProtokol"].includes(id)) {
+    // Keep ordinary work first. Display both trial alternatives directly, without
+    // assuming the user works in a building under a trial-use decision.
+    const trial = menu.find(i => i.followUp?.returnLabel);
+    if (trial?.followUp) {
+      const standard = id.startsWith("teplo")
+        ? ["nova","kontrola","zmena","rizika"].map(k => question.options.find(o => o.next === id + "-" + k)!)
+        : items.filter(o => o.next !== trial.next);
+      return { ...base, items: [...standard, ...trial.followUp.items.map(o => ({
+        ...o, note: o.next.endsWith("-overit") ? "Nejasný režim zkušebního provozu stavby" : trial.note
+      }))] };
+    }
+  }
   if (id === "start") {
     return { ...base, extra: route("vyzva", "Mám výzvu úřadu", "Vybrat požadovaný doklad") };
   }
@@ -104,14 +177,6 @@ export function customerScreen(state: State, section = ""): Screen {
   }
   if (id === "kategorieVic") return { ...base,
     extra: { next: "kategorie", label: "Řeším jeden konkrétní faktor", parent: true } };
-  // No older-protocol choice here. Show both forms of ongoing work directly.
-  if (/^teplo/.test(id) && opt(id+"-nova") && !question.options.some(o=>o.next==="vysledekPrace")) {
-    const trial = items.find(o=>o.next===id+"-stavba")!;
-    return { ...base, items: [opt(id+"-nova"),
-      route(id+"-kontrola","Kontrolujeme současné podmínky"),
-      route(id+"-zmena","Měníme podmínky už zařazené práce"),
-      opt(id+"-rizika"), trial] };
-  }
   if (id === "kolaudace") {
     if (section === "objekt") return { title: "Jaký objekt kolaudujete?",
       items: buildings.map(([name],i)=>panel("objekt-"+i,name)) };

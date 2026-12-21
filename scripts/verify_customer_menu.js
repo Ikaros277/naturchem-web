@@ -5,15 +5,16 @@ const folder = require("path").resolve("src/app/[locale]/nastroje/pruvodce");
 const {resolveGuide} = load(folder+"/period.ts");
 const {customerScreen} = load(folder+"/customer-menu.ts");
 
-for (const day of ["2026-12-21","2027-01-01","2027-04-01","2027-12-31"]) {
+for (const [day,prefix] of [["2026-12-21",""],["2026-12-21","2027/"],["2027-01-01",""],["2027-04-01",""],["2027-12-31",""]]) {
+  const resolve = raw => resolveGuide(prefix + raw,day);
   const visited = new Map(), expected = new Set(), reached = new Set();
-  const minimum = new Map();
+  const minimum = new Map(), contextual = new Map();
   function walk(path, panel, clicks, original = false) {
     const raw = path.join("/");
     const key = String(original)+raw+"!"+panel;
     if (visited.get(key) <= clicks) return;
     visited.set(key,clicks);
-    const s = resolveGuide(raw,day);
+    const s = resolve(raw);
     assert.ok(!s.invalid && !s.preparationOnly,key);
     if(s.result) {
       const leaf = path.at(-1);
@@ -21,6 +22,7 @@ for (const day of ["2026-12-21","2027-01-01","2027-04-01","2027-12-31"]) {
       if(original) expected.add(signature);
       else {
         reached.add(signature);
+        contextual.set(signature,Math.min(contextual.get(signature)??Infinity,clicks));
         minimum.set(leaf,Math.min(minimum.get(leaf)??Infinity,clicks));
       }
       return;
@@ -38,7 +40,7 @@ for (const day of ["2026-12-21","2027-01-01","2027-04-01","2027-12-31"]) {
       if(!original && e.via) {
         const curr = path.slice();
         for(const part of e.via) {
-          assert.ok(resolveGuide(curr.join("/"),day).question.options.some(o=>o.next===part),key+" => "+part);
+          assert.ok(resolve(curr.join("/")).question.options.some(o=>o.next===part),key+" => "+part);
           curr.push(part);
         }
       }
@@ -52,6 +54,13 @@ for (const day of ["2026-12-21","2027-01-01","2027-04-01","2027-12-31"]) {
   console.log("new job",minimum.get("kategorieNova-bezi"),"longer than six",[...minimum.values()].filter(x=>x>6).length,"max",Math.max(...minimum.values()));
   assert.equal(missing.length,0);
   assert.ok([...reached].every(answer=>expected.has(answer)));
-  assert.ok([...minimum.values()].filter(x=>x>6).length <= 6);
+  console.log("Contextual answers over six", [...contextual.values()].filter(x=>x>6).length, "max", Math.max(...contextual.values()));
+  assert.ok(Math.max(...minimum.values()) <= 6);
+  assert.ok(Math.max(...contextual.values()) <= 7);
+  for (const id of ["teploProtokol-stavba","teploProtokol-overit","uzemiAno","natura","podPrahem","eiaMaly"])
+    assert.ok(minimum.get(id)<=5, id);
+  const notice = "vyzva/vyzvaPrace/kategorie/vibrace/ruce/vysledekPrace/prvni/";
+  for (const suffix of ["bezny","zkusebni","overit"])
+    assert.ok(visited.get("false"+notice+"prvni-"+suffix+"!")<=7,suffix);
   assert.equal(minimum.get("kategorieNova-bezi"),4);
 }

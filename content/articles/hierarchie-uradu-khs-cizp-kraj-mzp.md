@@ -45,7 +45,7 @@ Krajský úřad vydává povolení provozu vyjmenovaných zdrojů, ČIŽP kontro
 | Integrované povolení | Krajský úřad | Žádost IPPC a plnění závazných podmínek |
 | Metodický výklad nebo celostátní agenda | MŽP | Podle konkrétního řízení; běžný provoz řeší kraj a kontrolní orgány |
 
-ČIŽP u běžného vyjmenovaného zdroje povolení nevydává – to dělá krajský úřad. Krajské povolení popisuje schválený provoz zdroje a emisní podmínky. Hygiena posuzuje, zda zaměstnanci při broušení nebo lakování dodržují limity na pracovišti. Na výzvu KHS proto patří protokol z měření v dýchací zóně a popis práce, ne jen poslední emisní výsledek z komína.
+Povolení provozu běžného vyjmenovaného zdroje vydává krajský úřad. Vymezuje v něm schválený provoz zdroje a emisní podmínky. Krajská hygienická stanice (KHS) při kontrole pracoviště posuzuje, jakým koncentracím látek jsou zaměstnanci vystaveni například při broušení nebo lakování.
 
 Stejná lakovna tedy v dokumentaci nese tři různé údaje: podmínky ve výroku povolení, emisní hodnoty na výduchu a koncentrace v dýchací zóně obsluhy. Každý údaj patří jinému orgánu.
 
@@ -76,7 +76,7 @@ Po kontrole ČIŽP sledujte zjištění v protokolu a lhůty podle kontrolního 
 
 Před změnou suroviny, kapacity nebo filtrace porovnejte plánovaný provoz s podmínkami povolení. Pokud se například mění množství nebo druh vypouštěných látek, ověřte u krajského úřadu, zda potřebujete povolení nejprve změnit.
 
-Protokol z emisního měření popisuje výduch, ne dýchací zónu obsluhy. Vyhovující emisní výsledek proto hygienickou výzvu sám o sobě neuzavře. Stejně tak vyhovující hygienické měření neřeší překročení emisního limitu na výduchu.
+Pokud KHS žádá doložit expozici obsluhy, připravte popis práce a protokol z měření v dýchací zóně pracovníka. Z výsledků měření na výduchu se koncentrace u obsluhy určit nedá. Pro kontrolu emisního limitu naopak potřebujete údaje o tom, co odchází výduchem.
 
 Při změně technologie si před podáním žádosti ověřte, zda kraj potřebuje také odborný posudek nebo rozptylovou studii. Pokud kontrola odhalila závadu na filtru, zaznamenejte její příčinu, termín opravy a způsob ověření funkce po opravě.
 

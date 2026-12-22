@@ -44,7 +44,7 @@ Výpočet pro roční bilanci automaticky nenahrazuje měření předepsané k j
 
 **Změnil se emisní faktor.** Je vhodné posoudit důvod změny, časovou použitelnost a dopad na konkrétní dokumentaci.
 
-**Nakoupili jsme více materiálu, než jsme spotřebovali.** Pro bilanci je důležité správné období a přiřazení vstupů. Skladové změny mohou vysvětlit rozdíl proti účetním nákupům.
+**Nakoupili jste víc materiálu, než jste spotřebovali?** Porovnejte stav skladu na začátku a na konci sledovaného období. Část nákupu mohla zůstat na skladě. Do bilance přiřaďte spotřebu ke konkrétnímu provozu a období.
 
 **Chceme ověřit účinek nového filtru.** Výběr podkladu závisí na otázce a zákonném režimu. Pro skutečné emise může být potřebné příslušné měření. Související povinnosti: [ARAMIS: co přinášejí nové podklady o emisích](/poradna/projekt-aramis-emisni-faktory-metodiky-ochrana-ovzdusi/).
 

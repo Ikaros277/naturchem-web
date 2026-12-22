@@ -11,7 +11,7 @@ topics: ["Provozní praxe pro ekology","EIA a povolování"]
 updatedAt: "2026-11-19"
 ---
 
-Při návrhu výrobního provozu se technické řešení potkává s požadavky na ochranu zdraví a životního prostředí. Pro investora je výhodné, když projektant a environmentální specialista pracují se stejným zadáním. **Umístění zařízení, kapacita a provozní režim totiž ovlivňují stavbu i její budoucí povolení.**
+Když v projektu změníte umístění zařízení, předejte aktualizovaný výkres i zpracovatelům odborných studií. Ověřte si, že všichni počítají se stejnou kapacitou a provozní dobou. Tyto údaje ovlivní návrh stavby i podklady k povolení provozu.
 
 ## Co Vám spolupráce přinese
 

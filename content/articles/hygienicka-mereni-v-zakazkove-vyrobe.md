@@ -20,7 +20,7 @@ Charakteristická směna pro kategorizaci má vystihovat obvyklé podmínky a sk
 | --- | --- |
 | Střídání řezání a montáže | Doba práce u stroje a doba v zóně, kterou ovlivňuje sousední výroba. |
 | Broušení různých výrobků | Materiál, nástroj, běh odsávání a četnost jednotlivých úloh. |
-| Expedice na konci směny | Kdo ji zajišťuje, trasy a překryv s prací dalších strojů. |
+| Expedice na konci směny | Kdo zboží odváží, kudy a které stroje při tom ještě běží. |
 | Neobvyklá špička | Jak často nastává a kdy ji lze věrohodně zachytit. |
 
 Při vykazování hodin oddělte souběžné jevy od navazujících činností. Hluk od sousedního stroje může působit současně s montáží; jedna hodina práce se kvůli tomu v časovém rozpisu nezmění na dvě. Při proměnlivém režimu také popište sezónní změny nebo objednávky, které skutečnou expozici výrazně mění.

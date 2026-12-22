@@ -50,7 +50,7 @@ Měření může ověřovat podmínku povolení či kolaudace, skutečný stav p
 
 Možností je vhodnější poloha, tišší zařízení, tlumič, akustická clona nebo změna provozního režimu. U přenosu konstrukcí se posuzuje uložení a související cesty šíření. Návrh musí respektovat také proudění vzduchu, údržbu a funkci technologie. Jednotlivé akustické veličiny a jejich využití vysvětlujeme v přehledu [údajů o hluku zařízení](/poradna/proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni/).
 
-U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a provedeme [měření hluku](/sluzby/mereni-hluku/) podle Vaší situace.
+Pro plánované umístění venkovní jednotky zpracujeme [hlukovou studii](/sluzby/hlukove-studie/). Hlučnost zařízení v provozu ověříme při [měření hluku](/sluzby/mereni-hluku/).
 
 [Posoudit hluk venkovní jednotky](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
 

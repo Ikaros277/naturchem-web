@@ -49,7 +49,7 @@ Pokud plánujete úpravu technologie nebo dokumentace, probereme s Vámi [podkla
 
 ## Zdroje
 
-- [Zákon č. 201/2012 Sb. — § 17 a příloha č. 2, kód 2.2](https://e-sbirka.gov.cz/sb/2012/201).
-- [Vyhláška č. 398/2025 Sb. — čl. I bod 63, příloha č. 8 část II bod 1.0 a účinnost dle čl. III písm. c)](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_63).
-- [Zákon č. 42/2025 Sb. — přechodná ustanovení k povolením](https://e-sbirka.gov.cz/sb/2025/42).
-- [Zákon č. 76/2002 Sb. — § 16, povinnosti provozovatele zařízení v režimu IPPC](https://e-sbirka.gov.cz/sb/2002/76#par_16).
+- [Zákon č. 201/2012 Sb. – § 17 a příloha č. 2, kód 2.2](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 398/2025 Sb. – čl. I bod 63, příloha č. 8 část II bod 1.0 a účinnost dle čl. III písm. c)](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_63).
+- [Zákon č. 42/2025 Sb. – přechodná ustanovení k povolením](https://e-sbirka.gov.cz/sb/2025/42).
+- [Zákon č. 76/2002 Sb. – § 16, povinnosti provozovatele zařízení v režimu IPPC](https://e-sbirka.gov.cz/sb/2002/76#par_16).

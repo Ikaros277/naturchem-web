@@ -58,7 +58,7 @@ Posuzuje se skutečný obsah změny podle projektu, označení v objednávce nic
 
 Původní studie je použitelná u organizační změny, která nezasahuje do emisí, výduchů ani dopravy, pokud lze doložit, že se příspěvek ke znečištění nezvýší. Model musí popisovat stejné okolí, stejné zdroje a srovnatelný režim provozu a kapacity, paliva i polohy výduchů ve studii musí odpovídat povolení.
 
-Samotné tvrzení, že se emise nezvýší, nestačí. Úřad čeká porovnání původního a nového stavu: kapacita, provozní doba, emisní parametry, výduchy a doprava. Nevyjde-li porovnání jednoznačně, bezpečnější je studii aktualizovat, než čekat na výzvu v řízení.
+Pro úřad připravte porovnání kapacity, provozní doby, emisních parametrů, výduchů a dopravy před změnou a po ní. Pokud z údajů nedokážete spolehlivě určit, zda emise vzrostou, doporučujeme studii aktualizovat už před podáním žádosti.
 
 ## Jak připravit porovnání
 

@@ -63,7 +63,7 @@ Záznam o provedeném skrápění je snadný, cennější je záznam o tom, pro�
 
 Tabulku doplňte o postup pro sucho a vítr, například omezit přesyp při překročení stanovené rychlosti větru a při dlouhém suchu zvýšit frekvenci úklidu výjezdu. Pokud takové zásady v provozním řádu chybí, jde o jednu z nejčastějších mezer.
 
-Stížnost může přijít v den, kdy na hromadě nikdo nepracoval, ale nákladní auta jezdila přes nános u váhy. Obhájit se tu dá záznamem o úklidu výjezdu, stavu vozovky a počtu jízd. Ukáže také, že stížnost míří na jiný zdroj, než na který se opatření soustředilo, a evidence se rozšíří o trasy a výjezd.
+V den stížnosti se například s materiálem na hromadě vůbec nemanipulovalo. Nákladní auta však projížděla přes nános u váhy. Porovnejte čas stížnosti s počtem jízd, stavem vozovky a posledním úklidem. Pokud se prach zvedá na příjezdové cestě, zahrňte do kontrol i trasu aut a výjezd z areálu.
 
 ## Doporučení pro čtvrtletní interní kontrolu
 

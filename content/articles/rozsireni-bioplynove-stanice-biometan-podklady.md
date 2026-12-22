@@ -61,7 +61,7 @@ Protože dodavatelé mohou nabízet různé polohy kompresoru nebo různé reži
 
 Je vhodné vyjasnit rozsah odborných podkladů během výběru technologie. Pokud se následně změní umístění, kapacita nebo využití zařízení, prověří se dopad na připravované studie.
 
-V NATURCHEMu zajistíme [měření a studie pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/). [Pošlete nám popis záměru, situaci a dostupná povolení](/kontakt/).
+Podle toho, kterou část stanice plánujete rozšířit, navrhneme potřebná [měření a studie pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/). [Pošlete nám popis záměru, situaci a dostupná povolení](/kontakt/).
 
 *Úvodní fotografie je ilustrační snímek kogenerační technologie z fototéky NATURCHEM.*
 

@@ -21,7 +21,7 @@ Pokud zvažujete menší provoz nebo větší variantu s další linkou, zachyť
 | Logistika | Zásobování stávajícím vjezdem | Další expedice a uvažovaná trasa kolem zástavby |
 | Odtah | Stávající výduch pro první linku | Druhá větev a odlišná poloha výduchu |
 
-Jde o model bez údajů vedoucích k právnímu závěru. Vlastní tabulku doplňte o projektovanou kapacitu v odpovídajících jednotkách, příkon či spotřeby, výkres a polohu vůči okolí. U každé hodnoty označte, zda je potvrzená, nebo předběžná. Rozlište etapy jednoho záměru od vzájemně se vylučujících variant.
+Z této ukázky zatím nelze určit, jaké povolení bude záměr vyžadovat. U každé varianty doplňte projektovanou kapacitu v příslušných jednotkách, příkon či spotřebu a výkres s polohou vůči okolní zástavbě. Předběžné hodnoty označte. Uveďte také, které části plánujete stavět postupně a mezi kterými variantami teprve vybíráte.
 
 ### Společné vstupy, odlišné dopady
 

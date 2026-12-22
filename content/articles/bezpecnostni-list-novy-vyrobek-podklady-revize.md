@@ -1,4 +1,5 @@
 ---
+headingIds: {"Zpracování a revize bezpečnostních listů":"kapitola-co-zajistujeme"}
 headingAliases: {"kapitola-novy-bezpecnostni-list-nebo-revize":"kapitola-kdy-se-bezpecnostni-list-poskytuje","kapitola-podklady-pro-zpracovani":"kapitola-kdy-se-bezpecnostni-list-poskytuje","kapitola-posouzeni-vysledne-smesi":"kapitola-vlastni-smes-a-preprodej-vyrobku","kapitola-soulad-s-etiketou":"kapitola-kdy-je-potreba-revize","kapitola-podklady-pro-revizi":"kapitola-kdy-je-potreba-revize","kapitola-co-zadat-do-poptavky":"kapitola-na-co-firmy-pri-zavadeni-vyrobku-narazeji","kapitola-odborne-zdroje":"kapitola-co-zajistujeme"}
 title: "Bezpečnostní list: kdy jej firma potřebuje"
 slug: "bezpecnostni-list-novy-vyrobek-podklady-revize"
@@ -32,7 +33,7 @@ Při dodávání na český trh se poskytuje česká verze. Rozsah a strukturu d
 | Dovážíte ze země mimo EU | Vyjasnění role dovozce a navazujících povinností podle REACH a CLP |
 | Distribuujete převzatý výrobek | Předávání odpovídajících informací v dodavatelském řetězci |
 
-Bezpečnostní list suroviny poskytuje důležité údaje pro posouzení výsledného výrobku. Pro vlastní směs se však hodnotí její skutečné složení a vlastnosti. Převzetí cizího listu pod novým obchodním názvem může vést k nesouladu s dodávaným výrobkem.
+Z bezpečnostních listů surovin zjistíte vlastnosti jednotlivých složek. Pro výslednou směs potřebujete znát i jejich zastoupení a vlastnosti směsi jako celku. Pokud jen změníte obchodní název na listu jedné suroviny, údaje mohou popisovat jiný výrobek, než jaký dodáváte.
 
 ## Kdy je potřeba revize
 
@@ -48,7 +49,7 @@ V případech podle čl. 31 odst. 9 se datovaná aktualizace bezplatně předáv
 
 **UFI a oznámení toxikologickým střediskům.** Pro směsi spadající do přílohy VIII CLP je třeba řešit také toto oznámení. Bezpečnostní list a oznámení jsou samostatné povinnosti se vzájemně souvisejícími údaji.
 
-## Co zajišťujeme
+## Zpracování a revize bezpečnostních listů
 
 Zpracujeme [nové bezpečnostní listy i jejich revize](/sluzby/bezpecnostni-listy/). Pro posouzení rozsahu potřebujeme znát typ výrobku, způsob použití a země dodání. U revize využijeme stávající list a informace o změnách. Předání receptury a dalších citlivých údajů domluvíme individuálně.
 

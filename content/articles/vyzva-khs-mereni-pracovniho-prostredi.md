@@ -50,13 +50,13 @@ Odborné porovnání pomůže zaměřit nové měření na skutečně chybějíc
 
 Některé faktory lze koordinovat, pokud současně probíhají relevantní činnosti. Rozsáhlejší provoz nebo odlišné směny mohou vyžadovat více termínů. Letní přehřívání haly má jiné podmínky posouzení než zimní chlad u vrat.
 
-Laboratoř navrhne organizaci měření. Od provozovatele potřebuje zejména popis běžné práce a dostupnost provozu, nikoli vlastní návrh odběrů.
+Popište nám běžnou práci a uveďte, kdy můžeme provoz navštívit. Podle toho navrhneme, kdy a kde vzorky odebereme.
 
 ## Výsledky pro KHS a návazná opatření
 
 Podle výsledku se doloží požadované skutečnosti, aktualizuje kategorizace a řeší případná ochranná opatření. Protokol má jasně popisovat posouzenou práci a podmínky. Rozhodnutí KHS se odvíjí také od ostatních podkladů a konkrétního řízení.
 
-U NATURCHEMu projdeme Vaši výzvu a vymezíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/), která zajistíme. Pokud požadavek zahrnuje jiný odborný obor, upřesníme potřebnou návaznost.
+Projdeme s Vámi jednotlivé body výzvy KHS a navrhneme rozsah [měření pracovního prostředí](/sluzby/pracovni-prostredi/). U požadavků mimo náš obor Vám řekneme, jaký další odborný podklad budete potřebovat.
 
 [Posoudit výzvu KHS](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

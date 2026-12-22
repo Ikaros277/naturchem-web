@@ -16,7 +16,7 @@ Při přípravě záměru v údolí dodejte k situaci také výškové údaje. S
 
 ## Výšky ve stejném systému
 
-Pro výduch si zapište výšku zakončení nad místním terénem a nadmořskou výšku terénu. U modelového výduchu s terénem 395 m n. m. a ústím 12 m nad ním vychází ústí na 407 m n. m. To je geometrický údaj, nikoliv odhad výsledku rozptylu. Pokud projekt uvádí výšku nad střechou, přepočítejte ji pomocí jasně uvedené výšky střechy a terénu. Kdy se zpracovává a jaké podklady potřebujete, uvádíme v přehledu [rozptylových studií](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/).
+Pro výduch si zapište výšku zakončení nad místním terénem a nadmořskou výšku terénu. U modelového výduchu s terénem 395 m n. m. a ústím 12 m nad ním vychází ústí na 407 m n. m. Výška ústí je jedním ze vstupů do výpočtu rozptylu. Pokud projekt uvádí výšku nad střechou, přepočítejte ji pomocí jasně uvedené výšky střechy a terénu. Kdy se zpracovává a jaké podklady potřebujete, uvádíme v přehledu [rozptylových studií](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/).
 
 Zpracovateli předejte:
 

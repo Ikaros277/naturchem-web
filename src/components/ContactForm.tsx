@@ -14,7 +14,10 @@ import { useLocale, useTranslations } from "@/lib/i18n/locale-context";
 import { LocaleLink } from "@/lib/i18n/locale-link";
 import { company } from "@/lib/site";
 import { getAttachmentError } from "@/lib/attachment-validation";
+import { FORM_LIMITS } from "@/lib/form-validation-limits";
 import { TurnstileField } from "@/components/TurnstileField";
+import { DraftGuard } from "./DraftGuard";
+import { MunicipalityInput } from "./MunicipalityInput";
 
 const examples: Partial<Record<ContactServiceOption, string>> = {
   "Měření hluku a akustika": "Například: Potřebujeme změřit hluk z nové vzduchotechniky v Táboře. V provozu je i v noci.",
@@ -31,6 +34,12 @@ const examples: Partial<Record<ContactServiceOption, string>> = {
 };
 
 type Status = "idle" | "loading" | "success" | "error";
+
+function fileSize(bytes: number, locale: string) {
+  const mb = bytes >= 1024 * 1024;
+  const amount = mb ? bytes / (1024 * 1024) : Math.ceil(bytes / 1024);
+  return amount.toLocaleString(locale, { maximumFractionDigits: 2 }) + (mb ? " MB" : " kB");
+}
 
 type Props = {
   fromGuide?: boolean;
@@ -53,9 +62,16 @@ export function ContactForm({
   const [feedback, setFeedback] = useState("");
   const [contactChannelError, setContactChannelError] = useState(false);
   const [attachmentError, setAttachmentError] = useState("");
+  const [attachments, setAttachments] = useState<File[]>([]);
+  const [draggingFiles, setDraggingFiles] = useState(false);
+  const [edited, setEdited] = useState(false);
+  const attachmentBytes = attachments.reduce((sum, file) => sum + file.size, 0);
   const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const submitting = useRef(false);
   const [selectedServices, setSelectedServices] = useState<ContactServiceOption[]>(initialServices);
+  const hasDraft = edited || attachments.length > 0 ||
+    selectedServices.length !== initialServices.length ||
+    selectedServices.some(service => !initialServices.includes(service));
   const visibleServiceChoices = includeInitialContactServiceChoices(
     locale,
     serviceChoices,
@@ -69,12 +85,46 @@ export function ContactForm({
     .replace("{email}", company.email)
     .replace("{phone}", company.phones[0]);
 
+  function updateAttachments(files: File[]) {
+    const error = getAttachmentError(files);
+    setAttachments(files);
+    setAttachmentError(error ? t[error] : "");
+  }
+
+  function addFiles(form: HTMLFormElement, files: File[], focus: boolean) {
+    if (!files.length || submitting.current) return;
+    const details = form.querySelector<HTMLDetailsElement>(".contact-form-supplements");
+    if (details) details.open = true;
+    updateAttachments([...attachments, ...files]);
+    if (focus) form.querySelector<HTMLInputElement>("#contact-attachments-input")?.focus();
+  }
+
+  function handleDrop(event: React.DragEvent<HTMLFormElement>) {
+    setDraggingFiles(false);
+    if (!event.dataTransfer.types.includes("Files")) return;
+    event.preventDefault();
+    addFiles(event.currentTarget, Array.from(event.dataTransfer.files), true);
+  }
+
+  function handlePaste(event: React.ClipboardEvent<HTMLFormElement>) {
+    const images = Array.from(event.clipboardData.files).filter(file => file.type.startsWith("image/"));
+    if (!images.length) return;
+    event.preventDefault();
+    addFiles(event.currentTarget, images, false);
+  }
+
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (submitting.current) return;
 
     const form = event.currentTarget;
     const formData = new FormData(form);
+    // Both the picker and drop zone append to the same list. Keep the native
+    // multipart field as a fallback for submissions without JavaScript.
+    if (attachments.length) {
+      formData.delete("attachments");
+      for (const file of attachments) formData.append("attachments", file);
+    }
     const isHoneypotSubmission = Boolean(String(formData.get("website") ?? "").trim());
     const email = String(formData.get("email") ?? "").trim();
     const phone = String(formData.get("phone") ?? "").trim();
@@ -130,6 +180,7 @@ export function ContactForm({
       const locationProvided = Boolean(String(formData.get("location") ?? "").trim());
       const deadlineProvided = Boolean(String(formData.get("deadline") ?? "").trim());
       form.reset();
+      setAttachments([]);
       setSelectedServices([]);
       if (!isHoneypotSubmission && result.leadId) {
         sendGtagEvent("generate_lead", {
@@ -177,7 +228,30 @@ export function ContactForm({
       action="/api/contact/"
       encType="multipart/form-data"
       onSubmit={handleSubmit}
+      data-file-drag={draggingFiles || undefined}
+      onDragOver={(event) => {
+        if (!event.dataTransfer.types.includes("Files")) return;
+        event.preventDefault();
+        event.dataTransfer.dropEffect = submitting.current ? "none" : "copy";
+        setDraggingFiles(!submitting.current);
+      }}
+      onDragLeave={(event) => {
+        if (event.relatedTarget instanceof Node && event.currentTarget.contains(event.relatedTarget)) return;
+        setDraggingFiles(false);
+      }}
+      onDrop={handleDrop}
+      onPaste={handlePaste}
+      onInput={(event) => {
+        const fields = event.currentTarget.elements;
+        setEdited(["name", "email", "phone", "message", "location", "deadline"].some(key => {
+          const field = fields.namedItem(key);
+          return field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement
+            ? field.value !== field.defaultValue : false;
+        }));
+      }}
     >
+      {hasDraft && <DraftGuard message={t.leaveDraft} />}
+      {draggingFiles && <div className="contact-file-drop-hint">{t.dropFiles}</div>}
       <header className="contact-form-header">
         <h2 id="poptavka-heading" className="contact-form-title">
           {t.formTitle}
@@ -280,6 +354,7 @@ export function ContactForm({
                     "Popište prosím provoz, místo a to, s čím potřebujete pomoci."
                   : t.messagePlaceholder}
               />
+              <span className="contact-file-meta contact-paste-hint">{t.pasteHint}</span>
             </label>
           </p>
 
@@ -287,7 +362,10 @@ export function ContactForm({
       </div>
 
       <details className="contact-form-details contact-form-supplements">
-        <summary>{t.optionalDetails}</summary>
+        <summary>
+          {t.optionalDetails}
+          {attachments.length > 0 && <span className="contact-file-count"> ({attachments.length})</span>}
+        </summary>
         <div className="contact-form-supplements-grid">
           <div className="contact-form-col">
           <p>
@@ -307,32 +385,69 @@ export function ContactForm({
                 </span>
               </span>
             </span>
-            <input
-              id="contact-attachments-input"
-              type="file"
-              name="attachments"
-              multiple
-              aria-invalid={Boolean(attachmentError) || undefined}
-              aria-describedby={attachmentError ? "contact-attachments-help contact-attachments-error" : "contact-attachments-help"}
-              onChange={(event) => {
-                const error = getAttachmentError(Array.from(event.currentTarget.files ?? []));
-                setAttachmentError(error ? t[error] : "");
-              }}
-              accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/zip,image/jpeg,image/png"
-            />
+            <span className="contact-file-picker">
+              <span className="contact-file-action" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+                </svg>
+                <span>{t.chooseFiles}<span className="contact-file-drag-copy"> {t.dragFiles}</span></span>
+              </span>
+              <input
+                id="contact-attachments-input"
+                type="file"
+                name="attachments"
+                multiple
+                disabled={status === "loading"}
+                aria-invalid={Boolean(attachmentError) || undefined}
+                aria-describedby={attachmentError ? "contact-file-limits contact-file-total contact-attachments-error" : "contact-file-limits contact-file-total"}
+                onChange={(event) => {
+                  const files = Array.from(event.currentTarget.files ?? []);
+                  if (files.length) updateAttachments([...attachments, ...files]);
+                  event.currentTarget.value = "";
+                }}
+                accept=".pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png,.zip,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.ms-excel,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/zip,image/jpeg,image/png"
+              />
+            </span>
+            <span id="contact-file-limits" className="contact-file-meta">{t.attachmentLimits}</span>
+            <span id="contact-file-total" className="contact-file-meta" role="status">
+              {attachments.length > 0 && `${t.fileTotal} ${attachments.length}/${FORM_LIMITS.maxAttachments}, ${fileSize(attachmentBytes, locale)} / 4 MB`}
+            </span>
             {attachmentError ? (
               <span id="contact-attachments-error" role="alert" className="contact-form-feedback contact-form-feedback-error">
                 {attachmentError}
               </span>
             ) : null}
           </p>
+          {attachments.length > 0 && (
+            <ul className="contact-file-list">
+              {attachments.map((file, index) => (
+                <li key={index}>
+                  <span>
+                    <bdi>{file.name}</bdi>
+                    <span className="contact-file-meta">{fileSize(file.size, locale)}</span>
+                    {!file.size || getAttachmentError([file]) === "invalidAttachment" ? (
+                      <span className="contact-form-feedback-error">{file.size ? t.unsupportedFile : t.emptyFile}</span>
+                    ) : null}
+                  </span>
+                  <button type="button" disabled={status === "loading"}
+                    aria-label={`${t.removeFile}: ${file.name}`}
+                    onClick={(event) => {
+                      updateAttachments(attachments.filter((_, i) => i !== index));
+                      event.currentTarget.form?.querySelector<HTMLInputElement>("#contact-attachments-input")?.focus();
+                    }}>
+                    {t.removeFile}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
           {attachmentError && (
             <button type="button" className="contact-replace-files" onClick={(event) => {
               const form = event.currentTarget.form;
               const files = form?.querySelector<HTMLInputElement>("#contact-attachments-input");
               if (!files) return;
               files.value = "";
-              setAttachmentError("");
+              updateAttachments([]);
               const message = form?.querySelector<HTMLTextAreaElement>("textarea[name=message]");
               message?.focus();
               if (message) message.setSelectionRange(message.value.length, message.value.length);
@@ -344,18 +459,7 @@ export function ContactForm({
           </details>
           </div>
           <div className="contact-form-col">
-            <p>
-              <label>
-                {t.locationLabel}
-                <br />
-                <input
-                  name="location"
-                  autoComplete="address-level2"
-                  maxLength={200}
-                  placeholder={t.locationPlaceholder}
-                />
-              </label>
-            </p>
+            <MunicipalityInput name="location" />
             <p>
               <label>
                 {t.deadlineLabel}

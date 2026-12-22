@@ -21,7 +21,7 @@ Provozovatel proto řeší **expozici zaměstnanců, ochranu venkovního ovzduš
 
 ## Dřevní prach na pracovišti
 
-Zaměstnavatel má hodnotit rizika a zajistit odpovídající ochranu zaměstnanců. U dřevního prachu je důležité, jaký materiál se opracovává a při jakých činnostech vzniká expozice. Při volbě rozsahu měření pomůže přehled [druhů prachu a jejich frakcí](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
+Zaměstnavatel má hodnotit rizika a zajistit odpovídající ochranu zaměstnanců. U dřevního prachu si proto u každého stroje poznamenejte, jaký materiál se na něm opracovává a při kterých úkonech pracovníci prach vdechují. Při volbě rozsahu měření pomůže přehled [druhů prachu a jejich frakcí](/poradna/prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity/).
 
 Prach tvrdých dřevin má zvláštní zdravotní význam a vztahují se k němu odpovídající požadavky ochrany zdraví. U desek s pojivy nebo povrchovými úpravami se zohledňuje také jejich složení.
 
@@ -51,7 +51,7 @@ Hluk na pracovišti se hodnotí podle expozice pracovníků. Venkovní hluk se p
 
 Před rozšířením výroby může hluková studie pomoci určit vhodné umístění a opatření. Měřením se ověřuje skutečný stav.
 
-V NATURCHEMu zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/), [emisí](/sluzby/mereni-emisi/) a [hlukové studie](/sluzby/hlukove-studie/). U provozů se sušením řešíme také [měření emisí sušáren](/mereni-emisi-susaren/). [Napište nám, jaký provoz řešíte](/kontakt/).
+V dřevozpracujících provozech provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) i [emisí](/sluzby/mereni-emisi/) a zpracováváme [hlukové studie](/sluzby/hlukove-studie/). Pro sušárny najdete podrobnosti v přehledu [měření emisí sušáren](/mereni-emisi-susaren/). [Napište nám, jaký provoz řešíte](/kontakt/).
 
 ### Právní podklady
 

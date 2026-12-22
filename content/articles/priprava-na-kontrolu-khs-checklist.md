@@ -1,4 +1,5 @@
 ---
+headingIds: {"Lhůty po měření a kontrole KHS":"kapitola-co-dal-s-vysledky"}
 headingAliases:
   kapitola-checklist-pred-kontrolou-nebo-vyzvou: kapitola-podklady-pred-kontrolou-nebo-vyzvou
   kapitola-nejcastejsi-nesoulady: kapitola-kde-vznika-nesoulad
@@ -27,7 +28,7 @@ topics:
   - Pracovní prostředí
 ---
 
-Při kontrole KHS se nejčastěji ukáže starý protokol k hale, která už takhle nevypadá: stroje jsou jinde, odsávání upravené, směsi jiné. Hygienická stanice řeší ochranu zdraví při práci, emise do venkovního ovzduší patří ČIŽP; stejná lakovna ale řeší rozpouštědla na pracovišti i VOC ve výduchu.
+Před kontrolou KHS porovnejte popis pracoviště v posledním protokolu s tím, co uvidíte v hale dnes. Přesunuli jste stroje, upravili odsávání nebo začali používat jiné směsi? Vyznačte, kterých zaměstnanců se změny týkají. V lakovně hygienu zajímá zejména expozice obsluhy rozpouštědlům. Emise těkavých organických látek na výduchu kontroluje ČIŽP.
 
 ## Co KHS u provozu sleduje
 
@@ -72,7 +73,7 @@ Takové dokumenty popisují minulost, proto nejdřív opravte popis prací a pra
 
 Výzva k měření prachu u broušení může dorazit ve chvíli, kdy od posledního měření přibyly dvě brusky a upravilo se odsávání. Nejdřív aktualizujte popis pracovišť, počtu osob a doby broušení a doplňte schéma odsávání, teprve potom měření objednejte. Starý popis by dal výsledek, který aktuální práci neodpovídá.
 
-## Co dál s výsledky
+## Lhůty po měření a kontrole KHS
 
 U nové práce ověřte lhůtu podle § 37 zákona č. 258/2000 Sb. a předpokládané kategorie. Při změně podmínek, která má vliv na zařazení práce do druhé rizikové, třetí nebo čtvrté kategorie, předložte příslušnému orgánu ochrany veřejného zdraví žádost **bezodkladně** (§ 37 odst. 5). Přehled potřebných podkladů najdete u [kategorizace prací](/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 

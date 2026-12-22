@@ -21,7 +21,7 @@ V modelu sledujeme jednu látku a jeden výduch. Pro oba režimy máme použitel
 | --- | ---: | ---: | ---: |
 | Nižší zatížení | 100 g/h | 400 h | 40 000 g |
 | Vyšší zatížení | 250 g/h | 100 h | 25 000 g |
-| Součet | — | 500 h | 65 000 g |
+| Součet | – | 500 h | 65 000 g |
 
 Výsledkem je **65 000 g = 65 kg = 0,065 t**. Stejná logika funguje s tokem v kg/h, ale výsledek po vynásobení hodinami vyjde rovnou v kilogramech. Do pracovního listu si k jednotlivým řádkům připište zdroj toku, jednotku, zdroj hodin a období.
 

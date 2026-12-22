@@ -37,7 +37,7 @@ Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údr
 
 ## Doba pobytu u technologie a vliv oděvu
 
-**Práce u technologie trvá jen část směny.** Důležité je její trvání, opakování a podmínky při jednotlivých úkonech. Jediná teplota naměřená v dílně by takovou práci necharakterizovala.
+**U zařízení tráví pracovník jen část směny.** Zapište, kolikrát se k němu vrací, jak dlouho každý zásah trvá a v jakých podmínkách pracuje mezi zásahy.
 
 **Oděv je nutný kvůli jinému riziku.** Ochranný oděv může ovlivnit odvádění tepla. Jeho účel a používání se proto zohledňují společně s prostředím.
 
@@ -47,13 +47,13 @@ Provozovatel proto potřebuje vědět, zda dosavadní posouzení odpovídá údr
 
 Při běžné obsluze stojí zaměstnanec mimo dosah nejteplejších povrchů. Údržbář po odstavení stroje pracuje blízko ještě teplé formy, v pracovním oděvu a s nářadím. Teplota u stanoviště obsluhy proto nepopíše podmínky údržby. V zadání rozlište obě činnosti a uveďte, kdy se forma zpřístupňuje, jak dlouho u ní pracovník pobývá a kde tráví zbytek směny.
 
-Zásah může probíhat za odlišných podmínek po dlouhé výrobní sérii než při krátké zkoušce. Pro posouzení je důležité vědět, která situace se během běžné práce vyskytuje. Jestliže už máte protokol, porovnejte jeho popis práce s nynějšími úkony. Z výsledku pak lze určit, kterému místu nebo činnosti věnovat pozornost a zda má smysl například prověřit odstínění nebo změnit organizaci práce bez zásahu do bezpečného odstavení stroje.
+Po dlouhé výrobní sérii může být u stroje tepleji než při krátké zkoušce. Pokud už máte protokol, ověřte, při kterém režimu měření proběhlo a jak často se taková situace opakuje. Podle výsledků můžete s technikem posoudit, kde by pomohlo odstínění nebo změna organizace práce. Při každé úpravě zachovejte bezpečný postup odstavení stroje.
 
 ## Jaké opatření může pomoci
 
 Podle příčiny může mít smysl odstínění sálání, tepelná izolace, úprava pracovního místa nebo organizace údržby. Potřeba přestávek a další ochrany vychází z konkrétního hodnocení.
 
-U NATURCHEMu zajistíme [měření mikroklimatu](/sluzby/mereni-mikroklimatu/) a související [posouzení tepelné zátěže](/sluzby/mereni-tepelna-chladova-zatez/).
+Na pracovišti provedeme [měření mikroklimatu](/sluzby/mereni-mikroklimatu/). Pokud potřebujete zjistit, jak pracovní podmínky ovlivňují obsluhu, navrhneme i [posouzení tepelné zátěže](/sluzby/mereni-tepelna-chladova-zatez/).
 
 [Posoudit podmínky u Vaší technologie](/kontakt/#poptavkovy-formular).
 

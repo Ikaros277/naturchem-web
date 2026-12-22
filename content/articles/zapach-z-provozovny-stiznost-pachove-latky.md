@@ -10,7 +10,7 @@ topic: "Legislativa"
 updatedAt: "2026-11-19"
 ---
 
-Zápach může vznikat při výrobě, skladování surovin, manipulaci s odpady i čištění zařízení. Jeho výskyt ovlivňuje pracovní režim a počasí. Pro provozovatele je důležité zjistit pravděpodobnou příčinu, ověřit podmínky povolení a zvolit účinné omezení emisí.
+Pokud se v okolí provozu objeví zápach, poznamenejte si čas a počasí. Porovnejte je s průběhem výroby, manipulací s odpady, skladováním surovin a čištěním zařízení. Až vytipujete pravděpodobný zdroj, ověřte podmínky jeho povolení a možnosti omezení emisí.
 
 ## Jaké povinnosti se týkají zápachu
 
@@ -45,7 +45,7 @@ Dopad na okolí závisí také na množství odpadního plynu, umístění výdu
 
 Podle zdroje může pomoci uzavření manipulace, kratší doba skladování, údržba odsávání nebo vhodná technologie čištění vzdušiny. Výběr biofiltru, pračky či adsorpčního zařízení závisí na vlastnostech odpadního plynu a pracovním režimu.
 
-Při plánování nové technologie je důležité posoudit také její umístění vůči okolí. U vybraných zdrojů upravuje zákon [minimální vzdálenosti](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/); jejich použití má konkrétní zákonné podmínky a výjimky.
+Při výběru místa pro novou technologii prověřte vzdálenost od okolní zástavby. U vybraných zdrojů upravuje zákon [minimální vzdálenosti](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/); jejich použití má konkrétní zákonné podmínky a výjimky.
 
 ## Posouzení Vašeho provozu
 

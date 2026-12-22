@@ -10,13 +10,13 @@ topic: "Hluk a vibrace"
 heroImage: "/uploads/04a60a3f-1db5-4ebc-9e2b-5eb6e5a20206.webp"
 ---
 
-Při rušení okolí nebo vysoké expozici zaměstnanců je důležité zjistit rozhodující zdroj a cestu šíření hluku. Podle toho lze vybrat opatření s očekávatelným účinkem. Stejná úprava nemusí být vhodná pro ventilátor, konstrukční přenos a venkovní manipulaci.
+Než objednáte protihlukovou úpravu, zjistěte, odkud hluk přichází a kudy se šíří k obsluze nebo k sousedům. U ventilátoru může být slyšet proudění vzduchu v potrubí, jindy se chvění přenáší do konstrukce budovy. Každý z těchto problémů vyžaduje jinou úpravu.
 
 ## Povinnost a účel opatření
 
 Provozovatel zdroje má podle zákona č. 258/2000 Sb. zajistit dodržení příslušných hygienických limitů. U zaměstnanců se zároveň uplatňují povinnosti zaměstnavatele při ochraně zdraví. Podrobnosti hodnocení hluku stanoví nařízení vlády č. 272/2011 Sb.
 
-Cílem je zlepšení v posuzovaném místě a při relevantním provozu. Údaj o útlumu výrobku sám nevyjadřuje dosažené snížení hluku celého areálu.
+Účinek opatření ověřte v místě, kde hluk působí potíže, při stejném provozu jako před úpravou. Útlum uvedený v katalogu výrobku se může od změny hladiny hluku v tomto místě lišit.
 
 ## Která opatření připadají v úvahu
 
@@ -37,7 +37,7 @@ Konkrétní návrh musí zohlednit frekvenční charakter hluku, prostor a souvi
 
 Diagnostické měření může určit význam jednotlivých zdrojů a poskytnout výchozí stav. U složitějšího provozu pomůže výpočtové posouzení vybrat variantu a zaměřit investici.
 
-Provozovatel nemusí navrhovat akustickou konstrukci nebo měřicí postup. Důležité je vysvětlit problém, běžný provoz a omezení, která musí řešení respektovat. Při [stížnosti sousedů](/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/) shromážděte také časy, kdy se hluk ozývá, a porovnejte je s činnostmi areálu.
+Popište nám, kdy a kde hluk slyšíte, která zařízení v té době běží a co kvůli provozu nelze změnit. Podle toho navrhneme postup měření. Při [stížnosti sousedů](/poradna/hluk-z-provozovny-co-delat-kdyz-si-sousede-stezuji/) shromážděte také časy, kdy se hluk ozývá, a porovnejte je s činnostmi areálu.
 
 ## Proč některé úpravy přinesou malou změnu
 
@@ -55,7 +55,7 @@ Když se hluk objevuje při otevřených vratech, ujasněte nejprve, co v hale v
 
 Po realizaci lze podle účelu provést kontrolní měření. Srovnání potřebuje odpovídající provozní podmínky. Pro úřední doložení splnění limitů musí výstup splňovat příslušné zákonné požadavky.
 
-U NATURCHEMu zajistíme [měření hluku](/sluzby/mereni-hluku/) a podle situace [výpočtové posouzení](/sluzby/hlukove-studie/), které pomůže vybrat potřebnou úpravu.
+Pomocí [měření hluku](/sluzby/mereni-hluku/) ověříme, kde se hluk projevuje. Při výběru protihlukové úpravy můžeme porovnat jednotlivé možnosti a připravit [výpočtové posouzení](/sluzby/hlukove-studie/).
 
 [Posoudit protihlukové opatření](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20hluku#poptavkovy-formular).
 

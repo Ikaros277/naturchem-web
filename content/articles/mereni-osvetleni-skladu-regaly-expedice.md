@@ -49,7 +49,7 @@ V některých místech může být účinné místní svítidlo, úprava regulac
 
 Při plánovaném přemístění regálů je vhodné přezkoumat světelný návrh ještě před přestavbou. Následné ověření má odpovídat účelu pracoviště.
 
-U NATURCHEMu provádíme [měření osvětlení](/sluzby/mereni-osvetleni/). Pro první posouzení využijeme popis práce a současné či plánované uspořádání skladu.
+Pro [měření osvětlení](/sluzby/mereni-osvetleni/) ve skladu potřebujeme znát rozmístění regálů a práci, kterou obsluha v jednotlivých uličkách vykonává. U plánované změny přiložte i nový půdorys.
 
 [Poptat měření osvětlení skladu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
 

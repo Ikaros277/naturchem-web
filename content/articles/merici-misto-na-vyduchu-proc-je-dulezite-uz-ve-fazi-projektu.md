@@ -46,13 +46,13 @@ Do zadání dodávky zahrňte odpovědnost za návrh použitelného průřezu, m
 
 ## Předání zařízení do provozu
 
-Při převzetí technologie je vhodné spolu s dodavatelem a měřicí skupinou ověřit skutečný stav. Důležité je, zda odpovídá dokumentaci, zda je stanoviště přístupné a zda lze zajistit provozní režim potřebný pro měření.
+Při přejímce technologie porovnejte s dodavatelem a měřicí skupinou výkresy se skutečným provedením. Vyzkoušejte přístup ke stanovišti a ověřte, že při měření dokážete udržet potřebný provozní režim.
 
 Termín prvního měření se řídí požadavky pro příslušný zdroj a jeho povolením. **Kolaudace stavby a plnění povinností ochrany ovzduší jsou navazující, ale odlišné oblasti.** Podmínky pro uvedení technologie do provozu je proto potřeba koordinovat v celém projektu.
 
 ## Pomoc při přípravě investice
 
-V NATURCHEMu posoudíme návaznost plánované technologie na [měření emisí](/sluzby/mereni-emisi/) a potřebné podklady ochrany ovzduší. Při konzultaci využijeme popis technologie, dostupný projekt a případná rozhodnutí úřadů. [Obraťte se na nás s Vaším záměrem](/kontakt/).
+Z projektu a popisu technologie posoudíme, zda je navržené místo na výduchu vhodné pro [měření emisí](/sluzby/mereni-emisi/). Pokud už máte rozhodnutí úřadu, přiložte ho k projektu. [Obraťte se na nás s Vaším záměrem](/kontakt/).
 
 ### Právní a odborné podklady
 

@@ -38,7 +38,7 @@ Užitečná je informace o době a opakování potíží. Například pravideln�
 
 Měření slouží k objektivnímu ověření skutečného stavu. Musí se vztahovat k relevantnímu zdroji, chráněnému prostoru a provozním podmínkám. Při hodnocení se uplatňuje také nejistota a pravidla oddělení hluku pozadí.
 
-Pro úřední doložení je potřeba příslušné měření splňující zákonné požadavky na akreditaci nebo autorizaci. Orientační zjištění může pomoci hledat příčinu, ale má jinou vypovídací hodnotu.
+Orientační měření Vám může pomoci najít zdroj hluku. Pro jednání s úřadem potřebujete měření, které splňuje zákonné požadavky na akreditaci nebo autorizaci.
 
 ## Jaká opatření mohou navazovat
 
@@ -54,9 +54,9 @@ Pro úřední doložení je potřeba příslušné měření splňující zákon
 
 ## Jak komunikovat s úřadem
 
-Srozumitelný popis provozu, odpovídající protokol a informace o provedených opatřeních usnadní posouzení. Je důležité dodržet termíny uvedené v konkrétním dokumentu KHS a včas řešit případné nejasnosti. Z přehledu [protihlukových opatření v provozu](/poradna/protihlukova-opatreni-pred-merenim-hluku/) lze vycházet při rozhodování, jaké řešení ověřit měřením.
+Ve výzvě KHS si vyznačte termín odpovědi. Připravte popis provozu, odpovídající protokol a přehled provedených opatření. Pokud Vám některý požadavek není jasný, ověřte si ho u KHS včas. Z přehledu [protihlukových opatření v provozu](/poradna/protihlukova-opatreni-pred-merenim-hluku/) lze vycházet při rozhodování, jaké řešení ověřit měřením.
 
-U NATURCHEMu zajistíme [měření hluku](/sluzby/mereni-hluku/) a podle situace také [hlukovou studii](/sluzby/hlukove-studie/).
+Pošlete nám znění výzvy. Podle požadavku KHS navrhneme rozsah [měření hluku](/sluzby/mereni-hluku/) a v případě potřeby zpracujeme i [hlukovou studii](/sluzby/hlukove-studie/).
 
 [Posoudit hluk z provozovny](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20hluku#poptavkovy-formular).
 

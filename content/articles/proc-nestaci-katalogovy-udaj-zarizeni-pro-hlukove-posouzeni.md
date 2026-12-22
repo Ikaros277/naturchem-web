@@ -43,7 +43,7 @@ Katalogový parametr proto nelze přímo označit za výsledek posouzení u okol
 
 **Dodavatelé uvádějí různá čísla.** Při porovnání je vhodné ověřit stejnou veličinu a srovnatelný provozní režim. K rozhodnutí mohou být potřebné úplné technické listy.
 
-**Výrobce nabízí tichý noční režim.** Je potřeba prověřit, zda v něm zařízení zvládne požadovanou funkci. Studie má vycházet z reálně použitelného režimu.
+**Tichý noční režim.** Ověřte u výrobce, zda zařízení i při snížené hlučnosti dosáhne potřebného výkonu. Ve studii pak lze počítat s režimem, který v noci skutečně využijete.
 
 **Plánujeme více stejných jednotek.** Posuzuje se jejich relevantní společný provoz a další zdroje v místě.
 
@@ -53,7 +53,7 @@ Katalogový parametr proto nelze přímo označit za výsledek posouzení u okol
 
 Hluková studie před instalací může porovnat modely, polohy a opatření. U existující technologie lze potřebné údaje doplnit vhodným měřením. Je účelné posoudit varianty v době, kdy lze výběr zařízení ještě změnit. S volbou výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
-U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a upřesníme, které údaje od dodavatele budou potřebné. Pro první posouzení postačí dostupný list a zamýšlené umístění.
+Pošlete nám technický list a nákres s plánovaným umístěním zařízení. Pro [hlukovou studii](/sluzby/hlukove-studie/) Vám upřesníme, které údaje o hlučnosti ještě potřebujeme od dodavatele.
 
 [Posoudit hlučnost vybraného zařízení](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
 

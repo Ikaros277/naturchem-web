@@ -17,7 +17,7 @@ Prach při demolici, zemních pracích nebo dopravě může obtěžovat okolí a
 
 Významná bývá při bourání, nakládce, přesypech a jízdách po suchých nezpevněných cestách. Materiál vynesený na veřejnou komunikaci se může po vyschnutí znovu vířit. Za sucha a větru se podmínky mohou rychle měnit.
 
-Vedle dopadu na sousedy se samostatně posuzuje ochrana pracovníků. U starších konstrukcí je důležité také složení materiálu a případný výskyt nebezpečných látek; například práce s azbestem má zvláštní požadavky.
+Ochranu pracovníků posuzujte odděleně od vlivu stavby na sousedy. U starších konstrukcí před bouráním ověřte složení materiálů a případný výskyt nebezpečných látek. Zvláštní požadavky platí například pro práci s azbestem.
 
 > **Modelový příklad** Při výjezdu ze stavby zůstává na veřejné silnici bláto, které odpoledne vysychá. Pokud se práší až při průjezdu dalších vozidel, zařaďte do kontroly i úsek za bránou a dobu úklidu.
 
@@ -25,7 +25,7 @@ Vedle dopadu na sousedy se samostatně posuzuje ochrana pracovníků. U starší
 
 Konkrétní opatření mohou být obsažena v podmínkách povolení záměru, navazujících rozhodnutí nebo ve schválené dokumentaci. U některých staveb se vliv výstavby posuzuje také v EIA.
 
-Metodický pokyn MŽP k omezování prašnosti nabízí doporučení pro návrh opatření. **Metodické doporučení a závazná podmínka konkrétního povolení mají odlišnou právní váhu.** Starší metodika se používá s ohledem na aktuální předpisy a současný režim stavby.
+Při návrhu opatření proti prašnosti můžete vyjít z metodického pokynu MŽP. Doporučení ve starší metodice porovnejte s aktuálními předpisy. **Podmínky uvedené v povolení pro Vaši stavbu jsou závazné.**
 
 ## Jaká opatření obvykle pomáhají
 
@@ -42,7 +42,7 @@ Volba musí respektovat vlastnosti materiálu i nakládání s vodou. U prašné
 
 Je užitečné zjistit, s jakou činností a počasím se podnět shoduje. Provozní nebo stavební záznamy mohou pomoci vyhodnotit příčinu a účinnost opatření. Podle situace lze upravit dopravu, způsob manipulace nebo časování nejprašnějších prací.
 
-Při demolici u obytných domů mohou podněty směřovat k odprašování samotných prací, ale i k prachu z výjezdu nákladních aut. Stavbyvedoucí může do pracovního plánu přidat trasu vozidel, místa čištění a záznam o úklidu výjezdu. Pokud prašnost pokračuje, je snazší určit, zda zlepšit provoz komunikace, nebo prověřit opatření na místě bourání.
+Při demolici u obytných domů se může prášit přímo při bourání nebo až při výjezdu nákladních aut. Stavbyvedoucí může do plánu zakreslit trasu vozidel a místa čištění. Ze záznamů o úklidu výjezdu pak snáze zjistí, zda se prach zvedá při průjezdu aut i krátce po vyčištění vozovky.
 
 Odborné posouzení může vyhodnotit dopad na okolní ovzduší a přiměřenost opatření. [Rozptylová studie](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) se nevyžaduje automaticky u každé stavby; její potřeba vychází z konkrétního záměru a příslušného řízení.
 

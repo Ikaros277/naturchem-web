@@ -162,6 +162,7 @@ export function forSituation(path: string[], base: Guidance, results: Record<str
     context.push(["Výběr látek pro měření", "Ke každé činnosti přiřaďte používaný výrobek nebo materiál. Uveďte, zda se například míchá, stříká nebo zahřívá, jak dlouho práce trvá a jak je místo odvětrané. Pokud názvy látek neznáte, začněte názvem z etikety a dostupným bezpečnostním listem."]);
   }
   if (path.includes("vyzva") && id !== "zadani") {
+    result = { ...result, authorityIndex: context.length };
     context.push(["Výzva úřadu", authorityTask(path, id)]);
   }
   if (path.includes("provozovna") && id === "hlukObcan-podnet") {
@@ -192,6 +193,7 @@ export function forSituation(path: string[], base: Guidance, results: Record<str
     context.push([factor.title, factor.action]);
     result = {
       ...result,
+      workplaceExample: { index: context.length - 1, factor: key },
       sources: [...new Set([...result.sources, ...factor.sources])],
       docs: base.docs === factor.docs ? base.docs : base.docs + " " + factor.docs,
       ...(base.service && factor.service && {

@@ -49,7 +49,7 @@ Pro posouzení, zda je potřeba [měření diisokyanátů](/sluzby/mereni-diisok
 
 ## Zdroje
 
-- [Nařízení vlády č. 361/2007 Sb. — § 9 a § 10, příloha č. 2 část A](https://e-sbirka.gov.cz/sb/2007/361).
-- [Nařízení vlády č. 473/2025 Sb. — čl. I bod 17, tabulka limitů a časová použitelnost](https://e-sbirka.gov.cz/sb/2025/473/0000-00-00#cl_1-bod_17).
-- [Směrnice (EU) 2024/869 — příloha I, expoziční limity diisokyanátů](https://eur-lex.europa.eu/eli/dir/2024/869/oj?locale=cs).
-- [Nařízení (EU) 2020/1149 — položka 74 přílohy XVII REACH](https://eur-lex.europa.eu/eli/reg/2020/1149/oj?locale=cs).
+- [Nařízení vlády č. 361/2007 Sb. – § 9 a § 10, příloha č. 2 část A](https://e-sbirka.gov.cz/sb/2007/361).
+- [Nařízení vlády č. 473/2025 Sb. – čl. I bod 17, tabulka limitů a časová použitelnost](https://e-sbirka.gov.cz/sb/2025/473/0000-00-00#cl_1-bod_17).
+- [Směrnice (EU) 2024/869 – příloha I, expoziční limity diisokyanátů](https://eur-lex.europa.eu/eli/dir/2024/869/oj?locale=cs).
+- [Nařízení (EU) 2020/1149 – položka 74 přílohy XVII REACH](https://eur-lex.europa.eu/eli/reg/2020/1149/oj?locale=cs).

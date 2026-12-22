@@ -56,7 +56,7 @@ Označení v dalších sloupcích přílohy č. 2 rozlišují navazující poža
 
 Největší možnost ovlivnit výduch, filtraci a měřicí místo je při návrhu. Povolení je proto vhodné řešit v souvislosti s přípravou stavby a uvedením technologie do provozu.
 
-U NATURCHEMu připravíme [žádost o povolení provozu a odborné podklady](/sluzby/povoleni-provozu/) podle Vašeho zdroje.
+Popište nám technologii a její projektovanou kapacitu. Ověříme zařazení zdroje a připravíme [žádost o povolení provozu a odborné podklady](/sluzby/povoleni-provozu/).
 
 [Posoudit zařazení technologie](/kontakt/?service=Povolen%C3%AD%20provozu#poptavkovy-formular).
 

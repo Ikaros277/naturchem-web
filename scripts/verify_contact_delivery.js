@@ -16,6 +16,8 @@ assert.equal(getAttachmentError([{ ...pdf, type: "text/html" }]), "invalidAttach
 assert.equal(getAttachmentError([{ ...pdf, type: "" }]), null);
 assert.equal(getAttachmentError([{ ...pdf, type: "application/octet-stream" }]), null);
 assert.equal(getAttachmentError([]), null);
+assert.equal(getAttachmentError([{ name: "", size: 0, type: "" }]), null);
+assert.equal(getAttachmentError([{ ...pdf, size: 0 }]), "emptyAttachment");
 
 const nativeFetch = global.fetch;
 const NativeFormData = global.FormData;
@@ -84,7 +86,7 @@ function client(formData, response) {
   const form = { fixtureData: formData, reset: () => {}, querySelector: (selector) => selector === ".contact-form-supplements" ? supplements : { focus: () => focus.push(selector) } };
   global.FormData = class { constructor(value) { return value.fixtureData; } };
   global.fetch = async (...args) => { requests.push(args); return response ? await response() : Response.json({ ok: true, leadId: "test-lead-id", message: "OK" }); };
-  return { events, requests, states, focus, supplements,
+  return { events, requests, states, focus, supplements, form,
     render: () => { stateIndex = 0; tree = ContactForm({ serviceChoices: [] }); return tree; },
     submit: () => tree.props.onSubmit({ preventDefault() {}, currentTarget: form }) };
 }
@@ -284,6 +286,55 @@ async function main() {
   assert.equal(optional.props.open, undefined, "Optional fields start collapsed, not removed");
   const optionalNames = descendants(optional).map(node => node.props?.name).filter(Boolean);
   assert.deepEqual(optionalNames, ["attachments", "location", "deadline"]);
+  const upload = client(data());
+  const file = (name) => new File(["sample"], name, { type: "application/pdf" });
+  const drop = (...files) => {
+    let prevented = false;
+    const event = { preventDefault() { prevented = true; }, currentTarget: upload.form,
+      dataTransfer: { types: ["Files"], files } };
+    upload.render().props.onDragOver(event);
+    assert.equal(event.dataTransfer.dropEffect, "copy");
+    assert.equal(upload.render().props["data-file-drag"], true);
+    prevented = false;
+    upload.render().props.onDrop(event);
+    assert.equal(prevented, true);
+    assert.equal(upload.render().props["data-file-drag"], undefined);
+  };
+  const nodes = () => descendants(upload.render());
+  const remove = (name) => nodes().find(node => node.props?.["aria-label"]?.endsWith(": " + name))
+    .props.onClick({ currentTarget: { form: upload.form } });
+  upload.render().props.onDrop({ dataTransfer: { types: ["text/plain"] } });
+  assert.equal(upload.supplements.open, false, "Dragged text still belongs to the message field");
+  drop(file("vyzva.pdf"), file("plan.pdf"));
+  assert.equal(upload.supplements.open, true);
+  const picker = { files: [file("protokol.pdf")], value: "protokol.pdf" };
+  nodes().find(node => node.props?.name === "attachments").props.onChange({ currentTarget: picker });
+  assert.equal(picker.value, "");
+  drop(file("chyba.exe"));
+  await upload.submit();
+  assert.equal(upload.requests.length, 0);
+  assert.ok(nodes().some(node => node.props?.id === "contact-attachments-error"));
+  remove("chyba.exe");
+  remove("plan.pdf");
+  assert.ok(!nodes().some(node => node.props?.id === "contact-attachments-error"));
+  assert.equal(upload.requests.length, 0, "Adding and removing files is local");
+  upload.render().props.onPaste({ clipboardData: { files: [] } });
+  let intercepted = false;
+  upload.render().props.onPaste({ currentTarget: upload.form,
+    clipboardData: { files: [new File(["image"], "snimek.png", { type: "image/png" })] },
+    preventDefault() { intercepted = true; } });
+  assert.equal(intercepted, true);
+  assert.equal(upload.requests.length, 0);
+  upload.render();
+  await upload.submit();
+  assert.equal(upload.requests.length, 1);
+  const sent = upload.requests[0][1].body;
+  assert.deepEqual(sent.getAll("attachments").map(f => f.name), ["vyzva.pdf", "protokol.pdf", "snimek.png"]);
+  assert.equal(sent.get("message"), "Synthetic test only");
+  assert.ok(!JSON.stringify(upload.events).includes(".pdf"));
+  const empty = data();
+  empty.append("attachments", new File([], "prazdny.pdf"));
+  assert.equal((await api().submit(empty)).status, 400);
   assert.ok(compactTree.findIndex(node => node.props?.name === "message") < compactTree.indexOf(optional), "No optional section interrupts the essential name/contact/message fields");
   let finish;
   const duplicate = client(data(), () => new Promise((resolve) => { finish = resolve; }));

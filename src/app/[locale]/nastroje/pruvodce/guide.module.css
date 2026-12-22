@@ -242,7 +242,12 @@
   .duties dd { margin-top: .15rem; }
 }
 .summary p { max-width: 70ch; color: #233f53; }
-.advice .context { margin-top: .8rem; }
+.requirement, .practical:not(:empty) { padding: clamp(16px,2vw,24px); }
+.requirement h2 { font-size: 1.31rem; margin-bottom: .33rem; }
+.practical .context { border-left: 3px solid var(--tone); padding-left: 1rem; }
+.practical .context + .context { margin-top: 1rem; }
+.practical .context strong { margin-bottom: .25rem; }
+.practical .deep + .context { margin-top: 1rem; }
 .context strong { display: block; color: var(--tone); }
 .advice { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; padding: 21px 24px; }
 .documents .advice { background: #f5f9fa; }

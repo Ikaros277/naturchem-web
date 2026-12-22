@@ -14,11 +14,11 @@ Pro pracoviště vizuální kontroly popište, jaký detail má obsluha vidět, 
 
 ## Pracovní list pro kontrolní stůl
 
-- **Úloha:** čtení štítku, hledání povrchové vady nebo kontrola rozměru.
-- **Povrch:** lesklý kov, matný plast, průhledný kryt; uveďte pravidelné kombinace.
-- **Poloha:** stůl nebo svislá plocha, výška a orientace dílu během kontroly.
-- **Režim:** denní světlo, místní svítidlo, regulace stropní soustavy a rozdíl mezi směnami.
-- **Pozorování:** místo odrazu, stín po přesunu stojanu nebo obtížné vidění určité části.
+- Co má pracovník rozeznat? Přečíst štítek, najít povrchovou vadu, nebo zkontrolovat rozměr?
+- Na jaký povrch se dívá? Uveďte například lesklý kov pod průhledným krytem nebo matný plast.
+- V jaké výšce a pod jakým úhlem drží díl? Leží na stole, nebo je upevněný svisle?
+- Jak se mezi směnami mění denní světlo a nastavení místních i stropních svítidel?
+- Kde vzniká odlesk nebo stín? Popište, kterou část výrobku pracovník špatně vidí a zda se potíže objevily třeba po přesunutí stojanu.
 
 V modelu obsluha odpoledne při šikmém dopadu světla vidí na lesklém krytu odraz zdroje. Do zápisu doplní polohu výrobku a dobu. Projektant pak může posoudit rozmístění a druh osvětlení a ověřit, zda místní úprava nemění podmínky jinde. Pokud už máte nevyhovující výsledek měření, podívejte se na [možnosti úprav osvětlení a ověření výsledku](/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 

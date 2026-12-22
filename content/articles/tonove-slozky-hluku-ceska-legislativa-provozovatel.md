@@ -47,13 +47,13 @@ Při přípravě technologie je vhodné řešit akustické vlastnosti a umístě
 
 **Po zakrytování hučení zůstalo.** Je potřeba rozlišit cestu šíření. Přenos konstrukcí, potrubím a vzduchem mohou vyžadovat odlišné opatření.
 
-**Máme příznivý výsledek celkové hladiny.** U relevantního tónového projevu je důležité také jeho vyhodnocení a správně určený limit.
+I při příznivé celkové hladině hluku ověřte, zda se v hodnocení počítalo s případnou tónovou složkou a jaký limit se použil.
 
 ## Jaké řešení může navazovat
 
 Podle příčiny může pomoci údržba, úprava otáček, vhodný tlumič, změna uložení nebo umístění. Návrh musí respektovat funkci technologie. Odborné posouzení může porovnat varianty před investicí.
 
-U NATURCHEMu zajistíme [měření hluku a akustické posouzení](/sluzby/mereni-hluku/) nebo [hlukovou studii](/sluzby/hlukove-studie/).
+Uveďte, odkud tón slyšíte a při jakém provozu se ozývá. Podle účelu posouzení Vám navrhneme [měření hluku a akustické posouzení](/sluzby/mereni-hluku/) nebo [hlukovou studii](/sluzby/hlukove-studie/).
 
 [Posoudit tónový hluk](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20hluku#poptavkovy-formular).
 

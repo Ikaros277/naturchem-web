@@ -13,11 +13,11 @@ topics: ["Hluk a vibrace"]
 heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
 ---
 
-U řidičů vysokozdvižných vozíků se zpravidla řeší [celkové vibrace](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Posouzení je důležité pro ochranu zdraví a správné zařazení práce do kategorie.
+U řidičů vysokozdvižných vozíků se zpravidla řeší [celkové vibrace](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) přenášené přes sedadlo. Velikost expozice ovlivňuje vozík, povrch, způsob jízdy i doba řízení. Z výsledku hodnocení vychází zaměstnavatel při volbě ochranných opatření a zařazení práce do kategorie.
 
 ## Hodnocení expozice a kategorizace práce
 
-Nařízení vlády č. 272/2011 Sb. upravuje hodnocení rizika vibrací, limity a opatření. Uplatní se skutečné podmínky používání vozíku, nikoli pouze označení modelu. Podle potřeby na hodnocení naváže měření při práci.
+Nařízení vlády č. 272/2011 Sb. upravuje hodnocení rizika vibrací, limity a opatření. U stejného typu vozíku se expozice řidiče může lišit podle trasy a doby jízdy. Při hodnocení proto popište běžnou směnu řidiče. Podle potřeby se vibrace změří přímo při jízdě.
 
 Pro kategorizaci se používají také kritéria vyhlášky č. 432/2003 Sb. a postup podle zákona č. 258/2000 Sb. Protokol poskytuje podklad pro faktor vibrací; celkové zařazení práce zohledňuje i další relevantní faktory.
 
@@ -49,7 +49,7 @@ Plánujete-li opravit venkovní povrch, zdokumentujte dotčené úseky a zachove
 
 Měření spojuje zjištěné vibrace s popisem práce a dobami expozice. Výsledek pomůže rozhodnout o technických opatřeních, organizaci jízd a návaznosti na kategorizaci. Zdravotní obtíže zaměstnance se řeší také s pracovnělékařskými službami.
 
-U NATURCHEMu provádíme [měření vibrací na pracovišti](/sluzby/mereni-vibraci/). Pro první posouzení využijeme přehled vozíků a stručný popis jejich běžného používání.
+Před [měřením vibrací u řidičů](/sluzby/mereni-vibraci/) nám pošlete přehled vozíků. U každého popište, kudy řidič jezdí a kolik času stráví jízdou během obvyklé směny.
 
 [Poptat měření vibrací VZV](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20celkov%C3%BDch%20vibrac%C3%AD%20%C5%99idi%C4%8D%C5%AF%20VZV.#poptavkovy-formular).
 

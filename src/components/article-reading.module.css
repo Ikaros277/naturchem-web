@@ -9,6 +9,14 @@
 .links { display: grid; gap: 0.2rem; list-style: none; margin: 0; padding: 0; }
 .links a { display: block; min-height: 36px; padding: 0.55rem 0.75rem; border-left: 2px solid #dce7e3; color: #284352; font-size: 1rem; line-height: 1.35; overflow-wrap: anywhere; font-weight: 600; }
 .links a:hover, .links a:focus-visible { background: white; border-left-color: var(--forest); color: var(--forest-dark); }
+.links a[aria-current="location"] {
+  color: #104934;
+  background: #d7eee4;
+  border-left: 4px solid #227459;
+  padding-left: calc(.75rem - 2px);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .links a:focus-visible, .back a:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
 .outlineDisclosure { min-width: 0; border: 1px solid #c9ddd4; border-radius: var(--radius-sharp); background: #fff; }
 .outlineDisclosure summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; padding: 0.9rem 1.1rem; color: var(--navy); font-weight: 800; list-style: none; cursor: pointer; }
@@ -121,7 +129,11 @@
 
 @media (max-width: 1023px) {
   .frame { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
-  .rail { position: static; }
+  .rail { top: var(--site-header-offset, 5rem); z-index: 3; }
+  .mobileOutline summary > span:first-child { min-width: 0; }
+  .mobileOutline summary small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mobileOutline nav { max-height: min(45dvh, 23rem); overflow-y: auto; }
+  .withOutline .reading :global(.article-body) :is(h2,h3,h4,.article-legacy-anchor) { scroll-margin-top: 6rem; }
   .desktopOutline { display: none; }
   .mobileOutline { display: block; }
   .links a { min-height: 44px; padding-block: 0.7rem; font-size: 1rem; }

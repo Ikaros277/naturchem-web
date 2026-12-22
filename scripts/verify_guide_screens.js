@@ -7,6 +7,7 @@ const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 const folder = path.resolve(__dirname, "../src/app/[locale]/nastroje/pruvodce");
 let snapshot;
+let renderedReport;
 let checking = false;
 const load = require("./lib/load-typescript.js")({
   react: {
@@ -15,8 +16,9 @@ const load = require("./lib/load-typescript.js")({
     useState: initial => React.useState(initial === false && checking ? true : initial)
   },
   "next/link": ({ children, href }) => React.createElement("a", { href }, children),
-  "next/dynamic": () => ({ contact }) => contact(["Nemám platné povolení"], true),
+  "next/dynamic": () => ({ contact }) => contact(["Nemám platné povolení"], true, "Pomůžeme určit kód zdroje."),
   "@/lib/gtag": {},
+  "@/components/GuidePdf": { GuidePdf: ({ report }) => { renderedReport = report; return null; } },
   "@/components/ServiceDrawing": { ServiceDrawing: () => null },
   "@/components/ServiceIcon": { ServiceIcon: () => null },
   "./guide.module.css": {},
@@ -24,10 +26,12 @@ const load = require("./lib/load-typescript.js")({
 });
 const { DutyGuide } = load(path.join(folder, "DutyGuide.tsx"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
+const { customerGuidance } = load(path.join(folder, "customer-guidance.ts"));
 const { customerScreen } = load(path.join(folder, "customer-menu.ts"));
 const { getService, routing } = load(path.join(folder, "results.ts"));
 const { sectionsFor } = load(path.join(folder, "brief.ts"));
 function render(date, hash) {
+  renderedReport = undefined;
   snapshot = date + "#" + hash;
   const html = renderToStaticMarkup(React.createElement(DutyGuide));
   assert.equal((html.match(/<h1\b/g) || []).length, 1, hash);
@@ -79,8 +83,23 @@ function visit(date, hash = "") {
     return;
   }
   total++;
-  const result = view.result;
+  const result = view.preparationOnly ? view.result : customerGuidance("cs", view.path, view.result);
   assert.ok(result && html.includes(result.answer) && html.includes(result.action), hash);
+  assert.ok(html.includes(result.rule), hash);
+  assert.deepEqual(result.duties, view.result.duties, hash);
+  assert.equal(renderedReport.lead, result.action, hash);
+  assert.equal(renderedReport.answer, result.answer, hash);
+  assert.equal(renderedReport.rule, result.rule, hash);
+  assert.deepEqual(renderedReport.duties, result.duties, hash);
+  for (const text of [result.offer, result.docs]) {
+    assert.ok(renderedReport.sections.some(([, body]) => body === text), hash);
+  }
+  assert.equal(renderedReport.links.length, result.sources.length, hash);
+  if (view.path.at(-1) !== "zmenaZdroje") assert.doesNotMatch(html, /zda původní stroj odvezete/, hash);
+  if (view.path.at(-1) === "mereni-porucha") assert.doesNotMatch(html, /Před výjezdem porovnejte/, hash);
+  for (const [, body] of [...(result.duties ?? []), ...(result.context ?? [])])
+    assert.ok(html.includes(body), hash);
+  if (!view.preparationOnly) assert.ok(html.indexOf(result.action) < html.indexOf(result.rule), hash);
   assert.equal(html.includes("#poptavkovy-formular"), !!(result.service || result.enquiry), hash);
   if (result.service) {
     seen.add(result.service);
@@ -114,6 +133,16 @@ try {
     visit(date);
     assert.deepEqual([...seen].sort(), Object.keys(routing).sort(), date);
   }
+  const phases = ["nova", "zmena", "kontrola", "protokol"].map(phase => {
+    render("2026-12-21", "prace/vibrace/ruce/ruce-" + phase);
+    assert.ok(renderedReport.sections.some(([, detail]) => detail.includes("brusiče")));
+    return renderedReport.lead;
+  });
+  assert.equal(new Set(phases).size, phases.length);
+  assert.match(phases[3], /protokolu/);
+  const complaint = render("2026-12-21", "hluk/provozovna/hlukObcan/hlukObcan-podnet");
+  assert.doesNotMatch(complaint, /#poptavkovy-formular/);
+  assert.match(renderedReport.lead, /ranní nakládce/);
   checking = true;
   for (const key of ["limitVyduchu", "terminZdroje", "provozniPodminky"]) {
     const html = render("2027-01-01", "emise/zdrojRok/" + key);

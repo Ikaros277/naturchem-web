@@ -23,7 +23,7 @@ Pro uzávěrku si zapište, které faktury představují navazující období a 
 
 ## Převod na stejnou energetickou bázi
 
-Převod **1 MWh = 3,6 GJ** mění jednotku, nikoli definici energie. Spalné teplo zahrnuje i teplo získatelné kondenzací vodní páry ze spalin; výhřevnost tuto část nezahrnuje. Vyžaduje-li faktor GJ z výhřevnosti a odběr máte ze spalného tepla, použijte doložený poměr výhřevnosti ke spalnému teplu pro daný plyn a podklady. Faktor v kg na jednotku objemu paliva naopak vyžaduje objem v podmínkách uvedených v jeho zdroji.
+Pokud dodavatel uvedl spotřebu ve spalném teple, po přepočtu **1 MWh = 3,6 GJ** máte stále údaj ve spalném teple. Spalné teplo zahrnuje i teplo získatelné kondenzací vodní páry ze spalin; výhřevnost tuto část nezahrnuje. Vyžaduje-li faktor GJ z výhřevnosti a odběr máte ze spalného tepla, použijte doložený poměr výhřevnosti ke spalnému teplu pro daný plyn a podklady. Faktor v kg na jednotku objemu paliva naopak vyžaduje objem v podmínkách uvedených v jeho zdroji.
 
 | Modelový předpoklad | Výpočet |
 | --- | ---: |

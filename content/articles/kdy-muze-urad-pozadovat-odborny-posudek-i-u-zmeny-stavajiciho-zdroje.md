@@ -37,7 +37,7 @@ Závěr se opírá o porovnání původního a navrhovaného stavu. I při využ
 | Jiná filtrace nebo odlučování | Změna emisních parametrů a kontroly funkce zařízení |
 | Přemístěný výduch | Změna podmínek rozptylu v okolí |
 
-Oprava obnovující povolený stav a rozšíření výroby mohou mít odlišný režim. Rozhoduje skutečný obsah změny, nikoli její označení v objednávce dodavatele.
+Pokud dodavatel v objednávce uvádí „opravu“, popište, co se po ní v provozu změní. Obnovení povoleného stavu a rozšíření výroby mohou vyžadovat odlišný postup.
 
 ## Co může změnu zdržet
 

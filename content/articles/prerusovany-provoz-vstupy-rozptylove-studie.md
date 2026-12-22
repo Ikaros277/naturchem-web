@@ -29,7 +29,7 @@ Součet směn závodu a doba pod zatížením konkrétního zdroje mohou vycház
 
 ### Souběh linek při odpolední výrobě
 
-Na dílně jsou dvě linky, z nichž jedna vyrábí v krátkých dávkách. Když začíná dávka na první lince, druhá může být v běžném chodu. U třetí směny se zatím počítá pouze s úklidem. V podkladech popište, jak často nastává souběh a kdy jsou již uvedené časy plánem, nikoli odečtem. Označte také případy, kdy výduch zůstává v provozu bez plného výkonu výroby.
+V dílně jsou dvě linky. První vyrábí v krátkých dávkách, druhá může v té době běžet naplno. Do přehledu zapište, jak často a na jak dlouho se jejich provoz překrývá. Pokud se na třetí směně zatím počítá jen s úklidem, označte tyto časy jako plánované. Zvlášť vyznačte dobu, kdy zůstává výduch v provozu i při omezené výrobě.
 
 Při revizi zadání má být zřejmé, jak byly skutečné a navrhované hodiny použity. Pokud se plánovaný počet dávek zvýší, může se změnit časové rozložení nebo trvání souběhů, i když typ stroje zůstane stejný. Pro zpracovatele je užitečné, když nové režimy doplníte do původního přehledu a u každé verze je vidět, odkud údaje pocházejí.
 

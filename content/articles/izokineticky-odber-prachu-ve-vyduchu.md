@@ -1,4 +1,5 @@
 ---
+headingIds: {"Jak se mění rychlost plynu v průřezu potrubí":"kapitola-proc-nestaci-udaj-ze-stredu-potrubi"}
 title: "Izokinetický odběr prachu ve výduchu"
 slug: izokineticky-odber-prachu-ve-vyduchu
 excerpt: "Jak rychlost odsávání vzorku ovlivní množství prachu na filtru a proč stejný výkon ventilátoru nezaručí stejné podmínky pro odběr v celém průřezu?"
@@ -37,7 +38,7 @@ V modelovém bodě jsme zjistili rychlost 12 m/s. Vnitřní průměr otvoru je 0
 
 Obě hodnoty platí pro plyn v potrubí. Na plynoměru za chladičem se objem projeví jinak, zvlášť pokud se ze vzorku odstranila voda. K porovnání je třeba znát teplotu, absolutní tlak i vlhkost v obou místech. Princip ukazuje [výpočet vztažných podmínek](/poradna/vztazne-podminky-a-b-c-vypocet/).
 
-## Proč nestačí údaj ze středu potrubí
+## Jak se mění rychlost plynu v průřezu potrubí
 
 Představme si profil o ploše 1 m² rozdělený pro názornost na tři nestejně velké oblasti. Rychlosti jsou průměry složky kolmé k průřezu v dané oblasti.
 

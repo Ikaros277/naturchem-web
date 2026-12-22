@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Locale } from "@/lib/i18n/locales";
 import { articleOutlineMode, articleReadingCopy, type ArticleHeading } from "@/lib/article-reading";
 import styles from "./article-reading.module.css";
+import { ArticlePosition } from "./ArticlePosition";
 
 function OutlineLinks({ headings }: { headings: ArticleHeading[] }) {
   return <ol className={styles.links}>
@@ -47,6 +48,7 @@ export function ArticleReadingLayout({ locale, headings, wordCount, excerpt, sum
         <OutlineLinks headings={headings} />
       </nav>
       <OutlineDisclosure locale={locale} headings={headings} />
+      <ArticlePosition key={headings.map(h => h.id).join("/")} />
     </aside> : mode === "compact" ? <OutlineDisclosure locale={locale} headings={headings} compact /> : null}
     <article className={styles.reading} aria-labelledby="article-title">
       {excerpt ? <aside className={`article-tldr ${styles.summary}`} aria-label={summaryAria}>

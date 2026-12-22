@@ -38,9 +38,9 @@ Obsah žádosti stanoví § 4 zákona. Odborné přílohy se připravují podle 
 
 ### Co připravit k žádosti
 
-- **Investor a projektant:** vymezení zařízení, aktuální situaci areálu, popis hlavních a souvisejících činností, jejich kapacity a navrhovaný provoz.
-- **Provozní tým:** dosavadní povolení a použitelné provozní údaje, seznam vstupů a výstupů, dosavadní monitoring a obvyklé nestandardní stavy.
-- **Zpracovatelé:** posouzení použitelných závěrů o BAT, návrhy ochranných opatření a odborné přílohy podle dotčených oblastí.
+- Investor a projektant vymezí zařízení v situačním výkresu areálu a popíší hlavní i související činnosti, jejich kapacitu a plánovaný provoz.
+- Provozní tým připraví dosavadní povolení, údaje o vstupech a výstupech, výsledky monitorování a popis odchylek od běžného provozu.
+- Zpracovatelé posoudí, které závěry o BAT se na zařízení vztahují, navrhnou ochranná opatření a připraví odborné přílohy.
 
 Podle [§ 4 zákona č. 76/2002 Sb.](https://e-sbirka.gov.cz/sb/2002/76) a aktuálního formuláře ověřte, které náležitosti se vztahují k Vašemu zařízení. Připravte také obecně srozumitelné shrnutí. Úřad podle § 8 zveřejňuje zákonem určené informace; případný požadavek na ochranu konkrétního údaje je třeba věcně doložit. Kompletní technologický soubor kvůli úvodní konzultaci nemusíte posílat veřejným formulářem.
 
@@ -56,7 +56,7 @@ Při přípravě koordinujeme technické podklady, studie a návrh podmínek s p
 
 ## Příprava a zastupování
 
-V NATURCHEMu zpracujeme [žádost o integrované povolení](/sluzby/ippc-integrovana-povoleni/), potřebné odborné podklady a zajistíme dohodnuté podání či zastupování. Pro úvodní konzultaci využijeme popis zařízení, kapacity a dostupná povolení. [Napište nám, jaký záměr připravujete](/kontakt/).
+Zpracujeme [žádost o integrované povolení](/sluzby/ippc-integrovana-povoleni/) včetně odborných podkladů. Po dohodě žádost také podáme a budeme Vás při řízení zastupovat. Pro začátek nám stačí popis zařízení, údaje o kapacitě a dostupná povolení. [Napište nám, jaký záměr připravujete](/kontakt/).
 
 *Úvodní fotografie je ilustrační snímek průmyslového areálu z fototéky NATURCHEM.*
 

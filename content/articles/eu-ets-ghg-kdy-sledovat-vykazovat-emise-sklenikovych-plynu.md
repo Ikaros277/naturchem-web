@@ -39,7 +39,7 @@ Emise se u řady zařízení určují výpočtem z paliv a materiálových toků
 
 Při novém kotli, změně paliva nebo úpravě měření spotřeby se posuzuje potřeba změny plánu či povolení. Včasné vyjasnění usnadní roční výkaz i práci nezávislého ověřovatele.
 
-Pokud se v průběhu roku vyměňuje hlavní měřidlo paliva, uložte konečný stav původního měřidla a počáteční stav nového. Rozlište datum fyzické výměny a období uvedené ve fakturách. Údaje z evidencí pak lze spojit bez překryvu. Postup u případných chybějících dat řešte podle schváleného monitorovacího plánu, nikoli odhadem bez doloženého podkladu.
+Pokud se v průběhu roku vyměňuje hlavní měřidlo paliva, uložte konečný stav původního měřidla a počáteční stav nového. Rozlište datum fyzické výměny a období uvedené ve fakturách. Údaje z evidencí pak lze spojit bez překryvu. Pokud za část období údaje chybějí, použijte postup ze schváleného monitorovacího plánu a doložte, z čeho jste při náhradě údajů vycházeli.
 
 ## EU ETS a uhlíková stopa
 
@@ -49,7 +49,7 @@ Požadavek odběratele na [uhlíkovou stopu](/poradna/uhlikova-stopa-firmy-podkl
 
 ## S čím Vám pomůže NATURCHEM
 
-Připravujeme výpočty, kontrolu emisních dat a podklady k vykazování skleníkových plynů. **Nezávislé akreditované ověřování výkazů EU ETS neposkytujeme**; tuto činnost zajišťuje příslušný akreditovaný ověřovatel.
+Spočítáme emise skleníkových plynů, zkontrolujeme vstupní data a připravíme podklady pro výkaz. **Nezávislé akreditované ověřování výkazů EU ETS neposkytujeme.** S ověřením se obraťte na akreditovaného ověřovatele pro danou činnost.
 
 Více najdete u [služeb v oblasti skleníkových plynů](/sluzby/ghg-overovani/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/).
 

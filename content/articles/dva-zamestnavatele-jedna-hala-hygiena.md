@@ -23,11 +23,11 @@ Nájemní smlouva nebo vlastnictví konkrétního stroje samy nevystihují rozd�
 
 Domluvte společného příjemce provozních změn. Jestliže výrobce přesune hlučný stroj blíž k expedici, má zpráva obsahovat jeho nové umístění, očekávaný režim a dotčené směny. Dodavatel expedice zase doplní časy, kdy se jeho zaměstnanci v blízkosti stroje pohybují. Podle těchto údajů lze posoudit, jestli změna ovlivní podklady obou zaměstnavatelů.
 
-Při práci s dřívějším protokolem ověřte, koho popsaný režim zahrnoval. Protokol pro jedno místo se může hodit jako údaj o prostředí, ale pro druhou skupinu mohou být jiné trasy, úkoly či doby pobytu. Při zadání uveďte, které údaje mají firmy společné a které se předávají odděleně. Rozdělení výsledků si ujasněte ještě před termínem, aby každý zaměstnavatel dostal podklady použitelné pro své pracovníky.
+Ve starším protokolu vyhledejte, koho měření zahrnovalo. I lidé na stejném pracovišti se mohou pohybovat po jiných trasách a strávit u stroje různě dlouhou dobu. Před měřením se domluvte, které údaje mohou obě firmy sdílet a jaké výsledky potřebuje každý zaměstnavatel zvlášť.
 
 ## Výroba vedle expedice
 
-Výrobní firma řeže materiál. Dodavatel zajišťuje balení a expedici u společných vrat. Řez může zasahovat hlukem do balení, otevřená vrata zase mění podmínky u výroby. Připravte přehled pro obě skupiny.
+U společných vrat řeže jedna firma materiál a pracovníci dodavatele tam balí a expedují zboží. Při řezání jsou hluku vystaveni i lidé u balení. Otevřená vrata zase ovlivňují podmínky ve výrobě. V přehledu proto uveďte, kdy a jak dlouho pracují obě skupiny vedle sebe.
 
 | Činnost | Evidujte | Údaje poskytne |
 | --- | --- | --- |

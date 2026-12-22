@@ -1,4 +1,5 @@
 ---
+headingIds: {"Z čeho vycházet při sestavování kalendáře":"kapitola-z-ceho-kalendar-vychazet","Kdo připraví podklady a kdo hlášení odešle":"kapitola-kdo-co-drzi"}
 headingAliases:
   kapitola-ctyri-sloupce-ktere-kalendar-drzi-pohromade: kapitola-kdo-co-drzi
   kapitola-oddelte-hygienu-a-ovzdusi: kapitola-ovzdusi-a-hygiena-zvlast
@@ -28,17 +29,17 @@ topics:
   - Legislativa
 ---
 
-Kalendář se nejčastěji rozpadne ve chvíli, kdy se o týden posune odstávka a nikdo neví, ke kterému zdroji se termín váže. Zákonné lhůty tvoří jen kostru; zbytek plyne z Vašich povolení, integrovaného povolení, výzev úřadů a plánovaných změn výroby.
+Když se odstávka posune o týden, potřebujete v kalendáři rychle najít všechna měření, kterých se změna dotkne. Ke každému termínu proto připište zdroj a podklad, ze kterého lhůta vychází. Vedle zákonných lhůt počítejte s podmínkami povolení včetně integrovaného povolení, s výzvami úřadů a s plánem změn ve výrobě.
 
-## Z čeho kalendář vycházet
+## Z čeho vycházet při sestavování kalendáře
 
-Nejdřív sestavte jednu tabulku zdrojů, výduchů a pracovišť se shodným označením. Ke každému řádku připište platné rozhodnutí, poslední protokol a odpovědnou osobu. Na ni se pak věší termíny tří druhů: pevné zákonné lhůty (hlášení, ohlášení měření, žádosti), lhůty z rozhodnutí a výzev (opakované měření, doplnění podkladů, opatření z protokolu) a provozní události, které povinnost spouštějí (nová linka, změna paliva, nové pracoviště).
+Do jedné tabulky zapište zdroje, výduchy a pracoviště pod stejným označením, jaké používáte v evidenci. Ke každé položce přiřaďte platné rozhodnutí, poslední protokol a odpovědnou osobu. Rozlište lhůty dané zákonem, termíny uvedené v rozhodnutích či výzvách úřadů a události, po kterých musíte povinnosti znovu prověřit. Takovou událostí může být třeba změna paliva nebo spuštění nové linky.
 
-Měření plánujte před sezónní špičkou na reprezentativní provoz, podle surovin, směn a dostupnosti linky. Před změnou technologie posuďte povolení, studie a kategorizaci práce. Po kontrole nebo výzvě platí lhůty z doručeného dokumentu; zjištění a uložené opatření vedeme v kalendáři zvlášť. K hlášení viz [souhrnná provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) a [poplatky za znečišťování ovzduší](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).
+Termín měření domluvte před sezónní špičkou. Vyberte směnu, při které linka pracuje za obvyklých podmínek a obsluha používá běžné suroviny. Před změnou technologie posuďte povolení, studie a kategorizaci práce. Po kontrole si z doručeného dokumentu opište lhůty a ke každému zjištění přiřaďte uložené opatření. K přípravě hlášení najdete další informace v článcích o [souhrnné provozní evidenci](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) a [poplatcích za znečišťování ovzduší](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).
 
 ## Termíny pro rok 2027
 
-Lhůty, které se v roce 2027 potkávají u většiny průmyslových provozů. Do kalendáře zařaďte ty, které se týkají Vašich zdrojů.
+Z přehledu vyberte lhůty, které se vztahují na Vaše zdroje a pracoviště.
 
 | Datum nebo lhůta | Co se děje | Podrobnosti |
 | --- | --- | --- |
@@ -53,7 +54,7 @@ Lhůty, které se v roce 2027 potkávají u většiny průmyslových provozů. D
 
 U každé lhůty ověřte, od které události běží a zda se počítá v pracovních, nebo kalendářních dnech. Porovnejte příslušný předpis s doručeným rozhodnutím nebo výzvou.
 
-## Kdo co drží
+## Kdo připraví podklady a kdo hlášení odešle
 
 Ke každému úkolu připojte číslo rozhodnutí, výzvy nebo smlouvy. Uveďte, kdo připraví údaje, kdo schválí podání, kdy bude zařízení v provozu a kde najdete protokol nebo potvrzení o podání. Pokud za Vás podává hlášení externí ekolog nebo laboratoř, vyžádejte si potvrzení o odeslání.
 

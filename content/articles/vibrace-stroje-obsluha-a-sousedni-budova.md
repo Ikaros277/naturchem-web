@@ -11,7 +11,7 @@ topic: Pracovní prostředí
 topics: ["Hluk a vibrace"]
 ---
 
-Jeden stroj může vzbuzovat dotaz na vibrace u obsluhy a současně na otřesy v sousední budově. V poptávce obě otázky popište odděleně. Místo, doba, způsob přenosu a použitelné kritérium se mohou lišit, i když jde o stejný zdroj.
+Pokud obsluha stroje při práci cítí vibrace a lidé v sousední budově si stěžují na otřesy, popište v poptávce oba problémy zvlášť. Uveďte, kde a kdy se projevují. Pro posouzení expozice obsluhy a otřesů budovy se mohou lišit místa měření i kritéria hodnocení.
 
 ### Vibrace při práci
 

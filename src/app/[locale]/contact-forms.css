@@ -171,6 +171,130 @@ main.contact-page + .site-footer {
 
 .contact-form-supplements-grid > * { min-width: 0; }
 
+.contact-quick-form { position: relative; }
+.contact-quick-form[data-file-drag] {
+  outline: 2px dashed #25735b;
+  outline-offset: 6px;
+  background: #f0f8f4;
+}
+.contact-file-drop-hint {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  color: #174e3d;
+  font-weight: 750;
+  text-align: center;
+  background: rgba(240, 248, 244, .94);
+}
+.contact-file-picker { position: relative; display: block; margin-top: 6px; }
+.contact-file-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 12px;
+  min-height: 64px;
+  background: #f1f7f4;
+  border: 1.5px dashed #558a78;
+  color: #194f40;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.contact-file-action svg { flex: none; }
+.contact-file-drag-copy { font-weight: 400; }
+.contact-file-picker:hover .contact-file-action,
+.contact-file-picker:focus-within .contact-file-action {
+  background: #e4f2eb;
+  border-color: #145740;
+}
+.contact-file-picker:focus-within { outline: 3px solid #b88727; outline-offset: 3px; }
+.contact-quick-form .contact-file-picker input[type="file"] {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.contact-file-meta { display: block; margin-top: 4px; font-size: .875rem; line-height: 1.4; color: #4e6370; }
+.contact-file-count, #contact-file-total { color: #1b5845; font-weight: 650; }
+.contact-paste-hint { font-weight: 400; }
+@media (hover: none), (max-width: 640px) { .contact-paste-hint { display: none; } }
+.contact-town { position: relative; }
+.contact-town [role="listbox"] {
+  position: absolute;
+  z-index: 4;
+  width: 100%;
+  margin: 2px 0 0;
+  padding: 0;
+  border: 1px solid #bdd4cc;
+  list-style: none;
+  background: white;
+  box-shadow: var(--shadow-card);
+}
+.contact-town [role="option"] { min-height: 44px; padding: 10px 12px; cursor: pointer; }
+.contact-town [role="option"]:hover, .contact-town [aria-selected="true"] { background: #e4f2eb; color: #164937; }
+.contact-info-meta > span { display: inline-block; white-space: nowrap; }
+.contact-copy { position: relative; display: inline-block; vertical-align: middle; }
+.contact-copy button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 6px;
+  border: 0;
+  color: #215e4d;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.contact-copy .contact-billing { gap: 8px; padding: 8px 12px; background: #e8f3ee; font-weight: 650; }
+.contact-copy button:hover, .contact-copy button:focus-visible { background: #d3eae1; }
+.contact-copy-status:not(:empty) {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  padding: 4px 8px;
+  color: white;
+  background: #194f40;
+  font-size: .85rem;
+  z-index: 1;
+}
+.contact-billing + .contact-copy-status { clip-path: inset(50%); }
+.contact-copy:has(.contact-copy-failure) { display: block; white-space: normal; }
+.contact-copy-failure { display: block; max-width: 32ch; font-size: .88rem; }
+.contact-copy-failure span { display: block; user-select: all; white-space: pre-line; }
+@media (max-width: 767px) { .contact-copy button { min-width: 44px; min-height: 44px; } }
+.contact-quick-form .contact-file-list { margin: 0; padding: 0; list-style: none; }
+.contact-file-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  padding: 6px 0;
+  border-bottom: 1px solid #d7e2df;
+  overflow-wrap: anywhere;
+  font-size: .94rem;
+}
+.contact-file-list button {
+  min-height: 44px;
+  border: none;
+  background: transparent;
+  color: #1b5845;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+@media (hover: none), (max-width: 480px) { .contact-file-drag-copy { display: none; } }
+@media (scripting: none) {
+  .contact-file-action { display: none; }
+  .contact-quick-form .contact-file-picker input[type="file"] { position: static; opacity: 1; }
+}
+
 .contact-form-message-field {
   margin: 0;
   height: 100%;

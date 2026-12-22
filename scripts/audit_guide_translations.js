@@ -7,6 +7,7 @@ const folder = path.resolve(__dirname, "../src/app/[locale]/nastroje/pruvodce");
 const { choiceMenu } = load(path.join(folder, "choices.ts"));
 const { helpFor } = load(path.join(folder, "journey.ts"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
+const { customerGuidance, resultDocument } = load(path.join(folder, "customer-guidance.ts"));
 const { sources, sourceHref } = load(path.join(folder, "results.ts"));
 const { guideText, localizeGuideMenu } = load(path.resolve(__dirname, "../src/lib/i18n/duty-guide/menu.ts"));
 const dates = ["2026-12-20", "2026-12-20 → 2027", "2027-01-01", "2027-04-01", "2027-12-31"];
@@ -334,6 +335,15 @@ function inspectResult(result, id) {
   variants.add(JSON.stringify(result));
   for (const [field, value] of Object.entries(result)) {
     if (["service", "sources", "airGuide"].includes(field) || value == null) continue;
+    if (field === "authorityIndex") {
+      assert.equal(result.context[value][0], "Výzva úřadu", id);
+      continue;
+    }
+    if (field === "workplaceExample") {
+      assert.match(value.factor, /^[a-zA-Z]+$/, id);
+      assert.ok(result.context[value.index]?.[1], id);
+      continue;
+    }
     for (const text of [value].flat(3)) {
       assert.equal(typeof text, "string", id + ": unexpected field " + field);
       allCopy.add(text);
@@ -390,10 +400,26 @@ function visit(route, date) {
         assert.deepEqual(outcome.sources, state.result.sources);
         assert.equal(outcome.duties?.length, state.result.duties?.length);
         assert.equal(outcome.context?.length, state.result.context?.length);
+        const presented = state.preparationOnly ? outcome : customerGuidance(lang, state.path, outcome);
+        for (const key of ["sources", "duties", "service", "enquiry", "contactLabel"])
+          assert.deepEqual(presented[key], outcome[key], lang + " " + hash);
+        const figures = result => [result.answer, result.action, result.rule, result.offer, result.docs,
+          ...(result.context ?? []).flat()].join(" ").match(/\d+(?:[.,]\d+)?/g) ?? [];
+        const shown = figures(presented);
+        for (const figure of figures(outcome))
+          assert.ok(shown.includes(figure), lang + " " + hash + " missing " + figure);
+        if (outcome.authorityIndex !== undefined)
+          assert.equal(presented.action, outcome.context[outcome.authorityIndex][1], hash);
+        const pdf = resultDocument(lang, presented, date, [], state.year2027);
+        assert.equal(pdf.lead, presented.action);
+        assert.equal(pdf.rule, presented.rule);
+        assert.deepEqual(pdf.duties, outcome.duties);
+        assert.equal(pdf.links.length, outcome.sources.length);
+        for (const row of presented.context ?? []) assert.ok(pdf.sections.includes(row));
         return {
-          title: outcome.title, refs,
+          title: presented.title, refs,
           help: fields.flatMap(field => {
-            const value = outcome[field];
+            const value = presented[field];
             if (field === "duties" || field === "context") return (value || []).map(([title, detail]) =>
               title + ": " + detail);
             return value;

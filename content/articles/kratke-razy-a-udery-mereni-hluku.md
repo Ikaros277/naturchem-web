@@ -12,7 +12,7 @@ topics:
   - Hluk a vibrace
 ---
 
-Pokud se u lisu nebo při manipulaci s kovem ozývají výrazné krátké údery, popište je už při objednání měření. Důležité je, co je vyvolává, kdy a jak často se opakují a kde se lidé při těchto událostech pohybují. To pomůže vybrat dobu a režim, které problém skutečně zachytí.
+Ozývají se u lisu nebo při manipulaci s kovem krátké údery? Už při objednání měření nám popište, co je vyvolává, kdy a jak často se opakují a kde v tu chvíli stojí obsluha. Podle toho vybereme dobu měření.
 
 ## Záznam výrobních cyklů
 
@@ -28,7 +28,7 @@ Pojmenujte, zda se problém týká obsluhy, jiné skupiny zaměstnanců nebo oko
 
 ### Příklad: stejný lis, dvě odlišné operace
 
-Při lisování tenkého dílu je slyšet pravidelný úder při každém návratu nástroje. U druhé zakázky se ozve ráz hlavně při odkládání hotového dílu do kovové nádoby. Zapište, který děj patří k práci stroje a který k manipulaci. Pro nápravu je to zásadní rozdíl: jedna možnost míří na zařízení, druhá na způsob odkládání materiálu.
+Při lisování tenkého dílu je slyšet pravidelný úder při každém návratu nástroje. U druhé zakázky se ozve ráz hlavně při odkládání hotového dílu do kovové nádoby. Zapište, který děj patří k práci stroje a který k manipulaci. V prvním případě má smysl prověřit chod lisu. Ve druhém se zaměřte na to, jak obsluha ukládá díly do nádoby.
 
 Nechte si u výsledku vysvětlit, které výrobní cykly byly zachyceny, zda byly součástí směny a kdo se u nich běžně zdržuje. Pokud technologie v den návštěvy zpracovávala jiný výrobek a sledované údery se neopakovaly, uveďte to při interpretaci. Samotné splnění kritéria v nezatíženém režimu nemusí odpovědět na otázku, kvůli které jste měření objednali. Rozdíl mezi režimy je dobré uvést už v zadání, ať jej laboratoř může při plánování prověřit.
 

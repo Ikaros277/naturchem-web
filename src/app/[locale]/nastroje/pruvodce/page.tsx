@@ -1,4 +1,5 @@
 import "@/app/other.generated.css";
+import "./download.css";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { notFound } from "next/navigation";
 import { DutyGuide } from "./DutyGuide";

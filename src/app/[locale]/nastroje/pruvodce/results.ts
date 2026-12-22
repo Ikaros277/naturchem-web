@@ -120,6 +120,10 @@ export type Guidance = {
   duties?: [string, string][];
   dutiesTitle?: string;
   context?: [string, string][];
+  // Context rows can be localized before presentation, so identify their role
+  // without matching the translated wording.
+  workplaceExample?: { index: number; factor: string };
+  authorityIndex?: number;
   contactLabel?: string;
   enquiry?: string;
 };

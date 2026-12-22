@@ -52,7 +52,7 @@ Investor potřebuje především znát posuzovanou variantu, požadovaná opatř
 
 Úvodní konzultace umožní určit, zda se záměru týká EIA, které environmentální oblasti jsou dotčené a jak podklady časově navázat. Využijeme popis investice, situaci a dostupná vyjádření úřadů.
 
-V NATURCHEMu připravíme [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/) a [odborné přílohy](/sluzby/technicke-prilohy/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/).
+Připravíme pro Vás [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/) a [odborné přílohy](/sluzby/technicke-prilohy/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/).
 
 ### Právní a úřední zdroje
 

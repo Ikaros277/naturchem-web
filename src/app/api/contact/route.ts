@@ -19,6 +19,7 @@ const apiMessages = {
   cs: {
     requiredFields: "Vyplňte prosím povinná pole (jméno, kontakt, popis a souhlas).",
     attachmentsTooLarge: "Přílohy mohou mít dohromady maximálně 4 MB.",
+    emptyAttachment: "Odeberte prosím prázdné soubory.",
     configError: "Chyba konfigurace příjemců. Kontaktujte nás prosím e-mailem.",
     sendFailure: (email: string, phone: string) =>
       `Zprávu se nepodařilo odeslat. Napište na ${email} nebo zavolejte ${phone}.`,
@@ -50,6 +51,7 @@ const apiMessages = {
   en: {
     requiredFields: "Please fill in the required fields (name, contact, description and consent).",
     attachmentsTooLarge: "Attachments may be up to 4 MB in total.",
+    emptyAttachment: "Please remove empty files.",
     configError: "Recipient configuration error. Please contact us by email.",
     sendFailure: (email: string, phone: string) =>
       `We could not send the message. Email ${email} or call ${phone}.`,
@@ -81,6 +83,7 @@ const apiMessages = {
   de: {
     requiredFields: "Bitte füllen Sie die Pflichtfelder aus (Name, Kontakt, Beschreibung und Einwilligung).",
     attachmentsTooLarge: "Anhänge dürfen insgesamt höchstens 4 MB groß sein.",
+    emptyAttachment: "Bitte entfernen Sie leere Dateien.",
     configError: "Fehler bei der Empfängerkonfiguration. Bitte kontaktieren Sie uns per E-Mail.",
     sendFailure: (email: string, phone: string) =>
       `Die Nachricht konnte nicht gesendet werden. E-Mail ${email} oder Anruf ${phone}.`,

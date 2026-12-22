@@ -38,7 +38,7 @@ Poměr nového objemu k původnímu pro vlhký plyn vychází:
 
 **k(B) = (100 / 101,325) × (273,15 / 423,15) ≈ 0,637075.**
 
-Pro suchý plyn zbývá 90 % objemu: k(A) = k(B) × 0,90 ≈ 0,573367. Jde o výpočetní základ. Plyn v potrubí kvůli tomu fyzicky nechladíme na nulu. Do vzorce patří objemový podíl páry ve vlhkém plynu, nikoli relativní vlhkost vzduchu z vlhkoměru.
+Pro suchý plyn zbývá 90 % objemu: k(A) = k(B) × 0,90 ≈ 0,573367. Teplota 0 °C je v tomto výpočtu vztažnou hodnotou. Do vzorce dosaďte objemový podíl vodní páry ve vlhkém plynu. Údaj o relativní vlhkosti z vlhkoměru nelze dosadit přímo.
 
 Průtok násobíme faktorem k, koncentraci jím dělíme. Výsledky před případnou korekcí na kyslík:
 

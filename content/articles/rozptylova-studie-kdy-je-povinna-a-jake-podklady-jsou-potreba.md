@@ -21,7 +21,7 @@ Rozptylová studie výpočtem posuzuje, jak se emise z technologie, dopravy nebo
 
 ## Kdy se studie vyžaduje
 
-U vyjmenovaného zdroje začněte kódem v příloze č. 2 zákona č. 201/2012 Sb. a označením ve **sloupci A**. Podle [§ 11 odst. 8](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se pak řeší příslušné řízení a látky s imisním limitem podle bodů 1 až 3 přílohy č. 1. U změny povolení je důležité, zda roste projektovaný výkon, kapacita nebo emise. Od 1. ledna 2027 se mění označení podkladu pro povolení záměru na **vyjádření**; u rozpracovaných věcí prověřte čl. LXIX [novely č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215). Pojmy pro čtení výsledků vysvětluje přehled [rozdílu mezi emisemi a imisemi](/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/).
+U vyjmenovaného zdroje začněte kódem v příloze č. 2 zákona č. 201/2012 Sb. a označením ve **sloupci A**. Podle [§ 11 odst. 8](https://mze.gov.cz/public/portal/mze/legislativa/vap77678-10164) se pak řeší příslušné řízení a látky s imisním limitem podle bodů 1 až 3 přílohy č. 1. Při změně povolení ověřte, zda roste projektovaný výkon, kapacita nebo emise. Od 1. ledna 2027 se mění označení podkladu pro povolení záměru na **vyjádření**; u rozpracovaných věcí prověřte čl. LXIX [novely č. 215/2026 Sb.](https://e-sbirka.gov.cz/sb/2026/215). Pojmy pro čtení výsledků vysvětluje přehled [rozdílu mezi emisemi a imisemi](/poradna/emise-vs-imise-proc-provozovatel-resi-oboji/).
 
 Příklady výjimek podle § 11 odst. 8:
 
@@ -51,7 +51,7 @@ Posouzení připravené během projektu umožní porovnat varianty umístění n
 
 ## Jaký výsledek dostanete
 
-Studie vysvětlí posuzovaný provoz a jeho vliv, uvede závěry a případná potřebná opatření. Pro provozovatele je důležité znát podmínky, ze kterých závěr vychází: například rozsah výroby, provozní dobu nebo způsob omezení prašnosti.
+V závěru studie najdete hodnocení vlivu provozu na okolí a případná opatření. Porovnejte rozsah výroby, provozní dobu a způsob omezení prašnosti, se kterými zpracovatel počítal, s tím, jak chcete zařízení provozovat.
 
 Zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) a podle potřeby navazující odborné podklady. Pro úvodní posouzení využijeme popis záměru, situaci areálu a požadavek úřadu, pokud je již k dispozici. [Kontaktujte nás](/kontakt/).
 

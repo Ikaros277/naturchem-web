@@ -47,7 +47,7 @@ U návazných výrobních operací, oddělených ploch nebo různých druhů tec
 
 Pro provozovatele je nejvhodnějším okamžikem příprava rozšíření výroby. Lze tak zjistit, zda se má měnit povolení a zda budou potřebné odborné podklady.
 
-V NATURCHEMu posoudíme zařazení zdrojů a připravíme [odborný posudek](/sluzby/odborne-posudky/) či navazující dokumentaci. [Pro konzultaci nám pošlete popis stávajících a plánovaných zařízení](/kontakt/).
+Posoudíme, jak se na Vaše zařízení vztahují pravidla sčítání. Podle výsledku připravíme [odborný posudek](/sluzby/odborne-posudky/) či navazující dokumentaci. [Pro konzultaci nám pošlete popis stávajících a plánovaných zařízení](/kontakt/).
 
 ### Právní a metodické podklady
 

@@ -11,11 +11,11 @@ topics: ["Provozní praxe pro ekology"]
 heroImage: "/uploads/poradna-2026/emisni-limit.webp"
 ---
 
-Nevyhovující výsledek měření vyžaduje vyjasnění příčiny a včasné řešení provozních povinností. Rozhodující jsou příslušné předpisy, platné povolení a skutečný stav zařízení. Objednávka dalšího měření sama neřeší ochranu ovzduší během trvání problému.
+Pokud měření prokázalo překročení emisního limitu, zjistěte, které zařízení a která látka jsou v protokolu uvedeny. V povolení a příslušných předpisech ověřte, jak máte do odstranění závady postupovat. S prověřením příčiny nečekejte na další měření.
 
 ## Co výsledek znamená
 
-Protokol má určit posouzený zdroj, látku, použitelný limit a závěr. Důležité jsou provozní a referenční podmínky. Případnou nejasnost vysvětlí autorizovaná osoba; současně musí provozovatel řešit skutečné podmínky zdroje.
+V protokolu porovnejte použitý limit s výsledkem pro daný zdroj a látku. Zkontrolujte provozní podmínky při měření i vztažné podmínky, na které je výsledek přepočten. Pokud Vám některý údaj není jasný, požádejte o vysvětlení autorizovanou osobu, která měření provedla.
 
 Pokud protokol uvádí naměřený i referenční obsah kyslíku, můžete si orientačně ověřit [přepočet koncentrace na referenční O₂](/nastroje/prepocet-o2/).
 
@@ -40,7 +40,7 @@ Tato lhůta není univerzální lhůtou pro každé překročení. Zařízení p
 | Odlišný provozní režim | Vyjasnění povolených podmínek |
 | Zásah do technologie | Potřeba technické úpravy a případně změny povolení |
 
-Technické zásahy zajišťuje odpovědný servis a odborníci podle povahy zařízení. Opatření má odstranit příčinu a respektovat ostatní bezpečnostní požadavky.
+Úpravu zařízení svěřte servisu nebo odborníkovi na daný typ zařízení. Při výběru opatření ověřte, zda odstraní příčinu potíží a zachová bezpečnost provozu.
 
 Při podezření na poruchu filtrace je pro rozhodnutí užitečný čas posledního běžného chodu, záznamy obsluhy a informace o výrobě v době závady. Servis tak může rozlišit problém odlučovače od změny technologie nebo materiálu. Schéma výduchů a označení zdroje z povolení pomohou přiřadit výsledek ke správné části linky. Než se sjedná kontrolní měření, stanovte podle příslušných podmínek, v jakém případě lze zařízení po zásahu znovu provozovat.
 
@@ -48,9 +48,9 @@ Při podezření na poruchu filtrace je pro rozhodnutí užitečný čas posledn
 
 Po nápravě může být potřeba ověřit splnění emisních požadavků. Rozsah a termín se určí podle právního režimu, povolení a případného požadavku úřadu. U jednorázového měření se dodrží také příslušné ohlášení.
 
-Původní protokol, záznamy o závadě a nápravě je důležité uchovat. Navazující výsledek má být přiřaditelný ke stejnému zdroji a provedené změně.
+K původnímu protokolu přiložte záznam o závadě a její opravě. U navazujícího měření uveďte stejné označení zdroje a popište, co se od prvního měření změnilo.
 
-U NATURCHEMu zajistíme [autorizované měření emisí](/sluzby/mereni-emisi/) a posoudíme návaznost odborných podkladů podle konkrétní situace.
+Projdeme s Vámi protokol a podmínky povolení. Pokud potřebujete po úpravě provozu ověřit výsledek, provedeme [autorizované měření emisí](/sluzby/mereni-emisi/).
 
 [Posoudit výsledek a potřebné ověření](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 

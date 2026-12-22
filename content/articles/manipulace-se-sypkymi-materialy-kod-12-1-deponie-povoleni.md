@@ -41,7 +41,7 @@ U již existujícího zdroje nově zařazeného mezi vyjmenované mohou platit o
 | Plocha stavební firmy | Stálý areál a staveniště podle stavebního zákona |
 | Starší povolení | Rozsah skutečně povolených činností |
 
-Návaznost na jiné kódy přílohy č. 2 se posuzuje před přípravou nové žádosti. Zákonné povinnosti vycházejí z příslušného zařazení a rozhodnutí, nikoli z názvu plochy v interní evidenci. Související povinnosti: [Minimální vzdálenosti zdrojů: prach a zápach](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
+Před přípravou žádosti ověřte, zda činnost na ploše nespadá i pod další kódy přílohy č. 2. Při určování povinností vycházejte ze zařazení zdroje a z podmínek rozhodnutí. K umístění plochy viz [Minimální vzdálenosti zdrojů: prach a zápach](/poradna/institut-minimalni-vzdalenosti-ochrana-ovzdusi/).
 
 ## Prašnost při běžném provozu
 

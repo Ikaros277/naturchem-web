@@ -12,13 +12,13 @@ heroImage: "/uploads/chatgpt-image-16.-6.-2026-12_34_52.webp"
 updatedAt: "2026-11-19"
 ---
 
-Při přípravě rozptylové studie nebo emisní bilance se mohou používat nové odborné podklady. Projekt ARAMIS zveřejňuje výsledky výzkumu kvality ovzduší, zdrojů a emisí. Pro provozovatele je důležité jejich konkrétní využití a vztah k platným povinnostem.
+Kolik prachu vznikne při drcení stavební suti a jak se výsledek změní po zavedení opatření proti prašnosti? Při přípravě emisní bilance nebo rozptylové studie může zpracovatel využít výsledky výzkumného projektu ARAMIS.
 
 ## Co ARAMIS řeší
 
-Oficiální přehled výsledků zahrnuje mimo jiné emisní faktory pro recyklační linky stavebních hmot, emise ze staveb a podklady pro hodnocení zdrojů znečišťování. Jde o odborné výstupy výzkumného projektu.
+Projekt zveřejnil například emisní faktory pro recyklační linky stavebních hmot, údaje o emisích ze staveb a podklady pro hodnocení zdrojů znečišťování.
 
-Jejich existence sama nezavádí novou povinnost každému podniku. Závazné požadavky vycházejí z právních předpisů a příslušných rozhodnutí. Použitelnost výzkumného výsledku pro konkrétní účel posoudí zpracovatel.
+Zpracovatel nejprve porovná technologii a podmínky popsané ve výzkumu s Vaším provozem. Zveřejněním výsledků výzkumu firmám žádné nové povinnosti nevznikají. Závazné požadavky na provoz najdete v právních předpisech a rozhodnutích úřadů.
 
 ## Kdy to může být pro firmu užitečné
 
@@ -29,7 +29,7 @@ Jejich existence sama nezavádí novou povinnost každému podniku. Závazné po
 | Plošné a fugitivní zdroje | Odůvodnění emisních vstupů |
 | Porovnání opatření | Vyhodnocení vlivu odpovídajících provozních změn |
 
-Firma získává podklad pro rozhodování o záměru, nikoli povinnost osvojit si výzkumný výpočet.
+Při porovnávání variant si od zpracovatele nechte vysvětlit, které činnosti přispívají k prašnosti nejvíce a jak se jejich vliv změní po navrženém opatření.
 
 ### Porovnání opatření na recyklační lince
 

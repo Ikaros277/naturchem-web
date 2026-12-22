@@ -33,7 +33,7 @@ Jednorázové měření emisí se podle § 6 odst. 7 zákona č. 201/2012 Sb. za
 
 ## Kdo za co odpovídá
 
-| Úkol | Obvykle zajišťuje | Doklad |
+| Úkol | Kdo má úkol obvykle na starosti | Doklad |
 | --- | --- | --- |
 | Rozsah měření podle povolení a provozního řádu | Provozovatel, ekolog | Povolení, přehled zdrojů a výduchů |
 | Ohlášení termínu v ISPOP | Provozovatel nebo zmocněnec | Potvrzení podání |

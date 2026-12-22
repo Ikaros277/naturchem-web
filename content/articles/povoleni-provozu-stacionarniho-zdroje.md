@@ -13,7 +13,7 @@ heroImage: "/uploads/chatgpt-image-7.-8.-2026-13_58_55-2-.webp"
 updatedAt: "2026-11-19"
 ---
 
-Při povolování technologie může firma potřebovat odborný posudek, [rozptylovou studii](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/), provozní řád nebo zpracování žádosti. Cena závisí na skutečně potřebném rozsahu. U NATURCHEMu ji stanovujeme individuální nabídkou po posouzení záměru.
+K žádosti o povolení provozu můžete potřebovat odborný posudek, [rozptylovou studii](/poradna/rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba/) nebo provozní řád. Jakmile projdeme popis technologie a zjistíme, které podklady už máte, připravíme Vám cenovou nabídku na zbývající práce i na zpracování žádosti.
 
 ## Které podklady můžete potřebovat
 
@@ -52,7 +52,7 @@ Cena odborné služby je oddělená od případných správních poplatků. Jeji
 
 Předběžné vymezení lze často udělat již při výběru technologie. Pomůže dostupný technický list, místo realizace a stručný popis provozu. Konkrétní cenu Vám připravíme podle dohodnutého rozsahu.
 
-Zajišťujeme [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/), [provozní řády](/sluzby/provozni-rady/) i [povolení provozu](/sluzby/povoleni-provozu/).
+Zpracujeme [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/), [provozní řády](/sluzby/provozni-rady/) a připravíme žádost o [povolení provozu](/sluzby/povoleni-provozu/).
 
 [Poptat cenu podkladů pro Váš zdroj](/kontakt/?service=Povolen%C3%AD%20provozu#poptavkovy-formular).
 

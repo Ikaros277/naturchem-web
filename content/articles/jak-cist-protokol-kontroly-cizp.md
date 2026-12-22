@@ -30,7 +30,7 @@ topics:
   - Provozní praxe pro ekology
 ---
 
-Na námitky proti zjištěním z kontroly ČIŽP máte **15 dnů od doručení protokolu**, pokud protokol nestanoví lhůtu delší (§ 13 kontrolního řádu). Počítá se doručení, ne datum na protokolu. Protokol zachycuje, co inspekce zjistila a z čeho vycházela; případnou sankci řeší samostatné správní řízení. Průběh kontroly popisuje článek [Kontrola ČIŽP](/poradna/kontrola-cizp-ovzdusi/).
+Na námitky proti zjištěním z kontroly ČIŽP máte **15 dnů od doručení protokolu**, pokud protokol nestanoví lhůtu delší (§ 13 kontrolního řádu). K protokolu si proto uložte i doklad o doručení. Protokol zachycuje, co inspekce zjistila a z čeho vycházela; případnou sankci řeší samostatné správní řízení. Průběh kontroly popisuje článek [Kontrola ČIŽP](/poradna/kontrola-cizp-ovzdusi/).
 
 ## Co protokol obsahuje
 
@@ -69,10 +69,10 @@ K námitce přiložte doklad, který zjištění vyvrací nebo upřesňuje: vý�
 
 ## Náprava a další povinnosti
 
-Námitky běží vedle nápravy skutečného stavu. Požádá-li kontrolující, podáte podle § 10 odst. 2 kontrolního řádu ve stanovené lhůtě písemnou zprávu o odstranění nebo prevenci nedostatků. U každého zjištění proto rozhodněte, do které linie patří:
+I když podáte námitky, věnujte se souběžně nápravě zjištěných nedostatků. Pokud Vás o to kontrolující požádá, musíte podle § 10 odst. 2 kontrolního řádu ve stanovené lhůtě písemně uvést, jak jste nedostatky odstranili nebo jak jim předejdete.
 
-- **Spor o zjištění:** protokol popisuje stav, který neodpovídá skutečnosti, nebo vychází ze zastaralého podkladu.
-- **Náprava:** zjištění je důvodné. Opravte evidenci, doplňte provozní řád, zajistěte servis filtrace nebo [měření emisí](/sluzby/mereni-emisi/).
+- Pokud protokol popisuje stav, který neodpovídá skutečnosti, uveďte v námitkách, v čem se liší. Vychází-li ze starého podkladu, přiložte aktuální verzi.
+- Pokud jste nedostatek potvrdili, podle jeho povahy opravte evidenci, doplňte provozní řád, objednejte servis filtrace nebo [měření emisí](/sluzby/mereni-emisi/).
 
 Pokud zjištění vychází z poruchy nebo překročení limitu, navazuje [postup po nevyhovujícím měření](/poradna/prekroceni-emisniho-limitu-dalsi-postup/). Který úřad za co odpovídá, shrnuje přehled [KHS, ČIŽP a krajský úřad: kdo co řeší](/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/).
 

@@ -9,7 +9,7 @@ topic: Emise
 topics: ["Technická knihovna"]
 ---
 
-Při roční uzávěrce lakovny se může stát, že podle bilance uniká do haly a okolí víc rozpouštědel než před rokem, ačkoli se nezměnila spotřeba barev ani odsávání. Než začnete hledat netěsnost v kabině, podívejte se na jednotku u hodnoty převzaté z měření. Důležité je jediné písmeno: **C**.
+Při roční uzávěrce lakovny se může stát, že podle bilance uniká do haly a okolí víc rozpouštědel než před rokem, ačkoli se nezměnila spotřeba barev ani odsávání. Než začnete hledat netěsnost v kabině, podívejte se na jednotku u hodnoty převzaté z měření. Je-li v protokolu uvedeno **mg C/m³**, udává výsledek hmotnost organicky vázaného uhlíku v metru krychlovém plynu.
 
 ## Jeden řádek protokolu, dvě různé hmotnosti
 
@@ -18,7 +18,7 @@ Při roční uzávěrce lakovny se může stát, že podle bilance uniká do hal
 | TOC 40 mg C/m³ | Hmotnost organicky vázaného uhlíku v objemu plynu |
 | Průtok 5 000 m³/h | Stejný stav plynu a stejný časový úsek jako u koncentrace |
 | Hmotnostní tok 200 g C/h | 40 × 5 000 / 1 000, stále v uhlíku |
-| Provoz 1 000 h za rok | Údaj z evidence lakovny, nikoli doba odběru |
+| Provoz 1 000 h za rok | Celková doba provozu podle evidence lakovny |
 
 Pro jediný ustálený režim vychází 200 × 1 000 / 1 000 = **200 kg C za rok**. Pokud kabina střídá lakování, odvětrání a sušení s různými průtoky, použijte pro každý reprezentativní režim jeho tok a počet hodin. Prostým vynásobením průměrného průtoku průměrnou koncentrací by se vazba mezi oběma údaji ztratila.
 
@@ -28,7 +28,7 @@ Plamenoionizační detektor (FID) měří elektrický proud vznikající při io
 
 Představme si nejdřív samostatné odvětrání čistého ethanolu C₂H₆O. Jeden mol váží přibližně 46,07 g, z toho uhlík tvoří 24,02 g. Pokud už výsledek po zohlednění odezvy odpovídá skutečné hmotnosti uhlíku v ethanolu, pak 200 kg C představuje **200 × 46,07 / 24,02 ≈ 383,6 kg ethanolu**.
 
-To je chemický poměr, nikoli kalibrační faktor přístroje. U směsi byste potřebovali znát složení toho, co skutečně odchází výduchem. Údaje z bezpečnostního listu kapalné barvy mohou být pro tento účel zavádějící. Složky se odpařují různě rychle a část může odcházet jiným výduchem.
+Poměr vychází z chemického složení látky. Jako kalibrační faktor přístroje ho použít nelze. U směsi byste potřebovali znát složení toho, co skutečně odchází výduchem. Údaje z bezpečnostního listu kapalné barvy mohou být pro tento účel zavádějící. Složky se odpařují různě rychle a část může odcházet jiným výduchem.
 
 Pro přepočet podle [§ 12 odst. 4 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2012/415) se vychází ze složení měřených emisí. **Je-li neznámé, vydělí se údaj TOC hodnotou 0,8.** Pro naši modelovou směs tedy do výstupu O1 vstupuje 200 / 0,8 = **250 kg VOC**. Pokud už protokol obsahuje přepočtený tok VOC, znovu jej nedělte. U limitu vyjádřeného v mg C/m³ ponechte pro porovnání údaj v uhlíku.
 

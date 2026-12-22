@@ -15,7 +15,7 @@ updatedAt: "2026-11-19"
 
 ## Co se u osvětlení hodnotí
 
-Osvětlenost vyjadřuje množství světla dopadajícího na posuzovanou plochu a uvádí se v luxech. Při práci je důležité také rozložení světla a příslušné další parametry. Požadavky závisejí na zrakovém úkolu.
+Osvětlenost udává, kolik světelného toku dopadá na jednotku plochy. Měří se v luxech. U pracovního stolu se hodnotí i to, jak rovnoměrně je plocha osvětlená. Další požadavky se liší podle toho, jaký detail potřebuje pracovník při práci vidět.
 
 Právní rámec tvoří zejména § 45 až § 45c nařízení vlády č. 361/2007 Sb. Předpis odkazuje na technické normy pro jednotlivé požadavky a ověření. Konkrétní hodnotu proto nelze zvolit pouze podle obecného označení „hala“.
 
@@ -51,7 +51,7 @@ Pokud lidé mají problém hlavně při kontrole výrobků ve druhé směně, uv
 
 Pokud ověřujete nové osvětlení pro užívání stavby, připravte vedle protokolu také dokumentaci skutečně instalovaných svítidel a podmínky úřadu. Související [pravidla ověřování elektrického osvětlení při kolaudaci](/poradna/mereni-osvetleni-pracoviste-khs-kolaudace/) vysvětlují, kdy lze místo měření využít doloženou shodu s návrhem.
 
-U NATURCHEMu zajistíme [měření osvětlení pracoviště](/sluzby/mereni-osvetleni/). Pro první posouzení stačí popsat problém a činnosti v dotčené části provozu.
+Popište nám, při které práci a na jakém místě mají zaměstnanci potíže. Podle toho vybereme místa pro [měření osvětlení pracoviště](/sluzby/mereni-osvetleni/).
 
 [Posoudit osvětlení pracoviště](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
 

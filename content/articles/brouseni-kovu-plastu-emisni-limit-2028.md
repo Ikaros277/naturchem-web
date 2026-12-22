@@ -46,6 +46,6 @@ Podle údajů o technologii, povolení a dostupných protokolů s Vámi proberem
 
 ## Zdroje
 
-- [Zákon č. 201/2012 Sb. — zařazení zdroje podle přílohy č. 2, kód 4.13](https://e-sbirka.gov.cz/sb/2012/201).
-- [Vyhláška č. 398/2025 Sb. — čl. I bod 63; limit podle přílohy č. 8 části II bodu 3.8.3 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_63).
-- [Vyhláška č. 415/2012 Sb. — § 3 odst. 1, 3 a 6, zjišťování úrovně znečišťování](https://e-sbirka.gov.cz/sb/2012/415/2026-07-01#par_3).
+- [Zákon č. 201/2012 Sb. – zařazení zdroje podle přílohy č. 2, kód 4.13](https://e-sbirka.gov.cz/sb/2012/201).
+- [Vyhláška č. 398/2025 Sb. – čl. I bod 63; limit podle přílohy č. 8 části II bodu 3.8.3 vyhlášky č. 415/2012 Sb.](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_63).
+- [Vyhláška č. 415/2012 Sb. – § 3 odst. 1, 3 a 6, zjišťování úrovně znečišťování](https://e-sbirka.gov.cz/sb/2012/415/2026-07-01#par_3).

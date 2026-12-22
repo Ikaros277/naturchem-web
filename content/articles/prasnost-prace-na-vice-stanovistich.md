@@ -13,7 +13,7 @@ topics:
   - Pracovní prostředí
 ---
 
-Chodí-li zaměstnanec během směny mezi mícháním, balením a skladem, zakreslete jeho trasu a uveďte dobu v jednotlivých místech. Údaj o prachu u jednoho stroje pomůže pochopit stav v daném místě. Pro posouzení práce je důležité, jakým činnostem je člověk skutečně vystaven.
+Když zaměstnanec během směny přechází mezi mícháním, balením a skladem, zakreslete jeho trasu. U každé zastávky uveďte, co tam dělá a kolik času tam tráví. Laboratoř tak může posoudit, kterou část směny vystihuje dřívější měření prachu u konkrétního stroje.
 
 ## Tři místa v jedné směně
 

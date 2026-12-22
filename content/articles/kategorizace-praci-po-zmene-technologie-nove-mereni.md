@@ -39,7 +39,7 @@ Změna může expozici zvýšit i snížit. Například zakrytování a nové od
 
 Podstatné je, co protokol popisuje a zda jsou podmínky srovnatelné. Hodnotí se technologie, materiály, pracovní činnosti, doba expozice i ochranná opatření.
 
-Stáří dokumentu samo o sobě neurčuje jeho použitelnost pro každou situaci. Novější protokol z jiného režimu může být méně vhodný než starší výsledek pro nezměněnou práci. Současně je nutné respektovat případné stanovené požadavky na opakovaná měření.
+Starší protokol může dobře vystihovat práci, která se od měření nezměnila. U novějšího protokolu z jiné směny si ověřte, zda obsluha pracovala ve srovnatelných podmínkách. V obou případech dodržte případné požadavky na opakovaná měření.
 
 ## Jak předejít zbytečnému rozsahu měření
 
@@ -51,7 +51,7 @@ Rozhodnutí o rozsahu musí být věcně odůvodněné. Protokoly mají popisova
 
 Výsledek může ovlivnit ochranné prostředky, informování zaměstnanců, pracovní režim a podklady pracovnělékařských služeb. Je proto vhodné zapojit odpovědné osoby už při přípravě změny.
 
-U NATURCHEMu zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pro první vyhodnocení využijeme dosavadní protokoly a stručný popis změny.
+Pošlete nám dosavadní protokoly a krátce popište, co se na pracovišti změnilo. Posoudíme, které výsledky můžete dál použít a v jakém rozsahu doporučujeme nové [měření pracovního prostředí](/sluzby/pracovni-prostredi/).
 
 [Posoudit potřebu nového měření](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

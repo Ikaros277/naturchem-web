@@ -32,7 +32,7 @@ Pro běžný provoz jsou důležité zejména povolené druhy odpadů, kapacita,
 | EIA | Posouzení záměru podle jeho charakteru, kapacity a zákonného zařazení |
 | IPPC | Integrované povolení u činností a kapacit stanovených zákonem |
 
-**Povolení podle odpadového zákona nemusí pokrýt všechny související požadavky.** U zařízení v režimu IPPC se naopak řada podmínek soustředí do integrovaného povolení. Rozsah je nutné určit podle skutečného provozu, nikoli pouze podle jeho obchodního názvu.
+**Povolení podle odpadového zákona nemusí pokrýt všechny související požadavky.** Sepište činnosti, které v zařízení skutečně probíhají, a u každé ověřte, které rozhodnutí ji upravuje. U zařízení v režimu IPPC najdete řadu podmínek přímo v integrovaném povolení.
 
 ## Zápach, prach a stížnosti okolí
 

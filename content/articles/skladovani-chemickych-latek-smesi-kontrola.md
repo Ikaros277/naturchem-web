@@ -13,7 +13,7 @@ topics: ["Chemická legislativa"]
 updatedAt: "2026-11-19"
 ---
 
-Ve skladu chemických výrobků se mohou potkávat požadavky na ochranu zdraví, požární bezpečnost i ochranu vod. Provozovatel potřebuje znát nebezpečné vlastnosti látek, jejich maximální množství a podmínky, pro které byl sklad navržen. Podle toho se určí potřebná technická opatření a dokumentace.
+Ve skladu chemických výrobků zjistěte, jaké nebezpečné vlastnosti mají jednotlivé látky a kolik jich může být ve skladu najednou. Porovnejte tato množství s podmínkami, pro které byl sklad navržen. Podle výsledku prověřte opatření na ochranu zdraví, požární bezpečnost a ochranu vod.
 
 ## Co rozhoduje o požadavcích na sklad
 
@@ -42,9 +42,9 @@ U akutně toxických látek a směsí kategorie 1 nebo 2 stanoví § 44a zákona
 
 Podle § 39 vodního zákona musí každý, kdo zachází se závadnými látkami, přijmout přiměřená opatření proti jejich vniknutí do povrchových nebo podzemních vod. Konkrétní rozsah povinností závisí na charakteru a rozsahu nakládání.
 
-Záchytná vana, nepropustná podlaha nebo havarijní jímka se volí podle skutečného skladu. Zvlášť důležité je, kam vedou podlahové vpusti a jak je řešeno místo vykládky či přečerpávání.
+Než vyberete záchytnou vanu, nepropustnou podlahu nebo havarijní jímku, projděte si cestu, kterou by se rozlitá kapalina mohla dostat ze skladu. Ověřte, kam vedou podlahové vpusti a kde se látky vykládají nebo přečerpávají.
 
-Při splnění zákonných podmínek se zpracovává havarijní plán a zajišťují příslušné kontroly či zkoušky těsnosti. Povinnost havarijního plánu se neposuzuje pouze podle toho, zda firma své výrobky označuje jako „chemii“.
+Podle toho, s jakými látkami a jakým způsobem nakládáte, ověřte, zda musíte zpracovat havarijní plán, provádět kontroly nebo nechat přezkoušet těsnost zařízení.
 
 ## Množství látek v celém objektu
 

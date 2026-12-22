@@ -36,7 +36,7 @@ Vyjmenovaný zdroj potřebuje povolení provozu. To určuje konkrétní emisní,
 | Provozní evidence | Jak probíhala výroba, spotřeby a předepsané kontroly |
 | Provozní řád | Jaké závazné podmínky a provozní opatření se mají dodržovat |
 
-Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. U lakovny s více odtahy je důležité správně určit jejich vztah k jednotlivým částem výroby. Jak evidovat spotřebu různých směsí a čištění popisuje přehled [roční bilance rozpouštědel v lakovně](/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/).
+Rozsah měření i bilance se řídí konkrétní technologií a právními podmínkami. Máte-li v lakovně několik odtahů, vyznačte ve schématu, ze kterých částí výroby každý z nich odvádí vzduch. Jak evidovat spotřebu různých směsí a čištění popisuje přehled [roční bilance rozpouštědel v lakovně](/poradna/rocni-bilance-rozpoustedel-lakovna-podklady/).
 
 ## Co řeší filtrace
 
@@ -52,7 +52,7 @@ Nový box, jiná nátěrová hmota nebo delší provoz mohou změnit spotřebu r
 
 Změna může mít dopad také na expozici zaměstnanců chemickým látkám. Ochrana pracovního prostředí se posuzuje podle jiných pravidel než emise do venkovního ovzduší.
 
-V NATURCHEMu zajistíme [měření emisí](/sluzby/mereni-emisi/) a podklady pro [povolení provozu](/sluzby/povoleni-provozu/). [Probereme s Vámi Vaši lakovnu](/kontakt/).
+Pro lakovny provádíme [měření emisí](/sluzby/mereni-emisi/) a připravujeme podklady pro [povolení provozu](/sluzby/povoleni-provozu/). [Napište nám, jaké nátěrové hmoty používáte](/kontakt/).
 
 ### Právní podklady
 

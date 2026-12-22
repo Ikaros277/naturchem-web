@@ -25,7 +25,7 @@ Emisní limit stanoví požadavek na zdroj. Imisní limit se vztahuje ke kvalit�
 
 ## Co musí řešit provozovatel
 
-Podle druhu zdroje a podmínek povolení zajišťuje předepsané zjišťování emisí, provozní opatření a evidenci. Při přípravě nebo změně záměru může být potřeba doložit také dopad na okolní ovzduší.
+Podle druhu zdroje a podmínek povolení určíte, jak máte zjišťovat emise, která provozní opatření musíte dodržovat a co zapisovat do evidence. Při přípravě nebo změně záměru můžete potřebovat také podklady o vlivu provozu na okolní ovzduší.
 
 Splnění emisního limitu a posouzení imisního příspěvku jsou odlišné závěry. Nový zdroj může vyžadovat obě hodnocení současně.
 
@@ -45,7 +45,7 @@ Pokud někdo upozorní na prach u budovy, poznamenejte místo, čas a souběžn�
 
 **Změníte polohu výduchu.** I při stejných emisích se může změnit jejich šíření. Je vhodné posoudit dopad na původní studii a povolení.
 
-**Rozšiřujete recyklační plochu.** Důležité mohou být manipulace, doprava a plošná prašnost, nejen jednotlivý komín.
+Při rozšíření recyklační plochy prověřte, kolik prachu se může uvolnit při manipulaci s materiálem, při jízdě vozidel i ze samotné plochy.
 
 **Zdroj funguje jen krátce.** Vedle ročních údajů mohou být významné krátkodobé koncentrace. Posouzení vychází z příslušných ukazatelů.
 

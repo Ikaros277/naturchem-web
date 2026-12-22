@@ -18,7 +18,7 @@ Cena hlukové studie u nás začíná orientačně na **5 000 Kč bez DPH**. U v
 | --- | ---: | --- |
 | Malý | 5 000–15 000 Kč | Jedna venkovní jednotka s určeným umístěním a dostupnými údaji výrobce. |
 | Střední | 15 000–25 000 Kč | Několik zařízení v jednom provozu, například vzduchotechnika a chlazení. |
-| Komplexní | Od 25 000 Kč až po vyšší desítky tisíc Kč | Výrobní areál s více zdroji, obslužnou dopravou a několika variantami provozu. |
+| Velký | Od 25 000 Kč až po vyšší desítky tisíc Kč | Výrobní areál s více zdroji, obslužnou dopravou a několika variantami provozu. |
 
 Při nacenění posuzujeme počet zdrojů hluku, jejich umístění vůči okolní zástavbě a provozní dobu. Výpočet se může rozšířit o noční provoz, souběh zařízení nebo srovnání více umístění. Když potřebujeme doplnit akustické údaje měřením, domluvíme s Vámi i rozsah měření.
 
@@ -34,20 +34,20 @@ Pokud řešíte požadavek úřadu nebo krajské hygienické stanice (KHS), při
 
 ## Porovnání rozsahu nabídek
 
-Při porovnání nabídek pomůže přehled položek, které jsou v ceně:
+Položte si u každé nabídky tři otázky:
 
-- **Výpočet:** které zdroje, denní a noční režimy a varianty studie zahrnuje.
-- **Práce na místě:** zda cena zahrnuje prohlídku nebo měření a jaký výstup z měření dostanete.
-- **Výstup a termín:** v jaké podobě studii dostanete a kdy, případně jak se nacení přepočet při změně projektu.
+- Se kterými zdroji hluku, denními a nočními režimy a variantami provozu bude zpracovatel počítat?
+- Zahrnuje cena prohlídku místa nebo měření? Jaký doklad z měření dostanete?
+- Kdy a v jaké podobě studii dostanete? Kolik bude stát přepočet, pokud se projekt změní?
 
 ## Podklady pro kalkulaci
 
-Pro první kalkulaci nám pomohou tyto podklady:
+Pro první odhad ceny nám pošlete:
 
-- **Adresa a situační výkres** s umístěním stávajících a nových zařízení.
-- **Seznam zdrojů** s technickými listy a případnými protokoly z dřívějšího měření.
-- **Provozní režim:** kdy zařízení běží a která pracují současně. U obslužné dopravy pomůže počet jízd a trasa po areálu.
-- **Účel a termín:** k čemu studii potřebujete, do kdy ji chcete a jaké varianty zvažujete.
+- adresu a situační výkres s polohou stávajících i nových zařízení,
+- seznam zdrojů hluku s technickými listy a případnými protokoly z dřívějšího měření,
+- provozní dobu jednotlivých zařízení a jejich souběh, u obslužné dopravy také počet jízd a trasu po areálu,
+- účel studie, požadovaný termín a stručný popis variant, které zvažujete.
 
 ## Neúplné podklady
 

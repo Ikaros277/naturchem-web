@@ -45,7 +45,7 @@ Měření a výpočty se propojují s těmito údaji při stanovení ročních e
 
 **Zdroj pracoval jen část roku.** Hlášení musí vystihovat skutečné podmínky vykazovaného období. Podstatná jsou data zahájení, odstavení a změn. Při kontrole výpočtů pomůže i výčet [běžných nesrovnalostí v hlášení SPE](/poradna/chyby-souhrnna-provozni-evidence/).
 
-**Technologie se změnila.** Je potřeba posoudit návaznost na povolení a správný způsob vykázání. SPE sama nezajišťuje změnu povolení.
+**Změna technologie.** Nejdříve ověřte, zda potřebujete změnit povolení a jak úpravu vykázat. Podáním SPE se podmínky povolení nemění.
 
 **Podáváme i [poplatkové přiznání](/poradna/poplatky-za-znecistovani-ovzdusi-jak-souvisi-mereni-vypocet-emisi-a-provozni-evidence/).** Jde o jinou povinnost s vlastními podmínkami. Odpovídající údaje mají navazovat na společnou roční emisní bilanci.
 

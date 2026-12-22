@@ -25,7 +25,7 @@ V lakovně obvykle pracujete se směsí. Dodavatel může informace o bezpečné
 
 ## Porovnání před změnou linky
 
-Takto může vypadat výřez z interního posouzení. Údaje v prostředním sloupci jsou smyšlené podmínky jednoho dodavatele, nikoli obecné požadavky na lakovny.
+V prostředním sloupci uvádíme pro ilustraci podmínky fiktivního dodavatele. Ve své lakovně je nahraďte údaji z dokumentace k výrobku, který používáte.
 
 | Položka | Dodaný scénář | Plánovaný provoz |
 | --- | --- | --- |

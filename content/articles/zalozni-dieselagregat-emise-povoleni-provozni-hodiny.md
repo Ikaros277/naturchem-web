@@ -12,7 +12,7 @@ updatedAt: "2026-11-19"
 
 ## Co znamená záložní režim
 
-Záložní zdroj energie slouží jako záloha hlavního zdroje při výpadku dodávky. Jeho skutečná funkce a povolený režim jsou důležité pro použití příslušných emisních výjimek.
+Kdy se Váš zdroj spouští? Pokud přebírá dodávku energie při výpadku hlavního zdroje, porovnejte skutečný průběh jeho provozu s podmínkami povolení. Podle toho lze posoudit, zda se na něj vztahují výjimky pro záložní zdroje.
 
 MŽP připouští za stanovených podmínek také rezervované regulační zálohy pro služby výkonové rovnováhy. Každé ekonomické nebo špičkové využití však nelze obecně označit za záložní. Plánované využití je vhodné popsat už v povolovacích podkladech.
 

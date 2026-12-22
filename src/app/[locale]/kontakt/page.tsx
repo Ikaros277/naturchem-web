@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { ContactFormSection } from "@/components/ContactFormSection";
 import { ContactPageHeroMedia } from "@/components/ContactPageMedia";
 import { ContactQuickLinks } from "@/components/ContactQuickLinks";
+import { CopyContact } from "@/components/CopyContact";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { company, getCompanyOffices, siteUrl } from "@/lib/site";
@@ -47,6 +48,9 @@ export default async function Page({ params }: PageProps) {
   const serviceChoices = getPriorityContactServiceChoices(locale);
   const messages = await getMessages(locale);
   const link = (href: string) => localizeHref(href, locale);
+  const billingDetails = [company.name, company.address.street,
+    company.address.postalCode + " " + company.address.city,
+    messages.common.ico + ": " + company.ico, messages.common.dic + ": " + company.dic].join("\n");
   const pageUrl = `${siteUrl}${link("/kontakt")}/`.replace(/([^:]\/)\/+/g, "$1");
 
   const breadcrumbData = {
@@ -106,6 +110,7 @@ export default async function Page({ params }: PageProps) {
       <section className="section content-block container contact-company-section contact-page-last-section">
         <article className="card contact-info-panel contact-page-card">
           <h2>{messages.contact.detailsTitle}</h2>
+          <ScopedMessagesProvider messages={{ contactForm: messages.contactForm }}>
           <div className="contact-company-grid">
             <div className="contact-company-column">
               <h3 className="contact-column-head contact-column-head--panel">
@@ -115,8 +120,10 @@ export default async function Page({ params }: PageProps) {
               <div className="contact-panel-body">
                 <strong>{company.name}</strong>
                 <span className="contact-info-meta">
-                  {messages.common.ico}: {company.ico} · {messages.common.dic}: {company.dic}
+                  <span>{messages.common.ico}: {company.ico} <CopyContact label={messages.common.ico} value={company.ico} /></span>
+                  <span>{messages.common.dic}: {company.dic} <CopyContact label={messages.common.dic} value={company.dic} /></span>
                 </span>
+                <CopyContact billing value={billingDetails} />
               </div>
             </div>
             <div className="contact-company-column">
@@ -132,13 +139,13 @@ export default async function Page({ params }: PageProps) {
                 <div className="contact-channel-block">
                   <span className="contact-info-label">{messages.contact.phone}</span>
                   <p className="contact-channel-lines">
-                    <a href={primaryPhoneHref}>{company.phones[0]}</a>
-                    <a href={`tel:${company.phones[1].replaceAll(" ", "")}`}>{company.phones[1]}</a>
+                    <span><a href={primaryPhoneHref}>{company.phones[0]}</a> <CopyContact label={company.phones[0]} value={company.phones[0]} /></span>
+                    <span><a href={`tel:${company.phones[1].replaceAll(" ", "")}`}>{company.phones[1]}</a> <CopyContact label={company.phones[1]} value={company.phones[1]} /></span>
                   </p>
                 </div>
                 <div className="contact-channel-block">
                   <span className="contact-info-label">{messages.contact.email}</span>
-                  <a href={`mailto:${company.email}`}>{company.email}</a>
+                  <span><a href={`mailto:${company.email}`}>{company.email}</a> <CopyContact label={messages.contact.email} value={company.email} /></span>
                 </div>
               </div>
             </div>
@@ -164,6 +171,7 @@ export default async function Page({ params }: PageProps) {
               </ul>
             </div>
           </div>
+          </ScopedMessagesProvider>
         </article>
       </section>
     </main>

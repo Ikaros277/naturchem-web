@@ -54,7 +54,7 @@ Pokud se blíží lhůta a zátěž se projevuje jen v určité sezoně nebo př
 
 Protokol poskytne výsledky pro vymezené podmínky. Podle nich se doplní kategorizace, ochranná opatření a případně další požadované podklady. Při nevyhovujícím stavu se řeší příčina a ochrana zaměstnanců.
 
-U NATURCHEMu zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pokud už máte konkrétní výzvu, využijeme její znění k vymezení potřebného rozsahu.
+Pokud Vám KHS poslala výzvu, přiložte ji k poptávce. Podle jejího znění navrhneme rozsah [měření pracovního prostředí](/sluzby/pracovni-prostredi/).
 
 [Posoudit požadavek KHS](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

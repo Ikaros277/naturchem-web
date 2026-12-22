@@ -47,6 +47,6 @@ Jestli si nejste jistí rozsahem povinností, připravte povolení a přehled m�
 
 ## Zdroje
 
-- [Zákon č. 201/2012 Sb. — § 6, § 12 a příloha č. 4](https://e-sbirka.gov.cz/sb/2012/201).
-- [Zákon č. 42/2025 Sb. — čl. I bod 34, nový režim podle § 6 odst. 5 a účinnost dle čl. VII písm. c)](https://e-sbirka.gov.cz/sb/2025/42/0000-00-00#cl_1-bod_34).
-- [Vyhláška č. 398/2025 Sb. — čl. I bod 25, údaje podle § 8 odst. 5 a účinnost dle čl. III písm. d)](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_25).
+- [Zákon č. 201/2012 Sb. – § 6, § 12 a příloha č. 4](https://e-sbirka.gov.cz/sb/2012/201).
+- [Zákon č. 42/2025 Sb. – čl. I bod 34, nový režim podle § 6 odst. 5 a účinnost dle čl. VII písm. c)](https://e-sbirka.gov.cz/sb/2025/42/0000-00-00#cl_1-bod_34).
+- [Vyhláška č. 398/2025 Sb. – čl. I bod 25, údaje podle § 8 odst. 5 a účinnost dle čl. III písm. d)](https://e-sbirka.gov.cz/sb/2025/398/0000-00-00#cl_1-bod_25).

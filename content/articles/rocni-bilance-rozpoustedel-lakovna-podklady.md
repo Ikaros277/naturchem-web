@@ -24,7 +24,7 @@ Bilance může souviset s prokazováním emisních požadavků, fugitivních emi
 
 Rozpouštědla mohou odcházet odpadním plynem, v odpadech nebo jinými cestami podle technologie. Část může být regenerována či jinak zachycena. Výpočet vyhodnocuje příslušné toky podle použitelného postupu.
 
-Pro vedení lakovny může být přehled užitečný i při porovnání výrobních režimů, materiálů a účinnosti opatření. Odborné bilanční výpočty zajišťuje zpracovatel.
+Podle bilance můžete v lakovně porovnat spotřebu rozpouštědel při různých režimech výroby a zjistit, jak se projevila změna materiálu nebo provozní opatření.
 
 ## Běžné nesrovnalosti
 
@@ -52,7 +52,7 @@ Zpracovatel posoudí dokumentaci k výrobkům, měření a skutečnému provozu.
 
 Nový nátěrový systém, další kabina nebo změna čištění mohou ovlivnit bilanci a související povinnosti. Je vhodné posoudit jejich dopad zároveň s povolením a plánem měření. Pro posouzení nového nátěrového systému využijte i přehled [povolovacích podmínek a měření VOC v lakovně](/poradna/lakovna-emise-voc-provozni-rad-mereni-a-povoleni-provozu/).
 
-U NATURCHEMu připravíme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci pro ISPOP](/sluzby/ispop/) podle Vašeho zdroje.
+Pro roční bilanci rozpouštědel v lakovně Vám připravíme [výpočtové podklady](/sluzby/modelove-vypocty/) a [provozní evidenci pro ISPOP](/sluzby/ispop/).
 
 [Posoudit bilanci lakovny](/kontakt/?service=ISPOP#poptavkovy-formular).
 

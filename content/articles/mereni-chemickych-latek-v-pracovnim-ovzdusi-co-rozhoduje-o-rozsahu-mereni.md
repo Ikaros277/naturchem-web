@@ -25,8 +25,8 @@ Laboratoř posuzuje konkrétní látky a pracovní činnosti. V lakovně mohou b
 
 | Údaj ve výsledku | Co znamená pro provoz |
 | --- | --- |
-| PEL — přípustný expoziční limit | Hodnocení expozice vztažené k pracovní směně podle podmínek předpisu |
-| NPK-P — nejvyšší přípustná koncentrace | Posouzení krátkodobé expozice v době, kdy může být koncentrace vysoká |
+| PEL – přípustný expoziční limit | Hodnocení expozice vztažené k pracovní směně podle podmínek předpisu |
+| NPK-P – nejvyšší přípustná koncentrace | Posouzení krátkodobé expozice v době, kdy může být koncentrace vysoká |
 | Hodnocení směsi látek | Zohlednění společného účinku, pokud se příslušné pravidlo uplatní |
 | Popis provozních podmínek | Určení, pro jaké činnosti a režimy výsledek platí |
 

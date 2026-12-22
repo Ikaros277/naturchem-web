@@ -41,7 +41,7 @@ Koncentrace, hmotnostní tok a tuny za rok mají rozdílný význam. Provozovate
 
 ## Oprava údajů v evidenci a ISPOP
 
-Nejprve je důležité zjistit příčinu a rozsah. Oprava může ovlivnit více souvisejících údajů, případně i poplatkové přiznání. Další podání se provede podle stavu a typu hlášení v ISPOP.
+Zjistěte, kde chyba vznikla a do kterých součtů se promítla. Změna jednoho údaje může ovlivnit i poplatkové přiznání. Další postup v ISPOP zvolte podle typu hlášení a stavu původního podání.
 
 Technická kontrola formuláře prověřuje jinou oblast než věcná kontrola roční bilance. Zpracované podklady je proto vhodné uchovat společně s podanou verzí a potvrzením.
 
@@ -51,7 +51,7 @@ Technická kontrola formuláře prověřuje jinou oblast než věcná kontrola r
 
 Pomáhá průběžné zaznamenávání změn a jednoznačná vazba mezi výrobou, povolením a měřením. Při změně externího zpracovatele je důležitá také návaznost na poslední hlášení.
 
-U NATURCHEMu zajistíme [kontrolu provozní evidence, zpracování a podání ISPOP](/sluzby/ispop/) v dohodnutém rozsahu.
+Můžeme s Vámi projít konkrétní nesrovnalost nebo [zkontrolovat provozní evidenci a podat za Vás hlášení přes ISPOP](/sluzby/ispop/).
 
 [Posoudit nesrovnalost v SPE](/kontakt/?service=ISPOP#poptavkovy-formular).
 

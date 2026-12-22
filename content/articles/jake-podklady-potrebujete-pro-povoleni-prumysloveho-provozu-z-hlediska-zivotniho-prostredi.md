@@ -11,7 +11,7 @@ topic: "EIA a povolování"
 updatedAt: "2026-11-19"
 ---
 
-Při přípravě průmyslového provozu se mohou potkat požadavky stavebního práva, ochrany ovzduší, veřejného zdraví i odpadového hospodářství. Pro investora je důležité znát **potřebná rozhodnutí, jejich návaznost a podmínky budoucího provozu** ještě před objednáním konečného technického řešení.
+Ještě před objednáním technologie si ověřte, **která rozhodnutí budete potřebovat a v jakém pořadí o ně požádat**. Podmínky pro stavbu, ochranu ovzduší, zdraví zaměstnanců a nakládání s odpady mohou ovlivnit už samotný návrh výroby.
 
 ## Které oblasti se Vás mohou týkat
 

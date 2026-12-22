@@ -57,7 +57,7 @@ Protokol popisuje posouzená místa, činnosti a provozní podmínky. Výsledky 
 
 Ověření účinku provedené změny má vycházet ze srovnatelných podmínek. Tak lze posoudit, zda úprava odstranila původní problém.
 
-U NATURCHEMu zajistíme [měření mikroklimatu](/sluzby/mereni-mikroklimatu/). Při první konzultaci využijeme popis pracoviště a situací, při kterých potíže vznikají.
+Napište nám, kde lidé pracují a ve které části směny mají potíže. Podle toho navrhneme, kdy a kde provést [měření mikroklimatu](/sluzby/mereni-mikroklimatu/).
 
 [Poptat měření mikroklimatu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20mikroklimatu#poptavkovy-formular).
 

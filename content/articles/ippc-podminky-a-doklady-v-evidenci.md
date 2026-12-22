@@ -27,7 +27,7 @@ Názvy v tabulce jsou příklady. U skutečných podmínek uveďte jejich čísl
 
 Modelová situace: v průběhu roku se změnil způsob, jímž se sleduje provozní parametr. Výroba vede starší záznamy v provozním deníku a po úpravě používá export z řídicího systému. Pro roční přehled popište, do kdy byl relevantní původní režim a od kdy platí nový. Ke každé části přiřaďte znění podmínky a podklady, na které se můžete odvolat.
 
-Nestačí uložit export do složky „protokoly“. Při kontrole zkontrolujte, kdo údaj vytvořil, které zařízení a období pokrývá a zda se jednotka shoduje s podmínkou. Pokud se údaje liší mezi původní a změněnou konfigurací, nechte je oddělené. U chybějícího záznamu si poznamenejte dopad na zamýšlený výstup a odpovědnou osobu, která situaci prověří.
+U každého exportu si poznamenejte, kdo jej připravil, ze kterého zařízení údaje pocházejí a jaké období pokrývají. Porovnejte jednotky s podmínkou v povolení. Pokud se během roku změnilo uspořádání zařízení, uchovejte údaje za obě období odděleně. U chybějícího záznamu uveďte, který údaj ve zprávě ovlivní a kdo ho dohledá.
 
 Tento soupis můžete využít i při předání agendy. Nový zpracovatel rychle pozná, co prokazuje schválenou podmínku, co je pracovní kopie a v jaké oblasti je nutné doplnit podklad.
 

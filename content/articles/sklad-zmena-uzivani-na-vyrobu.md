@@ -15,10 +15,10 @@ Vhodná plocha a dostatečný elektrický příkon jsou dvě z podmínek pro um�
 
 ## Předběžná kontrola prostor
 
-- **Doklady ke stavbě:** aktuální povolení nebo doklad o užívání, výkres, požadavky na větrání a případná omezení provozu.
-- **Zamýšlená výroba:** technologie, materiály, směny, zaměstnanci a předpokládaná doprava.
-- **Změny stavby:** plánované výduchy, vzduchotechnika, prostupy, přístavby a úpravy společných prostor.
-- **Vlivy na lidi a okolí:** hluk, pracovní ovzduší, osvětlení, emise, pokud jsou relevantní, a dostupné protokoly.
+- Vyžádejte si aktuální povolení nebo doklad o užívání stavby a výkres. Vyhledejte v nich požadavky na větrání a případná omezení provozu.
+- Popište zamýšlenou výrobu, materiály, počet zaměstnanců ve směnách a očekávanou dopravu.
+- Do výkresu zakreslete nové výduchy, vzduchotechniku, prostupy, přístavby a úpravy společných prostor.
+- Podle druhu výroby přiložte dostupné protokoly z měření hluku, pracovního ovzduší, osvětlení nebo emisí.
 
 Starý protokol ke skladu se vztahuje k uvedenému pracovišti a stavu. Po doplnění strojů prověřte, kterou část podkladu lze převzít a co je nutné nově posoudit.
 

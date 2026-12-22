@@ -21,7 +21,7 @@ Pokud ohlašujete údaje do Integrovaného registru znečišťování (IRZ), zko
 
 ## Koho se přechod může týkat
 
-Začněte činnostmi a kapacitami podle přílohy I nařízení. Dále ověřte pravidla pro úniky, přenosy a prahové hodnoty. Důležité je přiřadit údaje ke správnému zařízení, provozovně a místu. Z předchozího hlášení lze vycházet jako z podkladu; stejné zařazení a rozsah neposuzujte jen podle loňského vyplnění. Zvlášť zkontrolujte i případný český rozsah ohlašování IRZ. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
+Začněte činnostmi a kapacitami podle přílohy I nařízení. Dále ověřte pravidla pro úniky, přenosy a prahové hodnoty. Údaje přiřaďte ke konkrétnímu zařízení, provozovně a místu. Pokud využíváte loňské hlášení, ověřte, zda se od té doby změnilo zařazení nebo rozsah činností. Zvlášť prověřte, co máte hlásit do IRZ podle českých předpisů. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 ### Sdílené měřidlo v areálu
 

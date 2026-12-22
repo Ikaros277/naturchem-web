@@ -1,4 +1,5 @@
 ---
+headingIds: {"Jak se hluk šíří po přemístění kompresoru":"kapitola-kdyz-se-zmenil-zdroj-ale-i-cesta-sireni"}
 title: 'Přemístili jsme kompresor: ověření hluku'
 slug: premisteni-kompresoru-overeni-hluku
 excerpt: >-
@@ -24,9 +25,9 @@ Po přesunu kompresoru zkontrolujte i způsob uložení, potrubí a větrání k
 
 > **Modelový příklad** Po přesunu kompresoru do uzavřené místnosti ustoupil hluk v dílně. V sousední kanceláři se ale objevilo hučení. Do plánku doplňte, kde je potrubí nově uchyceno ve společné stěně, a poznamenejte si, zda hučení při vypnutí ustane.
 
-## Když se změnil zdroj, ale i cesta šíření
+## Jak se hluk šíří po přemístění kompresoru
 
-U kompresoru přestěhovaného do samostatné místnosti bývá v hale méně slyšet jeho kryt. Současně může nový otvor pro větrání mířit ke chráněnému místu. Popište proto obě strany změny: kde chcete zlepšit podmínky na pracovišti a kde potřebujete ověřit vliv na okolní budovu. Nespoléhejte na to, že jediný údaj pokryje oba účely.
+Po přemístění kompresoru do samostatné místnosti může hluk v hale klesnout. Pokud ale nový větrací otvor míří k oknům sousedního domu, může tam být kompresor slyšet víc než dřív. Do plánku vyznačte původní i nové umístění kompresoru, větrací otvor a místa, kde potřebujete hluk ověřit.
 
 Při kontrole se může ukázat, že hluk působí hlavně při sepnutí další jednotky nebo při otevření dveří kvůli chlazení. Před měřením potvrďte, které režimy jsou součástí běžného provozu. Zapíšete-li i stav uložení a napojení potrubí, zpracovatel snáz odliší, která opatření má smysl dál řešit.
 
@@ -38,4 +39,4 @@ Máte-li starší protokol, vyhledejte místo měření, stav kompresoru a okoln
 
 Pro posuzování pracovního a mimopracovního hluku stanoví odlišná pravidla [nařízení vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text). Pokud byl přesun součástí konkrétního požadavku úřadu, přiložte jeho znění. Laboratoř pak ví, zda jde o kontrolu účinku opatření, hodnocení pracovních podmínek, nebo ochranu okolí. Máte-li ověřit vliv na okolní budovy, postup pro mimopracovní prostředí popisuje [metodický návod MZ](https://mzd.gov.cz/vestnik/vestnik-14-2023/).
 
-K [poptávce měření hluku](/sluzby/mereni-hluku/) přiložte oba půdorysy a popis provozního cyklu. Důležité je vybrat dobu, v níž se posuzovaný jev může běžně projevit.
+K [poptávce měření hluku](/sluzby/mereni-hluku/) přiložte oba půdorysy a popis provozního cyklu. Uveďte také, ve které části cyklu se hluk obvykle ozývá.

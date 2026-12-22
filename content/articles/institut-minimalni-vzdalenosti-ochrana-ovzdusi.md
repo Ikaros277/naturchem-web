@@ -45,7 +45,7 @@ V situaci areálu vyznačte skutečné umístění zařízení a sousední ploch
 
 Pro úvodní konzultaci je užitečná situace záměru, popis technologie, projektovaná kapacita a dostupná rozhodnutí. Způsob určení vzdálenosti závisí na typu zdroje; zákres odborně posoudíme podle příslušných pravidel.
 
-V NATURCHEMu zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby [rozptylovou studii](/sluzby/rozptylove-studie/). [Probereme s Vámi vhodný rozsah podkladů](/kontakt/).
+Pro Váš záměr zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby také [rozptylovou studii](/sluzby/rozptylove-studie/). [Pošlete nám popis zařízení a jeho plánované umístění](/kontakt/).
 
 ### Právní podklady
 

@@ -13,15 +13,15 @@ updatedAt: "2026-11-19"
 
 ## Jaké otázky řeší provozovatel
 
-Dieselagregát zajišťuje napájení při výpadku elektřiny například ve výrobě, nemocnici nebo vodárenském objektu. Při instalaci se posuzuje ochrana ovzduší, hluk a technické umístění zařízení.
+Při výpadku elektřiny může dieselagregát napájet například výrobní linku, nemocnici nebo vodárnu. Při instalaci se posuzuje ochrana ovzduší, hluk a technické umístění zařízení.
 
-Pro povinnosti ochrany ovzduší je důležitý **jmenovitý tepelný příkon motoru v palivu**. Elektrický výkon generátoru je odlišný údaj. Pístové spalovací motory od celkového jmenovitého tepelného příkonu 0,3 MW jsou uvedeny v příloze č. 2 zákona.
+V technickém listu vyhledejte **jmenovitý tepelný příkon motoru v palivu**. Pokud list uvádí jen elektrický výkon generátoru, vyžádejte si od dodavatele také údaj o příkonu. Pístové spalovací motory od celkového jmenovitého tepelného příkonu 0,3 MW jsou uvedeny v příloze č. 2 zákona.
 
 ## Co ovlivňuje povolovací podklady
 
-Základem je zařazení zdroje, počet jednotek, jejich provozní režim a lokalita. U vyjmenovaného zdroje se řeší povolení provozu. Pro některé záložní motory právní úprava obsahuje výjimky z povinných odborných příloh či emisního režimu.
+Při přípravě podkladů uveďte, kolik jednotek v areálu bude, kde budou umístěné a v jakém režimu mají pracovat. U vyjmenovaného zdroje ověřte podmínky povolení provozu. Pro některé záložní motory platí výjimky z požadavků na odborné přílohy nebo na emise.
 
-**Záložní charakter a omezený počet hodin se musí posoudit pro konkrétní zařízení.** Potřeba odborného posudku, rozptylové studie a měření nemá totožné podmínky.
+U každého motoru posuďte, zda splňuje podmínky záložního provozu a jak dlouho během roku běží. Pro odborný posudek, rozptylovou studii a měření emisí ověřte podmínky výjimky vždy samostatně.
 
 Podrobněji se hodinovým hranicím věnuje článek [Dieselagregát: záložní režim a provozní hodiny](/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/).
 
@@ -50,7 +50,7 @@ Do zadání uveďte typický čas zkoušky, přibližný režim chodu a to, zda 
 
 ## Pomoc s přípravou a provozem
 
-Posoudíme povinnosti dieselagregátu, zpracujeme potřebné [hlukové studie](/sluzby/hlukove-studie/) a podklady ochrany ovzduší. Zajišťujeme také [měření emisí dieselagregátů](/mereni-emisi-dieselagregat/) tam, kde je potřebné. [Pro konzultaci nám pošlete technický list a situaci umístění](/kontakt/).
+Posoudíme, jaké povinnosti máte při provozu dieselagregátu, zpracujeme potřebné [hlukové studie](/sluzby/hlukove-studie/) a podklady ochrany ovzduší. Podle potřeby provedeme také [měření emisí dieselagregátů](/mereni-emisi-dieselagregat/). [Pro konzultaci nám pošlete technický list a situaci umístění](/kontakt/).
 
 ### Právní a metodické podklady
 

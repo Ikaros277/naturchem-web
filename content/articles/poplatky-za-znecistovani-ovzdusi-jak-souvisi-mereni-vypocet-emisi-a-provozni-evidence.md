@@ -29,7 +29,7 @@ Hranice 50 000 Kč má význam i pro podání přiznání. Podle § 15 odst. 8 s
 | Rok 2025 | 31. března 2026 | Předchozí režim sazeb |
 | Rok 2026 | 31. března 2027 | Zvýšené sazby podle novely č. 42/2025 Sb. |
 
-Přechodná pravidla vysvětluje aktualizované stanovisko MŽP. Při přípravě je důležité vycházet z poplatkového období, nikoli pouze z data podání.
+V aktualizovaném stanovisku MŽP vyhledejte přechodná pravidla pro poplatkové období, za které přiznání podáváte. Rok podání se od něj může lišit.
 
 ## Jak souvisejí měření a roční emise
 

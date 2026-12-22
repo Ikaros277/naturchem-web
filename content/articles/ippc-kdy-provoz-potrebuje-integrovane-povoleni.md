@@ -22,7 +22,7 @@ Integrovaná prevence, označovaná IPPC, se vztahuje zejména na vybraná energ
 
 U chemické povrchové úpravy připravte schéma linky a objemy technologických lázní. U spalování uveďte jmenovité příkony zapojených zdrojů. Podklady pomohou vymezit zařízení a posoudit souběh činností. Uvedené prahy jsou příklady z [přílohy č. 1](https://e-sbirka.gov.cz/sb/2002/76?odkazId=197979011); další kategorie mají vlastní kritéria.
 
-Pro zařazení je důležité vymezit zařízení včetně přímo spojených činností a posoudit příslušná pravidla sčítání.
+Při zařazování zařízení zahrňte i přímo spojené činnosti a ověřte, které kapacity se podle příslušných pravidel sčítají.
 
 > **Modelový příklad** Galvanovna zvažuje další linku. Dodavatel uvádí jeden celkový objem všech van včetně oplachů. Vyžádejte si rozpis objemů podle funkce a připojte údaje za původní linku. Zpracovatel pak může určit, které vany do posouzení zahrnout.
 

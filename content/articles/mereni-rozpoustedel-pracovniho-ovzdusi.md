@@ -18,7 +18,7 @@ Autorizované měření emisí ověřuje znečišťování ovzduší ze stacion�
 
 Rozsah, termíny a podmínky se určují podle zákona č. 201/2012 Sb., vyhlášky č. 415/2012 Sb. a platného povolení provozu. Může jít o první ověření nového zdroje, měření po relevantní změně nebo pravidelné opakování.
 
-Důležité je aktuální znění podmínek. Předchozí protokol poskytuje užitečné informace, ale mezitím se mohl změnit zdroj i jeho povolení.
+Než objednáte měření ve stejném rozsahu jako minule, porovnejte předchozí protokol s aktuálním povolením. Ověřte také, zda se od té doby nezměnila technologie.
 
 ## Ohlášení termínu v ISPOP
 
@@ -41,19 +41,19 @@ Na starším protokolu porovnejte označení zdroje a výduchu se současnou sku
 
 ## Běžné provozní komplikace
 
-**Výroba v domluvený den neprobíhá.** Je potřeba včas domluvit další postup a splnit pravidla změny hlášení. Protokol musí odpovídat relevantnímu provozu.
+**V den měření se nebude vyrábět.** Jakmile se o změně dozvíte, spojte se s laboratoří. Domluvte termín, kdy bude možné zdroj změřit za obvyklého provozu, a dodržte pravidla pro změnu ohlášení.
 
-**Výduch je nepřístupný.** Bezpečný přístup a vhodnost místa je účelné řešit předem. Technické řešení se navrhne podle konkrétního výduchu.
+**Výduch je nepřístupný.** Domluvte se s měřicí skupinou předem, jak se k výduchu bezpečně dostane a zda je místo pro měření vhodné.
 
-**Změnila se filtrace nebo surovina.** Je vhodné přezkoumat dopad na povolení i měření. Změna může ovlivnit sledované látky a podmínky.
+**Změnila se filtrace nebo surovina.** Porovnejte nový stav s povolením. Ověřte, zda se změna dotkne sledovaných látek nebo podmínek měření.
 
-**Měření ukázalo překročení.** Navazují povinnosti řešit příčinu, provozní stav a příslušné oznamovací či ověřovací požadavky. Další postup se určí podle předpisů a povolení. Pokud se mezitím změnila technologie, ověřte, jaká [povinnost zjišťovat emise](/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/) pro ni nyní platí.
+**Měření ukázalo překročení.** Zjistěte příčinu překročení a zkontrolujte stav zařízení. V povolení a příslušných předpisech ověřte, co musíte oznámit a jak máte doložit nápravu. Pokud se mezitím změnila technologie, ověřte, jaká [povinnost zjišťovat emise](/poradna/kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad/) pro ni nyní platí.
 
 *Příklad: lakovna vyrábí některé druhy dílů pouze ve středu.* Laboratoři předem popište běžnou velikost šarže, dobu nástřiku a sušení a okamžik, kdy pracuje odlučování. Společně vyberte reprezentativní režim a termín tak, abyste stihli ohlášení. Pokud se výroba posune, ověřte [pravidla změny termínu a rozsahu](/poradna/elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele/).
 
 ## Objednání autorizovaného měření
 
-U NATURCHEMu zajistíme [autorizované měření emisí](/autorizovana-osoba-mereni-emisi/). Pro první vymezení využijeme povolení provozu a popis změn od posledního měření. Předem vysvětlíme potřebnou provozní součinnost.
+K objednávce přiložte povolení provozu a popište změny od posledního měření. Domluvíme s Vámi, v jakém režimu má zařízení během zkoušky pracovat a jak připravit měřicí místo pro [autorizované měření emisí](/autorizovana-osoba-mereni-emisi/).
 
 [Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 

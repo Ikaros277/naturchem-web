@@ -48,7 +48,7 @@ U svařování může být potřeba také samostatné posouzení podle zákona o
 
 ## Měření a odborné podklady
 
-V NATURCHEMu zajišťujeme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a potřebné [měření emisí](/sluzby/mereni-emisi/), včetně [měření kovů v emisích](/mereni-tezkych-kovu-emise/). Pomůžeme rozlišit, které podklady potřebujete pro ochranu zaměstnanců a které pro provoz zdroje. [Kontaktujte nás s popisem svařovny](/kontakt/).
+Ve svařovnách provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a podle potřeby také [měření emisí](/sluzby/mereni-emisi/), včetně [měření kovů v emisích](/mereni-tezkych-kovu-emise/). Pomůžeme rozlišit, které podklady potřebujete pro ochranu zaměstnanců a které pro provoz zdroje. [Kontaktujte nás s popisem svařovny](/kontakt/).
 
 ### Právní podklady
 

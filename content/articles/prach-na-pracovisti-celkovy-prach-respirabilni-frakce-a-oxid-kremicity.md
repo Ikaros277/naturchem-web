@@ -35,7 +35,7 @@ U kamenické výroby, stavebních prací a drcení minerálních materiálů je 
 
 ## Povinnosti zaměstnavatele
 
-Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné expoziční limity a ochranná opatření. Zaměstnavatel vyhodnocuje expozici, omezuje rizika a zajišťuje ochranu zaměstnanců. Na výsledky navazuje kategorizace prací podle zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Zvláštní situaci při souběhu svařování s broušením nebo jinou činností popisuje přehled [expozice ve svařovně](/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
+Nařízení vlády č. 361/2007 Sb. upravuje hodnocení prachu, příslušné expoziční limity a ochranná opatření. Zaměstnavatel vyhodnotí expozici a podle výsledků přijme opatření na ochranu zaměstnanců. Na výsledky navazuje kategorizace prací podle zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Zvláštní situaci při souběhu svařování s broušením nebo jinou činností popisuje přehled [expozice ve svařovně](/poradna/svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise/).
 
 Technická opatření mohou zahrnovat zakrytování, účinné místní odsávání nebo vhodné zvlhčování. Výběr ochrany dýchacích cest se odvíjí od konkrétního rizika. Součástí řešení je také údržba zařízení a způsob úklidu.
 
@@ -51,9 +51,9 @@ Technická opatření mohou zahrnovat zakrytování, účinné místní odsává
 
 ## Co Vám měření poskytne
 
-Obdržíte protokol popisující posouzenou práci, provozní podmínky a výsledky příslušných ukazatelů. Lze jej využít při hodnocení rizik, kategorizaci nebo jednání s KHS podle účelu měření. Odběry a laboratorní postupy zajišťuje odborná laboratoř.
+V protokolu z měření najdete popis práce, podmínky v provozu během odběru a výsledky pro jednotlivé sledované ukazatele. Podle zadání jej můžete využít při hodnocení rizik, kategorizaci prací nebo při jednání s KHS.
 
-U NATURCHEMu navrhneme [měření prachu v pracovním prostředí](/sluzby/pracovni-prostredi/) podle zpracovávaných materiálů a činností.
+Napište nám, které materiály zpracováváte a při jaké práci se práší. Podle toho navrhneme rozsah [měření prachu v pracovním prostředí](/sluzby/pracovni-prostredi/).
 
 [Poptat měření prašnosti](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

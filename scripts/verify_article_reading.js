@@ -18,7 +18,7 @@ const { getRelatedServicesForArticle } = load(path.join(root, 'src/lib/poradna-s
 const { readContactUrlPrefill } = load(path.join(root, 'src/lib/contact-url-prefill.ts'));
 for (const file of ['src/components/ArticleMarkdown.tsx','src/components/ArticleReadingLayout.tsx','src/lib/article-reading.ts']) {
   const source = fs.readFileSync(path.join(root,file),'utf8');
-  assert.doesNotMatch(source, /["']use client["']|useEffect\(|next\/link|dangerouslySetInnerHTML/, 'Keep the reader entirely server rendered: ' + file);
+  assert.doesNotMatch(source, /["']use client["']|useEffect\(|next\/link|dangerouslySetInnerHTML/, 'Keep article content and chapter links server rendered: ' + file);
 }
 const fixture = '# Úvod\n\n## Časté **dotazy** s [odkazem](/sluzby/) a `kódem`\n\nText.\n\n### Podrobnost\n\n## Časté dotazy s odkazem a kódem\n\n```md\n## Toto není kapitola\n```\n\nDalší kapitola\n---\n\n> ## Citace není kapitola obsahu\n\n| Název | Výsledek |\n|---|---|\n| Případ | 1 |\n\n**Podklady** [Pošlete zadání](/kontakt/?service=Emise#poptavkovy-formular)';
 const parsed = renderArticleMarkdown(fixture);
@@ -186,7 +186,7 @@ for (const name of ['headingIds', 'headingAliases']) {
   assert.equal(field.required, false);
   assert.deepEqual(field.default, {});
 }
-console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, '+compactOutlines+' compact outlines ('+compactPublic+' published), exact text/links and unique anchors; no extra client JS');
+console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, '+compactOutlines+' compact outlines ('+compactPublic+' published), server-rendered text/links and unique anchors');
 if (process.argv.includes('--rendered')) {
   function files(dir) { return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]); }
   let count=0;

@@ -1,4 +1,5 @@
 ---
+headingIds: {"Které směsi obsluha používá při jednotlivých úkonech":"kapitola-evidence-podle-prace-ne-podle-regalu"}
 title: Střídání směsí během práce v lakovně
 slug: stridani-smesi-v-lakovne-pracovni-ovzdusi
 excerpt: >-
@@ -12,7 +13,7 @@ topic: Pracovní prostředí
 
 Jestliže se v lakovně střídají nátěry, ředidla a přípravky na čištění, uveďte jejich použití v denním přehledu. Jedna průvodka k hlavní barvě sama nevystihne směnu, při které obsluha střídavě míchá směsi, nanáší nátěr a čistí nářadí.
 
-## Evidence podle práce, ne podle regálu
+## Které směsi obsluha používá při jednotlivých úkonech
 
 | Modelový úkon | Co zapsat ke směně |
 | --- | --- |
@@ -25,7 +26,7 @@ Při používání obchodního názvu připojte aktuální bezpečnostní list, 
 
 ### Srovnání běžné a méně časté zakázky
 
-Firma stříká obvykle jeden typ nátěru a při určité zakázce používá jiné tvrdidlo. Vedle změny vytížení se mění i práce v prostoru u míchacího stolu. Do dvou přehledů směny zapište odděleně běžnou výrobu a situaci s odlišným výrobkem. U té druhé přidejte, jak často nastává a který pracovník ji zajišťuje. Pokud jsou současně v chodu dva lakovací boxy, vyznačte tento souběh.
+Lakovna používá pro jednu ze zakázek jiné tvrdidlo než při běžné výrobě. Pro obě varianty směny zvlášť popište práci u míchacího stolu. Uveďte, kdo s druhým tvrdidlem pracuje, jak často se zakázka opakuje a kdy jsou oba lakovací boxy v chodu současně.
 
 Výsledky z jedné zakázky pomohou popsat jen ty činnosti a látky, které skutečně pokrývají. Při posuzování změny přípravku si nechte potvrdit, které údaje ze staršího protokolu zůstávají použitelné. Když je část práce stejná, předejdete jak zbytečnému opakování, tak tomu, že nový přípravek zůstane mimo zadání jen proto, že má podobný účel nebo obchodní název.
 

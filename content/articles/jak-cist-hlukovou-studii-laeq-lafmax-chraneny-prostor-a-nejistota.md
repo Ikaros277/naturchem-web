@@ -32,17 +32,17 @@ Průměrná a maximální hladina mají odlišný význam. Pro porovnání s lim
 
 ## Kde se hluk posuzuje
 
-Zákon č. 258/2000 Sb. vymezuje chráněné prostory. Nařízení vlády č. 272/2011 Sb. stanoví příslušné limity a pravidla hodnocení. Pro okolí provozovny je podstatný dopad v relevantním chráněném prostoru, nikoli libovolná vzdálenost od stroje.
+Zákon č. 258/2000 Sb. vymezuje chráněné prostory. Nařízení vlády č. 272/2011 Sb. stanoví příslušné limity a pravidla hodnocení. Při posuzování hluku v okolí provozovny proto nejprve určete, který chráněný prostor může hluk zasáhnout. Podle něj se volí místo hodnocení.
 
 U střešního zařízení může být významné vyšší podlaží. Ve dvoře mohou výsledek ovlivňovat odrazy a okolní zástavba. Dokument by měl obsahovat srozumitelnou situaci posouzených míst.
 
 ## Co znamená nejistota
 
-V protokolu hledejte nejistotu měření a způsob, jak ji laboratoř podle předpisu a metodiky použila při hodnocení výsledku. V hlukové studii si místo toho všímejte vstupních údajů a podmínek výpočtu. Obě části pomáhají posoudit spolehlivost závěru, ale údaje z nich mají rozdílný význam.
+V protokolu hledejte nejistotu měření a způsob, jak ji laboratoř podle předpisu a metodiky použila při hodnocení výsledku. V hlukové studii si místo toho všímejte vstupních údajů a podmínek výpočtu.
 
 Při výsledku blízko limitu je vhodné požádat zpracovatele o vysvětlení rozhodovacího pravidla a významu závěru pro provoz.
 
-*Modelový závěr: venkovní hluk vychází pro navrženou noční směnu příznivě při zakrytované jednotce a zavřených vratech.* V posudku si ověřte, kde a za jaký čas byl hluk hodnocen, jaký ukazatel a limit se použily a zda je opatření podmínkou závěru. Pokud vrata při expedici zůstávají otevřená, vyžádejte si posouzení skutečného režimu. Číslo bez uvedeného místa, období a provozu k tomuto rozhodnutí nestačí.
+*Modelový závěr: venkovní hluk vychází pro navrženou noční směnu příznivě při zakrytované jednotce a zavřených vratech.* V posudku si ověřte, kde a za jaký čas byl hluk hodnocen, jaký ukazatel a limit se použily a zda je opatření podmínkou závěru. Pokud vrata při expedici zůstávají otevřená, vyžádejte si posouzení skutečného režimu.
 
 ## Použitelnost závěru pro Váš provoz
 
@@ -52,7 +52,7 @@ Při výsledku blízko limitu je vhodné požádat zpracovatele o vysvětlení r
 
 **Jsou opatření součástí závěru?** Příznivý výsledek může být podmíněn konkrétním tlumičem, umístěním nebo omezením režimu. Tyto podmínky je třeba promítnout do realizace.
 
-U NATURCHEMu Vám vysvětlíme výstup [hlukové studie](/sluzby/hlukove-studie/) nebo [měření hluku](/sluzby/mereni-hluku/) v souvislosti s Vaším provozem. S volbou výstupu pomůže [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
+Vysvětlíme Vám, pro jaké provozní podmínky platí výsledky [hlukové studie](/sluzby/hlukove-studie/) nebo [měření hluku](/sluzby/mereni-hluku/). Pokud podklady teprve vybíráte, podívejte se na [srovnání hlukové studie a měření hluku](/poradna/kdy-je-potreba-hlukova-studie-a-kdy-mereni-hluku/).
 
 [Posoudit hlukový podklad](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular).
 

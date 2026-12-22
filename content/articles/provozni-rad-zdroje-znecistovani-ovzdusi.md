@@ -53,7 +53,7 @@ Pokud změna zasahuje závazné podmínky, řeší se odpovídající změna pov
 
 ## Zpracování a aktualizace
 
-V NATURCHEMu připravujeme [provozní řády](/sluzby/provozni-rady/) a navazující podklady pro vydání či změnu povolení. Pro úvodní posouzení využijeme stávající rozhodnutí, starší řád a popis plánovaných změn. [Kontaktujte nás](/kontakt/).
+Pro nové i stávající zdroje zpracováváme [provozní řády](/sluzby/provozni-rady/) a podklady pro vydání či změnu povolení. Při revizi vyjdeme z dosavadního řádu, platného rozhodnutí a popisu změn. [Kontaktujte nás](/kontakt/).
 
 ### Právní podklady
 

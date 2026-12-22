@@ -49,7 +49,7 @@ Pro kategorizaci prací se [hluk na pracovišti](/poradna/hluk-na-pracovisti-a-h
 
 Při instalaci nového chlazení může nejdřív pomoci studie, která porovná dvě polohy jednotky. Po zprovoznění se případné měření naplánuje pro režim, pro který byl výstup požadován. Předem proto ověřte, kdy bude možné jednotku zkoušet při běžné zátěži a které starší zdroje hluku mají běžet současně. Oba výstupy pak navazují na stejné zadání.
 
-U NATURCHEMu zpracujeme [hlukovou studii](/sluzby/hlukove-studie/) a zajistíme [měření hluku](/sluzby/mereni-hluku/) podle účelu, pro který podklad potřebujete.
+Napište nám, zda zařízení teprve vybíráte, nebo už je v provozu. Podle toho s Vámi upřesníme, zda pro svůj záměr potřebujete [hlukovou studii](/sluzby/hlukove-studie/), [měření hluku](/sluzby/mereni-hluku/) nebo obojí.
 
 [Poradit se o vhodném podkladu](/kontakt/#poptavkovy-formular).
 

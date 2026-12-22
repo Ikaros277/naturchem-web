@@ -50,7 +50,7 @@ U karcinogenních a dalších zvlášť nebezpečných látek platí zvláštní
 
 Další vana, jiná chemie nebo úprava odsávání může ovlivnit obě oblasti. Před změnou je vhodné vyjasnit soulad s povolením i potřebu nových podkladů pro kategorizaci prací.
 
-V NATURCHEMu zajistíme [podklady ochrany ovzduší](/sluzby/povoleni-provozu/) a [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Pro úvodní konzultaci nám popište linku a plánované změny](/kontakt/).
+Pro galvanovny připravujeme [podklady ochrany ovzduší](/sluzby/povoleni-provozu/) a provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Pro úvodní konzultaci nám popište linku a plánované změny](/kontakt/).
 
 ### Právní podklady
 

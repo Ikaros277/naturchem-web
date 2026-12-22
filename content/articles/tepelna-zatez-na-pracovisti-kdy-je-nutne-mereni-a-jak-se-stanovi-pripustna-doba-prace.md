@@ -54,7 +54,7 @@ Termín musí odpovídat posuzovanému problému. Letní přehřívání a celor
 
 Přednost mají opatření omezující tepelnou zátěž: izolace a odstínění zdroje, úprava větrání, chlazení nebo změna uspořádání. Podle výsledku se nastaví také organizace práce a zázemí pro odpočinek.
 
-U NATURCHEMu provádíme [měření tepelné a chladové zátěže](/sluzby/mereni-tepelna-chladova-zatez/). Pro první kontakt stačí popsat pracovní činnost, zdroj tepla a období, kdy potíže vznikají.
+Při plánování [měření tepelné a chladové zátěže](/sluzby/mereni-tepelna-chladova-zatez/) potřebujeme vědět, co zaměstnanci dělají, odkud teplo přichází a kdy mají při práci potíže.
 
 [Poptat posouzení tepelné zátěže](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20tepeln%C3%A9%20a%20chladov%C3%A9%20z%C3%A1t%C4%9B%C5%BEe#poptavkovy-formular).
 

@@ -47,7 +47,7 @@ Při porovnávání nabídek požadujte od dodavatelů akustické údaje pro ste
 
 Prodloužení provozu do noci, jiné palivo nebo doplnění jednotky může zasáhnout podmínky původního posouzení. Při takové změně je vhodné ověřit povolení, dokumentaci i příslušné emisní a akustické požadavky.
 
-V NATURCHEMu zajistíme potřebné [hlukové studie](/sluzby/hlukove-studie/), [měření emisí](/sluzby/mereni-emisi/) a odborné podklady ochrany ovzduší. [Pošlete nám popis kogenerace a plánované umístění](/kontakt/).
+Pro kogenerační jednotky zpracováváme [hlukové studie](/sluzby/hlukove-studie/) a podklady k ochraně ovzduší. U zařízení v provozu provádíme také [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis kogenerace a plánované umístění](/kontakt/).
 
 ### Právní podklady
 

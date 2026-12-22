@@ -49,7 +49,7 @@ Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se
 
 Úřad určí potřebný režim podle § 19a. Při přípravě změny se mohou doplnit odborné studie, provozní dokumentace a posouzení vůči použitelným závěrům o BAT.
 
-V NATURCHEMu zajistíme [posouzení a změnu integrovaného povolení](/sluzby/ippc-integrovana-povoleni/). [Pošlete nám platné rozhodnutí a popis připravované změny](/kontakt/).
+Připravíme podklady pro [posouzení a změnu integrovaného povolení](/sluzby/ippc-integrovana-povoleni/). [Pošlete nám platné rozhodnutí a popis připravované změny](/kontakt/).
 
 *Příklad: přidáváte linku do závodu s integrovaným povolením.* Ohlaste zamýšlený stav a uveďte, které kapacity, emise, výduchy nebo podmínky budou jiné. Pokud úřad potřebuje rozhodnutí o změně, upřesní postup a podklady podle § 19a. Po vyjasnění rozsahu prověřte spolu s projektantem, které dřívější studie lze využít a zda se mění podmínky BAT. Vyžaduje-li záměr změnu [integrovaného povolení](/poradna/ippc-kdy-provoz-potrebuje-integrovane-povoleni/), počítejte v harmonogramu s jeho pravomocnou změnou před uskutečněním změny zařízení.
 

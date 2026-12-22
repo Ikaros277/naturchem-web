@@ -13,9 +13,9 @@ heroImage: "/uploads/chatgpt-image-jun-14-2026-08_02_34-pm.webp"
 
 ## Koho se změny týkají
 
-Novela č. 42/2025 Sb. změnila zákon o ochraně ovzduší a řadu povinností provozovatelů. Dopady se liší podle technologie: jiné otázky řeší kotelna, jiné lakovna, recyklační provoz nebo otevřená deponie. Rozdíly mezi jednotlivými provozy vysvětluje přehled [povinností ochrany ovzduší v roce 2026](/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
+Při kontrole povolení po novele č. 42/2025 Sb. postupujte u každého zdroje zvlášť. Změny pro kotelny, lakovny, recyklační provozy a otevřené deponie shrnuje přehled [povinností ochrany ovzduší v roce 2026](/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
 
-Základem je **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Rozhodují technické parametry a projektovaná kapacita, u některých zařízení také pravidla sčítání. Od zařazení se odvíjí povolení provozu i navazující povinnosti.
+Ověřte **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Porovnejte technické parametry a projektovanou kapacitu zařízení s popisem v příloze. Pokud se na zdroj vztahují pravidla sčítání, zohledněte je při určení kapacity. Podle zařazení zjistíte, zda potřebujete povolení provozu a jaké další povinnosti máte.
 
 > **Modelový příklad** Podnik spravuje tři provozovny. U jedné přibylo odprášení, druhá změnila palivo a třetí je beze změny. Ke každé přiřaďte aktuální rozhodnutí a vlastní soupis zdrojů. Dotčené podmínky pak ověříte pro správnou adresu.
 
@@ -23,9 +23,9 @@ Základem je **zařazení zdroje podle aktuální přílohy č. 2 zákona**. Roz
 
 Povolení vymezuje povolenou technologii, její kapacitu a závazné podmínky. Starší rozhodnutí je potřeba porovnat s novými požadavky a skutečným provozem, zejména po rozšíření výroby nebo změně filtrace.
 
-Pro stávající vyjmenované zdroje, jejichž povolení nesplňuje nové obsahové požadavky, stanoví přechodná úprava **podání žádosti o změnu do 1. března 2027**. Jde o lhůtu pro příslušnou skupinu povolení, nikoli o společný termín všech povinností. Pokud Váš zdroj dříve vyjmenovaný nebyl, porovnejte jeho situaci s [režimem pro nově vyjmenované zdroje](/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
+Pokud už provozujete vyjmenovaný zdroj a v povolení chybějí nově požadované náležitosti, **požádejte o změnu do 1. března 2027**. Pro zdroje, které novela nově zařadila do přílohy č. 2, platí [jiné přechodné podmínky](/poradna/nove-metodicke-vyklady-mzp-k-dopovolovanym-zdrojum-co-ma-provozovatel-zkontrolovat/).
 
-U zdrojů nově zařazených mezi vyjmenované platil odlišný přechodný režim. Pokud dosud nemáte jejich povolení vyřešeno, je vhodné prověřit situaci s odborníkem a příslušným krajským úřadem bez odkladu.
+Pokud pro takový zdroj dosud nemáte povolení, proberte co nejdříve další postup s příslušným krajským úřadem a odborníkem na ochranu ovzduší.
 
 ## Jaké oblasti se vyplatí prověřit
 
@@ -40,7 +40,7 @@ U zdrojů nově zařazených mezi vyjmenované platil odlišný přechodný rež
 
 ## Nová technologie ve stávajícím povolení
 
-Doplnění lakovacího boxu, větší filtr nebo jiný druh suroviny může změnit povolovací podmínky. Při posouzení je důležité znát celý areál i předchozí rozhodnutí.
+Pokud přidáváte lakovací box, měníte velikost filtru nebo přecházíte na jinou surovinu, přiložte k popisu změny i schéma areálu a dosavadní rozhodnutí. Zpracovatel pak může posoudit, kterých podmínek povolení se změna dotkne.
 
 Praktické komplikace vznikají například tehdy, když je nová část technologie uvedena v technickém popisu, ale její provoz není odpovídajícím způsobem zahrnutý v rozhodnutí. Rozsah povolení proto posuzujeme podle jeho konkrétního znění.
 
@@ -48,7 +48,7 @@ U připravované investice doporučujeme prověřit ochranu ovzduší před obje
 
 ## Posouzení dopadu novely na Váš zdroj
 
-V NATURCHEMu posoudíme dopad změn na Váš provoz a připravíme potřebné [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/) a související dokumentaci. Pro úvodní konzultaci využijeme stávající povolení a popis provozu. [Kontaktujte nás](/kontakt/).
+Podle stávajícího povolení a popisu provozu posoudíme, které změny se Vás týkají. Připravíme potřebné [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/) i další dokumentaci. [Kontaktujte nás](/kontakt/).
 
 ### Právní podklady
 

@@ -57,7 +57,7 @@ U staršího protokolu zkontrolujte účel a podmínky měření. Pokud byl poř
 
 ## Kdy objednat měření
 
-Měření je vhodným podkladem při nejasných podmínkách, změně provozu, kategorizaci nebo požadavku KHS. U NATURCHEMu zajistíme [měření tepelné a chladové zátěže](/sluzby/mereni-tepelna-chladova-zatez/) a vysvětlíme návaznost výsledku na pracovní podmínky.
+Pokud se podmínky na pracovišti změnily nebo potřebujete podklad pro kategorizaci prací či pro KHS, domluvíme s Vámi [měření tepelné a chladové zátěže](/sluzby/mereni-tepelna-chladova-zatez/). Vysvětlíme Vám, na které práce a podmínky se výsledky vztahují.
 
 [Posoudit práci v chladu](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20tepeln%C3%A9%20a%20chladov%C3%A9%20z%C3%A1t%C4%9B%C5%BEe#poptavkovy-formular).
 

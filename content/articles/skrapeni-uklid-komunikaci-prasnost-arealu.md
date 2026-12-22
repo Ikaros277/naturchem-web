@@ -52,7 +52,7 @@ V mrazu skrápění vytváří náledí a bez vody ho nelze provést, proto prov
 
 ## Výjezd a pojezdy
 
-Stopu materiálu na veřejné komunikaci za branou vidí sousedé i úřad bez měření. Úklid výjezdu plánujte podle směn a nakládek, ne podle pracovní doby kanceláře. Trasy nákladních vozidel veďte mimo plochy, kde se materiál hromadí.
+Pokud auta vynášejí materiál za bránu areálu, naplánujte úklid výjezdu podle směn a času nakládek. Trasy nákladních vozidel veďte mimo plochy, kde se materiál hromadí.
 
 Přibývají-li stížnosti po suchém týdnu hlavně ráno, záznamy mohou ukázat noční nakládku recyklátu a úklid výjezdu až od 8:00. Pomůže pak čištění výjezdu po poslední nakládce místo dalšího odpoledního skrápění. U noční nakládky prověřte také [hluk nočního provozu](/poradna/hluk-nocni-provoz-arealu/).
 

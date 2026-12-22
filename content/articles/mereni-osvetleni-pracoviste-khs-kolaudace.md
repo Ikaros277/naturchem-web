@@ -27,7 +27,7 @@ U ověření elektrického osvětlení podle § 45a odst. 4 se po realizaci prov
 - instalované typy a rozmístění svítidel se prokazatelně shodují s návrhem;
 - vypočtená udržovaná osvětlenost dosahuje alespoň 1,2násobku normou požadované hodnoty pro konkrétní úkol a činnost.
 
-Jde o vymezenou možnost ověření elektrického osvětlení, nikoli o obecnou výjimku ze všech požadavků na osvětlení. Denní osvětlení a prostory bez trvalé práce mají vlastní pravidla. Způsob splnění konkrétní podmínky úřadu je vhodné vyjasnit předem. Pokud připravujete podklady pro celou halu, využijte [přehled měření pro její kolaudaci](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
+Tento postup se týká pouze ověření elektrického osvětlení za uvedených podmínek. Pro denní osvětlení a prostory bez trvalé práce platí vlastní pravidla. S úřadem si předem vyjasněte, čím máte splnění jeho podmínky doložit. Pokud připravujete podklady pro celou halu, využijte [přehled měření pro její kolaudaci](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/).
 
 ## Co může změnit výsledek
 
@@ -48,7 +48,7 @@ Podle příčiny může pomoci doplnění místního světla, jiná regulace, ú
 
 Měření osvětlenosti a rovnoměrnosti má svůj rozsah. Posouzení oslnění, blikání nebo nouzového osvětlení je třeba vymezit podle příslušného účelu; nelze je automaticky odvozovat z jediného měření luxů. Co prověřit v jednotlivých situacích, uvádíme v přehledu [nedostatečného osvětlení na pracovišti](/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 
-U NATURCHEMu zajistíme [měření osvětlení](/sluzby/mereni-osvetleni/). Pro první vymezení služby využijeme popis činností, půdorys a případný požadavek úřadu.
+K návrhu rozsahu [měření osvětlení](/sluzby/mereni-osvetleni/) nám pomůže půdorys s popisem práce na jednotlivých místech. Pokud si ověření vyžádal úřad, přiložte i jeho požadavek.
 
 [Poptat ověření osvětlení](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20osv%C4%9Btlen%C3%AD#poptavkovy-formular).
 

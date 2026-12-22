@@ -50,19 +50,19 @@ U záložních zařízení mohou rozhodovat zvláštní podmínky provozu a dolo
 
 ## Starší zdroj, nový filtr a nepřístupný výduch
 
-**Zdroj funguje mnoho let.** Je vhodné ověřit aktuální zařazení a podmínky povolení. Rozhoduje i případná změna technologie nebo právního režimu.
+U staršího zdroje porovnejte dnešní technologii s popisem v povolení. Ověřte také, zda se od posledního měření nezměnilo zařazení zdroje nebo podmínky, za kterých ho smíte provozovat.
 
-**Máme nový filtr.** Zásah může ovlivnit emise a navazující povinnosti. Rozsah potřebného ověření se určí podle změny.
+Pokud jste vyměnili filtr, připravte technické listy původního i nového zařízení. Podle rozdílů v jejich parametrech lze posoudit, jak se změna může projevit na emisích a co je třeba ověřit.
 
-**Nemáme měřicí místo.** Technická překážka sama o sobě povinnost neruší. Je potřeba včas domluvit proveditelné řešení.
+Chybí-li na výduchu měřicí místo, proberte s měřicí skupinou jeho úpravu včas. Technická překážka Vás povinnosti měřit nezbavuje.
 
 **Úřad žádá „podklady k ovzduší“.** Z konkrétního dokumentu a řízení se vyjasní, zda jde o měření, posudek, studii nebo jiný výstup.
 
 ## Termín a ohlášení
 
-Pro zákonné jednorázové měření je důležité ohlášení v ISPOP a dodržení příslušných lhůt. Provozovatel potřebuje současně zajistit potřebný provoz a bezpečnou součinnost. Podrobnosti upřesní autorizovaná osoba.
+U povinného jednorázového měření si s autorizovanou osobou domluvte provozní režim a bezpečný přístup k měřicímu místu. Ověřte také, kdo ve stanovené lhůtě ohlásí termín v ISPOP.
 
-U NATURCHEMu posoudíme podmínky Vašeho zdroje a zajistíme [měření emisí](/autorizovana-osoba-mereni-emisi/) nebo odpovídající odborný podklad.
+Z povolení a popisu provozu zjistíme, zda pro Váš zdroj připadá v úvahu [měření emisí](/autorizovana-osoba-mereni-emisi/) nebo jiný způsob zjišťování emisí. Potřebné podklady Vám připravíme.
 
 [Ověřit povinnost měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 

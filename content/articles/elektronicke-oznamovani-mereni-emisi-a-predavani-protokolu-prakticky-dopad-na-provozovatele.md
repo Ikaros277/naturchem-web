@@ -30,7 +30,7 @@ Den ohlášení ani den měření se do pětidenní lhůty nezapočítávají. U
 
 MŽP připustilo do 24. května 2026 včetně přechodné předání do datové schránky příslušného inspektorátu ČIŽP. Pro současná měření se používá standardní elektronický režim ISPOP.
 
-Měření provedená do konce roku 2025 mají vlastní přechodná pravidla pro předávání protokolů. Rozhoduje datum provedení měření, nikoli pouze datum vyhotovení dokumentu.
+Pro předávání protokolů z měření provedených do konce roku 2025 platí přechodná pravidla. I když laboratoř vystavila protokol až v roce 2026, vycházejte z data, kdy měření proběhlo.
 
 ## Změna termínu nebo rozsahu měření
 
@@ -48,7 +48,7 @@ Provozovatel proto potřebuje změnu výroby či odstávku včas komunikovat s l
 
 **Výroba se plánuje nepravidelně.** Termín je vhodné navázat na skutečný výrobní plán a rezervu pro ohlášení.
 
-**Ohlášení zajišťuje externí správce.** Potřebuje odpovídající zmocnění. Rozsah zastupování má být vymezen předem.
+Pokud má ohlášení podat externí správce, vymezte předem v jeho zmocnění, při kterých úkonech Vás může zastupovat.
 
 **ISPOP má výpadek.** MŽP stanoví zvláštní doporučený postup včetně doložení nedostupnosti. Výpadek je potřeba řešit bezodkladně podle aktuálních oficiálních pokynů.
 

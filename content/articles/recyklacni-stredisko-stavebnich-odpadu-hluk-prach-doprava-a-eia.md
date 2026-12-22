@@ -31,7 +31,7 @@ U EIA se porovnává celý záměr s přílohou č. 1 zákona č. 100/2001 Sb. O
 | Zásoby materiálu | Odkryté plochy, vlastnosti materiálu a působení větru |
 | Doprava | Počet nákladních vozidel, trasy a stav komunikací |
 
-Hluková studie hodnotí předpokládaný provoz a umožňuje vybrat vhodné umístění techniky nebo protihlukové opatření. Rozptylová studie posuzuje dopad emisí na kvalitu ovzduší. Její potřebnost se odvíjí od příslušného řízení a podmínek zákona, nikoli automaticky od každého použití drtiče.
+Hluková studie hodnotí předpokládaný provoz a umožňuje vybrat vhodné umístění techniky nebo protihlukové opatření. Rozptylová studie posuzuje dopad emisí na kvalitu ovzduší. Zda budete pro provoz drtiče potřebovat rozptylovou studii, ověřte podle druhu řízení a zákonných podmínek pro daný zdroj.
 
 > **Modelový příklad** Drtič se přesouvá jen v rámci areálu, nakladač ale nově jezdí kolem obytné zástavby. Do srovnání obou variant zahrňte i délku jízd a novou polohu přesypu.
 

@@ -32,7 +32,7 @@ ISPOP slouží k plnění vybraných ohlašovacích povinností v životním pro
 
 Existence provozovny sama neurčuje všechny formuláře a termíny. Posuzuje se konkrétní činnost, zdroj, nakládání a případné zákonné podmínky či prahy. Každá agenda má vlastní rozsah a lhůtu.
 
-Nový zdroj, změna technologie nebo zahájení jiné činnosti mohou povinnosti změnit. Je vhodné vyhodnotit je současně s provozní změnou, nikoli vycházet pouze z loňského seznamu podání. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
+Při zavedení nového zdroje, změně technologie nebo zahájení jiné činnosti projděte loňský seznam hlášení. Ověřte, která podání se změní a zda Vám některé povinnosti přibudou. Roční podání a potřebné podklady popisujeme v přehledu [souhrnné provozní evidence](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/).
 
 ## Co lze předat externímu zpracovateli
 
@@ -40,7 +40,7 @@ Odborný zpracovatel může posoudit povinnosti, připravit hlášení a v rozsa
 
 | Oblast | Co má být dohodnuto |
 | --- | --- |
-| Rozsah | Za které agendy, provozovny a období se služba zajišťuje |
+| Rozsah | Která hlášení, provozovny a období objednávka zahrnuje |
 | Údaje | Kdo potvrdí výrobní a evidenční podklady |
 | Podání | Kdo hlášení odešle a na základě jakého zastoupení |
 | Doklady | Kdo převezme výstup a sleduje případné doplnění |

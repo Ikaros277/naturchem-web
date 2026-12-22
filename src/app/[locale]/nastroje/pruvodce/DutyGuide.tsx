@@ -7,8 +7,10 @@ import { leaveGuide, type GuideDraft } from "@/lib/guide-handoff";
 import { sendGtagEvent } from "@/lib/gtag";
 import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
+import { GuidePdf } from "@/components/GuidePdf";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { resolveGuide } from "./period";
+import { customerGuidance, resultDocument, resultLabels } from "./customer-guidance";
 import { customerScreen } from "./customer-menu";
 import { choiceMenu } from "./choices";
 import { airGuidePath } from "./questions";
@@ -89,13 +91,15 @@ const OperatingCheck = dynamic(() => import("./OperatingCheck"), {
   loading: () => <p role="status">Načítáme podmínky pro rok 2027…</p>
 });
 
-function Summary({ result, preview2027, path, labels, year2027, origin, refine, children }: {
+function Summary({ result, period, preview2027, path, labels, year2027, origin, refine, children }: {
+  period: string;
   children: React.ReactNode;
   result: Guidance; preview2027: boolean; path: string[]; labels: string[];
   year2027: boolean; origin?: string; refine: boolean;
 }) {
   const service = result.service && getService(result.service);
   const showContact = Boolean(service || result.enquiry);
+  const headings = resultLabels("cs", showContact);
   const [checking, setChecking] = useState(false);
   const canCheck = year2027 && path.includes("zdrojRok") && ["limitVyduchu", "terminZdroje", "provozniPodminky"].includes(path.at(-1) ?? "");
   const entryButton = useRef<HTMLButtonElement>(null);
@@ -141,12 +145,12 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
       setChecking(false);
       requestAnimationFrame(() => entryButton.current?.focus());
     }}
-    contact={(lines, missing) => {
+    contact={(lines, missing, help) => {
       const target = missing ? results.bezPovoleni : result;
       const inquiry = prepareDraft(target, lines, missing ? [] : selected, true, origin, missing ? "bezPovoleni" : path.at(-1));
       return <div className={styles.summary}><aside className={styles.offer} style={{ gridColumn: "1 / -1" }}>
         <h2>{missing ? "Pomůžeme Vám se zařazením zdroje" : "Prověříme Váš konkrétní provoz"}</h2>
-        <p>{missing ? target.offer : "Porovnáme podmínky Vašeho povolení s předpisy a posledním protokolem. Navrhneme rozsah měření a vhodný termín."}</p>
+        <p>{help}</p>
         <Request result={target} draft={inquiry} primary label={missing ? "Probrat povolení" : "Ověřit podmínky s technikem"} />
         <details className={styles.preview}><summary>Náhled poptávky</summary><p>{inquiry.message}</p>
           <small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small></details>
@@ -163,32 +167,29 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
     </section>}
     <div className={styles.summary}>
       <article className={styles.nextStep}>
+        <section className={styles.requirement}>
+          <h2>{headings.rule}</h2>
+          <p>{result.rule}</p>
+        </section>
         {result.duties && (
           <section className={styles.duties}>
-            <h2>{result.dutiesTitle ?? "Vaše povinnosti"}</h2>
+            <h2>{result.dutiesTitle ?? headings.duties}</h2>
             <dl>{result.duties.map(([label, text]) => (
               <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
             ))}</dl>
           </section>
         )}
-        <section className={styles.advice}>
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-            <circle cx="12" cy="12" r="9.5" /><path d="m8 16 2-6 6-2-2 6z" />
-          </svg>
-          <div>
-            <h2>Jak postupovat</h2>
-            <p>{result.action}</p>
+        <div className={styles.practical}>
             {["vysvetleniPrace", "vysvetleniHluk", "mereni-vysledky", "protokolPrace"].includes(path.at(-1) ?? "") &&
               <Link prefetch={false} className={styles.deep} href="/nastroje/jak-cist-merici-protokol/">Jak číst měřicí protokol <Arrow /></Link>}
             {result.context?.map(([label, text]) => (
               <p className={styles.context} key={label}><strong>{label}</strong> {text}</p>
             ))}
             {result.airGuide && <Link prefetch={false} className={styles.deep} href={airGuidePath}>Prověřit povinnosti podle zdroje <Arrow /></Link>}
-          </div>
-        </section>
+        </div>
       </article>
       <aside className={showContact ? styles.offer : styles.tip}>
-        <h2 ref={offerHeading} tabIndex={-1}>{showContact ? "Co pro Vás zajistíme" : "Naše doporučení"}</h2>
+        <h2 ref={offerHeading} tabIndex={-1}>{headings.offer}</h2>
         <p>{result.offer}</p>
         {showContact && <>
           <Request result={result} draft={draft} primary label={draft.services.length > 1 ? "Poptat společný rozsah" :
@@ -209,7 +210,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <path d="M8 5H4v16h16V5h-4M8 3h8v4H8zM8 12h8M8 16h6" />
           </svg>
-          <div><h2>Co si připravit</h2><p>{result.docs}</p></div>
+          <div><h2>{headings.docs}</h2><p>{result.docs}</p></div>
         </section>
         {result.sources.length > 0 && (
           <details className={styles.sources}>
@@ -250,6 +251,9 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
       </div>
       </section>
     </details>}
+    <GuidePdf report={resultDocument("cs", result, period,
+      [...(origin ? [origin] : []), ...labels, ...selected.map(item => item.label)],
+      preview2027, selected.map(item => [item.topic, item.advice]))} />
     </>
   );
 }
@@ -294,7 +298,8 @@ export function DutyGuide() {
   const [hash, section] = fragment.split("!");
   const date = snapshot.slice(0, 10);
   const state = resolveGuide(hash, date);
-  const { path, origin, invalid, planning, limited, year2027, graph: questions, airAvailable, canPlan, annual, annualResult, preparationOnly, result } = state;
+  const { path, origin, invalid, planning, limited, year2027, graph: questions, airAvailable, canPlan, annual, annualResult, preparationOnly } = state;
+  const result = state.result && !preparationOnly ? customerGuidance("cs", path, state.result) : state.result;
   const title = useRef<HTMLHeadingElement>(null);
   const previous = useRef("");
 
@@ -453,13 +458,15 @@ export function DutyGuide() {
             {result ? (
               <>
               <Summary key={snapshot} result={result} preview2027={canPlan && year2027 && !annualResult}
+                period={preparationOnly ? "Příprava podkladů" : annualResult ? "Roční podání za rok 2026" :
+                  year2027 ? "Rok 2027 – stav k 16. 12. 2026" : "Rok 2026"}
                 labels={labels} path={path} year2027={year2027 && !annualResult && !preparationOnly}
                 origin={origin && results[origin].title} refine={!preparationOnly}>
                 <header className={styles.verdict}>
                   <div>
                     <p className={styles.kicker}>{result.title}</p>
                     <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
-                    <p className={styles.rule}>{result.rule}</p>
+                    <p className={styles.rule}>{result.action}</p>
                   </div>
                   <span className={styles.figure}>
                     <ServiceDrawing slug={drawing[0]} index={drawing[1]} />
@@ -562,7 +569,7 @@ export function DutyGuide() {
         </div>}
         <footer className={styles.footer}>
           <p>Výsledek je orientační. Pro Váš případ rozhodují platné předpisy a podmínky vydaných rozhodnutí.</p>
-          {result && <button type="button" onClick={() => window.print()}>Vytisknout výsledek</button>}
+          {result && !invalid && <button type="button" onClick={() => window.print()}>Vytisknout výsledek</button>}
         </footer>
       </div>
     </main>

@@ -17,7 +17,7 @@ Polyuretanová lepidla, pěny a některé dvousložkové laky obsahují diisokya
 
 Omezení v příloze XVII REACH, položce 74, se týká průmyslového a profesionálního použití diisokyanátů. Od 24. srpna 2023 musí zaměstnavatel nebo OSVČ zajistit úspěšné absolvování příslušného školení před použitím, pokud se neuplatní výjimka pro obsah diisokyanátů jednotlivě i v kombinaci **nižší než 0,1 % hmotnostních**.
 
-Hranice tedy zahrnuje i výrobek s obsahem přesně 0,1 %. Rozhoduje obsah vymezený omezením, nikoli obecný obchodní název „PUR“ nebo „tvrdidlo“. Informace o výrobku a povinném školení poskytuje dodavatel.
+Omezení se vztahuje i na výrobek s obsahem přesně 0,1 %. Z označení „PUR“ nebo „tvrdidlo“ obsah diisokyanátů nevyčtete. Informace o složení výrobku a povinném školení Vám poskytne dodavatel.
 
 Rozsah školení musí odpovídat práci, včetně činností, jako je čištění zařízení nebo manipulace s nevytvrzenými zbytky. Zaměstnavatel nebo OSVČ doloží úspěšné absolvování a zajistí obnovu školení **nejméně jednou za pět let** podle bodu 8 položky 74. Při změně tvrdidla si vyžádejte aktuální bezpečnostní list, zkontrolujte podmínky použití a ověřte, že dosavadní školení pokrývá nový způsob práce.
 
@@ -44,7 +44,7 @@ Zaměstnavatel hodnotí chemická rizika podle nařízení vlády č. 361/2007 S
 
 Měření může být potřebným podkladem pro hodnocení expozice, kategorizaci prací nebo požadavek KHS. Zvláštní pozornost zaslouží nástřik, ohřev, otevřené aplikace a změny větrání či technologie.
 
-Laboratoř určí sledované látky a metodu podle složení výrobků a účelu hodnocení. Výsledek musí odpovídat skutečným činnostem a použitelným limitům. Provozovatel obdrží protokol; vlastní odběrový a analytický postup zajišťuje laboratoř. Co rozhoduje o rozsahu, uvádíme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
+Podle složení výrobků a účelu hodnocení laboratoř vybere sledované látky, způsob odběru a metodu analýzy. V protokolu pak najdete výsledky pro posuzované činnosti a příslušné limity. Rozsah měření popisujeme v přehledu [měření chemických látek na pracovišti](/poradna/mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni/).
 
 ## Situace, které je vhodné přezkoumat
 
@@ -52,7 +52,7 @@ Při změně tvrdidla nebo lepidla může být potřeba upravit ochranná opatř
 
 Při zdravotních obtížích zaměstnanců patří posouzení také poskytovateli pracovnělékařských služeb. Měření pracovního prostředí poskytuje informace o podmínkách práce, zdravotní diagnózu stanovuje lékař.
 
-U NATURCHEMu posoudíme [chemické látky v provozu](/sluzby/chemicke-latky/) a zajistíme odpovídající [měření pracovního ovzduší](/sluzby/pracovni-prostredi/).
+Podle bezpečnostních listů a popisu práce posoudíme [chemické látky v provozu](/sluzby/chemicke-latky/) a navrhneme rozsah [měření pracovního ovzduší](/sluzby/pracovni-prostredi/).
 
 [Posoudit používání diisokyanátů](/kontakt/?service=Pracovn%C3%AD%20prost%C5%99ed%C3%AD#poptavkovy-formular).
 

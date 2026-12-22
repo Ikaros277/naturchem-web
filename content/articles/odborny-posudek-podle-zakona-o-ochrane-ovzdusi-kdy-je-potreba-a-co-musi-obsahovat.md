@@ -27,11 +27,11 @@ Podle [§ 11 odst. 7 zákona č. 201/2012 Sb.](https://mze.gov.cz/public/portal/
 | Záložní zdroj kódu 1.2 nebo 1.3 | Výjimka předpokládá plynné nebo kapalné palivo, celkový jmenovitý tepelný příkon **do 5 MW včetně** a nejvýše **300 provozních hodin za kalendářní rok**. |
 | Změna povolení bez navýšení výkonu, kapacity ani emisí | Ověřte výjimku. Neplatí pro řízení o technické podmínce, která nahrazuje specifický emisní limit. |
 
-Při posouzení spalovacího zdroje zjistěte **tepelný příkon**, nikoli elektrický výkon zařízení, a uplatněte příslušná pravidla sčítání. Výjimka z posudku sama nemění povinnost mít povolení nebo zjišťovat emise.
+U spalovacího zdroje vyhledejte v technické dokumentaci **tepelný příkon** a uplatněte příslušná pravidla sčítání. Pokud máte k dispozici jen elektrický výkon zařízení, vyžádejte si od dodavatele také hodnotu tepelného příkonu. Výjimka z posudku sama nemění povinnost mít povolení nebo zjišťovat emise.
 
-Pro investora je důležité zjistit požadovaný rozsah příloh při přípravě záměru, aby podklady odpovídaly řízení, které bude vedeno.
+Než zadáte přípravu příloh, ověřte s úřadem, které podklady bude pro zamýšlené řízení potřebovat.
 
-> **Modelový příklad** Dodavatel nabízí dvě varianty odsávání. Jedna vrací část vzduchu do haly, druhá odvádí vše ven. V žádosti o nabídku posudku uveďte obě schémata a označte, která varianta je v projektu.
+> **Modelový příklad** Dodavatel navrhl dvě varianty odsávání. Jedna vrací část vzduchu do haly, druhá odvádí vše ven. V žádosti o nabídku posudku uveďte obě schémata a označte, která varianta je v projektu.
 
 ## Posudek, studie a měření
 
@@ -54,7 +54,7 @@ Při investici se někdy během přípravy změní dodavatel, filtrace nebo polo
 
 Posudek poskytne odborný podklad pro rozhodování úřadu. Vysvětlí použité zařazení a požadavky, které se mají promítnout do podmínek provozu. O vydání povolení rozhoduje příslušný úřad.
 
-V NATURCHEMu zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby [rozptylovou studii](/sluzby/rozptylove-studie/) či provozní řád. [Probereme s Vámi potřebné přílohy](/kontakt/).
+K žádosti Vám zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby také [rozptylovou studii](/sluzby/rozptylove-studie/) či provozní řád. [Probereme s Vámi potřebné přílohy](/kontakt/).
 
 ### Právní podklady
 

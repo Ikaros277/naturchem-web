@@ -103,9 +103,9 @@
     "Match operating records to each source under inspection",
     "Betriebsaufzeichnungen den kontrollierten Quellen zuordnen"
   ],
-  "Rozsah kontroly zjistíte z požadavku inspekce. Podklady za celou provozovnu mohou zahrnovat i zařízení, na která se dotaz nevztahuje.": [
-    "The inspectorate’s request defines the scope. Site-wide records may include equipment outside the inspection.",
-    "Der Prüfumfang ergibt sich aus der Anforderung der Inspektion. Die Unterlagen des Gesamtbetriebs können auch Anlagen enthalten, die nicht Gegenstand der Prüfung sind."
+  "Rozsah kontroly vymezuje požadavek inspekce. Může se týkat jen některých zařízení a konkrétního období.": [
+    "The inspection request may cover only certain units and a specific period.",
+    "Die Anforderung der Inspektion kann einzelne Anlagen und einen bestimmten Zeitraum betreffen."
   ],
   "Označte období a výduchy, kterých se kontrola týká. Porovnejte skutečnou technologii s povolením, pokud bylo vydáno. Připojte příslušnou evidenci, dostupné protokoly a potvrzení o hlášeních. Pokud doklad chybí, popište inspekci skutečný stav a ověřte způsob doplnění.": [
     "Mark the period and outlets covered. Compare the process in use with the permit if one was issued. Attach relevant records, available measurement reports and filing receipts. If evidence is missing, explain the situation to the inspectorate and ask how to supply it.",
@@ -131,9 +131,9 @@
     "Match the result to the location, time and operating conditions",
     "Ergebnis dem Ort, der Zeit und dem Betriebszustand zuordnen"
   ],
-  "Hodnota u zařízení a výsledek u okna domu popisují dvě různá místa. V závěru protokolu vyhledejte bod, který Vás zajímá.": [
-    "A reading at the machine and one at a house window describe two different locations. Find the point you need in the report’s conclusions.",
-    "Ein Wert an der Anlage und ein Messergebnis am Wohnhausfenster beziehen sich auf unterschiedliche Orte. Suchen Sie in der Auswertung den für Sie relevanten Punkt."
+  "Hodnota u zařízení a výsledek u okna domu popisují dvě různá místa. Pro posouzení stížnosti záleží i na tom, co v době měření běželo.": [
+    "Levels at a machine and at a window refer to different locations. The equipment running during the test also matters.",
+    "Messwerte an einer Maschine und am Fenster betreffen unterschiedliche Orte. Auch der Betrieb während der Messung spielt eine Rolle."
   ],
   "Na plánku najděte měřicí bod. V tabulce rozlište den a noc a ověřte, co při měření běželo. Pokud se ptáte například na noční spínání ventilátoru, zjistěte u zpracovatele, zda je záznam zachytil.": [
     "Locate the measurement point on the plan. Check day and night separately in the table and find out which equipment was operating. If you are concerned about a fan starting at night, ask the report author whether the recording captured it.",

@@ -45,27 +45,27 @@ const choices = {
 } satisfies { [K in ChoiceQuestion]: { value: NonNullable<BoilerAnswers[K]>; label: string; detail?: string }[] };
 
 const reviewCopy = {
-  date: ["Pravidla čekají na aktualizaci", "Průvodce pro dnešní datum nemá ověřené znění předpisů. Otevřete účinné znění nebo s námi proberte svůj zdroj."],
-  multiple: ["Ověřte, zda se příkony sčítají", "Připravte jmenovité příkony jednotlivých zařízení a informace o odvodu spalin. Zařazení více zdrojů tento průvodce neposuzuje."],
+  date: ["Pravidla čekají na aktualizaci", "Průvodce pro dnešní datum nemá ověřené znění předpisů. Aktuální pravidla s Vámi projdeme individuálně."],
+  multiple: ["Více kotlů v provozovně", "Podle jmenovitých příkonů a odvodu spalin prověříme, jestli se příkony sčítají. Zařazení více zdrojů tento průvodce neposuzuje."],
   other: ["Tento zdroj průvodce zatím nepokrývá", "Zařazení prověříme podle typu technologie, paliva a technických parametrů zdroje."],
-  "source-unknown": ["Nejdřív ověřte typ zdroje", "V technické dokumentaci zjistěte palivo, typ a počet spalovacích zařízení ve stejné provozovně."],
-  "power-unknown": ["K zařazení potřebujete příkon", "V technickém listu nebo na štítku kotle hledejte jmenovitý tepelný příkon."],
-  "too-large": ["Příkon je mimo rozsah průvodce", "Tato verze posuzuje samostatné kotle do 5 MW včetně. Limity větších zdrojů ověřte samostatně podle zařízení a povolení."]
+  "source-unknown": ["Typ spalovacího zařízení", "Podle dokumentace prověříme palivo, typ a počet spalovacích zařízení ve stejné provozovně."],
+  "power-unknown": ["Zařazení podle příkonu", "Z technického listu nebo fotografie štítku kotle zjistíme jmenovitý tepelný příkon."],
+  "too-large": ["Příkon je mimo rozsah průvodce", "Tato verze posuzuje samostatné kotle do 5 MW včetně. Limity větších zdrojů posoudíme samostatně podle zařízení a povolení."]
 } satisfies Record<GuideReviewReason, [string, string]>;
 
 const limitReviewCopy = {
   "exact-threshold": "Kód 1.1 začíná na 300 kW. Nejnižší pásmo v tabulce 3.1.1 začíná nad 300 kW, proto na přesné hranici limit neuvádíme.",
-  older: "Pro kotle uvedené do provozu před 20. prosincem 2018 použijte příslušnou tabulku vyhlášky. Připravte technické údaje a datum uvedení.",
-  planned: "Pro plánovaný kotel si ověřte znění vyhlášky k plánovanému spuštění. Před zahájením provozu vyjmenovaného zdroje řešte povolení.",
-  "commissioning-unknown": "Pro výběr tabulky s limity zjistěte datum uvedení kotle do provozu.",
-  special: "Nízký počet provozních hodin nebo zvláštní režim mohou změnit výsledek. Připravte údaje o skutečné době a účelu provozu.",
-  "operation-unknown": "Pro výběr tabulky s limity ověřte provozní hodiny a případný zvláštní režim."
+  older: "Pro kotle uvedené do provozu před 20. prosincem 2018 vybereme příslušnou tabulku vyhlášky podle údajů o kotli.",
+  planned: "Pro plánovaný kotel prověříme znění vyhlášky k plánovanému spuštění. Vyjmenovaný zdroj vyžaduje povolení před zahájením provozu.",
+  "commissioning-unknown": "O výběru tabulky s limity rozhoduje i datum uvedení kotle do provozu.",
+  special: "Nízký počet provozních hodin nebo zvláštní režim mohou změnit výsledek. Zohledníme dobu i účel provozu.",
+  "operation-unknown": "Pro výběr tabulky s limity prověříme provozní hodiny a případný zvláštní režim."
 } satisfies Record<LimitReviewReason, string>;
 
 const permitCopy = {
-  yes: "Porovnejte hodnoty s platným povolením. To může stanovit přísnější limit nebo další podmínky.",
-  no: "Podle zadaných údajů kotel předběžně odpovídá položce přílohy č. 2. Zařazení a postup k získání povolení řešte s krajským úřadem.",
-  unknown: "Zjistěte, zda pro tento kotel máte platné povolení. Dokud stav neznáme, závazné podmínky pro provoz neurčujeme."
+  yes: "Platné povolení může stanovit přísnější limit nebo další podmínky.",
+  no: "Podle zadaných údajů kotel předběžně odpovídá položce přílohy č. 2. Prověříme zařazení a připravíme žádost pro krajský úřad.",
+  unknown: "Pro určení závazných podmínek potřebujeme znát stav povolení. Projdeme s Vámi i neúplné podklady."
 } satisfies Record<NonNullable<BoilerAnswers["permit"]>, string>;
 
 const emptyPower = { value: "", unit: "kW", unknown: false } as const;
@@ -112,7 +112,7 @@ function GuideResult({ result, assessedOn, headingRef, onDuties }: {
       )}
       {limits?.kind === "standard" && limits.permit !== "yes" && (
         <div className={styles.notice}>
-          <h3>{limits.permit === "no" ? "Nejprve řešte povolení provozu" : "Nejprve zjistěte stav povolení"}</h3>
+          <h3>{limits.permit === "no" ? "Povolení provozu" : "Stav povolení není znám"}</h3>
           <p>{permitCopy[limits.permit]}</p>
         </div>
       )}
@@ -135,15 +135,15 @@ function GuideResult({ result, assessedOn, headingRef, onDuties }: {
           </div>
         </>
       )}
-      {result.kind !== "listed" && <p className={styles.hint}>
-        Pošlete nám údaje ze štítků kotlů a popište, jak jsou napojené na komín. Prověříme zařazení kotelny a upřesníme, zda potřebujete měření.
-      </p>}
+      <h3 className={styles.resultHeading}>S čím Vám pomůžeme</h3>
+      <p className={styles.hint}>Prověříme zařazení kotelny a upřesníme, zda potřebujete měření. Na úvod nám stačí popis kotelny nebo fotografie štítku.</p>
       <div className={styles.resultLinks}>
         {result.kind === "listed"
           ? <button className={styles.primary} type="button" onClick={onDuties}>Pokračovat k povinnostem kotelny <span aria-hidden="true">→</span></button>
           : <Link className={styles.primary} href="/kontakt/#poptavkovy-formular" prefetch={false}>
             {needsReview ? "Probrat zařazení zdroje" : "Probrat povinnosti kotelny"}
           </Link>}
+        {result.kind === "listed" && <Link href="/kontakt/#poptavkovy-formular" prefetch={false}>Probrat kotelnu s námi</Link>}
         {result.kind === "listed" && (
           limits?.kind === "standard" && limits.permit === "yes"
             ? <Link href="/sluzby/mereni-emisi/" prefetch={false}>Měření emisí</Link>

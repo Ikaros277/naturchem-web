@@ -5,8 +5,7 @@ import { notFound } from "next/navigation";
 import { boilerGuidePath } from "@/lib/stationary-source-guide";
 import { airRegulationVersion, airSources } from "@/lib/air-regulation-sources";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
-import { SourceGuide } from "./SourceGuide";
-import { AirGuidePeriod } from "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod";
+import { AirStart } from "./AirStart";
 import { AirGuideIntl } from "../pruvodce-stacionarnim-zdrojem/AirGuideIntl";
 import { GuideIcon } from "./GuideInterface";
 import ui from "./flow.module.css";
@@ -59,7 +58,7 @@ export default async function StationarySourceGuidePage({ params }: { params: Pr
         </div>
       </header>
       <div className={ui.workspace}>
-        <AirGuidePeriod><SourceGuide /></AirGuidePeriod>
+        <AirStart />
         <aside className={ui.sidebar} aria-label="Podklady a rozsah průvodce">
           <section className={ui.asideCard}>
             <div className={ui.asideTitle}><GuideIcon name="permit" /><h2>Co si připravit</h2></div>
@@ -72,9 +71,9 @@ export default async function StationarySourceGuidePage({ params }: { params: Pr
           </section>
           <section className={ui.asideSources}>
             <div className={ui.asideTitle}><GuideIcon name="shield" /><h2>Právní podklady</h2></div>
-            <p>Pravidla prověřena k <time dateTime={airRegulationVersion.checkedOn}>21. 11. 2026</time>.</p>
-            <a href={airSources.annex2.href} target="_blank" rel="noreferrer">Zákon č. 201/2012 Sb. <span aria-hidden="true">↗</span></a>
-            <a href={airSources.decreePeriods.href} target="_blank" rel="noreferrer">Vyhláška č. 415/2012 Sb. <span aria-hidden="true">↗</span></a>
+            <p>Zařazení podle činnosti: kontrola k <time dateTime={airRegulationVersion.checkedOn}>21. 11. 2026</time>. Pro rok 2027 najdete odkazy na příslušné znění u výsledku.</p>
+            <a href={airSources.lawLatest.href} target="_blank" rel="noreferrer">Zákon č. 201/2012 Sb. <span aria-hidden="true">↗</span></a>
+            <a href={airSources.decreeLatest.href} target="_blank" rel="noreferrer">Vyhláška č. 415/2012 Sb. <span aria-hidden="true">↗</span></a>
           </section>
         </aside>
       </div>

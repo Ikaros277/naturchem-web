@@ -60,7 +60,7 @@ export const industry: Record<string, Operation> = {
     "NH₃ 50",
   ]),
   "4.1.1": table("3.1.1", "A", "Příprava vsázky pro pražení nebo slinování rudy.", ["TZL 50"]),
-  "4.1.2": table("3.1.2", "A", "Spékací pás aglomerace. U Hg a PCDD/F zkontrolujte také část A přílohy č. 4 zákona.", [
+  "4.1.2": table("3.1.2", "A", "Spékací pás aglomerace. U Hg a PCDD/F prověříme také část A přílohy č. 4 zákona.", [
     "TZL 30",
     "SO₂ 400",
     "NOₓ 400",
@@ -219,7 +219,7 @@ export const industry: Record<string, Operation> = {
   "6.4": table(
     "5.1.3",
     "C",
-    "PVC. Zvlášť zkontrolujte obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).",
+    "PVC. Zvlášť posoudíme obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).",
     ["Vinylchlorid 5|Odpadní plyn"],
   ),
   "6.5": table("5.1.4", "C", "Mimo kapalné epoxidy zpracovávané přímo na místě konečného použití.", [
@@ -228,7 +228,7 @@ export const industry: Record<string, Operation> = {
     "TOC 50|PUR dílce a stavebniny bez nadouvání uhlovodíkem",
     "NH₃ 50|Tepelné zpracování aminoplastů či fenoplastů",
   ]),
-  "6.6": table("5.1.5", "C", "Viskóza. U střiže a textilního hedvábí ověřte také měrnou výrobní emisi sirouhlíku 200 000 g/t.", [
+  "6.6": table("5.1.5", "C", "Viskóza. U střiže a textilního hedvábí posoudíme také měrnou výrobní emisi sirouhlíku 200 000 g/t.", [
     "H₂S 10|Mimo kordové hedvábí",
     "H₂S 50|Kordové hedvábí",
     "CS₂ 100|Mimo kordové hedvábí",
@@ -289,7 +289,7 @@ export const industry: Record<string, Operation> = {
   "7.8": table(
     "6.7",
     "C",
-    "Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posuďte změnu podmínek podle poznámky 4 a integrované povolení.",
+    "Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posoudíme změnu podmínek podle poznámky 4 a integrované povolení.",
     [
       "TZL 10|Broušení",
       "TZL 30|Mimo broušení a sušení třísek a vláken",
@@ -308,7 +308,7 @@ export const industry: Record<string, Operation> = {
   "7.14": table(
     "6.12",
     "C",
-    "Mimo kategorii 6.8 přílohy č. 1 zákona o integrované prevenci, kde platí A. Rozsah PAH ověřte v poznámce 4.",
+    "Mimo kategorii 6.8 přílohy č. 1 zákona o integrované prevenci, kde platí A. Rozsah PAH uvádí poznámka 4.",
     [
       "TZL 50",
       "TOC 100|Míchání a formování s kapalnými pojivy za tepla",

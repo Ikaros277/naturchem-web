@@ -33,7 +33,7 @@ const solutions: Record<string, Guidance> = {
   svetloNavrh: {
     title: "Výpočty osvětlení",
     answer: "Označte ve výkresu místa, kde potřebujete světlo ověřit",
-    rule: "Při výběru svítidel nebo změně dispozice porovnejte varianty výpočtem. Pokud potřebujete protokol o skutečném osvětlení po montáži, zvolte měření na místě.",
+    rule: "Při výběru svítidel nebo změně dispozice lze varianty porovnat výpočtem. Skutečné osvětlení po montáži dokládá protokol z měření na místě.",
     action: "U pracovišť zakreslete stroje, regály a výšku pracovních ploch. Pro posouzení denního světla a zastínění vyznačte okna, světové strany a okolní budovy.",
     docs: "Půdorys, řez, účel výpočtu a dostupné údaje o svítidlech nebo zasklení.",
     offer: "Porovnáme varianty osvětlení a výsledky vyznačíme v půdorysu. U zastínění a proslunění nejprve ověříme, zda můžeme požadované posouzení zpracovat.",
@@ -43,7 +43,7 @@ const solutions: Record<string, Guidance> = {
   svetloVenku: {
     title: "Osvětlení venkovního pracoviště",
     answer: "Vyznačte, kde lidé pracují a kudy se pohybují",
-    rule: "Na nakládací rampě potřebují lidé dobře vidět na štítky i na cestu mezi vozidly. Uveďte, kde čtou drobný tisk, kde manipulují s nákladem a kudy procházejí.",
+    rule: "Na nakládací rampě potřebují lidé vidět na štítky i na cestu mezi vozidly. Požadavky na osvětlení se podle činnosti liší.",
     action: "Zakreslete nakládací místa, trasy a překážky, které stíní svítidlům. Domluvte termín za tmy při běžném nastavení osvětlení. Uveďte, pokud se část světel v noci vypíná.",
     docs: "Situaci areálu, provozní dobu a projekt osvětlení, případně požadavek úřadu.",
     offer: "Změříme umělé osvětlení na venkovních pracovištích a zpracujeme protokol.",
@@ -79,7 +79,7 @@ const solutions: Record<string, Guidance> = {
   kontrolaCizp: {
     title: "Kontrola zdroje znečišťování ovzduší",
     answer: "Ke každému kontrolovanému zdroji přiřaďte jeho provozní záznamy",
-    rule: "Rozsah kontroly zjistíte z požadavku inspekce. Podklady za celou provozovnu mohou zahrnovat i zařízení, na která se dotaz nevztahuje.",
+    rule: "Rozsah kontroly vymezuje požadavek inspekce. Může se týkat jen některých zařízení a konkrétního období.",
     action: "Označte období a výduchy, kterých se kontrola týká. Porovnejte skutečnou technologii s povolením, pokud bylo vydáno. Připojte příslušnou evidenci, dostupné protokoly a potvrzení o hlášeních. Pokud doklad chybí, popište inspekci skutečný stav a ověřte způsob doplnění.",
     docs: "Požadavek ČIŽP, seznam zdrojů, dostupná rozhodnutí, záznamy o provozu a změnách.",
     service: "ispop", contactLabel: "Probrat podklady pro ČIŽP",

@@ -1,0 +1,94 @@
+{
+  "Právní znění": [
+    "Legal version",
+    "Rechtsstand"
+  ],
+  "Pravidla čekají na ověření": [
+    "Rules awaiting verification",
+    "Regeln noch zu prüfen"
+  ],
+  "Pro dnešní datum zde nemáme ověřené znění. Před posouzením otevřete aktuální zákon.": [
+    "For this date check the applicable law before proceeding.",
+    "Prüfen Sie vor der Bewertung das an diesem Tag geltende Recht."
+  ],
+  "Zařazení": [
+    "Classification",
+    "Einstufung"
+  ],
+  "Obecná pravidla pro ověřený nevyjmenovaný zdroj": [
+    "General requirements for a confirmed unlisted source",
+    "Grundregeln für eine bestätigt nicht gelistete Quelle"
+  ],
+  "Zařazení zůstává k ověření": [
+    "Classification still needs checking",
+    "Einstufung noch zu prüfen"
+  ],
+  "Vycházíme z Vašeho ověření, že zdroj nespadá pod přílohu č. 2. Výběr této větve zařazení sám nepotvrzuje.": [
+    "This assumes you have checked that Annex 2 does not cover the source. Selecting this option does not confirm classification.",
+    "Sie haben angegeben, dass die Quelle nicht unter Anlage 2 fällt. Die Auswahl allein bestätigt diese Einstufung nicht."
+  ],
+  "To, že v katalogu nenajdete název činnosti, neznamená, že zdroj je nevyjmenovaný. Prověřte souběh zařízení, příslušné kapacity a případnou roční emisi podle § 4a.": [
+    "A missing catalogue entry does not establish that the source is unlisted. Check related equipment, capacities and relevant annual emissions under Section 4a.",
+    "Ein fehlender Katalogeintrag reicht für eine Einstufung nicht aus. Prüfen Sie zusammengehörige Anlagen, Kapazitäten und gegebenenfalls die Jahresemission nach § 4a."
+  ],
+  "Běžný provoz": [
+    "Normal operation",
+    "Normalbetrieb"
+  ],
+  "Provozní podmínky platí i mimo přílohu č. 2": [
+    "Operating requirements also apply outside Annex 2",
+    "Betriebsanforderungen gelten auch außerhalb von Anlage 2"
+  ],
+  "Dodržujte podmínky výrobce i příslušných předpisů. Prověřte použitelné emisní limity, případné technické podmínky, tmavost kouře a kvalitu povolených paliv. Na vyžádání připravte informace o provozu a používaných palivech.": [
+    "Follow the manufacturer's instructions and applicable rules. Check limits, technical conditions, smoke opacity and permitted fuel quality. Be ready to provide operating and fuel data on request.",
+    "Beachten Sie Herstellervorgaben und Vorschriften. Prüfen Sie Grenzwerte, technische Auflagen, Rauchschwärze und die Qualität zulässiger Brennstoffe. Halten Sie Angaben zu Betrieb und Brennstoffen bereit."
+  ],
+  "U tohoto zdroje se provádí nejméně jednou za tři roky odborně způsobilou osobou. Doklad uchovejte pro obecní úřad obce s rozšířenou působností. § 17 odst. 1 písm. h) upravuje i uznání energetické kontroly kotle v témže roce.": [
+    "A qualified person must inspect this unit at least every three years. Keep the certificate for the municipal authority with extended powers. Section 17(1)(h) also covers recognition of an energy inspection of the boiler in the same year.",
+    "Lassen Sie die Anlage mindestens alle drei Jahre von einer fachkundigen Person prüfen. Bewahren Sie den Nachweis für die Gemeindebehörde mit erweitertem Wirkungskreis auf. § 17 Abs. 1 Buchst. h regelt auch die Anerkennung einer energetischen Kesselprüfung im selben Jahr."
+  ],
+  "Minimální požadavky na provoz": [
+    "Minimum operating requirements",
+    "Mindestanforderungen an den Betrieb"
+  ],
+  "Zkontrolujte požadavky přílohy č. 11 zákona podle § 17 odst. 1 písm. g).": [
+    "Check Annex 11 under Section 17(1)(g) of the Act.",
+    "Prüfen Sie Anlage 11 gemäß § 17 Abs. 1 Buchst. g des Gesetzes."
+  ],
+  "U zdroje, který není navržen i pro přímé vytápění místa instalace, se ověřují požadavky přílohy č. 11 zákona.": [
+    "Check Annex 11 if the unit is not also designed to heat the installation space directly.",
+    "Prüfen Sie Anlage 11, wenn das Gerät nicht auch zur direkten Beheizung des Aufstellraums vorgesehen ist."
+  ],
+  "Ověřte vhodné palivo podle výrobce a zákazu vybraných paliv do 300 kW podle § 17 odst. 5. Zkontrolujte také místní pravidla.": [
+    "Check fuel suitability against the manufacturer's instructions, the bans up to 300 kW under Section 17(5) and local rules.",
+    "Prüfen Sie Brennstoffe nach Herstellervorgaben, den Verboten bis 300 kW nach § 17 Abs. 5 und örtlichen Vorschriften."
+  ],
+  "Teplovodní zdroj na pevná paliva": [
+    "Solid-fuel hot water heating",
+    "Festbrennstoff-Warmwasserheizung"
+  ],
+  "Doplňující pravidla při malém příkonu": [
+    "Additional requirements for small units",
+    "Zusätzliche Regeln für kleine Anlagen"
+  ],
+  "Technická kontrola není autorizovaným měřením emisí. Při přesně 300 kW je nutné samostatně posoudit i zařazení do přílohy č. 2.": [
+    "The technical inspection is separate from authorised emission testing. At exactly 300 kW, also check classification under Annex 2.",
+    "Die technische Prüfung ist von der autorisierten Emissionsmessung zu unterscheiden. Prüfen Sie bei genau 300 kW zusätzlich die Einstufung nach Anlage 2."
+  ],
+  "Ověřte příkon a zařazení zdroje": [
+    "Check input and classification",
+    "Feuerungswärmeleistung und Einstufung prüfen"
+  ],
+  "Bez zadaného příkonu v příslušném pásmu nelze z této větve potvrdit režim technické kontroly. Pro skupiny kotlů zkontrolujte sčítání.": [
+    "Without an input rating in this range the inspection rules cannot be confirmed here. Check aggregation for groups of boilers.",
+    "Ohne eine Leistung in diesem Bereich lässt sich die Prüfpflicht hier nicht bestätigen. Prüfen Sie bei Kesselgruppen die Zusammenrechnung."
+  ],
+  "Kontrola technického stavu a provozu": [
+    "Technical condition and operation inspection",
+    "Prüfung von Zustand und Betrieb"
+  ],
+  "Paliva": [
+    "Fuels",
+    "Brennstoffe"
+  ]
+}

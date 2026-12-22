@@ -143,7 +143,7 @@ export function enquiryLink(result: Guidance, selectedService?: ContactServiceOp
 const categorisation = "U druhé kategorie zařazuje práci zaměstnavatel a neprodleně ji oznámí krajské hygienické stanici (KHS). O třetí a čtvrté kategorii rozhoduje příslušný orgán ochrany veřejného zdraví.";
 const commonHeat = "V charakteristické směně se hodnotí fyzická náročnost práce, podmínky prostředí a doba expozice. Pro rozlišení druhé a třetí kategorie při překročení přípustné teploty záleží i na tom, zda je nutné střídání práce a bezpečnostní přestávky.";
 const heatDocs = "Činnosti a jejich délka, zdroje tepla, oděv, přestávky a chlazení pracoviště.";
-const building = "Pokud stavba podléhá kolaudaci, dokládáte mimo jiné vyhodnocení zkoušek a měření stanovených jinými předpisy. Konkrétní rozsah ověřte také v podmínkách povolení a stanovisek.";
+const building = "Pokud stavba podléhá kolaudaci, dokládáte mimo jiné vyhodnocení zkoušek a měření stanovených jinými předpisy. Další požadavky mohou vyplývat z povolení a stanovisek.";
 
 export const results: Record<string, Guidance> = {
   hlasy: {
@@ -219,7 +219,7 @@ export const results: Record<string, Guidance> = {
   teploVenkovniProtokol: {
     answer: "Porovnejte protokol s prací venku během celé směny",
     title: "Kategorizace venkovní práce",
-    rule: "Pro venkovní pracoviště platí samostatný způsob hodnocení. V protokolu ověřte, zda vychází z výsledné teploty kulového teploměru a odpovídá činnostem na Vašem pracovišti.",
+    rule: "U venkovního pracoviště záleží na výsledné teplotě kulového teploměru a na tom, zda měření odpovídá činnostem pracovníka.",
     action: "Zahrňte i ostatní rizikové faktory práce.",
     docs: "Protokol, pracovní režim, časy venku a výsledky hodnocení dalších faktorů.",
     service: "teplo", offer: "Projdeme rozsah měření a navrhneme doplnění pouze u podmínek, které protokol nevystihuje.",
@@ -343,7 +343,7 @@ export const results: Record<string, Guidance> = {
     answer: "Začněte přehledem profesí a činností",
     offer: "Pro každou profesi navrhneme rozsah měření podle činností, které zaměstnanci během směny vykonávají.",
     title: "Rozsah měření pracovního prostředí",
-    rule: "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce proto začněte tím, čemu je zaměstnanec vystaven a po jakou část směny.",
+    rule: "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce rozhoduje druh zátěže a délka expozice během směny.",
     action: "Sestavte přehled profesí a běžných operací. Zahrňte i údržbu, čištění a zásobování, pokud jsou součástí práce. K němu přiřaďte dostupná měření.",
     docs: "Průběh směny, používané látky a stroje, hygienické podmínky a případné dřívější hodnocení.",
     service: "prace", sources: ["risk","category","factors"]
@@ -406,7 +406,7 @@ export const results: Record<string, Guidance> = {
     answer: "Zahrňte i míchání a čištění nářadí",
     offer: "Z bezpečnostních listů vybereme diisokyanáty, které připadají v úvahu, a navrhneme odběry při konkrétních činnostech.",
     title: "Expozice diisokyanátům",
-    rule: "Při hodnocení chemického rizika vycházejte ze složení používaných výrobků i ze způsobu práce. Při míchání, stříkání a čištění může být expozice rozdílná.",
+    rule: "Expozice závisí na složení přípravků a způsobu práce. Při míchání, stříkání a čištění se může lišit.",
     action: "V bezpečnostních listech vyhledejte složky a údaje o omezování expozice. Ke každé operaci doplňte délku, způsob aplikace a odsávání.",
     docs: "Aktuální bezpečnostní listy složek, pracovní postup, doby operací a ochranné prostředky.",
     service: "iso", sources: ["risk","substances","category"]
@@ -424,7 +424,7 @@ export const results: Record<string, Guidance> = {
     answer: "Zapište i krátké práce s otevřenými nádobami",
     offer: "Z bezpečnostních listů a popisu práce vybereme látky pro měření v pracovním ovzduší.",
     title: "Chemické látky v pracovním ovzduší",
-    rule: "Expozice souvisí se složením výrobků, množstvím, větráním a dobou jednotlivých operací. Zohledněte také krátké úkony s otevřenými nádobami.",
+    rule: "Expozici ovlivňuje složení a množství výrobků, větrání i délka práce. Významné mohou být i krátké úkony s otevřenými nádobami.",
     action: "Přiřaďte ke každému výrobku činnost během směny. Zahrňte i odmašťování, čištění a údržbu.",
     docs: "Bezpečnostní listy, spotřeby, doby expozice a způsob odsávání.",
     service: "prace", sources: ["substances","risk","category"]
@@ -451,7 +451,7 @@ export const results: Record<string, Guidance> = {
     answer: "Přizpůsobte školení konkrétní práci s látkami",
     offer: "Podle používaných přípravků domluvíme témata školení pro jednotlivé skupiny zaměstnanců.",
     title: "Školení pro konkrétní chemické látky",
-    rule: "Školení zaměstnanců se vztahuje k práci a rizikům, kterým jsou vystaveni. Zaměstnavatel určuje obsah, četnost a ověřování znalostí. U vybraných látek prověřte i zvláštní požadavky.",
+    rule: "Školení zaměstnanců se vztahuje k práci a rizikům, kterým jsou vystaveni. Zaměstnavatel určuje obsah, četnost a ověřování znalostí. Pro vybrané látky platí i zvláštní požadavky.",
     action: "Oddělte potřeby obsluhy, skladu a vedoucích pracovníků. Podle složení přípravků ověřte, zda potřebujete také zvláštní školení, například k diisokyanátům.",
     docs: "Profese, používané látky, bezpečnostní listy, počet účastníků a očekávaný výstup.",
     service: "skoleni", sources: ["training","diiso"]
@@ -460,7 +460,7 @@ export const results: Record<string, Guidance> = {
     answer: "Před spuštěním ověřte, zda potřebujete povolení",
     offer: "Prověříme zařazení technologie a připravíme potřebné podklady i žádost o povolení provozu.",
     title: "Povolení nového stacionárního zdroje",
-    rule: "U zdroje vyjmenovaného v příloze č. 2 je k provozu třeba povolení. U zařízení v režimu IPPC prověřte rozsah integrovaného povolení.",
+    rule: "Vyjmenovaný zdroj podle přílohy č. 2 vyžaduje povolení k provozu. U zařízení v režimu IPPC může potřebné podmínky obsahovat integrované povolení.",
     action: "Nejdříve ověřte činnost, projektovanou kapacitu a případné sčítání zdrojů. Poté zjistěte, jaké podklady jsou potřeba už pro povolení záměru a které pro provoz.",
     docs: "Popis technologie, kapacity, paliva či suroviny, výduchy a ostatní zdroje v provozovně.",
     service: "povoleni", airGuide: true, sources: ["air","permits","terms","operator"]
@@ -469,7 +469,7 @@ export const results: Record<string, Guidance> = {
     answer: "Nejprve ověřte oprávnění k provozu",
     offer: "Pomůžeme určit kód zdroje a připravit žádost o povolení provozu.",
     title: "Zdroj v provozu bez doloženého povolení",
-    rule: "Vyjmenovaný zdroj smíte provozovat jen s potřebným povolením. Nejdřív zjistěte, zda už technologii zahrnuje integrované povolení celého zařízení.",
+    rule: "Vyjmenovaný zdroj smíte provozovat jen s potřebným povolením. Technologii může zahrnovat i integrované povolení celého zařízení.",
     action: "Pokud oprávnění k provozu nemůžete ověřit, obraťte se hned na krajský úřad. Popište technologii a její kapacitu. Samotné měření ani podaná žádost povolení nenahradí.",
     docs: "Datum zahájení provozu, technické listy, celkové kapacity, suroviny, výduchy a přehled dalších zdrojů.",
     service: "povoleni", enquiry: "Prověření zařazení zdroje a povolení provozu", airGuide: true, sources: ["air","operator","permits"]
@@ -496,7 +496,7 @@ export const results: Record<string, Guidance> = {
     answer: "Podívejte se do sloupce C u svého zdroje",
     offer: "Zpracujeme provozní řád nebo ho upravíme podle změn ve Vaší technologii.",
     title: "Provozní řád zdroje",
-    rule: "U zdrojů označených ve sloupci C v příloze č. 2 je provozní řád součástí povolení provozu. Ověřte přesný řádek, protože u jednoho kódu se mohou podmínky lišit.",
+    rule: "U zdrojů označených ve sloupci C v příloze č. 2 je provozní řád součástí povolení provozu. Podmínky se mohou lišit i v rámci jednoho kódu.",
     action: "Při změně technologie porovnejte skutečný chod zařízení, odlučování a postup při poruše se schválenou verzí. Zjistěte, jak změnu promítnout do povolení.",
     docs: "Zařazení zdroje, technologické schéma, režimy provozu a dostupná dokumentace.",
     service: "rad", airGuide: true, sources: ["air","terms","operatingCode"]
@@ -601,7 +601,7 @@ export const results: Record<string, Guidance> = {
     answer: "K zařazení záměru potřebujete znát jeho kapacitu",
     offer: "Projdeme s Vámi jednotlivé části projektu a ověříme, ke kterým položkám zákona se vztahují.",
     title: "Zařazení nového záměru pro EIA",
-    rule: "Porovnejte druh činnosti a její kapacitu s přílohou č. 1 zákona o EIA. Pokud nový záměr splňuje podmínky kategorie I, posuzuje se vždy. U kategorie II při splnění podmínek rozhodne o dalším posouzení zjišťovací řízení.",
+    rule: "Zařazení vychází z druhu činnosti a kapacity podle přílohy č. 1 zákona o EIA. Pokud nový záměr splňuje podmínky kategorie I, posuzuje se vždy. U kategorie II při splnění podmínek rozhodne o dalším posouzení zjišťovací řízení.",
     action: "Vypište jednotlivé části projektu a jejich kapacity v jednotkách uvedených v příloze. Zahrňte i související činnosti, umístění a možný vliv na lokality Natura 2000.",
     docs: "Situace na mapě, soupis činností, projektované kapacity, doprava a varianty.",
     service: "eia", sources: ["scope","annex","eia"]
@@ -663,7 +663,7 @@ export const results: Record<string, Guidance> = {
   subRozptyl: {
     answer: "Ujasněte si, pro která řízení studii využijete",
     title: "Rozptylová studie jako subdodávka",
-    rule: "Pokud má studie posloužit pro EIA i pro povolení zdroje podle § 11 zákona o ochraně ovzduší, uveďte oba účely v zadání. Podle nich vybereme, které situace bude potřeba spočítat.",
+    rule: "Pro EIA a pro povolení zdroje podle § 11 zákona o ochraně ovzduší se mohou požadavky na studii lišit. Pokud ji potřebujete pro obě řízení, navrhneme společné zadání.",
     action: "U každé varianty popište, co už v areálu běží a co přibude. Uveďte látky, provozní dobu a počet jízd. U předběžných údajů označte, kdy je budete moci potvrdit.",
     docs: "Situace se souřadnicemi výduchů, jejich parametry, emise, doby provozu, doprava a varianty záměru.",
     offer: "Zpracujeme rozptylovou studii jako přílohu Vašeho projektu. Dohodneme s Vámi vstupy i podobu výstupů pro navazující dokumentaci.",
@@ -737,7 +737,7 @@ export const results: Record<string, Guidance> = {
     answer: "Oddělte kolaudaci haly od posouzení práce zaměstnanců",
     offer: "Navrhneme, která měření lze spojit při jedné návštěvě a která vyžadují běžící výrobu.",
     title: "Nová hala a zahájení výroby",
-    rule: "Pro užívání stavby vycházejte z podmínek jejího povolení. Jako zaměstnavatel zvlášť posuďte rizika pro jednotlivé profese. Pro kategorizaci ověřte, zda se na Vaši stavbu vztahuje výjimka pro zkušební provoz podle § 37 odst. 1.",
+    rule: "Pro užívání stavby platí podmínky povolení. Zaměstnavatel odpovídá za hodnocení rizik jednotlivých profesí. Pro kategorizaci může platit výjimka pro zkušební provoz podle § 37 odst. 1.",
     action: "Rozdělte požadavky na měření pro stavbu, vlivy na okolí a expozici zaměstnanců. Technologii, obsazení pracovišť a provozní režimy sladíme s účelem každého měření.",
     docs: "Podmínky povolení, vyjádření hygieny, půdorys, seznam profesí a plán spouštění výroby.",
     service: "hala", sources: ["building","risk","category"]

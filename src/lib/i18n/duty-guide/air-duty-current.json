@@ -107,17 +107,17 @@
     "NOₓ 100 mg/m³ · CO 50 mg/m³",
     "NOₓ 100 mg/m³ · CO 50 mg/m³"
   ],
-  "Výchozí řádek tabulky 3.1.1 pro zemní plyn. Normální stavové podmínky, suchý plyn, 3 % O₂. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline row of Table 3.1.1 for natural gas. Normal conditions, dry gas, 3 % O₂. Compare with the valid permit for this pollutant and outlet.",
-    "Ausgangszeile der Tabelle 3.1.1 für Erdgas. Normzustand, trockenes Abgas, 3 % O₂. Prüfen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  "Výchozí řádek tabulky 3.1.1 pro zemní plyn. Normální stavové podmínky, suchý plyn, 3 % O₂. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline row of Table 3.1.1 for natural gas. Normal conditions, dry gas, 3 % O₂. We compare the result with the valid permit for this pollutant and outlet.",
+    "Ausgangszeile der Tabelle 3.1.1 für Erdgas. Normzustand, trockenes Abgas, 3 % O₂. Wir prüfen die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
   ],
   "První měření a změny": [
     "Initial measurement and changes",
     "Erstmessung und Änderungen"
   ],
-  "Prověřte lhůtu po uvedení do provozu nebo změně": [
-    "Check the deadline after commissioning or a change",
-    "Frist nach Inbetriebnahme oder Änderung prüfen"
+  "Lhůta po uvedení do provozu nebo změně": [
+    "Deadline after commissioning or a change",
+    "Frist nach Inbetriebnahme oder Änderung"
   ],
   "Pokud se na zdroj vztahuje § 3 odst. 1, jednorázové měření se provádí nejpozději do 4 měsíců od prvního uvedení do provozu, změny paliva, suroviny či tepelně zpracovávaného odpadu v povolení nebo zásahu do zdroje s možným vlivem na emise. Jiné režimy mohou mít odlišný postup.": [
     "Where Section 3(1) applies, a periodic measurement is due within 4 months of first commissioning, a change to the fuel, raw material or thermally treated waste specified in the permit, or a modification that may affect emissions. Other regimes may have different procedures.",
@@ -223,8 +223,8 @@
     "Code 1.2 – check the classification in the decision",
     "Code 1.2 – Einstufung im Bescheid prüfen"
   ],
-  "Ověřte palivo, datum a použitelnou tabulku": [
-    "Check the fuel, date and applicable table",
+  "Rozhoduje palivo a datum uvedení do provozu": [
+    "We check the fuel, date and applicable table",
     "Brennstoff, Datum und einschlägige Tabelle prüfen"
   ],
   "Průvodce u této kombinace neuvede čísla. Zejména u turbín a plynových motorů mohou být rozhodné další podmínky.": [
@@ -275,9 +275,9 @@
     "Code 4.13 – check the classification in the decision",
     "Code 4.13 – Einstufung im Bescheid prüfen"
   ],
-  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 20. 12. 2026. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline limit under Annex 8, Part II, point 3.8.3, reference conditions C. Value as at 20 December 2026. Compare with the valid permit for this pollutant and outlet.",
-    "Ausgangsgrenzwert nach Anlage 8 Teil II Nr. 3.8.3, Bezugsbedingungen C. Stand 20. Dezember 2026. Prüfen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 20. 12. 2026. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline limit under Annex 8, Part II, point 3.8.3, reference conditions C. Value as at 20 December 2026. We compare the result with the valid permit for this pollutant and outlet.",
+    "Ausgangsgrenzwert nach Anlage 8 Teil II Nr. 3.8.3, Bezugsbedingungen C. Stand 20. Dezember 2026. Wir prüfen die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
   ],
   "Provozní parametr při režimu výpočtu": [
     "Operating parameter when emissions are calculated",
@@ -299,9 +299,9 @@
     "Next step without a permit",
     "Nächster Schritt ohne Genehmigung"
   ],
-  "Nejdříve prověřte zařazení zdroje": [
-    "First check source classification",
-    "Zuerst die Einstufung der Quelle prüfen"
+  "Povolení závisí na zařazení zdroje": [
+    "Permitting depends on source classification",
+    "Die Einstufung bestimmt die Genehmigungspflicht"
   ],
   "Zadaný kód je předběžný. Pokud je zdroj vyjmenovaný, provoz vyžaduje povolení. S krajským úřadem projednejte zařazení a další postup.": [
     "The code is provisional. Listed sources require an operating permit. Discuss classification and the next steps with the regional authority.",
@@ -311,9 +311,9 @@
     "Documents",
     "Unterlagen"
   ],
-  "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích.": [
-    "Describe the activity, design capacity or rated input, outlets and associated technologies.",
-    "Beschreiben Sie Tätigkeit, Auslegungskapazität oder Nennleistung, Austrittsstellen und zugehörige Verfahren."
+  "Při posouzení zohledníme činnost, projektovanou kapacitu nebo příkon, výduchy a související technologie.": [
+    "We assess the activity, design capacity or rated input, outlets and related equipment.",
+    "Wir prüfen Tätigkeit, Auslegungskapazität oder Nennleistung, Austrittsstellen und zugehörige Verfahren."
   ],
   "Konkrétní limit pro tento zdroj zatím neurčujeme": [
     "No specific limit determined yet",

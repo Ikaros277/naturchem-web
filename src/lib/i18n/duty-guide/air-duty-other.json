@@ -83,8 +83,8 @@
     "Find the reason for issuing the permit, the equipment covered and the conditions table for each outlet.. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
     "Grund der Genehmigungserteilung, Anlagenabgrenzung und Auflagentabelle je Auslass ermitteln.. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
   ],
-  "Pro tuto položku ověřte druh technologie, palivo a použitelnost části třetí vyhlášky. Samotný kód nepřiřazuje tabulku ani číselný limit.": [
-    "Check technology, fuel and applicability of Part Three of the decree. This code alone determines neither a table nor a numerical limit.",
+  "U této položky prověříme druh technologie, palivo a použitelnost části třetí vyhlášky. Samotný kód nepřiřazuje tabulku ani číselný limit.": [
+    "We check technology, fuel and applicability of Part Three of the decree. This code alone determines neither a table nor a numerical limit.",
     "Technik, Brennstoff und Anwendbarkeit des dritten Teils der Verordnung prüfen. Der Code allein legt weder Tabelle noch Zahlenwert fest."
   ],
   "Posuzujte jen jednu látku a jeden výduch. Porovnejte povolení s přílohou č. 8, částí II, bodem 3.5.1. Zkontrolujte také podmínky a poznámky u příslušné tabulky.": [
@@ -127,9 +127,9 @@
     "The table in point 10 starts above 100 t/year. Check technical conditions, limits for other pollutants and permit conditions.",
     "Die Tabelle in Nr. 10 gilt erst über 100 t/Jahr. Technische Vorgaben, Grenzwerte für weitere Stoffe und Auflagen prüfen."
   ],
-  "Podle místa a vlastností materiálu se používají opatření proti prašnosti podle části II bodu 8.1 přílohy č. 8, například čištění ploch, zpevnění povrchu či omezení pádové výšky. Ověřte, co pro Vaši deponii stanoví povolení.": [
-    "Depending on location and material, Annex 8 Part II point 8.1 provides for dust suppression such as cleaning, surfacing or limiting drop height. Check your stockpile permit.",
-    "Je nach Standort und Material gelten nach Anlage 8 Teil II Nr. 8.1 Maßnahmen wie Reinigung, Flächenbefestigung oder Begrenzung der Fallhöhe. Prüfen Sie Ihre Genehmigung für die Lagerfläche."
+  "Podle místa a vlastností materiálu se používají opatření proti prašnosti podle části II bodu 8.1 přílohy č. 8, například čištění ploch, zpevnění povrchu či omezení pádové výšky. Konkrétní podmínky pro Vaši deponii dohledáme v povolení.": [
+    "Depending on location and material, Annex 8 Part II point 8.1 provides for dust suppression such as cleaning, surfacing or limiting drop height. We check your stockpile permit.",
+    "Je nach Standort und Material gelten nach Anlage 8 Teil II Nr. 8.1 Maßnahmen wie Reinigung, Flächenbefestigung oder Begrenzung der Fallhöhe. Wir prüfen Ihre Genehmigung für die Lagerfläche."
   ],
   "U tohoto kódu rozhoduje, zda je provozní řád vzhledem k typu činnosti nebo jednotky relevantní.": [
     "For this code, applicability of operating rules depends on the activity or unit type.",

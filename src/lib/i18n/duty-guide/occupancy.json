@@ -23,9 +23,9 @@
     "We will prepare a noise study for the planned works and assess alternative site arrangements.",
     "Wir erstellen eine Schallimmissionsprognose für die geplanten Bauarbeiten und bewerten Varianten der Baustellenorganisation."
   ],
-  "Pokud stavba podléhá kolaudaci, dokládáte mimo jiné vyhodnocení zkoušek a měření stanovených jinými předpisy. Konkrétní rozsah ověřte také v podmínkách povolení a stanovisek.": [
-    "If occupancy approval is required, the evidence includes assessments of tests and measurements prescribed by other legislation. Check the permit conditions and authority opinions for the exact scope.",
-    "Ist eine Nutzungsfreigabe erforderlich, gehören die Auswertungen der nach anderen Vorschriften vorgeschriebenen Prüfungen und Messungen zu den Nachweisen. Prüfen Sie den genauen Umfang auch anhand der Genehmigung und der behördlichen Stellungnahmen."
+  "Pokud stavba podléhá kolaudaci, dokládáte mimo jiné vyhodnocení zkoušek a měření stanovených jinými předpisy. Další požadavky mohou vyplývat z povolení a stanovisek.": [
+    "For occupancy approval, evidence includes the results of tests and measurements required by other regulations. Permits and opinions may add requirements.",
+    "Für die Abnahme sind unter anderem die Ergebnisse vorgeschriebener Prüfungen und Messungen nachzuweisen. Genehmigung und Stellungnahmen können weitere Vorgaben enthalten."
   ],
   "Naplánujte měření na dobu, kdy bude zařízení v požadovaném režimu": [
     "Schedule the test for the required operating conditions",
@@ -203,9 +203,9 @@
     "New production hall and start-up",
     "Neue Halle und Produktionsbeginn"
   ],
-  "Pro užívání stavby vycházejte z podmínek jejího povolení. Jako zaměstnavatel zvlášť posuďte rizika pro jednotlivé profese. Pro kategorizaci ověřte, zda se na Vaši stavbu vztahuje výjimka pro zkušební provoz podle § 37 odst. 1.": [
-    "Check the conditions in the building permit for use of the premises. As the employer, assess the risks of each job separately. For work classification, check whether the trial operation exemption in Section 37(1) applies to your building.",
-    "Beachten Sie für die Nutzung des Bauwerks die Auflagen der Genehmigung. Beurteilen Sie als Arbeitgeber die Risiken der einzelnen Tätigkeiten gesondert. Prüfen Sie für die Einstufung, ob die Ausnahme für den Probebetrieb nach § 37 Abs. 1 für Ihr Bauwerk gilt."
+  "Pro užívání stavby platí podmínky povolení. Zaměstnavatel odpovídá za hodnocení rizik jednotlivých profesí. Pro kategorizaci může platit výjimka pro zkušební provoz podle § 37 odst. 1.": [
+    "Occupancy follows permit conditions. The employer assesses job risks. The trial operation exception under Section 37(1) may apply to job classification.",
+    "Für die Nutzung gelten die Auflagen der Genehmigung. Der Arbeitgeber beurteilt die Risiken der Tätigkeiten. Für die Einstufung kann die Ausnahme für den Probebetrieb nach § 37 Abs. 1 gelten."
   ],
   "Rozdělte požadavky na měření pro stavbu, vlivy na okolí a expozici zaměstnanců. Technologii, obsazení pracovišť a provozní režimy sladíme s účelem každého měření.": [
     "Separate tests for the building, effects on neighbours and employee exposure. We will agree the equipment, staffing and operating modes needed for each test.",

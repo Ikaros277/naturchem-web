@@ -183,7 +183,7 @@ export function statutoryContinuous(input: AirCase, a: DutyAnswers, power?: numb
       return clear("Podle zadaných podmínek není splněna podmínka používání rozpouštědel nebo podmínka dosažení limitu TOC čisticím zařízením. Závěr se týká jen bodu 1.4.", "lawContinuousSolvents");
     const toc = num(a.tocFlow);
     if (solvents !== "yes" || a.tocTreatment !== "yes" || toc === undefined)
-      return review("Ověřte používání rozpouštědel, zda je splnění limitu závislé na čištění, a projektovaný hodinový tok TOC. Bez těchto údajů nelze určit interval jednorázového měření TOC.", "lawContinuousSolvents");
+      return review("Prověříme používání rozpouštědel, zda je splnění limitu závislé na čištění, a projektovaný hodinový tok TOC. Bez těchto údajů nelze určit interval jednorázového měření TOC.", "lawContinuousSolvents");
     return toc > 10_000 ? required("Kontinuální měření TOC", "Zadaný projektovaný hodinový tok TOC překračuje 10 kg/h a limit je dodržován pomocí zařízení ke snižování emisí. Závěr platí pro TOC; jiné látky a výduchy posuďte samostatně.", "lawContinuousSolvents") :
       clear("Projektovaný hodinový tok TOC nepřekračuje 10 kg/h. Jde o výsledek kontroly bodu 1.4, nikoli potvrzení absence jiného požadavku.", "lawContinuousSolvents");
   }

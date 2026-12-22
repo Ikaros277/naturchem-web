@@ -11,25 +11,25 @@
     "Conditions governing the building",
     "Auflagen für das Bauwerk"
   ],
-  "Zkontrolujte požadované zkoušky a měření v rozhodnutí o zkušebním provozu. Výjimka z kategorizace tyto požadavky neruší.": [
-    "Check which tests and measurements the trial operation decision requires. The exemption from work classification does not remove these requirements.",
-    "Prüfen Sie, welche Prüfungen und Messungen der Bescheid zum Probebetrieb vorschreibt. Die Ausnahme von der Einstufung der Tätigkeiten lässt diese Pflichten unberührt."
+  "Výjimka z kategorizace neruší zkoušky a měření požadované v rozhodnutí o zkušebním provozu.": [
+    "The classification exemption does not remove tests or measurements required by the trial operation decision.",
+    "Die Ausnahme von der Einstufung hebt die im Probebetriebsbescheid geforderten Prüfungen und Messungen nicht auf."
   ],
   "Práce a směna": [
     "Job and shift",
     "Tätigkeit und Schicht"
   ],
-  "Uveďte práci, název a umístění pracoviště, délku směny a případné střídání směn.": [
-    "Specify the work, the name and location of the workplace, the length of the shift and any shift rotation.",
-    "Geben Sie die Tätigkeit, die Bezeichnung und Lage des Arbeitsplatzes, die Schichtdauer und einen etwaigen Schichtwechsel an."
+  "Podání zahrnuje popis práce, název a umístění pracoviště, délku směny a případné střídání směn.": [
+    "The filing describes the work, workplace name and location, shift length and rotation.",
+    "Die Einreichung umfasst Tätigkeit, Bezeichnung und Lage des Arbeitsplatzes, Schichtdauer und Schichtwechsel."
   ],
   "Expozice a ochrana": [
     "Exposure and protection",
     "Exposition und Schutz"
   ],
-  "Doplňte výsledky a dobu expozice pro každý rozhodující faktor v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.": [
-    "For each relevant factor, give the results and exposure time during a representative shift. Include the number of employees, how many are women and the measures taken.",
-    "Ergänzen Sie für jeden maßgeblichen Faktor die Ergebnisse und die Expositionsdauer während einer typischen Schicht. Geben Sie die Zahl der Beschäftigten, darunter die Zahl der Frauen, sowie die getroffenen Maßnahmen an."
+  "K podání patří výsledky a doba expozice u každého rozhodujícího faktoru v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.": [
+    "Include results and exposure time for each relevant factor in a representative shift, workforce numbers including the number of women and measures taken.",
+    "Erforderlich sind Ergebnisse und Expositionsdauer je Faktor in einer typischen Schicht, Beschäftigtenzahl einschließlich der Zahl der Frauen und getroffene Maßnahmen."
   ],
   "Druhá kategorie": [
     "Second category",
@@ -99,25 +99,25 @@
     "Shift pattern",
     "Schichtablauf"
   ],
-  "U jednotlivých činností uveďte dobu expozice, používané vybavení a materiály.": [
-    "State the exposure time, equipment and materials used for each task.",
-    "Geben Sie für jede Tätigkeit die Expositionsdauer, die verwendeten Geräte und die Materialien an."
+  "Důležitá je doba expozice, vybavení a materiály při jednotlivých činnostech.": [
+    "Exposure time, equipment and materials matter for each task.",
+    "Für jede Tätigkeit zählen Expositionsdauer, Geräte und Materialien."
   ],
-  "Kde hledat termín": [
-    "Where to find the deadline",
-    "Wo Sie die Frist finden"
+  "Termíny měření": [
+    "Measurement dates",
+    "Messtermine"
   ],
-  "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci.": [
-    "If you have a decision from the public health authority, check its conditions and deadlines for the specific job.",
-    "Liegt ein Bescheid der Hygienebehörde vor, prüfen Sie darin die Auflagen und Fristen für die jeweilige Tätigkeit."
+  "Rozhodnutí hygienické stanice může stanovit podmínky a termíny pro konkrétní práci.": [
+    "The public health authority may specify conditions and deadlines for a particular job.",
+    "Die Gesundheitsbehörde kann für einzelne Tätigkeiten Bedingungen und Fristen festlegen."
   ],
   "Změny v provozu": [
     "Changes in operations",
     "Änderungen im Betrieb"
   ],
-  "Při změně podmínek prověřte dopad na zařazení práce.": [
-    "If conditions change, check whether this affects the classification of the work.",
-    "Prüfen Sie bei geänderten Bedingungen, wie sich diese auf die Einstufung der Tätigkeit auswirken."
+  "Změny podmínek mohou ovlivnit zařazení práce.": [
+    "Changes can affect job classification.",
+    "Änderungen können die Einstufung beeinflussen."
   ],
   "Porovnání s původním měřením": [
     "Comparison with the previous measurement",
@@ -127,17 +127,17 @@
     "Scope of measurements",
     "Messumfang"
   ],
-  "Porovnejte měřené činnosti, délku expozice, zařízení a používané materiály se současným stavem.": [
-    "Compare the tasks measured, exposure times, equipment and materials with current practice.",
-    "Vergleichen Sie die erfassten Tätigkeiten, Expositionszeiten, Geräte und Materialien mit den heutigen Bedingungen."
+  "Pro využití staršího měření rozhoduje shoda činností, délky expozice, zařízení a používaných materiálů.": [
+    "Earlier measurements are relevant if tasks, exposure times, equipment and materials still match.",
+    "Für ältere Messungen zählen gleiche Tätigkeiten, Expositionszeiten, Geräte und Materialien."
   ],
   "Termín kontroly": [
     "Review date",
     "Prüftermin"
   ],
-  "Máte-li rozhodnutí hygieny, vyhledejte v něm podmínky pro danou práci. Samotné datum protokolu další termín neurčuje.": [
-    "If the public health authority has issued a decision, check its conditions for the job in question. The report date alone does not determine the next deadline.",
-    "Prüfen Sie im Bescheid der Hygienebehörde, sofern vorhanden, die Auflagen für die jeweilige Tätigkeit. Aus dem Datum des Messberichts allein ergibt sich kein Folgetermin."
+  "Termín může stanovit rozhodnutí hygieny pro danou práci. Samotné datum protokolu další termín neurčuje.": [
+    "The authority may set a date for the job. The report date alone does not determine the next test.",
+    "Die Behörde kann einen Termin festlegen. Das Berichtsdatum allein bestimmt den nächsten Termin nicht."
   ],
   "Co porovnat s přílohou č. 19 vyhlášky": [
     "What to check in Annex 19 to the decree",
@@ -147,25 +147,25 @@
     "Source",
     "Quelle"
   ],
-  "Najděte kód a popis činnosti v bodech 2 až 4.": [
-    "Find the code and activity description in points 2 to 4.",
-    "Suchen Sie in den Punkten 2 bis 4 nach dem Code und der Tätigkeitsbeschreibung."
+  "Kód a popis činnosti vycházejí z bodů 2 až 4.": [
+    "Points 2 to 4 identify the code and activity.",
+    "Die Punkte 2 bis 4 bestimmen Code und Tätigkeit."
   ],
   "Technologie a látka": [
     "Technology and pollutant",
     "Technik und Schadstoff"
   ],
-  "V tabulce v bodě 5 vyhledejte technologii snižování emisí a příslušnou látku. Ověřte, zda pro ni máte povinné periodické jednorázové měření.": [
-    "In the table in point 5, find the emission abatement technology and the pollutant concerned. Check whether periodic individual measurements are mandatory for that pollutant.",
-    "Suchen Sie in der Tabelle unter Punkt 5 die Technik zur Emissionsminderung und den betreffenden Schadstoff. Prüfen Sie, ob für diesen Stoff wiederkehrende Einzelmessungen vorgeschrieben sind."
+  "Rozhoduje kombinace technologie a látky v tabulce v bodě 5 a povinnost periodického jednorázového měření.": [
+    "The combination of technology and pollutant in the table in point 5 and the periodic testing requirement matter.",
+    "Maßgeblich sind Technik und Stoff in der Tabelle unter Punkt 5 sowie die Pflicht zur wiederkehrenden Einzelmessung."
   ],
   "Záznamy": [
     "Records",
     "Aufzeichnungen"
   ],
-  "Je-li sledování v povolení stanoveno, vyhledejte předepsaný parametr, způsob zaznamenávání a termín zahájení.": [
-    "If the permit requires monitoring, identify the prescribed parameter, recording method and start date.",
-    "Ist eine Überwachung in der Genehmigung vorgeschrieben, entnehmen Sie ihr den Parameter, die Art der Aufzeichnung und den Beginn der Überwachung."
+  "Pokud povolení ukládá sledování, je pro provoz důležitý předepsaný parametr, způsob záznamu a začátek sledování.": [
+    "If monitoring is required, the parameter, recording method and start date matter.",
+    "Bei Überwachungspflicht zählen Parameter, Aufzeichnungsverfahren und Beginn."
   ],
   "Kde hledat jednotlivé požadavky": [
     "Where to find each requirement",
@@ -175,25 +175,25 @@
     "Emission limit value",
     "Emissionsgrenzwert"
   ],
-  "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. Uveďte výkon, palivo a datum uvedení do provozu.": [
-    "For each pollutant, check the unit, reference conditions and operating mode. Specify the rated output, fuel and commissioning date.",
-    "Prüfen Sie für jeden Schadstoff die Einheit, die Bezugsbedingungen und die Betriebsweise. Geben Sie die Leistung, den Brennstoff und das Datum der Inbetriebnahme an."
+  "Limit závisí na látce, jednotkách, vztažných podmínkách a režimu. Roli může hrát výkon, palivo i datum spuštění.": [
+    "Limits depend on substance, units, reference conditions and operating mode. Rating, fuel and commissioning date may matter.",
+    "Grenzwerte hängen von Stoff, Einheit, Bezugsbedingungen und Betrieb ab. Leistung, Brennstoff und Inbetriebnahme können relevant sein."
   ],
   "Měření nebo výpočet": [
     "Measurement or calculation",
     "Messung oder Berechnung"
   ],
-  "Ověřte předepsaný způsob zjišťování emisí. U jednorázového měření rozlište první měření, změnu zařízení a pravidelné opakování.": [
-    "Check how emissions must be determined. For individual measurements, distinguish initial testing, equipment changes and regular repeat tests.",
-    "Prüfen Sie, wie die Emissionen zu ermitteln sind. Unterscheiden Sie bei Einzelmessungen zwischen Erstmessung, Änderung der Anlage und regelmäßigen Wiederholungsmessungen."
+  "U jednorázového měření se liší režim po spuštění, po změně zařízení a při pravidelném opakování.": [
+    "Testing regimes differ for commissioning, changes and routine measurements.",
+    "Für Erst-, Änderungs- und Wiederholungsmessungen gelten unterschiedliche Regeln."
   ],
   "Provozní parametr": [
     "Operating parameter",
     "Betriebsparameter"
   ],
-  "Prověřte, zda se sledování týká Vašeho zařízení. Pokud ano, vyhledejte parametr, způsob a četnost záznamu i postup při odchylce.": [
-    "Check whether monitoring applies to your equipment. If it does, identify the parameter, how and how often to record it and what to do if it deviates.",
-    "Prüfen Sie, ob Ihre Anlage der Überwachungspflicht unterliegt. Falls ja, klären Sie, welcher Parameter wie und wie oft aufzuzeichnen ist und wie Sie bei Abweichungen vorgehen."
+  "Při povinném sledování je potřeba dodržet způsob a četnost záznamu i postup při odchylce.": [
+    "Mandatory monitoring includes recording at the specified frequency and following the procedure for deviations.",
+    "Bei Überwachungspflicht gelten die vorgeschriebene Aufzeichnung, Häufigkeit und das Verfahren bei Abweichungen."
   ],
   "Kdy doklady předložit": [
     "When to submit the documents",
@@ -271,9 +271,9 @@
     "Submit the return to the regional authority via ISPOP by 31 March 2027. If claiming a reduction or non-assessment of the fee, attach calculations of both emissions and the fee.",
     "Reichen Sie die Erklärung bis zum 31. März 2027 über ISPOP bei der Regionalbehörde ein. Wenn Sie eine Ermäßigung oder die Nichtfestsetzung der Abgabe geltend machen, fügen Sie die Emissions- und Abgabenberechnungen bei."
   ],
-  "Sečtěte poplatky za provozovnu před snížením a nevyměřením. Od 50 000 Kč včetně podejte řádné přiznání přes ISPOP do 31. března 2027.": [
-    "Add up the fees for the site before any reduction or non-assessment. If the total is CZK 50 000 or more, file a regular return via ISPOP by 31 March 2027.",
-    "Addieren Sie die Abgaben für die Betriebsstätte vor einer etwaigen Ermäßigung oder Nichtfestsetzung. Reichen Sie ab einschließlich 50 000 CZK bis zum 31. März 2027 eine reguläre Erklärung über ISPOP ein."
+  "Od součtu poplatků za provozovnu ve výši 50 000 Kč včetně před snížením a nevyměřením je potřeba podat řádné přiznání přes ISPOP do 31. března 2027.": [
+    "If site fees before reductions and waivers total CZK 50 000 or more, the regular return is due via ISPOP by 31 March 2027.",
+    "Ab einer Summe von 50 000 CZK je Standort vor Ermäßigungen und Erlass ist die reguläre Erklärung bis 31. März 2027 über ISPOP einzureichen."
   ],
   "Při kontrole se zaměřte na": [
     "Points to check",
@@ -283,25 +283,25 @@
     "Operator and site",
     "Betreiber und Standort"
   ],
-  "Porovnejte název, IČO a umístění provozovny. Při převzetí si vyjasněte datum změny provozovatele.": [
-    "Check the name, company identification number (IČO) and site address. For a takeover, establish the exact date the operator changed.",
-    "Vergleichen Sie den Namen, die Identifikationsnummer (IČO) und den Standort der Betriebsstätte. Klären Sie bei einer Übernahme das Datum des Betreiberwechsels."
+  "Povolení se vztahuje ke konkrétnímu provozovateli a provozovně. Při převzetí záleží i na datu změny.": [
+    "The permit identifies the operator and site. The transfer date matters for a takeover.",
+    "Die Genehmigung bezieht sich auf Betreiber und Standort. Bei Übernahme zählt auch das Übergabedatum."
   ],
   "Podmínky provozu": [
     "Operating conditions",
     "Betriebsbedingungen"
   ],
-  "Zkontrolujte používaná paliva, suroviny a kapacitu. Vyhledejte časová omezení, podmínky měření a případné požadavky na sledování provozních parametrů.": [
-    "Check the fuels, raw materials and capacity. Look for restrictions on operating hours, measurement conditions and any requirements to monitor operating parameters.",
-    "Prüfen Sie Brennstoffe, Rohstoffe und Kapazität. Achten Sie auf zeitliche Beschränkungen, Messbedingungen und etwaige Vorgaben zur Überwachung von Betriebsparametern."
+  "Rozhodnutí může upravovat paliva, suroviny, kapacitu, dobu provozu, měření a sledování provozních parametrů.": [
+    "The decision may cover fuel, raw materials, capacity, hours, testing and monitoring of operating parameters.",
+    "Der Bescheid kann Brennstoffe, Rohstoffe, Kapazität, Betriebszeiten, Messungen und Betriebsparameter regeln."
   ],
   "Doklady": [
     "Supporting documents",
     "Nachweise"
   ],
-  "K jednotlivým podmínkám přiřaďte odpovídající záznamy, protokoly a potvrzení o hlášeních. U chybějících dokladů zjistěte, kdo je vedl.": [
-    "Match each condition to the relevant records, reports and filing receipts. If documents are missing, find out who kept them.",
-    "Ordnen Sie jeder Auflage die zugehörigen Aufzeichnungen, Berichte und Eingangsbestätigungen zu. Klären Sie bei fehlenden Unterlagen, wer sie geführt hat."
+  "Splnění podmínek lze podle jejich povahy doložit provozními záznamy, protokoly a potvrzeními o podání.": [
+    "Operating records, reports and filing receipts can document compliance with the relevant conditions.",
+    "Betriebsaufzeichnungen, Berichte und Eingangsbestätigungen können die Einhaltung der jeweiligen Auflagen belegen."
   ],
   "Který doklad potřebujete": [
     "Which evidence do you need?",

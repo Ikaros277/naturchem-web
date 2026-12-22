@@ -143,9 +143,9 @@
     "The 500 mg/m³ limit applies only above 5000 g/h, in wet gas at 101.325 kPa and 273.15 K. The general limit alone does not trigger periodic measurement under Section 3. Check separate obligations under Annex 4 to the Act.",
     "Der Wert von 500 mg/m³ gilt nur über 5000 g/h, im feuchten Gas bei 101,325 kPa und 273,15 K. Allein aus dem allgemeinen Grenzwert folgt keine regelmäßige Messung nach § 3. Prüfen Sie gesonderte Pflichten nach Anlage 4 zum Gesetz."
   ],
-  "Interval a způsob ověřte v povolení.": [
-    "Check the permit for the interval and method.",
-    "Prüfen Sie Turnus und Verfahren in der Genehmigung."
+  "Interval a způsob určuje povolení.": [
+    "The permit specifies the interval and method.",
+    "Die Genehmigung legt Turnus und Verfahren fest."
   ],
   "Sulfan: 10 mg/m³": [
     "Hydrogen sulphide: 10 mg/m³",

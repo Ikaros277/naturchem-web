@@ -67,7 +67,7 @@
     "Specialist inspection",
     "Fachprüfung"
   ],
-  "Určete použitelný režim spalování": [
+  "Režim spalování závisí na technologii": [
     "Identify the applicable combustion regime",
     "Einschlägige Verbrennungsregelung bestimmen"
   ],
@@ -79,12 +79,12 @@
     "Livestock farming is exempt from general records and reporting",
     "Tierhaltung ist von der allgemeinen Aufzeichnungs- und Meldepflicht ausgenommen"
   ],
-  "Prověřte spotřebu a fáze procesu": [
-    "Check consumption and process stages",
+  "Rozhoduje spotřeba a fáze procesu": [
+    "We check consumption and process stages",
     "Verbrauch und Prozessstufen prüfen"
   ],
-  "Ověřte použitelnou hodnotu pro tuto činnost": [
-    "Check the applicable value for this activity",
+  "Limit závisí na konkrétní činnosti": [
+    "We check the applicable value for this activity",
     "Einschlägigen Wert für diese Tätigkeit prüfen"
   ],
   "Technické podmínky pro otevřené deponie": [

@@ -67,13 +67,13 @@
     "Verify the numerical limit",
     "Zahlenwert des Grenzwerts prüfen"
   ],
-  "Ověřte konkrétní činnost a látky v příslušné příloze vyhlášky. U zdrojů s individuálními technickými podmínkami samotný kód nestačí. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Check the activity and pollutants in the applicable annex to the decree. For sites with individual technical conditions the code alone is insufficient. Compare with the valid permit for this pollutant and outlet.",
-    "Prüfen Sie Tätigkeit und Stoffe in der einschlägigen Anlage der Verordnung. Bei individuellen technischen Auflagen reicht der Code allein nicht aus. Vergleichen Sie die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
+  "Prověříme konkrétní činnost a látky v příslušné příloze vyhlášky. U zdrojů s individuálními technickými podmínkami samotný kód nestačí. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "We check the activity and pollutants in the applicable annex to the decree. For sites with individual technical conditions the code alone is insufficient. We compare the result with the valid permit for this pollutant and outlet.",
+    "Wir prüfen Tätigkeit und Stoffe in der einschlägigen Anlage der Verordnung. Bei individuellen technischen Auflagen reicht der Code allein nicht aus. Wir vergleichen die gültige Genehmigung für diesen Stoff und diese Austrittsstelle."
   ],
-  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření.": [
-    "Specify the operating regime, relevant pollutants, design parameters and valid permit. Check exemptions and any continuous measurements before choosing the interval.",
-    "Ergänzen Sie Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und gültige Genehmigung. Prüfen Sie vor der Wahl des Intervalls Ausnahmen und etwaige kontinuierliche Messungen."
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zohledníme také výjimky a případné kontinuální měření.": [
+    "Specify the operating regime, relevant pollutants, design parameters and valid permit. We check exemptions and any continuous measurements before choosing the interval.",
+    "Ergänzen Sie Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und gültige Genehmigung. Wir prüfen vor der Wahl des Intervalls Ausnahmen und etwaige kontinuierliche Messungen."
   ],
   "Specifický limit stanoví jen naše povolení": [
     "Only our permit sets the specific limit",
@@ -227,9 +227,9 @@
     "The specific permit conditions govern",
     "Die individuellen Auflagen sind maßgeblich"
   ],
-  "Označte v rozhodnutí výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.": [
+  "V rozhodnutí dohledáme výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.": [
     "Identify the outlet, pollutant, unit, reference conditions and determination method in the decision. Where only the permit sets a limit, find the interval there too (Section 3(7)). We can check it against the applicable rules.",
-    "Suchen Sie im Bescheid Austrittsstelle, Stoff, Einheit, Bezugsbedingungen und Ermittlungsverfahren. Bei Grenzwerten allein aus der Genehmigung entnehmen Sie ihr auch den Turnus (§ 3 Abs. 7). Wir vergleichen ihn mit den einschlägigen Vorschriften."
+    "Wir suchen im Bescheid Austrittsstelle, Stoff, Einheit, Bezugsbedingungen und Ermittlungsverfahren. Bei Grenzwerten allein aus der Genehmigung entnehmen Sie ihr auch den Turnus (§ 3 Abs. 7). Wir vergleichen ihn mit den einschlägigen Vorschriften."
   ],
   "Kterou skupinu látek ověřujete?": [
     "Which group of pollutants are you checking?",

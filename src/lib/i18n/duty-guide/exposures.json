@@ -7,9 +7,9 @@
     "Match each task to the available results and flag any gaps in the assessment. Start gathering missing documents now. If the deadline is close, discuss how to proceed directly with the public health authority. Also propose a work category in the application and attach the relevant reports under Section 38.",
     "Ordnen Sie jeder Tätigkeit die vorhandenen Ergebnisse zu und kennzeichnen Sie noch offene Punkte. Kümmern Sie sich umgehend um fehlende Unterlagen. Steht die Frist kurz bevor, besprechen Sie das Vorgehen direkt mit der Hygienebehörde. Schlagen Sie im Antrag auch die Kategorie der Tätigkeit vor und fügen Sie die einschlägigen Berichte nach § 38 bei."
   ],
-  "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce proto začněte tím, čemu je zaměstnanec vystaven a po jakou část směny.": [
-    "Employers identify and assess risks. For each job, first establish what the employee is exposed to and for how much of the shift.",
-    "Arbeitgeber ermitteln und beurteilen Gefährdungen. Klären Sie für jede Tätigkeit, welchen Einflüssen die Beschäftigten wie lange während der Schicht ausgesetzt sind."
+  "Zaměstnavatel vyhledává a hodnotí rizika. U každé práce rozhoduje druh zátěže a délka expozice během směny.": [
+    "The employer identifies and assesses risks. Each job depends on the type and duration of exposure during the shift.",
+    "Der Arbeitgeber ermittelt und beurteilt Gefährdungen. Art und Dauer der Exposition während der Schicht sind maßgeblich."
   ],
   "Od teploty vzduchu k posouzení tepelné zátěže": [
     "From air temperature to heat stress assessment",
@@ -19,17 +19,17 @@
     "Evidence for classifying work in hot conditions",
     "Unterlagen zur Einstufung von Tätigkeiten bei Hitze"
   ],
-  "Při hodnocení chemického rizika vycházejte ze složení používaných výrobků i ze způsobu práce. Při míchání, stříkání a čištění může být expozice rozdílná.": [
-    "Assess chemical risks using both product composition and work practices. Exposure may differ between mixing, spraying and cleaning.",
-    "Berücksichtigen Sie bei der Beurteilung chemischer Gefährdungen die Zusammensetzung der Produkte und die Arbeitsweise. Beim Mischen, Spritzen und Reinigen kann die Exposition unterschiedlich ausfallen."
+  "Expozice závisí na složení přípravků a způsobu práce. Při míchání, stříkání a čištění se může lišit.": [
+    "Exposure depends on product composition and can differ during mixing, spraying and cleaning.",
+    "Die Exposition hängt von der Zusammensetzung ab und kann beim Mischen, Spritzen und Reinigen unterschiedlich sein."
   ],
   "Pro posouzení expozice je důležité složení materiálu a způsob, jakým prach nebo dým vzniká. Měření na výduchu popisuje emise ven, nikoli expozici pracovníka.": [
     "Exposure depends on the material composition and how dust or fumes are generated. Measurements at the exhaust outlet describe emissions to the outside, not worker exposure.",
     "Für die Expositionsbeurteilung zählen die Zusammensetzung des Materials und die Entstehung von Staub oder Rauch. Eine Messung am Abluftauslass erfasst die Emissionen nach außen, nicht die Exposition der Beschäftigten."
   ],
-  "Expozice souvisí se složením výrobků, množstvím, větráním a dobou jednotlivých operací. Zohledněte také krátké úkony s otevřenými nádobami.": [
-    "Exposure depends on product composition, quantities, ventilation and the duration of each task. Include brief tasks involving open containers.",
-    "Die Exposition hängt von der Produktzusammensetzung, der Menge, der Lüftung und der Dauer der einzelnen Vorgänge ab. Berücksichtigen Sie auch kurze Arbeiten an offenen Behältern."
+  "Expozici ovlivňuje složení a množství výrobků, větrání i délka práce. Významné mohou být i krátké úkony s otevřenými nádobami.": [
+    "Exposure depends on composition, quantity, ventilation and duration. Brief work with open containers can also matter.",
+    "Zusammensetzung, Menge, Lüftung und Dauer beeinflussen die Exposition. Auch kurze Arbeiten an offenen Behältern können relevant sein."
   ],
   "Sepište čas u zdroje tepla, v ostatních částech provozu i na přestávkách. Vyberte směnu odpovídající běžné zátěži.": [
     "Record time spent near the heat source, in other work areas and on breaks. Choose a shift with a typical workload and exposure.",
@@ -67,9 +67,9 @@
     "Hand-arm and whole-body vibration are assessed separately. A person may alternate between both types of exposure in the same job.",
     "Hand-Arm- und Ganzkörpervibrationen werden getrennt beurteilt. Bei einer Tätigkeit können beide Expositionsarten abwechselnd auftreten."
   ],
-  "Pro venkovní pracoviště platí samostatný způsob hodnocení. V protokolu ověřte, zda vychází z výsledné teploty kulového teploměru a odpovídá činnostem na Vašem pracovišti.": [
-    "Outdoor workplaces have a separate assessment method. Check whether the report uses the globe thermometer temperature and reflects the tasks performed at your workplace.",
-    "Für Arbeitsplätze im Freien gilt ein eigenes Beurteilungsverfahren. Prüfen Sie, ob der Bericht die mit dem Kugelthermometer ermittelte Temperatur zugrunde legt und die Tätigkeiten an Ihrem Arbeitsplatz abbildet."
+  "U venkovního pracoviště záleží na výsledné teplotě kulového teploměru a na tom, zda měření odpovídá činnostem pracovníka.": [
+    "For outdoor work, the globe thermometer reading and the tasks represented by the measurement matter.",
+    "Bei Außenarbeit zählen die Globetemperatur und die tatsächlich erfassten Tätigkeiten."
   ],
   "Rozdělte směnu podle místa práce": [
     "Break down the shift by work location",

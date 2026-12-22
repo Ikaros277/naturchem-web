@@ -19,9 +19,9 @@
     "The deadline runs from the date employees start the work",
     "Die Frist beginnt mit der Aufnahme der Tätigkeit durch die Beschäftigten"
   ],
-  "Zjistěte, zda a odkdy lidé práci vykonávají. U nové práce v běžném provozu od tohoto dne počítáte lhůtu pro zařazení nebo podání žádosti.": [
-    "Establish whether the work has started and, if so, when. In normal operations, the time allowed to classify new work or apply for classification runs from that date.",
-    "Klären Sie, ob und seit wann die Tätigkeit ausgeübt wird. Im regulären Betrieb läuft ab diesem Tag die Frist für die Einstufung der neuen Tätigkeit oder die Antragstellung."
+  "V běžném provozu běží lhůta pro zařazení nové práce nebo podání žádosti od zahájení jejího výkonu.": [
+    "In ordinary operation the period for classification or application starts when the work begins.",
+    "Im regulären Betrieb beginnt die Frist für die Einstufung oder den Antrag mit Aufnahme der Tätigkeit."
   ],
   "Porovnejte výsledky s popisem práce. Označte, které úkony a rizikové faktory už hodnocení zahrnuje a které zbývá posoudit. Před první směnou si naplánujte, co ověříte při běžném provozu.": [
     "Compare the results with the job description. Identify which tasks and hazards the assessment covers and which remain open. Before the first shift, plan what to check during normal operation.",

@@ -59,13 +59,13 @@
     "Next step when permit status is unclear",
     "Nächster Schritt bei unklarem Genehmigungsstatus"
   ],
-  "Zjistěte, zda je zdroj povolený": [
-    "Check whether the source is permitted",
-    "Genehmigungsstatus der Quelle prüfen"
+  "Stav povolení zdroje není znám": [
+    "Permit status is unclear",
+    "Unklarer Genehmigungsstatus"
   ],
-  "Ověřte, zda je pro tento zdroj vydané platné povolení provozu nebo integrované povolení. Pokud žádný doklad nemáte, projednejte zařazení a další postup s krajským úřadem.": [
-    "Check whether a valid operating or integrated permit covers this source. If you have no documentation, discuss classification and the next steps with the regional authority.",
-    "Prüfen Sie, ob eine gültige Betriebs- oder integrierte Genehmigung die Quelle umfasst. Fehlen Unterlagen, klären Sie Einstufung und weiteres Vorgehen mit der Regionalbehörde."
+  "Rozhoduje, zda zdroj pokrývá platné povolení provozu nebo integrované povolení. Pokud doklad chybí, pomůžeme Vám připravit podklady pro jednání s krajským úřadem.": [
+    "The source may be covered by an operating or integrated permit. If you have no documents, we can help you prepare for discussions with the regional authority.",
+    "Entscheidend ist, ob eine gültige Betriebs- oder integrierte Genehmigung die Quelle umfasst. Bei fehlenden Unterlagen helfen wir bei der Vorbereitung des Behördengesprächs."
   ],
   "Vydané povolení": [
     "Issued permit",
@@ -99,8 +99,8 @@
     "Compare the code, technology and design capacity with operating data.",
     "Vergleichen Sie Code, Technik und Auslegungskapazität mit den Betriebsdaten."
   ],
-  "Ověřte látku a konkrétní část technologie": [
-    "Check the pollutant and specific process stage",
+  "Rozhoduje látka a konkrétní část technologie": [
+    "We check the pollutant and specific process stage",
     "Stoff und Verfahrensstufe prüfen"
   ],
   "Fáze zdroje": [
@@ -155,8 +155,8 @@
     "Use flow at maximum design capacity and a concentration equal to the specific limit. Do not enter last year's emissions. Express as F.",
     "Massenstrom bei maximaler Auslegungsleistung und einer Konzentration in Höhe des spezifischen Grenzwerts verwenden. Keine Vorjahresemissionen eingeben. Auf F umrechnen."
   ],
-  "Ověřte používání rozpouštědel, zda je splnění limitu závislé na čištění, a projektovaný hodinový tok TOC. Bez těchto údajů nelze určit interval jednorázového měření TOC.": [
-    "Check solvent use, whether compliance depends on abatement and the design hourly TOC flow. These determine the periodic TOC measurement interval.",
+  "Prověříme používání rozpouštědel, zda je splnění limitu závislé na čištění, a projektovaný hodinový tok TOC. Bez těchto údajů nelze určit interval jednorázového měření TOC.": [
+    "We check solvent use, whether compliance depends on abatement and the design hourly TOC flow. These determine the periodic TOC measurement interval.",
     "Lösungsmitteleinsatz, Abhängigkeit der Grenzwerteinhaltung von der Reinigung und ausgelegten stündlichen TOC-Massenstrom prüfen. Diese Angaben sind für den TOC-Messturnus erforderlich."
   ],
   "Emise a měření": [
@@ -187,8 +187,8 @@
     "Section 6(1) of the Act",
     "§ 6 Abs. 1 des Gesetzes"
   ],
-  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Ověřte látku, výduch a použitelný limit v příloze č. 8 nebo v povolení. Technická podmínka či povinnost z přílohy č. 4 zákona může mít vlastní režim.": [
-    "Check operating regime, pollutants, design parameters, valid permit, exemptions and any continuous measurements before choosing an interval. Check pollutant, outlet and applicable limit under Annex 8 or the permit. Technical conditions and duties under Annex 4 to the Act may have their own rules.",
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zohledníme také výjimky a případné kontinuální měření. Prověříme látku, výduch a použitelný limit v příloze č. 8 nebo v povolení. Technická podmínka či povinnost z přílohy č. 4 zákona může mít vlastní režim.": [
+    "We check operating regime, pollutants, design parameters, valid permit, exemptions and any continuous measurements before choosing an interval. We check pollutant, outlet and applicable limit under Annex 8 or the permit. Technical conditions and duties under Annex 4 to the Act may have their own rules.",
     "Vor der Wahl des Turnus Betriebsweise, Stoffe, Auslegungsdaten, gültige Genehmigung, Ausnahmen und kontinuierliche Messung prüfen. Stoff, Auslass und Grenzwert nach Anlage 8 oder Genehmigung prüfen. Für technische Bedingungen und Pflichten nach Anlage 4 des Gesetzes können eigene Regeln gelten."
   ],
   "Prověřte tabulku pro skutečný režim": [

@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { GuidePdf } from "@/components/GuidePdf";
 import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { localizeGuidance } from "@/lib/i18n/duty-guide/guidance";
@@ -9,7 +8,7 @@ import { guideText, localizeGuideMenu } from "@/lib/i18n/duty-guide/menu";
 import { sourceGuidePath } from "@/lib/stationary-source-guide";
 import { choiceMenu } from "./choices";
 import { resolveGuide } from "./period";
-import { customerGuidance, resultDocument, resultLabels } from "./customer-guidance";
+import { customerGuidance, resultLabels } from "./customer-guidance";
 import { routing, sources, sourceHref } from "./results";
 import { helpFor } from "./journey";
 import { useAirGuideDate } from "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod";
@@ -79,10 +78,9 @@ export function DutyGuideIntl({ locale }: { locale: "en" | "de" }) {
           })}</div>
         </>}
         {outcome && <>
-          <div className={styles.notice}><h3>{outcome.answer}</h3>
+          <div className={styles.notice}><h3>{outcome.title===outcome.answer?labels.rule:outcome.answer}</h3>
             <p>{outcome.action}</p></div>
-          <h3>{labels.rule}</h3>
-          <p>{outcome.rule}</p>
+          {outcome.rule!==outcome.action && <><h3>{labels.rule}</h3><p>{outcome.rule}</p></>}
           {outcome.duties?.length ? <h3>{outcome.dutiesTitle ?? labels.duties}</h3> : null}
           {pairs(outcome.duties)}
           {pairs(outcome.context)}
@@ -99,11 +97,6 @@ export function DutyGuideIntl({ locale }: { locale: "en" | "de" }) {
             <summary>{t("Original sources","Originalquellen")}</summary>
             <ul>{outcome.sources.map(key => <li key={key}><a lang="cs" href={sourceHref(key,state.canPlan && state.year2027 && !state.annualResult)}>{sources[key].label}</a></li>)}</ul>
           </details>}
-          <GuidePdf report={resultDocument(locale, outcome,
-            state.annualResult ? t("Reporting year 2026","Berichtsjahr 2026") :
-              state.year2027 ? t("2027 – as of 16 December 2026","2027 – Stand 16. Dezember 2026") : "2026",
-            path.map((next, i) => tx(state.graph[path[i - 1] ?? "start"]?.options.find(o => o.next === next)?.label)).filter(Boolean),
-            state.canPlan && state.year2027 && !state.annualResult)} />
         </>}
         <div className={styles.actions}>
           {(group || path.length > 0) && <button className={styles.secondary} onClick={() => group ? open(undefined) : go(path.slice(0,-1))}>{group?.returnLabel ?? t("Back","Zurück")}</button>}

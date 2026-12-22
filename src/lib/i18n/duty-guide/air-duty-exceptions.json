@@ -31,8 +31,8 @@
     "The table note distinguishes reuse of recovered solvents.",
     "Die Tabellenanmerkung unterscheidet nach der Wiederverwendung regenerierter Lösungsmittel."
   ],
-  "Výchozí hodnoty z tabulky 2.1.2 pro zadaný omezený provoz. Normální stavové podmínky, suchý plyn, 3 % O₂. Zvláštní hodnotu NOₓ lze posoudit pouze při doložení podmínek v poznámce k tabulce. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline values in Table 2.1.2 for the limited operation described. Dry gas at normal conditions, 3 % O₂. Assess the special NOₓ value only with evidence for the conditions in the table note. Check the permit for this pollutant and outlet.",
+  "Výchozí hodnoty z tabulky 2.1.2 pro zadaný omezený provoz. Normální stavové podmínky, suchý plyn, 3 % O₂. Zvláštní hodnotu NOₓ lze posoudit pouze při doložení podmínek v poznámce k tabulce. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline values in Table 2.1.2 for the limited operation described. Dry gas at normal conditions, 3 % O₂. Assess the special NOₓ value only with evidence for the conditions in the table note. We check the permit for this pollutant and outlet.",
     "Ausgangswerte aus Tabelle 2.1.2 für den eingeschränkten Betrieb. Trockenes Gas im Normzustand, 3 % O₂. Besonderen NOₓ-Wert nur bei Nachweis der Voraussetzungen der Tabellenanmerkung prüfen. Genehmigung für Stoff und Auslass beachten."
   ],
   "U biomasy ověřte její vymezení podle § 2 a u lepeného či ošetřeného dřeva také § 14.": [
@@ -87,12 +87,12 @@
     "Table parameter: waste gas temperature and reagent consumption per unit time",
     "Tabellenparameter: Abgastemperatur und Reagenzverbrauch je Zeiteinheit"
   ],
-  "Příloha č. 2, tabulka 2.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 2.2.2. Dry gas at normal conditions, reference O₂ 5 %. Check for stricter permit conditions.",
+  "Příloha č. 2, tabulka 2.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 2.2.2. Dry gas at normal conditions, reference O₂ 5 %. We check for stricter permit conditions.",
     "Anlage 2, Tabelle 2.2.2. Trockenes Gas im Normzustand, Bezugs-O₂ 5 %. Strengere Auflagen prüfen."
   ],
-  "Příloha č. 2, tabulka 2.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 2.3.2. Dry gas at normal conditions, reference O₂ 15 %. Check for stricter permit conditions.",
+  "Příloha č. 2, tabulka 2.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 2.3.2. Dry gas at normal conditions, reference O₂ 15 %. We check for stricter permit conditions.",
     "Anlage 2, Tabelle 2.3.2. Trockenes Gas im Normzustand, Bezugs-O₂ 15 %. Strengere Auflagen prüfen."
   ],
   "U těžkých kovů, PCDD/PCDF a při příslušné výjimce také u HCl, HF či SO₂: Dvakrát za kalendářní rok, nejméně jednou za 6 měsíců a ne dříve než 3 měsíce po předchozím měření.": [
@@ -155,8 +155,8 @@
     "Baseline under Annex 5 Part II point 8. The dust limit covers sanding and cutting laminates at the source. Check the outlets, particularly when they cannot be assessed together. Check permit and scope.",
     "Grundwerte nach Anlage 5 Teil II Nr. 8. Der Staubgrenzwert gilt für Schleifen und Schneiden von Laminaten an der Quelle. Auslässe prüfen, besonders bei getrennter Beurteilung. Genehmigung und Umfang beachten."
   ],
-  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Prověřte také limit TZL při broušení a řezání kompozitů v rámci zdroje. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline under Annex 5 Part II point 9. VOCₑ refers to VOC-containing feedstock consumed. Check the dust limit when sanding and cutting composites at the source. Check the permit for this pollutant and outlet.",
+  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Prověřte také limit TZL při broušení a řezání kompozitů v rámci zdroje. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline under Annex 5 Part II point 9. VOCₑ refers to VOC-containing feedstock consumed. We check the dust limit when sanding and cutting composites at the source. We check the permit for this pollutant and outlet.",
     "Grundwerte nach Anlage 5 Teil II Nr. 9. VOCₑ bezieht sich auf verbrauchte VOC-haltige Einsatzstoffe. Beim Schleifen und Schneiden von Verbundwerkstoffen auch Staubgrenzwert prüfen. Genehmigung für Stoff und Auslass beachten."
   ],
   "Zjistěte, zda se ve stejném zdroji také brousí nebo řeže. U těchto činností vyhláška uvádí samostatný limit.": [

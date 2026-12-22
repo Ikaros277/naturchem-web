@@ -31,7 +31,7 @@ const trial: Partial<Guidance> = {
     ["Bezpečnost práce", "Rizika pro zaměstnance dál vyhodnocujte a zajistěte potřebná ochranná opatření."],
     [
       "Podmínky stavby",
-      "Zkontrolujte požadované zkoušky a měření v rozhodnutí o zkušebním provozu. Výjimka z kategorizace tyto požadavky neruší.",
+      "Výjimka z kategorizace neruší zkoušky a měření požadované v rozhodnutí o zkušebním provozu.",
     ],
   ],
   action:
@@ -61,10 +61,10 @@ const scope: Branch[] = [
 const scopeHelp = "Běžný provoz zahrnuje i zkoušení nového stroje nebo linky na stávajícím pracovišti.";
 const normal = "Běžný provoz";
 const filing: Guidance["duties"] = [
-  ["Práce a směna", "Uveďte práci, název a umístění pracoviště, délku směny a případné střídání směn."],
+  ["Práce a směna", "Podání zahrnuje popis práce, název a umístění pracoviště, délku směny a případné střídání směn."],
   [
     "Expozice a ochrana",
-    "Doplňte výsledky a dobu expozice pro každý rozhodující faktor v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.",
+    "K podání patří výsledky a doba expozice u každého rozhodujícího faktoru v charakteristické směně, počet zaměstnanců včetně počtu žen a přijatá opatření.",
   ],
 ];
 for (const key of ["kategorieDva", "kategorieTri"]) {
@@ -142,7 +142,7 @@ refine("kategorieNova", "Začali už zaměstnanci novou práci vykonávat?",
     }],
     ["bezny", "Přesné datum zatím neznám", {
       ...newWork,
-      rule: "Zjistěte, zda a odkdy lidé práci vykonávají. U nové práce v běžném provozu od tohoto dne počítáte lhůtu pro zařazení nebo podání žádosti."
+      rule: "V běžném provozu běží lhůta pro zařazení nové práce nebo podání žádosti od zahájení jejího výkonu."
     }],
     ...scope
   ]);
@@ -185,8 +185,8 @@ for (const key of [
     answer: "Ověřte, zda protokol odpovídá dnešní směně",
     dutiesTitle: "Porovnání s původním měřením",
     duties: [
-      ["Rozsah měření", "Porovnejte měřené činnosti, délku expozice, zařízení a používané materiály se současným stavem."],
-      ["Termín kontroly", "Máte-li rozhodnutí hygieny, vyhledejte v něm podmínky pro danou práci. Samotné datum protokolu další termín neurčuje."]
+      ["Rozsah měření", "Pro využití staršího měření rozhoduje shoda činností, délky expozice, zařízení a používaných materiálů."],
+      ["Termín kontroly", "Termín může stanovit rozhodnutí hygieny pro danou práci. Samotné datum protokolu další termín neurčuje."]
     ],
     docs: "Poslední protokol bez osobních údajů, případné rozhodnutí hygieny a přehled změn od měření.",
     offer: "Porovnáme výsledky s dnešním provozem. Pokud některá činnost v protokolu chybí, navrhneme cílené doplnění.",
@@ -229,9 +229,9 @@ for (const key of [
         knownReport ? checkReport : {
           dutiesTitle: "Kontrola stávajícího pracoviště",
           duties: [
-            ["Průběh směny", "U jednotlivých činností uveďte dobu expozice, používané vybavení a materiály."],
-            ["Kde hledat termín", "Pokud máte rozhodnutí hygieny, zkontrolujte podmínky a termíny pro konkrétní práci."],
-            ["Změny v provozu", "Při změně podmínek prověřte dopad na zařazení práce."]
+            ["Průběh směny", "Důležitá je doba expozice, vybavení a materiály při jednotlivých činnostech."],
+            ["Termíny měření", "Rozhodnutí hygienické stanice může stanovit podmínky a termíny pro konkrétní práci."],
+            ["Změny v provozu", "Změny podmínek mohou ovlivnit zařazení práce."]
           ],
           sources,
           contactLabel: "Probrat stávající pracoviště"
@@ -329,7 +329,7 @@ refine(
       "Potřebuji vlastní podklad pro jednání s provozovatelem",
       {
         answer: "Naplánujte měření na dobu, kdy je zařízení v chodu",
-        rule: "Předem si ujasněte, komu chcete výsledek předložit a jaký podklad potřebuje. Dodržení hygienických limitů v chráněných prostorech zajišťuje provozovatel zdroje.",
+        rule: "Dodržení hygienických limitů v chráněných prostorech zajišťuje provozovatel zdroje. Rozsah vlastního měření závisí na účelu protokolu.",
         action:
           "Zaznamenejte časy, kdy zvuk vzniká a kdy utichne. Pokud je to možné, domluvte také krátké vypnutí zařízení pro porovnání s hlukem v okolí.",
       },
@@ -436,7 +436,7 @@ refine(
     ["vysledky", "Máme protokol a potřebujeme vysvětlit výsledky", {
       title: "Vyhodnocení protokolu o emisích",
       answer: "Porovnejte výsledky pro každý výduch zvlášť",
-      rule: "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. U dvou výduchů stejné linky se podmínky mohou lišit.",
+      rule: "Každý výduch může mít jiné podmínky. Výsledek lze s limitem porovnat při shodě látky, jednotek, vztažných podmínek a provozního režimu.",
       action: "Označte konkrétní řádek protokolu a odpovídající podmínku rozhodnutí, pokud ji máte. Při nejasnostech si nechte vysvětlit způsob vyhodnocení od zpracovatele protokolu.",
       docs: "Protokol s výsledky, popis provozu během měření a případné rozhodnutí včetně změn.",
       offer: "Vysvětlíme Vám vyhodnocení našeho protokolu a ukážeme, které údaje využijete v provozní evidenci.",
@@ -624,13 +624,13 @@ questions.kontrolaPovoleni = {
 results.rozsahPovoleni = {
   title: "Kontrola povolení provozu",
   answer: "Porovnejte seznam povolených zdrojů se skutečným provozem",
-  rule: "V jedné hale mohou být například dvě lakovací kabiny se společným výduchem. V rozhodnutí proto hledejte označení obou kabin, jejich kapacitu a popis odsávání.",
+  rule: "Dvě lakovací kabiny mohou mít společný výduch. Pro rozsah povolení je pak důležité, zda rozhodnutí zahrnuje obě kabiny, jejich kapacitu a odsávání.",
   action: "Ke každému zařízení přiřaďte příslušnou část rozhodnutí. Pokud některý údaj nesouhlasí, popište rozdíl a ověřte další postup s úřadem, který rozhodnutí vydal.",
   dutiesTitle: "Při kontrole se zaměřte na",
   duties: [
-    ["Provozovatel a místo", "Porovnejte název, IČO a umístění provozovny. Při převzetí si vyjasněte datum změny provozovatele."],
-    ["Podmínky provozu", "Zkontrolujte používaná paliva, suroviny a kapacitu. Vyhledejte časová omezení, podmínky měření a případné požadavky na sledování provozních parametrů."],
-    ["Doklady", "K jednotlivým podmínkám přiřaďte odpovídající záznamy, protokoly a potvrzení o hlášeních. U chybějících dokladů zjistěte, kdo je vedl."]
+    ["Provozovatel a místo", "Povolení se vztahuje ke konkrétnímu provozovateli a provozovně. Při převzetí záleží i na datu změny."],
+    ["Podmínky provozu", "Rozhodnutí může upravovat paliva, suroviny, kapacitu, dobu provozu, měření a sledování provozních parametrů."],
+    ["Doklady", "Splnění podmínek lze podle jejich povahy doložit provozními záznamy, protokoly a potvrzeními o podání."]
   ],
   docs: "Rozhodnutí se změnami, seznam technologií a výduchů, provozní evidence a poslední protokoly.",
   offer: "Projdeme s Vámi podklady a navrhneme, kde je potřeba doplnit údaje nebo řešit změnu povolení.",
@@ -753,7 +753,7 @@ results.prestavba = {
 results.prevzeti = {
   title: "Převzetí provozovny",
   answer: "Ujasněte si, kdo za provoz odpovídá a od kdy",
-  rule: "Při výměně podnikového ekologa se může měnit jen kontaktní osoba. Při převzetí celého závodu ověřte, na koho jsou vydaná rozhodnutí a kdo zajišťuje jednotlivá hlášení.",
+  rule: "Při výměně ekologa se může měnit jen kontaktní osoba. Při převzetí závodu záleží na tom, komu byla vydána rozhodnutí a kdy se změnil provozovatel.",
   action: "U každého zdroje nebo pracoviště si poznamenejte poslední kontrolu, další termín a odpovědnou osobu. Pokud se mění provozovatel, ověřte návaznost oprávnění s příslušným úřadem ještě před převzetím.",
   docs: "Datum předání, seznam zařízení a pracovišť, platná rozhodnutí, poslední protokoly a potvrzení o podaných hlášeních.",
   offer: "Společně projdeme předané podklady a vytipujeme chybějící údaje pro měření a hlášení.",
@@ -936,7 +936,7 @@ questions.cteniProtokolu = {
 results.vysvetleniPrace = {
   title: "Výsledky měření na pracovišti",
   answer: "Najděte v protokolu svou profesi, činnost a dobu měření",
-  rule: "Výsledek pro jednu operaci může popisovat jen část směny. Zkontrolujte, ke které době se vztahuje závěr protokolu.",
+  rule: "Výsledek pro jednu operaci může popisovat jen část směny. Pro hodnocení celé práce je důležité, jak dlouho jednotlivé činnosti trvají.",
   action: "Porovnejte popsanou směnu se skutečnou prací. Například u broušení zjistěte, zda se hodnocení týká samotného broušení, nebo zahrnuje i přípravu materiálu a úklid. Nejasný řádek si nejprve nechte vysvětlit zpracovatelem.",
   docs: "Označení měřeného faktoru, číslo tabulky, posuzovanou dobu a popis činnosti bez jmen pracovníků.",
   offer: "Vysvětlíme výsledky našeho měření. Pokud se podmínky změnily, probereme s Vámi, zda původní rozsah ještě odpovídá práci.",
@@ -945,7 +945,7 @@ results.vysvetleniPrace = {
 results.vysvetleniHluk = {
   title: "Výsledky měření hluku v okolí",
   answer: "Přiřaďte výsledek k místu, času a provozu zdroje",
-  rule: "Hodnota u zařízení a výsledek u okna domu popisují dvě různá místa. V závěru protokolu vyhledejte bod, který Vás zajímá.",
+  rule: "Hodnota u zařízení a výsledek u okna domu popisují dvě různá místa. Pro posouzení stížnosti záleží i na tom, co v době měření běželo.",
   action: "Na plánku najděte měřicí bod. V tabulce rozlište den a noc a ověřte, co při měření běželo. Pokud se ptáte například na noční spínání ventilátoru, zjistěte u zpracovatele, zda je záznam zachytil.",
   docs: "Číslo měřicího bodu, interval, popis zdroje a konkrétní údaj, kterému nerozumíte.",
   offer: "U našeho protokolu Vám vysvětlíme, ke kterému provoznímu režimu se výsledek vztahuje.",
@@ -967,7 +967,7 @@ results.rozptylZadani = {
   answer: "Určete účel studie a zdroje, které se mají posoudit",
   action: "Vyznačte v situaci zdroje emisí a okolní zástavbu. Popište, co se chystá a co už je v provozu. Pokud máte zadání od úřadu, přiložte ho k podkladům.",
   docs: "Umístění záměru, technologie, kapacity, údaje o výduších a dopravě. Uveďte také, které údaje zatím chybí.",
-  offer: "Upřesníme s Vámi potřebné vstupy, posuzované varianty a rozsah rozptylové studie.",
+  offer: "Zpracujeme rozptylovou studii a vysvětlíme Vám, jak se záměr projeví na kvalitě ovzduší v okolí.",
   contactLabel: "Poptat rozptylovou studii"
 };
 

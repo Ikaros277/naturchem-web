@@ -1,5 +1,6 @@
-import Link from "next/link";
-import { airEnquiryLink, arrangeAirReport } from "@/lib/air-duty-report";
+import { OperatorPlan } from "./OperatorPlan";
+import type { AirGoal } from "@/lib/air-calendar";
+import { arrangeAirReport } from "@/lib/air-duty-report";
 import type { AirEmissionScope } from "@/lib/air-emission-scopes";
 import { buildAirDuties, type AirCase, type DutyAnswers, type DutyCard } from "@/lib/air-operator-rules";
 import { decreeReferencesFor } from "@/lib/air-decree-crosswalk";
@@ -12,7 +13,7 @@ import ui from "./flow.module.css";
 
 export const dutyStatus = {
   rule: "Výchozí pravidlo",
-  permit: "Ověřte povolení",
+  permit: "Podle povolení",
   review: "K ověření"
 } satisfies Record<DutyCard["state"], string>;
 
@@ -115,7 +116,9 @@ export function LeadCard({ item, notes }: { item: DutyCard; notes?: CardNotes })
   </article>;
 }
 
-export function DutyReport({ input, answers, date, editAnswers, onEditAnswer, onEditSource, onEditPermit, onChooseActivity, onRestart }: {
+export function DutyReport({ sourceChoices=[], goal="all", input, answers, date, editAnswers, onEditAnswer, onEditSource, onEditPermit, onChooseActivity, onRestart }: {
+  sourceChoices?:string[];
+  goal?: AirGoal;
   input: AirCase;
   answers: DutyAnswers;
   date: string;
@@ -182,7 +185,10 @@ export function DutyReport({ input, answers, date, editAnswers, onEditAnswer, on
       </div>}
     </header>
     {hasReport && !beforePermit && <p className={ui.reportScope}><GuideIcon name="info" /> Výsledek vychází z Vašich odpovědí. Nenahrazuje posouzení pravomocného rozhodnutí ani dalších výduchů.</p>}
-    {lead && <LeadCard item={lead} notes={notes(lead)} />}
+    <OperatorPlan today={date} year={2026} code={input.code} cards={cards} goal={goal} answers={answers}
+      label={"Kód " + input.code + " – " + input.label} choices={[...sourceChoices,...editAnswers.map(i=>i.title+" "+i.display)]}
+      links={cards.some(c=>c.id==="limits")?[...decree.links]:[]} caution={scopeRows?decree.caution:undefined}/>
+    {lead && <DetailCard item={lead} notes={notes(lead)} />}
     {permitAnswer && <button type="button" className={styles.primary} onClick={() => onEditAnswer(permitAnswer.index)}>
       Doplnit podmínky povolení <GuideIcon name="arrow" />
     </button>}
@@ -207,14 +213,7 @@ export function DutyReport({ input, answers, date, editAnswers, onEditAnswer, on
     {hasReport && permit === "reviewed" &&
       <PermitWorksheet hasStatutoryContinuous={Boolean(lead?.statutoryContinuous)} />}
     <footer className={ui.reportFooter}>
-      <div><strong>{permit === "absent" ? "Zařazení zdroje a žádost o povolení" : "Posouzení zdroje " + input.code}</strong>
-        <p>{permit === "absent"
-          ? "Podle popisu technologie a projektované kapacity prověříme zařazení zdroje. Pokud potřebujete povolení, připravíme pro Vás žádost."
-          : permit === "reviewed" && hasReport
-            ? "Porovnáme podmínky rozhodnutí s provozem jednotlivých výduchů a podle potřeby domluvíme měření emisí. Kód zdroje už ve formuláři najdete."
-            : "Popište nám technologii, místo provozu a nejasný bod. Prověříme zařazení a rozsah potřebných podkladů. Kód zdroje už ve formuláři najdete."}</p></div>
-      <Link href={permit === "absent" ? "/sluzby/povoleni-provozu/" : airEnquiryLink(input.code)} prefetch={false} className={styles.primary}>
-        {permit === "absent" ? "Jak Vám připravíme žádost" : "Probrat podmínky zdroje"} <GuideIcon name="arrow" /></Link>
+
       <button type="button" className={ui.textButton} onClick={onRestart}>Posoudit jiný zdroj</button>
     </footer>
     <p className={ui.versionLine}>Použité znění: zákon od {formatAirDate(airRegulationVersion.lawEffectiveFrom)}, vyhláška od {formatAirDate(airRegulationVersion.decreeEffectiveFrom)}.</p>

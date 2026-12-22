@@ -3,9 +3,9 @@
     "If the reduced fee is CZK 42 000, for example, you still need the original amount. The final amount alone does not determine whether you must file a return.",
     "Beträgt die ermäßigte Gebühr beispielsweise 42 000 CZK, benötigen Sie trotzdem den Betrag vor der Ermäßigung. Aus dem Endbetrag allein lässt sich keine Erklärungspflicht ableiten."
   ],
-  "U každého zařízení rozlište tepelný příkon a výkon. Uveďte palivo, rok zahájení provozu a počet hodin chodu. U zálohy doplňte také zkušební běhy.": [
-    "Distinguish each unit's thermal input from its useful heat output. Give the fuel, commissioning year and operating hours. For standby units, include test runs.",
-    "Unterscheiden Sie bei jeder Anlage zwischen Feuerungswärmeleistung und abgegebener Wärmeleistung. Nennen Sie Brennstoff, Jahr der Inbetriebnahme und Betriebsstunden. Berücksichtigen Sie bei Reserveanlagen auch Probeläufe."
+  "Rozlišíme tepelný příkon a výkon. Zohledníme palivo, rok zahájení provozu a počet hodin chodu včetně zkušebních běhů zálohy.": [
+    "We distinguish thermal input from useful heat output and take account of fuel, commissioning year and operating hours, including standby test runs.",
+    "Wir unterscheiden Feuerungswärmeleistung und abgegebene Wärmeleistung und berücksichtigen Brennstoff, Inbetriebnahmejahr und Betriebsstunden einschließlich der Probeläufe von Reserveanlagen."
   ],
   "Vypište z výzvy požadované výsledky a dotčená místa. Pokud z ní není jasné, při jakém provozu měřit, ověřte to před objednáním s úřadem.": [
     "List the results and locations specified in the authority's request. If it is not clear which operating conditions to use, check with the authority before commissioning measurements.",
@@ -55,17 +55,17 @@
     "Your permit may set specific conditions. You do not need to upload any documents here.",
     "Ihre Genehmigung kann eigene Auflagen enthalten. Sie müssen hier keine Unterlagen hochladen."
   ],
-  "Ověřte, zda se příkony sčítají": [
-    "Check whether the thermal inputs must be added together",
-    "Prüfen Sie, ob die Feuerungswärmeleistungen zu addieren sind"
+  "Více kotlů v provozovně": [
+    "Several boilers at one site",
+    "Mehrere Kessel an einem Standort"
   ],
-  "Připravte jmenovité příkony jednotlivých zařízení a informace o odvodu spalin. Zařazení více zdrojů tento průvodce neposuzuje.": [
-    "Gather the rated thermal input of each unit and details of the flue gas system. This guide does not classify multiple sources as a group.",
-    "Halten Sie die Feuerungswärmeleistung jeder Anlage bei Nennlast und Angaben zur Abgasführung bereit. Dieser Leitfaden beurteilt die gemeinsame Einstufung mehrerer Quellen nicht."
+  "Podle jmenovitých příkonů a odvodu spalin prověříme, jestli se příkony sčítají. Zařazení více zdrojů tento průvodce neposuzuje.": [
+    "We check whether the rated thermal inputs must be combined, taking account of the flue gas system. This guide does not classify multiple sources as a group.",
+    "Anhand der Feuerungswärmeleistung und der Abgasführung prüfen wir, ob die Leistungen zu addieren sind. Dieser Leitfaden beurteilt die gemeinsame Einstufung mehrerer Quellen nicht."
   ],
-  "K zařazení potřebujete příkon": [
+  "Zařazení podle příkonu": [
     "Classification requires the rated thermal input",
-    "Für die Einstufung benötigen Sie die Feuerungswärmeleistung"
+    "Einstufung nach Feuerungswärmeleistung"
   ],
   "Příkon je mimo rozsah průvodce": [
     "This thermal input falls outside the range covered by the guide",
@@ -143,9 +143,9 @@
     "We cannot reliably identify the limit for this coating line",
     "Der Grenzwert für diese Beschichtungslinie lässt sich nicht zuverlässig bestimmen"
   ],
-  "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.": [
-    "Annex 8 sets technical conditions for this activity. Check which parts of the process require covers, extraction or other operating measures. The code alone does not establish a numerical limit.",
-    "Anlage 8 enthält technische Bedingungen für diese Tätigkeit. Prüfen Sie, welche Anlagenteile abzudecken, abzusaugen oder durch andere betriebliche Maßnahmen zu sichern sind. Aus dem Code allein ergibt sich kein Zahlenwert für den Grenzwert."
+  "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Posoudíme, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.": [
+    "Annex 8 sets technical conditions for this activity. We check which parts of the process require covers, extraction or other operating measures. The code alone does not establish a numerical limit.",
+    "Anlage 8 enthält technische Bedingungen für diese Tätigkeit. Wir prüfen, welche Anlagenteile abzudecken, abzusaugen oder durch andere betriebliche Maßnahmen zu sichern sind. Aus dem Code allein ergibt sich kein Zahlenwert für den Grenzwert."
   ],
   "Příloha č. 19 má vlastní výčet technologií a výjimky. Zkontrolujte, zda Vaše povolení nevyžaduje sledování či jinou technickou podmínku.": [
     "Annex 19 lists specific processes and exemptions. Check whether your permit requires monitoring or sets another technical condition.",
@@ -163,9 +163,9 @@
     "The small gas-fired source or confirmed standby unit you described meets the exemption in Section 11(7). Check the fuel, thermal input and intended use in the documentation.",
     "Die angegebene kleine Gasfeuerung oder die bestätigte Reserveanlage fällt unter die Ausnahme nach § 11 Abs. 7. Prüfen Sie Brennstoff, Feuerungswärmeleistung und Verwendungszweck in den Unterlagen."
   ],
-  "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích.": [
-    "Describe the activity, design capacity or power input, exhaust outlets and related processes.",
-    "Beschreiben Sie die Tätigkeit, die Auslegungskapazität oder Leistungsaufnahme, die Abluftöffnungen und die zugehörigen Verfahren."
+  "Při posouzení zohledníme činnost, projektovanou kapacitu nebo příkon, výduchy a související technologie.": [
+    "We assess the activity, design capacity or rated input, outlets and related equipment.",
+    "Wir prüfen die Tätigkeit, Auslegungskapazität oder Leistungsaufnahme, Abluftöffnungen und zugehörigen Verfahren."
   ],
   "Broušení kovů nebo plastů s celkovým elektrickým příkonem 100 kW a více": [
     "Grinding metals or plastics with a total electrical power input of 100 kW or more",

@@ -103,9 +103,9 @@
     "Mark work areas and walking routes",
     "Arbeitsbereiche und Gehwege einzeichnen"
   ],
-  "Na nakládací rampě potřebují lidé dobře vidět na štítky i na cestu mezi vozidly. Uveďte, kde čtou drobný tisk, kde manipulují s nákladem a kudy procházejí.": [
-    "On a loading dock, workers need to read labels and see the route between vehicles. Mark where they read small print, handle loads and walk.",
-    "An einer Laderampe müssen Beschäftigte Etiketten lesen und die Wege zwischen den Fahrzeugen erkennen können. Kennzeichnen Sie, wo sie Kleingedrucktes lesen, Lasten bewegen und entlanggehen."
+  "Na nakládací rampě potřebují lidé vidět na štítky i na cestu mezi vozidly. Požadavky na osvětlení se podle činnosti liší.": [
+    "Reading labels and walking between vehicles at a loading bay require different lighting conditions.",
+    "Das Lesen von Etiketten und die Wege zwischen Fahrzeugen stellen unterschiedliche Anforderungen an die Beleuchtung."
   ],
   "Zakreslete nakládací místa, trasy a překážky, které stíní svítidlům. Domluvte termín za tmy při běžném nastavení osvětlení. Uveďte, pokud se část světel v noci vypíná.": [
     "Mark loading areas, routes and obstructions that block light. Arrange a visit after dark with the usual lighting settings. Note which lights are switched off at night.",
@@ -243,9 +243,9 @@
     "Find your job, task and measurement period in the report",
     "Beruf, Tätigkeit und Messzeitraum im Bericht finden"
   ],
-  "Výsledek pro jednu operaci může popisovat jen část směny. Zkontrolujte, ke které době se vztahuje závěr protokolu.": [
-    "A result for a single task may cover only part of the shift. Check the period covered by the report’s conclusion.",
-    "Das Ergebnis für einen Arbeitsgang kann nur einen Teil der Schicht abbilden. Prüfen Sie, auf welchen Zeitraum sich die Schlussfolgerung im Bericht bezieht."
+  "Výsledek pro jednu operaci může popisovat jen část směny. Pro hodnocení celé práce je důležité, jak dlouho jednotlivé činnosti trvají.": [
+    "A result for one task may cover only part of the shift. A job assessment depends on the duration of each task.",
+    "Ein Ergebnis kann nur einen Teil der Schicht abdecken. Für die Beurteilung zählt die Dauer jeder Tätigkeit."
   ],
   "Porovnejte popsanou směnu se skutečnou prací. Například u broušení zjistěte, zda se hodnocení týká samotného broušení, nebo zahrnuje i přípravu materiálu a úklid. Nejasný řádek si nejprve nechte vysvětlit zpracovatelem.": [
     "Compare the shift described with actual work. For grinding, for example, check whether the assessment covers grinding alone or also material preparation and cleaning. Ask the report author to explain any unclear entries.",

@@ -163,9 +163,9 @@
     "Air dispersion study for your project",
     "Ausbreitungsrechnung für Ihr Vorhaben"
   ],
-  "Upřesníme s Vámi potřebné vstupy, posuzované varianty a rozsah rozptylové studie.": [
-    "We will agree the inputs, options to assess and scope of the air dispersion study with you.",
-    "Wir klären mit Ihnen die Eingangsdaten, die zu untersuchenden Varianten und den Umfang der Ausbreitungsrechnung."
+  "Zpracujeme rozptylovou studii a vysvětlíme Vám, jak se záměr projeví na kvalitě ovzduší v okolí.": [
+    "We will prepare the dispersion study and explain how the project affects local air quality.",
+    "Wir erstellen die Ausbreitungsrechnung und erläutern die Auswirkungen auf die Luftqualität in der Umgebung."
   ],
   "Poptat rozptylovou studii": [
     "Request an air dispersion study",
@@ -211,9 +211,9 @@
     "Equipment location relative to your home, room affected, day or night operation and when the disturbance is greatest.",
     "Lage der Anlage zum Wohnhaus, betroffener Raum, Tag- oder Nachtbetrieb und Zeiten der stärksten Störung."
   ],
-  "Předem si ujasněte, komu chcete výsledek předložit a jaký podklad potřebuje. Dodržení hygienických limitů v chráněných prostorech zajišťuje provozovatel zdroje.": [
-    "First establish who will receive the results and what evidence they require. The source operator is responsible for meeting statutory noise limits in protected spaces.",
-    "Klären Sie vorab, wem Sie das Ergebnis vorlegen möchten und welcher Nachweis verlangt wird. Für die Einhaltung der gesetzlich festgelegten Lärmgrenzwerte in geschützten Bereichen ist der Betreiber der Quelle verantwortlich."
+  "Dodržení hygienických limitů v chráněných prostorech zajišťuje provozovatel zdroje. Rozsah vlastního měření závisí na účelu protokolu.": [
+    "The source operator is responsible for compliance in protected areas. The purpose of a private report determines the measurement scope.",
+    "Der Betreiber ist für die Einhaltung der Grenzwerte in geschützten Bereichen verantwortlich. Der Zweck eines privaten Berichts bestimmt den Messumfang."
   ],
   "Zjistěte, kudy se zvuk šíří do sousední místnosti": [
     "Identify how sound reaches the adjoining room",
@@ -243,9 +243,9 @@
     "Compare the authority’s requirements with the briefs for both studies",
     "Behördliche Anforderungen mit beiden Studienaufträgen abgleichen"
   ],
-  "Rozsah doplnění vyčtete z výzvy. Pokud už jedna studie vznikla, zkontrolujte, zda počítá se stejnou verzí projektu jako druhá.": [
-    "The notice specifies what is missing. If one study is already complete, check that it uses the same design revision as the other.",
-    "Das Schreiben benennt den Ergänzungsbedarf. Liegt ein Gutachten bereits vor, prüfen Sie, ob beide vom gleichen Planungsstand ausgehen."
+  "U doplnění studií záleží na znění výzvy. Obě studie musí popisovat tutéž verzi záměru.": [
+    "The request determines the scope of revisions. Both studies need to describe the same version of the project.",
+    "Die Aufforderung bestimmt den Umfang der Ergänzung. Beide Studien müssen denselben Planungsstand abbilden."
   ],
   "Vyznačte, pro které varianty úřad žádá posoudit hluk a pro které rozptyl emisí. U změn dopravy uveďte původní a nový počet jízd.": [
     "Identify the options for which the authority requires noise assessment and those requiring air dispersion modelling. If traffic changes, give the previous and proposed numbers of trips.",

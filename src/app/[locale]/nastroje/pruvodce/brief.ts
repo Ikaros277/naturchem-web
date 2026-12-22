@@ -12,144 +12,144 @@ const item = (label: string, topic: string, advice: string, service?: Service): 
 const workers: Section = {
   title: "Které činnosti patří do typické směny?",
   options: [
-    item("Hlučné stroje", "Hluk při práci", "Rozepište, u kterých strojů lidé pracují a jak dlouho. Odlište obsluhu od pracovníků v okolí.", "hluk"),
-    item("Ruční nářadí nebo vozíky", "Vibrace", "U nářadí uveďte čas práce se zapnutým strojem. U vozíků popište trasy, povrch a dobu jízdy.", "vibrace"),
-    item("Prach, dýmy nebo výpary", "Pracovní ovzduší", "Sepište používané materiály a operace včetně úklidu. Připojte dostupné bezpečnostní listy.", "prace"),
-    item("Horko nebo chlad", "Tepelná a chladová zátěž", "Uveďte délku pobytu u zdroje tepla nebo v chladu, druh práce, oděv a přestávky.", "teplo"),
-    item("Několik profesí nebo směn", "Rozdělení podle profesí", "Pro každou profesi popište typickou směnu. Stejný název pozice může zahrnovat rozdílné činnosti.", "prace"),
-    item("Jiná činnost nebo nejistý rozsah", "Popis práce", "Popište jednu směnu od přípravy po úklid. Uveďte i opakované pohyby, pracovní polohy a manipulaci s břemeny. Pomůžeme Vám rozlišit, co lze změřit a kde je potřeba jiné odborné posouzení.", "prace")
+    item("Hlučné stroje", "Hluk při práci", "Při hodnocení hluku rozlišíme práci obsluhy a ostatních lidí v okolí stroje.", "hluk"),
+    item("Ruční nářadí nebo vozíky", "Vibrace", "U nářadí posoudíme dobu práce se zapnutým strojem. U vozíků zohledníme i trasy a povrch.", "vibrace"),
+    item("Prach, dýmy nebo výpary", "Pracovní ovzduší", "Z popisu práce a dostupných bezpečnostních listů vybereme látky pro měření. Zohledníme i úklid.", "prace"),
+    item("Horko nebo chlad", "Tepelná a chladová zátěž", "U každé profese projdeme fyzickou náročnost práce a dobu strávenou v horku nebo chladu.", "teplo"),
+    item("Několik profesí nebo směn", "Rozdělení podle profesí", "Rozlišíme profese podle skutečné práce a podmínek na směně.", "prace"),
+    item("Jiná činnost nebo nejistý rozsah", "Popis práce", "Z Vašeho popisu vytipujeme činnosti, při kterých může vznikat nejvyšší zátěž.", "prace")
   ]
 };
 const hall: Section = {
   title: "Co platí pro Vaši stavbu nebo provoz?",
   options: [
-    item("Máme požadavky úřadu", "Doklady pro úřad", "Pošlete přesné znění podmínek včetně lhůt. Ke každé přiřadíme potřebný výstup a místo posouzení."),
-    item("Provoz zatím nezačal", "Načasování měření", "Uveďte, kdy bude fungovat osvětlení, větrání a další zařízení. Oddělíme zkoušky budovy od měření při práci."),
-    item("Stálá pracovní místa", "Osvětlení a mikroklima", "V půdorysu označte místa práce, činnosti a režim větrání. Prověříme zvlášť požadavky na osvětlení a podmínky v hale.", "prace"),
-    item("Bydlení v okolí", "Hluk u sousedních domů", "Vyznačte nejbližší domy, venkovní zařízení a provoz v noci. U plánované stavby nejprve posoudíme možnost výpočtu.", "hluk"),
-    item("Kotelna, lakovna nebo výduchy", "Zařazení zdrojů", "Připravte technické listy, kapacity a schéma odtahů. Nejprve prověříme zařazení technologie a potřebné podklady.", "povoleni")
+    item("Máme požadavky úřadu", "Doklady pro úřad", "Z výzvy úřadu zjistíme, ke kterým částem stavby potřebujete protokoly."),
+    item("Provoz zatím nezačal", "Načasování měření", "Podle stavu stavby a spuštění technologií navrhneme vhodný termín měření."),
+    item("Stálá pracovní místa", "Osvětlení a mikroklima", "Prověříme, ve kterých místnostech bude potřeba změřit osvětlení nebo mikroklima.", "prace"),
+    item("Bydlení v okolí", "Hluk u sousedních domů", "Posoudíme, které zdroje mohou rušit okolí a kdy se jejich vliv projeví u obytných domů.", "hluk"),
+    item("Kotelna, lakovna nebo výduchy", "Zařazení zdrojů", "Podle technologie a její kapacity prověříme zařazení zdrojů.", "povoleni")
   ]
 };
 const building: Section = {
   title: "Kde potřebujete prověřit podmínky?",
   options: [
-    item("Umělé osvětlení", "Osvětlení pracovišť", "Označte pracovní plochy a místa přesné práce, přiložte projekt a případné změny svítidel.", "svetlo"),
-    item("Větrání, průvan nebo teploty", "Mikroklima", "Vyznačte přívody vzduchu a místa potíží. Uveďte, kdy se projevují a v jakém režimu běží větrání.", "klima")
+    item("Umělé osvětlení", "Osvětlení pracovišť", "Měřicí místa vybereme podle rozmístění pracovišť a náročnosti práce na zrak.", "svetlo"),
+    item("Větrání, průvan nebo teploty", "Mikroklima", "Při výběru míst zohledníme větrání, zdroje tepla i polohu zaměstnanců při práci.", "klima")
   ]
 };
 const lighting: Section = {
   title: "Co Vás k ověření osvětlení vede?",
   options: [
-    item("Výměna svítidel za LED", "Kontrola po rekonstrukci", "Porovnejte typy a umístění nových svítidel s projektem. Vyznačte přemístěné stroje i změny výšky pracovních ploch."),
-    item("Stíny, oslnění nebo únava očí", "Potíže při práci", "Určete konkrétní úkon, směr pohledu a čas potíží. Odlesk na monitoru a stín pod rukou vyžadují odlišné řešení."),
-    item("Máme starší protokol", "Použitelnost protokolu", "Porovnejte původní měřicí místa s dnešním rozmístěním pracovišť. Označte změny svítidel, dispozice a práce."),
-    item("Požadavek na denní světlo", "Denní osvětlení", "Pošlete formulaci požadavku, půdorys a rozmístění oken. Nejprve upřesníme, který podklad se požaduje. Měření umělého osvětlení má jiný účel.")
+    item("Výměna svítidel za LED", "Kontrola po rekonstrukci", "Porovnáme rozsah rekonstrukce se staršími výsledky a navrhneme, co přeměřit."),
+    item("Stíny, oslnění nebo únava očí", "Potíže při práci", "Podle toho, při které práci potíže vznikají, navrhneme způsob posouzení."),
+    item("Máme starší protokol", "Použitelnost protokolu", "Ze staršího protokolu zjistíme, zda výsledky odpovídají současnému uspořádání pracoviště."),
+    item("Požadavek na denní světlo", "Denní osvětlení", "Podle polohy oken a překážek v okolí navrhneme, jak denní osvětlení posoudit.")
   ]
 };
 const climate: Section = {
   title: "Které podmínky chcete ověřit?",
   options: [
-    item("Běžná kontrola bez stížností", "Výběr míst", "Vyberte typická pracovní místa a uveďte, jak se během směny mění obsazenost a režim větrání."),
-    item("Průvan u vyústek", "Proudění vzduchu", "Označte, kam vzduch dopadá na zaměstnance. Zapište výkon ventilace a polohu otevřených vrat v době potíží."),
-    item("Chlad u klimatizace", "Lokální ochlazování", "Porovnejte místa pod klimatizací a mimo proud vzduchu. Doplňte nastavení jednotky a dobu, kdy potíže začínají."),
-    item("Přehřívání haly", "Horko během směny", "Rozlište vliv slunce, technologie a fyzické práce. Jestli řešíte kategorizaci, zvolte také posouzení zátěže teplem.", "teplo"),
-    item("Práce v chladu", "Chladné pracoviště", "Popište přechody mezi teplotními pásmy, délku jednotlivých pobytů a ochranný oděv. Pro kategorizaci prověříme zátěž chladem.", "teplo")
+    item("Běžná kontrola bez stížností", "Výběr míst", "Místa pro posouzení vybereme podle toho, kde lidé skutečně pracují."),
+    item("Průvan u vyústek", "Proudění vzduchu", "Prověříme, jak na pracoviště působí přívod vzduchu a otevřená vrata."),
+    item("Chlad u klimatizace", "Lokální ochlazování", "Zaměříme se na místa, kde proud vzduchu ochlazuje jen část těla."),
+    item("Přehřívání haly", "Horko během směny", "Zohledníme střídání činností, zdroje tepla i dobu, kterou lidé v horku stráví.", "teplo"),
+    item("Práce v chladu", "Chladné pracoviště", "Rozlišíme trvalou práci v chladu a krátké vstupy do chladného prostoru.", "teplo")
   ]
 };
 const commissioningClimate: Section = {
   title: "Jak je prostor připravený na měření?",
   options: [
-    item("Větrání je v provozu", "Nastavení větrání", "Uveďte, ve kterých místnostech má měření proběhnout a jak bude nastavené větrání, vytápění nebo chlazení."),
-    item("Část zařízení ještě chybí", "Termín zkoušky", "Podle požadavku úřadu rozlišíme, co lze ověřit nyní a co až po spuštění zbývajících zařízení."),
-    item("Prostory zatím nikdo neužívá", "Obsazenost", "Uveďte plánovaný počet osob, činnosti a provozní dobu. Upřesníme, pro jaké podmínky potřebujete výsledek doložit.")
+    item("Větrání je v provozu", "Nastavení větrání", "Při hodnocení zohledníme nastavení vzduchotechniky i běžný režim větrání."),
+    item("Část zařízení ještě chybí", "Termín zkoušky", "Navrhneme termín, kdy budou podmínky odpovídat běžnému provozu."),
+    item("Prostory zatím nikdo neužívá", "Obsazenost", "Při výběru termínu zohledníme také obvyklý počet lidí v místnosti.")
   ]
 };
 const unidentifiedNoise: Section = {
   title: "Kde a kdy zvuk slyšíte?",
   options: [
-    item("Jen v některých místnostech", "Místo rušení", "Poznamenejte si, ve které části místnosti je zvuk nejsilnější a zda se mění při otevření okna."),
-    item("Také venku", "Směr zvuku", "Porovnejte různé strany domu ve stejnou dobu. Zapište, kdy je rozdíl nejzřetelnější."),
-    item("Jen občas nebo v noci", "Časový průběh", "Zaznamenejte několik časů začátku a konce rušení. Podle opakování lze lépe naplánovat, kdy zvuk zachytit.")
+    item("Jen v některých místnostech", "Místo rušení", "Podle místa, kde Vás hluk ruší, navrhneme vhodný způsob posouzení."),
+    item("Také venku", "Směr zvuku", "Probereme s Vámi, odkud zvuk přichází a které zdroje připadají v úvahu."),
+    item("Jen občas nebo v noci", "Časový průběh", "Podle toho, kdy a jak dlouho hluk trvá, posoudíme možnosti jeho zachycení.")
   ]
 };
 const permitReview: Section = {
   title: "Které doklady k plnění podmínek řešíte?",
   options: [
-    item("Protokoly z měření", "Přiřazení výsledků", "Ke každému protokolu přiřaďte označení zařízení, sledovaný ukazatel a číslo podmínky v rozhodnutí."),
-    item("Roční zpráva", "Podklady za daný rok", "Rozdělte doklady podle období a vyznačte, kdy se v průběhu roku změnily podmínky povolení."),
-    item("Chybějící údaje", "Neúplná evidence", "Uveďte, kterou část podmínky nemáte čím doložit a jaké záznamy k ní existují.")
+    item("Protokoly z měření", "Přiřazení výsledků", "Výsledky přiřadíme ke konkrétním zdrojům a výduchům."),
+    item("Roční zpráva", "Podklady za daný rok", "Projdeme dostupnou evidenci za ohlašovaný rok a porovnáme ji s posledním podáním."),
+    item("Chybějící údaje", "Neúplná evidence", "Zjistíme, které údaje v evidenci chybějí a odkud je lze doplnit.")
   ]
 };
 const chemistry: Section = {
   title: "Při kterých operacích mohou látky vznikat?",
   options: [
-    item("Stříkání a lakování", "Lakovna", "Rozlište přípravu směsí, stříkání a čištění pistolí. Přiložte listy nátěrových hmot, tužidel a ředidel."),
-    item("Svařování", "Svářečské dýmy", "Uveďte metodu svařování, základní i přídavný materiál, povrchové úpravy a místní odsávání."),
-    item("Broušení nebo obrábění", "Prach a aerosoly", "Upřesněte obráběný materiál, práci nasucho či s kapalinou a způsob čištění strojů."),
-    item("Lepení nebo pěnění", "Lepidla a pěny", "Uveďte složky směsi, způsob nanášení a vytvrzování. Podle bezpečnostních listů prověříme také přítomnost diisokyanátů."),
-    item("Střídání operací", "Společná expozice", "Sestavte časový přehled pro jednu osobu. Zahrňte i krátké činnosti, třeba mytí dílů na konci směny.")
+    item("Stříkání a lakování", "Lakovna", "Podle používaných směsí a způsobu nanášení navrhneme, co měřit při lakování i čištění."),
+    item("Svařování", "Svářečské dýmy", "Při výběru látek pro měření zohledníme svařovaný materiál, elektrodu i odsávání."),
+    item("Broušení nebo obrábění", "Prach a aerosoly", "Určíme, při kterých operacích se prach nebo aerosol dostává do pracovního ovzduší."),
+    item("Lepení nebo pěnění", "Lepidla a pěny", "Z bezpečnostních listů zjistíme, které složky mohou zaměstnance zatěžovat při aplikaci."),
+    item("Střídání operací", "Společná expozice", "Posoudíme i souběh prací, při kterém se zaměstnanec může setkat s více látkami.")
   ]
 };
 const project: Section = {
   title: "Co má posouzení zahrnout?",
   options: [
-    item("Nová stavba", "Nový záměr", "Přiložte situaci se sousední zástavbou, předpokládanou kapacitu a plánované etapy výstavby."),
-    item("Rozšíření areálu", "Stávající a nový stav", "Oddělte stávající zdroje, rušená zařízení a novou část. Popište, co může běžet současně."),
-    item("Výměna technologie", "Parametry zařízení", "Porovnejte technické listy původního a nového zařízení. Vyznačte změny polohy, výkonu a provozních hodin."),
-    item("Doprava a zásobování", "Dopravní vstupy", "Uveďte počty jízd podle druhu vozidla, trasy, časy příjezdů a místa vykládky."),
-    item("Nová směna nebo noční provoz", "Provozní režim", "Rozdělte provoz zařízení a dopravu podle denní doby. Zahrňte i úklid a provoz větrání po směně.")
+    item("Nová stavba", "Nový záměr", "Z popisu záměru určíme, které vlivy bude potřeba ve studii posoudit."),
+    item("Rozšíření areálu", "Stávající a nový stav", "Ve výpočtu rozlišíme současný provoz a přínos plánované změny."),
+    item("Výměna technologie", "Parametry zařízení", "Z technických listů vybereme parametry potřebné pro výpočet a upozorníme na chybějící údaje."),
+    item("Doprava a zásobování", "Dopravní vstupy", "Podle tras a intenzity dopravy navrhneme, jak zahrnout příjezdy a odjezdy do studie."),
+    item("Nová směna nebo noční provoz", "Provozní režim", "Zohledníme denní a noční provoz i souběh zařízení. Varianty výpočtu navrhneme my.")
   ]
 };
 const noise: Section = {
   title: "Co potřebujete doložit?",
   options: [
-    item("Nové čerpadlo nebo vzduchotechnika", "Technický zdroj", "Vyznačte polohu jednotky, výdechy a nejbližší obytná okna. Přiložte údaje výrobce pro používaný režim."),
-    item("Změna provozní doby", "Nový provozní režim", "Popište provoz před změnou a po ní, včetně nájezdů strojů a zásobování."),
-    item("Účinnost protihlukové úpravy", "Kontrola po úpravě", "Připravte původní protokol a popis úpravy. Pro porovnání zjistíme, zda lze zopakovat původní režim a místa měření.")
+    item("Nové čerpadlo nebo vzduchotechnika", "Technický zdroj", "Podle umístění a parametrů zařízení navrhneme, jak ověřit jeho vliv na okolí."),
+    item("Změna provozní doby", "Nový provozní režim", "Posoudíme, jak se změna směn nebo provozní doby promítne do hluku v okolí."),
+    item("Účinnost protihlukové úpravy", "Kontrola po úpravě", "Navrhneme kontrolní měření, které ukáže účinek provedené úpravy.")
   ]
 };
 const source: Section = {
   title: "Jakou technologii potřebujete posoudit?",
   options: [
-    item("Kotelna nebo náhradní zdroj", "Spalovací zařízení", "U každého zařízení rozlište tepelný příkon a výkon. Uveďte palivo, rok zahájení provozu a počet hodin chodu. U zálohy doplňte také zkušební běhy."),
-    item("Lakovna nebo lepení", "Spotřeba rozpouštědel", "Oddělte projektovanou spotřebu organických rozpouštědel od skutečné spotřeby výrobků. Zahrňte i ředidla a přípravky k čištění."),
-    item("Broušení, řezání nebo obrábění", "Zpracování materiálu", "Uveďte typ materiálu, kapacitu zařízení, práci za sucha či za mokra a způsob zachycování prachu."),
-    item("Drcení, třídění nebo recyklace", "Manipulace s materiálem", "Popište jednotlivé operace a kapacity, vnitřní i venkovní přesypy a způsob omezení prašnosti."),
-    item("Jiná technologie", "Popis procesu", "Popište vstupní materiály, výrobní postup a produkty. Vyznačte místa, kde vznikají emise, a kam se odvádějí.")
+    item("Kotelna nebo náhradní zdroj", "Spalovací zařízení", "Rozlišíme tepelný příkon a výkon. Zohledníme palivo, rok zahájení provozu a počet hodin chodu včetně zkušebních běhů zálohy."),
+    item("Lakovna nebo lepení", "Spotřeba rozpouštědel", "Z evidence spotřeby a údajů o složení směsí prověříme množství použitých rozpouštědel."),
+    item("Broušení, řezání nebo obrábění", "Zpracování materiálu", "Prověříme, která kapacita zařízení rozhoduje o zařazení dané činnosti."),
+    item("Drcení, třídění nebo recyklace", "Manipulace s materiálem", "Při posouzení zahrneme i přesypy, skladování a pohyb materiálu po areálu."),
+    item("Jiná technologie", "Popis procesu", "Z popisu výroby vybereme části procesu, při kterých vznikají emise.")
   ]
 };
 const air: Section = {
   title: "Které podklady už máte k dispozici?",
   options: [
-    item("Technický list zařízení", "Identifikace zdroje", "Označte výrobce, model, jmenovité parametry, palivo či surovinu. Uveďte i ostatní zařízení v provozovně."),
-    item("Schéma výduchů", "Přiřazení výduchů", "Propojte jednotlivé technologie s odtahem a čištěním. Vyznačte společné výduchy i souběh provozu."),
-    item("Protokol z měření", "Porovnání s protokolem", "Označte výduch, měřenou látku, datum a režim při měření. Doplňte změny technologie od posledního měření."),
-    item("Dokumentaci předchozího provozovatele", "Převzetí provozu", "Oddělte převzatá a nová zařízení. Sepište, která rozhodnutí a změny jste převzali a co v dokumentaci chybí.")
+    item("Technický list zařízení", "Identifikace zdroje", "Z technického listu vyčteme parametry potřebné pro zařazení zdroje."),
+    item("Schéma výduchů", "Přiřazení výduchů", "Ze schématu odtahů přiřadíme výduchy k technologiím a prověříme společné odvody emisí."),
+    item("Protokol z měření", "Porovnání s protokolem", "Porovnáme výsledky měření s podmínkami pro daný výduch a zohledníme změny zařízení."),
+    item("Dokumentaci předchozího provozovatele", "Převzetí provozu", "Projdeme převzatá rozhodnutí a zjistíme, která zařízení pokrývají.")
   ]
 };
 const reporting: Section = {
   title: "Co potřebujete při přípravě hlášení zohlednit?",
   options: [
-    item("Několik provozoven", "Rozdělení evidence", "U každé provozovny oddělte její identifikátor, seznam zdrojů, spotřeby a poslední podání."),
-    item("Změny během roku", "Časové rozlišení", "K jednotlivým zdrojům doplňte datum změny a oddělte provozní údaje před ní a po ní."),
-    item("Doplnění nebo oprava", "Návaznost podání", "Připravte potvrzení o předchozím podání, stav v systému a konkrétní údaj, který potřebujete opravit.")
+    item("Několik provozoven", "Rozdělení evidence", "Pro každou provozovnu zkontrolujeme identifikátor, zdroje a návaznost na poslední hlášení."),
+    item("Změny během roku", "Časové rozlišení", "V evidenci rozlišíme období před změnou a po ní."),
+    item("Doplnění nebo oprava", "Návaznost podání", "Prověříme stav předchozího podání a postup pro opravu konkrétního údaje.")
   ]
 };
 const reportingAccess: Section = {
   title: "Kde jste se v ISPOP zastavili?",
   options: [
-    item("Po přihlášení nevidím firmu", "Přístup k firmě", "Porovnejte IČO firmy s údaji u svého účtu v CRŽP. Správci firmy popište, ke kterému subjektu potřebujete přístup."),
-    item("Hlášení za nás podává někdo jiný", "Zastoupení", "Uveďte, kdo má hlášení podat, za jaký rok a pro jakou agendu. Zkontrolujte, zda tomu odpovídá zmocnění."),
-    item("Firma je dostupná, chybí provozovna", "Identifikace provozovny", "Pokud máte starší podání, opište z něj identifikátor provozovny. Podpoře systému popište, ve kterém formuláři provozovnu nevidíte. Heslo si ponechte pro sebe.")
+    item("Po přihlášení nevidím firmu", "Přístup k firmě", "Pomůžeme Vám rozlišit, zda chybí vazba na firmu v CRŽP, nebo oprávnění k dané agendě. Heslo nám neposílejte."),
+    item("Hlášení za nás podává někdo jiný", "Zastoupení", "Prověříme, zda zmocnění pokrývá danou agendu a období."),
+    item("Firma je dostupná, chybí provozovna", "Identifikace provozovny", "Ze staršího podání dohledáme označení provozovny a pomůžeme s řešením přístupu. Heslo nám neposílejte.")
   ]
 };
 const handover: Section = {
   title: "Co při převzetí potřebujete zkontrolovat?",
   options: [
-    item("Rozhodnutí a povolení", "Provozovatel a zařízení", "Porovnejte provozovatele a seznam zařízení v rozhodnutích se stavem při předání.", "povoleni"),
-    item("Měření emisí", "Návaznost měření", "Ke každému zdroji vyhledejte poslední dostupné výsledky, případné změny zařízení a příslušné podmínky měření.", "emise"),
-    item("Evidence a hlášení", "Rozdělení odpovědnosti", "Domluvte, kdo doloží údaje za období před předáním a kdo zkontroluje stav posledního podání.", "ispop"),
-    item("Pracovní prostředí", "Profese a směny", "Porovnejte dosavadní hodnocení s tím, co lidé po předání skutečně dělají. Uveďte i změny směn a vybavení.", "prace")
+    item("Rozhodnutí a povolení", "Provozovatel a zařízení", "Porovnáme údaje o provozovateli a zařízeních v rozhodnutích se stavem při předání.", "povoleni"),
+    item("Měření emisí", "Návaznost měření", "Podle dostupných protokolů, změn zařízení a povolení posoudíme, kdy bude potřeba další měření.", "emise"),
+    item("Evidence a hlášení", "Rozdělení odpovědnosti", "Projdeme s Vámi návaznost posledního podání a evidence obou provozovatelů.", "ispop"),
+    item("Pracovní prostředí", "Profese a směny", "Posoudíme, zda dosavadní hodnocení odpovídá práci po převzetí provozu, včetně změn směn a vybavení.", "prace")
   ]
 };
 export function sectionsFor(path: string[], result: Guidance): Section[] {

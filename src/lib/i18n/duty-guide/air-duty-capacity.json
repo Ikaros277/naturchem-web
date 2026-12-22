@@ -107,9 +107,9 @@
     "For the confirmed group with a total rated thermal input of at least 100 MW, point 1.2 requires continuous monitoring, particularly of NOₓ and CO. Where only natural gas is burned, this requirement excludes dust and SO₂. Continuous measurements require an accuracy check by authorised measurement once per calendar year and calibration every 3 calendar years. Calibration under the designated standards can replace the corresponding annual check.",
     "Für die bestätigte Gruppe ab 100 MW Gesamtfeuerungswärmeleistung schreibt Nr. 1.2 die kontinuierliche Messung insbesondere von NOₓ und CO vor. Bei ausschließlichem Einsatz von Erdgas gilt diese Pflicht nicht für Staub und SO₂. Die Richtigkeit der kontinuierlichen Messung ist einmal je Kalenderjahr durch eine autorisierte Messung zu prüfen. Alle 3 Kalenderjahre ist eine Kalibrierung erforderlich. Eine Kalibrierung nach den bezeichneten Normen kann die entsprechende Jahresprüfung ersetzen."
   ],
-  "Příloha č. 2, tabulka 3.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. Pod 70 % zatížení se tabulkový limit NOₓ neuplatní.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.3.2. Dry gas at standard conditions, reference O₂ 15%. The tabulated NOₓ limit does not apply below 70% load. Check the decision for stricter conditions.",
-    "Anlage 2, Tabelle 3.3.2. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Bei weniger als 70 % Last gilt der NOₓ-Grenzwert der Tabelle nicht. Prüfen Sie den Bescheid auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.3.2. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %. Pod 70 % zatížení se tabulkový limit NOₓ neuplatní.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.3.2. Dry gas at standard conditions, reference O₂ 15%. The tabulated NOₓ limit does not apply below 70% load. We check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.3.2. Trockenes Gas im Normzustand, Bezugssauerstoff 15 %. Bei weniger als 70 % Last gilt der NOₓ-Grenzwert der Tabelle nicht. Wir prüfen den Bescheid auf strengere Auflagen."
   ],
   "TOC 50 mg/m³ · VOCF 25 %": [
     "TOC 50 mg/m³ · VOCF 25 %",
@@ -131,9 +131,9 @@
     "TOC 85 mg/m³ · VOCE 80 kg/t",
     "TOC 85 mg/m³ · VOCE 80 kg/t"
   ],
-  "Výchozí řádek pro plynový olej podle tabulky 3.2.2. Normální stavové podmínky, suchý plyn, 5 % O₂. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Gas oil, Table 3.2.2. Dry gas at standard conditions, 5% O₂. Compare with the current permit for this pollutant and outlet.",
-    "Gasöl, Tabelle 3.2.2. Trockenes Gas im Normzustand, 5 % O₂. Vergleichen Sie den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  "Výchozí řádek pro plynový olej podle tabulky 3.2.2. Normální stavové podmínky, suchý plyn, 5 % O₂. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Gas oil, Table 3.2.2. Dry gas at standard conditions, 5% O₂. We compare the result with the current permit for this pollutant and outlet.",
+    "Gasöl, Tabelle 3.2.2. Trockenes Gas im Normzustand, 5 % O₂. Wir vergleichen den Wert mit der geltenden Genehmigung für diesen Stoff und Auslass."
   ],
   "SO₂ 160, NOₓ 500, CO 650 mg/m³": [
     "SO₂ 160, NOₓ 500, CO 650 mg/m³",
@@ -167,17 +167,17 @@
     "SO₂ 400, NOₓ 500, dust 30, CO 300 mg/m³",
     "SO₂ 400, NOₓ 500, Staub 30, CO 300 mg/m³"
   ],
-  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
-  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. Check the decision for stricter conditions.",
-    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. We check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Wir berücksichtigen beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Wir prüfen den Bescheid auf strengere Auflagen."
   ],
-  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
   "Nejvýše 5000": [
     "At most 5000",
@@ -207,9 +207,9 @@
     "VOC 90 g/m²",
     "VOC 90 g/m²"
   ],
-  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 50 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 50 mg/m³. Check the decision for stricter conditions.",
-    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 50 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.2.2. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 50 mg/m³. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.2.2. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 50 mg/m³. We check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.2. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Wir berücksichtigen beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 50 mg/m³. Wir prüfen den Bescheid auf strengere Auflagen."
   ],
   "VOC 35 g/m²": [
     "VOC 35 g/m²",
@@ -219,17 +219,17 @@
     "SO₂ 250, NOₓ 200, dust 25, CO 250 mg/m³",
     "SO₂ 250, NOₓ 200, Staub 25, CO 250 mg/m³"
   ],
-  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 1. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 1. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 1. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
-  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 3 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 3%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 3 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
-  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 15 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 15%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 15 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
   "VOC 50 g/m²": [
     "VOC 50 g/m²",

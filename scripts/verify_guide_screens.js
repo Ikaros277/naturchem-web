@@ -7,7 +7,6 @@ const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 const folder = path.resolve(__dirname, "../src/app/[locale]/nastroje/pruvodce");
 let snapshot;
-let renderedReport;
 let checking = false;
 const load = require("./lib/load-typescript.js")({
   react: {
@@ -18,7 +17,6 @@ const load = require("./lib/load-typescript.js")({
   "next/link": ({ children, href }) => React.createElement("a", { href }, children),
   "next/dynamic": () => ({ contact }) => contact(["Nemám platné povolení"], true, "Pomůžeme určit kód zdroje."),
   "@/lib/gtag": {},
-  "@/components/GuidePdf": { GuidePdf: ({ report }) => { renderedReport = report; return null; } },
   "@/components/ServiceDrawing": { ServiceDrawing: () => null },
   "@/components/ServiceIcon": { ServiceIcon: () => null },
   "./guide.module.css": {},
@@ -31,7 +29,6 @@ const { customerScreen } = load(path.join(folder, "customer-menu.ts"));
 const { getService, routing } = load(path.join(folder, "results.ts"));
 const { sectionsFor } = load(path.join(folder, "brief.ts"));
 function render(date, hash) {
-  renderedReport = undefined;
   snapshot = date + "#" + hash;
   const html = renderToStaticMarkup(React.createElement(DutyGuide));
   assert.equal((html.match(/<h1\b/g) || []).length, 1, hash);
@@ -87,19 +84,17 @@ function visit(date, hash = "") {
   assert.ok(result && html.includes(result.answer) && html.includes(result.action), hash);
   assert.ok(html.includes(result.rule), hash);
   assert.deepEqual(result.duties, view.result.duties, hash);
-  assert.equal(renderedReport.lead, result.action, hash);
-  assert.equal(renderedReport.answer, result.answer, hash);
-  assert.equal(renderedReport.rule, result.rule, hash);
-  assert.deepEqual(renderedReport.duties, result.duties, hash);
-  for (const text of [result.offer, result.docs]) {
-    assert.ok(renderedReport.sections.some(([, body]) => body === text), hash);
+  assert.doesNotMatch(html, /data-guide-download|Stáhnout výsledek v PDF/);
+  if ((result.service || result.enquiry) && !view.preparationOnly) {
+    const advice = [result.answer,result.action,result.rule,result.offer,result.docs,...(result.context??[]).flat()].join(" ");
+    assert.doesNotMatch(advice, /(?:stanovte|zjistěte|určete|zadejte) (?:počet )?variant|(?:vyhledejte|najděte|porovnejte|ověřte|zkontrolujte)[^.!?]{0,60}(?:rozhodnutí|povolení|protokol)/iu,hash);
   }
-  assert.equal(renderedReport.links.length, result.sources.length, hash);
+  for (const text of [result.offer,result.docs]) assert.ok(html.includes(text),hash);
   if (view.path.at(-1) !== "zmenaZdroje") assert.doesNotMatch(html, /zda původní stroj odvezete/, hash);
   if (view.path.at(-1) === "mereni-porucha") assert.doesNotMatch(html, /Před výjezdem porovnejte/, hash);
   for (const [, body] of [...(result.duties ?? []), ...(result.context ?? [])])
     assert.ok(html.includes(body), hash);
-  if (!view.preparationOnly) assert.ok(html.indexOf(result.action) < html.indexOf(result.rule), hash);
+  if (!view.preparationOnly) assert.ok(html.indexOf(result.action) <= html.indexOf(result.rule), hash);
   assert.equal(html.includes("#poptavkovy-formular"), !!(result.service || result.enquiry), hash);
   if (result.service) {
     seen.add(result.service);
@@ -134,15 +129,16 @@ try {
     assert.deepEqual([...seen].sort(), Object.keys(routing).sort(), date);
   }
   const phases = ["nova", "zmena", "kontrola", "protokol"].map(phase => {
-    render("2026-12-21", "prace/vibrace/ruce/ruce-" + phase);
-    assert.ok(renderedReport.sections.some(([, detail]) => detail.includes("brusiče")));
-    return renderedReport.lead;
+    const html = render("2026-12-21", "prace/vibrace/ruce/ruce-" + phase);
+    assert.match(html,/brusiče/);
+    const v=resolveGuide("prace/vibrace/ruce/ruce-"+phase,"2026-12-21");
+    return customerGuidance("cs",v.path,v.result).action;
   });
   assert.equal(new Set(phases).size, phases.length);
   assert.match(phases[3], /protokolu/);
   const complaint = render("2026-12-21", "hluk/provozovna/hlukObcan/hlukObcan-podnet");
   assert.doesNotMatch(complaint, /#poptavkovy-formular/);
-  assert.match(renderedReport.lead, /ranní nakládce/);
+  assert.match(complaint, /hygienick(?:ou stanici|é stanici)/);
   checking = true;
   for (const key of ["limitVyduchu", "terminZdroje", "provozniPodminky"]) {
     const html = render("2027-01-01", "emise/zdrojRok/" + key);

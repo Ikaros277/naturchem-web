@@ -55,6 +55,8 @@ export type DutyCard = {
   sources: readonly AirSourceRef[];
   items?: readonly { label: string; text: string }[];
   statutoryContinuous?: boolean;
+  /** Final decision for this specific card; replacement cards deliberately lose it. */
+  period?: Periodic;
   scopes?: readonly AirEmissionScope[];
 };
 
@@ -635,7 +637,7 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
   const permit = permitContext(a);
   const project = showProjectRules(source, a);
   const paragraph = (existing: string, planned: string) => project ? planned : existing;
-  const confirmLimit = paragraph(" Porovnejte s platným povolením pro tuto látku a výduch.",
+  const confirmLimit = paragraph(" Hodnotu porovnáme s povolením pro danou látku a výduch.",
     " Pro návrh doložte látku, výduch a vztažné podmínky v podkladech k žádosti.");
   function limit(state: DutyCard["state"], headline: string, text: string, ...refs: AirSourceRef[]) {
     return card("limits", "Emisní limity", project && state === "permit" ? "review" : state, headline, text, ...refs);
@@ -657,15 +659,15 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
   if (Object.hasOwn(electricMinima, code) && (amount === undefined || amount < electricMinima[code]))
     return limit("review", "Nejdřív ověřte elektrický příkon", "Pro zvolenou položku je hranice " + electricMinima[code] / 1000 +
       " kW. Bez jejího potvrzení nepřiřazujeme tabulkové hodnoty. Ověřte i společné posouzení zařízení.", "annex2", "decreeOtherLimits");
-  if (code === "1.4") return limit("review", "Určete použitelný režim spalování",
-    "Pro tuto položku ověřte druh technologie, palivo a použitelnost části třetí vyhlášky. Samotný kód nepřiřazuje tabulku ani číselný limit.", "decreeCombustion", "lawPermitContent");
-  if (code === "2.1" || code === "2.10") return limit("review", "Ověřte podmínky tepelného zpracování odpadu",
-    "Rozsah závisí na zařízení, odpadu a provozní fázi. Prověřte přílohu č. 4 vyhlášky a výčet pro kontinuální měření v příloze č. 4 zákona." + confirmLimit, "decreeWasteCombustion", "lawMeasureContinuous", "lawPermitContent");
-  if (code === "10.1" || code === "10.2") return limit("permit", "Prověřte podmínky nakládání s benzinem",
-    "Zkontrolujte příslušný bod přílohy č. 6 podle zařízení a způsobu skladování nebo výdeje. Podmínky se neurčují obecnou tabulkou pro jiné stacionární zdroje.", "decreePetrol", "lawPermitContent");
+  if (code === "1.4") return limit("review", "Režim spalování závisí na technologii",
+    "U této položky prověříme druh technologie, palivo a použitelnost části třetí vyhlášky. Samotný kód nepřiřazuje tabulku ani číselný limit.", "decreeCombustion", "lawPermitContent");
+  if (code === "2.1" || code === "2.10") return limit("review", "Podmínky tepelného zpracování odpadu",
+    "Rozsah závisí na zařízení, odpadu a provozní fázi. Prověříme přílohu č. 4 vyhlášky a výčet pro kontinuální měření v příloze č. 4 zákona." + confirmLimit, "decreeWasteCombustion", "lawMeasureContinuous", "lawPermitContent");
+  if (code === "10.1" || code === "10.2") return limit("permit", "Podmínky nakládání s benzinem",
+    "Dohledáme příslušný bod přílohy č. 6 podle zařízení a způsobu skladování nebo výdeje. Podmínky se neurčují obecnou tabulkou pro jiné stacionární zdroje.", "decreePetrol", "lawPermitContent");
   if (code.startsWith("11.")) return limit("review", "Roční práh pro zařazení není emisní limit",
-    "Zařazení u této skupiny vychází z projektované roční emise podle § 4a odst. 3. Ověřte výpočet." +
-      paragraph(" Ověřte také případný limit nebo podmínku zjišťování z rozhodnutí.", " Závazný limit nebo podmínku zjišťování může stanovit krajský úřad."), "classification", "decreeGeneralLimits", "lawPermitContent");
+    "Zařazení u této skupiny vychází z projektované roční emise podle § 4a odst. 3. Výpočet prověříme." +
+      paragraph(" Prověříme také případný limit nebo podmínku zjišťování z rozhodnutí.", " Závazný limit nebo podmínku zjišťování může stanovit krajský úřad."), "classification", "decreeGeneralLimits", "lawPermitContent");
   if (combustionCodes.has(code)) {
     if (amount === WATT_300KW) return limit("review", "Přesná hranice 300 kW",
       "Položka zákona zařazuje tento příkon, ale část třetí vyhlášky se podle § 13 písm. k) na zdroje do 300 kW včetně nevztahuje." +
@@ -695,14 +697,14 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
     if (code === "1.2" && a.fuel === "diesel" && (newer || a.age === "older"))
       return limit("rule", "NOₓ 400 mg/m³ · CO 450 mg/m³",
         "Výchozí řádek pro plynový olej podle tabulky " + (newer ? "3.2.1" : "3.2.2") + ". Normální stavové podmínky, suchý plyn, 5 % O₂." + confirmLimit, "decreeCombustion", "lawLimits");
-    return limit("review", "Ověřte palivo, datum a použitelnou tabulku",
+    return limit("review", "Rozhoduje palivo a datum uvedení do provozu",
       "Průvodce u této kombinace neuvede čísla. Zejména u turbín a plynových motorů mohou být rozhodné další podmínky.", "decreeCombustion");
   }
   if (volatileCoatingCodes.has(code)) {
     if (amount === undefined || amount < GRAMS_600KG || a.outlet !== "yes" || a.solvents !== "ordinary")
       return limit("review", "Nelze vybrat spolehlivý limit nátěrové linky",
-        "Ověřte projektovanou spotřebu, použité látky a odvod emisí výduchy." +
-          paragraph(" Prověřte také případný emisní strop v rozhodnutí.", " Z podkladů má být zřejmé, kterých výduchů se jednotlivé hodnoty týkají."), "decreeSolvents", "lawPermitContent");
+        "Prověříme projektovanou spotřebu, použité látky a odvod emisí výduchy." +
+          paragraph(" Prověříme také případný emisní strop v rozhodnutí.", " Z podkladů má být zřejmé, kterých výduchů se jednotlivé hodnoty týkají."), "decreeSolvents", "lawPermitContent");
     if (amount <= GRAMS_5T) return limit("rule", "TOC 100 mg/m³",
       "Výchozí tabulková koncentrace ve vlhkém plynu za normálních stavových podmínek. Pro toto pásmo tabulka neuvádí samostatný limit VOCF." + confirmLimit, "decreeSolvents", "lawLimits");
     if (code === "9.8") return limit("rule", "TOC 50 mg/m³ · VOCF 20 %",
@@ -714,8 +716,8 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
     if (amount !== undefined && amount > GRAMS_2T && a.cleaningMix === "over30" && a.outlet === "yes" && a.solvents === "ordinary")
       return limit("rule", amount <= GRAMS_10T ? "TOC 75 mg/m³ · VOCF 20 %" : "TOC 50 mg/m³ · VOCF 15 %",
         "Výchozí hodnoty části II bodu 2.2 přílohy č. 5 pro potvrzenou spotřebu a složení. TOC je koncentrace ve výduchu, VOCF se posuzují samostatně." + confirmLimit, "decreeSolvents", "lawLimits");
-    return limit("permit", "Ověřte technické podmínky čištění a výjimku",
-      "Číselné limity tabulky začínají nad 2 t/rok. Neuplatňují se při výhradním používání prostředků s průměrným obsahem rozpouštědel nejvýše 30 % hmotnosti. Technické podmínky prověřte podle přílohy č. 5." + confirmLimit, "decreeSolvents", "lawPermitContent");
+    return limit("permit", "Technické podmínky čištění a možná výjimka",
+      "Číselné limity tabulky začínají nad 2 t/rok. Neuplatňují se při výhradním používání prostředků s průměrným obsahem rozpouštědel nejvýše 30 % hmotnosti. Technické podmínky prověříme podle přílohy č. 5." + confirmLimit, "decreeSolvents", "lawPermitContent");
   }
   if (code === "9.19" && amount !== undefined && amount >= GRAMS_600KG && a.outlet === "yes" && a.solvents === "ordinary") {
     const voe = compositeVocMetric(amount);
@@ -730,7 +732,7 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
     if (amount !== undefined && amount >= GRAMS_10T && a.heat === "yes" && a.outlet === "yes")
       return limit("rule", "TOC 50 mg/m³ při vypalování a chlazení",
         "Výchozí hodnota části II bodu 4.4 při projektované spotřebě práškových plastů nejméně 10 t/rok. Normální stavové podmínky, vlhký plyn. Limity a podmínky dalších látek posuďte zvlášť.", "decreeSolvents", "lawLimits");
-    return limit("review", "Prověřte spotřebu a fáze procesu",
+    return limit("review", "Rozhoduje spotřeba a fáze procesu",
       "Limit TOC z bodu 4.4 se vztahuje na vypalování a chlazení při nejméně 10 t práškových plastů ročně. Z toho nelze vyloučit jiné limity v povolení ani další povinnosti.", "decreeSolvents");
   }
   if (code === "4.13" && a.metalProcess === "dry" && a.outlet === "yes")
@@ -749,22 +751,22 @@ function getLimitCard(source: AirCase, a: DutyAnswers, effectiveDate: string): D
   }
   if (code === "5.11") return limit("permit", "Technická podmínka: omezení prašnosti",
     "Příloha č. 8 část II bod 4.5 řeší omezení prachu všude, kde vzniká, včetně drcení, skladování a dopravy. Pro kamenivo s azbestovými vlákny jsou podmínky zvláštní." +
-      paragraph(" Konkrétní opatření ověřte v povolení.", " Připravte návrh konkrétních opatření proti prašnosti pro řízení."), "decreeOtherLimits", "lawPermitContent");
+      paragraph(" Konkrétní opatření dohledáme v povolení.", " Připravte návrh konkrétních opatření proti prašnosti pro řízení."), "decreeOtherLimits", "lawPermitContent");
   if (code === "5.14") {
     if (a.asphaltVariant === "plant" && a.outlet === "yes") return limit("rule", "TZL 20 · NOₓ 400 · CO 600 mg/m³",
       "Výchozí hodnoty v mg/m³ pro obalovny podle přílohy č. 8 části II bodu 4.6, vztažné podmínky A a O₂R 17 %. Prověřte také omezení prašnosti a zápachu." + confirmLimit, "decreeOtherLimits", "lawLimits");
     return limit("permit", "Omezování zápachu a prašnosti",
-      "Bod 4.6 přílohy č. 8 stanoví technickou podmínku; tabulkové limity zde stanoví jen pro obalovny. Ověřte použitelné znění, technické možnosti zdroje a individuální podmínky.", "decreeOtherLimits", "lawPermitContent");
+      "Bod 4.6 přílohy č. 8 stanoví technickou podmínku; tabulkové limity zde stanoví jen pro obalovny. Prověříme použitelné znění, technické možnosti zdroje a individuální podmínky.", "decreeOtherLimits", "lawPermitContent");
   }
   if (code === "12.1") return limit("permit", "Technické podmínky pro otevřené deponie",
     "Podle místa a vlastností materiálu se používají opatření proti prašnosti podle části II bodu 8.1 přílohy č. 8, například čištění ploch, zpevnění povrchu či omezení pádové výšky." +
-      paragraph(" Ověřte, co pro Vaši deponii stanoví povolení.", " Popište zvolená opatření v projektu."), "decreeOtherLimits", "lawPermitContent");
+      paragraph(" Konkrétní podmínky pro Vaši deponii dohledáme v povolení.", " Popište zvolená opatření v projektu."), "decreeOtherLimits", "lawPermitContent");
   if (code === "2.3" || code === "2.4" || code === "2.7" || code === "8") return limit("permit", "Technické podmínky pro omezení zápachu",
-    "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.", "decreeOtherLimits", "lawPermitContent");
-  if (code.startsWith("9.")) return limit("review", "Prověřte podmínky pro tuto činnost s rozpouštědly",
-    "Podmínky se liší podle použití, kapacity, látky a konkrétního výduchu. Ověřte odpovídající bod přílohy č. 5." + confirmLimit, "decreeSolvents", "lawPermitContent");
+    "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Posoudíme, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.", "decreeOtherLimits", "lawPermitContent");
+  if (code.startsWith("9.")) return limit("review", "Podmínky pro práci s rozpouštědly",
+    "Podmínky se liší podle použití, kapacity, látky a konkrétního výduchu. Dohledáme odpovídající bod přílohy č. 5." + confirmLimit, "decreeSolvents", "lawPermitContent");
   return limit("review", "Číselný limit je potřeba ověřit",
-    "Ověřte konkrétní činnost a látky v příslušné příloze vyhlášky. U zdrojů s individuálními technickými podmínkami samotný kód nestačí." + confirmLimit, "decreeOtherLimits", "lawPermitContent");
+    "Prověříme konkrétní činnost a látky v příslušné příloze vyhlášky. U zdrojů s individuálními technickými podmínkami samotný kód nestačí." + confirmLimit, "decreeOtherLimits", "lawPermitContent");
 }
 
 function monitoringCard(source: AirCase, a: DutyAnswers, period: Periodic): DutyCard {
@@ -840,7 +842,7 @@ export function operatingReport2027(source: AirCase, answers: DutyAnswers, date:
   if (answers.operatingScope !== "single") return review("Ověřte rozsah zdroje",
     "Připravte schéma odtahů a parametry každého zařízení. U společného odvodu může o četnosti měření rozhodovat součet příkonů, zatímco limit se může vztahovat na jednotlivou jednotku.");
   if (answers.permit !== "standard" || answers.permitMethod) return review("Rozhodují konkrétní podmínky povolení",
-    "Označte v rozhodnutí výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.");
+    "V rozhodnutí dohledáme výduch, látku, jednotku, vztažné podmínky a způsob zjišťování emisí. U limitu stanoveného pouze v povolení hledejte i interval v rozhodnutí (§ 3 odst. 7). Porovnáme jej s použitelnými předpisy.");
   const landfill = source.code === "2.2" ? card("landfill", "Skládky", "rule", "Bod 1.0 stanoví technické podmínky",
     "Od ledna 2027 zajistěte pravidelný úklid a skrápění komunikací, zvlhčování prašného odpadu při manipulaci a při vzniku skládkového plynu jeho jímání a využití nebo odbourání. U komunálních či nebezpečných odpadů sledujte aktivní etapy IR kamerou nebo obdobnou technikou a uchovejte data alespoň 10 pracovních dnů. Tento bod nestanoví číselný limit ani interval. Samostatně posuďte navazující zařízení a povolení.", "decreeOtherLimits", "decreePeriods") : undefined;
   if (source.code === "10.1" && answers.controlProcess === "yes") answers = { ...answers, continuousPollutant:"toc" };
@@ -856,7 +858,7 @@ export function operatingReport2027(source: AirCase, answers: DutyAnswers, date:
   const row = table?.rows.find(([id]) => id === answers.operationRow);
   if (table && (table.rows.length > 5 || !row || answers.annex8Basis !== "decree" ||
     (answers.continuousPollutant && answers.continuousPollutant !== row[2])))
-    return review("Ověřte látku a konkrétní část technologie", table.help +
+    return review("Rozhoduje látka a konkrétní část technologie", table.help +
       " Pokud limit stanoví jen povolení, najdete tam i způsob a interval měření.");
   const a = { ...answers, ...(row && (answers.controlProcess === "yes" || answers.cementProcess === "yes") && { continuousPollutant: row[2] }),
     ...(answers.controlProcess === "no" && { parameterInterval: "no" }) };
@@ -888,7 +890,7 @@ export function operatingReport2027(source: AirCase, answers: DutyAnswers, date:
     const exception = power && heatReview(source.code,a,power);
     if (exception) cards[limitIndex] = card("limits","Emisní limity","review","Ověřte zvláštní podmínky zdroje",exception,"decreeCombustion","decreeTransition");
     else if (limits) cards[limitIndex] = card("limits","Emisní limity","rule",limits.headline,
-      limits.text + " Zkontrolujte přísnější podmínky v rozhodnutí.", "decreeCombustion","lawLimits");
+      limits.text + " Rozhodnutí může stanovit přísnější podmínky.", "decreeCombustion","lawLimits");
   }
   if (limitIndex >= 0 && waste) cards[limitIndex] = waste;
   const tonnes = (getAmount(source,a) ?? 0)/1e6;
@@ -988,13 +990,13 @@ function assessDuties(source: AirCase, answers: DutyAnswers, asOf: string): Duty
       (project ? "V řízení může být zároveň stanovena povinnost měřit." : "Pokud povolení stanoví i měření, jeho podmínky platí dál.")],
     continuousPermit: ["permit", "Kontinuální měření podle Vámi uvedeného povolení", "U kontinuálního měření se správnost výsledků ověřuje jednorázovým měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. V roce kalibrace může být příslušné roční ověření splněno kalibrací podle určené normy. Rozsah látek a podmínky ověřte po jednotlivých výduších."],
     continuousLaw: ["rule", statutory.headline, statutory.text + " U kontinuálního měření se správnost ověřuje autorizovaným měřením jednou za kalendářní rok a kalibrace se provádí každé 3 kalendářní roky. Kalibrace podle určených norem může nahradit příslušné roční ověření."],
-    permit: ["permit", "Interval a způsob ověřte v povolení", "Zadané odpovědi obsahují vlastní režim. Zkontrolujte látky, četnost a případné zjišťování výpočtem nebo kontinuálně. Vyhláškový výchozí interval zde neurčujeme."],
+    permit: ["permit", "Interval a způsob určuje povolení", "Zadané odpovědi obsahují vlastní režim. Zkontrolujte látky, četnost a případné zjišťování výpočtem nebo kontinuálně. Vyhláškový výchozí interval zde neurčujeme."],
     review: ["review", "Interval zatím nelze spolehlivě určit", priority && !project ?
       "Nejdříve vyřešte zařazení a povolení provozu. Způsob zjišťování emisí se posuzuje pro jednotlivé látky a výduchy." :
       permit === "unread" ? "Zjistěte způsob a četnost zjišťování emisí ve výroku vydaného rozhodnutí. Bez potvrzení podmínek nelze přiřadit interval." :
       a.annexVariant === "unknown" ? "Zjistěte přesnou variantu kódu podle přílohy č. 2 a povolení." : statutory.status === "review" ? statutory.text :
       project ? "Pro žádost upřesněte technologii, rozhodné látky a projektované parametry pro jednotlivé výduchy." :
-      "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření."]
+      "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zohledníme také výjimky a případné kontinuální měření."]
   };
   const periodCopy = periodTexts[period];
   const periodBrief: Partial<Record<Periodic, string>> = {
@@ -1015,7 +1017,7 @@ function assessDuties(source: AirCase, answers: DutyAnswers, asOf: string): Duty
     "Pro jednorázové měření podle § 3 odst. 1 zde platí tříměsíční lhůta od uvedení do provozu nebo od změny uvedené v tomto ustanovení. Tato lhůta nenahrazuje samostatnou kontrolu četnosti a kontinuálního režimu jednotlivých látek.", "decreeWasteInitial", "lawMeasure") : period === "reserveCalculation"
     ? card("initial", "První měření a změny", "rule", "Samostatný režim povolené zálohy",
       "Pokud jsou splněné všechny podmínky § 6 odst. 8, na tuto zálohu se podle výkladu MŽP nevztahuje povinnost prvního jednorázového měření. Změna využití nebo překročení hodin vyžaduje nové posouzení.", "lawMeasure", "reserveGuidance")
-    : card("initial", "První měření a změny", initialClearlyApplicable ? "rule" : "review", "Prověřte lhůtu po uvedení do provozu nebo změně",
+    : card("initial", "První měření a změny", initialClearlyApplicable ? "rule" : "review", "Lhůta po uvedení do provozu nebo změně",
       "Pokud se na zdroj vztahuje § 3 odst. 1, jednorázové měření se provádí nejpozději do 4 měsíců od prvního uvedení do provozu, změny paliva, suroviny či tepelně zpracovávaného odpadu v povolení nebo zásahu do zdroje s možným vlivem na emise. Jiné režimy mohou mít odlišný postup.", "decreePeriods", "lawMeasure");
   const operating = verifiedSource && !input.aggregate && a.stage === "running" && permit === "reviewed" && input.code !== "8";
   const regularSpot = operating && ["annual", "threeYears", "threeParameter"].includes(period);
@@ -1037,6 +1039,7 @@ function assessDuties(source: AirCase, answers: DutyAnswers, asOf: string): Duty
       ...(largeSpot ? ["decreeLargeSpot" as const] : []),
       ...(period === "calculate" || period === "reserveCalculation" ? ["decreeCalculation" as const] :
         period === "materialsCalculation" ? ["decreeOtherLimits" as const] : verifiedSource ? statutory.sources.filter(ref => ref !== "lawMeasure") : [])),
+      period,
       ...(period === "continuousLaw" ? { statutoryContinuous: true } : {}),
       ...(periodBrief[period] ? { brief: periodBrief[period] } : {}),
       ...(periodicItems.length ? { items: periodicItems } : {}) },

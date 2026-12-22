@@ -1,5 +1,6 @@
 import type { Language } from "./air-screen";
 import type { DutyCard, DutyQuestion } from "@/lib/air-operator-rules";
+import unlisted from "./air-unlisted.json";
 import common from "./air-duty.json";
 import current from "./air-duty-current.json";
 import flow from "./air-duty-flow.json";
@@ -26,7 +27,7 @@ import plant from "./air-duty-plant.json";
 import process from "./air-duty-process.json";
 
 const norm = (value:string) => value.trim().replace(/\s+/gu, " ");
-const phrases = new Map(Object.entries({...common, ...current, ...flow, ...pollutants, ...transition, ...unknowns, ...capacity, ...solvents, ...materials, ...exceptions, ...coatings, ...outlets, ...operations, ...parameters, ...methods, ...boundaries, ...technical, ...other, ...industry, ...scope, ...options, ...variants, ...plant, ...process}).map(([key, pair]) => [norm(key), pair]));
+const phrases = new Map(Object.entries({...common, ...current, ...flow, ...pollutants, ...transition, ...unknowns, ...capacity, ...solvents, ...materials, ...exceptions, ...coatings, ...outlets, ...operations, ...parameters, ...methods, ...boundaries, ...technical, ...other, ...industry, ...scope, ...options, ...variants, ...plant, ...process, ...unlisted}).map(([key, pair]) => [norm(key), pair]));
 export function translateDuty(input:string, locale:Language): string | undefined {
   const s = norm(input);
   const n = locale === "en" ? 0 : 1;
@@ -89,10 +90,10 @@ export function translateDuty(input:string, locale:Language): string | undefined
   const metal = /^(TZL|SO₂|NOₓ|CO|TOC|NH₃|HCl|HF|H₂S|CS₂|Cl₂|VOC)( \d+(?:,\d+)? mg\/m³)?$/.exec(s);
   if (metal) return (metal[1]==="TZL"?["Dust","Staub"][n]:metal[1])+(metal[2]??"");
   if (/^NOₓ \d+, CO \d+ mg\/m³$/.test(s)) return s;
-  const heat = /^Příloha č\. 2, tabulka ((?:3\.[123]\.[12]|2\.[123]\.2))\. Normální stavové podmínky, suchý plyn, referenční O₂ (\d+) %\. (Pro NOₓ ověřte podmínky výjimky při prokázané technické nedosažitelnosti s nízkoemisními hořáky\. )?Zkontrolujte přísnější podmínky v rozhodnutí\.$/.exec(s);
+  const heat = /^Příloha č\. 2, tabulka ((?:3\.[123]\.[12]|2\.[123]\.2))\. Normální stavové podmínky, suchý plyn, referenční O₂ (\d+) %\. (Pro NOₓ ověřte podmínky výjimky při prokázané technické nedosažitelnosti s nízkoemisními hořáky\. )?Rozhodnutí může stanovit přísnější podmínky\.$/.exec(s);
   if (heat) return ["Annex 2, Table ","Anlage 2, Tabelle "][n]+heat[1]+[". Normal conditions, dry gas, reference O₂ ",". Normzustand, trockenes Abgas, Bezugs-O₂ "][n]+heat[2]+" %. "+
-    (heat[3]?["For NOₓ check the exemption conditions if technical infeasibility with low-NOₓ burners is demonstrated. ","Prüfen Sie bei nachgewiesener technischer Nichterreichbarkeit mit emissionsarmen Brennern die Ausnahmebedingungen für NOₓ. "][n]:"")+
-    ["Check for stricter permit conditions.","Prüfen Sie den Bescheid auf strengere Auflagen."][n];
+    (heat[3]?["We check the exemption conditions for NOₓ if technical infeasibility with low-NOₓ burners is demonstrated. ","Wir prüfen bei nachgewiesener technischer Nichterreichbarkeit mit emissionsarmen Brennern die Ausnahmebedingungen für NOₓ. "][n]:"")+
+    ["The permit may impose stricter conditions.","Der Bescheid kann strengere Auflagen enthalten."][n];
   return phrases.get(s)?.[n];
 }
 

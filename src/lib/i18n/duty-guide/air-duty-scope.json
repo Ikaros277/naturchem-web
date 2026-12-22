@@ -1,7 +1,7 @@
 {
-  "Číselné limity tabulky začínají nad 2 t/rok. Neuplatňují se při výhradním používání prostředků s průměrným obsahem rozpouštědel nejvýše 30 % hmotnosti. Technické podmínky prověřte podle přílohy č. 5. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "The numerical table limits apply above 2 t/year. They do not apply if only products averaging at most 30 % solvents by mass are used. Check the technical conditions in Annex 5 against the valid permit for this pollutant and outlet.",
-    "Die Zahlenwerte der Tabelle gelten über 2 t/Jahr. Sie gelten nicht bei ausschließlicher Verwendung von Mitteln mit durchschnittlich höchstens 30 Massenprozent Lösungsmitteln. Vergleichen Sie die technischen Vorgaben der Anlage 5 mit der gültigen Genehmigung für diesen Stoff und Auslass."
+  "Číselné limity tabulky začínají nad 2 t/rok. Neuplatňují se při výhradním používání prostředků s průměrným obsahem rozpouštědel nejvýše 30 % hmotnosti. Technické podmínky prověříme podle přílohy č. 5. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "The numerical table limits apply above 2 t/year. They do not apply if only products averaging at most 30 % solvents by mass are used. We check the technical conditions in Annex 5 against the valid permit for this pollutant and outlet.",
+    "Die Zahlenwerte der Tabelle gelten über 2 t/Jahr. Sie gelten nicht bei ausschließlicher Verwendung von Mitteln mit durchschnittlich höchstens 30 Massenprozent Lösungsmitteln. Wir vergleichen die technischen Vorgaben der Anlage 5 mit der gültigen Genehmigung für diesen Stoff und Auslass."
   ],
   "Výchozí hodnoty přílohy č. 5 části II bodu 3. Příloha vyžaduje také záchyt par s úplnou recyklací rozpouštědel. Pravidelné zjišťování je výpočtem podle § 3 odst. 6 písm. b). Porovnejte je s povolením a rozsahem činnosti.": [
     "Baseline values under Annex 5 Part II point 3. Vapours must also be captured and the solvents fully recycled. Regular determination is by calculation under Section 3(6)(b). Compare with the permit and scope of activity.",
@@ -63,9 +63,9 @@
     "Other confirmed method or individual interval",
     "Anderes bestätigtes Verfahren oder individueller Turnus"
   ],
-  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline values under Annex 5 Part II point 9. VOCₑ refers to VOC-containing raw materials consumed. Compare with the valid permit for this pollutant and outlet.",
-    "Ausgangswerte nach Anlage 5 Teil II Nr. 9. VOCₑ bezieht sich auf verbrauchte VOC-haltige Einsatzstoffe. Vergleichen Sie die gültige Genehmigung für diesen Stoff und Auslass."
+  "Výchozí hodnoty části II bodu 9 přílohy č. 5. VOCE se vztahuje na spotřebované vstupní suroviny s obsahem VOC. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline values under Annex 5 Part II point 9. VOCₑ refers to VOC-containing raw materials consumed. We compare the result with the valid permit for this pollutant and outlet.",
+    "Ausgangswerte nach Anlage 5 Teil II Nr. 9. VOCₑ bezieht sich auf verbrauchte VOC-haltige Einsatzstoffe. Wir vergleichen die gültige Genehmigung für diesen Stoff und Auslass."
   ],
   "Jde o hmotnost emisí VOC vztaženou ke spotřebovaným vstupním surovinám s VOC. Hodnota nevyjadřuje koncentraci ve výduchu.": [
     "Mass of VOC emitted per quantity of VOC-containing raw materials consumed, not the outlet concentration.",
@@ -75,17 +75,17 @@
     "Based on design solvent consumption rather than VOC consumption. Next periodic measurement after at least 18 months.",
     "Maßgeblich ist der ausgelegte Lösungsmittelverbrauch, nicht der VOC-Verbrauch. Nächste Einzelmessung frühestens nach 18 Monaten."
   ],
-  "Rozsah závisí na zařízení, odpadu a provozní fázi. Prověřte přílohu č. 4 vyhlášky a výčet pro kontinuální měření v příloze č. 4 zákona. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Scope depends on equipment, waste and operating phase. Check Annex 4 to the decree and the continuous monitoring list in Annex 4 to the Act against the permit for this pollutant and outlet.",
-    "Der Umfang hängt von Anlage, Abfall und Betriebsphase ab. Vergleichen Sie Anlage 4 der Verordnung und die Liste kontinuierlicher Messungen in Anlage 4 des Gesetzes mit der Genehmigung für diesen Stoff und Auslass."
+  "Rozsah závisí na zařízení, odpadu a provozní fázi. Prověříme přílohu č. 4 vyhlášky a výčet pro kontinuální měření v příloze č. 4 zákona. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Scope depends on equipment, waste and operating phase. We check Annex 4 to the decree and the continuous monitoring list in Annex 4 to the Act against the permit for this pollutant and outlet.",
+    "Der Umfang hängt von Anlage, Abfall und Betriebsphase ab. Wir vergleichen Anlage 4 der Verordnung und die Liste kontinuierlicher Messungen in Anlage 4 des Gesetzes mit der Genehmigung für diesen Stoff und Auslass."
   ],
   "Pro jednorázové měření podle § 3 odst. 1 zde platí tříměsíční lhůta od uvedení do provozu nebo od změny uvedené v tomto ustanovení. Tato lhůta nenahrazuje samostatnou kontrolu četnosti a kontinuálního režimu jednotlivých látek.": [
     "For the measurement under Section 3(1), the deadline here is 3 months from commissioning or a change specified there. Check frequency and continuous monitoring separately for each pollutant.",
     "Für die Einzelmessung nach § 3 Abs. 1 beträgt die Frist hier 3 Monate ab Inbetriebnahme oder der dort genannten Änderung. Prüfen Sie Turnus und kontinuierliche Messung für jeden Stoff gesondert."
   ],
-  "Zkontrolujte příslušný bod přílohy č. 6 podle zařízení a způsobu skladování nebo výdeje. Podmínky se neurčují obecnou tabulkou pro jiné stacionární zdroje.": [
-    "Check Annex 6 for the equipment and method of storage or dispensing. The general table for other stationary sources does not determine these conditions.",
-    "Prüfen Sie Anlage 6 für die jeweilige Anlage und Art der Lagerung oder Abgabe. Die allgemeine Tabelle für andere stationäre Quellen bestimmt diese Bedingungen nicht."
+  "Dohledáme příslušný bod přílohy č. 6 podle zařízení a způsobu skladování nebo výdeje. Podmínky se neurčují obecnou tabulkou pro jiné stacionární zdroje.": [
+    "We check Annex 6 for the equipment and method of storage or dispensing. The general table for other stationary sources does not determine these conditions.",
+    "Wir prüfen Anlage 6 für die jeweilige Anlage und Art der Lagerung oder Abgabe. Die allgemeine Tabelle für andere stationäre Quellen bestimmt diese Bedingungen nicht."
   ],
   "Zkontrolujte výjimky, zejména přímý ohřev materiálu, sušení a dopalování. Nejde o motor ani turbínu.": [
     "Check exclusions, particularly direct material heating, drying and post-combustion. This is neither an engine nor a turbine.",
@@ -191,9 +191,9 @@
     "Other pigment production.",
     "Herstellung sonstiger Pigmente."
   ],
-  "Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posuďte změnu podmínek podle poznámky 4 a integrované povolení.": [
+  "Výroba dřevních desek do 600 m³/den. Nad tuto kapacitu posoudíme změnu podmínek podle poznámky 4 a integrované povolení.": [
     "Wood panel production up to 600 m³/day. Above this capacity check the changed conditions in note 4 and the integrated permit.",
-    "Holzplattenherstellung bis 600 m³/Tag. Prüfen Sie darüber die geänderten Bedingungen nach Anmerkung 4 und die integrierte Genehmigung."
+    "Holzplattenherstellung bis 600 m³/Tag. Wir prüfen darüber die geänderten Bedingungen nach Anmerkung 4 und die integrierte Genehmigung."
   ],
   "Hmotnost síry včetně sloučenin se vztahuje na tunu absolutně suché vařákové buničiny.": [
     "Sulphur mass including compounds per tonne of absolutely dry digester pulp.",
@@ -231,13 +231,13 @@
     "Production of nitric acid and its salts.",
     "Herstellung von Salpetersäure und ihren Salzen."
   ],
-  "PVC. Zvlášť zkontrolujte obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).": [
+  "PVC. Zvlášť posoudíme obsah vinylchloridu v hotovém výrobku (10 g/t PVC) a měsíční průměr v suspenzi při přechodu na otevřené zpracování či sušení (100 g/t PVC).": [
     "PVC. Also check vinyl chloride in the finished product (10 g/t PVC) and the monthly average in suspension at transfer to open processing or drying (100 g/t PVC).",
-    "PVC. Prüfen Sie gesondert Vinylchlorid im Fertigprodukt (10 g/t PVC) und das Monatsmittel in der Suspension beim Übergang zur offenen Verarbeitung oder Trocknung (100 g/t PVC)."
+    "PVC. Wir prüfen gesondert Vinylchlorid im Fertigprodukt (10 g/t PVC) und das Monatsmittel in der Suspension beim Übergang zur offenen Verarbeitung oder Trocknung (100 g/t PVC)."
   ],
-  "Viskóza. U střiže a textilního hedvábí ověřte také měrnou výrobní emisi sirouhlíku 200 000 g/t.": [
+  "Viskóza. U střiže a textilního hedvábí posoudíme také měrnou výrobní emisi sirouhlíku 200 000 g/t.": [
     "Viscose. For staple fibre and textile rayon, also check the specific carbon disulphide emission of 200 000 g/t.",
-    "Viskose. Prüfen Sie für Stapelfasern und Textilseide auch die spezifische Schwefelkohlenstoffemission von 200 000 g/t."
+    "Viskose. Wir prüfen für Stapelfasern und Textilseide auch die spezifische Schwefelkohlenstoffemission von 200 000 g/t."
   ],
   "Regenerace nebo aktivace katalyzátorů, referenční obsah kyslíku 17 %.": [
     "Catalyst regeneration or activation, reference O₂ 17 %.",

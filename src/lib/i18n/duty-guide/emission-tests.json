@@ -1,7 +1,7 @@
 {
-  "V povolení přiřaďte každému výduchu předepsané látky a provozní režim. U posledního protokolu zkontrolujte, zda zachycuje i změny technologie.": [
-    "Match each outlet in the permit to the specified pollutants and operating mode. Check whether the latest report reflects any process changes.",
-    "Ordnen Sie jeder Austrittsstelle die im Bescheid genannten Schadstoffe und Betriebszustände zu. Prüfen Sie, ob der letzte Messbericht technische Änderungen berücksichtigt."
+  "Podmínky měření se mohou u jednotlivých výduchů lišit. Po změně technologie nemusí poslední protokol odpovídat dnešnímu provozu.": [
+    "Requirements can vary between outlets. A previous report may no longer cover a modified process.",
+    "Die Anforderungen können je Auslass abweichen. Nach einem Umbau ist der letzte Bericht möglicherweise nicht mehr repräsentativ."
   ],
   "Podle Vašeho povolení upřesníme rozsah měření a navrhneme termín podle chodu zařízení.": [
     "We will use your permit to define the scope of testing and suggest a date that fits your operating schedule.",
@@ -39,9 +39,9 @@
     "Permitting a new stationary source",
     "Genehmigung einer neuen stationären Quelle"
   ],
-  "U zdroje vyjmenovaného v příloze č. 2 je k provozu třeba povolení. U zařízení v režimu IPPC prověřte rozsah integrovaného povolení.": [
-    "Operating a source listed in Annex 2 requires a permit. For an IPPC installation check what the integrated permit covers.",
-    "Der Betrieb einer in Anlage 2 gelisteten Quelle erfordert eine Genehmigung. Prüfen Sie bei IPPC-Anlagen den Umfang der integrierten Genehmigung."
+  "Vyjmenovaný zdroj podle přílohy č. 2 vyžaduje povolení k provozu. U zařízení v režimu IPPC může potřebné podmínky obsahovat integrované povolení.": [
+    "A source listed in Annex 2 requires an operating permit. An IPPC permit may already cover the installation.",
+    "Eine Quelle nach Anlage 2 benötigt eine Betriebsgenehmigung. Bei IPPC-Anlagen kann die integrierte Genehmigung den Betrieb bereits abdecken."
   ],
   "Nejdříve ověřte činnost, projektovanou kapacitu a případné sčítání zdrojů. Poté zjistěte, jaké podklady jsou potřeba už pro povolení záměru a které pro provoz.": [
     "Check the activity, design capacity and whether sources must be aggregated. Identify which documents you need for project approval and which for operation.",
@@ -63,9 +63,9 @@
     "Operating source with no permit on file",
     "Quelle in Betrieb ohne Genehmigungsnachweis"
   ],
-  "Vyjmenovaný zdroj smíte provozovat jen s potřebným povolením. Nejdřív zjistěte, zda už technologii zahrnuje integrované povolení celého zařízení.": [
-    "You may operate a listed source only with the required permit. First check whether the integrated permit for the installation already covers the process.",
-    "Eine gelistete Quelle dürfen Sie nur mit der erforderlichen Genehmigung betreiben. Prüfen Sie zunächst, ob die integrierte Genehmigung der Gesamtanlage das Verfahren bereits abdeckt."
+  "Vyjmenovaný zdroj smíte provozovat jen s potřebným povolením. Technologii může zahrnovat i integrované povolení celého zařízení.": [
+    "A listed source may operate only with the required permit. An integrated permit for the site may already cover the process.",
+    "Eine gelistete Quelle darf nur mit der erforderlichen Genehmigung betrieben werden. Die integrierte Genehmigung kann das Verfahren abdecken."
   ],
   "Pokud oprávnění k provozu nemůžete ověřit, obraťte se hned na krajský úřad. Popište technologii a její kapacitu. Samotné měření ani podaná žádost povolení nenahradí.": [
     "If you cannot confirm authority to operate, contact the regional authority immediately. Describe the process and capacity. Neither testing nor a pending application replaces a permit.",
@@ -91,9 +91,9 @@
     "Interpreting the emissions test report",
     "Auswertung des Emissionsmessberichts"
   ],
-  "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. U dvou výduchů stejné linky se podmínky mohou lišit.": [
-    "Check the unit, reference conditions and operating mode for each pollutant. Two outlets on one line may have different requirements.",
-    "Prüfen Sie für jeden Schadstoff Einheit, Bezugsbedingungen und Betriebsweise. Für zwei Austrittsstellen derselben Linie können unterschiedliche Vorgaben gelten."
+  "Každý výduch může mít jiné podmínky. Výsledek lze s limitem porovnat při shodě látky, jednotek, vztažných podmínek a provozního režimu.": [
+    "Limits may differ by outlet. Comparisons require matching pollutants, units, reference conditions and operating modes.",
+    "Vorgaben können je Auslass abweichen. Stoff, Einheit, Bezugsbedingungen und Betriebsweise müssen beim Vergleich übereinstimmen."
   ],
   "Označte konkrétní řádek protokolu a odpovídající podmínku rozhodnutí, pokud ji máte. Při nejasnostech si nechte vysvětlit způsob vyhodnocení od zpracovatele protokolu.": [
     "Mark the relevant line in the report and the matching permit condition if available. If the assessment is unclear, ask the report author to explain the method used.",
@@ -231,9 +231,9 @@
     "Check the list of permitted sources against actual operations",
     "Genehmigte Quellen mit dem tatsächlichen Betrieb abgleichen"
   ],
-  "V jedné hale mohou být například dvě lakovací kabiny se společným výduchem. V rozhodnutí proto hledejte označení obou kabin, jejich kapacitu a popis odsávání.": [
-    "Two spray booths in one hall might share a single outlet. Check that the decision identifies both booths, their capacity and the extraction system.",
-    "Zwei Lackierkabinen in einer Halle können eine gemeinsame Austrittsstelle haben. Prüfen Sie im Bescheid die Bezeichnungen beider Kabinen, ihre Kapazität und die Beschreibung der Absaugung."
+  "Dvě lakovací kabiny mohou mít společný výduch. Pro rozsah povolení je pak důležité, zda rozhodnutí zahrnuje obě kabiny, jejich kapacitu a odsávání.": [
+    "Two spray booths may share an outlet. Permit coverage depends on the units, capacities and extraction arrangements covered by the decision.",
+    "Zwei Lackierkabinen können einen Abluftauslass teilen. Maßgeblich ist, welche Kabinen, Kapazitäten und Absaugungen der Bescheid erfasst."
   ],
   "Ke každému zařízení přiřaďte příslušnou část rozhodnutí. Pokud některý údaj nesouhlasí, popište rozdíl a ověřte další postup s úřadem, který rozhodnutí vydal.": [
     "Match each unit to the relevant section of the decision. Describe any discrepancy and ask the issuing authority how to proceed.",

@@ -250,7 +250,7 @@ export function annex8Period(input: AirCase, a: DutyAnswers): Assessment | undef
     note: "Pro limit stanovený pouze v povolení určuje § 3 odst. 7 způsob, podmínky a interval podle rozhodnutí krajského úřadu." };
   if (a.annex8Basis !== "decree" || !matchesPollutant(entry, a)) return { kind: "review",
     note: (permitContext(a) === "absent" ? "Porovnejte látku a výduch z projektu s přílohou č. 8." :
-      "Ověřte látku, výduch a použitelný limit v příloze č. 8 nebo v povolení.") +
+      "Prověříme látku, výduch a použitelný limit v příloze č. 8 nebo v povolení.") +
       " Technická podmínka či povinnost z přílohy č. 4 zákona může mít vlastní režim." };
 
   const note = (section: string) => "Výchozí pravidlo pro potvrzenou látku a výduch v části II přílohy č. 8, bodu " + section + ".";

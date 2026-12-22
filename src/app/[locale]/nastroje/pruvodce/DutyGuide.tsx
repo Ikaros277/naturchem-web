@@ -7,10 +7,9 @@ import { leaveGuide, type GuideDraft } from "@/lib/guide-handoff";
 import { sendGtagEvent } from "@/lib/gtag";
 import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
-import { GuidePdf } from "@/components/GuidePdf";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { resolveGuide } from "./period";
-import { customerGuidance, resultDocument, resultLabels } from "./customer-guidance";
+import { customerGuidance, resultLabels } from "./customer-guidance";
 import { customerScreen } from "./customer-menu";
 import { choiceMenu } from "./choices";
 import { airGuidePath } from "./questions";
@@ -91,8 +90,7 @@ const OperatingCheck = dynamic(() => import("./OperatingCheck"), {
   loading: () => <p role="status">Načítáme podmínky pro rok 2027…</p>
 });
 
-function Summary({ result, period, preview2027, path, labels, year2027, origin, refine, children }: {
-  period: string;
+function Summary({ result, preview2027, path, labels, year2027, origin, refine, children }: {
   children: React.ReactNode;
   result: Guidance; preview2027: boolean; path: string[]; labels: string[];
   year2027: boolean; origin?: string; refine: boolean;
@@ -167,10 +165,10 @@ function Summary({ result, period, preview2027, path, labels, year2027, origin, 
     </section>}
     <div className={styles.summary}>
       <article className={styles.nextStep}>
-        <section className={styles.requirement}>
+        {result.rule!==result.action && <section className={styles.requirement}>
           <h2>{headings.rule}</h2>
           <p>{result.rule}</p>
-        </section>
+        </section>}
         {result.duties && (
           <section className={styles.duties}>
             <h2>{result.dutiesTitle ?? headings.duties}</h2>
@@ -240,7 +238,7 @@ function Summary({ result, period, preview2027, path, labels, year2027, origin, 
         </div>
       </div>
       <div className={styles.briefResult} aria-live="polite">
-        <h2>{selected.length ? "Váš návrh zadání" : "Co pro Vás prověříme"}</h2>
+        <h2>Co pro Vás prověříme</h2>
         {!selected.length ? <p>Po výběru zde uvidíte konkrétní doporučení. Zvolené body Vám přeneseme do jedné poptávky.</p> :
           <><p>Podle těchto údajů s Vámi ověříme potřebný rozsah služeb.</p>
           {selected.map(detail => <div key={detail.label}>
@@ -251,9 +249,6 @@ function Summary({ result, period, preview2027, path, labels, year2027, origin, 
       </div>
       </section>
     </details>}
-    <GuidePdf report={resultDocument("cs", result, period,
-      [...(origin ? [origin] : []), ...labels, ...selected.map(item => item.label)],
-      preview2027, selected.map(item => [item.topic, item.advice]))} />
     </>
   );
 }
@@ -458,13 +453,11 @@ export function DutyGuide() {
             {result ? (
               <>
               <Summary key={snapshot} result={result} preview2027={canPlan && year2027 && !annualResult}
-                period={preparationOnly ? "Příprava podkladů" : annualResult ? "Roční podání za rok 2026" :
-                  year2027 ? "Rok 2027 – stav k 16. 12. 2026" : "Rok 2026"}
                 labels={labels} path={path} year2027={year2027 && !annualResult && !preparationOnly}
                 origin={origin && results[origin].title} refine={!preparationOnly}>
                 <header className={styles.verdict}>
                   <div>
-                    <p className={styles.kicker}>{result.title}</p>
+                    <p className={styles.kicker}>{result.title===result.answer?"Výsledek průvodce":result.title}</p>
                     <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
                     <p className={styles.rule}>{result.action}</p>
                   </div>
@@ -494,7 +487,7 @@ export function DutyGuide() {
                 <p className={styles.kicker}>{choice(0)?.label ?? "Průvodce povinnostmi"}</p>
                 <h1 ref={title} tabIndex={-1}>{screen.title}</h1>
                 {start && <p className={styles.intro}>{limited
-                  ? "Vyberte situaci. Ukážeme Vám, jaké údaje si připravit a s čím Vám pomůžeme."
+                  ? "Vyberte situaci. Ukážeme Vám, s čím Vám můžeme pomoci."
                   : "Vyberte téma. Podle Vašich odpovědí upřesníme povinnosti a navrhneme další postup."}</p>}
                 {returnLabel && <p className={styles.intro}>Výjimka se týká užívání stavby. Samotné zkoušení nové linky nebo stroje do tohoto režimu nespadá.</p>}
                 {screen.hint && <p className={styles.intro}>{screen.hint}</p>}

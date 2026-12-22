@@ -34,7 +34,7 @@ const sourceAdvice: Record<string, Guidance> = {
   limitVyduchu: {
     title: "Emisní limit pro konkrétní výduch",
     answer: "Vyhledejte v rozhodnutí číslo výduchu a název látky",
-    rule: "U stejné látky se mohou lišit podmínky pro různé části linky. Výsledek porovnávejte s limitem pro stejný výduch, jednotku a vztažné podmínky.",
+    rule: "Pro stejnou látku mohou na různých výduších platit jiné limity. Srovnání vyžaduje shodné jednotky a vztažné podmínky.",
     action: "V posledním protokolu označte odpovídající řádek. Pokud se liší jednotky nebo přepočet na referenční obsah kyslíku, nevyvozujte z prostého porovnání čísel, zda limit plníte.",
     docs: "Tabulka limitů z povolení včetně změn, označení výduchu, typ zařízení, palivo nebo surovina a dostupný protokol.",
     offer: "Porovnáme podmínky pro Váš výduch s protokolem. Vysvětlíme, ke kterému limitu se výsledek vztahuje a co případně potřebujete doplnit.",
@@ -56,9 +56,9 @@ const sourceAdvice: Record<string, Guidance> = {
     action: "V povolení vyhledejte podmínky pro konkrétní odlučovač. Pokud chybějí, prověřte s krajským úřadem, zda máte požádat o změnu povolení.",
     dutiesTitle: "Co porovnat s přílohou č. 19 vyhlášky",
     duties: [
-      ["Zdroj", "Najděte kód a popis činnosti v bodech 2 až 4."],
-      ["Technologie a látka", "V tabulce v bodě 5 vyhledejte technologii snižování emisí a příslušnou látku. Ověřte, zda pro ni máte povinné periodické jednorázové měření."],
-      ["Záznamy", "Je-li sledování v povolení stanoveno, vyhledejte předepsaný parametr, způsob zaznamenávání a termín zahájení."]
+      ["Zdroj", "Kód a popis činnosti vycházejí z bodů 2 až 4."],
+      ["Technologie a látka", "Rozhoduje kombinace technologie a látky v tabulce v bodě 5 a povinnost periodického jednorázového měření."],
+      ["Záznamy", "Pokud povolení ukládá sledování, je pro provoz důležitý předepsaný parametr, způsob záznamu a začátek sledování."]
     ],
     docs: "Kód zdroje, technický list odlučovače, příslušná část povolení a seznam pravidelně měřených látek.",
     offer: "Projdeme s Vámi podmínky sledování. Pokud je nutná změna povolení, připravíme podklady pro žádost.",
@@ -67,7 +67,7 @@ const sourceAdvice: Record<string, Guidance> = {
   neznamKod: {
     title: "Zařazení zdroje emisí",
     answer: "Začněte činností a projektovanou kapacitou",
-    rule: "V příloze č. 2 zákona o ochraně ovzduší najděte činnost, kterou zařízení skutečně vykonává. Porovnejte jednotky, kapacitní hranice a případné výjimky pro danou položku.",
+    rule: "Zařazení podle přílohy č. 2 zákona o ochraně ovzduší závisí na činnosti, kapacitě a výjimkách pro konkrétní technologii.",
     action: "U kotle opište jmenovitý tepelný příkon a palivo. U lakovny zjistěte projektovanou spotřebu organických rozpouštědel. U více zařízení popište jejich propojení a výduchy, aby šlo posoudit pravidla sčítání.",
     docs: "Technické listy, projektované kapacity, schéma odsávání a seznam zařízení v provozovně.",
     offer: "Prověříme zařazení, potřebu povolení i způsob zjišťování emisí. Pokud zařízení už běží bez ověřeného oprávnění, řešte jeho stav s příslušným úřadem bez odkladu.",
@@ -77,12 +77,12 @@ const sourceAdvice: Record<string, Guidance> = {
     ...results.rozsahPovoleni,
     title: "Emisní limity a sledování provozu",
     answer: "Přiřaďte každému výduchu jeho podmínky",
-    rule: "Pro zdroj s povolením porovnejte aktuální rozhodnutí včetně změn s předpisy pro konkrétní technologii. Kód zdroje sám neurčuje bezpečně všechny hodnoty ani termíny.",
+    rule: "Pro konkrétní zdroj platí požadavky předpisů i podmínky aktuálního povolení včetně změn. Samotný kód neurčuje všechny hodnoty ani termíny.",
     dutiesTitle: "Kde hledat jednotlivé požadavky",
     duties: [
-      ["Emisní limit", "U každé látky zkontrolujte jednotku, vztažné podmínky a provozní režim. Uveďte výkon, palivo a datum uvedení do provozu."],
-      ["Měření nebo výpočet", "Ověřte předepsaný způsob zjišťování emisí. U jednorázového měření rozlište první měření, změnu zařízení a pravidelné opakování."],
-      ["Provozní parametr", "Prověřte, zda se sledování týká Vašeho zařízení. Pokud ano, vyhledejte parametr, způsob a četnost záznamu i postup při odchylce."]
+      ["Emisní limit", "Limit závisí na látce, jednotkách, vztažných podmínkách a režimu. Roli může hrát výkon, palivo i datum spuštění."],
+      ["Měření nebo výpočet", "U jednorázového měření se liší režim po spuštění, po změně zařízení a při pravidelném opakování."],
+      ["Provozní parametr", "Při povinném sledování je potřeba dodržet způsob a četnost záznamu i postup při odchylce."]
     ],
     action: "K seznamu výduchů přiložte podmínky rozhodnutí a poslední protokoly. Zvlášť označte změny technologie nebo odlučování od posledního měření.",
     service: "emise", contactLabel: "Prověřit podmínky zdroje", sources: ["terms", "operator", "measurement", "period", "decree"]

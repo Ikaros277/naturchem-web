@@ -123,9 +123,9 @@
     "Identify the filing that contains the error",
     "Welche Meldung enthält den Fehler?"
   ],
-  "Například oprava spotřeby paliva může změnit také výpočet emisí. Ověřte dopad na oba formuláře.": [
-    "Correcting fuel consumption can change the emissions calculation. Check the effect on both forms.",
-    "Die Korrektur des Brennstoffverbrauchs kann auch die Emissionsberechnung ändern. Prüfen Sie die Auswirkungen auf beide Formulare."
+  "Oprava spotřeby paliva může změnit výpočet emisí a údaje v obou formulářích.": [
+    "Correcting fuel consumption can affect calculated emissions and both forms.",
+    "Eine Korrektur des Brennstoffverbrauchs kann die Emissionsberechnung und beide Formulare betreffen."
   ],
   "Najděte potvrzení o podání, stav v ISPOP a případnou výzvu úřadu. U poplatkového přiznání ověřte postup s krajským úřadem. Hranici pro první řádné podání nepoužívejte k rozhodnutí, zda máte chybu opravit.": [
     "Find the filing receipt, the status in ISPOP and any notice from the authority. For a fee return, check the correction procedure with the regional authority. The initial filing threshold does not determine whether an error must be corrected.",
@@ -195,9 +195,9 @@
     "Report operating data by 31 March 2027",
     "Betriebsdaten bis zum 31. März 2027 melden"
   ],
-  "Jestliže v jedné provozovně pracuje lakovna i kotelna, zkontrolujte, že máte údaje o všech vyjmenovaných zdrojích.": [
-    "If a paint shop and boiler house share the site, check that you have data for every listed source.",
-    "Betreiben Sie am selben Standort eine Lackiererei und ein Heizhaus, prüfen Sie, ob Daten zu allen gelisteten Quellen vorliegen."
+  "Pokud v jedné provozovně pracuje lakovna i kotelna, hlášení zahrnuje údaje za všechny vyjmenované zdroje v provozovně.": [
+    "Where a site has a paint shop and a boiler house, reporting covers all listed sources at that site.",
+    "Bei Lackiererei und Kesselhaus am selben Standort umfasst die Meldung alle dort gelisteten Quellen."
   ],
   "Porovnejte seznam zdrojů s údaji za uplynulý rok. Doplňte změny technologie, provozní dobu a skutečnou spotřebu paliv nebo surovin. Poplatkové přiznání posuďte zvlášť.": [
     "Compare the source list with last year’s records. Include process changes, operating hours and actual fuel or raw material consumption. Assess the fee return separately.",

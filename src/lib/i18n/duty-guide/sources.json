@@ -111,17 +111,17 @@
     "Check the conditions for the source",
     "Auflagen für die Quelle prüfen lassen"
   ],
-  "V příloze č. 2 zákona o ochraně ovzduší najděte činnost, kterou zařízení skutečně vykonává. Porovnejte jednotky, kapacitní hranice a případné výjimky pro danou položku.": [
-    "Find the activity the equipment actually performs in Annex 2 to the Czech Air Protection Act. Check the units, capacity thresholds and any exceptions for that entry.",
-    "Suchen Sie in Anhang 2 des tschechischen Luftreinhaltegesetzes die tatsächlich ausgeübte Tätigkeit. Prüfen Sie die Einheiten, Kapazitätsschwellen und etwaige Ausnahmen für diesen Eintrag."
+  "Zařazení podle přílohy č. 2 zákona o ochraně ovzduší závisí na činnosti, kapacitě a výjimkách pro konkrétní technologii.": [
+    "Classification under Annex 2 of the Clean Air Act depends on activity, capacity and applicable exceptions.",
+    "Für die Einstufung nach Anlage 2 des Luftreinhaltegesetzes zählen Tätigkeit, Kapazität und Ausnahmen."
   ],
   "Prověříme zařazení, potřebu povolení i způsob zjišťování emisí. Pokud zařízení už běží bez ověřeného oprávnění, řešte jeho stav s příslušným úřadem bez odkladu.": [
     "We will check the classification, permit requirements and method for determining emissions. If the equipment is already operating and its authorisation is uncertain, contact the competent authority without delay.",
     "Wir prüfen die Einstufung, die Genehmigungspflicht und das Verfahren zur Emissionsermittlung. Ist die Anlage bereits in Betrieb und die Zulassung ungeklärt, wenden Sie sich unverzüglich an die zuständige Behörde."
   ],
-  "U stejné látky se mohou lišit podmínky pro různé části linky. Výsledek porovnávejte s limitem pro stejný výduch, jednotku a vztažné podmínky.": [
-    "Conditions for the same pollutant can vary along a production line. Compare the result with the limit for the same outlet, unit and reference conditions.",
-    "Für denselben Schadstoff können an verschiedenen Stellen der Anlage unterschiedliche Vorgaben gelten. Vergleichen Sie das Ergebnis mit dem Grenzwert für denselben Auslass bei gleicher Einheit und gleichen Bezugsbedingungen."
+  "Pro stejnou látku mohou na různých výduších platit jiné limity. Srovnání vyžaduje shodné jednotky a vztažné podmínky.": [
+    "Limits for one substance may vary by outlet. Comparisons require matching units and reference conditions.",
+    "Grenzwerte für denselben Stoff können je Auslass abweichen. Ein Vergleich erfordert gleiche Einheiten und Bezugsbedingungen."
   ],
   "Porovnáme podmínky pro Váš výduch s protokolem. Vysvětlíme, ke kterému limitu se výsledek vztahuje a co případně potřebujete doplnit.": [
     "We will compare the report with the conditions for your outlet, identify the applicable limit and explain what else you may need.",
@@ -143,9 +143,9 @@
     "We will review the monitoring conditions with you. If the permit needs amending, we will prepare the documents for your application.",
     "Wir besprechen mit Ihnen die Überwachungsvorgaben. Ist eine Genehmigungsänderung erforderlich, erstellen wir die Antragsunterlagen."
   ],
-  "Pro zdroj s povolením porovnejte aktuální rozhodnutí včetně změn s předpisy pro konkrétní technologii. Kód zdroje sám neurčuje bezpečně všechny hodnoty ani termíny.": [
-    "For a permitted source, compare the current permit and all amendments with the rules for the specific process. The source code alone cannot reliably establish all values and deadlines.",
-    "Vergleichen Sie bei einer genehmigten Quelle den aktuellen Bescheid einschließlich Änderungen mit den Vorschriften für das jeweilige Verfahren. Aus der Quellenkennziffer allein lassen sich nicht alle Werte und Fristen zuverlässig ableiten."
+  "Pro konkrétní zdroj platí požadavky předpisů i podmínky aktuálního povolení včetně změn. Samotný kód neurčuje všechny hodnoty ani termíny.": [
+    "Both legislation and the current permit including amendments apply. The code alone does not determine every limit or date.",
+    "Es gelten die Vorschriften und die aktuelle Genehmigung einschließlich Änderungen. Der Code allein bestimmt nicht alle Werte und Termine."
   ],
   "Porovnejte změnu s podmínkami svého povolení": [
     "Compare the proposed change with your permit conditions",

@@ -1,231 +1,131 @@
 import type { Locale } from "@/lib/i18n/locales";
 import type { Guidance } from "./results";
-import { workplace, language, withWorkplaceExample } from "./workplace-advice";
-import { practiceNote } from "./practice-notes";
-import type { GuideDocument } from "@/components/GuidePdf";
-import { sources, sourceHref } from "./results";
 
-// Paired headline and first step, in CS / EN / DE. Never replace the authority's
-// conditions, legal rule, service routing or applicable references here.
-type Lead = [string, string];
-const leads: Record<string, [Lead, Lead, Lead]> = {
-  "hlukObcan-vlastni": [
-    ["Chcete doložit, kdy Vás hluk doma ruší", "Poznamenejte si, ve které místnosti je zvuk slyšet, jak často se opakuje a jak dlouho trvá. Pokud nemáte přístup k zařízení souseda, řekněte nám to rovnou. Předem s Vámi probereme, co lze u Vás doma zjistit."],
-    ["Document when the noise affects you at home", "Note the room, frequency and duration. If you have no access to the neighbour’s equipment, tell us. We will discuss what can be established from your home before arranging a visit."],
-    ["Halten Sie fest, wann der Lärm Sie zu Hause stört", "Notieren Sie Raum, Häufigkeit und Dauer. Teilen Sie uns mit, wenn Sie keinen Zugang zur Anlage des Nachbarn haben. Wir klären vorab, was sich bei Ihnen feststellen lässt."]
-  ],
-  "hlukFirma": [
-    ["Zjistěte, co v době rušení běželo", "Požádejte sousedy o konkrétní den, čas a místo. Podívejte se do provozních záznamů, zda v tu dobu běžela výroba, větrání nebo nakládka. Případnou odstávku pro měření s Vámi domluvíme předem."],
-    ["Find out what was running at the time", "Ask neighbours for a date, time and location. Check the records for production, ventilation and loading. We will discuss any shutdown for measurement with you in advance."],
-    ["Klären Sie, was zum Zeitpunkt der Störung lief", "Fragen Sie nach Datum, Uhrzeit und Ort. Prüfen Sie die Aufzeichnungen zu Produktion, Lüftung und Verladung. Eine mögliche Abschaltung für die Messung stimmen wir vorab mit Ihnen ab."]
-  ],
-  "hlukOpatreni": [
-    ["Potřebujete prokázat účinek úpravy?", "Napište, co jste změnili a kdy. Pokud máte původní protokol, přiložte ho. Jestli chybí, uveďte, komu chcete výsledek předložit a zda mu stačí doklad o dnešním stavu."],
-    ["Do you need to show the effect of a change?", "Describe what changed and when. Attach any earlier report. If none exists, ask the recipient whether documenting the current situation will suffice."],
-    ["Müssen Sie die Wirkung einer Maßnahme belegen?", "Beschreiben Sie die Änderung und das Datum. Legen Sie den früheren Bericht bei, falls vorhanden. Klären Sie andernfalls, ob dem Empfänger ein Nachweis des heutigen Zustands genügt."]
-  ],
-  "hlukDoklad": [
-    ["Zjistěte, jaký provoz máte doložit", "K požadavku na protokol připište, kdy běží výroba, kdy přijíždějí auta a co zůstává zapnuté přes noc. Uveďte také, které domy jsou nejblíž. Termín vybereme podle toho, jaký provoz má protokol zachytit."],
-    ["Check which operations you need to document", "Tell us when production runs, when trucks arrive, what stays on overnight and which homes are closest. We will agree a time that reflects the required conditions."],
-    ["Klären Sie, welchen Betrieb Sie belegen sollen", "Wann läuft die Produktion, wann kommen Lkw und was bleibt nachts eingeschaltet? Nennen Sie die nächsten Wohnhäuser. Wir stimmen den Termin auf den geforderten Betrieb ab."]
-  ],
-  "akustika": [
-    ["Popište, ve které místnosti zvuk vadí", "U fungujícího zařízení si poznamenejte, kdy zvuk začne a kdy ustane. U chystané instalace ukažte v půdorysu, kam má zařízení přijít a k čemu slouží sousední místnosti."],
-    ["Identify the affected room", "For existing equipment, record when the noise starts and stops. For a planned installation, show the proposed location and use of adjacent rooms on the plan."],
-    ["Benennen Sie den betroffenen Raum", "Bei bestehenden Anlagen notieren Sie Beginn und Ende des Geräuschs. Bei geplanten Anlagen markieren Sie den Standort und die Nutzung der Nachbarräume im Grundriss."]
-  ],
-  "svetlo": [
-    ["Popište, při které práci lidé špatně vidí", "Ukažte nám, kde se například kontrolují drobné díly nebo čtou štítky. Poznamenejte si, zda potíže nastávají za denního světla, při zapnutých svítidlech nebo jen na určité směně."],
-    ["Identify tasks where visibility is poor", "Show us where staff inspect small parts or read labels. Note whether problems occur in daylight, under electric lighting or only on a particular shift."],
-    ["Bei welcher Arbeit ist die Sicht schlecht?", "Zeigen Sie uns, wo Beschäftigte Kleinteile prüfen oder Etiketten lesen. Treten Probleme bei Tageslicht, bei elektrischer Beleuchtung oder nur in einer Schicht auf?"]
-  ],
-  "klima": [
-    ["Zjistěte, kde a kdy mají lidé potíže", "Pokud například u stolu táhne, poznamenejte si, na kterém místě pracovník sedí, kdy potíže začínají a jak v tu dobu běží větrání nebo topení. Podle toho s Vámi vybereme vhodný termín."],
-    ["Find out where and when staff are affected", "For a draught at a desk, note where the person sits, when the problem starts and how heating or ventilation runs at that time. We will use this to agree a suitable visit."],
-    ["Wo und wann treten Beschwerden auf?", "Bei Zugluft notieren Sie Sitzplatz, Uhrzeit und die Einstellung von Lüftung oder Heizung. Danach wählen wir mit Ihnen einen geeigneten Termin."]
-  ],
-  "jinyFaktor": [
-    ["Začněte popisem práce, i když neznáte název rizika", "Popište jednu běžnou směnu. Které úkony se opakují, jak dlouho trvají a při čem mají lidé potíže? Pokud hygiena žádá posouzení konkrétního rizika, přiložte znění požadavku. Nejasný rozsah si s ní potvrďte."],
-    ["Describe the job even if you cannot name the hazard", "Describe a normal shift, repeated tasks, duration and difficulties. Include any specific request from the health authority and clarify unclear requirements with it."],
-    ["Beschreiben Sie die Arbeit, auch wenn Sie die Gefährdung nicht benennen können", "Schildern Sie eine übliche Schicht, wiederkehrende Aufgaben, Dauer und Beschwerden. Legen Sie eine etwaige Anforderung der Gesundheitsbehörde bei und klären Sie Unklarheiten mit ihr."]
-  ],
-  "kategorieJine": [
-    ["Ověřte, kdo může posoudit fyzickou zátěž nebo pracovní polohu", "Popište, co pracovník zvedá, jak často úkon opakuje a jak dlouho zůstává v jedné poloze. Než objednáte měření, ověřte, zda má pracoviště pro požadované hodnocení příslušné oprávnění."],
-    ["Check who can assess physical workload or posture", "Describe what the worker lifts, how often and how long a posture is maintained. Check the provider’s qualifications for that assessment before ordering."],
-    ["Klären Sie, wer körperliche Belastung oder Haltung beurteilen darf", "Was hebt die Person, wie oft und wie lange bleibt sie in einer Haltung? Prüfen Sie vor der Beauftragung die Befugnis der Prüfstelle für diese Beurteilung."]
-  ],
-  "kolaudaceHluk": [
-    ["Zjistěte, kdy bude možné doložit hluk u okolních domů", "Pošlete nám část rozhodnutí nebo stanoviska, která se týká hluku. Připište, kdy půjde spustit zařízení společně a co poběží v noci. Pokud technologie ještě není zapojená, ověřte si s úřadem, kdy můžete protokol dodat."],
-    ["Check when you can document noise at nearby homes", "Send the noise condition, when equipment can run together and what will run overnight. If it is not connected yet, confirm the timing of the report with the authority."],
-    ["Klären Sie, wann sich der Lärm an den Wohnhäusern belegen lässt", "Schicken Sie die Lärmauflage und nennen Sie gleichzeitige Betriebszeiten und Nachtbetrieb. Ist die Anlage noch nicht angeschlossen, klären Sie den Abgabetermin mit der Behörde."]
-  ],
-  "kolaudaceMereni": [
-    ["Připravte podmínky kolaudace a termín prohlídky", "V povolení a stanoviscích označte požadované doklady. Ke každému prostoru připište, kdy bude přístupný a kdy tam bude fungovat osvětlení, větrání nebo výroba. Podle toho s Vámi naplánujeme návštěvu."],
-    ["Collect the occupancy conditions and inspection date", "Mark the required documents in the permit and opinions. Tell us when rooms are accessible and lighting, ventilation or production will run. We will plan the visit accordingly."],
-    ["Stellen Sie die Auflagen und den Abnahmetermin zusammen", "Markieren Sie die geforderten Nachweise. Wann sind die Räume zugänglich und Beleuchtung, Lüftung oder Produktion in Betrieb? Danach planen wir den Termin mit Ihnen."]
-  ],
-  "kolaudacePrace": [
-    ["Zjistěte, které profese má protokol o hluku zahrnout", "Uveďte, kdo bude obsluhovat stroje, jak se zaměstnanci střídají a kdy poprvé poběží běžná výroba. Pokud bude při zkoušce fungovat jen část linky, upozorněte na to předem."],
-    ["Check which jobs the noise report must cover", "Describe who operates each machine, how staff rotate and when normal production starts. Tell us if only part of the line will run during trials."],
-    ["Klären Sie, welche Tätigkeiten der Lärmbericht erfassen soll", "Wer bedient welche Maschinen, wie wechseln sich die Beschäftigten ab und wann startet die normale Produktion? Weisen Sie vorab auf einen Teilbetrieb hin."]
-  ],
-  "kolaudaceKlima": [
-    ["Ověřte, kdy bude možné změřit podmínky v místnostech", "Přiložte požadavek úřadu a půdorys. Uveďte, kde budou lidé pracovat a zda už funguje větrání a vytápění. Pokud část vybavení chybí, předem si s úřadem potvrďte, co můžete doložit nyní."],
-    ["Check when indoor conditions can be measured", "Include the authority’s request and floor plan. Note where people will work and whether heating and ventilation are in service. If equipment is missing, confirm what the authority can accept now."],
-    ["Klären Sie, wann das Raumklima gemessen werden kann", "Schicken Sie die Auflage und den Grundriss mit den Arbeitsplätzen. Laufen Lüftung und Heizung bereits? Fehlen noch Anlagen, klären Sie mit der Behörde, welche Nachweise jetzt möglich sind."]
-  ],
-  "hala": [
-    ["Pohlídejte si termín kolaudace i nástup zaměstnanců", "Z povolení vypište doklady potřebné pro užívání haly. Zvlášť si poznamenejte, kdy nastoupí jednotlivé profese a kdy budou stroje v běžném provozu. Při prázdné hale část práce zaměstnanců nemusí jít posoudit."],
-    ["Track occupancy approval and staff start dates separately", "List the documents needed for occupancy. Note when each job starts and machinery will run normally. An empty building may not allow assessment of actual work."],
-    ["Beachten Sie Abnahmetermin und Arbeitsbeginn", "Listen Sie die Nachweise für die Nutzung auf. Wann beginnen die einzelnen Tätigkeiten und wann laufen die Maschinen regulär? In einer leeren Halle lässt sich die spätere Arbeit nur eingeschränkt beurteilen."]
-  ],
-  "novyZdroj": [
-    ["Před spuštěním ověřte, zda potřebujete povolení", "Vyžádejte si od dodavatele technický list s plánovanou kapacitou. Přidejte seznam podobných zařízení v areálu a datum plánovaného spuštění. Projdeme s Vámi, která zařízení se posuzují společně a co potřebujete už při přípravě záměru."],
-    ["Check whether you need a permit before starting up", "Ask the supplier for the design capacity. List similar equipment on site and your intended start date. We can check which units are assessed together and what you need at the planning stage."],
-    ["Klären Sie vor der Inbetriebnahme die Genehmigungspflicht", "Fordern Sie beim Lieferanten die Auslegungsdaten an. Ergänzen Sie ähnliche Anlagen am Standort und den geplanten Starttermin. Wir prüfen, welche Anlagen gemeinsam zu betrachten sind und was für die Planung nötig ist."]
-  ],
-  "posudek": [
-    ["Zkontrolujte, jaký dokument po Vás úřad chce", "Opište přesný název dokumentu ze zadání nebo nám pošlete příslušný odstavec. Odborný posudek hodnotí zdroj, rozptylová studie jeho vliv na okolí. Uveďte, co v provozu zůstává a co přibude."],
-    ["Check which document the authority needs", "Copy the exact wording of the request. An expert opinion assesses the source; a dispersion study addresses its surroundings. Describe existing and proposed equipment."],
-    ["Klären Sie, welchen Nachweis die Behörde verlangt", "Übernehmen Sie den genauen Wortlaut. Das Gutachten bewertet die Quelle, die Ausbreitungsstudie ihre Auswirkungen auf die Umgebung. Beschreiben Sie Bestand und Erweiterung."]
-  ],
-  "ippcNove": [
-    ["Nechte prověřit, zda potřebujete integrované povolení", "Do přehledu zařízení uveďte, co se v každé části vyrábí, v jakém množství a za jakou dobu. Přiložte projektované kapacity včetně jednotek a popište, jak na sebe části výroby navazují."],
-    ["Check whether an integrated permit is required", "List each process, its output and time period. Include design capacities with units and how the processes are connected."],
-    ["Klären Sie, ob eine integrierte Genehmigung nötig ist", "Listen Sie für jeden Prozess Erzeugnis, Menge und Zeitraum auf. Ergänzen Sie die Auslegungskapazität mit Einheit und die Verknüpfungen der Prozesse."]
-  ],
-  "kovy": [
-    ["Nechte si potvrdit, které kovy máte doložit", "Pošlete nám požadavek na měření a názvy materiálů, se kterými pracujete. Pokud jsou v zadání uvedené skupiny kovů nebo více výduchů, ponechte celý odstavec i s poznámkami k tabulce."],
-    ["Confirm which metals you must report", "Send the measurement request and names of materials used. Include the whole table and notes if several outlets or groups of metals are listed."],
-    ["Klären Sie, welche Metalle Sie nachweisen sollen", "Schicken Sie die Messanforderung und die Namen der verwendeten Materialien. Bei Metallgruppen oder mehreren Austritten legen Sie die ganze Tabelle mit Anmerkungen bei."]
-  ],
-  "kotel": [
-    ["Připravte údaje o kotlích v provozu", "U každého kotle stačí pro první domluvu fotografie štítku a druh paliva. Napište, které kotle mohou topit současně, zda mají společný komín a jestli jste měnili palivo."],
-    ["Identify the boilers in operation", "For an initial review, provide a photo of each rating plate and the fuel used. Which boilers can run together, do they share a stack and has the fuel changed?"],
-    ["Stellen Sie die Angaben zu Ihren Kesseln zusammen", "Für das erste Gespräch genügen Fotos der Typenschilder und die Brennstoffarten. Welche Kessel laufen gleichzeitig, gibt es einen gemeinsamen Schornstein und wurde der Brennstoff gewechselt?"]
-  ],
-  "lakovna": [
-    ["Popište, jak probíhá běžná zakázka v lakovně", "Uveďte, kdy lakujete, sušíte a čistíte zařízení a jaká ředidla používáte. Pokud nevíte, kam vede odsávání, přiložte dostupný plánek nebo fotografie. Rozsah měření s Vámi projdeme předem."],
-    ["Describe a typical coating job", "Tell us when you coat, dry and clean equipment and which thinners you use. If the extraction route is unclear, include an available plan or photos. We will discuss the scope in advance."],
-    ["Beschreiben Sie einen üblichen Lackierauftrag", "Wann lackieren, trocknen und reinigen Sie? Welche Verdünner verwenden Sie? Wenn der Verlauf der Absaugung unklar ist, helfen Pläne oder Fotos. Wir besprechen den Messumfang vorab."]
-  ],
-  "bioplyn": [
-    ["Uveďte, které jednotky vyrábějí elektřinu a kdy", "Připravte označení motorů a obvyklé časy provozu. Připište, jestli jste od posledního měření měnili motor, palivo nebo čištění spalin."],
-    ["Identify the units in use and their operating times", "List engine identifiers and usual running times. Note any changes to engines, fuel or exhaust treatment since the last measurement."],
-    ["Welche Aggregate sind wann in Betrieb?", "Nennen Sie die Motoren und üblichen Laufzeiten. Vermerken Sie Änderungen an Motor, Brennstoff oder Abgasreinigung seit der letzten Messung."]
-  ],
-  "drevo": [
-    ["Potřebujete doložit emise ven, nebo prašnost v hale?", "Přiložte zadání a popište, kdy současně řežete a brousíte. Pokud se část vzduchu z odsávání vrací do haly, uveďte to. Upřesníme, které měření odpovídá Vašemu zadání."],
-    ["Do you need evidence of outdoor emissions or dust inside the workshop?", "Include the request and when cutting and sanding overlap. Tell us if extracted air returns to the workshop. We can then identify the relevant measurement."],
-    ["Geht es um Emissionen nach außen oder Staub in der Halle?", "Schicken Sie die Anforderung und nennen Sie gleichzeitige Säge- und Schleifarbeiten. Wird Luft in die Halle zurückgeführt? Wir klären den passenden Messumfang."]
-  ],
-  "susarna": [
-    ["Vyberte den, kdy bude sušárna běžně v provozu", "Popište, co sušíte, čím topíte a jak dlouho trvá jedna dávka. Připište, kdy se v průběhu sušení mění výkon nebo teplota. Časy měření s Vámi sladíme s výrobou."],
-    ["Identify a normal day of dryer operation", "Describe the product, fuel and batch duration. When do power or temperature change? We will coordinate timing with production."],
-    ["Nennen Sie einen üblichen Betriebstag des Trockners", "Was trocknen Sie, womit heizen Sie und wie lange dauert eine Charge? Wann ändern sich Leistung oder Temperatur? Wir stimmen die Messzeiten auf die Produktion ab."]
-  ],
-  "agregat": [
-    ["Než objednáte měření, ověřte způsob používání agregátu", "Z provozního deníku vypište hodiny chodu a důvody spuštění. Rozlište výpadky sítě, pravidelné zkoušky a běžnou výrobu elektřiny. Podle těchto údajů prověříme postup pro Váš agregát."],
-    ["Check how the generator is used before booking a measurement", "Use the log to list hours and reasons for starting. Separate outages, tests and regular generation so we can review the applicable procedure."],
-    ["Prüfen Sie vor der Beauftragung die Nutzung des Aggregats", "Übernehmen Sie Betriebsstunden und Startgründe aus dem Betriebsbuch. Trennen Sie Netzausfälle, Tests und reguläre Stromerzeugung. Wir prüfen damit das Vorgehen."]
-  ],
-  "ostatni": [
-    ["Začněte popisem výroby a důvodem měření", "Napište, co zpracováváte a kdy je linka v provozu. Pokud máte schéma odsávání, pošlete ho s požadavkem na měření. Nejasné propojení linek s Vámi projdeme."],
-    ["Describe the process and why you need measurements", "What do you process and when does the line run? Include an extraction diagram if available and the measurement request. We will clarify any shared systems with you."],
-    ["Beschreiben Sie die Produktion und den Anlass der Messung", "Was verarbeiten Sie und wann läuft die Anlage? Schicken Sie die Messanforderung und, falls vorhanden, einen Plan der Absaugung. Wir klären offene Fragen zur Verbindung der Linien."]
-  ],
-  "provozniPodminky": [
-    ["Sestavte si přehled termínů a záznamů pro svůj zdroj", "Připravte poslední znění povolení včetně změn. U každého zařízení si označte, kdy jste naposledy měřili a co se od té doby změnilo. Chybějící údaje s námi můžete projít podle rozhodnutí a protokolů."],
-    ["List the dates and records for your source", "Gather the permit and amendments. For each unit, note the last measurement date and any changes since then. We can review gaps against the permit and reports."],
-    ["Stellen Sie Termine und Nachweise je Quelle zusammen", "Legen Sie die Genehmigung mit Änderungen bereit. Vermerken Sie pro Anlage das letzte Messdatum und spätere Änderungen. Wir klären Lücken anhand von Bescheid und Messberichten."]
-  ],
-  "prestavba": [
-    ["Připravte přehled změn ve výrobě", "Do plánku zakreslete nové stroje, pracoviště, výduchy a dopravu. Připište, co poběží současně nebo v noci. Prověřte zvlášť vliv na sousedy, povolení zdrojů, podmínky zaměstnanců a případné dopady na EIA."],
-    ["List the changes to production", "Mark new equipment, workstations, outlets and traffic on a plan. Record simultaneous and night operations. Check effects on neighbours, permits, working conditions and EIA separately."],
-    ["Erfassen Sie die Änderungen in der Produktion", "Markieren Sie neue Maschinen, Arbeitsplätze, Austritte und Verkehr. Was läuft gleichzeitig oder nachts? Prüfen Sie die Folgen für Nachbarn, Genehmigungen, Beschäftigte und UVP getrennt."]
-  ],
-  "kategorieNova-bezny": [
-    ["Zjistěte, kdy zaměstnanci poprvé práci vykonávali", "Zeptejte se vedoucího směny a projděte rozpis práce nebo výrobní záznamy. Pokud práce už běží, řešte zároveň její hodnocení. Při nejasném termínu podání kontaktujte krajskou hygienickou stanici."],
-    ["Find out when staff first did the job", "Check shift rosters or production records with the supervisor. If work has begun, arrange an assessment in parallel. Ask the regional public health authority if the filing date is unclear."],
-    ["Ermitteln Sie den ersten tatsächlichen Arbeitstag", "Prüfen Sie Dienstpläne oder Produktionsunterlagen mit der Schichtleitung. Läuft die Arbeit schon, veranlassen Sie parallel die Beurteilung. Klären Sie unklare Fristen mit der regionalen Gesundheitsbehörde."]
-  ],
-  "kategorieNova-bezi": [
-    ["Zkontrolujte lhůtu od první směny", "Zjistěte datum, kdy zaměstnanci práci začali vykonávat. Zajistěte posouzení celé práce. Ve slévárně může stejný pracovník obsluhovat pec, odlévat i čistit odlitky. Pokud lhůta už uplynula, řešte podání bez odkladu s hygienickou stanicí."],
-    ["Check the deadline from the first shift", "Establish the actual start date and arrange an assessment of the whole job. A foundry worker may tend a furnace, cast and clean parts. If the deadline has passed, contact the public health authority immediately about filing."],
-    ["Prüfen Sie die Frist ab der ersten Schicht", "Ermitteln Sie den tatsächlichen Arbeitsbeginn und lassen Sie die gesamte Tätigkeit beurteilen. In einer Gießerei kann dieselbe Person den Ofen bedienen, gießen und Gussteile putzen. Bei Fristüberschreitung klären Sie die Einreichung unverzüglich mit der Gesundheitsbehörde."]
-  ],
-  "kategorieNova-priprava": [
-    ["Připravte hodnocení před první směnou", "S vedoucím provozu projděte plánovanou práci od přípravy po úklid. U pájení desek uveďte i případné čištění a odsávání. Domluvte, kdy už bude možné posoudit směnu při běžné výrobě."],
-    ["Prepare for the assessment before the first shift", "Review the job with the supervisor from setup to cleanup. For soldering boards, include cleaning and extraction where relevant. Agree when a normal production shift can be assessed."],
-    ["Bereiten Sie die Beurteilung vor der ersten Schicht vor", "Besprechen Sie mit der Betriebsleitung alle Schritte bis zur Reinigung. Beim Löten von Platinen gehören gegebenenfalls Reinigung und Absaugung dazu. Klären Sie, wann eine übliche Schicht beurteilt werden kann."]
-  ],
-  "vysvetleniHluk": [
-    ["Zjistěte, zda protokol odpovídá tomu, co Vás ruší", "Označte místo a čas, na které se ptáte. Pokud Vás například v noci budí ventilátor, zeptejte se zpracovatele: „Běžel při měření i v noci a co jste zjistili u našeho okna?“"],
-    ["Check whether the report covers the disturbance", "Identify the place and time. If a fan wakes you at night, ask the author whether it ran during the night measurement and what they found at your window."],
-    ["Erfasst der Bericht die Störung?", "Benennen Sie Ort und Zeit. Weckt Sie nachts ein Lüfter, fragen Sie die Prüfstelle, ob er bei der Nachtmessung lief und welches Ergebnis am Fenster vorlag."]
-  ],
-  "rozptylZadani": [
-    ["Uveďte, k jakému rozhodnutí studii potřebujete", "Pošlete nám požadavek úřadu, pokud ho máte, a výkres s umístěním záměru. Popište, co v areálu už funguje a co plánujete změnit. U dosud nevybraného zařízení označte, které údaje jsou předběžné."],
-    ["Specify what decision the study will support", "Send the site plan and any request from the authority. Describe existing operations and planned changes. Identify provisional data if equipment has yet to be selected."],
-    ["Wofür benötigen Sie die Ausbreitungsstudie?", "Schicken Sie den Lageplan und eine etwaige behördliche Anforderung. Beschreiben Sie Bestand und Änderungen. Kennzeichnen Sie vorläufige Angaben zu noch nicht ausgewählten Anlagen."]
-  ],
-  "svetloNavrh": [
-    ["Ujasněte si, které místo má výpočet prověřit", "Pošlete půdorys a označte, kde budou lidé pracovat a co tam budou dělat. Uveďte, zda teprve vybíráte svítidla, přesouváte regály nebo řešíte přístup denního světla."],
-    ["Identify the area to check in the calculation", "Send a floor plan showing where people will work and their tasks. Are you choosing lighting, moving shelving or checking daylight?"],
-    ["Welchen Bereich soll die Berechnung klären?", "Schicken Sie einen Grundriss mit den Arbeitsplätzen und Tätigkeiten. Wählen Sie Leuchten aus, versetzen Sie Regale oder geht es um Tageslicht?"]
-  ],
-  "kolaudaceSvetlo": [
-    ["Zkontrolujte, co máte doložit po montáži svítidel", "Připravte projekt a případný požadavek úřadu. Poznamenejte si, kde se změnilo osvětlení nebo přibyly stroje a regály. Uveďte, kdy budou pracoviště připravená k ověření skutečného osvětlení."],
-    ["Check what evidence is needed after installation", "Collect the design and any request from the authority. Mark changes to lights, machinery and shelving. When will the work areas be ready to check the installed lighting?"],
-    ["Klären Sie die Nachweise nach der Montage", "Legen Sie Planung und etwaige Auflagen bereit. Vermerken Sie Änderungen bei Leuchten, Maschinen und Regalen. Wann lässt sich die tatsächliche Beleuchtung am Arbeitsplatz prüfen?"]
-  ]
-};
+type Copy = [string,string,string];
+const language = {cs:0,en:1,de:2} as const;
 
-function firstStep(locale: Locale, path: string[], result: Guidance): Guidance {
-  const id = path.at(-1);
-  if (!id) return result;
-  const job = workplace(locale, path, result);
-  if (job) return job;
-  const i = language[locale];
-  if (id === "otevreni") return { ...result, rule: [
-    "U stavebníka ověřte podmínky užívání haly. Zaměstnavatel řeší rizika jednotlivých profesí, provozovatel technologie její povolení a emise.",
-    "Check the conditions for occupancy with the developer. The employer handles job risks and the plant operator handles operating permits and emissions.",
-    "Klären Sie die Nutzungsauflagen mit dem Bauherrn. Der Arbeitgeber prüft die Risiken der Tätigkeiten, der Anlagenbetreiber die Betriebsgenehmigung und die Emissionen."
-  ][i] };
-  if (id === "overeniEts") return { ...result, offer: [
-    "Nezávislé akreditované ověření EU ETS neposkytujeme. Můžeme Vám připravit výpočet a zkontrolovat podklady pro ověřovatele.",
-    "We do not provide independent accredited EU ETS verification. We can prepare the calculation and check the records for your verifier.",
-    "Wir bieten keine unabhängige akkreditierte EU-ETS-Prüfung an. Wir können die Berechnung erstellen und die Unterlagen für Ihre Prüfstelle durchsehen."
-  ][i] };
-  if (id === "terminZdroje") return { ...result, answer: [
-    "Zjistěte, kdy máte zajistit další měření emisí",
-    "Check when the next emissions measurement is due",
-    "Klären Sie den nächsten Termin für die Emissionsmessung"
-  ][i] };
-  // Respect more specific answers already chosen in context.ts.
-  if ((path.includes("provozovna") && id === "hlukObcan-vlastni") ||
-      (path.includes("technika") && id === "hlukFirma") ||
-      (path.includes("vyzva") && id === "rozptylZadani") ||
-      (path.includes("vysledekPrace") && id.startsWith("kategorieNova-"))) return result;
-  const lead = leads[id]?.[language[locale]];
-  return lead ? { ...result, answer: lead[0], action: lead[1] } : result;
+// Presentation only. The journey owns legal conditions, exceptions and routing.
+function byKey(groups: [string,Copy][]) {
+  const values = new Map<string,Copy>();
+  for (const [ids,copy] of groups) for (const id of ids.split(" ")) values.set(id,copy);
+  return values;
+}
+const scenario=byKey([
+  ["spe26 spe", ["Povinnost hlásit souhrnnou provozní evidenci posoudíme pro každý zdroj podle § 17 odst. 3 a 4. Pro roční podání platí termín 31. března.","We check each source under Section 17(3) and (4). The annual report is due by 31 March.","Wir prüfen jede Quelle nach § 17 Abs. 3 und 4. Die Jahresmeldung ist bis 31. März fällig."]],
+  ["poplatek-nizky poplatek-vysoky poplatek-neznamy", ["Poplatkové přiznání a souhrnná provozní evidence mají odlišné podmínky. I když přiznání nepodáváte, může se Vás týkat roční hlášení.","The fee return and annual operating report have separate rules. Annual reporting may still apply even without a fee return.","Für Abgabenerklärung und Jahresmeldung gelten unterschiedliche Voraussetzungen. Auch ohne Abgabenerklärung kann eine Jahresmeldung nötig sein."]],
+  ["obe-nizky obe-vysoky obe-neznamy", ["Za stejnou provozovnu se posuzuje zvlášť roční evidence a zvlášť přiznání k poplatku. Obě povinnosti prověříme ze stejných provozních údajů.","We assess the annual report and the fee return separately using the same site records.","Wir prüfen Jahresmeldung und Abgabenerklärung getrennt anhand derselben Betriebsdaten."]],
+  ["oprava", ["U opravy záleží na chybě a stavu původního podání. Hranice pro první řádné přiznání sama o opravě nerozhoduje.","Corrections depend on the error and the filing status, not just the original filing threshold.","Bei einer Berichtigung zählen der Fehler und der Status der Meldung. Die ursprüngliche Meldeschwelle entscheidet darüber nicht."]],
+  ["novyZdroj", ["U nového zařízení má smysl vyřešit povolení už při přípravě projektu. Prověříme i to, zda se jeho kapacita sčítá s dalšími zařízeními v areálu.","We can check permit requirements at the design stage, including whether capacities on site must be added together.","Wir prüfen bereits bei der Planung, ob eine Genehmigung nötig ist und Kapazitäten am Standort zusammenzurechnen sind."]],
+  ["bezPovoleni", ["Pokud zdroj už běží a oprávnění k provozu je nejasné, obraťte se bez odkladu na krajský úřad. Samotné měření ani podaná žádost povolení nenahradí.","If the installation is running and authorisation is uncertain, contact the regional authority immediately. Testing or applying does not replace a permit.","Läuft die Anlage bereits ohne geklärte Genehmigung, wenden Sie sich umgehend an die Regionalbehörde. Messung oder Antrag ersetzen keine Genehmigung."]],
+  ["rozsahPovoleni provozniPodminky", ["Porovnáme popis zařízení v rozhodnutí se skutečným provozem. U každého zdroje Vám vysvětlíme, které podmínky platí a kdy se mají doložit.","We will match the permit to actual operations and explain which conditions and dates apply to each source.","Wir gleichen Bescheid und Betrieb ab und erläutern Auflagen und Termine je Quelle."]],
+  ["mereni-plan", ["Domluvený termín měření je třeba také ohlásit. Mezi ohlášením a začátkem měření musí zbýt nejméně 5 celých pracovních dní.","Notification must leave at least 5 full working days before testing starts.","Zwischen Meldung und Messbeginn müssen mindestens 5 volle Arbeitstage liegen."]],
+  ["mereni-posun", ["Při změně termínu se ruší původní ohlášení. Pro nový termín je potřeba samostatné hlášení.","Rescheduling requires cancelling the original notification and filing a new one.","Bei einer Verschiebung wird die ursprüngliche Meldung storniert und eine neue abgegeben."]],
+  ["mereni-porucha", ["Dejte nám prosím ihned vědět o odstávce. Pro nový termín platí ohlášení přes ISPOP s předstihem nejméně 5 pracovních dní.","Please tell us about the outage immediately. Notify ISPOP at least 5 working days before the new test date.","Bitte informieren Sie uns sofort über den Ausfall. Für den Ersatztermin gilt eine Meldung über ISPOP mindestens 5 Arbeitstage im Voraus."]],
+  ["mereni-protokol", ["Ohlášení výsledku měření zajišťuje autorizovaná osoba. Jako provozovatel potřebujete protokol pro svou evidenci.","The authorised party reports the results. The operator needs the report for the operating records.","Die autorisierte Stelle meldet das Ergebnis. Der Betreiber benötigt den Bericht für seine Unterlagen."]],
+  ["mereni-vysledky limitVyduchu", ["Při hodnocení výsledků přiřadíme každému výduchu správný limit a ověříme případný přepočet na referenční obsah kyslíku.","We match each outlet to its limit and check any reference oxygen correction.","Wir ordnen jedem Auslass den Grenzwert zu und prüfen die Umrechnung auf Bezugssauerstoff."]],
+  ["terminZdroje", ["Pro výpočet termínu je důležitý den skutečného měření. Datum vydání protokolu může být pozdější.","The actual test date matters. The report may have been issued later.","Maßgeblich ist der Messtag. Der Bericht kann später ausgestellt worden sein."]],
+  ["parametrZdroje", ["Při použití odlučovače prověříme, zda se na zařízení vztahuje povinné sledování a jaké záznamy mají být k dispozici.","We check whether abatement equipment needs monitoring and what records are required.","Wir prüfen, ob eine Überwachung der Abgasreinigung erforderlich ist und welche Aufzeichnungen nötig sind."]],
+  ["neznamKod", ["Kód zdroje určíme podle technologie a údajů o jejím provozu. U více zařízení prověříme také pravidla sčítání.","We identify the code from the process and operating data and check aggregation for multiple units.","Wir ermitteln den Code anhand von Technik und Betrieb und prüfen die Zusammenrechnung mehrerer Anlagen."]],
+  ["zmenaZdroje", ["Ještě před úpravou zařízení je potřeba vyjasnit, zda dosavadní povolení pokrývá nový způsob provozu.","Before modification it matters whether the current permit covers the proposed operation.","Vor dem Umbau ist zu klären, ob die bisherige Genehmigung den geplanten Betrieb abdeckt."]],
+  ["subHluk hlukPlan stavbaHluk", ["Podle projektu vybereme provozní situace, které mají na hluk v okolí největší vliv. Do návrhu zahrneme i souběh zařízení a dopravu, pokud s provozem souvisí.","We identify relevant operating scenarios from the plans, including simultaneous operation and associated traffic where applicable.","Wir ermitteln aus den Plänen relevante Betriebsfälle einschließlich gleichzeitig laufender Anlagen und zugehörigen Verkehrs."]],
+  ["subRozptyl rozptylZadani priprava", ["Podle projektu navrhneme, které varianty má smysl počítat. Při rozšíření výroby rozlišíme vliv současného provozu a plánované změny na okolí.","We select scenarios from the plans. For an extension, we distinguish current impacts from those of the proposed change.","Wir wählen anhand der Planung die Rechenfälle aus. Bei Erweiterungen unterscheiden wir die Auswirkungen von Bestand und Änderung."]],
+  ["rozptylZakon", ["Prověříme, zda je rozptylová studie pro dané řízení povinná. Pokud ji zákon vyžaduje, musí ji zpracovat autorizovaná osoba.","We check whether the procedure requires a dispersion study. A statutory study needs an authorised author.","Wir prüfen die Pflicht zur Ausbreitungsstudie. Eine gesetzlich vorgeschriebene Studie erfordert eine autorisierte Person."]],
+  ["dopady", ["Rozsah obou výpočtů navrhneme společně. Zohledníme, co v areálu zůstane, co se změní a jak se změna projeví v dopravě.","We scope both calculations together, accounting for existing operations, changes and traffic.","Wir stimmen beide Berechnungen auf Bestand, Änderungen und Verkehr ab."]],
+  ["kategorieDva-bezny kategorieDva-chybi", ["K oznámení běžné druhé kategorie patří příslušné protokoly podle § 38. Pokud hygiena rozhodla o rizikovosti práce, platí jiný režim.","The usual category two notification includes reports under Section 38. A decision classifying the work as hazardous changes the procedure.","Zur regulären Meldung der Kategorie zwei gehören Berichte nach § 38. Bei behördlich festgestellter Gefährdung gilt ein anderes Verfahren."]],
+  ["kategorieTri-bezny kategorieTri-chybi", ["Žádost obsahuje návrh kategorie a příslušné protokoly podle § 38. Chybějící výsledky je potřeba řešit včas s hygienickou stanicí.","The application must include the proposed category and reports under Section 38. Discuss missing results promptly with the authority.","Zum Antrag gehören die vorgeschlagene Kategorie und Berichte nach § 38. Fehlende Ergebnisse sind frühzeitig mit der Behörde zu klären."]],
+  ["rizikovaDva", ["Zaměstnavatel vede evidenci rizikových prací podle § 40. Prohlídky řeší s poskytovatelem pracovnělékařských služeb. Při změně s vlivem na zařazení podává bezodkladně žádost orgánu ochrany veřejného zdraví.","Employers keep hazardous work records under Section 40, arrange medical checks with occupational health services and apply to the health authority without delay if changes affect classification.","Arbeitgeber führen Aufzeichnungen nach § 40, klären Vorsorgeuntersuchungen mit dem arbeitsmedizinischen Dienst und stellen bei einstufungsrelevanten Änderungen unverzüglich einen Antrag bei der Gesundheitsbehörde."]],
+  ["kategorieZmena-technologie kategorieZmena-doba kategorieZmena-bezny", ["Při běžném přechodu z první do druhé kategorie zaměstnavatel práci zařadí do 30 kalendářních dnů od změny a neprodleně ji oznámí KHS. Při novém rozhodnutí podle § 37 odst. 5 platí pro zařazení do druhé kategorie 10 dnů od vykonatelnosti rozhodnutí.","For an ordinary change from category one to two, the employer classifies within 30 calendar days of the change and immediately notifies the health authority. A new decision under Section 37(5) allows 10 days from enforceability for category two classification.","Beim regulären Wechsel von Kategorie eins zu zwei stuft der Arbeitgeber die Tätigkeit binnen 30 Kalendertagen ab Änderung ein und meldet sie unverzüglich der Gesundheitsbehörde. Bei neuer Entscheidung nach § 37 Abs. 5 gelten für Kategorie zwei 10 Tage ab Vollstreckbarkeit."]],
+  ["kategorieNova-bezi", ["Pokud už lidé práci vykonávají, posoudíme celou směnu. Při překročení lhůty je potřeba řešit podání bez odkladu s hygienickou stanicí.","We assess the actual shift. If the deadline has passed, contact the health authority immediately about filing.","Wir beurteilen die tatsächliche Schicht. Ist die Frist verstrichen, ist die Einreichung sofort mit der Gesundheitsbehörde zu klären."]],
+  ["uzemiAno", ["Pro oznámení podle § 6 prověříme zařazení i možné vlivy na evropsky významné lokality a ptačí oblasti.","For the Section 6 notification, we check classification and possible impacts on protected habitats and bird areas.","Für die Anzeige nach § 6 prüfen wir Einstufung und mögliche Auswirkungen auf Gebiete von gemeinschaftlicher Bedeutung und Vogelschutzgebiete."]],
+  ["natura", ["Při postupu podle § 6 odst. 4 prověříme, které varianty a souběhy pokrývá stanovisko. Posouzení Natura 2000 vyžaduje zvláštní autorizaci.","For Section 6(4), we review the options and cumulative impacts covered by the opinion. Natura 2000 assessment requires separate authorisation.","Für § 6 Abs. 4 prüfen wir erfasste Varianten und kumulative Wirkungen. Eine Natura-2000-Prüfung erfordert eine gesonderte Zulassung."]],
+  ["eiaMaly", ["Prověříme položku přílohy č. 1 a postup podle § 4 včetně případné potřeby oznámení podlimitního záměru.","We review Annex 1 and Section 4 to assess whether a sub-threshold notification may be needed.","Wir prüfen Anlage 1 und § 4 einschließlich einer möglichen Anzeige für ein Vorhaben unterhalb der Schwelle."]],
+  ["eiaNovy", ["Posoudíme návaznosti jednotlivých částí projektu, kapacity a možné vlivy na lokality Natura 2000.","We review linked activities, capacities and potential impacts on Natura 2000 sites.","Wir prüfen zusammenhängende Tätigkeiten, Kapazitäten und mögliche Auswirkungen auf Natura-2000-Gebiete."]],
+  ["list-etiketa", ["Při kontrole označení porovnáme etiketu s oddílem 2 bezpečnostního listu, pokud byl vypracován.","We compare the label against Section 2 of the safety data sheet, where available.","Wir vergleichen das Etikett mit Abschnitt 2 des Sicherheitsdatenblatts, sofern vorhanden."]],
+  ["diisoKurz-neznam", ["Před použitím směsi je potřeba vyjasnit, zda se na ni vztahuje položka 74 přílohy XVII REACH. Rozsah školení se řídí způsobem práce.","Before use, applicability of REACH Annex XVII entry 74 must be established. Training depends on the work involved.","Vor Gebrauch ist zu klären, ob Eintrag 74 in Anhang XVII REACH gilt. Der Schulungsumfang richtet sich nach der Tätigkeit."]],
+  ["hala otevreni", ["Některá měření lze provést po dokončení montáže. U hodnocení práce potřebujeme zachytit skutečný průběh směny.","Some checks are possible after installation. Workplace assessments need to reflect an actual shift.","Einige Messungen sind nach der Montage möglich. Für die Arbeitsbewertung zählt die tatsächliche Schicht."]],
+  ["kolaudaceNevim kolaudaceMereni zkusebni", ["Z rozhodnutí a stanovisek vybereme požadované zkoušky a měření. Navrhneme termíny tak, aby byl čas i na zpracování protokolů.","We identify required tests from the permit and opinions and schedule them with time for reporting.","Wir ermitteln die erforderlichen Prüfungen aus Bescheid und Stellungnahmen und planen Zeit für die Berichte ein."]],
+  ["hlukObcan-vlastni hlukNejasny", ["I bez přístupu k sousedovu zařízení s Vámi probereme, zda lze zvuk u Vás doma zachytit a odlišit od ostatního hluku.","Even without access to the equipment, we can discuss whether the noise can be distinguished from other sounds in your home.","Auch ohne Zugang zur Anlage klären wir mit Ihnen, ob sich das Geräusch bei Ihnen von anderen Geräuschen unterscheiden lässt."]],
+  ["hlukFirma hlukDoklad", ["Při stížnosti na noční hluk může být důležité i zařízení, které běží po skončení výroby, například větrání nebo chlazení.","Night noise can come from equipment that runs after production stops, such as ventilation or refrigeration.","Nächtlicher Lärm kann von Lüftung oder Kühlung stammen, die nach Produktionsende weiterlaufen."]],
+]);
+const phase=byKey([
+  ["nova", ["U nové práce se posuzuje celá charakteristická směna. Podle výsledků se určí, zda práci oznámit hygieně, nebo podat žádost o zařazení.","Classification of a new job covers a representative shift. The results determine whether notification or an application is needed.","Bei neuer Tätigkeit zählt die typische Schicht. Die Ergebnisse entscheiden über Meldung oder Antrag."]],
+  ["zmena", ["Změna délky práce nebo technologie může ovlivnit původní kategorii. Prověříme, které výsledky lze dál použít.","A change in duration or process can affect classification. We check which results still apply.","Dauer oder Verfahren können die Einstufung verändern. Wir prüfen, welche Ergebnisse noch gelten."]],
+  ["kontrola", ["Pro kontrolu mají význam výsledky, které odpovídají současné práci a podmínkám na pracovišti.","Inspection evidence needs to reflect current tasks and conditions.","Für die Kontrolle müssen Nachweise die heutigen Tätigkeiten und Bedingungen abbilden."]],
+  ["protokol", ["O použitelnosti protokolu rozhoduje, zda měření vystihuje dnešní práci a délku expozice.","The report is useful if it represents current tasks and exposure times.","Der Bericht muss die heutige Tätigkeit und Expositionsdauer abbilden."]],
+  ["rizika", ["Zaměstnavatel odpovídá za ochranu pracovníků. Měření pomůže ověřit účinnost přijatých opatření.","Employers must protect workers. Measurements can check how well protective measures work.","Arbeitgeber müssen Beschäftigte schützen. Messungen helfen, die Wirkung der Maßnahmen zu prüfen."]],
+  ["overit", ["Pokud už lidé pracují, je potřeba režim bez odkladu vyjasnit s hygienickou stanicí. Odpovědnost zaměstnavatele za ochranu pracovníků trvá.","If work has started, clarify the regime promptly with the authority. Worker protection remains the employer’s responsibility.","Bei laufender Arbeit ist die Regelung umgehend mit der Behörde zu klären. Der Arbeitgeber bleibt für den Schutz verantwortlich."]],
+  ["stavba zkusebni", ["Před prodloužením zkušebního provozu nebo přechodem na běžný provoz je třeba postup vyjasnit s hygienickou stanicí.","Before extending trials or moving to normal operation the procedure needs clarification with the health authority.","Vor Verlängerung des Probebetriebs oder Übergang zum Regelbetrieb ist das Vorgehen mit der Gesundheitsbehörde zu klären."]],
+]);
+const examples=byKey([
+  ["ruce", ["U brusiče do hodnocení zahrneme dobu skutečného broušení. Část směny může zabrat příprava a kontrola dílů.","For a grinder we consider actual grinding time separately from preparation and inspection.","Beim Schleifen unterscheiden wir Schleifzeit, Vorbereitung und Kontrolle."]],
+  ["telo", ["U řidiče vozíku se vibrace mohou měnit podle trasy, povrchu a zatížení vozíku.","Forklift vibration can vary by route, surface and load.","Bei Staplern können Fahrweg, Oberfläche und Last die Vibrationen verändern."]],
+  ["teploVenku teploVenkovniProtokol", ["Pro hodnocení zátěže teplem venku podle § 3b odst. 5 se proudění vzduchu ani relativní vlhkost nezohledňují. Rozdíl může být mezi prací na slunci a ve stínu.","Outdoor heat assessment under Section 3b(5) excludes air movement and relative humidity. Sun and shade can differ.","Bei Außenarbeit bleiben nach § 3b Abs. 5 Luftbewegung und relative Feuchte außer Betracht. Sonne und Schatten können sich unterscheiden."]],
+  ["posouzeni iso vypary", ["Z dostupných bezpečnostních listů a popisu práce vybereme látky, které se mohou uvolňovat například při míchání, stříkání nebo čištění.","We identify substances released during mixing, spraying or cleaning using the available safety data sheets and task description.","Anhand der Sicherheitsdatenblätter und Tätigkeiten identifizieren wir Stoffe, die beim Mischen, Spritzen oder Reinigen frei werden können."]],
+  ["prach", ["Při broušení může složení prachu ovlivnit i nátěr na povrchu dílu.","A coating can affect the composition of grinding dust.","Eine Beschichtung kann die Zusammensetzung des Schleifstaubs beeinflussen."]],
+  ["hlukPrace", ["Do hodnocení zahrneme i krátké hlučné operace, například čištění stlačeným vzduchem.","We include short noisy tasks such as cleaning with compressed air.","Wir berücksichtigen auch kurze laute Arbeiten wie die Reinigung mit Druckluft."]],
+  ["teploBez teploTeplomer teploProtokol", ["U pece může zatížení obsluhy ovlivnit sálání i doba, po kterou pracovník u pece zůstává.","Radiant heat and time spent near a furnace affect the operator’s exposure.","Am Ofen beeinflussen Wärmestrahlung und Aufenthaltsdauer die Belastung."]],
+]);
+const starter=byKey([
+  ["study", ["Máte už projekt nebo zadání? Můžete ho přiložit. Pro první domluvu stačí stručný popis záměru.","A brief project description is enough. You can attach any plans you have.","Eine kurze Projektbeschreibung genügt. Vorhandene Pläne können Sie beifügen."]],
+  ["measurement", ["Můžete nám přeposlat rozhodnutí nebo protokol, pokud je máte. Jinak stačí stručně popsat zařízení.","Send any available decision or report, or simply describe the equipment.","Schicken Sie uns vorhandene Bescheide oder Berichte. Sonst genügt eine kurze Beschreibung der Anlage."]],
+  ["work", ["Stačí nám napsat, o jakou práci jde. Pokud máte starší protokol, můžete jej přiložit bez osobních údajů.","A brief job description is enough. You can attach an earlier report without personal data.","Eine kurze Tätigkeitsbeschreibung genügt. Einen früheren Bericht können Sie ohne personenbezogene Daten beifügen."]],
+  ["new", ["Pošlete nám krátký popis toho, co plánujete. Pomůže i nabídka dodavatele nebo fotografie štítku.","Briefly describe your plans. A supplier proposal or nameplate photo can help.","Beschreiben Sie kurz Ihr Vorhaben. Ein Angebot oder ein Foto des Typenschilds hilft uns weiter."]],
+  ["building", ["Přepošlete nám stanovisko nebo rozhodnutí tak, jak jste ho dostali. Pokud ho zatím nemáte, stačí popis stavby.","Forward the opinion or decision as received. If unavailable, briefly describe the building.","Leiten Sie uns die Stellungnahme oder den Bescheid unverändert weiter. Andernfalls genügt eine Beschreibung des Bauwerks."]],
+  ["office", ["Přepošlete nám prosím výzvu úřadu, ideálně i s datem doručení. Požadavky a lhůtu z ní vyčteme sami.","Please forward the request and its delivery date if known. We will identify the requirements and deadline.","Leiten Sie uns das Schreiben möglichst mit Eingangsdatum weiter. Wir entnehmen ihm die Anforderungen und die Frist."]],
+  ["noise", ["Napište nám, kde a kdy zvuk slyšíte. Pokud jeho zdroj neznáte, stačí popis toho, co Vás ruší.","Tell us where and when you hear it. If the source is unknown, just describe the noise.","Wo und wann hören Sie das Geräusch? Ist die Quelle unbekannt, genügt eine Beschreibung."]],
+  ["chem", ["Pomůže název výrobku, fotografie etikety nebo bezpečnostní list, který máte k dispozici.","A product name, label photo or available safety data sheet helps.","Produktname, Etikettfoto oder vorhandenes Sicherheitsdatenblatt helfen uns weiter."]],
+  ["report", ["Napište nám, o kterou provozovnu a období jde. Přístupové údaje nám neposílejte.","Tell us the site and reporting period. Do not send login details.","Nennen Sie Standort und Zeitraum. Bitte senden Sie keine Zugangsdaten."]],
+  ["eia", ["Stačí dostupná dokumentace nebo stručný popis záměru a jeho umístění. Zařazení podle přílohy č. 1 prověříme my.","Send the available plans or describe the project and location. We will check the classification under Annex 1.","Vorhandene Unterlagen oder eine kurze Beschreibung mit Standort genügen. Wir prüfen die Einstufung nach Anlage 1."]],
+  ["general", ["Napište nám pár vět o své situaci. Podklady můžete přiložit v podobě, v jaké je máte.","Tell us briefly about your situation. You can attach existing documents as they are.","Schildern Sie uns kurz Ihre Situation. Vorhandene Unterlagen können Sie unverändert beifügen."]],
+  ["nocode", ["Stačí stručný popis technologie nebo fotografie štítku. Kód zdroje nemusíte znát.","A process description or nameplate photo is enough. You need not know the code.","Eine kurze Beschreibung oder ein Typenschildfoto genügt. Den Code müssen Sie nicht kennen."]],
+  ["customer", ["Přepošlete nám požadavek odběratele nebo jeho dotazník. Rozsah výpočtu navrhneme podle něj.","Forward the customer request or questionnaire and we will define the calculation scope.","Leiten Sie die Kundenanfrage oder den Fragebogen weiter. Wir schlagen den Berechnungsumfang vor."]],
+]);
+
+function handoff(id:string, path:string[], result:Guidance) {
+  const service=result.service;
+  if (result.authorityIndex!==undefined || path.includes("vyzva") || ["zadani","kontrolaCizp","zjisteni"].includes(id)) return "office";
+  if (id.startsWith("kolaudace") || ["hala","otevreni","zkusebni"].includes(id)) return "building";
+  if (["bezPovoleni","neznamKod"].includes(id)) return "nocode";
+  if (["novyZdroj","zmenaZdroje","ippcNove","ippcZmena"].includes(id)) return "new";
+  if (["hlukNejasny","hlukObcan-vlastni","doprava","akustika"].includes(id)) return "noise";
+  if (service==="ghg" && id!=="ets") return "customer";
+  if (service==="ispop") return "report";
+  if (["studie","rozptyl","dopady","model","priloha"].includes(service??"")) return "study";
+  if (["eia","zjisteni"].includes(service??"")) return "eia";
+  if (["list","chemie","skoleni"].includes(service??"")) return "chem";
+  if (["emise","povoleni","rad","ippc","posudek"].includes(service??"")) return "measurement";
+  if (path[0]==="prace") return "work";
+  return "general";
 }
 
-export function customerGuidance(locale: Locale, path: string[], result: Guidance): Guidance {
-  const advice = firstStep(locale, path, withWorkplaceExample(locale, result));
-  const index = advice.authorityIndex;
-  if (index !== undefined && advice.context?.[index]) {
-    const [, action] = advice.context[index];
-    const followUp = ["Jak připravit odpověď", "Preparing your response", "So bereiten Sie Ihre Antwort vor"][language[locale]];
-    return { ...advice, action, context: [
-      [followUp, advice.action], ...advice.context.filter((_, n) => n !== index)
-    ] };
+export function customerGuidance(locale:Locale,path:string[],result:Guidance):Guidance {
+  const i=language[locale];
+  const id=path.at(-1)??"";
+  const [base,stage]=id.split("-");
+  const t=(cs:string,en:string,de:string)=>[cs,en,de][i];
+  if (!result.service && !result.enquiry) {
+    // Complaint routes and public authorities must not become sales prompts.
+    if(id==="overeniEts") return {...result, offer:t("Nezávislé akreditované ověření EU ETS neposkytujeme. Můžeme připravit výpočet a podklady pro ověřovatele.","We do not provide independent accredited EU ETS verification. We can prepare calculations and records for the verifier.","Wir bieten keine unabhängige akkreditierte EU-ETS-Prüfung an. Wir können Berechnungen und Unterlagen für die Prüfstelle vorbereiten.")};
+    if(id==="podPrahem")return {...result,action:t("Pro celý záměr mohou platit další položky přílohy č. 1. Změny stávajících záměrů i další povolení mají vlastní pravidla.","Other entries in Annex 1 may apply. Modifications and other permits follow separate rules.","Weitere Punkte der Anlage 1 können gelten. Änderungen und weitere Genehmigungen haben eigene Regeln.")};
+    return result;
   }
-  const id = path.at(-1) ?? "";
-  const note = practiceNote(locale, id);
-  // Keep the actual request from the authority ahead of optional examples.
-  if (!note || path.includes("vyzva")) return advice;
-  return { ...advice, context: [...(advice.context ?? []), note] };
+  const context: [string,string][]=[];
+  const factor=result.workplaceExample?.factor??base;
+  const example=examples.get(factor)?.[i] ?? examples.get(base)?.[i];
+  const substances=path.includes("ovzdusi") && path.includes("posouzeni");
+  if(substances) context.push([t("Výběr látek pro měření","Substances to measure","Stoffauswahl"),examples.get("posouzeni")![i]]);
+  else if(example) context.push([t("Příklad z provozu","Example","Praxisbeispiel"),example]);
+  if(result.authorityIndex!==undefined) context.push([t("Výzva úřadu","Authority request","Behördliche Aufforderung"),t("Lhůta ve výzvě platí i během přípravy podkladů. Požadované doklady a termín projdeme předem.","The deadline still applies while documents are prepared. We will review the requested documents and timing.","Die Frist gilt auch während der Vorbereitung. Wir prüfen Nachweise und Frist vorab.")]);
+  const rule=id==="otevreni"?t("Podmínky užívání haly vyplývají z povolení stavby. Zaměstnavatel řeší rizika jednotlivých profesí, provozovatel technologie její povolení a emise.","The permit sets conditions for use of the hall. The employer handles job risks and the operator handles permits and emissions.","Die Genehmigung regelt die Hallennutzung. Der Arbeitgeber verantwortet Arbeitsrisiken, der Betreiber Genehmigung und Emissionen."):result.rule;
+  const action=scenario.get(id)?.[i]??phase.get(stage)?.[i]??rule;
+  const docs=starter.get(handoff(id,path,result))![i] +
+    (["eiaJedna","eiaDva"].includes(id)?t(" Zařazení podle přílohy č. 1 prověříme my."," We will check the classification under Annex 1."," Wir prüfen die Einstufung nach Anlage 1."):"");
+  let offer=result.offer;
+  if(id==="natura") offer=t("Projdeme stanovisko a vysvětlíme návaznost samostatného posouzení na oznámení EIA.","We review the opinion and explain how the separate assessment fits into the EIA notification.","Wir prüfen die Stellungnahme und erläutern den Zusammenhang mit der UVP-Anzeige.");
+  if(id==="jinyFaktor") offer=t("Upřesníme, které faktory změříme a kde bude potřeba specializované posouzení.","We clarify what we can measure and where specialist assessment is required.","Wir klären, was wir messen können und wann eine Fachbeurteilung erforderlich ist.");
+  if(id==="diisoKurz-ano") offer=t("Podle způsobu práce upřesníme požadavky na školení a odbornost školitele. Pokud potřebujete posoudit expozici, navrhneme měření.","We clarify training and trainer requirements and can propose exposure measurements.","Wir klären die Anforderungen an Schulung und Qualifikation der Lehrkraft und schlagen bei Bedarf Expositionsmessungen vor.");
+  const answer=["spe26","obe-vysoky","mereni-plan","spe","poplatek-nizky","mereni-protokol","mereni-posun","kategorieDva-bezny","kategorieTri-bezny"].includes(id)?result.answer:result.title;
+  return {...result,answer,action,rule,offer,docs,context};
 }
 
 export function resultLabels(locale: Locale, hasContact: boolean) {
@@ -235,22 +135,6 @@ export function resultLabels(locale: Locale, hasContact: boolean) {
     duties: ["Vaše povinnosti", "Your obligations", "Ihre Pflichten"][i],
     offer: (hasContact ? ["S čím Vám pomůžeme", "How we can help", "So unterstützen wir Sie"] :
       ["Naše doporučení", "Our recommendation", "Unsere Empfehlung"])[i],
-    docs: ["Co si připravit", "What to prepare", "Was Sie vorbereiten können"][i]
-  };
-}
-
-// Use the very same resolved (and localized) answer as the screen, including
-// any exceptions for this path. Never resolve a PDF using today's date again.
-export function resultDocument(locale: Locale, result: Guidance, period: string, choices: string[],
-  preview2027: boolean, extra: [string, string][] = []): GuideDocument {
-  const labels = resultLabels(locale, Boolean(result.service || result.enquiry));
-  return {
-    locale, period, choices, title: result.title, answer: result.answer, lead: result.action,
-    rule: result.rule, ruleLabel: labels.rule, dutiesTitle: result.dutiesTitle ?? labels.duties,
-    duties: result.duties,
-    sections: [
-      ...(result.context ?? []), [labels.offer, result.offer], [labels.docs, result.docs], ...extra
-    ],
-    links: result.sources.map(key => ({ label: sources[key].label, href: sourceHref(key, preview2027) }))
+    docs: (hasContact ? ["Co nám můžete poslat","What you can send us","Was Sie uns schicken können"] : ["Užitečné podklady","Useful information","Nützliche Hinweise"])[i]
   };
 }

@@ -23,9 +23,9 @@
     "Check the specific entry in Annex 1 and the procedure under Section 4. If the classification is unclear, ask the competent authority whether it needs a notification for a project below the threshold.",
     "Lassen Sie den einschlägigen Eintrag in Anhang 1 und das Verfahren nach § 4 prüfen. Fragen Sie bei unklarer Einstufung die zuständige Behörde, ob sie eine Anzeige für ein Vorhaben unterhalb des Schwellenwerts benötigt."
   ],
-  "Pokud má studie posloužit pro EIA i pro povolení zdroje podle § 11 zákona o ochraně ovzduší, uveďte oba účely v zadání. Podle nich vybereme, které situace bude potřeba spočítat.": [
-    "If the study is to support both the EIA and source permitting under Section 11 of the Czech Air Protection Act, specify both purposes in the brief. We will use them to select the scenarios to model.",
-    "Soll die Studie sowohl der UVP als auch der Genehmigung der Quelle nach § 11 des tschechischen Luftreinhaltegesetzes dienen, geben Sie beide Zwecke im Auftrag an. Wir legen danach die zu berechnenden Szenarien fest."
+  "Pro EIA a pro povolení zdroje podle § 11 zákona o ochraně ovzduší se mohou požadavky na studii lišit. Pokud ji potřebujete pro obě řízení, navrhneme společné zadání.": [
+    "An EIA and a source permit under Section 11 of the Clean Air Act may require different assessments. We can define one scope covering both procedures.",
+    "Die Anforderungen für UVP und Genehmigung nach § 11 des Luftreinhaltegesetzes können abweichen. Wir stimmen den Umfang für beide Verfahren ab."
   ],
   "Před změnou technologie ověřte zařazení zdroje": [
     "Check source classification before changing the process",
@@ -119,9 +119,9 @@
     "EIA classification of a new project",
     "UVP-Einstufung eines neuen Vorhabens"
   ],
-  "Porovnejte druh činnosti a její kapacitu s přílohou č. 1 zákona o EIA. Pokud nový záměr splňuje podmínky kategorie I, posuzuje se vždy. U kategorie II při splnění podmínek rozhodne o dalším posouzení zjišťovací řízení.": [
-    "Compare the activity and capacity with Annex 1 to the Czech EIA Act. New projects meeting the Category I criteria always require assessment. Where the Category II criteria are met, screening determines whether further assessment is required.",
-    "Vergleichen Sie Tätigkeit und Kapazität mit Anhang 1 des tschechischen UVP-Gesetzes. Erfüllt ein neues Vorhaben die Kriterien der Kategorie I, ist stets eine UVP erforderlich. Bei erfüllten Kriterien der Kategorie II entscheidet die Vorprüfung über die weitere Prüfung."
+  "Zařazení vychází z druhu činnosti a kapacity podle přílohy č. 1 zákona o EIA. Pokud nový záměr splňuje podmínky kategorie I, posuzuje se vždy. U kategorie II při splnění podmínek rozhodne o dalším posouzení zjišťovací řízení.": [
+    "Classification depends on the activity and capacity under Annex 1 to the EIA Act. Qualifying new Category I projects always require assessment. Qualifying Category II projects undergo screening.",
+    "Für die Einstufung nach Anlage 1 des UVP-Gesetzes zählen Tätigkeit und Kapazität. Bei erfüllten Voraussetzungen ist für neue Vorhaben der Kategorie I die UVP obligatorisch, für Kategorie II entscheidet die Vorprüfung."
   ],
   "Vypište jednotlivé části projektu a jejich kapacity v jednotkách uvedených v příloze. Zahrňte i související činnosti, umístění a možný vliv na lokality Natura 2000.": [
     "List the project components and capacities in the units used in the annex. Include related activities, the location and potential effects on Natura 2000 sites.",
@@ -179,9 +179,9 @@
     "Mark the areas where lighting needs checking on the drawing",
     "Zu prüfende Bereiche im Plan markieren"
   ],
-  "Při výběru svítidel nebo změně dispozice porovnejte varianty výpočtem. Pokud potřebujete protokol o skutečném osvětlení po montáži, zvolte měření na místě.": [
-    "When selecting luminaires or changing the layout, compare options by calculation. For a report on actual lighting after installation, choose an on-site measurement.",
-    "Vergleichen Sie bei der Leuchtenauswahl oder einer Änderung der Raumaufteilung die Varianten rechnerisch. Für einen Messbericht zur tatsächlichen Beleuchtung nach der Montage wählen Sie eine Messung vor Ort."
+  "Při výběru svítidel nebo změně dispozice lze varianty porovnat výpočtem. Skutečné osvětlení po montáži dokládá protokol z měření na místě.": [
+    "Calculations compare design options. On-site measurements document the installed lighting.",
+    "Berechnungen vergleichen Entwürfe. Eine Messung vor Ort dokumentiert die installierte Beleuchtung."
   ],
   "U pracovišť zakreslete stroje, regály a výšku pracovních ploch. Pro posouzení denního světla a zastínění vyznačte okna, světové strany a okolní budovy.": [
     "For workplaces, show machines, shelving and work surface heights. For daylight and shading assessments, mark windows, compass directions and surrounding buildings.",

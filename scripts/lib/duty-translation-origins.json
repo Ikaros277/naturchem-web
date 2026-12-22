@@ -3,7 +3,7 @@
     "Pokud Vám po snížení vyšlo například 42 000 Kč, stále potřebujete znát výši před snížením. Podle konečné částky nelze povinnost podat přiznání určit."
   ],
   "src/app/[locale]/nastroje/pruvodce/brief.ts": [
-    "U každého zařízení rozlište tepelný příkon a výkon. Uveďte palivo, rok zahájení provozu a počet hodin chodu. U zálohy doplňte také zkušební běhy."
+    "Rozlišíme tepelný příkon a výkon. Zohledníme palivo, rok zahájení provozu a počet hodin chodu včetně zkušebních běhů zálohy."
   ],
   "src/app/[locale]/nastroje/pruvodce/context.ts": [
     "Vypište z výzvy požadované výsledky a dotčená místa. Pokud z ní není jasné, při jakém provozu měřit, ověřte to před objednáním s úřadem."
@@ -28,9 +28,9 @@
   "src/app/[locale]/nastroje/pruvodce-plynovou-kotelnou/BoilerGuide.tsx": [
     "Příkon",
     "Povolení může stanovit vlastní podmínky. Nemusíte sem vkládat žádný dokument.",
-    "Ověřte, zda se příkony sčítají",
-    "Připravte jmenovité příkony jednotlivých zařízení a informace o odvodu spalin. Zařazení více zdrojů tento průvodce neposuzuje.",
-    "K zařazení potřebujete příkon",
+    "Více kotlů v provozovně",
+    "Podle jmenovitých příkonů a odvodu spalin prověříme, jestli se příkony sčítají. Zařazení více zdrojů tento průvodce neposuzuje.",
+    "Zařazení podle příkonu",
     "Příkon je mimo rozsah průvodce",
     "Příkon neznám"
   ],
@@ -51,7 +51,7 @@
     "Potřebujeme ověřit příkon a režim",
     "Povolení, sčítání příkonů a režim větších spalovacích zdrojů posuďte individuálně.",
     "Nelze vybrat spolehlivý limit nátěrové linky",
-    "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.",
+    "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Posoudíme, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.",
     "Příloha č. 19 má vlastní výčet technologií a výjimky. Zkontrolujte, zda Vaše povolení nevyžaduje sledování či jinou technickou podmínku.",
     "jmenovitý tepelný příkon a palivo.",
     "Pokud je zdroj účinně povolen jako záložní a nepřekračuje uvedený tříletý průměr, zjišťování se provádí výpočtem u látek, pro které povinnost vznikla podle § 6 odst. 1. Ověřte příkon, hodiny a povolení; režim zálohy neruší podmínky provozu."
@@ -68,7 +68,7 @@
     "Zadaný malý plynový nebo potvrzený záložní zdroj odpovídá výjimce podle § 11 odst. 7. Zkontrolujte palivo, příkon a účel v dokumentaci."
   ],
   "src/lib/air-permit-context.ts": [
-    "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích."
+    "Při posouzení zohledníme činnost, projektovanou kapacitu nebo příkon, výduchy a související technologie."
   ],
   "src/lib/air-source-codes.ts": [
     "Broušení kovů nebo plastů s celkovým elektrickým příkonem 100 kW a více",

@@ -3,9 +3,9 @@
     "Annual emissions given for the code are a classification threshold, not an outlet concentration limit. Check pollutant, outlet, mass flow and any specific limit. Assess general limits under Section 4 of the Act and Annex 9 to the decree. If only the permit sets a specific limit, the regional authority also sets measurement method, conditions and interval there (Section 3(7)).",
     "Die Jahresemission beim Code ist eine Einstufungsschwelle, keine zulässige Konzentration am Auslass. Prüfen Sie Stoff, Auslass, Massenstrom und spezifische Grenzwerte. Allgemeine Grenzwerte richten sich nach § 4 des Gesetzes und Anlage 9 der Verordnung. Gilt ein spezifischer Grenzwert allein aus der Genehmigung, legt die Regionalbehörde dort auch Messverfahren, Bedingungen und Turnus fest (§ 3 Abs. 7)."
   ],
-  "Zařazení u této skupiny vychází z projektované roční emise podle § 4a odst. 3. Ověřte výpočet. Ověřte také případný limit nebo podmínku zjišťování z rozhodnutí.": [
-    "Classification uses design annual emissions under Section 4a(3). Check the calculation and any limit or determination requirement in the decision.",
-    "Maßgeblich sind die ausgelegten Jahresemissionen nach § 4a Abs. 3. Prüfen Sie die Berechnung sowie etwaige Grenzwerte oder Ermittlungsauflagen im Bescheid."
+  "Zařazení u této skupiny vychází z projektované roční emise podle § 4a odst. 3. Výpočet prověříme. Prověříme také případný limit nebo podmínku zjišťování z rozhodnutí.": [
+    "Classification uses design annual emissions under Section 4a(3). We check the calculation and any limit or determination requirement in the decision.",
+    "Maßgeblich sind die ausgelegten Jahresemissionen nach § 4a Abs. 3. Wir prüfen die Berechnung sowie etwaige Grenzwerte oder Ermittlungsauflagen im Bescheid."
   ],
   "Nístějové pece s intenzifikací kyslíkem, kyslíkové konvertory nebo elektrické obloukové pece pro výrobu oceli s projektovanou kapacitou nad 2,5 t/h. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
     "Oxygen-enriched open-hearth furnaces, oxygen converters or electric arc furnaces for steelmaking with design capacity over 2.5 t/h. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
@@ -15,9 +15,9 @@
     "Non-ferrous metal production or melting with design production capacity above 20 t/day. For sources under Annex 4 Part A to the Act, check this separate measurement scope.",
     "Erzeugung oder Schmelzen von Nichteisenmetallen mit ausgelegter Produktionskapazität über 20 t/Tag. Prüfen Sie für Quellen nach Anlage 4 Teil A des Gesetzes diesen gesonderten Messumfang."
   ],
-  "Podmínky se liší podle použití, kapacity, látky a konkrétního výduchu. Ověřte odpovídající bod přílohy č. 5. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Requirements vary by application, capacity, pollutant and outlet. Check the relevant point of Annex 5 against the valid permit for this pollutant and outlet.",
-    "Die Anforderungen unterscheiden sich je nach Anwendung, Kapazität, Stoff und Auslass. Prüfen Sie die einschlägige Nummer der Anlage 5 anhand der gültigen Genehmigung für diesen Stoff und Auslass."
+  "Podmínky se liší podle použití, kapacity, látky a konkrétního výduchu. Dohledáme odpovídající bod přílohy č. 5. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Requirements vary by application, capacity, pollutant and outlet. We check the relevant point of Annex 5 against the valid permit for this pollutant and outlet.",
+    "Die Anforderungen unterscheiden sich je nach Anwendung, Kapazität, Stoff und Auslass. Wir prüfen die einschlägige Nummer der Anlage 5 anhand der gültigen Genehmigung für diesen Stoff und Auslass."
   ],
   "Platí pro některou látku výjimka z kontinuálního měření?": [
     "Is any pollutant exempt from continuous measurement?",
@@ -55,8 +55,8 @@
     "Check dust at the main outlet and, depending on process, sulphur oxides from digestion and calcination or chlorine from the chloride process. Identify outlets from the permit. Verify continuous measurements by authorised measurement once per calendar year. Calibrate every 3 calendar years. Calibration under the designated standards can replace the corresponding annual verification.",
     "Prüfen Sie Staub am Hauptauslass sowie je nach Verfahren Schwefeloxide aus Aufschluss und Kalzinierung oder Chlor aus dem Chloridverfahren. Die Auslässe ergeben sich aus der Genehmigung. Kontinuierliche Messungen sind einmal im Kalenderjahr durch autorisierte Messung zu überprüfen. Alle 3 Kalenderjahre ist zu kalibrieren. Die Kalibrierung nach den festgelegten Normen kann die entsprechende Jahresprüfung ersetzen."
   ],
-  "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Ověřte, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.": [
-    "Annex 8 sets technical conditions. Check which areas require covering, extraction or other operational controls. The code alone does not determine a numerical limit.",
+  "Pro tuto činnost upravuje příloha č. 8 technické podmínky. Posoudíme, které části provozu je třeba zakrýt, odsávat nebo jinak provozně ošetřit. Číselný limit ze samotného kódu nelze určit.": [
+    "Annex 8 sets technical conditions. We check which areas require covering, extraction or other operational controls. The code alone does not determine a numerical limit.",
     "Anlage 8 legt technische Bedingungen fest. Prüfen Sie, welche Bereiche Abdeckungen, Absaugung oder andere betriebliche Maßnahmen erfordern. Aus dem Code allein folgt kein Zahlenwert."
   ],
   "Spékací pásy: nad 150 t aglomerátu/den pro železné rudy nebo koncentrát, nad 30 t aglomerátu/den při pražení rud mědi, olova či zinku, nebo při zpracování rud zlata či rtuti bez kapacitní hranice v tomto bodu. Patří-li Váš zdroj do části A přílohy č. 4 zákona, prověřte tento samostatný rozsah měření.": [
@@ -103,9 +103,9 @@
     "Ceramics including roof tiles, bricks, refractory blocks, tiles, stoneware or porcelain, total design capacity above 75 t/day",
     "Keramikerzeugnisse wie Dachziegel, Ziegel, Feuerfeststeine, Fliesen, Steinzeug oder Porzellan, Gesamtauslegungskapazität über 75 t/Tag"
   ],
-  "Příloha č. 8 část II bod 4.5 řeší omezení prachu všude, kde vzniká, včetně drcení, skladování a dopravy. Pro kamenivo s azbestovými vlákny jsou podmínky zvláštní. Konkrétní opatření ověřte v povolení.": [
-    "Annex 8 Part II point 4.5 addresses dust control wherever dust arises, including crushing, storage and transport. Aggregates with asbestos fibres have special conditions. Check the permit for specific measures.",
-    "Anlage 8 Teil II Nr. 4.5 regelt die Staubminderung an allen Entstehungsorten, auch bei Zerkleinerung, Lagerung und Transport. Für Gesteinskörnungen mit Asbestfasern gelten besondere Bedingungen. Prüfen Sie die Maßnahmen in der Genehmigung."
+  "Příloha č. 8 část II bod 4.5 řeší omezení prachu všude, kde vzniká, včetně drcení, skladování a dopravy. Pro kamenivo s azbestovými vlákny jsou podmínky zvláštní. Konkrétní opatření dohledáme v povolení.": [
+    "Annex 8 Part II point 4.5 addresses dust control wherever dust arises, including crushing, storage and transport. Aggregates with asbestos fibres have special conditions. We check the permit for specific measures.",
+    "Anlage 8 Teil II Nr. 4.5 regelt die Staubminderung an allen Entstehungsorten, auch bei Zerkleinerung, Lagerung und Transport. Für Gesteinskörnungen mit Asbestfasern gelten besondere Bedingungen. Wir prüfen die Maßnahmen in der Genehmigung."
   ],
   "Samotný výpočet emisí tuto povinnost nezakládá. Pokud musíte látku pravidelně jednorázově měřit a používáte pro ni zařízení z tabulky v bodě 5 přílohy č. 19, porovnejte parametr a nepřetržitý záznam s povolením. Výjimka podle bodu 4 se týká jen vedlejšího výduchu dílčí obslužné části s emisí pod 1 t/rok při projektovaných parametrech a koncentraci na úrovni specifického limitu.": [
     "Calculation alone does not trigger this duty. If periodic measurements are mandatory and equipment listed in Annex 19 point 5 is used for the pollutant, check the parameter and continuous recording against the permit. The exemption in point 4 covers only a secondary outlet of an auxiliary section emitting below 1 t/year at design parameters and a concentration equal to the specific limit.",
@@ -119,9 +119,9 @@
     "Identify the discharge point in the asphalt plant documentation and permit.",
     "Suchen Sie die konkrete Ableitung in den Unterlagen der Asphaltmischanlage und der Genehmigung."
   ],
-  "Výchozí hodnoty v mg/m³ pro obalovny podle přílohy č. 8 části II bodu 4.6, vztažné podmínky A a O₂R 17 %. Prověřte také omezení prašnosti a zápachu. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Baseline values in mg/m³ for asphalt mixing plants under Annex 8 Part II point 4.6, reference conditions A and O₂R 17 %. Check dust and odour control. Compare with the permit for this pollutant and outlet.",
-    "Ausgangswerte in mg/m³ für Asphaltmischanlagen nach Anlage 8 Teil II Nr. 4.6, Bezugsbedingungen A und O₂R 17 %. Prüfen Sie Staub- und Geruchsminderung und vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  "Výchozí hodnoty v mg/m³ pro obalovny podle přílohy č. 8 části II bodu 4.6, vztažné podmínky A a O₂R 17 %. Prověřte také omezení prašnosti a zápachu. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Baseline values in mg/m³ for asphalt mixing plants under Annex 8 Part II point 4.6, reference conditions A and O₂R 17 %. We check dust and odour control. We compare the result with the permit for this pollutant and outlet.",
+    "Ausgangswerte in mg/m³ für Asphaltmischanlagen nach Anlage 8 Teil II Nr. 4.6, Bezugsbedingungen A und O₂R 17 %. Wir prüfen Staub- und Geruchsminderung und vergleichen die Genehmigung für diesen Stoff und Auslass."
   ],
   "Výroba nebo zpracování syntetických polymerů nebo kompozitů, s výjimkou výroby syntetických polymerů a kompozitů uvedených pod jiným kódem, o celkové projektované kapacitě 100 t za rok a více nebo s celkovou projektovanou spotřebou organických rozpouštědel 0,6 t za rok a více": [
     "Production or processing of synthetic polymers or composites, excluding production listed under another code, total design capacity at least 100 t/year or total design organic solvent consumption at least 0.6 t/year",

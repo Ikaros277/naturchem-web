@@ -11,13 +11,13 @@
     "Enter the design consumption of organic solvents to determine the standard interval for dust measurements.",
     "Geben Sie den Auslegungsverbrauch an organischen Lösemitteln an, um den Regelturnus für Staubmessungen zu bestimmen."
   ],
-  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Doplňte projektovaný tepelný výkon. Jmenovitý tepelný příkon jej v této větvi nenahrazuje.": [
-    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. Check exemptions and any continuous monitoring requirement before choosing an interval. Enter the design thermal output. Rated thermal input cannot replace it here.",
-    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Prüfen Sie vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die ausgelegte Wärmeleistung an. Die Feuerungswärmeleistung ist hier kein Ersatz."
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zohledníme také výjimky a případné kontinuální měření. Doplňte projektovaný tepelný výkon. Jmenovitý tepelný příkon jej v této větvi nenahrazuje.": [
+    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. We check exemptions and any continuous monitoring requirement before choosing an interval. Enter the design thermal output. Rated thermal input cannot replace it here.",
+    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Wir prüfen vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die ausgelegte Wärmeleistung an. Die Feuerungswärmeleistung ist hier kein Ersatz."
   ],
-  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zkontrolujte také výjimky a případné kontinuální měření. Doplňte příslušnou projektovanou roční kapacitu. Bez ní nelze zvolit režim.": [
-    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. Check exemptions and any continuous monitoring requirement before choosing an interval. Enter the applicable annual design capacity to determine the regime.",
-    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Prüfen Sie vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die jährliche Auslegungskapazität an, um die Regelung zu bestimmen."
+  "Doplňte skutečný režim, rozhodné látky, projektované parametry a platné povolení. Při výběru intervalu zohledníme také výjimky a případné kontinuální měření. Doplňte příslušnou projektovanou roční kapacitu. Bez ní nelze zvolit režim.": [
+    "Provide the actual operating regime, relevant pollutants, design parameters and current permit. We check exemptions and any continuous monitoring requirement before choosing an interval. Enter the applicable annual design capacity to determine the regime.",
+    "Ergänzen Sie die tatsächliche Betriebsweise, maßgebliche Stoffe, Auslegungsdaten und die geltende Genehmigung. Wir prüfen vor der Wahl des Turnus auch Ausnahmen und eine mögliche kontinuierliche Messpflicht. Geben Sie die jährliche Auslegungskapazität an, um die Regelung zu bestimmen."
   ],
   "Doplňte kapacitu tavení": [
     "Enter the melting capacity",

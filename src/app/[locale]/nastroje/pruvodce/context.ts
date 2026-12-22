@@ -94,7 +94,7 @@ function specificAdvice(path: string[], id: string, base: Guidance): Guidance {
   if (id === "dopady" && path.includes("vyzvaProjekt")) return {
     ...base,
     answer: "Porovnejte požadavky úřadu se zadáním obou studií",
-    rule: "Rozsah doplnění vyčtete z výzvy. Pokud už jedna studie vznikla, zkontrolujte, zda počítá se stejnou verzí projektu jako druhá.",
+    rule: "U doplnění studií záleží na znění výzvy. Obě studie musí popisovat tutéž verzi záměru.",
     action: "Vyznačte, pro které varianty úřad žádá posoudit hluk a pro které rozptyl emisí. U změn dopravy uveďte původní a nový počet jízd.",
     offer: "Porovnáme výzvu s dosavadními podklady a navrhneme, co lze převzít a které výpočty je potřeba doplnit.",
     docs: "Příslušná část výzvy bez osobních údajů, poslední situační výkres a případné starší studie.",
@@ -146,7 +146,7 @@ function specificAdvice(path: string[], id: string, base: Guidance): Guidance {
   };
   if (path.includes("kontrolaPovoleni") && path.includes("mereniDruh")) return {
     ...base,
-    rule: "V povolení přiřaďte každému výduchu předepsané látky a provozní režim. U posledního protokolu zkontrolujte, zda zachycuje i změny technologie.",
+    rule: "Podmínky měření se mohou u jednotlivých výduchů lišit. Po změně technologie nemusí poslední protokol odpovídat dnešnímu provozu.",
     offer: "Podle Vašeho povolení upřesníme rozsah měření a navrhneme termín podle chodu zařízení."
   };
   return base;

@@ -48,7 +48,7 @@ export function supplementSolventLimits(input: AirCase, a: DutyAnswers, amount?:
   const code = input.code;
   if (!isSupplementarySolvent(code)) return;
   const project = permitContext(a) === "absent";
-  const needs = (text: string) => ({ state: "review" as const, headline: "Ověřte použitelnou hodnotu pro tuto činnost", text });
+  const needs = (text: string) => ({ state: "review" as const, headline: "Limit závisí na konkrétní činnosti", text });
   const below = (point: string, min: number) => ({ state: "permit" as const, headline: input.operation2027 ? "Tabulkový limit platí až nad " + min + " t/rok" : "Číselná hodnota závisí na projektované spotřebě",
     text: `Tabulka v bodu ${point} začíná nad ${min} t/rok. Prověřte technické podmínky a případné limity dalších látek.` +
       (project ? "" : " Zkontrolujte také podmínky povolení.") });

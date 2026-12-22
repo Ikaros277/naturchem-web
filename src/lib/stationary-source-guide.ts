@@ -26,7 +26,7 @@ const quantities = {
   },
   solvent: {
     title: "Jaká je projektovaná roční spotřeba organických rozpouštědel?",
-    help: "Použijte projektovanou spotřebu samotných organických rozpouštědel, nikoli celkovou hmotnost barev nebo skutečnou spotřebu za loňský rok.",
+    help: "V projektu najděte roční spotřebu samotných organických rozpouštědel. Celková hmotnost barev i skutečná spotřeba za loňský rok mohou vést k chybnému zařazení.",
     units: { "kg/rok": 3, "t/rok": 6 }
   },
   voc: {
@@ -66,7 +66,7 @@ const quantities = {
   },
   annualWaste: {
     title: "Kolik tun odpadu můžete podle projektu zpracovat za rok?",
-    help: "Rozhoduje projektovaná roční kapacita, nikoli množství zpracované loni.",
+    help: "Roční kapacitu najdete v projektu. Skutečné množství zpracované loni se může lišit.",
     units: { "t/rok": 3 }
   },
   dailyLandfill: {
@@ -76,7 +76,7 @@ const quantities = {
   },
   landfillTotal: {
     title: "Jaká je celková projektovaná kapacita skládky?",
-    help: "Zadejte celkovou kapacitu v tunách z projektové dokumentace, nikoli dnešní zbývající kapacitu.",
+    help: "V projektové dokumentaci vyhledejte celkovou kapacitu v tunách. Započítejte i již využitou část.",
     units: { t: 3 }
   }
 } as const;

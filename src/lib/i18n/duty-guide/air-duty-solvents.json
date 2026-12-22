@@ -59,9 +59,9 @@
     "Select the precise raw material and operation in the table under point 14.",
     "Wählen Sie den genauen Rohstoff und das Verfahren gemäß Tabelle unter Nr. 14."
   ],
-  "Výchozí hodnoty části II bodu 2.2 přílohy č. 5 pro potvrzenou spotřebu a složení. TOC je koncentrace ve výduchu, VOCF se posuzují samostatně. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Annex 5, Part II, point 2.2: values for the confirmed consumption and composition. TOC is an outlet concentration. Assess VOCF separately. Compare with the current permit for this pollutant and outlet.",
-    "Anlage 5 Teil II Nr. 2.2: Werte für den bestätigten Verbrauch und die Zusammensetzung. TOC ist die Konzentration am Auslass. Prüfen Sie VOCF gesondert. Vergleichen Sie die Werte mit der geltenden Genehmigung für diesen Stoff und Auslass."
+  "Výchozí hodnoty části II bodu 2.2 přílohy č. 5 pro potvrzenou spotřebu a složení. TOC je koncentrace ve výduchu, VOCF se posuzují samostatně. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Annex 5, Part II, point 2.2: values for the confirmed consumption and composition. TOC is an outlet concentration. Assess VOCF separately. We compare the result with the current permit for this pollutant and outlet.",
+    "Anlage 5 Teil II Nr. 2.2: Werte für den bestätigten Verbrauch und die Zusammensetzung. TOC ist die Konzentration am Auslass. Wir prüfen VOCF gesondert. Wir vergleichen die Werte mit der geltenden Genehmigung für diesen Stoff und Auslass."
   ],
   "Fugitivní emise VOC: 35 %. Pouze při zjišťování výpočtem místo měření platí měrný limit 9 kg VOC na m³ impregnovaného dřeva. Ověřte v rozhodnutí způsob zjišťování a další látky.": [
     "Fugitive VOC emissions: 35%. The specific limit of 9 kg VOC per m³ of impregnated wood applies only when emissions are calculated instead of measured. Check the decision for the method and other pollutants.",
@@ -203,12 +203,12 @@
     "SO₂ 400, NOₓ 300, dust 20, CO 250 mg/m³",
     "SO₂ 400, NOₓ 300, Staub 20, CO 250 mg/m³"
   ],
-  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. Check the decision for stricter conditions.",
-    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Prüfen Sie bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Beachten Sie strengere Vorgaben im Bescheid."
+  "Příloha č. 2, část I, tabulka 2. Suchý plyn za normálních podmínek, O₂ 6 %. Výhradně běžný řádek bez výjimek. U integrovaného povolení zkontrolujte také individuální podmínky a závěry o BAT. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Part I, Table 2. Dry gas at standard conditions, O₂ 6%. Standard row only, without exemptions. For integrated permits also check individual conditions and BAT conclusions. We check the decision for stricter conditions.",
+    "Anlage 2 Teil I Tabelle 2. Trockenes Gas im Normzustand, O₂ 6 %. Nur der Regelfall ohne Ausnahmen. Wir prüfen bei einer integrierten Genehmigung auch die individuellen Auflagen und BVT-Schlussfolgerungen. Wir beachten strengere Vorgaben im Bescheid."
   ],
-  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.2.1. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. Check the decision for stricter conditions.",
-    "Anlage 2, Tabelle 3.2.1. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Berücksichtigen Sie beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Prüfen Sie den Bescheid auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %. Při porovnání s tabulkou 2.2.2 posuďte také TZL ve vlhkém plynu, 20 mg/m³. Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.2.1. Dry gas at standard conditions, reference O₂ 5%. When comparing with Table 2.2.2, also assess dust in wet gas at 20 mg/m³. We check the decision for stricter conditions.",
+    "Anlage 2, Tabelle 3.2.1. Trockenes Gas im Normzustand, Bezugssauerstoff 5 %. Wir berücksichtigen beim Vergleich mit Tabelle 2.2.2 auch Staub im feuchten Gas mit 20 mg/m³. Wir prüfen den Bescheid auf strengere Auflagen."
   ]
 }

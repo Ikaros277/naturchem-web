@@ -179,9 +179,9 @@
     "NOₓ 100, CO 50 mg/m³",
     "NOₓ 100, CO 50 mg/m³"
   ],
-  "Příloha č. 2, tabulka 3.1.1. Normální stavové podmínky, suchý plyn, referenční O₂ 3 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.1.1. Dry gas at normal conditions, reference O₂ 3 %. Check the permit for stricter conditions.",
-    "Anhang 2, Tabelle 3.1.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 3 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.1.1. Normální stavové podmínky, suchý plyn, referenční O₂ 3 %.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.1.1. Dry gas at normal conditions, reference O₂ 3 %. We check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.1.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 3 % O₂. Wir prüfen die Genehmigung auf strengere Auflagen."
   ],
   "Zjišťování emisí": [
     "Determining emissions",
@@ -231,9 +231,9 @@
     "NOₓ 253, CO 650 mg/m³",
     "NOₓ 253, CO 650 mg/m³"
   ],
-  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.2.1. Dry gas at normal conditions, reference O₂ 5 %. Check the permit for stricter conditions.",
-    "Anhang 2, Tabelle 3.2.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 5 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.2.1. Normální stavové podmínky, suchý plyn, referenční O₂ 5 %.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.2.1. Dry gas at normal conditions, reference O₂ 5 %. We check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.2.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 5 % O₂. Wir prüfen die Genehmigung auf strengere Auflagen."
   ],
   "Jaké je zatížení turbíny?": [
     "What is the turbine load?",
@@ -255,9 +255,9 @@
     "NOₓ 50, CO 100 mg/m³",
     "NOₓ 50, CO 100 mg/m³"
   ],
-  "Příloha č. 2, tabulka 3.3.1. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Zkontrolujte přísnější podmínky v rozhodnutí.": [
-    "Annex 2, Table 3.3.1. Dry gas at normal conditions, reference O₂ 15 %. Check the permit for stricter conditions.",
-    "Anhang 2, Tabelle 3.3.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 15 % O₂. Prüfen Sie die Genehmigung auf strengere Auflagen."
+  "Příloha č. 2, tabulka 3.3.1. Normální stavové podmínky, suchý plyn, referenční O₂ 15 %.  Rozhodnutí může stanovit přísnější podmínky.": [
+    "Annex 2, Table 3.3.1. Dry gas at normal conditions, reference O₂ 15 %. We check the permit for stricter conditions.",
+    "Anhang 2, Tabelle 3.3.1. Trockenes Abgas im Normzustand, Bezugssauerstoffgehalt 15 % O₂. Wir prüfen die Genehmigung auf strengere Auflagen."
   ],
   "Jaká je projektovaná spotřeba organických rozpouštědel?": [
     "What is the design consumption of organic solvents?",
@@ -331,9 +331,9 @@
     "TOC 100 mg/m³",
     "TOC 100 mg/m³"
   ],
-  "Výchozí tabulková koncentrace ve vlhkém plynu za normálních stavových podmínek. Pro toto pásmo tabulka neuvádí samostatný limit VOCF. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Standard concentration for wet gas at normal conditions. The table gives no separate VOCF limit for this band. Compare with the permit for this pollutant and outlet.",
-    "Tabellenwert für feuchtes Abgas im Normzustand. Für diesen Bereich enthält die Tabelle keinen eigenen VOCF-Grenzwert. Vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  "Výchozí tabulková koncentrace ve vlhkém plynu za normálních stavových podmínek. Pro toto pásmo tabulka neuvádí samostatný limit VOCF. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Standard concentration for wet gas at normal conditions. The table gives no separate VOCF limit for this band. We compare the result with the permit for this pollutant and outlet.",
+    "Tabellenwert für feuchtes Abgas im Normzustand. Für diesen Bereich enthält die Tabelle keinen eigenen VOCF-Grenzwert. Wir vergleichen die Genehmigung für diesen Stoff und Auslass."
   ],
   "TOC": [
     "TOC",
@@ -419,9 +419,9 @@
     "Particulate matter (TZL): 50 mg/m³ for dry grinding",
     "Staub (TZL): 50 mg/m³ beim Trockenschleifen"
   ],
-  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 1. 1. 2027. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Standard limit under Annex 8, Part II, point 3.8.3, reference conditions C, as at 1 January 2027. Compare with the permit for this pollutant and outlet.",
-    "Regelwert nach Anhang 8 Teil II Punkt 3.8.3, Bezugsbedingungen C, Stand 1. Januar 2027. Prüfen Sie die Genehmigung für diesen Schadstoff und Auslass."
+  "Výchozí limit podle přílohy č. 8 části II bodu 3.8.3, vztažné podmínky C. Hodnota je určena k 1. 1. 2027. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Standard limit under Annex 8, Part II, point 3.8.3, reference conditions C, as at 1 January 2027. We compare the result with the permit for this pollutant and outlet.",
+    "Regelwert nach Anhang 8 Teil II Punkt 3.8.3, Bezugsbedingungen C, Stand 1. Januar 2027. Wir prüfen die Genehmigung für diesen Schadstoff und Auslass."
   ],
   "Pravidelné zjišťování výpočtem": [
     "Periodic determination by calculation",
@@ -519,9 +519,9 @@
     "Particulate matter (TZL) 30 mg/m³",
     "Staub (TZL) 30 mg/m³"
   ],
-  "Výchozí hodnota přílohy č. 8 části II bodu 6.6 pro zvolenou činnost na pevné lince, vztažné podmínky C. Navazující proces a společný výduch posuďte zvlášť. Porovnejte s platným povolením pro tuto látku a výduch.": [
-    "Standard value for the selected fixed line under Annex 8, Part II, point 6.6, reference conditions C. Check downstream processes and shared outlets separately. Compare the permit for this pollutant and outlet.",
-    "Regelwert für die gewählte stationäre Anlage nach Anhang 8 Teil II Punkt 6.6, Bezugsbedingungen C. Prüfen Sie Folgeprozesse und gemeinsame Auslässe gesondert. Vergleichen Sie die Genehmigung für diesen Stoff und Auslass."
+  "Výchozí hodnota přílohy č. 8 části II bodu 6.6 pro zvolenou činnost na pevné lince, vztažné podmínky C. Navazující proces a společný výduch posuďte zvlášť. Hodnotu porovnáme s povolením pro danou látku a výduch.": [
+    "Standard value for the selected fixed line under Annex 8, Part II, point 6.6, reference conditions C. We check downstream processes and shared outlets separately. We compare the permit for this pollutant and outlet.",
+    "Regelwert für die gewählte stationäre Anlage nach Anhang 8 Teil II Punkt 6.6, Bezugsbedingungen C. Wir prüfen Folgeprozesse und gemeinsame Auslässe gesondert. Wir vergleichen die Genehmigung für diesen Stoff und Auslass."
   ],
   "Výjimka pro zadaný vedlejší výduch": [
     "Exception for this secondary outlet",

@@ -33,7 +33,7 @@ const evidence: [string, string] = ["F_OVZ_SPE", "Provozní údaje za rok 2026 o
 const filing: Guidance = {
   title: "Souhrnná provozní evidence za rok 2026",
   answer: "Ohlaste provozní údaje do 31. března 2027",
-  rule: "Jestliže v jedné provozovně pracuje lakovna i kotelna, zkontrolujte, že máte údaje o všech vyjmenovaných zdrojích.",
+  rule: "Pokud v jedné provozovně pracuje lakovna i kotelna, hlášení zahrnuje údaje za všechny vyjmenované zdroje v provozovně.",
   duties: [evidence],
   action: "Porovnejte seznam zdrojů s údaji za uplynulý rok. Doplňte změny technologie, provozní dobu a skutečnou spotřebu paliv nebo surovin. Poplatkové přiznání posuďte zvlášť.",
   docs: "Identifikace provozovny, seznam zdrojů, roční spotřeby, provozní hodiny, protokoly a výpočty emisí.",
@@ -52,7 +52,7 @@ export const annualResults: Record<string, Guidance> = {
   },
   oprava: {
     ...filing, title: "Oprava podaného hlášení", answer: "Zjistěte, ve kterém podání je chyba",
-    rule: "Například oprava spotřeby paliva může změnit také výpočet emisí. Ověřte dopad na oba formuláře.",
+    rule: "Oprava spotřeby paliva může změnit výpočet emisí a údaje v obou formulářích.",
     duties: undefined, action: "Najděte potvrzení o podání, stav v ISPOP a případnou výzvu úřadu. U poplatkového přiznání ověřte postup s krajským úřadem. Hranici pro první řádné podání nepoužívejte k rozhodnutí, zda máte chybu opravit.",
     docs: "Původní potvrzení, opravené hodnoty, rozdíl ve výpočtu a případná lhůta ve výzvě.",
     offer: "Porovnáme podání s evidencí a pomůžeme s opravou.", sources: ["reporting", "feeGuide"]
@@ -76,7 +76,7 @@ const feeCases = {
     label: "Výpočet chybí nebo znám jen částku po snížení",
     title: "Nejdřív dopočítejte částku za celou provozovnu",
     rule: "Pokud Vám po snížení vyšlo například 42 000 Kč, stále potřebujete znát výši před snížením. Podle konečné částky nelze povinnost podat přiznání určit.",
-    detail: "Sečtěte poplatky za provozovnu před snížením a nevyměřením. Od 50 000 Kč včetně podejte řádné přiznání přes ISPOP do 31. března 2027."
+    detail: "Od součtu poplatků za provozovnu ve výši 50 000 Kč včetně před snížením a nevyměřením je potřeba podat řádné přiznání přes ISPOP do 31. března 2027."
   }
 };
 

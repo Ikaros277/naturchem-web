@@ -15,8 +15,8 @@
     "No reliable coating line limit determined",
     "Grenzwert der Beschichtungslinie noch unklar"
   ],
-  "Ověřte projektovanou spotřebu, použité látky a odvod emisí výduchy. Prověřte také případný emisní strop v rozhodnutí.": [
-    "Check design consumption, substances used and emission outlets. Look for an emission ceiling in the decision too.",
+  "Prověříme projektovanou spotřebu, použité látky a odvod emisí výduchy. Prověříme také případný emisní strop v rozhodnutí.": [
+    "We check design consumption, substances used and emission outlets. We also check the permit for any emission ceiling.",
     "Auslegungsverbrauch, verwendete Stoffe und Auslässe prüfen. Auch auf eine Emissionsobergrenze im Bescheid achten."
   ],
   "Zadaný malý plynový nebo potvrzený záložní zdroj odpovídá výjimce podle § 11 odst. 7. Zkontrolujte palivo, příkon a účel v dokumentaci.": [
@@ -43,9 +43,9 @@
     "Verify the 0.6 t/year threshold, outlet and any emission ceiling.",
     "Schwelle von 0,6 t/Jahr, Auslass und etwaige Emissionsobergrenze prüfen."
   ],
-  "Interval a způsob ověřte v povolení": [
-    "Check interval and method in the permit",
-    "Turnus und Verfahren in der Genehmigung prüfen"
+  "Interval a způsob určuje povolení": [
+    "Interval and method depend on the permit",
+    "Turnus und Verfahren laut Genehmigung"
   ],
   "Zadané odpovědi obsahují vlastní režim. Zkontrolujte látky, četnost a případné zjišťování výpočtem nebo kontinuálně. Vyhláškový výchozí interval zde neurčujeme. Pro limit stanovený pouze v povolení určuje § 3 odst. 7 způsob, podmínky a interval podle rozhodnutí krajského úřadu.": [
     "Your answers indicate individual conditions. Check pollutants, frequency and whether calculation or continuous measurement applies. We cannot assign a default interval. Where only the permit sets the limit, Section 3(7) refers to the regional authority decision for method, conditions and interval.",
@@ -131,9 +131,9 @@
     "Odour and dust control",
     "Geruchs- und Staubminderung"
   ],
-  "Bod 4.6 přílohy č. 8 stanoví technickou podmínku; tabulkové limity zde stanoví jen pro obalovny. Ověřte použitelné znění, technické možnosti zdroje a individuální podmínky.": [
-    "Annex 8 point 4.6 sets a technical requirement. Only asphalt mixing plants have table limits here. Check the applicable version, technical options and individual conditions.",
-    "Anlage 8 Nr. 4.6 enthält eine technische Vorgabe. Tabellenwerte gelten hier nur für Asphaltmischanlagen. Prüfen Sie die einschlägige Fassung, technische Möglichkeiten und individuelle Auflagen."
+  "Bod 4.6 přílohy č. 8 stanoví technickou podmínku; tabulkové limity zde stanoví jen pro obalovny. Prověříme použitelné znění, technické možnosti zdroje a individuální podmínky.": [
+    "Annex 8 point 4.6 sets a technical requirement. Only asphalt mixing plants have table limits here. We check the applicable version, technical options and individual conditions.",
+    "Anlage 8 Nr. 4.6 enthält eine technische Vorgabe. Tabellenwerte gelten hier nur für Asphaltmischanlagen. Wir prüfen die einschlägige Fassung, technische Möglichkeiten und individuelle Auflagen."
   ],
   "Zjišťujete tuto látku povinným pravidelným jednorázovým měřením?": [
     "Is this pollutant subject to mandatory periodic measurement?",

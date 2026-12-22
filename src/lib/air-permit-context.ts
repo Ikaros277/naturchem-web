@@ -61,14 +61,14 @@ export function firstPermitAction(source: AirCase, a: DutyAnswers): DutyCard | u
     id: "permitNext",
     label: "Další krok · Bez povolení",
     state: "review",
-    headline: !checkedScope ? "Nejdříve prověřte zařazení zdroje" :
+    headline: !checkedScope ? "Povolení závisí na zařazení zdroje" :
       a.stage === "new" ? "Připravte žádost o povolení provozu" : "Povolení provozu řešte s krajským úřadem",
     text: (!checkedScope ? "Zadaný kód je předběžný. " :
       a.stage === "new" ? "Podle zadaných údajů zdroj předběžně odpovídá příloze č. 2. " : "") +
       (a.stage === "new" ? "Pokud je zdroj vyjmenovaný, potřebujete povolení před jeho spuštěním. Zařazení a podmínky řeší krajský úřad." :
         "Pokud je zdroj vyjmenovaný, provoz vyžaduje povolení. S krajským úřadem projednejte zařazení a další postup."),
     items: [
-      { label: "Podklady", text: "Připravte popis činnosti, projektovanou kapacitu nebo příkon, výduchy a informace o souvisejících technologiích." },
+      { label: "Podklady", text: "Při posouzení zohledníme činnost, projektovanou kapacitu nebo příkon, výduchy a související technologie." },
       ...(isProjectCase(source, a) && !showProjectRules(source, a) ? [{ label: "Datum plánovaného spuštění",
         text: "Úplný přehled zpracovaných pravidel máme pro období od " + formatAirDate(airRegulationVersion.checkedOn) +
           " do " + formatAirDate(airRegulationVersion.reviewThrough) +
@@ -81,8 +81,8 @@ export function firstPermitAction(source: AirCase, a: DutyAnswers): DutyCard | u
     id: "permitNext",
     label: "Další krok · Stav povolení neznámý",
     state: "review",
-    headline: "Zjistěte, zda je zdroj povolený",
-    text: "Ověřte, zda je pro tento zdroj vydané platné povolení provozu nebo integrované povolení. Pokud žádný doklad nemáte, projednejte zařazení a další postup s krajským úřadem.",
+    headline: "Stav povolení zdroje není znám",
+    text: "Rozhoduje, zda zdroj pokrývá platné povolení provozu nebo integrované povolení. Pokud doklad chybí, pomůžeme Vám připravit podklady pro jednání s krajským úřadem.",
     sources: ["lawClassificationDecision", "lawPermit", "lawListedPermit"]
   };
 }

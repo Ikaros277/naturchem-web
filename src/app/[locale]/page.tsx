@@ -109,7 +109,7 @@ export default async function Home({ params }: Props) {
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
                 <h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji</h3>
-                <p>Měříme a zpracováváme studie v celém kraji. Za měřením vyjíždíme i do dalších regionů ČR.</p>
+                <p><a href={link("/jihocesky-kraj")}>Měříme a zpracováváme studie v celém kraji.</a> Vyjíždíme po celé ČR.</p>
                 <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>Měření hluku v Českých Budějovicích</a>
               </div>
               <a className={styles.labLocation} href={link("/kontakt")}>
@@ -125,7 +125,11 @@ export default async function Home({ params }: Props) {
                 </span>
               </a>
             </aside>
-          ) : null}
+          ) : (
+            <a className={styles.textLink} href={link("/jihocesky-kraj")}>
+              {locale === "de" ? "Messungen und Studien in Südböhmen" : "Measurements and studies in South Bohemia"}
+            </a>
+          )}
         </div>
       </section>
 

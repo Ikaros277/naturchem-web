@@ -1,0 +1,109 @@
+"use client";
+
+import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import Link from "next/link";
+import type { Locale } from "@/lib/i18n/locales";
+import { localizeHref } from "@/lib/i18n/navigation";
+import { CONTACT_FORM_ID } from "@/lib/contact-url";
+import type { ContactServiceOption } from "@/lib/contact-services";
+import s from "./region.module.css";
+
+// Schematic dispatch area, not client locations. Coordinates are percentages.
+const districts = [
+  ["České Budějovice", 50, 58], ["Český Krumlov", 42, 84], ["Jindřichův Hradec", 82, 40],
+  ["Písek", 33, 18], ["Prachatice", 15, 60], ["Strakonice", 15, 36], ["Tábor", 59, 14]
+] as const;
+
+const options: [ContactServiceOption, string, string, string][] = [
+  ["Měření pracovního prostředí", "Pracovní prostředí", "Workplace exposure", "Arbeitsplatz"],
+  ["Kolaudační měření", "Kolaudace", "Occupancy approval", "Bauabnahme"],
+  ["Měření hluku a akustika", "Měření hluku", "Noise measurement", "Lärmmessung"],
+  ["Měření vibrací", "Vibrace", "Vibration", "Vibrationen"],
+  ["Měření osvětlení", "Osvětlení", "Lighting", "Beleuchtung"],
+  ["Měření mikroklimatu", "Mikroklima", "Thermal conditions", "Raumklima"],
+  ["Hlukové studie", "Hluková studie", "Noise study", "Schallgutachten"],
+  ["Rozptylové studie", "Rozptylová studie", "Air dispersion study", "Ausbreitungsrechnung"],
+  ["Výpočty osvětlení", "Výpočty osvětlení", "Lighting calculations", "Lichtberechnung"],
+  ["Technické přílohy pro investory", "Přílohy k EIA", "EIA studies", "UVP-Fachbeiträge"]
+];
+const serviceIds = options.map(([key]) => key);
+
+const EnquiryLink = createContext<((service?: ContactServiceOption) => string) | null>(null);
+
+export function ProjectEnquiry({ service, children }: { service: ContactServiceOption; children: ReactNode }) {
+  const href = useContext(EnquiryLink);
+  if (!href) throw new Error("ProjectEnquiry requires DistrictEnquiry");
+  return <Link prefetch={false} className={s.projectLink} href={href(service)}>{children}</Link>;
+}
+
+export function DistrictEnquiry({ locale, children }: { locale: Locale; children: ReactNode }) {
+  const [{ district, selected }, setChoice] = useState<{ district: string; selected: ContactServiceOption[] }>({ district: "", selected: [] });
+  const t = (cs: string, en: string, de: string) => ({ cs, en, de })[locale];
+  // Keep the checkboxes, summary and link in sync when returning from Contact.
+  // Only selection indices go into this history entry, never contact data.
+  function choose(area: string, services: ContactServiceOption[]) {
+    const regionSelection = { area: districts.findIndex(([name]) => name === area), ids: services.map(key => serviceIds.indexOf(key)) };
+    window.history.replaceState({ ...window.history.state, regionSelection }, "");
+    setChoice({ district: area, selected: services });
+  }
+  useEffect(() => {
+    const restore = () => {
+      const saved = window.history.state?.regionSelection;
+      if (!Array.isArray(saved?.ids)) return;
+      setChoice({
+        district: districts[saved.area]?.[0] ?? "",
+        selected: saved.ids.filter((id: number) => Number.isInteger(id) && serviceIds[id]).map((id: number) => serviceIds[id])
+      });
+    };
+    const frame = requestAnimationFrame(restore);
+    window.addEventListener("pageshow", restore);
+    return () => { cancelAnimationFrame(frame); window.removeEventListener("pageshow", restore); };
+  }, []);
+  const location = district ? t("Okres ", "District: ", "Bezirk: ") + district : t("Jihočeský kraj", "South Bohemia", "Südböhmen");
+  function enquiryHref(service?: ContactServiceOption) {
+    const services = service ? [service, ...selected.filter(item => item !== service)] : selected;
+    const params = new URLSearchParams();
+    if (services.length) params.set("service", services[0]);
+    if (services.length > 1) params.set("services", services.slice(1).join(","));
+    params.set("message", location + "\n" + t("Obec a popis zakázky:", "Town and project details:", "Ort und Projektbeschreibung:"));
+    return localizeHref("/kontakt?" + params.toString() + "#" + CONTACT_FORM_ID, locale);
+  }
+  return (
+    <>
+      <section className={s.planner} id="poptavka" aria-labelledby="region-inquiry">
+        <div className={s.area}>
+          <h2 id="region-inquiry">{t("Kde je Váš provoz nebo stavba?", "Where is your site?", "Wo liegt Ihr Standort?")}</h2>
+          <p>{t("Vyberte okres zakázky. Vyjíždíme i do okolních obcí.", "Select the district. We also visit surrounding villages.", "Wählen Sie den Bezirk. Wir kommen auch in die umliegenden Gemeinden.")}</p>
+          <div className={s.map} role="group" aria-label={t("Okres zakázky", "Project district", "Bezirk des Projekts")}>
+            <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+              {districts.slice(1).map(([name, x, y]) =>
+                <path key={name} d={`M50 58 Q ${(x + 50) / 2 + 5} ${(y + 58) / 2 - 7} ${x} ${y}`}
+                  fill="none" stroke={district === name ? "#ffc569" : "#71adad"} strokeWidth=".42" strokeDasharray="1.4 1" />
+              )}
+            </svg>
+            {districts.map(([name, x, y]) => (
+              <button type="button" key={name} style={{left:x+"%",top:y+"%"}} aria-pressed={district === name}
+                onClick={() => choose(district === name ? "" : name, selected)}>{name}</button>
+            ))}
+          </div>
+        </div>
+        <div className={s.request}>
+          <h3>{t("Co do poptávky zahrneme?", "What would you like to request?", "Welche Leistungen benötigen Sie?")}</h3>
+          <p>{t("Můžete vybrat více služeb, nebo nám rovnou popsat situaci.", "Select several services or describe your situation in the form.", "Wählen Sie mehrere Leistungen oder beschreiben Sie Ihr Anliegen direkt im Formular.")}</p>
+          <div className={s.options}>
+            {options.map(([id, cs, en, de]) => (
+              <label key={id}><input type="checkbox" autoComplete="off" checked={selected.includes(id)}
+                onChange={() => choose(district, selected.includes(id) ? selected.filter(v => v !== id) : [...selected, id])} />
+                {t(cs, en, de)}</label>
+            ))}
+          </div>
+          <p aria-live="polite">{location}. {t("Vybrané služby", "Selected services", "Ausgewählte Leistungen")}: {selected.length}</p>
+          <Link prefetch={false} className={s.cta} href={enquiryHref()}>
+            {t("Pokračovat k formuláři", "Continue to enquiry", "Zum Anfrageformular")}
+          </Link>
+        </div>
+      </section>
+      <EnquiryLink.Provider value={enquiryHref}>{children}</EnquiryLink.Provider>
+    </>
+  );
+}

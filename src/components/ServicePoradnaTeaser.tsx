@@ -190,6 +190,11 @@ export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Pro
         </a>
       ))}
       {example && <a href={localizeHref(`/typicke-zakazky/${example}`, locale)}>{exampleLabel[locale]}</a>}
+      {["sluzby/hlukove-studie", "sluzby/rozptylove-studie", "sluzby/pracovni-prostredi", "mereni-pro-kolaudaci"].includes(serviceSlug) && (
+        <a href={localizeHref("/jihocesky-kraj", locale)}>
+          {locale === "cs" ? "Měření a studie v jižních Čechách" : locale === "de" ? "Messungen und Studien in Südböhmen" : "Measurements and studies in South Bohemia"}
+        </a>
+      )}
     </nav>
   );
 }

@@ -14,6 +14,7 @@ const revisedCzechLandings = new Map([
 ]);
 
 export function getPageContentRevision(route: string, locale: Locale): Date | undefined {
+  if (route === "/jihocesky-kraj") return new Date("2026-12-23T00:00:00.000Z");
   if (route === "/sluzby/vypocty-osvetleni") return new Date("2026-12-20T00:00:00.000Z");
   if (route === "/akreditace-autorizace-dokumenty") return new Date(SOUTH_BOHEMIA_EVIDENCE_REVISION);
   const landingRevision = locale === "cs" ? revisedCzechLandings.get(route) : undefined;

@@ -55,6 +55,7 @@ const routes = [
   "/o-spolecnosti-naturchem",
   "/proc-naturchem",
   "/reference",
+  "/jihocesky-kraj",
   "/typicke-zakazky",
   "/provozy-a-technologie",
   "/provozy-a-technologie/lakovny",

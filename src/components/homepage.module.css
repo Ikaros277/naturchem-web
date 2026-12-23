@@ -18,6 +18,7 @@
 .regionalLab > div { padding: clamp(18px, 2.5vw, 32px) 20px 12px clamp(18px, 2.5vw, 32px); }
 .regionalLab h3 { margin: 0; color: var(--home-ink); font-size: clamp(22px, 2vw, 27px); line-height: 1.18; letter-spacing: -.02em; }
 .regionalLab p { margin: 8px 0 2px; color: #355565; font-size: 16px; max-width: 57ch; line-height: 1.45; }
+.regionalLab p a { color: var(--home-green); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
 .labLocation { display: flex; align-items: center; gap: 14px; padding-right: 22px; color: var(--home-ink); text-decoration: none; line-height: 1.32; background: #d3ebe452; }
 .labLocation svg { width: 43%; max-width: 232px; color: #80b4a8; }
 .labLocation strong { display: block; font-size: 18px; text-wrap: balance; }

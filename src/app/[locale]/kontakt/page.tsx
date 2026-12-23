@@ -161,6 +161,11 @@ export default async function Page({ params }: PageProps) {
                     <span>
                       {office.street}, {office.postalCode} {office.city}
                     </span>
+                    {office.city === company.labAddress.city && (
+                      <a href={link("/jihocesky-kraj")}>
+                        {locale === "cs" ? "Měření a studie v Jihočeském kraji" : locale === "de" ? "Messungen und Studien in Südböhmen" : "Measurements and studies in South Bohemia"}
+                      </a>
+                    )}
                     {locale === "cs" && localNoisePages[office.city] && (
                       <a href={localNoisePages[office.city]}>
                         Měření hluku – {office.city === "Praha 5" ? "Praha" : office.city}

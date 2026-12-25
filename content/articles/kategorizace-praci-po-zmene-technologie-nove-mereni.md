@@ -26,7 +26,7 @@ Včasné posouzení změny umožní připravit podklady a případná opatření
 | --- | --- |
 | Nová barva, lepidlo nebo čistič | Druhy chemických látek a jejich nebezpečnost |
 | Jiný materiál při svařování či broušení | Složení aerosolu nebo prachu |
-| Nový stroj nebo uspořádání haly | Hluk, vibrace a expozici okolních pracovníků |
+| Nový stroj nebo uspořádání haly | Hluk, [vibrace](/sluzby/mereni-vibraci/) a expozici okolních pracovníků |
 | Úprava odsávání | Koncentrace látek a proudění vzduchu |
 | Delší směny nebo více jízd VZV | Dobu expozice |
 | Vyhřívaná nebo chlazená technologie | Tepelnou či chladovou zátěž |

@@ -152,6 +152,18 @@ for (const lang of ["cs", "en", "de"]) {
   for (const [slug, choice] of Object.entries(expected)) check(lang, "sluzby", slug, choice, 2);
   for (const slug of pages) {
     const html = fs.readFileSync(path.join(folder, "sluzby", slug + ".html"), "utf8");
+    const related = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .map(match => JSON.parse(match[1])).find(schema => schema["@type"] === "ItemList");
+    assert.ok(related, lang + "/" + slug + ": missing related list");
+    const urls = related.itemListElement.map(row => new URL(row.url).pathname);
+    const prefix = lang === "cs" ? "" : "/" + lang;
+    assert.ok(urls.some(url => url.startsWith(prefix + "/provozy-a-technologie/")), lang + "/" + slug + ": missing industry links");
+    if (slug === "mereni-vibraci") {
+      for (const target of ["/sluzby/pracovni-prostredi/", "/sluzby/mereni-hluku/", "/provozy-a-technologie/drevozpracujici/"]) {
+        assert.ok(urls.includes(prefix + target), lang + ": vibration link " + target);
+      }
+      assert.ok(!urls.includes(prefix + "/sluzby/mereni-emisi/"), "Unrelated emissions fallback");
+    }
     const panel = html.match(/<aside\b[^>]*id="podklady"[^>]*>[\s\S]*?<\/aside>/)?.[0];
     assert.ok(panel, lang + "/" + slug + ": missing inquiry panel");
     if (lang === "cs") {
@@ -201,4 +213,17 @@ for (const lang of ["cs", "en", "de"]) {
   }
 }
 for (const [slug, choice] of Object.entries(articles)) check("cs", "poradna", slug, choice, 1);
+const vibrationArticles = [
+  "automotive-provoz-co-se-typicky-meri-a-posuzuje",
+  "kategorizace-praci-jake-mereni-je-potreba-jako-podklad",
+  "kategorizace-praci-po-zmene-technologie-nove-mereni",
+  "mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs",
+  "kolaudace-vyrobni-haly-provozovny-khs-mereni",
+  "vyzva-khs-mereni-pracovniho-prostredi",
+];
+for (const slug of vibrationArticles) {
+  const html = fs.readFileSync(path.join(root, ".next/server/app/cs/poradna", slug + ".html"), "utf8");
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.match(main, /<a\b[^>]*href="\/sluzby\/mereni-vibraci\/"[^>]*>vibrac[iíe]/i, slug);
+}
 console.log("PASS inquiry links: 27 services and 10 sectors × 3 locales × 2 buttons and", Object.keys(articles).length, "Czech advisory articles");

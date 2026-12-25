@@ -9,8 +9,7 @@ import { serviceEnquiry } from "@/lib/i18n/service-enquiry";
 import type { Locale } from "@/lib/i18n/locales";
 import { getSeoLandingsForService } from "@/lib/seo-landing-service-links";
 import { contactUrl } from "@/lib/contact-url";
-import { relatedSectorsForService } from "@/lib/service-sector-links";
-import { getServiceCategoryFromHref } from "@/lib/service-categories";
+import { companionServices, relatedSectorsForService } from "@/lib/service-sector-links";
 import { buildFaqPageJsonLd } from "@/lib/faq-jsonld";
 import { stripInlineMarkdown } from "@/lib/plain-text";
 import { company, siteUrl } from "@/lib/site";
@@ -63,10 +62,7 @@ export async function ServicePage(props: ServicePageProps) {
   const commercialIntent = locale === "cs" ? getServiceCommercialIntent(bareSlug) : undefined;
   const inquiryIntent = locale === "cs" ? getServiceInquiryIntent(bareSlug) : undefined;
   const serviceMeta = services.find((s) => s.href === `/${props.slug}`);
-  const category = getServiceCategoryFromHref(`/${props.slug}`);
-  const relatedServices = services
-    .filter((s) => s.href !== `/${props.slug}` && getServiceCategoryFromHref(s.href) === category)
-    .slice(0, 2);
+  const relatedServices = services.filter((s) => companionServices[bareSlug]?.includes(s.href));
   // A translation must never become the ID of an enquiry option.
   const contactServiceValue = serviceMeta?.contactService || props.contactService || props.title;
   const contactCta = (locale === "cs" ? inquiryLabels[bareSlug] : undefined)

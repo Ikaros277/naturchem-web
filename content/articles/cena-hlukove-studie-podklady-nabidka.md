@@ -1,7 +1,7 @@
 ---
 title: "Cena hlukové studie: orientační rozpětí"
 slug: cena-hlukove-studie-podklady-nabidka
-excerpt: "Orientační ceny hlukových studií bez DPH podle rozsahu, od posouzení jednoho zařízení po výrobní areál. Jaké podklady pomohou ke konkrétní nabídce."
+excerpt: "Hluková studie malého rozsahu vychází orientačně na 5 000–15 000 Kč bez DPH. U výrobního areálu cenu ovlivňuje počet zdrojů hluku, doprava i noční provoz."
 author: NATURCHEM
 status: published
 publishedAt: "2026-11-02"
@@ -10,7 +10,7 @@ topic: "Hluk a vibrace"
 heroImage: /uploads/poradna-2026/hlukova-studie-cena.webp
 ---
 
-Cena hlukové studie u nás začíná orientačně na **5 000 Kč bez DPH**. U výrobního areálu s více technologiemi a obslužnou dopravou může dosáhnout vyšších desítek tisíc korun.
+U jedné venkovní jednotky nás zajímá, kam ji chcete umístit a jaké údaje o hluku uvádí výrobce. U výrobního areálu počítáme třeba se souběhem několika zařízení a s příjezdy nákladních aut. Cena studie takového areálu může dosáhnout vyšších desítek tisíc korun bez DPH.
 
 ## Co ovlivňuje cenu
 

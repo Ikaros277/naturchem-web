@@ -30,7 +30,7 @@ Při kombinované práci mohou být relevantní oba druhy vibrací. Hodnotí se 
 
 Hodnocení rizika, limity a opatření upravuje nařízení vlády č. 272/2011 Sb. Zaměstnavatel vychází z údajů o zařízení a skutečných podmínek používání. Podle situace se provádí měření. Katalogový údaj pomáhá při posouzení, ale popisuje podmínky, za kterých byl stanoven.
 
-Výsledky mohou být podkladem pro kategorizaci prací. Ta vychází ze zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Kategorie se vztahuje ke konkrétní práci a její expozici.
+Výsledky mohou být podkladem pro [kategorizaci prací](/mereni-pracovniho-prostredi-kategorizace-praci/). Ta vychází ze zákona č. 258/2000 Sb. a vyhlášky č. 432/2003 Sb. Kategorie se vztahuje ke konkrétní práci a její expozici.
 
 ## Kdy je vhodné hodnocení přezkoumat
 
@@ -42,7 +42,9 @@ Výsledky mohou být podkladem pro kategorizaci prací. Ta vychází ze zákona 
 
 **Potíže zaměstnanců.** Vedle pracovních podmínek je potřeba řešit zdravotní stránku s poskytovatelem pracovnělékařských služeb.
 
-*Údržbář část směny brousí ruční bruskou a později řídí vozík.* Pro první práci se posuzuje přenos do rukou, pro jízdu vibrace působící na celé tělo. U brusky je důležitá doba skutečné práce s nástrojem. U vozíku záleží také na povrchu tras a stavu stroje. Nepřenášejte výsledek z jedné z těchto činností na druhou; laboratoři popište obě.
+## Vibrace v kovovýrobě v Jihočeském kraji
+
+V roce 2025 jsme v [jihočeské kovovýrobě](/reference/#reference-kovovyroba-vibrace) měřili vibrace přenášené na ruce při práci s motorovým nářadím. Měření se týkalo pěti pracovních pozic. Popis činností a výsledky měření jsme zpracovali do protokolu pro kategorizaci prací.
 
 ## Jak lze expozici omezit
 

@@ -12,7 +12,7 @@ topic: "Emise"
 updatedAt: "2026-11-19"
 ---
 
-Autorizované měření emisí ověřuje znečišťování ovzduší ze stacionárního zdroje. Provozovatel potřebuje vědět, kdy má měření provést a jaké součinnosti zajistit. Samotný odborný měřicí postup provádí autorizovaná osoba.
+Kdy má zařízení při měření běžet a kdo ohlásí termín? Tyto dvě otázky si vyjasněte s [autorizovanou osobou](/autorizovana-osoba-mereni-emisi/) už při domlouvání měření. U lakovny může termín záviset třeba na tom, ve které dny se lakují konkrétní díly.
 
 ## Z čeho povinnost vychází
 
@@ -53,7 +53,7 @@ Na starším protokolu porovnejte označení zdroje a výduchu se současnou sku
 
 ## Objednání autorizovaného měření
 
-K objednávce přiložte povolení provozu a popište změny od posledního měření. Domluvíme s Vámi, v jakém režimu má zařízení během zkoušky pracovat a jak připravit měřicí místo pro [autorizované měření emisí](/autorizovana-osoba-mereni-emisi/).
+K objednávce přiložte povolení provozu a popište změny od posledního měření. Domluvíme s Vámi, v jakém režimu má zařízení během zkoušky pracovat a jak připravit měřicí místo pro [autorizované měření emisí](/sluzby/mereni-emisi/).
 
 [Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 

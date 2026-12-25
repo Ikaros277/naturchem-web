@@ -73,6 +73,19 @@ const { resolveGuide } = load(path.join(guideFolder, "period"));
 const { customerScreen } = load(path.join(guideFolder, "customer-menu"));
 const { intlStep } = load(path.join(guideFolder, "intl-step"));
 const guideTargets = {
+  "sluzby/mereni-osvetleni": "prace",
+  "sluzby/mereni-diisokyanatu": "prace/ovzdusi/iso",
+  "sluzby/provozni-rady": "emise/povoleni/rad",
+  "sluzby/odborne-posudky": "emise/povoleni",
+  "sluzby/ippc-integrovana-povoleni": "emise/povoleni/ippc",
+  "sluzby/ghg-overovani": "emise/hlaseni/ghg",
+  "sluzby/bezpecnostni-listy": "chemie/list",
+  "sluzby/skoleni-chemicke-legislativy": "chemie",
+  "sluzby/vypocty-osvetleni": "projekt",
+  "sluzby/akusticke-posudky": "projekt/hlukProjekt",
+  "sluzby/modelove-vypocty": "projekt/studie",
+  "sluzby/imisni-dopady": "projekt/studie",
+  "sluzby/technicke-prilohy": "projekt/studie",
   "sluzby/pracovni-prostredi": "prace",
   "sluzby/mereni-vibraci": "prace/vibrace",
   "sluzby/mereni-mikroklimatu": "prace/teplo",
@@ -139,6 +152,14 @@ for (const lang of ["cs", "en", "de"]) {
   for (const [slug, choice] of Object.entries(expected)) check(lang, "sluzby", slug, choice, 2);
   for (const slug of pages) {
     const html = fs.readFileSync(path.join(folder, "sluzby", slug + ".html"), "utf8");
+    const panel = html.match(/<aside\b[^>]*id="podklady"[^>]*>[\s\S]*?<\/aside>/)?.[0];
+    assert.ok(panel, lang + "/" + slug + ": missing inquiry panel");
+    if (lang === "cs") {
+      assert.equal((panel.match(/data-service-quote-basis/g) ?? []).length, 1, slug);
+      assert.match(panel.split("<details")[0], /data-service-quote-basis[^>]*>[^<]+<\/p>/, slug);
+      assert.match(panel, /<details\b[^>]*><summary>Co se k nabídce ještě hodí<\/summary>[\s\S]+?<\/details>/, slug);
+      assert.match(panel.split("</details>").at(-1), /href="\/kontakt\/[^"]*#poptavkovy-formular"/, slug);
+    } else assert.doesNotMatch(panel, /Co se k nabídce ještě hodí/, lang + "/" + slug);
     for (const [, anchor] of html.matchAll(/href="[^"]*\/jihocesky-kraj\/#([\w-]+)"/g)) {
       assert.ok(regional.includes('id="' + anchor + '"'), lang + ": missing regional destination " + anchor);
     }

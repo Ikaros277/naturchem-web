@@ -16,7 +16,7 @@ import { stripInlineMarkdown } from "@/lib/plain-text";
 import { company, siteUrl } from "@/lib/site";
 import type { FaqItem } from "@/lib/faq";
 import { getCzechServiceSearchSupport } from "@/lib/service-search-support";
-import { getServiceCommercialIntent, getServiceInquiryIntent } from "@/lib/service-commercial-intent";
+import { getServiceCommercialIntent, getServiceInquiryIntent, getServiceQuoteBasis } from "@/lib/service-commercial-intent";
 
 const inquiryLabels: Record<string, string> = {
   "eia-posudky-poradenstvi": "Poptat koordinaci podkladů",
@@ -180,7 +180,7 @@ export async function ServicePage(props: ServicePageProps) {
         : undefined}
       evidence={searchSupport?.evidence}
       commercialIntent={commercialIntent}
-      quoteBasis={inquiryIntent?.quoteBasis}
+      quoteBasis={locale === "cs" ? getServiceQuoteBasis(bareSlug) : undefined}
       quoteGuide={inquiryIntent?.quoteGuide}
       relatedItems={mergedRelated}
       schemas={<>

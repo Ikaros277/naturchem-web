@@ -4,7 +4,7 @@ export type SectorDetailPageData = {
   title: string;
   slug: string;
   intro: string;
-  typicalProblems: string[];
+  typicalProblems: (string | { before: string; label: string; href: string })[];
   relatedServices: { title: string; href: string }[];
   docs: string[];
   process: string[];
@@ -71,10 +71,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "V lakovně měříme emise z výduchů a podle zadání také expozici zaměstnanců při práci. Rozsah stanovíme podle technologie, provozního řádu a požadavku úřadu.",
     typicalProblems: [
-      "kolísání emisí podle režimu nanášení a vytvrzování",
-      "nedostatečné nebo nerovnoměrné odsávání",
-      "chybějící návaznost na provozní řád a požadavky KÚ/ČIŽP",
-      "neúplné podklady k používaným rozpouštědlům a směsím"
+      "kolísání emisí při nanášení a vytvrzování nátěru",
+      "odsávání jednotlivých pracovišť",
+      { before: "změna filtrace nebo linky: ", label: "provozní řád lakovny", href: "/sluzby/provozni-rady" },
+      "údaje o rozpouštědlech a směsích"
     ],
     docs: [
       "technické a bezpečnostní listy používaných nátěrových hmot",
@@ -123,10 +123,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Podle Vašeho povolení a provozního řádu domluvíme výkon kotle při měření. Změříme emise a výsledky předáme v protokolu.",
     typicalProblems: [
-      "měření v nereprezentativním výkonovém režimu",
-      "nejasný rozsah složek podle rozhodnutí úřadu",
-      "nedostatečný popis měřicího místa a provozních podmínek",
-      "změny paliva bez aktualizace návazných podkladů"
+      "výkon kotle při měření emisí",
+      "látky uvedené v rozhodnutí úřadu",
+      "měřicí místo a přístup ke komínu",
+      { before: "přechod na jiné palivo: ", label: "změna povolení provozu", href: "/sluzby/povoleni-provozu" }
     ],
     docs: [
       "rozhodnutí o provozu zdroje a provozní řád",
@@ -175,10 +175,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Ve svařovně potřebujete podklad pro kategorizaci prací nebo návrh odsávání? Změříme expozici, hluk a navrhneme praktická opatření.",
     typicalProblems: [
-      "neúplný přehled používaných materiálů a přídavných látek",
-      "kolísání expozice podle typu svařování a směnnosti",
-      "nedostatečné lokální odsávání v reálném režimu výroby",
-      "chybějící propojení výsledků s BOZP a požadavky KHS"
+      "základní materiál a přídavné látky",
+      "rozdíly v expozici mezi pracovišti a směnami",
+      "místní odsávání při svařování",
+      { before: "broušení a příprava materiálu: ", label: "měření vibrací na ruce", href: "/sluzby/mereni-vibraci" }
     ],
     docs: [
       "popis pracovních operací a směnnosti",
@@ -227,10 +227,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "U pecních zdrojů záleží na režimu měření i na měřicím místě. Emise, rozptyl a provozní dokumentaci připravíme pro sklářský provoz.",
     typicalProblems: [
-      "nestabilní nebo cyklický provoz pecí během měření",
-      "omezená dostupnost měřicích míst",
-      "nejasná návaznost mezi výsledky měření a provozní dokumentací",
-      "podcenění vazby na filtrační a odlučovací zařízení"
+      "provozní cyklus pece během měření",
+      "přístup k měřicím místům",
+      { before: "údaje o zdrojích a výsledcích měření: ", label: "evidence a hlášení ISPOP", href: "/sluzby/ispop" },
+      "provoz filtrace a odlučovačů"
     ],
     docs: [
       "technický popis pece a navazující technologie",
@@ -279,10 +279,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Měníte kapacitu areálu nebo řešíte EIA u odpadů a recyklace? Spojíme hluk, prašnost, dopravu a rozptyl do jednoho podkladu pro řízení.",
     typicalProblems: [
-      "kapacitní změny bez včasné aktualizace odborných podkladů",
-      "kombinace technologického hluku a dopravní zátěže",
-      "prašnost v areálu i v okolí zástavby",
-      "nejasná návaznost na EIA a navazující povolovací procesy"
+      { before: "plánované zvýšení kapacity: ", label: "podklady pro zjišťovací řízení EIA", href: "/sluzby/zjistovaci-rizeni-eia" },
+      "hluk drtičů, třídičů a nákladních aut",
+      "prašnost v areálu a u okolní zástavby",
+      "návaznost studií na povolování provozu"
     ],
     docs: [
       "situace areálu a okolní zástavby",
@@ -331,10 +331,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Potřebujete hlukovou studii před instalací, nebo měření po spuštění? Posoudíme tepelné čerpadlo či VZT v denním i nočním provozu a doporučíme vhodný postup.",
     typicalProblems: [
-      "nevhodné umístění venkovní jednotky vůči zástavbě",
-      "podcenění nočního režimu provozu",
-      "nejasný rozdíl mezi verifikačním měřením a studií",
-      "neúčinná opatření bez analýzy dominantního zdroje"
+      { before: "výběr místa pro venkovní jednotku: ", label: "hluková studie před montáží", href: "/sluzby/hlukove-studie" },
+      "provoz jednotky v noci",
+      { before: "hluk po spuštění: ", label: "měření hluku v okolí", href: "/sluzby/mereni-hluku" },
+      { before: "hluk ze strojovny uvnitř budovy: ", label: "akustický posudek", href: "/sluzby/akusticke-posudky" }
     ],
     docs: [
       "technické listy tepelného čerpadla / VZT",
@@ -383,10 +383,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Pro novou bioplynovou stanici i přechod na biometan zpracujeme hlukovou a rozptylovou studii. V obou studiích vyjdeme ze stejných údajů o provozu a dopravě.",
     typicalProblems: [
-      "opožděné řešení rozptylu a hluku až po připomínkách úřadu",
-      "neúplné vstupy o provozních režimech technologie",
-      "podcenění dopravních scénářů",
-      "chybějící variantní technické posouzení"
+      "hluk zařízení a rozptyl emisí v okolí",
+      { before: "kotel a další zdroje v areálu: ", label: "autorizované měření emisí", href: "/sluzby/mereni-emisi" },
+      "četnost jízd a trasy svozu",
+      "porovnání variant umístění technologie"
     ],
     docs: [
       "technologické schéma a kapacity zařízení",
@@ -435,10 +435,10 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Řešíte emise, hluk nebo pracoviště na farmě či v sušárně? Měření a posudky připravíme pro provozovatele i krajský úřad a KHS.",
     typicalProblems: [
-      "nejasný rozsah měření při změně technologie nebo kapacity",
-      "souběh požadavků na emise, pracovní prostředí a pachové látky",
-      "nedostatečná dokumentace provozních režimů a zdrojů",
-      "termínový tlak před kontrolou nebo podáním podkladů úřadu"
+      "rozsah měření po změně technologie nebo kapacity",
+      "emise, pracovní prostředí a pachové látky",
+      { before: "popis provozu zdroje: ", label: "aktualizace provozního řádu", href: "/sluzby/provozni-rady" },
+      "podklady pro kontrolu nebo jednání s úřadem"
     ],
     docs: [
       "popis technologie, stájí, sušáren nebo potravinářské linky",
@@ -487,10 +487,11 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "V pilách a truhlárnách jde o prašnost, TZL i kotel na biomasu. Zajistíme měření a podklady pro KHS, krajský úřad i povolování.",
     typicalProblems: [
-      "měření emisí ze spalování biomasy a technologických výduchů",
-      "prašnost u drticích linek a odsávacích systémů",
-      "hluk provozu a dopravy v areálu",
-      "aktualizace povolení a provozní dokumentace"
+      "emise ze spalování biomasy a technologických výduchů",
+      "prašnost u drticích linek a odsávání",
+      { before: "práce s ruční bruskou: ", label: "měření vibrací na pracovišti", href: "/sluzby/mereni-vibraci" },
+      { before: "změna odsávání a filtrace: ", label: "podklady pro povolení provozu", href: "/sluzby/povoleni-provozu" },
+      "hluk výroby a dopravy v areálu"
     ],
     docs: [
       "popis technologie, paliva a provozního režimu",
@@ -542,9 +543,9 @@ export const sectorPages: Record<string, SectorPageData> = {
     intro:
       "Ve výrobě automobilových dílů měříme hluk, vibrace a mikroklima u linek. U lakování a lepení rozlišíme expozici zaměstnanců a emise z výduchů.",
     typicalProblems: [
-      "měření emisí z technologií a lakoven v areálu",
+      "emise z technologií a lakoven v areálu",
       "kategorizace prací a expozice chemickým látkám",
-      "hluk výrobních linek a logistiky",
+      { before: "nová linka a změny dopravy: ", label: "hluková studie pro výrobní areál", href: "/sluzby/hlukove-studie" },
       "požadavky investora nebo úřadu při změně provozu"
     ],
     docs: [

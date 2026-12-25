@@ -5,6 +5,13 @@ import { dutyGuidePath } from "./duty-guide-path";
 // These fragments identify questions, never calculated results or a filing year.
 // Only skip choices the visitor already made by picking this service.
 const topics = {
+  isocyanates: ["prace/ovzdusi/iso", "Posoudit expozici při práci s diisokyanáty", "Check exposure at work with diisocyanates", "Exposition bei der Arbeit mit Diisocyanaten prüfen"],
+  rules: ["emise/povoleni/rad", "Nový provozní řád, nebo aktualizace?", "New or revised operating rules?", "Neue oder geänderte Betriebsordnung?"],
+  ippc: ["emise/povoleni/ippc", "Upřesnit postup u integrovaného povolení", "Check the next step for an integrated permit", "Nächster Schritt bei der integrierten Genehmigung"],
+  footprint: ["emise/hlaseni/ghg", "Ujasnit požadavek odběratele na uhlíkovou stopu", "Clarify a customer’s carbon footprint request", "Anfrage zum CO₂-Fußabdruck einordnen"],
+  sds: ["chemie/list", "Jak postupovat s bezpečnostním listem", "Check your role regarding safety data sheets", "Aufgaben rund um das Sicherheitsdatenblatt klären"],
+  project: ["projekt", "Vybrat podklady pro projekt", "Choose the documents for your project", "Unterlagen für das Vorhaben auswählen"],
+  studies: ["projekt/studie", "Vybrat studii nebo dílčí výpočet", "Choose a study or a calculation", "Gutachten oder Einzelberechnung auswählen"],
   workplace: ["prace", "Vybrat měření na pracovišti", "Choose workplace measurements", "Messungen am Arbeitsplatz auswählen"],
   category: ["prace/kategorie/kategorieVic", "Upřesnit postup při kategorizaci prací", "Check how to classify a job", "Tätigkeit in Tschechien einstufen"],
   vibration: ["prace/vibrace", "Rozlišit druh vibrací při práci", "Identify workplace vibration exposure", "Vibrationsart am Arbeitsplatz bestimmen"],
@@ -21,6 +28,19 @@ const topics = {
 } as const;
 
 const byService: Record<string, keyof typeof topics> = {
+  "sluzby/mereni-osvetleni": "workplace",
+  "sluzby/mereni-diisokyanatu": "isocyanates",
+  "sluzby/provozni-rady": "rules",
+  "sluzby/odborne-posudky": "permit",
+  "sluzby/ippc-integrovana-povoleni": "ippc",
+  "sluzby/ghg-overovani": "footprint",
+  "sluzby/bezpecnostni-listy": "sds",
+  "sluzby/skoleni-chemicke-legislativy": "chemicals",
+  "sluzby/vypocty-osvetleni": "project",
+  "sluzby/akusticke-posudky": "acoustics",
+  "sluzby/modelove-vypocty": "studies",
+  "sluzby/imisni-dopady": "studies",
+  "sluzby/technicke-prilohy": "studies",
   "sluzby/pracovni-prostredi": "workplace",
   "mereni-pracovniho-prostredi-kategorizace-praci": "category",
   "sluzby/mereni-vibraci": "vibration",

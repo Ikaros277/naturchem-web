@@ -73,8 +73,11 @@ function assertContextualServiceLinks(html, route, locale) {
     assert.ok(!main.includes("data-service-context"), "Keep English and German offers unchanged");
     return;
   }
-  const offer = main.match(/<section\b[^>]*aria-labelledby="service-overview-heading"[^>]*>[\s\S]*?<\/section>/)?.[0];
-  assert.ok(offer && !offer.includes("<details"), "The links belong in the visible offer");
+  const overview = main.match(/<section\b[^>]*aria-labelledby="service-overview-heading"[^>]*>[\s\S]*?<\/section>/)?.[0];
+  // The neighbouring quote panel has an optional checklist. Context links
+  // must be in the offer itself, before that panel or any disclosure.
+  const offer = overview?.split(/<aside\b[^>]*\bid="podklady"|<details\b/, 1)[0];
+  assert.ok(offer, route + ": missing visible offer");
   const paragraph = offer.match(new RegExp('<p\\b[^>]*data-service-context="' + note + '"[^>]*>([\\s\\S]*?)<\\/p>'))?.[1];
   assert.ok(paragraph, "The links belong within the explanatory paragraph");
   assert.deepEqual([...paragraph.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(match => match.slice(1)), links);

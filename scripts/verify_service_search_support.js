@@ -5,7 +5,7 @@ const path = require("node:path");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 const root = path.resolve(__dirname, "..");
-const inlineSlugs = new Set(["mereni-emisi", "mereni-hluku", "rozptylove-studie", "pracovni-prostredi"]);
+const inlineSlugs = new Set(["eia-posudky-poradenstvi", "mereni-emisi", "mereni-hluku", "rozptylove-studie", "pracovni-prostredi"]);
 const load = require("./lib/load-typescript.js")({
   "./service-detail.module.css": { __esModule: true, default: new Proxy({}, { get: (_, name) => String(name) }) },
   "./accredited-scope.module.css": { __esModule: true, default: new Proxy({}, { get: (_, name) => String(name) }) },
@@ -25,7 +25,10 @@ const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
 const escape = value => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
 
 async function main() {
-  assert.equal(Object.keys(czechServiceSearchSupport).length, 24, "Include joint impacts and building acoustics");
+  assert.equal(Object.keys(czechServiceSearchSupport).length, 26);
+  for (const slug of ["akusticke-posudky", "imisni-dopady", "odborne-posudky", "mereni-tepelna-chladova-zatez", "eia-posudky-poradenstvi"]) {
+    assert.equal(czechServiceSearchSupport[slug].faqItems.length, 3, "Use task-specific questions: " + slug);
+  }
   for (const [slug, support] of Object.entries(czechServiceSearchSupport)) {
     const content = inlineSlugs.has(slug)
       ? load(path.join(root, "src/app/[locale]/sluzby", slug, "page.tsx")).default()
@@ -151,6 +154,6 @@ async function main() {
       }
     }
   }
-  console.log("PASS service support: 24 pages, 20 compact evidence notes, 19 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context");
+  console.log(`PASS service support: ${Object.keys(czechServiceSearchSupport).length} pages, 20 compact evidence notes, 19 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context`);
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

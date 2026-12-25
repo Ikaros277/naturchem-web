@@ -30,6 +30,7 @@ const S = {
   hlukStudie: "/sluzby/hlukove-studie",
   rozptyl: "/sluzby/rozptylove-studie",
   eia: "/sluzby/eia-oznameni-zameru",
+  prilohy: "/sluzby/technicke-prilohy",
   posudky: "/sluzby/odborne-posudky",
   provozni: "/sluzby/provozni-rady",
   ippc: "/sluzby/ippc-integrovana-povoleni",
@@ -50,7 +51,11 @@ function serviceCatalog(locale: Locale) {
 }
 
 function toServiceLink(href: ServiceHref, locale: Locale): ServiceLink {
-  // The combined advice page is outside the individual measurement catalogues.
+  // These project pages are outside the individual measurement catalogues.
+  if (href === S.prilohy) {
+    const title = { cs: "Environmentální podklady pro projekt a EIA", de: "Fachunterlagen für Planer und Projektwerber", en: "Technical appendices for investors" };
+    return { href, title: title[locale] };
+  }
   if (href === S.poradenstvi) {
     const title = { cs: "EIA, posudky a IPPC", de: "Umweltgutachten und Genehmigungen", en: "Environmental permitting and EIA" };
     return { href, title: title[locale] };
@@ -111,6 +116,10 @@ const specificServiceRules: { pattern: RegExp; services: ServiceHref[] }[] = [
 // This article covers the whole workplace, not only environmental noise or
 // chemical administration. Keep the follow-up offer aligned with that scope.
 const articleServiceHrefs: Record<string, ServiceHref[]> = {
+  "hluk-nocni-provoz-arealu": [S.hlukStudie, S.hluk, S.akustika],
+  "protihlukova-opatreni-pred-merenim-hluku": [S.hluk, S.hlukStudie, S.akustika],
+  "mereni-osvetleni-skladu-regaly-expedice": [S.osvetleni, S.vypoctyOsvetleni, S.pracovni],
+  "odborne-prilohy-eia-hluk-rozptyl-doprava": [S.prilohy, S.dopady, S.eia],
   "prejimka-led-osvetleni-pracoviste": [S.osvetleni, S.vypoctyOsvetleni],
   "nedostatecne-osvetleni-pracoviste-co-se-meri-podklady": [S.osvetleni, S.vypoctyOsvetleni, S.pracovni],
   "akusticke-podminky-prejimka-technologie": [S.hluk, S.akustika, S.hlukStudie],

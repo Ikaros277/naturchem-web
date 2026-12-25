@@ -8156,6 +8156,24 @@ main.home-page + .site-footer {
   color: #b8d6ca;
 }
 
+/* Keep the arrow without a platform symbol font lookup during first layout. */
+.site-footer .footer-key-link-arrow {
+  width: 10px;
+  height: 10px;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  justify-self: center;
+}
+.site-footer .footer-key-link-arrow::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 2px;
+  background: currentColor;
+  transform-origin: 0 50%;
+  transform: translate(-2px, 9px) rotate(-45deg);
+}
+
 .site-footer .footer-key-link-label {
   min-width: 0;
   overflow-wrap: break-word;

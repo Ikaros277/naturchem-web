@@ -8,7 +8,9 @@ const { choiceMenu } = load(path.join(folder, "choices.ts"));
 const { helpFor } = load(path.join(folder, "journey.ts"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
 const { customerGuidance } = load(path.join(folder, "customer-guidance.ts"));
-const { sources, sourceHref } = load(path.join(folder, "results.ts"));
+const { sources, sourceHref, routing } = load(path.join(folder, "results.ts"));
+const { intlStep } = load(path.join(folder, "intl-step.ts"));
+const { readContactUrlPrefill } = load(path.resolve(__dirname, "../src/lib/contact-url-prefill.ts"));
 const { guideText, localizeGuideMenu } = load(path.resolve(__dirname, "../src/lib/i18n/duty-guide/menu.ts"));
 const dates = ["2026-12-20", "2026-12-20 → 2027", "2027-01-01", "2027-04-01", "2027-12-31"];
 const locales = ["cs", "en", "de"];
@@ -401,6 +403,18 @@ function visit(route, date) {
         assert.equal(outcome.duties?.length, state.result.duties?.length);
         assert.equal(outcome.context?.length, state.result.context?.length);
         const presented = state.preparationOnly ? outcome : customerGuidance(lang, state.path, outcome);
+        if (lang !== "cs" && !state.preparationOnly && !state.limited) {
+          const view = intlStep(lang, hash, day);
+          assert.deepEqual(view.outcome, presented, lang + " " + hash);
+          assert.deepEqual(view.citations.map(({ label, href }) => ({ label, href })), refs);
+          const contact = new URL(view.contactPath, "https://www.naturchem.cz");
+          assert.equal(contact.hash, "#poptavkovy-formular");
+          assert.deepEqual([...contact.searchParams.keys()], presented.service ? ["service"] : []);
+          if (presented.service) {
+            const selected = readContactUrlPrefill(contact.search).initialServices;
+            assert.deepEqual(selected, [routing[presented.service][1]], lang + " " + hash);
+          }
+        }
         for (const key of ["sources", "duties", "service", "enquiry", "contactLabel"])
           assert.deepEqual(presented[key], outcome[key], lang + " " + hash);
         const figures = result => [result.answer, result.action, result.rule, result.offer, result.docs,
@@ -442,6 +456,11 @@ function visit(route, date) {
       return value;
     };
     const menu = localizeGuideMenu(lang, items);
+    if (lang !== "cs" && !state.limited) {
+      const step = intlStep(lang, hash, day);
+      assert.deepEqual(step.items, menu, lang + " " + hash);
+      assert.equal(step.question.title, tx(question.title), lang + " " + hash);
+    }
     assert.deepEqual(shape(menu), shape(items), "Changed destination: " + id);
     distinct(menu, lang, id);
     for (const item of [...items, ...question.options]) {

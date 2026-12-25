@@ -81,7 +81,7 @@ export async function Footer({ locale }: Props) {
                   <a className="footer-key-link" href={localizeHref(item.href, locale)}>
                     <ServiceIcon icon={item.href === accreditationHref ? "povoleni" : "provozni-rad"} size={22} variant="plain" />
                     <span className="footer-key-link-label">{item.label}</span>
-                    <span className="footer-key-link-arrow" aria-hidden="true">↗</span>
+                    <span className="footer-key-link-arrow" aria-hidden="true" />
                   </a>
                 </li>
               ))}

@@ -66,11 +66,61 @@ function check(lang, segment, slug, choice, count) {
     if (lang !== "cs") assert.doesNotMatch(prefill.initialMessage, /Poptávám|Potřebuji|Potřebujeme/, label);
   }
 }
+// Deep links must ask an applicable question in each locale, not silently
+// fall back to the opening menu or give advice based on an assumed answer.
+const guideFolder = path.join(root, "src/app/[locale]/nastroje/pruvodce");
+const { resolveGuide } = load(path.join(guideFolder, "period"));
+const { customerScreen } = load(path.join(guideFolder, "customer-menu"));
+const { intlStep } = load(path.join(guideFolder, "intl-step"));
+const guideTargets = {
+  "sluzby/pracovni-prostredi": "prace",
+  "sluzby/mereni-vibraci": "prace/vibrace",
+  "sluzby/mereni-mikroklimatu": "prace/teplo",
+  "sluzby/mereni-tepelna-chladova-zatez": "prace/teplo",
+  "sluzby/mereni-hluku": "hluk",
+  "sluzby/hlukove-studie": "projekt/hlukProjekt",
+  "sluzby/rozptylove-studie": "projekt/rozptyl",
+  "sluzby/eia-oznameni-zameru": "projekt/eia",
+  "sluzby/eia-posudky-poradenstvi": "projekt/eia",
+  "sluzby/zjistovaci-rizeni-eia": "projekt/eia",
+  "sluzby/mereni-emisi": "emise",
+  "sluzby/povoleni-provozu": "emise/povoleni",
+  "sluzby/ispop": "emise/hlaseni",
+  "sluzby/chemicke-latky": "chemie",
+  "mereni-pracovniho-prostredi-kategorizace-praci": "prace/kategorie/kategorieVic",
+  "rozptylova-studie-povoleni": "projekt/rozptyl",
+  "mereni-pro-kolaudaci": "stavba/kolaudace"
+};
+function checkGuideLinks(folder, lang, guide) {
+  const opening = guide.split("<main")[1];
+  if (lang === "cs") {
+    const targets = Array.from(opening.matchAll(/<a [^>]*href="#([^"]+)"/g), m => m[1]);
+    for (const fragment of ["prace", "stavba", "!emise", "projekt", "hluk", "!vyzva"]) {
+      assert.ok(targets.includes(fragment), "First choice before hydration: " + fragment);
+    }
+  }
+  for (const [slug, fragment] of Object.entries(guideTargets)) {
+    const main = fs.readFileSync(path.join(folder, slug + ".html"), "utf8").split("</main>")[0];
+    const urls = Array.from(main.matchAll(/<a [^>]*href="([^"]*)"[^>]*data-service-guide/g), m => m[1]);
+    const href = (lang === "cs" ? "" : "/" + lang) + "/nastroje/pruvodce/#" + fragment;
+    assert.deepEqual(urls, [href], lang + "/" + slug);
+    const hash = new URL(href, "https://www.naturchem.cz").hash;
+    for (const date of ["2026-12-31", "2027-01-01", "2027-04-01"]) {
+      const state = resolveGuide(hash, date);
+      assert.ok(state.question && !state.invalid && !state.preparationOnly, href);
+      assert.equal(state.path.join("/"), fragment, href);
+      const screen = lang === "cs" ? customerScreen(state) : intlStep(lang, hash, date);
+      assert.ok(screen.items.length > 0 && screen.items.length <= 6, href);
+      assert.ok(screen.items.every(item => item.label.trim()), href);
+    }
+  }
+}
 for (const lang of ["cs", "en", "de"]) {
   const folder = path.join(root, ".next/server/app", lang);
   const guide = fs.readFileSync(path.join(folder, "nastroje/pruvodce.html"), "utf8").split("</main>")[0];
   const firstQuestion = { cs: "Co potřebujete vyřešit?", en: "What do you need help with?", de: "Worum geht es?" };
   assert.ok(guide.includes(firstQuestion[lang]), lang + ": render the first question before hydration");
+  checkGuideLinks(folder, lang, guide);
   const regional = fs.readFileSync(path.join(folder, "jihocesky-kraj.html"), "utf8").split("</main>")[0];
   const bundles = [...regional.matchAll(/href="([^"]*kontakt\/\?[^"]*&amp;services=[^"]+)"/g)]
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"));
@@ -111,6 +161,10 @@ for (const lang of ["cs", "en", "de"]) {
   }
   assert.equal(sectorCount, 10, lang + ": check all sector pages");
   const reading = {
+    "hluk-nocni-provoz-arealu": "akusticke-posudky",
+    "protihlukova-opatreni-pred-merenim-hluku": "akusticke-posudky",
+    "mereni-osvetleni-skladu-regaly-expedice": "vypocty-osvetleni",
+    "odborne-prilohy-eia-hluk-rozptyl-doprava": "imisni-dopady",
     "nedostatecne-osvetleni-pracoviste-co-se-meri-podklady": "vypocty-osvetleni",
     "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni": "akusticke-posudky",
     "prejimka-led-osvetleni-pracoviste": "vypocty-osvetleni",

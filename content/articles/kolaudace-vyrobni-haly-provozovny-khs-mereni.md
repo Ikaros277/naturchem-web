@@ -27,7 +27,7 @@ Výrobní hala se svařováním má jiné požadavky než sklad nebo montážní
 | Hluk do okolí | VZT, chlazení, venkovní technika, nakládka a doprava |
 | Hluk na pracovišti | Provoz strojů a expozice zaměstnanců |
 | Pracovní ovzduší | Prach, svařovací aerosoly, rozpouštědla a další látky podle výroby |
-| Mikroklima a vibrace | Tepelně zatížená pracoviště, nářadí, stroje a vozidla |
+| Mikroklima a [vibrace](/sluzby/mereni-vibraci/) | Tepelně zatížená pracoviště, nářadí, stroje a vozidla |
 
 > **Modelový příklad** Podmínka pro kolaudaci se týká hluku noční expedice. Při denní prohlídce ještě nejezdí kamiony a vrata zůstávají zavřená. S technikem proto domluvte, jak při ověření zachytit příjezd, nakládku i odjezd.
 

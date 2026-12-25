@@ -17,7 +17,7 @@ Výzva KHS k doplnění měření zpravidla řeší konkrétní chybějící inf
 
 ## Co výzva může znamenat
 
-Požadavek může souviset s kategorizací, kontrolou nebo změnou provozu. Může se týkat například hluku u obsluhy strojů, chemických látek při lakování nebo vibrací u řidičů VZV. Rozhodující je celé znění dokumentu včetně jeho odůvodnění.
+Požadavek může souviset s kategorizací, kontrolou nebo změnou provozu. Může se týkat například hluku u obsluhy strojů, chemických látek při lakování nebo [vibrací u řidičů VZV](/sluzby/mereni-vibraci/). Rozhodující je celé znění dokumentu včetně jeho odůvodnění.
 
 Pokud rozsah nebo termín vyžaduje vysvětlení, je vhodné požádat KHS o upřesnění včas. U faktorů závislých na ročním období může být nutné projednat způsob doložení odpovídajících podmínek.
 

@@ -28,7 +28,7 @@ Právní rámec tvoří zákon č. 258/2000 Sb. a příslušné prováděcí př
 | --- | --- |
 | Chemické látky a prach | Lakování, lepení, svařování nebo zpracování materiálů |
 | Hluk | Expozice pracovníků u strojů a nářadí |
-| Vibrace | Ruční nástroje, vozíky a pracovní stroje |
+| [Vibrace](/sluzby/mereni-vibraci/) | Ruční nástroje, vozíky a pracovní stroje |
 | Mikroklima | Teplo, chlad a proudění vzduchu |
 | Osvětlení | Podmínky konkrétních zrakových úkolů |
 

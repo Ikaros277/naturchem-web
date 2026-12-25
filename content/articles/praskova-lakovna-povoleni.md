@@ -41,7 +41,7 @@ Rozsah měření prachu nebo TOC je potřeba ověřit podle platných podmínek 
 | Vypalování a chlazení | Příslušné emisní požadavky a výduchy |
 | Předúprava | Chemické látky a případné další povolované činnosti |
 | Ohřev pece | Palivo, příkon a technické uspořádání |
-| Návrat vzduchu do haly | Požadavky na pracovní prostředí |
+| Návrat vzduchu do haly | Požadavky na [pracovní prostředí](/sluzby/pracovni-prostredi/) |
 
 Provozní řád a evidence mají zahrnovat skutečně používané zařízení i požadované kontroly. Podmínky ochrany venkovního ovzduší a ochrany zaměstnanců se posuzují samostatně.
 

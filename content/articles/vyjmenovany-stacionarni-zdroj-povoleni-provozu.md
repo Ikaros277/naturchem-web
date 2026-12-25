@@ -48,7 +48,7 @@ Označení v dalších sloupcích přílohy č. 2 rozlišují navazující poža
 
 **Technologie zůstala stejná, mění se materiál.** Změna může ovlivnit zařazení nebo podmínky povolení.
 
-**Starší zdroj dosud povolení nemá.** Je třeba vyhodnotit jeho současný režim a příslušný postup. Měření emisí samo povolení nenahrazuje.
+**Starší zdroj dosud povolení nemá.** Je třeba vyhodnotit jeho současný režim a příslušný postup. [Měření emisí](/sluzby/mereni-emisi/) samo povolení nenahrazuje.
 
 **Zařazení je nejasné.** Zákon upravuje rozhodování krajského úřadu v pochybnostech. Odborné podklady mohou otázku připravit k vyjasnění.
 

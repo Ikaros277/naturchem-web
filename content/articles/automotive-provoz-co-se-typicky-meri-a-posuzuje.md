@@ -23,10 +23,10 @@ Zaměstnavatel musí hodnotit pracovní rizika, přijímat opatření a zajistit
 | Činnost | Co může být významné |
 |---|---|
 | Lakování a čištění | Rozpouštědla, aerosoly a složky nátěrových hmot |
-| Lepení a práce s PUR systémy | Chemické složení lepidel, izokyanáty a podmínky vytvrzování |
+| Lepení a práce s PUR systémy | Chemické složení lepidel, [izokyanáty](/sluzby/mereni-diisokyanatu/) a podmínky vytvrzování |
 | Svařování a broušení | Svářečské dýmy, prach a příslušné kovy |
 | Lisy a hlučné linky | Expozice zaměstnanců hluku a případně [vibracím](/sluzby/mereni-vibraci/) |
-| Tepelné operace | Mikroklima a tepelná zátěž |
+| Tepelné operace | [Mikroklima](/sluzby/mereni-mikroklimatu/) a [tepelná zátěž](/sluzby/mereni-tepelna-chladova-zatez/) |
 
 Bezpečnostní listy pomáhají určit nebezpečné vlastnosti používaných přípravků. U zahřívání a dalších procesů se zohledňují také látky vznikající při samotné výrobě.
 

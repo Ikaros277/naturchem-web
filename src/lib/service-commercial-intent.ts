@@ -160,7 +160,10 @@ const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
     quoteBasis: "Popište jednu typickou směnu, například střídání práce u pece a mimo ni. Navrhneme, při kterých činnostech zátěž posoudit.",
   },
   "eia-posudky-poradenstvi": {
-    articleSlugs: [],
+    articleSlugs: [
+      "jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi",
+      "jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni",
+    ],
     contactService: "EIA a oznámení záměru",
     contactMessage: "Potřebujeme sladit více podkladů pro jeden záměr. Místo, současná fáze a požadované dokumenty: ",
     articlePrompt: "Uveďte místo, fázi záměru a podklady, které již máte.",
@@ -202,7 +205,21 @@ export function getServiceQuoteBasis(slug: string): string | undefined {
   return getServiceInquiryIntent(key)?.quoteBasis ?? additionalQuoteBasis[key];
 }
 
-export function getServiceInquiryIntent(slug: string): ServiceInquiryIntent | undefined {
+export function getServiceInquiryIntent(slug: string, articleSlug?: string): ServiceInquiryIntent | undefined {
   const key = slug.split("/").pop() ?? slug;
+  if (key === "mereni-emisi" && articleSlug === "kontinualni-mereni-emisi-hlaseni-isko-2028") {
+    return {
+      contactService: "Měření emisí",
+      contactMessage: "Potřebuji posoudit povinnosti u kontinuálního měření emisí a hlášení do ISKO. Provozovna a zdroj: ",
+      articlePrompt: "Uveďte, u kterého zdroje řešíte hlášení do ISKO. Pokud máte po ruce povolení provozu, můžete ho přiložit.",
+    };
+  }
+  if (key === "technicke-prilohy" && articleSlug === "projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia") {
+    return {
+      contactService: "Technické přílohy pro investory",
+      contactMessage: "Potřebujeme odborné přílohy k projektu. Záměr, lokalita a fáze přípravy: ",
+      articlePrompt: "Pošlete nám stručný popis záměru nebo zadání od projektanta.",
+    };
+  }
   return getServiceCommercialIntent(key) ?? serviceInquiryIntent[key];
 }

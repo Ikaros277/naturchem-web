@@ -30,7 +30,7 @@ Může se týkat nové výrobní haly, rozšíření technologie, skladu, energe
 | Příroda | Kácení, krajinný ráz a další zákonem zahrnuté zásahy |
 | Odpady | Vyjádření související s výstavbou nebo odpadovým zařízením |
 
-JES nahrazuje **konkrétní správní úkony**, jejichž výčet je součástí stanoviska. Stavební povolení, samostatné provozní povolení zdroje ovzduší nebo integrované povolení mají vlastní účel a režim. Také stanovisko KHS k ochraně veřejného zdraví se řeší podle příslušných předpisů.
+JES nahrazuje **konkrétní správní úkony**, jejichž výčet je součástí stanoviska. Stavební povolení, samostatné provozní povolení zdroje ovzduší nebo [integrované povolení](/sluzby/ippc-integrovana-povoleni/) mají vlastní účel a režim. Také stanovisko KHS k ochraně veřejného zdraví se řeší podle příslušných předpisů.
 
 > **Modelový příklad** Přístavba haly se vejde na zpevněnou plochu, nová přípojka ale vede přes sousední parcelu. Do situace pro posouzení JES vyznačte i trasu přípojky a přístup pro stavbu.
 

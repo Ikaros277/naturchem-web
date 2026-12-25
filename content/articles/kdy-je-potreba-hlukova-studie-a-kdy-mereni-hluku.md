@@ -27,7 +27,7 @@ Měření se uplatňuje při ověření dokončeného zařízení, kontrole podm
 
 | Vaše situace | Obvyklý podklad |
 | --- | --- |
-| Vybíráte umístění nové technologie | Studie a porovnání variant |
+| Vybíráte umístění nové technologie | Studie a [porovnání variant](/sluzby/modelove-vypocty/) |
 | KHS žádá doložit hluk po realizaci | Měření v požadovaném rozsahu |
 | Mění se noční provoz | Posouzení navrhovaného režimu, případně studie |
 | Řešíte existující rušení sousedů | Odborné posouzení a podle potřeby měření |

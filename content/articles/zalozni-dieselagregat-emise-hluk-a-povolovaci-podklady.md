@@ -21,7 +21,7 @@ V technickém listu vyhledejte **jmenovitý tepelný příkon motoru v palivu**.
 
 Při přípravě podkladů uveďte, kolik jednotek v areálu bude, kde budou umístěné a v jakém režimu mají pracovat. U vyjmenovaného zdroje ověřte podmínky povolení provozu. Pro některé záložní motory platí výjimky z požadavků na odborné přílohy nebo na emise.
 
-U každého motoru posuďte, zda splňuje podmínky záložního provozu a jak dlouho během roku běží. Pro odborný posudek, rozptylovou studii a měření emisí ověřte podmínky výjimky vždy samostatně.
+U každého motoru posuďte, zda splňuje podmínky záložního provozu a jak dlouho během roku běží. Pro [odborný posudek](/sluzby/odborne-posudky/), rozptylovou studii a měření emisí ověřte podmínky výjimky vždy samostatně.
 
 Podrobněji se hodinovým hranicím věnuje článek [Dieselagregát: záložní režim a provozní hodiny](/poradna/zalozni-dieselagregat-emise-povoleni-provozni-hodiny/).
 

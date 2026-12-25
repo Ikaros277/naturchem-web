@@ -25,7 +25,7 @@ MŽP připouští za stanovených podmínek také rezervované regulační zálo
 | Méně než 300 provozních hodin ročně | Výjimka z příslušných specifických emisních limitů vyhlášky pro záložní pístové motory a plynové turbíny |
 | Nejvýše 500 hodin ročně jako tříletý klouzavý průměr | Jedna z podmínek zjišťování emisí výpočtem podle § 6 odst. 8 zákona |
 
-U druhého režimu musí být splněny také další podmínky, včetně omezení celkového jmenovitého tepelného příkonu. Samostatná pravidla platí pro výjimky z odborného posudku a rozptylové studie.
+U druhého režimu musí být splněny také další podmínky, včetně omezení celkového jmenovitého tepelného příkonu. Samostatná pravidla platí pro výjimky z [odborného posudku](/sluzby/odborne-posudky/) a rozptylové studie.
 
 Přesná hodnota na hranici i způsob průměrování mají význam. Při posouzení je potřeba rozlišit, kterou konkrétní povinnost řešíte.
 

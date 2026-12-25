@@ -39,7 +39,7 @@ Než zadáte přípravu příloh, ověřte s úřadem, které podklady bude pro 
 |---|---|
 | Odborný posudek | Jaká technologie se povoluje a za jakých podmínek může být provozována? |
 | Rozptylová studie | Jak se emise projeví v kvalitě ovzduší v okolí? |
-| Měření emisí | Jaké emise skutečně vypouští provozovaný zdroj v době měření? |
+| [Měření emisí](/sluzby/mereni-emisi/) | Jaké emise skutečně vypouští provozovaný zdroj v době měření? |
 | Provozní řád | Jaké technické a organizační podmínky má dodržovat obsluha? |
 
 Tyto dokumenty mohou být potřeba současně. Jejich rozsah se určuje podle záměru a právních požadavků. Při porovnání nabídek si nechte rozepsat, co obsahuje [cena posudku a rozptylové studie](/poradna/cena-odborneho-posudku-ovzdusi-rozptylove-studie-provozniho-radu/).

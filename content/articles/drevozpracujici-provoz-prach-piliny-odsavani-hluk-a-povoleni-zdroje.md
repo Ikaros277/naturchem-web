@@ -31,7 +31,7 @@ Měření pracovního ovzduší poskytne podklad pro hodnocení expozice a kateg
 
 U příslušného zpracování dřeva podle kódu 7.7 je rozhodnou hranicí **celková projektovaná spotřeba materiálu 150 m³ za rok a více**. Při zařazení se ověřuje přesné vymezení činnosti i pravidla sčítání.
 
-Vyjmenovaný zdroj potřebuje povolení provozu. Z něj a z předpisů vyplývá způsob zjišťování emisí, evidence a technické podmínky. Výroba jiných dřevních výrobků či navazující lakování mohou mít další samostatné požadavky.
+Vyjmenovaný zdroj potřebuje [povolení provozu](/sluzby/povoleni-provozu/). Z něj a z předpisů vyplývá způsob zjišťování emisí, evidence a technické podmínky. Výroba jiných dřevních výrobků či navazující lakování mohou mít další samostatné požadavky.
 
 Při přechodu z masivu na deskové materiály přezkoumejte, zda se změnila skladba prachu a pracovní úkoly. U úpravy odsávání si ujasněte, které stroje jsou připojené, jak se změnilo zachytávání prachu a kam vzduch odchází. Účinnost zachycení na pracovišti a emise z výduchu se dokládají rozdílnými podklady.
 

@@ -30,7 +30,7 @@ Právní rámec tvoří zákon č. 258/2000 Sb. a příslušné prováděcí př
 | Hluk | Expozice pracovníků u strojů a nářadí |
 | [Vibrace](/sluzby/mereni-vibraci/) | Ruční nástroje, vozíky a pracovní stroje |
 | Mikroklima | Teplo, chlad a proudění vzduchu |
-| Osvětlení | Podmínky konkrétních zrakových úkolů |
+| [Osvětlení](/sluzby/mereni-osvetleni/) | Podmínky konkrétních zrakových úkolů |
 
 Další faktory, například fyzická zátěž a pracovní polohy, mají vlastní pravidla měření či odborného hodnocení. Potřebný rozsah se odvozuje od skutečné práce.
 

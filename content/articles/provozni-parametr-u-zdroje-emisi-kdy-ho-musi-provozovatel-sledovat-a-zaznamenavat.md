@@ -16,7 +16,7 @@ updatedAt: "2026-11-19"
 
 Provozní parametr je technický údaj o funkci zařízení ke snižování emisí. Například tlaková ztráta může pomoci sledovat stav filtrace, teplota podmínky v dopalovací jednotce.
 
-Měření emisí zjišťuje množství či koncentraci vypouštěných látek. Provozní parametr sleduje provoz zařízení mezi jednotlivými měřeními. Obě informace mají vlastní účel.
+[Měření emisí](/sluzby/mereni-emisi/) zjišťuje množství či koncentraci vypouštěných látek. Provozní parametr sleduje provoz zařízení mezi jednotlivými měřeními. Obě informace mají vlastní účel.
 
 ## Kdy vzniká povinnost
 

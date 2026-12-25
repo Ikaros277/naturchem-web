@@ -23,8 +23,8 @@ Odborné studie vysvětlují konkrétní vlivy a účinek navržených opatřen�
 
 | Podklad | Význam pro investora |
 |---|---|
-| Hluková studie | Posoudí provoz vůči chráněným prostorům a případná protihluková opatření. |
-| Rozptylová studie | Vyhodnotí příspěvek emisí ke kvalitě ovzduší v okolí. |
+| [Hluková studie](/sluzby/hlukove-studie/) | Posoudí provoz vůči chráněným prostorům a případná protihluková opatření. |
+| [Rozptylová studie](/sluzby/rozptylove-studie/) | Vyhodnotí příspěvek emisí ke kvalitě ovzduší v okolí. |
 | Dopravní podklady | Popíší obsluhu záměru, která ovlivňuje také hluk a emise. |
 | Další odborná hodnocení | Řeší vodu, přírodu a další dotčené oblasti podle lokality. |
 

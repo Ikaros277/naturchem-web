@@ -32,7 +32,7 @@ Před kontrolou KHS porovnejte popis pracoviště v posledním protokolu s tím,
 
 ## Co KHS u provozu sleduje
 
-KHS posuzuje, jak zaměstnavatel zná a řídí rizika: jaké práce se skutečně vykonávají, jak jsou zařazeny do kategorií a zda podklady odpovídají současnosti. Podle provozu a důvodu kontroly se může ptát na hluk, prach, chemické látky, vibrace, mikroklima nebo osvětlení; rozsah vyplývá z konkrétního dokumentu. U staveb a změn dispozice přistupují podklady k užívání, viz [kolaudace výrobní haly a měření KHS](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/). Působnost úřadů shrnuje přehled [kdo co řeší](/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/).
+KHS posuzuje, jak zaměstnavatel zná a řídí rizika: jaké práce se skutečně vykonávají, jak jsou zařazeny do kategorií a zda podklady odpovídají současnosti. Podle provozu a důvodu kontroly se může ptát na hluk, prach, chemické látky, [vibrace](/sluzby/mereni-vibraci/), mikroklima nebo osvětlení; rozsah vyplývá z konkrétního dokumentu. U staveb a změn dispozice přistupují podklady k užívání, viz [kolaudace výrobní haly a měření KHS](/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni/). Působnost úřadů shrnuje přehled [kdo co řeší](/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/).
 
 ## Podklady před kontrolou nebo výzvou
 

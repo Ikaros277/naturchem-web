@@ -31,6 +31,6 @@ Pokud dodavatel uvedl spotřebu ve spalném teple, po přepočtu **1 MWh = 3,6 G
 | Fiktivní poměr výhřevnosti ke spalnému teplu 0,90 | 432 × 0,90 = 388,8 GJ na bázi výhřevnosti |
 | Fiktivní faktor 0,05 kg/GJ na bázi výhřevnosti | 388,8 × 0,05 = 19,44 kg |
 
-Model ukazuje soulad jednotek. Poměr **0,90** ani faktor **0,05** nejsou hodnoty pro skutečné hlášení nebo doporučené konstanty. Do výpočtu použijte příslušný a zdokumentovaný vstup. Zdroje faktorů se liší podle účelu a druhu zdroje, například stanovení množství znečišťující látky a inventura skleníkových plynů nejsou stejná úloha.
+Model ukazuje soulad jednotek. Poměr **0,90** ani faktor **0,05** nejsou hodnoty pro skutečné hlášení nebo doporučené konstanty. Do výpočtu použijte příslušný a zdokumentovaný vstup. Zdroje faktorů se liší podle účelu a druhu zdroje, například stanovení množství znečišťující látky a [inventura skleníkových plynů](/sluzby/ghg-overovani/) nejsou stejná úloha.
 
 [Předpis pro zjišťování úrovně znečišťování](https://e-sbirka.gov.cz/sb/2012/415?odkazId=207509561) a [sdělení MŽP k faktorům](https://mzp.gov.cz/system/files/2025-12/OOO-Sdeleni_emisni_faktory-20251217.pdf) pomohou prověřit, zda je daný faktor použitelný. Při [posouzení podkladů k emisím](/sluzby/mereni-emisi/) nám pošlete druh zdroje, účel výpočtu a soupis měřidel. Do první zprávy kvůli porovnání jednotek nepotřebujeme fakturované ceny.

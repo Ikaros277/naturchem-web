@@ -51,7 +51,7 @@ U vybraných kombinací zdroje, měřené látky a technologie ke snižování e
 | Emise se určují výpočtem | Použitelnost aktuálních faktorů a správné provozní údaje |
 | Záložní zdroj změnil způsob využití | Podmínky zvláštního režimu a evidenci provozu |
 | Areál má otevřené deponie | Zařazení podle charakteru činnosti a projektované plochy |
-| Firma podává souhrnnou provozní evidenci | Úplnost zdrojů a návaznost údajů na skutečný provoz |
+| Firma podává [souhrnnou provozní evidenci](/sluzby/ispop/) | Úplnost zdrojů a návaznost údajů na skutečný provoz |
 
 Roční hlášení za rok 2026 bude vycházet z údajů vedených v průběhu tohoto roku. Včasné doplnění chybějící evidence usnadní zpracování souhrnné provozní evidence a případného poplatkového přiznání.
 

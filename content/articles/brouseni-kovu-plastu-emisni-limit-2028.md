@@ -28,7 +28,7 @@ Při kombinaci suchého a mokrého broušení popište jednotlivé technologie z
 | Do 31. prosince 2027 | 50 mg/m³ |
 | Od 1. ledna 2028 | **20 mg/m³** |
 
-TZL jsou **tuhé znečišťující látky**, v tomto případě prach odváděný do venkovního ovzduší. Vyhláška stanoví pro oba limity vztažné podmínky **C**. Při porovnání se starším protokolem zkontrolujte, že výsledek patří ke stejnému zdroji, výduchu a odpovídajícím podmínkám. Zohledněte i podmínky platného povolení provozu.
+TZL jsou **tuhé znečišťující látky**, v tomto případě prach odváděný do venkovního ovzduší. Vyhláška stanoví pro oba limity vztažné podmínky **C**. Při porovnání se starším protokolem zkontrolujte, že výsledek patří ke stejnému zdroji, výduchu a odpovídajícím podmínkám. Zohledněte i podmínky platného [povolení provozu](/sluzby/povoleni-provozu/).
 
 ## Kontrola odsávání a dosavadních výsledků
 

@@ -30,13 +30,13 @@ Ještě před objednáním technologie si ověřte, **která rozhodnutí budete 
 
 ## Ovzduší a hluk v projektu
 
-U zdrojů uvedených v příloze č. 2 zákona o ochraně ovzduší se řeší povolení provozu. Odborný posudek a rozptylová studie mají odlišnou funkci a jejich potřebnost se posuzuje samostatně.
+U zdrojů uvedených v příloze č. 2 zákona o ochraně ovzduší se řeší povolení provozu. [Odborný posudek](/sluzby/odborne-posudky/) a [rozptylová studie](/sluzby/rozptylove-studie/) mají odlišnou funkci a jejich potřebnost se posuzuje samostatně.
 
-Hluková studie pomáhá vyhodnotit navrhované umístění a pracovní režim zařízení. Významný může být ventilátor, chlazení nebo noční manipulace, i když hlavní výroba probíhá uvnitř budovy. Měření po zprovoznění pak může ověřovat skutečný stav podle požadavků konkrétního řízení.
+[Hluková studie](/sluzby/hlukove-studie/) pomáhá vyhodnotit navrhované umístění a pracovní režim zařízení. Významný může být ventilátor, chlazení nebo noční manipulace, i když hlavní výroba probíhá uvnitř budovy. Měření po zprovoznění pak může ověřovat skutečný stav podle požadavků konkrétního řízení.
 
 ## EIA, JES a integrované povolení
 
-EIA posuzuje vlivy záměru na životní prostředí podle zákona č. 100/2001 Sb. U části záměrů předchází plnému posouzení zjišťovací řízení.
+[EIA](/sluzby/eia-oznameni-zameru/) posuzuje vlivy záměru na životní prostředí podle zákona č. 100/2001 Sb. U části záměrů předchází plnému posouzení zjišťovací řízení.
 
 [Jednotné environmentální stanovisko](/poradna/jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni/) soustředí zákonem vymezené environmentální úkony do jednoho závazného stanoviska. Nenahrazuje automaticky všechna povolení k provozu.
 

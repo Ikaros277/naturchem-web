@@ -44,7 +44,7 @@ U stávajícího areálu bývá potřeba vyjasnit rozsah určené plochy a vztah
 
 ## Jaké podklady může úřad potřebovat
 
-Odborný posudek a rozptylová studie mají odlišný účel a odlišné podmínky použití. U již provozovaného zdroje nově zařazeného do přílohy č. 2 se rozsah podkladů může lišit od nového záměru nebo rozšíření s vyššími emisemi.
+Odborný posudek a [rozptylová studie](/sluzby/rozptylove-studie/) mají odlišný účel a odlišné podmínky použití. U již provozovaného zdroje nově zařazeného do přílohy č. 2 se rozsah podkladů může lišit od nového záměru nebo rozšíření s vyššími emisemi.
 
 Při přípravě žádosti posoudíme konkrétní řízení, předchozí povolení a plánovaný stav. U prašných činností se řeší také provozní opatření, například zakrytí materiálu, skrápění nebo čistota komunikací.
 

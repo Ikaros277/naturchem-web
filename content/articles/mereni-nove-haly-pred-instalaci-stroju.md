@@ -20,7 +20,7 @@ Před montáží strojů lze ověřit některé hotové části haly. Výsledky 
 | Osvětlení | Ověření hotové soustavy ve vymezeném stavu; připravit plán pracovních ploch. | Posouzení stínění regály nebo stroji a úloh na skutečných pracovních plochách. |
 | Hluk | Akustický návrh a případně informace o stávajícím pozadí. | Expozice pracovníků a vliv spuštěné vlastní technologie v odpovídajícím režimu. |
 | Mikroklima | Základní kontrola dostupného větrání a návrhu pracovišť. | Tepelné zisky procesu, obsazení pracovišť a rozhodující venkovní podmínky. |
-| Prach a vibrace | Soupis materiálů, zařízení, předpokládané úlohy. | Podmínky skutečné práce a běžící technologie. |
+| Prach a [vibrace](/sluzby/mereni-vibraci/) | Soupis materiálů, zařízení, předpokládané úlohy. | Podmínky skutečné práce a běžící technologie. |
 
 Tabulka pomáhá naplánovat návaznost. Nevytváří jednotný seznam povinných měření. Pro kolaudaci si ověřte, co požaduje povolení, vyjádření či stanovisko a jaký režim užívání stavby je možný. [Portál veřejné správy k žádosti o kolaudační rozhodnutí](https://portal.gov.cz/sluzby-vs/zadost-o-vydani-kolaudacniho-rozhodnuti-S47217) vysvětluje základní postup. Požadavky na ochranu zdraví při práci upravuje [nařízení vlády č. 361/2007 Sb.](https://e-sbirka.gov.cz/sb/2007/361?odkazId=209331627).
 

@@ -20,7 +20,7 @@ Povolení provozu [zařízení pro nakládání s odpady](/poradna/skladka-a-odp
 
 Další požadavky mohou vyplývat z ochrany ovzduší, ochrany veřejného zdraví, stavebních předpisů a EIA. **Recyklační linky stavebních hmot s projektovaným výkonem alespoň 25 m³ za den** jsou uvedené v příloze č. 2 zákona o ochraně ovzduší pod kódem 5.11. Přesné zařazení musí odpovídat skutečné technologii.
 
-U EIA se porovnává celý záměr s přílohou č. 1 zákona č. 100/2001 Sb. O výsledku zjišťovacího řízení rozhoduje příslušný úřad. Mobilní provedení drtiče samo o sobě neurčuje, že je záměr bez dalších povinností.
+U EIA se porovnává celý záměr s přílohou č. 1 zákona č. 100/2001 Sb. O výsledku [zjišťovacího řízení](/sluzby/zjistovaci-rizeni-eia/) rozhoduje příslušný úřad. Mobilní provedení drtiče samo o sobě neurčuje, že je záměr bez dalších povinností.
 
 ## Hluk a prašnost v okolí
 

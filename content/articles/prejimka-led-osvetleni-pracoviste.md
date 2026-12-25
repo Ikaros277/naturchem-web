@@ -16,7 +16,7 @@ Při přejímce LED osvětlení porovnejte projekt se skutečně osazenými sví
 
 | Předmět kontroly | Co si nechat předat |
 | --- | --- |
-| Projekt | Výpočet osvětlení se zónami, pracovními plochami a použitým návrhovým stavem. |
+| Projekt | [Výpočet osvětlení](/sluzby/vypocty-osvetleni/) se zónami, pracovními plochami a použitým návrhovým stavem. |
 | Skutečná instalace | Typy svítidel, výšky a rozmístění, nastavení regulace a odlišnosti od projektu. |
 | Stav při přejímce | Rozmístění strojů, regálů a přepážek; označení běžných režimů, kterých se přejímka týká. |
 | Výsledek | Požadovaný protokol nebo jiné podklady pro danou instalaci. U hodnot si ověřte souvislost s konkrétní zónou a úlohou. |

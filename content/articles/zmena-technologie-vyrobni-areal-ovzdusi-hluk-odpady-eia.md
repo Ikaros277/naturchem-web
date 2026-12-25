@@ -30,7 +30,7 @@ Odborný posudek a rozptylová studie se vyžadují v zákonem určených příp
 
 ## Hluk a pracovní prostředí
 
-Nové zařízení může změnit hlukovou situaci i při zachování výrobní kapacity. Záleží na jeho umístění, souběhu s ostatními stroji a pracovní době. Rozšíření na noc vyžaduje posouzení režimu, se kterým dosavadní hluková studie nemusela počítat.
+Nové zařízení může změnit hlukovou situaci i při zachování výrobní kapacity. Záleží na jeho umístění, souběhu s ostatními stroji a pracovní době. Rozšíření na noc vyžaduje posouzení režimu, se kterým dosavadní [hluková studie](/sluzby/hlukove-studie/) nemusela počítat.
 
 Uvnitř provozu se samostatně hodnotí expozice zaměstnanců. Nové materiály nebo upravené odsávání mohou změnit výskyt prachu a chemických látek. Zaměstnavatel musí změnu zohlednit v hodnocení rizik a podle výsledku také v podkladech pro kategorizaci prací.
 

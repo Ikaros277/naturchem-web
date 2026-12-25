@@ -43,7 +43,7 @@ Pro vlastní kontrolu si můžete označit přímo v platném znění podmínky,
 
 Podle **§ 45 zákona č. 76/2002 Sb.** lze změnu zařízení vyžadující změnu integrovaného povolení uskutečnit pouze na základě pravomocně schválené změny povolení.
 
-Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se řeší také EIA, stavební povolení a další související podklady.
+Tuto návaznost je vhodné zahrnout do harmonogramu investice. Podle záměru se řeší také [EIA](/sluzby/eia-oznameni-zameru/), stavební povolení a další související podklady.
 
 ## Další postup po ohlášení
 

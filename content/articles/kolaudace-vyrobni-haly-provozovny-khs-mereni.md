@@ -25,7 +25,7 @@ Výrobní hala se svařováním má jiné požadavky než sklad nebo montážní
 | --- | --- |
 | Osvětlení | Dokončená osvětlovací soustava a konkrétní zrakové úkoly |
 | Hluk do okolí | VZT, chlazení, venkovní technika, nakládka a doprava |
-| Hluk na pracovišti | Provoz strojů a expozice zaměstnanců |
+| [Hluk na pracovišti](/sluzby/mereni-hluku/) | Provoz strojů a expozice zaměstnanců |
 | Pracovní ovzduší | Prach, svařovací aerosoly, rozpouštědla a další látky podle výroby |
 | Mikroklima a [vibrace](/sluzby/mereni-vibraci/) | Tepelně zatížená pracoviště, nářadí, stroje a vozidla |
 

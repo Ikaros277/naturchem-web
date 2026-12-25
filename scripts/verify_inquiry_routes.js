@@ -36,6 +36,10 @@ const expected = {
   "zjistovaci-rizeni-eia": "EIA a oznámení záměru"
 };
 const articles = {
+  "jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi": "EIA a oznámení záměru",
+  "jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni": "EIA a oznámení záměru",
+  "kontinualni-mereni-emisi-hlaseni-isko-2028": "Měření emisí",
+  "projektant-vs-ekologicky-konzultant-kdy-zapojit-odbornika-na-ovzdusi-hluk-a-eia": "Technické přílohy pro investory",
   "recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia": "Imisní a hlukové dopady záměrů",
   "cena-hlukove-studie-podklady-nabidka": "Hlukové studie",
   "praskova-lakovna-povoleni": "Povolení provozu zdroje",
@@ -63,6 +67,10 @@ function check(lang, segment, slug, choice, count) {
     const prefill = readContactUrlPrefill(url.search);
     assert.deepEqual(prefill.initialServices, [choice], label);
     assert.ok(prefill.initialMessage.trim(), label);
+    if (slug === "kontinualni-mereni-emisi-hlaseni-isko-2028") {
+      assert.match(prefill.initialMessage, /\bISKO\b/, label);
+      assert.doesNotMatch(prefill.initialMessage, /\bISPOP\b/, label);
+    }
     if (lang !== "cs") assert.doesNotMatch(prefill.initialMessage, /Poptávám|Potřebuji|Potřebujeme/, label);
   }
 }
@@ -194,6 +202,14 @@ for (const lang of ["cs", "en", "de"]) {
   }
   assert.equal(sectorCount, 10, lang + ": check all sector pages");
   const reading = {
+    "bezpecnostni-listy-v-provozu-co-musi-zamestnavatel": "skoleni-chemicke-legislativy",
+    "chlad-u-vrat-a-nakladacich-ramp": "mereni-tepelna-chladova-zatez",
+    "elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele": "mereni-emisi",
+    "kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu": "hlukove-studie",
+    "oznameni-zameru-eia-co-to-je-a-kdy-je-potreba": "technicke-prilohy",
+    "premisteni-kompresoru-overeni-hluku": "akusticke-posudky",
+    "rozdeleni-spotreby-elektriny-dve-vyroby": "ghg-overovani",
+    "skladky-ovzdusi-povinnosti-2027": "povoleni-provozu",
     "hluk-nocni-provoz-arealu": "akusticke-posudky",
     "protihlukova-opatreni-pred-merenim-hluku": "akusticke-posudky",
     "mereni-osvetleni-skladu-regaly-expedice": "vypocty-osvetleni",
@@ -206,6 +222,21 @@ for (const lang of ["cs", "en", "de"]) {
     "zmena-technologie-vyrobni-areal-ovzdusi-hluk-odpady-eia": "eia-posudky-poradenstvi"
   };
   const { getRelatedServicesForArticle } = load(path.join(root, "src/lib/poradna-service-links.ts"));
+  const airTopics = {
+    "co-resit-v-ochrane-ovzdusi-v-roce-2027": ["povoleni-provozu", "ispop", "mereni-emisi"],
+    "kontrola-cizp-ovzdusi": ["povoleni-provozu", "provozni-rady", "mereni-emisi"],
+    "novela-zakona-o-ochrane-ovzdusi-2025": ["povoleni-provozu", "odborne-posudky", "rozptylove-studie"],
+    "spe-a-poplatky-jedna-evidence-dva-vystupy": ["ispop", "mereni-emisi"],
+  };
+  for (const [slug, services] of Object.entries(airTopics)) {
+    const choices = getRelatedServicesForArticle("", slug, undefined, lang);
+    assert.deepEqual(Array.from(choices, item => item.href), services.map(item => "/sluzby/" + item), lang + ": air topic " + slug);
+  }
+  for (const slug of ["kolaudace-prvni-casti-vyrobni-haly", "mereni-nove-haly-pred-instalaci-stroju"]) {
+    const [first] = getRelatedServicesForArticle("", slug, undefined, lang);
+    assert.equal(first?.href, "/mereni-pro-kolaudaci", lang + ": commissioning article " + slug);
+    assert.ok(first.title && !first.title.startsWith("/"), lang + ": commissioning label on " + slug);
+  }
   for (const [slug, service] of Object.entries(reading)) {
     const choices = getRelatedServicesForArticle("", slug, undefined, lang);
     const dest = choices.find(item => item.href === "/sluzby/" + service);

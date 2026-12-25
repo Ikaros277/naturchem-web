@@ -27,7 +27,7 @@ U staršího areálu bývá potřeba vyjasnit vymezení ploch podle dostupné do
 
 ## Jaké povinnosti mohou vzniknout
 
-**Vyjmenovaný zdroj potřebuje povolení provozu.** Podle zařazení a druhu řízení se řeší také provozní řád, odborný posudek a případná rozptylová studie.
+**Vyjmenovaný zdroj potřebuje povolení provozu.** Podle zařazení a druhu řízení se řeší také [provozní řád](/sluzby/provozni-rady/), [odborný posudek](/sluzby/odborne-posudky/) a případná rozptylová studie.
 
 U již existujícího zdroje nově zařazeného mezi vyjmenované mohou platit odlišné podmínky příloh než u nového záměru nebo rozšíření. Potřebný rozsah se určuje podle konkrétního povolení a připravované změny.
 

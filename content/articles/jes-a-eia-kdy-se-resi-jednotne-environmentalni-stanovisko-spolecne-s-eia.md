@@ -44,9 +44,9 @@ U posuzování zahájeného **od 1. ledna 2027** může nové stanovisko EIA pod
 
 ## Soulad projektu se studiemi
 
-Jednotlivé podklady někdy zachycují jinou podobu investice. Hluková studie například předpokládá denní provoz, zatímco projekt počítá s noční směnou. Při změně návrhu je potřeba posoudit také jeho vliv na již zpracovaná hodnocení.
+Jednotlivé podklady někdy zachycují jinou podobu investice. [Hluková studie](/sluzby/hlukove-studie/) například předpokládá denní provoz, zatímco projekt počítá s noční směnou. Při změně návrhu je potřeba posoudit také jeho vliv na již zpracovaná hodnocení.
 
-Investor potřebuje především znát posuzovanou variantu, požadovaná opatření a to, co zbývá pro další povolení. Koordinaci odborných příloh zajistí zpracovatelé s projektantem.
+Investor potřebuje především znát posuzovanou variantu, požadovaná opatření a to, co zbývá pro další povolení. [Koordinaci odborných příloh](/sluzby/eia-posudky-poradenstvi/) zajistí zpracovatelé s projektantem.
 
 ## Jak začít s připravovaným záměrem
 

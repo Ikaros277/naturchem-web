@@ -35,7 +35,7 @@ U změny podmínek, která odůvodňuje běžné zařazení do 2. kategorie, se 
 
 Podle skutečné práce mohou být relevantní chemické látky, prach, hluk, vibrace, tepelná a chladová zátěž, fyzická zátěž, pracovní polohy nebo další faktory vyhlášky. Samotný název pozice jejich význam neurčuje.
 
-Osvětlení souvisí s podmínkami pracoviště a posouzením zrakové zátěže. Není vhodné je zaměňovat za automaticky samostatnou kategorii „osvětlení“. Každý faktor má vlastní kritéria.
+[Osvětlení](/sluzby/mereni-osvetleni/) souvisí s podmínkami pracoviště a posouzením zrakové zátěže. Není vhodné je zaměňovat za automaticky samostatnou kategorii „osvětlení“. Každý faktor má vlastní kritéria.
 
 > **Modelový příklad** Dva zaměstnanci mají ve smlouvě „dělník ve výrobě“. Jeden brousí svary, druhý kompletuje a balí díly. Pro kategorizaci rozepište jejich směny zvlášť. Získáte dvě různá zadání pro posouzení hluku, prachu i [vibrací](/sluzby/mereni-vibraci/).
 

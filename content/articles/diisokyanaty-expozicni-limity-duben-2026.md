@@ -36,7 +36,7 @@ U staršího protokolu se proto vyplatí nechat ověřit, zda jeho forma a rozsa
 | Situace v provozu | Co prověřit |
 | --- | --- |
 | Nástřik laku nebo pěny | Vznik aerosolu, práci v kabině a větrání při běžném provozu. |
-| Nové tvrdidlo nebo lepidlo | Složení výrobku a podmínky použití v aktuálním bezpečnostním listu. |
+| Nové tvrdidlo nebo lepidlo | Složení výrobku a podmínky použití v aktuálním [bezpečnostním listu](/sluzby/bezpecnostni-listy/). |
 | Čištění a údržba | Kontakt se zbytky výrobku a expozici při krátkých pracích mimo běžnou výrobu. |
 
 Zaměstnavatel při hodnocení zdravotního rizika používá údaje o látkách i o skutečném průběhu práce. Podle § 10 nařízení do něj patří také údržba a úklid. Diisokyanáty mohou vyvolat senzibilizaci dýchacích cest i kůže; vedle pracovního ovzduší je proto třeba zohlednit také kontakt s pokožkou.

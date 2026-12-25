@@ -36,7 +36,7 @@ Požadavek úřadu na podklad k ovzduší může znamenat odborný posudek, rozp
 | --- | --- | --- |
 | Odborný posudek | Jaká technologie se povoluje, jak je zařazena a za jakých podmínek může pracovat | Podklad pro povolení nebo změnu povolení provozu vyjmenovaného zdroje |
 | Rozptylová studie | Jak se emise zdroje, dopravy a manipulace projeví v koncentracích v okolí | Posouzení příspěvku záměru ke kvalitě ovzduší v lokalitě |
-| Měření emisí | Co zdroj skutečně vypouští v době měření | Ověření emisních parametrů provozovaného zdroje |
+| [Měření emisí](/sluzby/mereni-emisi/) | Co zdroj skutečně vypouští v době měření | Ověření emisních parametrů provozovaného zdroje |
 
 Posudek se věnuje zdroji, studie okolí. Přesvědčivý posudek nenahradí výpočet imisního příspěvku a příznivá studie nenahradí správné zařazení a provozní podmínky.
 

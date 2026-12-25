@@ -38,7 +38,7 @@ Povolení stanoví závazné podmínky ochrany životního prostředí pro zař�
 | Nestandardní stavy | Prevence havárií a reakce na události |
 | Ukončení provozu | Opatření pro ochranu dotčeného prostředí |
 
-**Další povinnosti, které integrované povolení nezahrnuje, zůstávají zachovány.** EIA, povolení stavby a integrované povolení mají rozdílné účely.
+**Další povinnosti, které integrované povolení nezahrnuje, zůstávají zachovány.** [EIA](/sluzby/eia-oznameni-zameru/), povolení stavby a integrované povolení mají rozdílné účely.
 
 ## Význam nejlepších dostupných technik
 

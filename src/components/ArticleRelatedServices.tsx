@@ -23,7 +23,7 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
   const messages = await getMessages(locale);
   const services = getRelatedServicesForArticle(title, slug, topic, locale).slice(0, 3);
   const isIppc = services[0]?.href === "/sluzby/ippc-integrovana-povoleni";
-  const candidate = locale === "cs" && services[0] && !hasInlineInquiry ? getServiceInquiryIntent(services[0].href) : undefined;
+  const candidate = locale === "cs" && services[0] && !hasInlineInquiry ? getServiceInquiryIntent(services[0].href, slug) : undefined;
   const intent = candidate?.articleSlugs && !candidate.articleSlugs.includes(slug) ? undefined : candidate;
   const catalog = intent ? await getSiteServices("cs") : [];
   const service = catalog.find(service => service.href === services[0]?.href);

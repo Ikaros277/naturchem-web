@@ -42,7 +42,7 @@ Krajský úřad vydává povolení provozu vyjmenovaných zdrojů, ČIŽP kontro
 | Povolení nebo změna vyjmenovaného zdroje | Krajský úřad | Žádost, odborné podklady, popis technologie |
 | Kontrola emisí, filtrace, SPE, ISPOP | ČIŽP | Součinnost, evidence, protokoly, náprava |
 | Měření na pracovišti, kategorizace, kolaudace | KHS | Protokoly, popis prací, ochranná opatření |
-| Integrované povolení | Krajský úřad | Žádost IPPC a plnění závazných podmínek |
+| [Integrované povolení](/sluzby/ippc-integrovana-povoleni/) | Krajský úřad | Žádost IPPC a plnění závazných podmínek |
 | Metodický výklad nebo celostátní agenda | MŽP | Podle konkrétního řízení; běžný provoz řeší kraj a kontrolní orgány |
 
 Povolení provozu běžného vyjmenovaného zdroje vydává krajský úřad. Vymezuje v něm schválený provoz zdroje a emisní podmínky. Krajská hygienická stanice (KHS) při kontrole pracoviště posuzuje, jakým koncentracím látek jsou zaměstnanci vystaveni například při broušení nebo lakování.
@@ -78,7 +78,7 @@ Před změnou suroviny, kapacity nebo filtrace porovnejte plánovaný provoz s p
 
 Pokud KHS žádá doložit expozici obsluhy, připravte popis práce a protokol z měření v dýchací zóně pracovníka. Z výsledků měření na výduchu se koncentrace u obsluhy určit nedá. Pro kontrolu emisního limitu naopak potřebujete údaje o tom, co odchází výduchem.
 
-Při změně technologie si před podáním žádosti ověřte, zda kraj potřebuje také odborný posudek nebo rozptylovou studii. Pokud kontrola odhalila závadu na filtru, zaznamenejte její příčinu, termín opravy a způsob ověření funkce po opravě.
+Při změně technologie si před podáním žádosti ověřte, zda kraj potřebuje také [odborný posudek](/sluzby/odborne-posudky/) nebo rozptylovou studii. Pokud kontrola odhalila závadu na filtru, zaznamenejte její příčinu, termín opravy a způsob ověření funkce po opravě.
 
 ## Co připravit před kontaktem s úřadem
 

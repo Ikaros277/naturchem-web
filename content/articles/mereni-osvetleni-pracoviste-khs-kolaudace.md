@@ -44,7 +44,7 @@ Při posouzení je podstatný dokončený stav a skutečné pracovní úkoly. Pr
 
 ## Úpravy osvětlení při nevyhovujícím výsledku
 
-Podle příčiny může pomoci doplnění místního světla, jiná regulace, údržba svítidel nebo změna rozmístění. Rozsáhlejší nesoulad může vyžadovat úpravu světelnětechnického návrhu. Vhodné je zaměřit zásah na konkrétní nevyhovující plochy a úkoly.
+Podle příčiny může pomoci doplnění místního světla, jiná regulace, údržba svítidel nebo změna rozmístění. Rozsáhlejší nesoulad může vyžadovat úpravu [světelnětechnického návrhu](/sluzby/vypocty-osvetleni/). Vhodné je zaměřit zásah na konkrétní nevyhovující plochy a úkoly.
 
 Měření osvětlenosti a rovnoměrnosti má svůj rozsah. Posouzení oslnění, blikání nebo nouzového osvětlení je třeba vymezit podle příslušného účelu; nelze je automaticky odvozovat z jediného měření luxů. Co prověřit v jednotlivých situacích, uvádíme v přehledu [nedostatečného osvětlení na pracovišti](/poradna/nedostatecne-osvetleni-pracoviste-co-se-meri-podklady/).
 

@@ -34,9 +34,9 @@ U nové lakovny se například řeší spotřeba rozpouštědel a odsávání. U
 
 ## Jaké povinnosti mohou ovlivnit přípravu
 
-Zařazení zdroje podle zákona o ochraně ovzduší určuje příslušné požadavky na povolení a jeho podklady. U záměrů splňujících podmínky zákona o EIA se řeší zjišťovací řízení nebo posouzení vlivů. JES sdružuje vybrané environmentální úkony podle zákonného rozsahu. Při společném plánování prací pomůže přehled [podkladů pro povolení průmyslového provozu](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
+Zařazení zdroje podle zákona o ochraně ovzduší určuje příslušné požadavky na povolení a jeho podklady. U záměrů splňujících podmínky zákona o EIA se řeší [zjišťovací řízení](/sluzby/zjistovaci-rizeni-eia/) nebo posouzení vlivů. JES sdružuje vybrané environmentální úkony podle zákonného rozsahu. Při společném plánování prací pomůže přehled [podkladů pro povolení průmyslového provozu](/poradna/jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi/).
 
-Hluková studie vyhodnocuje dopad navrhovaného provozu na chráněné prostory. Její závěr závisí na posuzované pracovní době, souběhu zařízení a jejich parametrech. Změna těchto předpokladů se proto promítá také do odborných podkladů.
+[Hluková studie](/sluzby/hlukove-studie/) vyhodnocuje dopad navrhovaného provozu na chráněné prostory. Její závěr závisí na posuzované pracovní době, souběhu zařízení a jejich parametrech. Změna těchto předpokladů se proto promítá také do odborných podkladů.
 
 ## Když se projekt během přípravy mění
 

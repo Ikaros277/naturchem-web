@@ -53,7 +53,7 @@ Protokol je podkladem pro kontrolu plnění emisních limitů a související ev
 
 Při objednání [autorizovaného měření emisí](/sluzby/mereni-emisi/) s Vámi domluvíme, kdo ohlásí termín v ISPOP a jaké podklady nám k tomu předáte.
 
-[Poptat měření a související podání](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
+[Poptat měření a související podání](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Pot%C5%99ebuji%20zajistit%20m%C4%9B%C5%99en%C3%AD%20emis%C3%AD%20a%20souvisej%C3%ADc%C3%AD%20pod%C3%A1n%C3%AD%20v%20ISPOP.%20Provozovna%20a%20zdroj%3A#poptavkovy-formular).
 
 ## Zdroje
 

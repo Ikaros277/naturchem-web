@@ -56,7 +56,7 @@ Pokud má ohlášení podat externí správce, vymezte předem v jeho zmocnění
 
 Zajistíme [autorizované měření emisí](/sluzby/mereni-emisi/) a vysvětlíme potřebnou součinnost. Podrobné rozdělení rolí najdete v přehledu [povinností provozovatele a autorizované osoby](/poradna/ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba/).
 
-[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
+[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20emis%C3%AD%20v%C4%8Detn%C4%9B%20ohl%C3%A1%C5%A1en%C3%AD%20term%C3%ADnu.%20Provozovna%2C%20zdroj%20a%20p%C5%99edpokl%C3%A1dan%C3%BD%20term%C3%ADn%3A#poptavkovy-formular).
 
 ## Zdroje
 

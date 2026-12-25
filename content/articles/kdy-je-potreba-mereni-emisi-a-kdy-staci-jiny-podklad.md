@@ -64,7 +64,7 @@ U povinného jednorázového měření si s [autorizovanou osobou](/autorizovana
 
 Pošlete nám povolení a stručný popis provozu. Ověříme, zda máte emise měřit, nebo je u Vašeho zdroje můžete zjišťovat jiným způsobem. Pokud je měření potřeba, navrhneme jeho rozsah a termín.
 
-[Ověřit povinnost měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
+[Ověřit povinnost měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Pot%C5%99ebuji%20ov%C4%9B%C5%99it%2C%20zda%20mus%C3%ADme%20m%C4%9B%C5%99it%20emise.%20Provozovna%20a%20typ%20za%C5%99%C3%ADzen%C3%AD%3A#poptavkovy-formular).
 
 ## Zdroje
 

@@ -428,6 +428,10 @@ export const faqCategories: FaqCategory[] = [
         paragraphs: [
           "Vibration measurement is addressed mainly when employees work with vibrating tools, machines, vehicles or equipment that can transmit vibration to the hands or whole body. Typical examples include grinders, hammers, compaction equipment, handling equipment, construction machinery, tractors or work machines.",
           "Measurement can serve as documentation for job categorisation, risk verification or response to a KHS requirement."
+        ],
+        links: [
+          { label: "Workplace vibration measurement", href: "/sluzby/mereni-vibraci" },
+          { label: "Request a vibration measurement", href: contactUrl("Měření vibrací", "We need a workplace vibration measurement. Site and tools or vehicles used:") }
         ]
       },
       {

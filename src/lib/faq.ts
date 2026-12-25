@@ -453,6 +453,10 @@ export const faqCategories: FaqCategory[] = [
         paragraphs: [
           "Měření vibrací se řeší zejména tehdy, pokud zaměstnanci pracují s vibrujícím nářadím, stroji, vozidly nebo zařízeními, která mohou přenášet vibrace na ruce nebo celé tělo. Typicky jde o brusky, kladiva, hutnicí techniku, manipulační techniku, stavební stroje, traktory nebo pracovní stroje.",
           "Měření může být podkladem pro kategorizaci prací, ověření rizika nebo reakci na požadavek KHS."
+        ],
+        links: [
+          { label: "Měření vibrací na pracovišti", href: "/sluzby/mereni-vibraci" },
+          { label: "Poptat měření vibrací", href: contactUrl("Měření vibrací", "Poptávám měření vibrací. Místo a používané nářadí nebo vozidla:") }
         ]
       },
       {

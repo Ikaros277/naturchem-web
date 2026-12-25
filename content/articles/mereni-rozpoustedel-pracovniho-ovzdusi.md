@@ -55,7 +55,7 @@ Na starším protokolu porovnejte označení zdroje a výduchu se současnou sku
 
 K objednávce přiložte povolení provozu a popište změny od posledního měření. Domluvíme s Vámi, v jakém režimu má zařízení během zkoušky pracovat a jak připravit měřicí místo pro [autorizované měření emisí](/sluzby/mereni-emisi/).
 
-[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
+[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20emis%C3%AD.%20M%C3%ADsto%2C%20za%C5%99%C3%ADzen%C3%AD%20a%20vhodn%C3%BD%20term%C3%ADn%20m%C4%9B%C5%99en%C3%AD%3A#poptavkovy-formular).
 
 ## Zdroje
 

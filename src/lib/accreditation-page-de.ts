@@ -25,26 +25,32 @@ export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
 export const scopeGroups = [
   {
     title: "Emissionen aus stationären Quellen",
+    serviceHref: "/sluzby/mereni-emisi",
     text: "Probenahme, Bestimmung von Emissionskomponenten, TOC/VOC, Partikeln, NOx, CO, SO₂, O₂ und zugehörigen Parametern."
   },
   {
     title: "Arbeitsplatz- und Raumluft",
+    serviceHref: "/sluzby/pracovni-prostredi",
     text: "Staub, organische Stoffe, Chemikalien, Aerosole, Fasern und betriebliche Belastung."
   },
   {
     title: "Mikroklima",
+    serviceHref: "/sluzby/mereni-mikroklimatu",
     text: "Temperatur, Druck, Luftfeuchtigkeit und Luftgeschwindigkeit in der Arbeitsumgebung."
   },
   {
     title: "Beleuchtung",
+    serviceHref: "/sluzby/mereni-osvetleni",
     text: "Künstliche Beleuchtung im Innen- und Außenbereich."
   },
   {
     title: "Vibration",
+    serviceHref: "/sluzby/mereni-vibraci",
     text: "Handübertragene Vibration und Ganzkörpervibration für Hygiene- und Arbeitsschutzzwecke."
   },
   {
     title: "Lärm",
+    serviceHref: "/sluzby/mereni-hluku",
     text: "Lärm am Arbeitsplatz und außerhalb des Arbeitsplatzes gemäß den geltenden Methoden."
   }
 ] as const;

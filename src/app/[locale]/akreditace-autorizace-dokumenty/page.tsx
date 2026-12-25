@@ -138,7 +138,7 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
               <article key={group.title} className="card scope-card">
                 <div className="scope-card-head">
                   <ServiceIcon icon={getAccreditationScopeIconKey(group.title)} size={20} />
-                  <h3>{group.title}</h3>
+                  <h3><Link href={link(group.serviceHref)}>{group.title}</Link></h3>
                 </div>
                 <p className="muted">{group.text}</p>
               </article>

@@ -18,6 +18,7 @@ import { getServiceDetailCopy } from "@/lib/i18n/service-detail-copy";
 import { getSeoLandingCopy } from "@/lib/i18n/seo-landing-i18n";
 import { getWorkProcessCopy } from "@/lib/i18n/work-process-i18n";
 import { getSiteServices } from "@/lib/i18n/content";
+import { emissionAuthorizationSource } from "@/lib/verified-accreditation-scope";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { renderRichText, splitLeadSentence, stripRichText } from "@/lib/rich-text";
 import type { SeoLanding } from "@/lib/seo-landings";
@@ -69,7 +70,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const intro = kolaudace ? "Podle zadání změříme hluk, osvětlení nebo podmínky na pracovišti. Výsledky předáme v protokolech z měření."
     : hall ? "Pro novou výrobní halu navrhneme rozsah měření podle technologie, pracovišť a požadavku KHS."
     : landing.slug === "autorizovana-osoba-mereni-emisi" && locale === "cs"
-      ? "Pošlete nám povolení provozu a poslední protokol. Ověříme, které látky a výduchy má měření zahrnout."
+      ? "Naši autorizaci najdete v registru Ministerstva životního prostředí. Přehled akreditovaných metod uvádí příloha osvědčení laboratoře."
     : splitLeadSentence(landing.intro)?.lead ?? stripRichText(landing.intro);
   const contactLabel = localNoise ? "Poptat měření hluku"
     : kolaudace ? "Poptat měření pro kolaudaci"
@@ -98,6 +99,9 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     </section>
     <div className={styles.credentials}><div className={`container ${styles.credentialInner}`}>
       <p><span className={styles.seal} aria-hidden="true">✓</span>{category === "measurement" ? ui.lab : categoryLabel}</p>
+      {landing.slug === "autorizovana-osoba-mereni-emisi" && locale === "cs" && (
+        <a href={emissionAuthorizationSource.registry} target="_blank" rel="noopener noreferrer">NATURCHEM v registru MŽP</a>
+      )}
       <a href={href("/akreditace-autorizace-dokumenty")}>{blocks.credentials.link}</a>
     </div></div>
     <div className={`container ${styles.body}`}>

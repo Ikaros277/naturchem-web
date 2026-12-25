@@ -36,6 +36,12 @@ const expected = {
   "zjistovaci-rizeni-eia": "EIA a oznámení záměru"
 };
 const articles = {
+  "elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele": "Měření emisí",
+  "ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba": "Měření emisí",
+  "kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad": "Měření emisí",
+  "priprava-na-mereni-emisi": "Měření emisí",
+  "mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci": "Měření vibrací",
+  "prekroceni-emisniho-limitu-dalsi-postup": "Měření emisí",
   "jake-podklady-potrebujete-pro-povoleni-prumysloveho-provozu-z-hlediska-zivotniho-prostredi": "EIA a oznámení záměru",
   "jednotne-environmentalni-stanovisko-podklady-rychlejsi-rizeni": "EIA a oznámení záměru",
   "kontinualni-mereni-emisi-hlaseni-isko-2028": "Měření emisí",
@@ -244,6 +250,24 @@ for (const lang of ["cs", "en", "de"]) {
   }
 }
 for (const [slug, choice] of Object.entries(articles)) check("cs", "poradna", slug, choice, 1);
+check("cs", "", "autorizovana-osoba-mereni-emisi", "Měření emisí", 2);
+for (const lang of ["cs", "en", "de"]) {
+  const prefix = lang === "cs" ? "" : "/" + lang;
+  for (const slug of ["faq", "pristrojove-vybaveni", "akreditace-autorizace-dokumenty"]) {
+    const main = fs.readFileSync(path.join(root, ".next/server/app", lang, slug + ".html"), "utf8")
+      .match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(main, lang + "/" + slug);
+    const urls = [...main.matchAll(/href="([^"]+)"/g)].map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"));
+    for (const service of ["mereni-vibraci", "mereni-emisi"]) {
+      assert.ok(urls.some(u => u.pathname === prefix + "/sluzby/" + service + "/"), [lang, slug, service].join("/"));
+    }
+    if (slug === "faq") {
+      const request = urls.find(u => u.pathname === prefix + "/kontakt/" && u.searchParams.get("service") === "Měření vibrací");
+      assert.equal(request?.hash, "#poptavkovy-formular", lang + ": FAQ vibration form");
+      assert.match(readContactUrlPrefill(request.search).initialMessage, {cs: /vibrací/, en: /vibration/, de: /Vibrationsmessung/}[lang]);
+    }
+  }
+}
 const vibrationArticles = [
   "automotive-provoz-co-se-typicky-meri-a-posuzuje",
   "kategorizace-praci-jake-mereni-je-potreba-jako-podklad",

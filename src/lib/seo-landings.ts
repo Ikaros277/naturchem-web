@@ -985,10 +985,10 @@ export const seoLandings: SeoLanding[] = [
   },
   {
     slug: "autorizovana-osoba-mereni-emisi",
-    title: "Autorizované měření emisí stacionárních zdrojů",
+    title: "Jak ověřit autorizaci k měření emisí",
     metaDescription:
-      "Jednorázové měření emisí smí provádět jen autorizovaná osoba. Akreditovaná laboratoř č. 1599: TZL, NOx, CO, SO₂, TOC, VOC a těžké kovy. Pošlete povolení provozu.",
-    h1: "Autorizované měření emisí ze zdrojů znečišťování ovzduší",
+      "Ověřte si autorizaci společnosti NATURCHEM v registru MŽP a rozsah akreditovaných metod. Podle popisu zdroje a povolení upřesníme, co a kde změřit.",
+    h1: "Jak ověřit autorizaci k měření emisí",
     intro:
       "Jednorázové měření emisí smí podle zákona provádět jen autorizovaná osoba. Změříme emise z kotelen, lakoven, sušáren i dalších zdrojů a pomůžeme s oznámením v ISPOP.",
     sections: [

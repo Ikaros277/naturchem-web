@@ -25,26 +25,32 @@ export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
 export const scopeGroups = [
   {
     title: "Emise ze stacionárních zdrojů",
+    serviceHref: "/sluzby/mereni-emisi",
     text: "Vzorkování, stanovení emisních složek, TOC/VOC, TZL, NOx, CO, SO₂, O₂ a související veličiny."
   },
   {
     title: "Pracovní a vnitřní ovzduší",
+    serviceHref: "/sluzby/pracovni-prostredi",
     text: "Prašnost, organické látky, chemické látky, aerosoly, vlákna a provozní expozice."
   },
   {
     title: "Mikroklima",
+    serviceHref: "/sluzby/mereni-mikroklimatu",
     text: "Teplota, tlak, vlhkost a rychlost proudění vzduchu v pracovním prostředí."
   },
   {
     title: "Osvětlení",
+    serviceHref: "/sluzby/mereni-osvetleni",
     text: "Umělé osvětlení ve vnitřním i venkovním prostředí."
   },
   {
     title: "Vibrace",
+    serviceHref: "/sluzby/mereni-vibraci",
     text: "Vibrace přenášené na ruce a celkové vibrace pro hygienické a BOZP účely."
   },
   {
     title: "Hluk",
+    serviceHref: "/sluzby/mereni-hluku",
     text: "Hluk v pracovním i mimopracovním prostředí podle platných metod."
   }
 ] as const;

@@ -14,6 +14,9 @@
 }
 
 .equipment-service-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
   margin: 1rem 0 0;
   font-size: 0.92rem;
   font-weight: 600;

@@ -24,13 +24,17 @@ export function getLocation() {
   return dateInPrague() + window.location.hash;
 }
 
+export function guideFragment(next: string[], from = "", plan = false, branch = "") {
+  const route = plan ? ["2027", ...next] : next;
+  const context = from && next.length && next[0] !== "soubeh" ? "~" + from : "";
+  return route.join("/") + context + (branch ? "!" + branch : "");
+}
+
 export function navigateGuide(next: string[], from = "", plan = false, branch = "", profileName = "") {
   // Native fragment changes create history entries without Next's route state.
   // Use the App Router's patched History API, including when resetting to step one.
   const url = new URL(window.location.href);
-  const route = plan ? ["2027", ...next] : next;
-  url.hash = route.join("/") + (from && next.length && next[0] !== "soubeh" ? "~" + from : "");
-  if (branch) url.hash += "!" + branch;
+  url.hash = guideFragment(next, from, plan, branch);
   window.history.pushState({ guideParent: true, guideProfile: profileName }, "", url);
   window.dispatchEvent(new Event("guide:step"));
 }

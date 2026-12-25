@@ -3,6 +3,7 @@ import en from "../../public/search/poradna-listing-en.json";
 import de from "../../public/search/poradna-listing-de.json";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
+import { serviceGuideLink } from "@/lib/service-guide-links";
 
 // Generated before dev/build; each list contains only published translations.
 const published = { cs, en, de };
@@ -207,9 +208,11 @@ export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Pro
     return [article];
   });
   const example = examples[serviceSlug];
-  if (!articles.length && !example && !region) return null;
+  const guide = serviceGuideLink(serviceSlug, locale);
+  if (!articles.length && !example && !region && !guide) return null;
   return (
     <nav className="context-links" aria-label={labels[locale]} data-service-reading>
+      {guide && !links.has(guide.href) && <a href={guide.href} data-service-guide>{guide.label}</a>}
       {articles.map(article => (
         <a key={article.slug} href={article.href}>
           {article.title}

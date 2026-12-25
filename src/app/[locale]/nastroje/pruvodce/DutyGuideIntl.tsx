@@ -1,48 +1,39 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect, useRef, useSyncExternalStore } from "react";
+import { useState, useEffect, useRef } from "react";
 import { localizeHref } from "@/lib/i18n/navigation";
-import { localizeGuidance } from "@/lib/i18n/duty-guide/guidance";
-import { guideText, localizeGuideMenu } from "@/lib/i18n/duty-guide/menu";
-import { sourceGuidePath } from "@/lib/stationary-source-guide";
-import { choiceMenu } from "./choices";
-import { resolveGuide } from "./period";
-import { customerGuidance, resultLabels } from "./customer-guidance";
-import { routing, sources, sourceHref } from "./results";
-import { helpFor } from "./journey";
-import { useAirGuideDate } from "../pruvodce-stacionarnim-zdrojem/AirGuidePeriod";
+import { useGuideModule } from "./use-guide-module";
+import type { intlStep } from "./intl-step";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
 
-function subscribe(refresh: () => void) {
-  window.addEventListener("hashchange", refresh);
-  return () => window.removeEventListener("hashchange", refresh);
+const loadIntl = () => import("./intl-step").then(m => m.intlStep);
+function warm() {
+  void loadIntl().catch(() => {});
 }
 
-export function DutyGuideIntl({ locale, initialDate }: { locale: "en" | "de"; initialDate: string }) {
-  const date = useAirGuideDate(initialDate);
-  const hash = useSyncExternalStore(subscribe, () => location.hash, () => "");
+export function DutyGuideIntl({ locale, initialDate, first }: {
+  locale: "en" | "de"; initialDate: string; first: ReturnType<typeof intlStep>;
+}) {
+  const { date, hash, engine, pending, failed } = useGuideModule(initialDate, loadIntl);
   const t = (en: string, de: string) => locale === "en" ? en : de;
   const [detail, open] = useState<{ hash: string; date: string; index: number }>();
   const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => { if (hash || detail) heading.current?.focus(); }, [hash,detail,date]);
+  useEffect(() => { if (hash || detail) heading.current?.focus(); }, [hash,detail,date,engine]);
   const hero = <header className={styles.hero}><div className={styles.heroInner}>
       <p className={styles.preview}>{t("Czech Republic", "Tschechien")}</p>
       <h1>{t("Guide to your obligations", "Wegweiser zu Ihren Pflichten")}</h1>
       <p className={styles.heroDescription}>{t("Initial assessment under Czech law", "Ersteinschätzung nach tschechischem Recht")}</p>
     </div></header>;
-  if (!date) return <main className={styles.page} lang={locale}>{hero}
-    <p role="status">{t("Checking the date…","Datum wird geprüft…")}</p>
+  if (pending) return <main className={styles.page} lang={locale}>{hero}
+    {failed ? <div role="alert">
+      <p>{t("The next step could not load. Your choices are saved in the link.", "Der nächste Schritt konnte nicht geladen werden. Ihre Auswahl bleibt im Link erhalten.")}</p>
+      <button type="button" className={styles.secondary} onClick={() => window.location.reload()}>{t("Try again","Erneut versuchen")}</button>
+      <Link href={localizeHref("/sluzby/",locale)} prefetch={false}>{t("All services","Alle Leistungen")}</Link>
+    </div> : <p role="status">{t("Loading the guide…","Wegweiser wird geladen…")}</p>}
   </main>;
-  const state = resolveGuide(hash,date);
-  const { question, path, result } = state;
-  const id = path.at(-1) ?? "start";
-  const active = !state.invalid && !state.limited && !state.preparationOnly;
-  const tx = (s?: string) => s ? guideText(locale,s) : "";
-  const outcome = active && result ? customerGuidance(locale, path, localizeGuidance(locale, result)) : undefined;
-  const showContact = Boolean(outcome?.service || outcome?.enquiry);
-  const labels = resultLabels(locale, showContact);
-  const items = active && question ? localizeGuideMenu(locale, choiceMenu(id,question.options)) : [];
+  const state = engine ? engine(locale, hash, date) : first;
+  const { question, path, active, outcome, showContact, labels, items, sourceGuide, citations, servicePath } = state;
   const group = detail?.hash === hash && detail.date === date ? items[detail.index]?.followUp : undefined;
   const options = group?.items ?? items;
   function go(route: string[], plan = state.planning && state.canPlan) {
@@ -50,8 +41,7 @@ export function DutyGuideIntl({ locale, initialDate }: { locale: "en" | "de"; in
     window.location.assign("#" + [...(plan ? ["2027"] : []), ...route].join("/"));
   }
   const link = (url: string) => localizeHref(url,locale);
-  const contact = link("/kontakt/#poptavkovy-formular");
-  const sourceGuide = "/" + locale + sourceGuidePath;
+  const contact = link(state.contactPath);
   const pairs = (rows?: [string,string][]) => rows?.map(([title,body]) => <div key={title}>
     <h3>{title}</h3><p>{body}</p>
   </div>);
@@ -62,14 +52,14 @@ export function DutyGuideIntl({ locale, initialDate }: { locale: "en" | "de"; in
         {active && <p className={styles.eyebrow}>{state.annualResult
           ? t("Reporting year 2026", "Berichtsjahr 2026") : state.year2027 ? "2027" : "2026"}</p>}
         <h2 className={styles.question} id="duty-step" tabIndex={-1} ref={heading}>
-          {active ? outcome?.title ?? group?.title ?? tx(question?.title)
+          {active ? outcome?.title ?? group?.title ?? question?.title
             : t("Please check the period and your selection", "Bitte prüfen Sie Zeitraum und Auswahl")}
         </h2>
         {!active && <p>{t("There is no verified answer for this link. Choose your situation again or send us the details.", "Für diesen Link liegt keine geprüfte Antwort vor. Wählen Sie Ihre Situation erneut oder senden Sie uns die Einzelheiten.")}</p>}
         {active && question && <>
-          {!group && question.help && <p className={styles.hint}>{tx(question.help)}</p>}
-          {!group && path.length > 0 && helpFor(path) && <p className={styles.hint}>{tx(helpFor(path))}</p>}
-          <div className={styles.choices}>{options.map((item,index) => {
+          {!group && question.help && <p className={styles.hint}>{question.help}</p>}
+          {!group && question.hint && <p className={styles.hint}>{question.hint}</p>}
+          <div className={styles.choices} onFocus={engine ? undefined : warm} onPointerDown={engine ? undefined : warm}>{options.map((item,index) => {
             const label = <span><strong>{item.label}</strong>{item.note && <span style={{display:"block"}}>{item.note}</span>}</span>;
             return !("followUp" in item && item.followUp) && item.next === "zdroj"
               ? <Link key={item.next} className={styles.option} href={sourceGuide} prefetch={false}>{label}</Link>
@@ -88,14 +78,14 @@ export function DutyGuideIntl({ locale, initialDate }: { locale: "en" | "de"; in
           <p>{outcome.offer}</p>
           {showContact && <div className={styles.actions}>
             <Link href={contact} prefetch={false} className={styles.primary}>{outcome.contactLabel || t("Contact us","Kontakt aufnehmen")}</Link>
-            {outcome.service && <Link href={link(routing[outcome.service][0])} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
+            {servicePath && <Link href={link(servicePath)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
             {outcome.airGuide && <Link href={sourceGuide} prefetch={false}>{t("Check classification","Einstufung prüfen")}</Link>}
           </div>}
           <h3>{labels.docs}</h3>
           <p>{outcome.docs}</p>
-          {!!outcome.sources.length && <details className={styles.sources}>
+          {!!citations?.length && <details className={styles.sources}>
             <summary>{t("Original sources","Originalquellen")}</summary>
-            <ul>{outcome.sources.map(key => <li key={key}><a lang="cs" href={sourceHref(key,state.canPlan && state.year2027 && !state.annualResult)}>{sources[key].label}</a></li>)}</ul>
+            <ul>{citations.map(({key, href, label}) => <li key={key}><a lang="cs" href={href}>{label}</a></li>)}</ul>
           </details>}
         </>}
         <div className={styles.actions}>

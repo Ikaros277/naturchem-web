@@ -1,8 +1,8 @@
-import type { Ref } from "react";
+import type { MouseEvent, Ref } from "react";
 import Link from "next/link";
 import type { customerScreen } from "./customer-menu";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
-import { navigateGuide } from "./guide-location";
+import { guideFragment, navigateGuide } from "./guide-location";
 import styles from "./guide.module.css";
 
 export const art: Record<string, [string, number]> = {
@@ -64,14 +64,24 @@ export function GuideOpening({ first, warm, heading }: {
 }) {
   const { screen, canPlan, planning, limited, year2027 } = first;
   const { quick, items } = screen;
-  function choose(item: typeof items[number]) {
-    navigateGuide(item.via ?? (item.panel ? [] : [item.next]), "", planning, item.panel, item.profile);
+  // Keep the first choice even if the click precedes hydration. After hydration
+  // preserve the same URL with the extra history state used by the back button.
+  function destination(item: typeof items[number]) {
+    const next = item.via ?? (item.panel ? [] : [item.next]);
+    return {
+      href: "#" + guideFragment(next, "", planning, item.panel),
+      onClick(event: MouseEvent<HTMLAnchorElement>) {
+        if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        navigateGuide(next, "", planning, item.panel, item.profile);
+      }
+    };
   }
   const shortcut = quick && (
     <div className={styles.quick} role="group" aria-label={quick.title}>
       <strong>{quick.title}</strong>
       <div>{quick.links.map(item => (
-        <button type="button" key={item.next} onClick={() => choose(item)}>{item.label}</button>
+        <a key={item.next} {...destination(item)}>{item.label}</a>
       ))}</div>
     </div>
   );
@@ -118,12 +128,12 @@ export function GuideOpening({ first, warm, heading }: {
             <div className={styles.group} role="group" aria-label={screen.title}>
               {items.map(item => {
                 const drawing = art[item.next];
-                return <button type="button" key={item.next} data-area={item.next} className={styles.option}
-                  onPointerEnter={warm} onClick={() => choose(item)}>
+                return <a key={item.next} data-area={item.next} className={styles.option}
+                  onPointerEnter={warm} {...destination(item)}>
                   {drawing && <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>}
                   <span className={styles.words}><strong>{item.label}</strong>{item.note && <span>{item.note}</span>}</span>
                   <span className={styles.arrow}><Arrow /></span>
-                </button>;
+                </a>;
               })}
             </div>
           </div>

@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-require-imports */
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const { gzipSync } = require("node:zlib");
 const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const app = path.join(root, ".next/server/app");
@@ -14,6 +15,32 @@ function readPage(locale, route) {
   return fs.readFileSync(htmlFile, "utf8");
 }
 for (const locale of ["cs", "en", "de"]) {
+  // Count executable modern-browser chunks, not unused legacy fallbacks or
+  // scripts fetched after a user action. The rule engine alone used to add
+  // over 200 kB on foreign-language entry pages.
+  const guide = readPage(locale, "/nastroje/pruvodce");
+  const fonts = fs.readFileSync(path.join(root, "src/lib/font.css"), "utf8");
+  const hints = Array.from(guide.split("</head>")[0].matchAll(/<link [^>]+>/g), m => m[0])
+    .filter(tag => tag.includes('rel="preload"') && tag.includes('as="font"'));
+  assert.equal(hints.length, 2, locale + ": one preload for each local font subset");
+  const urls = hints.map(tag => tag.match(/href="(\/fonts\/[^"]+\.woff2)"/)?.[1]);
+  assert.equal(new Set(urls).size, 2);
+  for (const [i, url] of urls.entries()) {
+    assert.ok(url && fonts.includes(url) && fs.existsSync(path.join(root, "public", url)), "Stale font preload");
+    assert.match(hints[i], /crossorigin="(?:anonymous)?"/i, "Match font request credentials");
+  }
+  const initial = new Set();
+  for (const [tag, url] of guide.matchAll(/<script\b[^>]*\bsrc="(\/_next\/static\/[^"?]+\.js)(?:\?[^"]*)?"[^>]*>/g)) {
+    if (!/\bnomodule\b/i.test(tag)) initial.add(url);
+  }
+  assert.ok(initial.size > 0, "Guide must load the interactive shell");
+  let transfer = 0;
+  for (const url of initial) {
+    const script = fs.readFileSync(path.join(root, ".next", url.slice("/_next/".length)));
+    transfer += gzipSync(script).length;
+  }
+  assert.ok(transfer < 215000, locale + " guide: check for eagerly bundled rules (" + transfer + " B)");
+  console.log("PASS " + locale + " guide: " + transfer + " B gzip of initial script tags");
   const about = readPage(locale, "/o-spolecnosti-naturchem");
   assert.equal((about.match(/class="card team-card"/g) || []).length, 2, "Only Hezina and Svátová in the public team");
   assert.doesNotMatch(about, /Žilkov|zilkova@|736\s*778\s*391/, "Removed contact must not remain in the rendered company page");

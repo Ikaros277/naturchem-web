@@ -47,7 +47,7 @@ U návazných výrobních operací, oddělených ploch nebo různých druhů tec
 
 Pro provozovatele je nejvhodnějším okamžikem příprava rozšíření výroby. Lze tak zjistit, zda se má měnit povolení a zda budou potřebné odborné podklady.
 
-Posoudíme, jak se na Vaše zařízení vztahují pravidla sčítání. Podle výsledku připravíme [odborný posudek](/sluzby/odborne-posudky/) či navazující dokumentaci. [Pro konzultaci nám pošlete popis stávajících a plánovaných zařízení](/kontakt/).
+Posoudíme, jak se na Vaše zařízení vztahují pravidla sčítání. Podle výsledku připravíme [odborný posudek](/sluzby/odborne-posudky/) či navazující dokumentaci. [Pro konzultaci nám pošlete popis stávajících a plánovaných zařízení](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20prov%C4%9B%C5%99it%20s%C4%8D%C3%ADt%C3%A1n%C3%AD%20zdroj%C5%AF.%20Um%C3%ADst%C4%9Bn%C3%AD%20a%20popis%20za%C5%99%C3%ADzen%C3%AD%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

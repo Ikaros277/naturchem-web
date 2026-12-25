@@ -48,7 +48,7 @@ Pokud se opatření stane součástí závazných podmínek, je potřeba zajisti
 
 Pokud se podněty objevují zejména za sucha při odjezdu vozidel, začněte prověřením pojezdů a výjezdu z areálu. Šíření prachu z povrchu komunikace vyžaduje jiné řešení než úlet přímo z hromady sypkého materiálu.
 
-Zpracujeme [odborný posudek](/sluzby/odborne-posudky/), [rozptylovou studii](/sluzby/rozptylove-studie/) a navazující podklady. [Pošlete nám popis situace a dostupná povolení](/kontakt/).
+Zpracujeme [odborný posudek](/sluzby/odborne-posudky/), [rozptylovou studii](/sluzby/rozptylove-studie/) a navazující podklady. [Pošlete nám popis situace a dostupná povolení](/kontakt/?category=nevim&message=%C5%98e%C5%A1%C3%ADme%20deponii.%20Um%C3%ADst%C4%9Bn%C3%AD%2C%20materi%C3%A1l%20a%20zp%C5%AFsob%20manipulace%3A#poptavkovy-formular).
 
 ### Právní podklady
 

@@ -3,15 +3,15 @@ import type { DedicatedServicePage } from "./dedicated-service-pages";
 export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   "hlukove-studie": {
     slug: "sluzby/hlukove-studie",
-    title: "Lärmstudien für KHS und Baubehörde",
+    title: "Schallgutachten für Bauvorhaben in Tschechien",
     description:
-      "Lärmstudien für KHS, Baubehörde und UVP: Betriebsgelände, HVAC, Wärmepumpen und Verkehr. Wir beraten, wann eine Studie genügt und wann eine Lärmmessung nötig ist.",
+      "Wir berechnen die Lärmbelastung durch Anlagen, Lüftung und Verkehr für Bauvorhaben in Tschechien und prüfen, wann eine Messung erforderlich ist.",
     intro:
       "Wir berechnen, wie sich der Lärm von Anlagen, Verkehr oder dem gesamten Betriebsgelände auf die Umgebung auswirkt. Liegt Ihnen eine Anforderung der regionalen Hygienebehörde (**KHS**) oder der Baubehörde vor, klären wir mit Ihnen, ob eine **Lärmstudie** oder eine Messung gefragt ist.",
     contactService: "Hlukové studie",
     faqCategoryId: "hluk",
     scope: [
-      "Wir erstellen Lärmberechnungen für Technologien, Standorte, HVAC, Wärmepumpen und Verkehr",
+      "Wir erstellen Lärmberechnungen für Technologien, Standorte, Lüftungsanlagen, Wärmepumpen und Verkehr",
       "Wir bewerten Tages- und Nachtbetriebsarten sowie Quellstandortvarianten",
       "Wir bewerten die Ergebnisse anhand von Grenzwerten und geschützten Außenbereichen",
       "Wir schlagen Lärmminderung oder betriebliche Anpassungen vor, wenn eine Grenzwertüberschreitung wahrscheinlich ist"
@@ -19,11 +19,11 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     whenNeeded: [
       "Eine neue Lärmquelle wird eingeführt oder die Technologie ändert sich",
       "**KHS**, das Bauamt oder die **UVP** verlangen eine Lärmstudie",
-      "Eine **Belegungsgenehmigung**, eine Nutzungsänderung oder eine Nachbarschaftsbeschwerde ist in Bearbeitung",
+      "Eine **Nutzungsgenehmigung**, eine Nutzungsänderung oder eine Nachbarschaftsbeschwerde ist in Bearbeitung",
       "Sie überprüfen die Wirksamkeit von Lärmschutzmaßnahmen vor der Umsetzung"
     ],
     practicalSituations: [
-      "Geräuschstudie für Außenwärmepumpeneinheiten und HVAC",
+      "Geräuschstudie für Außenwärmepumpeneinheiten und Lüftungsanlagen",
       "Lärmstudie für einen Industriestandort mit Nachtbetrieb",
       "Bewertung des Verkehrslärms innerhalb eines Standorts oder einer Nebenstraße",
       "Lärmstudie als UVP oder als Anhang zur Projektdokumentation"
@@ -37,7 +37,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     outputs: [
       "**Lärmstudie** mit Berechnung und Bewertung",
       "Vorschlag für Lärmschutz- oder Betriebsmaßnahmen",
-      "unterstützende Unterlagen für **KHS**, **Baugenehmigung**, Belegungsgenehmigung oder UVP"
+      "unterstützende Unterlagen für **KHS**, **Baugenehmigung**, Nutzungsgenehmigung oder UVP"
     ],
     commonMistakes: [
       "Verwechslung einer Lärmstudie mit einer Lärmmessung für ein noch nicht umgesetztes Projekt",
@@ -61,7 +61,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Die praktische Unterscheidung von Studie und Messung nach Zweck und Projektphase."
       },
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "Eine Lärmstudie ist ein üblicher Anhang für Projekte mit Auswirkungen auf die Nachbarschaft."
       }
@@ -69,16 +69,16 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "odborne-posudky": {
     slug: "sluzby/odborne-posudky",
-    title: "Experteneinschätzungen",
+    title: "Fachgutachten zur Luftreinhaltung",
     description:
-      "Gutachterliche Gutachten nach dem Luftschutzgesetz für Quellen, Technologien, betriebliche Änderungen und Genehmigungsverfahren.",
+      "Fachgutachten für neue Emissionsquellen und Änderungen bestehender Anlagen in Tschechien. Wir werten Messberichte und Genehmigungsauflagen aus.",
     intro:
       "Wir erstellen **Fachgutachten zur Luftreinhaltung** für neue stationäre Emissionsquellen und Änderungen an bestehenden Anlagen. Dabei berücksichtigen wir vorliegende Emissionsmessungen und Auflagen der Betriebsgenehmigung.",
     contactService: "Odborné posudky",
     faqCategoryId: "eia",
     scope: [
       "Wir erstellen Beurteilungen für eine Quelle, einen Technologiewechsel oder eine Kapazitätsänderung",
-      "Wir verknüpfen **Emissionsmessungen**, Ausbreitungsstudien und Betriebsanleitungen",
+      "Wir verknüpfen **Emissionsmessungen**, Ausbreitungsstudien und Betriebsvorschriften",
       "Wir bereiten Antworten auf Anfragen der Regionalbehörde oder **ČIŽP** vor",
       "Zusammenfassung für den Investor vor Einreichung eines Betriebsgenehmigungsantrags"
     ],
@@ -114,10 +114,10 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Ausbreitungsstudien",
         href: "/sluzby/rozptylove-studie",
-        description: "Im Anschluss an die Immissionsgutachten erfolgt häufig ein Gutachten."
+        description: "Berechnung der zusätzlichen Schadstoffbelastung in der Umgebung."
       },
       {
-        title: "Bedienungsanleitungen",
+        title: "Betriebsvorschriften",
         href: "/sluzby/provozni-rady",
         description: "Betriebsdokumentation für eine Quelle nach Genehmigung oder Betriebsänderung."
       }
@@ -125,15 +125,15 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "provozni-rady": {
     slug: "sluzby/provozni-rady",
-    title: "Betriebsanleitungen für Luftverschmutzungsquellen",
+    title: "Betriebsvorschriften für Emissionsquellen in Tschechien",
     description:
-      "Erstellung und Aktualisierung von Betriebshandbüchern für stationäre Luftschadstoffquellen für Betreiber und regionale Behörden.",
+      "Wir erstellen und aktualisieren Betriebsvorschriften für stationäre Emissionsquellen in Tschechien, etwa nach einem Filterumbau oder Brennstoffwechsel.",
     intro:
-      "Wir erstellen die **Betriebsvorschrift** für Ihre Emissionsquelle oder überarbeiten die vorhandene Fassung, etwa bei einem Filterumbau oder Brennstoffwechsel. Maßgeblich sind der tatsächliche Betrieb, die Genehmigung und die Vorgaben für die Emissionsmessung.",
+      "Wir erstellen die **Betriebsvorschrift** (provozní řád) für Ihre Emissionsquelle oder überarbeiten die vorhandene Fassung, etwa bei einem Filterumbau oder Brennstoffwechsel. Maßgeblich sind der tatsächliche Betrieb, die Genehmigung und die Vorgaben für die Emissionsmessung.",
     contactService: "Provozní řády",
     faqCategoryId: "eia",
     scope: [
-      "Wir erstellen eine neue **Betriebsanleitung** für eine Luftverschmutzungsquelle",
+      "Wir erstellen eine neue **Betriebsvorschrift** für eine Luftverschmutzungsquelle",
       "Wir aktualisieren nach Technologie-, Stack- oder Notfallverfahrensänderungen",
       "Wir richten uns nach der Betriebserlaubnis und den neuesten **Emissionsmessungen**",
       "Wir überarbeiten auf Anfrage bei der Regionalbehörde oder **ČIŽP**"
@@ -141,28 +141,28 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     whenNeeded: [
       "Sie planen eine neue Quelle oder eine Betriebsgenehmigungsänderung",
       "Sie ändern Technologie, Brennstoff, Schornstein oder Abgasreinigungsausrüstung",
-      "Die **Betriebsanleitung** spiegelt nicht mehr den tatsächlichen Betrieb wider",
+      "Die **Betriebsvorschrift** spiegelt nicht mehr den tatsächlichen Betrieb wider",
       "Die regionale Behörde oder **ČIŽP** verlangt eine Überarbeitung der Dokumentation"
     ],
     practicalSituations: [
-      "Aktualisierung der Bedienungsanleitung nach Filteraustausch",
-      "Betriebsanleitung für eine Lackieranlage oder Prozessanlage",
+      "Aktualisierung der Betriebsvorschrift nach Filteraustausch",
+      "Betriebsvorschrift für eine Lackieranlage oder Prozessanlage",
       "Ergänzung der Betriebspläne nach Kapazitätsänderung",
       "Abgleich der Dokumentation mit den Ergebnissen der Emissionsmessung"
     ],
     docs: [
-      "vorhandene **Betriebsanleitung** und Betriebserlaubnis",
+      "vorhandene **Betriebsvorschrift** und Betriebserlaubnis",
       "Beschreibung von Technologie, Filterung, Schornsteinen und Notfallzuständen",
       "Emissionsmessberichte und Betriebsaufzeichnungen",
       "Anfrage oder Anforderung einer Behörde"
     ],
     outputs: [
-      "**Betriebsanleitung** bzw. Betriebsanleitungsupdate",
+      "**Betriebsvorschrift** bzw. Betriebsvorschriftsupdate",
       "Übersicht über die eingebauten Betriebsbedingungen",
       "Empfehlungen für Folgeaufzeichnungen und Messungen"
     ],
     commonMistakes: [
-      "Bedienungsanleitung entspricht nicht der tatsächlichen Technik",
+      "Die Betriebsvorschrift passt nicht mehr zur eingesetzten Technik",
       "Fehlender Link zu gemessenen Schadstoffen und Grenzwerten",
       "Die Dokumentation befasst sich nicht mit Nicht-Standard- oder Notfallzuständen"
     ],
@@ -170,12 +170,12 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Emissionsmessung",
         href: "/sluzby/mereni-emisi",
-        description: "Messergebnisse bilden häufig die Grundlage für die Betriebsanleitung."
+        description: "Messergebnisse bilden häufig die Grundlage für die Betriebsvorschrift."
       },
       {
-        title: "ISPOP und konsolidierte Betriebsaufzeichnungen",
+        title: "ISPOP: Jahresmeldungen und Betriebsdaten",
         href: "/sluzby/ispop",
-        description: "An die Betriebsaufzeichnungen und Berichterstattung schließt sich das Betriebshandbuch an."
+        description: "An die Betriebsaufzeichnungen und Berichterstattung schließt sich die Betriebsvorschrift an."
       }
     ]
   },
@@ -224,12 +224,12 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Experteneinschätzungen",
+        title: "Fachgutachten zur Luftreinhaltung",
         href: "/sluzby/odborne-posudky",
         description: "Technische Bewertung von Quellen- und Anlagenänderungen."
       },
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "Bei größeren Änderungen kann IPPC dem EIA-Prozess folgen."
       }
@@ -237,7 +237,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "eia-oznameni-zameru": {
     slug: "sluzby/eia-oznameni-zameru",
-    title: "UVP und Projektmeldung",
+    title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
     description:
       "UVP-Projektanmeldung, Gutachteranhänge und Koordination der Dokumentation für Prüfverfahren und Folgegenehmigungen.",
     intro:
@@ -293,7 +293,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "ispop": {
     slug: "sluzby/ispop",
-    title: "ISPOP und konsolidierte Betriebsaufzeichnungen",
+    title: "ISPOP: Jahresmeldungen und Betriebsdaten",
     description:
       "ISPOP, konsolidierte Betriebsaufzeichnungen und jährliche Berichterstattung für Quellenbetreiber im Zusammenhang mit Emissionsmessungen und Betriebsgenehmigungen.",
     intro:
@@ -303,13 +303,13 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     scope: [
       "Wir erstellen konsolidierte Betriebsunterlagen für eine Quelle",
       "Wir überprüfen und ergänzen die jährliche **ISPOP**-Berichterstattung",
-      "Wir richten uns nach **Emissionsmessungen**, Genehmigungen und Betriebshandbüchern",
+      "Wir richten uns nach **Emissionsmessungen**, Genehmigungen und Betriebsvorschriften",
       "Wir berücksichtigen Kraftstoff-, Kapazitäts- oder Betriebsstundenänderungen"
     ],
     whenNeeded: [
       "Sie planen die jährliche Berichterstattung und konsolidierte Betriebsaufzeichnungen",
       "Sie ändern die Quell- oder Betriebsdaten",
-      "Sie überprüfen den Link zu **Emissionsmessungen**",
+      "Sie möchten die Meldedaten mit den **Emissionsmessungen** abgleichen",
       "Eine Behörde verlangt Nachträge oder Sie führen eine interne Prüfung durch"
     ],
     practicalSituations: [
@@ -319,7 +319,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Ergänzung von Daten nach einer Anfrage oder Inspektion"
     ],
     docs: [
-      "Betriebserlaubnis und **Betriebsanleitung**",
+      "Betriebserlaubnis und **Betriebsvorschrift**",
       "Emissionsmessberichte",
       "Betriebsstunden, Kraftstoff- oder Rohstoffverbrauch",
       "frühere Berichte und verfügbare Aufzeichnungen"
@@ -341,7 +341,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Messergebnisse sind eine häufige Eingabe für Aufzeichnungen und Berichte."
       },
       {
-        title: "Bedienungsanleitungen",
+        title: "Betriebsvorschriften",
         href: "/sluzby/provozni-rady",
         description: "Die Betriebsdokumentation muss mit der tatsächlichen Betriebsweise der Quelle übereinstimmen."
       },
@@ -359,13 +359,13 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Berechnung von Treibhausgasemissionen und CO₂-Fußabdruck, Prüfung von Emissionsdaten und Betriebsbilanzen im vereinbarten Umfang.",
     intro:
       "Wir berechnen **Treibhausgasemissionen** und den **CO₂-Fußabdruck** im vereinbarten Umfang. Wir prüfen Eingabedaten, Berechnungen und Betriebsbilanzen. Eine unabhängige akkreditierte EU-ETS-Verifizierung bieten wir nicht an.",
-    contactService: "Treibhausgas",
+    contactService: "GHG",
     faqCategoryId: "ispop",
     scope: [
       "Wir prüfen Berechnungen der **Treibhausgasemissionen** und Berechnungsblätter",
       "Wir berechnen Treibhausgasemissionen und den CO₂-Fußabdruck im vereinbarten Umfang",
       "Wir überprüfen Emissionsfaktoren, Verbrauchs- und Betriebsdaten",
-      "Wir verlinken auf **Emissionsmessungen** und Betriebsaufzeichnungen",
+      "Wir gleichen die Angaben mit **Emissionsmessungen** und Betriebsaufzeichnungen ab",
       "Wir erstellen vor der Meldungsabgabe eine Unstimmigkeitsübersicht"
     ],
     whenNeeded: [
@@ -399,7 +399,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "ISPOP und konsolidierte Betriebsaufzeichnungen",
+        title: "ISPOP: Jahresmeldungen und Betriebsdaten",
         href: "/sluzby/ispop",
         description: "In den Berichtsagenden werden häufig Betriebsdaten und Bilanzen ausgetauscht."
       },
@@ -460,7 +460,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "An Sicherheitsdatenblätter und Kennzeichnung schließt sich die praktische Schulung an."
       },
       {
-        title: "Chemische Substanzen im Einsatz",
+        title: "Chemikalien im Betrieb",
         href: "/sluzby/chemicke-latky",
         description: "Festlegung von Regeln für Nutzung, Lagerung und Betriebsverantwortung."
       }
@@ -468,7 +468,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "chemicke-latky": {
     slug: "sluzby/chemicke-latky",
-    title: "Chemische Substanzen im Einsatz",
+    title: "Chemikalien im Betrieb",
     description:
       "Praktische Hilfestellungen zum Umgang mit chemischen Stoffen im Betrieb, Lagerung, Kennzeichnung, Regeln für Mitarbeiter und Links zum Arbeitsschutz.",
     intro:
@@ -526,10 +526,10 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-vibraci",
     title: "Vibrationsmessung",
     description:
-      "Akkreditierte Schwingungsmessung an Arbeitsplätzen für Berufseinstufung, Arbeitssicherheit und KHS-Anforderungen. Handwerkzeuge, Maschinen, Transportgeräte.",
+      "Akkreditierte Schwingungsmessung an Arbeitsplätzen für Einstufung von Tätigkeiten, Arbeitssicherheit und KHS-Anforderungen. Handwerkzeuge, Maschinen, Transportgeräte.",
     intro:
       "Wir messen **Hand-Arm- und Ganzkörpervibrationen** während der Arbeit. Der Messbericht dient der Einstufung der Tätigkeiten, dem Arbeitsschutz oder als Unterlage für die regionale Hygienebehörde (**KHS**).",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření vibrací",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "Wir messen HAV – Hand-Arm-Vibrationen von Handwerkzeugen und Maschinen",
@@ -538,7 +538,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Bei Grenzwertüberschreitungen schlagen wir Jobrotation oder technische Maßnahmen vor"
     ],
     whenNeeded: [
-      "Sie benötigen eine Jobkategorisierung oder ein Update",
+      "Sie müssen Tätigkeiten erstmals nach Gesundheitsrisiken einstufen oder die Einstufung aktualisieren",
       "**KHS** oder ein internes Arbeitsschutzaudit erfordern eine Schwingungsmessung",
       "Sie führen neue Technologien ein oder ändern Arbeitsabläufe",
       "Sie überprüfen Mitarbeiterbeschwerden oder messen die Wirksamkeit"
@@ -547,7 +547,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Vibrationsmessung an Schleifmaschinen und Druckluftwerkzeugen in der Produktion",
       "Vibrationsmessung für Maschinenbediener und Handhabungsgeräte",
       "Schwingungsbeurteilung bei Wartungs- oder Bauarbeiten",
-      "Dokumentation zur Aktualisierung der Jobkategorisierung"
+      "Unterlagen zur Neueinstufung der Tätigkeiten nach Gesundheitsrisiken"
     ],
     docs: [
       "Beschreibung der Arbeitsabläufe und Schichtpläne",
@@ -557,7 +557,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "Schwingungsmessbericht mit Auswertung",
-      "Dokumentation zur **Berufseinstufung** und zum **Arbeitsschutz**",
+      "Dokumentation zur **Einstufung von Tätigkeiten** und zum **Arbeitsschutz**",
       "Empfehlungen für technische und organisatorische Maßnahmen"
     ],
     commonMistakes: [
@@ -567,7 +567,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Messung der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         description: "Umfassende Hygienemessungen inklusive Lärm, Staub und Chemikalien."
       },
@@ -582,10 +582,10 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-osvetleni",
     title: "Beleuchtungsmessung",
     description:
-      "Messung von Kunst- und Tageslicht am Arbeitsplatz und im Außenbereich. Unterlagen für KHS, Berufseinstufung, Arbeitssicherheit und Prüfung der künstlichen Außenbeleuchtung.",
+      "Messung von Kunst- und Tageslicht am Arbeitsplatz und im Außenbereich. Unterlagen für KHS, Einstufung von Tätigkeiten, Arbeitssicherheit und Prüfung der künstlichen Außenbeleuchtung.",
     intro:
       "Wir messen Tageslicht und künstliche Beleuchtung in Innenräumen sowie künstliche Beleuchtung im Freien. Der Bericht hält die Messbedingungen und Ergebnisse fest, etwa für die Beurteilung von Arbeitsplätzen oder eine Bauabnahme in Tschechien.",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření osvětlení",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "Wir messen Kunst- und Tageslichtbeleuchtung am Arbeitsplatz",
@@ -595,8 +595,8 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Wir schlagen Leuchten- oder Layoutanpassungen vor, wenn die Pegel nicht ausreichen"
     ],
     whenNeeded: [
-      "Sie benötigen eine **Berufseinstufung** oder einen neuen Arbeitsplatz",
-      "**KHS** oder **Belegungsgenehmigung** erfordern eine Beleuchtungsmessung",
+      "Sie richten einen Arbeitsplatz ein oder lassen eine Tätigkeit nach Gesundheitsrisiken einstufen",
+      "**KHS** oder **Nutzungsgenehmigung** erfordern eine Beleuchtungsmessung",
       "Sie prüfen **künstliche Außenbeleuchtung** von Areal, Straße oder Sportanlage",
       "Sie ändern das Layout, die Technologie oder die Beleuchtungsart",
       "Sie gehen auf Beschwerden über unzureichende Beleuchtung ein"
@@ -606,7 +606,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Beleuchtungsbewertung für Büros und Besprechungsräume",
       "Beleuchtungsmessung in einem Labor oder Reinraum",
       "Messung der künstlichen Außenbeleuchtung von Areal, Straße oder Parkplatz",
-      "Dokumentation für die Belegungsgenehmigung oder den Umbau des Arbeitsplatzes"
+      "Dokumentation für die Nutzungsgenehmigung oder den Umbau des Arbeitsplatzes"
     ],
     docs: [
       "Plan des Arbeitsplatzes / der Außenflächen und Tätigkeitsbeschreibung",
@@ -616,7 +616,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "**Protokoll** der Beleuchtungsmessung mit Auswertung",
-      "Unterlage für **Berufseinstufung** und **Arbeitsschutz**",
+      "Unterlage für **Einstufung von Tätigkeiten** und **Arbeitsschutz**",
       "Empfehlungen für Beleuchtungs- oder Layoutanpassungen"
     ],
     commonMistakes: [
@@ -627,7 +627,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Messung der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         description: "Zusätzliche Faktoren der Arbeitsplatzumgebung in einer Aufgabe."
       },
@@ -645,7 +645,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Messung mikroklimatischer Bedingungen an Arbeitsplätzen: Temperatur, Luftfeuchtigkeit, Luftbewegung. Dokumentation für KHS und Stellenkategorisierung.",
     intro:
       "Wir messen Temperatur, Luftfeuchtigkeit und Luftströmung während des Betriebs. Je nach Auftrag dient der Bericht der Einstufung von Tätigkeiten, dem Arbeitsschutz oder als Unterlage für die regionale Hygienebehörde (**KHS**).",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření mikroklimatu",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "Wir messen Temperatur, Luftfeuchtigkeit und Luftgeschwindigkeit am Arbeitsplatz",
@@ -654,16 +654,16 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Wir schlagen Anpassungen in den Bereichen Lüftung, Klimatisierung oder Schichtorganisation vor"
     ],
     whenNeeded: [
-      "Sie benötigen eine Jobkategorisierung oder ein Update",
+      "Sie müssen Tätigkeiten erstmals nach Gesundheitsrisiken einstufen oder die Einstufung aktualisieren",
       "**KHS** reagiert auf Beschwerden über thermische Belastung",
       "Sie führen eine neue Technologie ein oder ändern die Beatmung",
-      "**Belegungsgenehmigung** oder Betriebsmodusänderung wird durchgeführt"
+      "**Nutzungsgenehmigung** oder Betriebsmodusänderung wird durchgeführt"
     ],
     practicalSituations: [
       "Mikroklimamessung in einem Lager oder einer Produktionshalle",
       "Zustandsbeurteilung an Öfen, Trocknern und Heißbetrieben",
       "Messung bei der Einführung einer neuen Lüftung oder Klimaanlage",
-      "Dokumentation zur Aktualisierung der Jobkategorisierung"
+      "Unterlagen zur Neueinstufung der Tätigkeiten nach Gesundheitsrisiken"
     ],
     docs: [
       "Beschreibung der Arbeitsabläufe und der körperlichen Belastung",
@@ -673,7 +673,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "Mikroklima-Messbericht mit Auswertung",
-      "Dokumentation zur **Berufseinstufung** und zum **Arbeitsschutz**",
+      "Dokumentation zur **Einstufung von Tätigkeiten** und zum **Arbeitsschutz**",
       "Empfehlungen für technische und organisatorische Maßnahmen"
     ],
     commonMistakes: [
@@ -683,7 +683,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Messung der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         description: "Umfassende Messung von Risikofaktoren am Arbeitsplatz."
       },
@@ -703,7 +703,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-tepelna-chladova-zatez",
     title: "Messung von Wärme- und Kältebelastung",
     description:
-      "Autorisierte Messung von Wärme- und Kältebelastung am Arbeitsplatz: mikroklimatische Parameter, Arbeitsklasse und zulässige Arbeitszeiten. Unterlagen für Hygienestation und Berufseinstufung.",
+      "Autorisierte Messung von Wärme- und Kältebelastung am Arbeitsplatz: mikroklimatische Parameter, Arbeitsklasse und zulässige Arbeitszeiten. Unterlagen für Hygienestation und Einstufung von Tätigkeiten.",
     intro:
       "Bei der Beurteilung der **Wärme- oder Kältebelastung** berücksichtigen wir das Raumklima, die körperliche Belastung und die Aufenthaltsdauer. Der Bericht dient der Bestimmung der Arbeitsklasse und der zulässigen Expositionsdauer.",
     contactService: "Měření tepelné a chladové zátěže",
@@ -715,7 +715,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Wir empfehlen **Arbeitsklasse**, zulässige Arbeitszeiten und Flüssigkeitsersatz"
     ],
     whenNeeded: [
-      "**Hygienestation** oder **Berufseinstufung** erfordert Messung der Wärme- oder Kältebelastung",
+      "**Hygienestation** oder **Einstufung von Tätigkeiten** erfordert Messung der Wärme- oder Kältebelastung",
       "Mitarbeiter sind Hitze an Öfen, Trocknern oder bei Außenarbeiten im Sommer ausgesetzt",
       "Betrieb in Kühlhäusern, Gefrieranlagen oder unbeheizten Hallen im Winter",
       "Sie benötigen Unterlagen für Schichtorganisation und technische Maßnahmen"
@@ -724,7 +724,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Messung der Wärmebelastung an Öfen, Trocknern und heißen Prozessen",
       "Beurteilung der Kältebelastung in Kühlhäusern und Gefrieranlagen",
       "Messung bei Außenbau- und landwirtschaftlichen Arbeiten",
-      "Unterlage zur Aktualisierung der Berufseinstufung und des Arbeitsschutzes"
+      "Unterlage zur Aktualisierung der Einstufung von Tätigkeiten und des Arbeitsschutzes"
     ],
     docs: [
       "Beschreibung der Arbeitsvorgänge und körperlichen Belastung",
@@ -735,7 +735,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     outputs: [
       "Messbericht zur **Wärme- oder Kältebelastung** mit Bewertung",
       "Empfehlungen zur **Arbeitsklasse** und zulässigen Arbeitszeiten",
-      "Unterlage für **Berufseinstufung**, **Arbeitsschutz** und betriebliche Maßnahmen"
+      "Unterlage für **Einstufung von Tätigkeiten**, **Arbeitsschutz** und betriebliche Maßnahmen"
     ],
     commonMistakes: [
       "Beurteilung nur nach Lufttemperatur ohne Berücksichtigung der körperlichen Arbeitsbelastung",
@@ -749,7 +749,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Allgemeine Messung von Temperatur, Luftfeuchtigkeit und Luftströmung am Arbeitsplatz."
       },
       {
-        title: "Messung der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         description: "Umfassende hygienische Messungen einschließlich Staub, Chemikalien und Lärm."
       },
@@ -764,7 +764,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-diisokyanatu",
     title: "Diisocyanat-Messung (MDI, TDI, HDI)",
     description:
-      "Autorisierte Messung der Diisocyanat-Exposition am Arbeitsplatz: MDI, TDI, HDI und weitere. Persönliche und stationäre Probenahme für Hygienestation, Berufseinstufung und Maßnahmen zur Expositionsreduzierung.",
+      "Autorisierte Messung der Diisocyanat-Exposition am Arbeitsplatz: MDI, TDI, HDI und weitere. Persönliche und stationäre Probenahme für Hygienestation, Einstufung von Tätigkeiten und Maßnahmen zur Expositionsreduzierung.",
     intro:
       "Wir messen die Exposition gegenüber **MDI, TDI, HDI** und weiteren Diisocyanaten bei der Verarbeitung von PUR-Schäumen, Lacken und Klebstoffen. Den Messbericht erstellen wir für die **Einstufung der Tätigkeiten** oder nach Vorgabe der **regionalen Hygienebehörde (KHS)**.",
     contactService: "Měření pracovního prostředí",
@@ -776,7 +776,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Wir schlagen technische und organisatorische Maßnahmen zur Expositionsreduzierung vor"
     ],
     whenNeeded: [
-      "**Berufseinstufung** oder Anforderung der **Hygienestation** wegen Isocyanaten",
+      "**Einstufung von Tätigkeiten** oder Anforderung der **Hygienestation** wegen Isocyanaten",
       "**PUR**-Sprühen, Lackierung oder Verklebung mit **Diisocyanaten** im Betrieb",
       "Technologie-, Material- oder Belüftungsänderung bei reaktiven Systemen",
       "Überprüfung der Absaugung und PSA nach Beschwerde oder Kontrolle"
@@ -795,7 +795,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "Diisocyanat-Messbericht mit Expositionsbewertung",
-      "Unterlage für **Berufseinstufung** und Maßnahmen nach dem Gesundheitsschutzgesetz",
+      "Unterlage für **Einstufung von Tätigkeiten** und Maßnahmen nach dem Gesundheitsschutzgesetz",
       "Empfehlungen zu technischen und organisatorischen Maßnahmen"
     ],
     commonMistakes: [
@@ -805,7 +805,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Messung der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         description: "Umfassende Messung von Chemikalien, Staub und weiteren Faktoren."
       },
@@ -832,13 +832,13 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     faqCategoryId: "hluk",
     scope: [
       "Wir erstellen Gutachten für Bauumbauten oder Gebäudenutzungsänderungen",
-      "Wir schlagen Schallschutz für Technikräume, HVAC und Technologien innerhalb eines Gebäudes vor",
-      "Wir erstellen Stellungnahmen zur **Baugenehmigung** und **Belegungsgenehmigung**",
+      "Wir schlagen Schallschutz für Technikräume, Lüftungsanlagen und Technologien innerhalb eines Gebäudes vor",
+      "Wir erstellen Stellungnahmen zur **Baugenehmigung** und **Nutzungsgenehmigung**",
       "Wir verknüpfen mit Betriebsmessungen oder Akustikberechnungen"
     ],
     whenNeeded: [
       "Sie planen bauliche Veränderungen mit Auswirkungen auf den Lärm im Gebäude",
-      "Die **Belegungsgenehmigung** bzw. Nutzungsänderung des Gebäudes ist in Bearbeitung",
+      "Die **Nutzungsgenehmigung** bzw. Nutzungsänderung des Gebäudes ist in Bearbeitung",
       "Das Bauamt oder die **KHS** verlangt eine akustische Stellungnahme",
       "Vor der Umsetzung benötigen Sie einen Schallschutzentwurf"
     ],
@@ -964,7 +964,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     practicalSituations: [
       "Immissionsmodellberechnung für neue Technologie vor Ort",
-      "Lärmberechnung für Technikraum- oder HVAC-Standortvarianten",
+      "Lärmberechnung für Technikraum- oder Lüftungsanlagen-Standortvarianten",
       "Immissionsbeiträge für eine Deponie- oder Kesselausbreitungsstudie",
       "Dokumentation für UVP und Genehmigung"
     ],
@@ -1055,16 +1055,16 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "povoleni-provozu": {
     slug: "sluzby/povoleni-provozu",
-    title: "Betriebsgenehmigungen einholen",
+    title: "Betriebsgenehmigung für Emissionsquellen in Tschechien",
     description:
-      "Dokumentation zur Erteilung oder Änderung einer Betriebserlaubnis für eine stationäre Quelle. Messungen, Gutachten, Betriebshandbücher und Behördenkontakte.",
+      "Dokumentation zur Erteilung oder Änderung einer Betriebserlaubnis für eine stationäre Quelle. Messungen, Gutachten, Betriebsvorschriften und Behördenkontakte.",
     intro:
       "Wir erstellen den Antrag auf **Betriebsgenehmigung** für eine stationäre Emissionsquelle oder auf Änderung einer bestehenden Genehmigung. Wir klären, welche Messungen und Fachunterlagen erforderlich sind, und können den Antrag für Sie einreichen.",
     contactService: "Povolení provozu zdroje",
     faqCategoryId: "eia",
     scope: [
       "Wir schlagen den Dokumentationsumfang vor der Einreichung bei der regionalen Behörde vor",
-      "Wir koordinieren **Emissionsmessungen**, Beurteilung und **Betriebsanleitung**",
+      "Wir koordinieren **Emissionsmessungen**, Beurteilung und **Betriebsvorschrift**",
       "Für größere Quellen ziehen wir Links zu **IPPC** und **ISPOP** in Betracht",
       "Wir leisten technische Unterstützung bei der Ergänzung des Antrags"
     ],
@@ -1088,7 +1088,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "vorgeschlagener Dokumentationsrahmen für das Verfahren",
-      "Gutachten, Messberichte oder Bedienungsanleitungen",
+      "Gutachten, Messberichte oder Betriebsvorschriften",
       "Technische Unterstützung während der Behördenberatung"
     ],
     commonMistakes: [
@@ -1098,14 +1098,14 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "Experteneinschätzungen",
+        title: "Fachgutachten zur Luftreinhaltung",
         href: "/sluzby/odborne-posudky",
         description: "Sachverständigengutachten nach dem Luftschutzgesetz."
       },
       {
-        title: "Bedienungsanleitungen",
+        title: "Betriebsvorschriften",
         href: "/sluzby/provozni-rady",
-        description: "Betriebsanleitungen im Rahmen der Genehmigungsdokumentation."
+        description: "Betriebsvorschriften im Rahmen der Genehmigungsdokumentation."
       }
     ]
   },
@@ -1154,12 +1154,12 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "Projektbenachrichtigung und Vorbereitung der UVP-Dokumentation."
       },
       {
-        title: "Technische Anhänge für Anleger",
+        title: "Fachunterlagen für Planer und Projektwerber",
         href: "/sluzby/technicke-prilohy",
         description: "Dokumentation zur Investitions- und Projektvorbereitung."
       }
@@ -1167,7 +1167,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "technicke-prilohy": {
     slug: "sluzby/technicke-prilohy",
-    title: "Technische Anhänge für Anleger",
+    title: "Fachunterlagen für Planer und Projektwerber",
     description:
       "Technische Anhänge für Investoren und Planer: Ausbreitung, Lärm, Emissionen, Transport und Links zu Genehmigungen und UVP.",
     intro:
@@ -1210,7 +1210,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     relatedLinks: [
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "UVP-Prozess und Projektbenachrichtigung."
       },
@@ -1273,7 +1273,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Blatt- und Etikettenüberprüfung als Dokumentation für die Schulung."
       },
       {
-        title: "Chemische Substanzen im Einsatz",
+        title: "Chemikalien im Betrieb",
         href: "/sluzby/chemicke-latky",
         description: "Regeln zur Lagerung, Handhabung und Verantwortlichkeiten."
       },

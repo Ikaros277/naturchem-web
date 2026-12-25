@@ -1,5 +1,6 @@
 type InlineServicePage = {
   slug: string;
+  contactService?: string;
   title: string;
   intro: string;
   scope: string[];
@@ -16,12 +17,12 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "mereni-emisi": {
     slug: "sluzby/mereni-emisi",
     faqCategoryId: "emise",
-    title: "Emission measurements",
+    title: "Stack emission measurements in Czechia",
     intro:
-      "Authority request or scheduled compliance measurement? We measure **emissions from stationary sources** and deliver an accredited **report** for **operating permits**, ČIŽP, the regional authority or ISPOP.",
+      "We measure **emissions from stationary sources**, including boilers and paint shops. Our report sets out the measured concentrations and assesses them against the permit conditions.",
     scope: [
       "We measure NOx, CO, SO₂, O₂, TOC/VOC, particulates, HCl, metals and other components per **operating permit** and brief",
-      "We assess the measurement point, vent and consistency with the **operating manual**",
+      "We assess the measurement point, vent and consistency with the **operating rules**",
       "We agree preparation and conduct of measurement with operations",
       "We evaluate results against limits, the permit and any authority request"
     ],
@@ -40,7 +41,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       "measurement following regional authority or ČIŽP request"
     ],
     docs: [
-      "**operating permit** decision or extract from **integrated permit** / operating manual",
+      "**operating permit** decision or extract from **integrated permit** / operating rules",
       "technical source description, vent and filtration diagrams and current operating mode",
       "measurement history or previous reports (if available)",
       "photographs of the vent, measurement point and access conditions"
@@ -63,23 +64,23 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
         description: "Consolidated operating records, emission data and link to annual reporting."
       },
       {
-        title: "Expert assessments and operating manuals",
+        title: "Expert assessments and operating rules",
         href: "/sluzby/odborne-posudky",
         description: "Technical evaluation of the source, operating permit and documentation updates."
       },
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        description: "Follow-on assessment of source immission contribution in the project neighbourhood."
+        description: "Assessing the impact of a source on local air quality."
       }
     ]
   },
   "mereni-hluku": {
     slug: "sluzby/mereni-hluku",
     faqCategoryId: "hluk",
-    title: "Noise measurement and acoustics",
+    title: "Noise measurements and acoustics",
     intro:
-      "Noise complaint, **occupancy approval** or authority requirement? We perform field **noise measurement** and acoustic calculations according to noise sources and protected areas in the neighbourhood.",
+      "We measure noise at work and around operating facilities in Czechia. For new equipment, we can model the noise expected at nearby homes before installation.",
     scope: [
       "We measure LAeq and LAFmax during normal operation in the field",
       "We assess transport and technology noise on site",
@@ -140,9 +141,9 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "pracovni-prostredi": {
     slug: "sluzby/pracovni-prostredi",
     faqCategoryId: "pracovni-prostredi",
-    title: "Workplace environment measurement",
+    title: "Workplace exposure measurements in Czechia",
     intro:
-      "Do you need to update **job categorisation** or have a **KHS** request? We measure noise, dust, chemicals, microclimate, lighting (including **outdoor artificial lighting**) and vibration — outputs for KHS, job categorisation and OHS.",
+      "We measure noise, vibration, dust and chemicals during normal shifts. We also assess lighting and thermal conditions. The report supports **job categorisation** in Czechia and submissions to the regional public health authority (**KHS**).",
     scope: [
       "We measure noise, dust, chemicals, vibration, microclimate and lighting according to operations and shift patterns",
       "We assess exposure in welding shops, paint shops, halls and clean rooms",
@@ -214,11 +215,11 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "rozptylove-studie": {
     slug: "sluzby/rozptylove-studie",
     faqCategoryId: "studie",
-    title: "Dispersion studies",
+    title: "Air dispersion modelling for Czech projects",
     intro:
-      "Has the regional authority or **EIA** requested a **dispersion study**? We model **immission contributions** from sources and transport — documentation for the investor, designer and authority.",
+      "We model how emissions from your plant and traffic affect local air quality. Our **air dispersion studies** support planning, permitting and environmental impact assessment in Czechia.",
     scope: [
-      "We model immission contribution of stationary sources and transport on site",
+      "We model the effect of stationary sources and site traffic on ambient air quality",
       "We assess operational variants and technical measures",
       "We evaluate impacts on surrounding development",
       "We prepare studies for boilers, landfills, recycling, biogas, glassworks and paint shops"
@@ -266,32 +267,33 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       {
         title: "Waste, landfills and recycling",
         href: "/provozy-a-technologie/odpady-recyklace",
-        description: "Typical projects with transport, dust, immissions and capacity changes."
+        description: "Typical projects with transport, dust, air quality and capacity changes."
       }
     ]
   },
   "eia-posudky-poradenstvi": {
     slug: "sluzby/eia-posudky-poradenstvi",
+    contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
-    title: "EIA, assessments, operating manuals and IPPC",
+    title: "Environmental permitting and EIA in Czechia",
     intro:
-      "**EIA**, assessment, measurement and operating manual for one source? We coordinate permitting steps so data for the regional authority are consistent — including **IPPC** and **ISPOP**.",
+      "We coordinate assessments, measurements and operating rules for your project. We can prepare supporting documents for an environmental impact assessment or an integrated permit application.",
     scope: [
       "We coordinate **EIA** — notification, screening proceedings, **technical appendices**",
       "We arrange expert assessments and source **operating permits**",
-      "We prepare operating manuals and **IPPC** changes",
+      "We prepare operating rules and **IPPC** changes",
       "We review **ISPOP**, **consolidated records** and GHG"
     ],
     whenNeeded: [
       "You are planning a new project or capacity change",
       "**EIA screening** proceedings are in progress or you are supplementing after authority comments",
-      "You are changing technology, **operating permit**, **operating manual** or integrated permit",
+      "You are changing technology, **operating permit**, **operating rules** or integrated permit",
       "You are addressing annual **ISPOP**, **consolidated records** or GHG reporting"
     ],
     practicalSituations: [
       "EIA project notification for capacity change",
       "air expert assessment during technology or operating permit change",
-      "air pollution source operating manual after mode or filtration change",
+      "air pollution source operating rules after mode or filtration change",
       "IPPC integrated permit change and coordination of expert appendices",
       "ISPOP, consolidated operating records or GHG reporting linked to operating data"
     ],
@@ -303,20 +305,20 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     outputs: [
       "**expert assessment** or technical statement",
-      "**operating manual** or update",
+      "**operating rules** or update",
       "**EIA** project notification, **IPPC**, ISPOP or GHG documentation",
       "structured response to authority comments"
     ],
     commonMistakes: [
       "Uncoordinated noise and dispersion studies in EIA",
-      "Outdated operating manual after technology change",
+      "Outdated operating rules after a process change",
       "Incomplete response to authority comments"
     ],
     relatedLinks: [
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        description: "Source and transport immission contribution as a common EIA and permitting appendix."
+        description: "Air quality impacts of the plant and traffic for EIA and permitting."
       },
       {
         title: "Noise measurement and noise studies",

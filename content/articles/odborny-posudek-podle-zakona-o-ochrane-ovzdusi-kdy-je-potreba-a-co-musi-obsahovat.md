@@ -54,7 +54,7 @@ Při investici se někdy během přípravy změní dodavatel, filtrace nebo polo
 
 Posudek poskytne odborný podklad pro rozhodování úřadu. Vysvětlí použité zařazení a požadavky, které se mají promítnout do podmínek provozu. O vydání povolení rozhoduje příslušný úřad.
 
-K žádosti Vám zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby také [rozptylovou studii](/sluzby/rozptylove-studie/) či provozní řád. [Probereme s Vámi potřebné přílohy](/kontakt/).
+K žádosti Vám zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a podle potřeby také [rozptylovou studii](/sluzby/rozptylove-studie/) či provozní řád. [Probereme s Vámi potřebné přílohy](/kontakt/?service=Odborn%C3%A9%20posudky&message=Pot%C5%99ebujeme%20odborn%C3%BD%20posudek%20pro%20ochranu%20ovzdu%C5%A1%C3%AD.%20Zdroj%20a%20%C3%BA%C4%8Del%3A#poptavkovy-formular).
 
 ### Právní podklady
 

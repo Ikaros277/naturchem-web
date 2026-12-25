@@ -1,3 +1,6 @@
+.crossBorder { max-width: 1220px; margin: 18px auto; padding: 0 18px; }
+.crossBorder a { display: block; padding: 13px 18px; color: #114f47; background: #eaf5f1; font-weight: 650; border-left: 4px solid #136653; text-underline-offset: 4px; }
+.crossBorder a:hover, .crossBorder a:focus-visible { background: #d3eee3; }
 .catalog [data-catalog-help] {
   display: flex; flex-wrap: wrap; gap: 6px 24px; align-items: center;
   margin: -4px 0 16px;

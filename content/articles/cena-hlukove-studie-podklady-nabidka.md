@@ -55,6 +55,6 @@ Pro první posouzení pošlete podklady, které už máte. Pokud vybíráte mezi
 
 ## Individuální cenová nabídka
 
-[Poptat cenu hlukové studie](/kontakt/?service=Hlukov%C3%A9%20studie#poptavkovy-formular). Podle dostupných podkladů s Vámi upřesníme rozsah a připravíme cenovou nabídku.
+[Poptat cenu hlukové studie](/kontakt/?service=Hlukov%C3%A9%20studie&message=Pros%C3%ADm%20o%20cenu%20hlukov%C3%A9%20studie.%20M%C3%ADsto%2C%20pl%C3%A1novan%C3%A9%20za%C5%99%C3%ADzen%C3%AD%20a%20doba%20provozu%3A#poptavkovy-formular). Podle dostupných podkladů s Vámi upřesníme rozsah a připravíme cenovou nabídku.
 
 *Úvodní fotografie: vlastní ilustrační snímek technologie.*

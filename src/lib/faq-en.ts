@@ -20,7 +20,7 @@ const L = {
 export const faqPageTitle = "Frequently asked questions";
 
 export const faqPageIntro =
-  "Find out whether you need measurement, a study or an operating manual — and what to send ČIŽP, KHS or the building authority as initial documentation.";
+  "Find out whether you need measurement, a study or operating rules — and what to send ČIŽP, KHS or the building authority as initial documentation.";
 
 export const faqIntroCtas: FaqLink[] = [
   { label: "Send materials for assessment", href: contactUrl("Nejsem si jistý") },
@@ -71,7 +71,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "We received a request from KHS, ČIŽP, the regional authority or the building authority. What should we do first?",
         paragraphs: [
-          "First, send us the full request including annexes, decisions, inspection protocols or previous communication with the authority. From the wording of the requirement we determine whether the authority is asking for measurement, an expert assessment, a dispersion or noise study, an operating manual, application supplements, a change to the operating permit or another expert deliverable.",
+          "First, send us the full request including annexes, decisions, inspection protocols or previous communication with the authority. From the wording of the requirement we determine whether the authority is asking for measurement, an expert assessment, a dispersion or noise study, operating rules, application supplements, a change to the operating permit or another expert deliverable.",
           "It is important not to respond only in general terms. The authority usually requires a specific type of document, a specific scope of measurement or a specific explanation of the operational state. We help distinguish what must be submitted immediately, what can be added later and where it is advisable to verify the technical state of the operation first."
         ]
       },
@@ -85,7 +85,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Can we send you just the authority request without other documentation?",
         paragraphs: [
-          "Yes. The authority request is often sufficient for initial orientation. We will then request only the documentation that is genuinely needed for the case — for example the operating permit, operating manual, project documentation, safety data sheets, photographs of the technology, previous measurement protocols or a description of the operating regime."
+          "Yes. The authority request is often sufficient for initial orientation. We will then request only the documentation that is genuinely needed for the case — for example the operating permit, operating rules, project documentation, safety data sheets, photographs of the technology, previous measurement protocols or a description of the operating regime."
         ]
       },
       {
@@ -97,7 +97,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "How do we determine which service we need?",
         paragraphs: [
-          "Send an authority decision or request, operating manual, project documentation, technology description or a brief description of the situation. From these materials we determine whether measurement, a study, an assessment, operating manual, EIA documentation, ISPOP or another deliverable is required."
+          "Send an authority decision or request, operating rules, project documentation, technology description or a brief description of the situation. From these materials we determine whether measurement, a study, an assessment, operating rules, EIA documentation, ISPOP or another deliverable is required."
         ],
         links: [
           { label: "Emission measurement", href: "/sluzby/mereni-emisi" },
@@ -226,7 +226,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "How should we prepare for emission measurement?",
         paragraphs: [
-          "Before measurement, verify in particular the measurement point, safe access to the outlet or stack, the operating regime of the technology, availability of operating staff and the possibility of running the equipment at representative output. It is also advisable to prepare the operating permit, operating manual, previous protocols, fuels or raw materials, output data and operating records.",
+          "Before measurement, verify in particular the measurement point, safe access to the outlet or stack, the operating regime of the technology, availability of operating staff and the possibility of running the equipment at representative output. It is also advisable to prepare the operating permit, operating rules, previous protocols, fuels or raw materials, output data and operating records.",
           "For some sources the measurement date must be notified in advance through ISPOP. It is therefore advisable to plan the date with sufficient lead time."
         ]
       },
@@ -508,7 +508,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Can a dispersion study verify whether a production capacity increase will pass?",
         paragraphs: [
           "Yes. A dispersion study can compare the existing and proposed state, or multiple operating variants. It allows assessment of whether a capacity increase will significantly raise immission contributions and whether the project is defensible from an air protection perspective.",
-          "For larger changes it is also advisable to address links to the operating permit, EIA, expert assessment, operating manual and transport noise."
+          "For larger changes it is also advisable to address links to the operating permit, EIA, expert assessment, operating rules and transport noise."
         ]
       },
       {
@@ -538,7 +538,7 @@ export const faqCategories: FaqCategory[] = [
         href: contactUrl("Odborné posudky")
       },
       {
-        label: "Request an operating manual",
+        label: "Request operating rules",
         href: contactUrl("Provozní řády")
       }
     ],
@@ -578,20 +578,20 @@ export const faqCategories: FaqCategory[] = [
         links: [{ label: "Expert assessments", href: "/sluzby/odborne-posudky" }]
       },
       {
-        q: "What must a source operating manual contain?",
+        q: "What must the operating rules for a stationary source contain?",
         paragraphs: [
-          "An operating manual typically contains identification of stationary sources and the facility, design capacity data, description of technological operations, operation control and monitoring methods, block diagram, and data on stacks, chimneys and emission reduction equipment."
+          "Operating rules typically cover identification of stationary sources and the facility, design capacity data, description of technological operations, operation control and monitoring methods, block diagram, and data on stacks, chimneys and emission reduction equipment."
         ],
         legal: {
           summary:
-            "Annex No. 12 to Government Regulation No. 415/2012 Coll. sets operating manual requirements, including source identification, design capacity and description of technological operations.",
+            "Annex No. 12 to Government Regulation No. 415/2012 Coll. sets operating rules requirements, including source identification, design capacity and description of technological operations.",
           refs: [{ label: "Annex No. 12 to Government Regulation No. 415/2012 Coll.", href: L.pril12 }]
         }
       },
       {
         q: "Can you help with an operating permit change?",
         paragraphs: [
-          "Yes. We help prepare technical documentation, description of technology change, links to emission measurement, operating manual, dispersion study, expert assessment or other annexes according to authority requirements."
+          "Yes. We help prepare technical documentation, description of technology change, links to emission measurement, operating rules, dispersion study, expert assessment or other annexes according to authority requirements."
         ]
       },
       {
@@ -630,7 +630,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "What if technology, capacity or operating mode changes during the project?",
         paragraphs: [
-          "A change in technology, capacity or operating mode can affect emission measurement, dispersion study, noise study, expert assessment, operating manual and operating permit. It is therefore advisable to assess the change before documentation is submitted to the authority.",
+          "A change in technology, capacity or operating mode can affect emission measurement, dispersion study, noise study, expert assessment, operating rules and operating permit. It is therefore advisable to assess the change before documentation is submitted to the authority.",
           "For more significant changes it may be necessary to update already prepared documentation."
         ]
       }
@@ -641,7 +641,7 @@ export const faqCategories: FaqCategory[] = [
     title: "Operating rules, records and ISPOP",
     tileLabel: "Operating rules and ISPOP",
     ctas: [
-      { label: "Request an operating manual", href: contactUrl("Provozní řády") },
+      { label: "Request operating rules", href: contactUrl("Provozní řády") },
       { label: "Request ISPOP / operating records", href: contactUrl("ISPOP") }
     ],
     items: [
@@ -685,16 +685,16 @@ export const faqCategories: FaqCategory[] = [
         links: [{ label: "Greenhouse gas emissions and carbon footprint", href: "/sluzby/ghg-overovani" }]
       },
       {
-        q: "When should the operating manual be updated?",
+        q: "When should the operating rules be updated?",
         paragraphs: [
-          "The operating manual should be updated when technology, source, capacity, fuel, raw material, outlet, filtration equipment, operating regime, emission limits or operating permit conditions change. An update is also advisable if the operating manual no longer reflects the actual state of the facility."
+          "The operating rules should be updated when technology, source, capacity, fuel, raw material, outlet, filtration equipment, operating regime, emission limits or operating permit conditions change. An update is also advisable if the operating rules no longer reflect the actual state of the facility."
         ]
       },
       {
-        q: "Should startup and shutdown of technology be described in the operating manual?",
+        q: "Should startup and shutdown of technology be described in the operating rules?",
         paragraphs: [
           "Yes, if these regimes are significant for emissions or safe operation control. For cyclic, batch-based, combustion, drying, pyrolysis or otherwise variable technologies it is advisable to describe normal operation, startup, shutdown, fault states and exceptional situations.",
-          "A good operating manual should not be merely a formal document. It should reflect how the technology actually works."
+          "The operating rules should describe how the equipment actually runs."
         ]
       },
       {

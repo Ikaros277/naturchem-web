@@ -49,7 +49,7 @@ Servisní záznam může pomoci vysvětlit technický stav zařízení. Pro dolo
 
 Při rekonstrukci se může změnit příkon, emisní parametry nebo odvod spalin. Je vhodné předem vyjasnit potřebu změny povolení, navazujícího měření a aktualizace evidence.
 
-Provádíme [měření emisí](/sluzby/mereni-emisi/) a posoudíme povinnosti Vaší kotelny. Pro konzultaci využijeme technické údaje kotlů a platné povolení. [Kontaktujte nás](/kontakt/).
+Provádíme [měření emisí](/sluzby/mereni-emisi/) a posoudíme povinnosti Vaší kotelny. Pro konzultaci využijeme technické údaje kotlů a platné povolení. [Kontaktujte nás](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Pot%C5%99ebujeme%20prov%C4%9B%C5%99it%20m%C4%9B%C5%99en%C3%AD%20emis%C3%AD%20v%20plynov%C3%A9%20koteln%C4%9B.%20M%C3%ADsto%20a%20typy%20kotl%C5%AF%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

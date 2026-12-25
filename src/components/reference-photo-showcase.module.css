@@ -65,6 +65,7 @@
 .card .body { gap: 0; }
 .card .description { color: #2b4654; margin-bottom: 14px; }
 .card .context { border: 0; background: none; padding: 0; margin-bottom: 10px; }
+.context a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 @media (min-width: 768px) {
   .grid.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .featured .card:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; background: #f0f6f4; border: 0; }

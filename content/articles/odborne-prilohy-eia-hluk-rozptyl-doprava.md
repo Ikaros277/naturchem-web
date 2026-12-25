@@ -48,7 +48,7 @@ Při rozšíření výrobního areálu si například nechte společně potvrdit
 
 ## Co zajistí NATURCHEM
 
-Zpracováváme [odborné přílohy](/sluzby/technicke-prilohy/) i [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/). Pomůžeme určit potřebný rozsah a návaznost na Váš projekt. [Kontaktujte nás s popisem investice](/kontakt/).
+Zpracováváme [odborné přílohy](/sluzby/technicke-prilohy/) i [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/). Pomůžeme určit potřebný rozsah a návaznost na Váš projekt. [Kontaktujte nás s popisem investice](/kontakt/?service=Technick%C3%A9%20p%C5%99%C3%ADlohy%20pro%20investory&message=Popt%C3%A1v%C3%A1me%20odborn%C3%A9%20p%C5%99%C3%ADlohy%20k%20EIA.%20M%C3%ADsto%2C%20typ%20z%C3%A1m%C4%9Bru%20a%20f%C3%A1ze%20p%C5%99%C3%ADpravy%3A#poptavkovy-formular).
 
 *Úvodní fotografie je ilustrační snímek průmyslového záměru z fototéky NATURCHEM.*
 

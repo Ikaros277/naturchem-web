@@ -50,7 +50,7 @@ Do zadání uveďte typický čas zkoušky, přibližný režim chodu a to, zda 
 
 ## Pomoc s přípravou a provozem
 
-Posoudíme, jaké povinnosti máte při provozu dieselagregátu, zpracujeme potřebné [hlukové studie](/sluzby/hlukove-studie/) a podklady ochrany ovzduší. Podle potřeby provedeme také [měření emisí dieselagregátů](/mereni-emisi-dieselagregat/). [Pro konzultaci nám pošlete technický list a situaci umístění](/kontakt/).
+Posoudíme, jaké povinnosti máte při provozu dieselagregátu, zpracujeme potřebné [hlukové studie](/sluzby/hlukove-studie/) a podklady ochrany ovzduší. Podle potřeby provedeme také [měření emisí dieselagregátů](/mereni-emisi-dieselagregat/). [Pro konzultaci nám pošlete technický list a situaci umístění](/kontakt/?category=nevim&message=Z%C3%A1lo%C5%BEn%C3%AD%20dieselagreg%C3%A1t.%20M%C3%ADsto%2C%20typ%20za%C5%99%C3%ADzen%C3%AD%20a%20pl%C3%A1novan%C3%BD%20provoz%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

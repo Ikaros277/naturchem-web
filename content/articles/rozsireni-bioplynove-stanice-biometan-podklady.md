@@ -61,7 +61,7 @@ Protože dodavatelé mohou nabízet různé polohy kompresoru nebo různé reži
 
 Je vhodné vyjasnit rozsah odborných podkladů během výběru technologie. Pokud se následně změní umístění, kapacita nebo využití zařízení, prověří se dopad na připravované studie.
 
-Podle toho, kterou část stanice plánujete rozšířit, navrhneme potřebná [měření a studie pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/). [Pošlete nám popis záměru, situaci a dostupná povolení](/kontakt/).
+Podle toho, kterou část stanice plánujete rozšířit, navrhneme potřebná [měření a studie pro bioplyn a biometan](/provozy-a-technologie/bioplyn-biometan/). [Pošlete nám popis záměru, situaci a dostupná povolení](/kontakt/?category=nevim&message=P%C5%99ipravujeme%20roz%C5%A1%C3%AD%C5%99en%C3%AD%20bioplynov%C3%A9%20stanice.%20M%C3%ADsto%20a%20pl%C3%A1novan%C3%A9%20%C3%BApravy%3A#poptavkovy-formular).
 
 *Úvodní fotografie je ilustrační snímek kogenerační technologie z fototéky NATURCHEM.*
 

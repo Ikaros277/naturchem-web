@@ -47,7 +47,7 @@ Před přípravou žádosti ověřte, zda činnost na ploše nespadá i pod dal�
 
 Úniky vznikají při manipulaci, pojezdech a působení větru. Vhodná opatření se odvíjejí od druhu materiálu a podmínek lokality. Součástí řešení může být skrápění, zakrytí, čištění komunikací nebo úprava organizace provozu. Při výběru opatření zvažte i jejich dopad na [povolení a dokumentaci deponie](/poradna/deponie-materialu-v-arealu-povoleni-rozptylova-studie-odborny-posudek/).
 
-Posoudíme zařazení a připravíme [povolení provozu](/sluzby/povoleni-provozu/) i související [rozptylovou studii](/sluzby/rozptylove-studie/), pokud je potřebná. [Kontaktujte nás s popisem plochy a materiálů](/kontakt/).
+Posoudíme zařazení a připravíme [povolení provozu](/sluzby/povoleni-provozu/) i související [rozptylovou studii](/sluzby/rozptylove-studie/), pokud je potřebná. [Kontaktujte nás s popisem plochy a materiálů](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=%C5%98e%C5%A1%C3%ADme%20manipulaci%20se%20sypk%C3%BDm%20materi%C3%A1lem.%20M%C3%ADsto%2C%20plocha%20a%20druh%20materi%C3%A1lu%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

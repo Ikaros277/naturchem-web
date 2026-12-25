@@ -20,7 +20,7 @@ export const serviceGroups: ServiceGroup[] = [
       "Messungen von Emissionen, Lärm und Arbeitsbedingungen mit Berichten für Betriebe und Behörden.",
     items: [
       {
-        title: "Messungen der Arbeitsplatzumgebung",
+        title: "Messungen am Arbeitsplatz",
         href: "/sluzby/pracovni-prostredi",
         text: "Wir messen Staub, chemische Stoffe, Lärm, Mikroklima, Beleuchtung und Schwingungen. Die Protokolle dienen etwa der Einstufung von Tätigkeiten oder als Unterlage für die KHS."
       },
@@ -111,9 +111,9 @@ export const serviceGroups: ServiceGroup[] = [
         text: "Wir erstellen Gutachten nach dem tschechischen Luftschutzgesetz für neue Quellen und geänderte Anlagen."
       },
       {
-        title: "Betriebsregeln",
+        title: "Betriebsvorschriften",
         href: "/sluzby/provozni-rady",
-        text: "Wir erstellen Betriebsordnungen für Emissionsquellen und passen bestehende Ordnungen an den tatsächlichen Betrieb an."
+        text: "Wir erstellen Betriebsvorschriften für Emissionsquellen und passen bestehende Vorschriften an den tatsächlichen Betrieb an."
       },
       {
         title: "Quelle Betriebserlaubnis",
@@ -134,7 +134,7 @@ export const serviceGroups: ServiceGroup[] = [
       "Projektanmeldungen und Fachunterlagen für die Umweltverträglichkeitsprüfung.",
     items: [
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         text: "Wir erstellen die Vorhabenanzeige für die tschechische UVP und stimmen die Fachanlagen ab."
       },
@@ -144,7 +144,7 @@ export const serviceGroups: ServiceGroup[] = [
         text: "Wir liefern Fachbeiträge für die Vorprüfung im tschechischen UVP-Verfahren."
       },
       {
-        title: "Technische Anhänge für Anleger",
+        title: "Fachunterlagen für Planer und Projektwerber",
         href: "/sluzby/technicke-prilohy",
         text: "Wir erstellen Fachanlagen zu Ausbreitung, Lärm, Verkehr und Emissionen anhand der vorgesehenen Nutzung."
       }

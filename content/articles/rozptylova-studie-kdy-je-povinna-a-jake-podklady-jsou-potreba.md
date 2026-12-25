@@ -53,7 +53,7 @@ Posouzení připravené během projektu umožní porovnat varianty umístění n
 
 V závěru studie najdete hodnocení vlivu provozu na okolí a případná opatření. Porovnejte rozsah výroby, provozní dobu a způsob omezení prašnosti, se kterými zpracovatel počítal, s tím, jak chcete zařízení provozovat.
 
-Zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) a podle potřeby navazující odborné podklady. Pro úvodní posouzení využijeme popis záměru, situaci areálu a požadavek úřadu, pokud je již k dispozici. [Kontaktujte nás](/kontakt/).
+Zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) a podle potřeby navazující odborné podklady. Pro úvodní posouzení využijeme popis záměru, situaci areálu a požadavek úřadu, pokud je již k dispozici. [Kontaktujte nás](/kontakt/?service=Rozptylov%C3%A9%20studie&message=Pot%C5%99ebujeme%20zjistit%2C%20zda%20n%C3%A1%C5%A1%20z%C3%A1m%C4%9Br%20vy%C5%BEaduje%20rozptylovou%20studii.%20M%C3%ADsto%20a%20popis%20z%C3%A1m%C4%9Bru%3A#poptavkovy-formular).
 
 ### Právní a odborné podklady
 

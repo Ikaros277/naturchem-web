@@ -30,8 +30,8 @@ export const accreditationDocuments: AccreditationDocument[] = [
   },
   {
     id: "autorizace-ghg",
-    title: "Genehmigung zur Überprüfung der Treibhausgasemissionen",
-    description: "Dokument zum THG-Bereich. Das aktuelle Angebot umfasst Emissionsberechnungen, Datenprüfung und CO₂-Fußabdruck, keine unabhängige akkreditierte EU-EHS-Verifizierung.",
+    title: "Dokument zu Treibhausgasemissionen (THG)",
+    description: "Wir berechnen Emissionen und den CO₂-Fußabdruck und prüfen die Daten. Eine unabhängige akkreditierte Verifizierung im EU-Emissionshandel bieten wir nicht an.",
     href: "/dokumenty/autorizace-emise-sklenikovych-plynu.pdf",
     group: "autorizace"
   },

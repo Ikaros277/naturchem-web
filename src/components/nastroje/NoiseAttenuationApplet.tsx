@@ -778,7 +778,7 @@ export function NoiseAttenuationApplet() {
       <div className="nastroj-applet-controls">
         <section className="nastroj-applet-card" aria-label={tx("Zdroje hluku")}>
           <div className="nastroj-applet-card-head">
-            <h3>{tx("Zdroje hluku")}</h3>
+            <h2>{tx("Zdroje hluku")}</h2>
             <button
               type="button"
               className="button nastroj-btn nastroj-btn--ghost nastroj-add-btn"
@@ -887,7 +887,7 @@ export function NoiseAttenuationApplet() {
 
         <section className="nastroj-applet-card" aria-label={tx("Měřicí místo a bariéra")}>
           <div className="nastroj-applet-card-head">
-            <h3>{tx("Měřicí místo")}</h3>
+            <h2>{tx("Měřicí místo")}</h2>
           </div>
           <div className="nastroj-source-fields nastroj-receiver-fields">
             <NumField
@@ -906,7 +906,7 @@ export function NoiseAttenuationApplet() {
           </div>
 
           <div className="nastroj-applet-card-head nastroj-applet-card-head--spaced">
-            <h3>{tx("Bariéry")}</h3>
+            <h2>{tx("Bariéry")}</h2>
             <button type="button" className="nastroj-link-btn" disabled={walls.length >= MAX_WALLS}
               onClick={() => {
                 const x = [100, 120, 80, 140, 60, 160].find(x => !walls.some(w => w.a.x === x && w.b.x === x)) ?? 100;

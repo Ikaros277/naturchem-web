@@ -47,7 +47,7 @@ Při porovnávání nabídek požadujte od dodavatelů akustické údaje pro ste
 
 Prodloužení provozu do noci, jiné palivo nebo doplnění jednotky může zasáhnout podmínky původního posouzení. Při takové změně je vhodné ověřit povolení, dokumentaci i příslušné emisní a akustické požadavky.
 
-Pro kogenerační jednotky zpracováváme [hlukové studie](/sluzby/hlukove-studie/) a podklady k ochraně ovzduší. U zařízení v provozu provádíme také [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis kogenerace a plánované umístění](/kontakt/).
+Pro kogenerační jednotky zpracováváme [hlukové studie](/sluzby/hlukove-studie/) a podklady k ochraně ovzduší. U zařízení v provozu provádíme také [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis kogenerace a plánované umístění](/kontakt/?category=nevim&message=Kogenera%C4%8Dn%C3%AD%20jednotka.%20M%C3%ADsto%2C%20stav%20p%C5%99%C3%ADpravy%20a%20pl%C3%A1novan%C3%BD%20provoz%3A#poptavkovy-formular).
 
 ### Právní podklady
 

@@ -3,7 +3,7 @@ import type { DedicatedServicePage } from "./dedicated-service-pages";
 export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   "hlukove-studie": {
     slug: "sluzby/hlukove-studie",
-    title: "Noise studies for KHS and building authorities",
+    title: "Noise studies for construction projects in Czechia",
     description:
       "Noise studies for KHS, building authorities and EIA: sites, HVAC, heat pumps and transport. We advise when a study is enough and when a noise measurement is needed.",
     intro:
@@ -78,7 +78,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     faqCategoryId: "eia",
     scope: [
       "We prepare assessments for a source, technology change or capacity change",
-      "We link **emission measurements**, dispersion studies and operating manuals",
+      "We link **emission measurements**, dispersion studies and operating rules",
       "We prepare responses to requests from the regional authority or **ČIŽP**",
       "Summary for the investor before submitting an **operating permit** application"
     ],
@@ -114,10 +114,10 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        description: "Immission assessment often follows an expert assessment."
+        description: "Modelling the effect of the source on local air quality."
       },
       {
-        title: "Operating manuals",
+        title: "Operating rules",
         href: "/sluzby/provozni-rady",
         description: "Operating documentation for a source after permitting or operational change."
       }
@@ -125,15 +125,15 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "provozni-rady": {
     slug: "sluzby/provozni-rady",
-    title: "Operating manuals for air pollution sources",
+    title: "Operating rules for stationary sources in Czechia",
     description:
-      "Preparation and updates of operating manuals for stationary air pollution sources for operators and regional authorities.",
+      "Preparation and updates of operating rules for stationary air pollution sources for operators and regional authorities.",
     intro:
       "We prepare source-specific **operating rules** and update them after changes such as a new filter, fuel or capacity. We check the text against the installation, permit and emission measurement requirements.",
     contactService: "Provozní řády",
     faqCategoryId: "eia",
     scope: [
-      "We prepare a new **operating manual** for an air pollution source",
+      "We draft **operating rules** for stationary sources in Czechia",
       "We update after technology, stack or emergency procedure changes",
       "We align with the **operating permit** and latest **emission measurements**",
       "We revise on request from the regional authority or **ČIŽP**"
@@ -141,28 +141,28 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     whenNeeded: [
       "You are planning a new source or **operating permit** change",
       "You are changing technology, fuel, stack or abatement equipment",
-      "The **operating manual** no longer reflects actual operation",
+      "The **operating rules** no longer match operations at the site",
       "The regional authority or **ČIŽP** requires documentation revision"
     ],
     practicalSituations: [
-      "operating manual update after filtration replacement",
-      "operating manual for a paint shop or process stack",
+      "revised operating rules after a filter replacement",
+      "operating rules for a paint shop or process stack",
       "supplementing operating schedules after capacity change",
       "aligning documentation with emission measurement results"
     ],
     docs: [
-      "existing **operating manual** and **operating permit**",
+      "existing **operating rules** and **operating permit**",
       "description of technology, filtration, stacks and emergency states",
       "emission measurement reports and operating records",
       "authority request or requirement"
     ],
     outputs: [
-      "**operating manual** or **operating manual** update",
+      "new or revised **operating rules**",
       "overview of incorporated operating conditions",
       "recommendations for follow-up records and measurements"
     ],
     commonMistakes: [
-      "Operating manual does not match actual technology",
+      "Operating rules do not reflect the installed equipment",
       "Missing link to measured pollutants and limits",
       "Documentation does not address non-standard or emergency states"
     ],
@@ -170,12 +170,12 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Emission measurement",
         href: "/sluzby/mereni-emisi",
-        description: "Measurement outputs often form the basis for the operating manual."
+        description: "Measurement outputs often form the basis for the operating rules."
       },
       {
         title: "ISPOP and consolidated operating records",
         href: "/sluzby/ispop",
-        description: "The operating manual follows on from operating records and reporting."
+        description: "We use operating records and reports to review the operating rules."
       }
     ]
   },
@@ -282,7 +282,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        description: "Immission contributions of a project as a common EIA appendix."
+        description: "Air quality impacts of a project as an EIA appendix."
       },
       {
         title: "Noise studies",
@@ -303,7 +303,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     scope: [
       "We prepare consolidated operating records for a source",
       "We review and supplement annual **ISPOP** reporting",
-      "We align with **emission measurements**, permits and operating manuals",
+      "We align with **emission measurements**, permits and operating rules",
       "We incorporate fuel, capacity or operating hours changes"
     ],
     whenNeeded: [
@@ -319,7 +319,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "supplementing data after a request or inspection"
     ],
     docs: [
-      "**operating permit** and **operating manual**",
+      "**operating permit** and **operating rules**",
       "emission measurement reports",
       "operating hours, fuel or raw material consumption",
       "previous reports and available records"
@@ -341,7 +341,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Measurement results are a common input for records and reporting."
       },
       {
-        title: "Operating manuals",
+        title: "Operating rules",
         href: "/sluzby/provozni-rady",
         description: "Operating documentation must match the actual source operating mode."
       },
@@ -529,7 +529,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Accredited vibration measurement at workplaces for job categorisation, occupational health and safety and KHS requirements. Hand tools, machinery, transport equipment.",
     intro:
       "We measure **hand-arm and whole-body vibration** during normal work. The report documents exposure for job categorisation, occupational health and safety, or a request from the regional public health authority (**KHS**).",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření vibrací",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "We measure HAV — hand-arm vibration from hand tools and machinery",
@@ -585,7 +585,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Artificial and daylight lighting measurement at workplaces and outdoors. Documentation for KHS, job categorisation, occupational health and safety, and outdoor artificial lighting checks.",
     intro:
       "We measure indoor daylight and artificial lighting, as well as artificial lighting outdoors. The report records the measurement conditions and explains the results for workplace assessment or occupancy approval in the Czech Republic.",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření osvětlení",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "We measure artificial and daylight lighting at the workplace",
@@ -645,7 +645,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Measurement of microclimatic conditions at workplaces: temperature, humidity, air movement. Documentation for KHS and job categorisation.",
     intro:
       "We measure temperature, humidity and air movement while your staff are working. Depending on the purpose, you can use the report for job categorisation, occupational health and safety, or the regional public health authority (**KHS**).",
-    contactService: "Měření pracovního prostředí",
+    contactService: "Měření mikroklimatu",
     faqCategoryId: "pracovni-prostredi",
     scope: [
       "We measure temperature, humidity and air velocity at the workstation",
@@ -945,13 +945,13 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/modelove-vypocty",
     title: "Modelling calculations",
     description:
-      "Immission and noise modelling calculations for projects, operational changes and technology variants. Documentation for dispersion and noise studies.",
+      "Air quality and noise modelling for projects, operational changes and technology variants. Documentation for dispersion and noise studies.",
     intro:
       "We model **ambient pollutant concentrations** and **noise** to compare options such as different stack positions, plant layouts or transport routes. We prepare the calculations for the project, an environmental study or discussions with the authority.",
     contactService: "Modelové výpočty",
     faqCategoryId: "studie",
     scope: [
-      "We model immission contributions from air sources and transport on site",
+      "We model how on-site sources and traffic contribute to ambient pollutant concentrations",
       "We prepare noise calculations for technologies, site and roads",
       "We compare operational or source location variants",
       "We prepare outputs for a study, **EIA** or authority consultation"
@@ -959,13 +959,13 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     whenNeeded: [
       "You are planning a new project or source capacity change",
       "You need variant assessment of operation",
-      "An authority requires immission or noise evaluation",
+      "An authority requires an air quality or noise assessment",
       "You are preparing a dispersion or **noise study**"
     ],
     practicalSituations: [
-      "immission modelling calculation for new technology on site",
+      "modelling the impact of new equipment on ambient pollutant concentrations",
       "noise calculation for plant room or HVAC location variants",
-      "immission contributions for a landfill or boiler dispersion study",
+      "the contribution of a landfill or boiler to ambient pollutant concentrations",
       "documentation for EIA and permitting"
     ],
     docs: [
@@ -999,27 +999,27 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
   },
   "imisni-dopady": {
     slug: "sluzby/imisni-dopady",
-    title: "Immission and noise impacts of projects",
+    title: "Air quality and noise impacts of projects",
     description:
-      "Integrated immission and noise assessment for investment projects, operational changes and EIA. Dispersion, noise and variants in one process.",
+      "Integrated air quality and noise assessment for investment projects, operational changes and EIA. Dispersion, noise and variants in one process.",
     intro:
       "We assess **air quality** and **noise** using the same operating, capacity and traffic data. We prepare the findings for your project, the **EIA** process or the relevant authorities.",
     contactService: "Imisní a hlukové dopady záměrů",
     faqCategoryId: "studie",
     scope: [
-      "We consolidate immission and noise briefs for one project",
+      "We consolidate air quality and noise briefs for one project",
       "We model technology location variants",
       "We prepare documentation for **EIA**, the regional authority and **KHS**",
       "We deliver one consolidated output for the investor and designer"
     ],
     whenNeeded: [
       "A project has concurrent impact on air quality and noise",
-      "An authority requires immission and noise evaluation",
+      "An authority requires air quality and noise evaluation",
       "You are preparing **EIA** or project notification",
       "You need variant comparison of technology location"
     ],
     practicalSituations: [
-      "immission and noise impacts of an industrial site",
+      "air quality and noise impacts of an industrial site",
       "assessment of a landfill, biogas plant or production project",
       "technology location variants from air quality and noise perspectives",
       "documentation for EIA and permitting proceedings"
@@ -1031,12 +1031,12 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "authority requirement or investor brief"
     ],
     outputs: [
-      "integrated immission and noise impact assessment",
+      "integrated air quality and noise impact assessment",
       "variant comparison and measure recommendations",
       "documentation for **EIA**, authorities and investor"
     ],
     commonMistakes: [
-      "Addressing noise and immissions separately without link to the same project",
+      "Addressing noise and air quality using different operating scenarios",
       "Incomplete input data for modelling",
       "Overlooking transport or ancillary sources on site"
     ],
@@ -1044,7 +1044,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       {
         title: "Dispersion studies",
         href: "/sluzby/rozptylove-studie",
-        description: "Immission modelling and dispersion studies."
+        description: "Air quality modelling and dispersion studies."
       },
       {
         title: "Noise studies",
@@ -1057,14 +1057,14 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/povoleni-provozu",
     title: "Source operating permits",
     description:
-      "Documentation for issuing or changing an operating permit for a stationary source. Measurements, assessments, operating manuals and authority liaison.",
+      "Documentation for issuing or changing an operating permit for a stationary source. Measurements, assessments, operating rules and authority liaison.",
     intro:
       "We prepare applications for a new stationary source **operating permit** or an amendment to an existing one. We establish which measurements and supporting documents the installation needs and can submit the application on your behalf.",
     contactService: "Povolení provozu zdroje",
     faqCategoryId: "eia",
     scope: [
       "We propose documentation scope before submission to the regional authority",
-      "We coordinate **emission measurements**, assessment and **operating manual**",
+      "We coordinate **emission measurements**, assessment and **operating rules**",
       "We consider links to **IPPC** and **ISPOP** for larger sources",
       "We provide technical support when supplementing the application"
     ],
@@ -1088,7 +1088,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     ],
     outputs: [
       "proposed documentation scope for proceedings",
-      "**expert assessment**, measurement reports or **operating manual**",
+      "**expert assessment**, measurement reports or **operating rules**",
       "technical support during authority consultation"
     ],
     commonMistakes: [
@@ -1103,9 +1103,9 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "Expert assessments under the Air Protection Act."
       },
       {
-        title: "Operating manuals",
+        title: "Operating rules",
         href: "/sluzby/provozni-rady",
-        description: "Operating manuals as part of permitting documentation."
+        description: "Operating rules as part of permitting documentation."
       }
     ]
   },
@@ -1133,7 +1133,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     practicalSituations: [
       "documentation for screening of an industrial project",
       "technical inputs for a landfill, biogas plant or production facility",
-      "coordination of immission and noise documentation in one assignment",
+      "coordination of air quality and noise documentation in one assignment",
       "documentation supplement after authority comments"
     ],
     docs: [
@@ -1215,7 +1215,7 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
         description: "EIA process and project notification."
       },
       {
-        title: "Immission and noise impacts of projects",
+        title: "Air quality and noise impacts of projects",
         href: "/sluzby/imisni-dopady",
         description: "Integrated project impact assessment."
       }

@@ -5,6 +5,7 @@ import { getCtaCopy } from "@/lib/i18n/cta-i18n";
 import { getProvozyNavLabel, getSectors, getSiteServices } from "@/lib/i18n/content";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { getServiceCopy } from "@/lib/i18n/service-copy-i18n";
+import { serviceEnquiry } from "@/lib/i18n/service-enquiry";
 import type { Locale } from "@/lib/i18n/locales";
 import { getSeoLandingsForService } from "@/lib/seo-landing-service-links";
 import { contactUrl } from "@/lib/contact-url";
@@ -66,10 +67,13 @@ export async function ServicePage(props: ServicePageProps) {
   const relatedServices = services
     .filter((s) => s.href !== `/${props.slug}` && getServiceCategoryFromHref(s.href) === category)
     .slice(0, 2);
-  const contactServiceValue = props.contactService || serviceMeta?.contactService || props.title;
+  // A translation must never become the ID of an enquiry option.
+  const contactServiceValue = serviceMeta?.contactService || props.contactService || props.title;
   const contactCta = (locale === "cs" ? inquiryLabels[bareSlug] : undefined)
     ?? serviceMeta?.contactCta ?? ctaCopy.contactSubmitCta;
-  const contactMessage = searchSupport?.contactMessage ?? inquiryIntent?.contactMessage;
+  const contactMessage = locale === "cs"
+    ? searchSupport?.contactMessage ?? inquiryIntent?.contactMessage
+    : serviceEnquiry(bareSlug, locale);
   const quickContactHref = link(contactUrl(contactServiceValue, contactMessage));
   const sectorMetaByHref = new Map(sectors.map((s) => [s.href, s]));
   const sectorCrossLinks = relatedSectorsForService(bareSlug);

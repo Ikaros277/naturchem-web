@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { DeferredClientWidgets } from "@/components/DeferredClientWidgets";
 import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { GoogleConsentModeInit } from "@/components/GoogleConsentModeInit";
+import { COOKIE_CONSENT_KEY } from "@/lib/cookie-consent";
 import { OutboundLinkTelemetry } from "@/components/OutboundLinkTelemetry";
 import { Header } from "@/components/Header";
 import { SkipToContent } from "@/components/SkipToContent";
@@ -85,6 +86,8 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html lang={locale} className={fontSans.variable} suppressHydrationWarning>
       <head>
+        {/* Paint the first-visit notice before hydration. This grants no consent. */}
+        <script dangerouslySetInnerHTML={{ __html: `try{localStorage['${COOKIE_CONSENT_KEY}']||document.documentElement.style.setProperty('--nc-init','block')}catch{}` }} />
         <GoogleConsentModeInit />
         <link
           rel="alternate"

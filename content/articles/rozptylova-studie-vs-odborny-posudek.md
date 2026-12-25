@@ -76,7 +76,7 @@ Objednatel na požadavek úřadu zadá jen měření emisí. Posudek vzniká pod
 
 ## Podklady k posouzení
 
-Pošlete nám požadavek úřadu, popis změny, platné povolení a situaci areálu. Ze společného popisu provozu zpracujeme [odborný posudek](/sluzby/odborne-posudky/) i [rozptylovou studii](/sluzby/rozptylove-studie/). [Kontaktujte nás](/kontakt/).
+Pošlete nám požadavek úřadu, popis změny, platné povolení a situaci areálu. Ze společného popisu provozu zpracujeme [odborný posudek](/sluzby/odborne-posudky/) i [rozptylovou studii](/sluzby/rozptylove-studie/). [Kontaktujte nás](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20vyjasnit%2C%20zda%20%C3%BA%C5%99ad%20po%C5%BEaduje%20posudek%2C%20rozptylovou%20studii%20nebo%20oba%20podklady.%20Z%C3%A1m%C4%9Br%20a%20m%C3%ADsto%3A#poptavkovy-formular).
 
 ### Právní podklady
 

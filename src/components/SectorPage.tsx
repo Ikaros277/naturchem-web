@@ -17,7 +17,7 @@ import { localizeHref } from "@/lib/i18n/navigation";
 import { getSectorCopy } from "@/lib/i18n/sector-copy-i18n";
 import type { Locale } from "@/lib/i18n/locales";
 import { sectorProcessSteps } from "@/lib/i18n/work-process-i18n";
-import { contactCategoryUrl, sectorContactUrl } from "@/lib/contact-url";
+import { contactCategoryUrl } from "@/lib/contact-url";
 import { getSeoLandingsForSector } from "@/lib/seo-landing-service-links";
 import { getPageHeroTheme } from "@/lib/hero-images";
 import { getSectorHeroImageConfig, hasSectorPhoto } from "@/lib/custom-hero-photos";
@@ -67,9 +67,11 @@ export async function SectorPage(props: Props) {
   const link = (href: string) => localizeHref(href, locale);
   const sectorPath = `/provozy-a-technologie/${props.slug}`;
   const url = `${siteUrl}${link(sectorPath)}/`.replace(/([^:]\/)\/+/g, "$1");
-  const contactHref = locale === "cs"
-    ? contactCategoryUrl("nevim", `${props.title} – místo provozu a popis požadavku:`)
-    : sectorContactUrl(props.title, props.relatedServices.map((s) => s.title));
+  // A sector describes the site, not a customer's choice of every related service.
+  const prompt = locale === "cs" ? "místo provozu a popis požadavku"
+    : locale === "de" ? "Standort und Beschreibung Ihres Anliegens"
+    : "site location and what you need";
+  const contactHref = link(contactCategoryUrl("nevim", `${props.title} – ${prompt}:`));
   const heroTheme = getPageHeroTheme(sectorPath);
   const sectorHeroImage = hasSectorPhoto(props.slug)
     ? getSectorHeroImageConfig(props.slug).src
@@ -128,7 +130,7 @@ export async function SectorPage(props: Props) {
           <h1>{props.title}</h1>
           <p className="page-lead">{props.intro}</p>
           <div className="sector-hero-actions">
-            <a href={link(contactHref)} className="button primary">{detailCopy.inquiry}</a>
+            <a href={contactHref} className="button primary">{detailCopy.inquiry}</a>
             <a href="#podklady" className="sector-docs-link">{detailCopy.docs} <span aria-hidden="true">↓</span></a>
           </div>
           <p className="sector-response">{detailCopy.responseFull}</p>

@@ -23,14 +23,16 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
   const messages = await getMessages(locale);
   const services = getRelatedServicesForArticle(title, slug, topic, locale).slice(0, 3);
   const isIppc = services[0]?.href === "/sluzby/ippc-integrovana-povoleni";
-  const intent = locale === "cs" && services[0] && !hasInlineInquiry ? getServiceInquiryIntent(services[0].href) : undefined;
+  const candidate = locale === "cs" && services[0] && !hasInlineInquiry ? getServiceInquiryIntent(services[0].href) : undefined;
+  const intent = candidate?.articleSlugs && !candidate.articleSlugs.includes(slug) ? undefined : candidate;
   const catalog = intent ? await getSiteServices("cs") : [];
   const service = catalog.find(service => service.href === services[0]?.href);
   const inquiryMessage = locale === "cs" ? "Poptávám změnu integrovaného povolení. Zařízení a plánovaná změna: "
     : locale === "de" ? "Anfrage zur Änderung der integrierten Genehmigung. Anlage und geplante Änderung: "
     : "Inquiry about an integrated permit amendment. Installation and planned change: ";
   const inquiryHref = contactUrl("IPPC a integrovaná povolení").replace("#", `&message=${encodeURIComponent(inquiryMessage)}#`);
-  const contextualInquiry = intent && service ? contactUrl(service.contactService).replace("#", `&message=${encodeURIComponent(intent.contactMessage)}#`) : undefined;
+  const choice = service?.contactService ?? intent?.contactService;
+  const contextualInquiry = intent && choice ? contactUrl(choice, intent.contactMessage) : undefined;
 
   if (services.length === 0) return null;
 
@@ -59,7 +61,7 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
       </div>
       {intent && contextualInquiry ? <div className={styles.inquiry} data-article-service-inquiry>
         <p>{intent.articlePrompt}</p>
-        <a href={localizeHref(contextualInquiry, locale)}>{service?.contactCta} <span aria-hidden="true">→</span></a>
+        <a href={localizeHref(contextualInquiry, locale)}>{service?.contactCta ?? getServiceDetailCopy(locale).inquiry} <span aria-hidden="true">→</span></a>
       </div> : isIppc && !hasInlineInquiry ? <p className="article-ippc-inquiry">
         {locale === "cs" ? "Ke změně IPPC nám pošlete aktuální povolení a popis plánované změny."
           : locale === "de" ? "Senden Sie uns für die IPPC-Änderung die aktuelle Genehmigung und eine Beschreibung der geplanten Änderung."

@@ -66,7 +66,7 @@ Je-li úklid nebo skrápění závaznou podmínkou, změna musí odpovídat povo
 
 ## Podklady k posouzení
 
-Pošlete nám situační plán, popis stížností nebo podmínky povolení a údaje o provozní době a dopravě. Navrhneme opatření podle skutečného zdroje prachu a připravíme podklady pro změnu provozního řádu nebo povolení. [Kontaktujte nás](/kontakt/).
+Pošlete nám situační plán, popis stížností nebo podmínky povolení a údaje o provozní době a dopravě. Navrhneme opatření podle skutečného zdroje prachu a připravíme podklady pro změnu provozního řádu nebo povolení. [Kontaktujte nás](/kontakt/?category=nevim&message=%C5%98e%C5%A1%C3%ADme%20pra%C5%A1nost%20v%20are%C3%A1lu.%20M%C3%ADsto%20a%20%C4%8Dinnosti%2C%20p%C5%99i%20kter%C3%BDch%20se%20pr%C3%A1%C5%A1%C3%AD%3A#poptavkovy-formular).
 
 ### Právní podklady
 

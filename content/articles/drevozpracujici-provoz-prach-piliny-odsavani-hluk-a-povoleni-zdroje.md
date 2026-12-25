@@ -51,7 +51,7 @@ Hluk na pracovišti se hodnotí podle expozice pracovníků. Venkovní hluk se p
 
 Před rozšířením výroby může hluková studie pomoci určit vhodné umístění a opatření. Měřením se ověřuje skutečný stav.
 
-V dřevozpracujících provozech provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) i [emisí](/sluzby/mereni-emisi/) a zpracováváme [hlukové studie](/sluzby/hlukove-studie/). Pro sušárny najdete podrobnosti v přehledu [měření emisí sušáren](/mereni-emisi-susaren/). [Napište nám, jaký provoz řešíte](/kontakt/).
+V dřevozpracujících provozech provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) i [emisí](/sluzby/mereni-emisi/) a zpracováváme [hlukové studie](/sluzby/hlukove-studie/). Pro sušárny najdete podrobnosti v přehledu [měření emisí sušáren](/mereni-emisi-susaren/). [Napište nám, jaký provoz řešíte](/kontakt/?category=nevim&message=D%C5%99evozpracuj%C3%ADc%C3%AD%20provoz.%20M%C3%ADsto%2C%20technologie%20a%20dotaz%3A#poptavkovy-formular).
 
 ### Právní podklady
 

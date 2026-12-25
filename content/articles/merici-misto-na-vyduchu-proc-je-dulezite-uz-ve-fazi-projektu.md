@@ -52,7 +52,7 @@ Termín prvního měření se řídí požadavky pro příslušný zdroj a jeho 
 
 ## Pomoc při přípravě investice
 
-Z projektu a popisu technologie posoudíme, zda je navržené místo na výduchu vhodné pro [měření emisí](/sluzby/mereni-emisi/). Pokud už máte rozhodnutí úřadu, přiložte ho k projektu. [Obraťte se na nás s Vaším záměrem](/kontakt/).
+Z projektu a popisu technologie posoudíme, zda je navržené místo na výduchu vhodné pro [měření emisí](/sluzby/mereni-emisi/). Pokud už máte rozhodnutí úřadu, přiložte ho k projektu. [Obraťte se na nás s Vaším záměrem](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Pot%C5%99ebujeme%20posoudit%20m%C4%9B%C5%99ic%C3%AD%20m%C3%ADsto%20v%20projektu.%20Za%C5%99%C3%ADzen%C3%AD%20a%20um%C3%ADst%C4%9Bn%C3%AD%20v%C3%BDduchu%3A#poptavkovy-formular).
 
 ### Právní a odborné podklady
 

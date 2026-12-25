@@ -51,7 +51,7 @@ Požadavek odběratele na [uhlíkovou stopu](/poradna/uhlikova-stopa-firmy-podkl
 
 Spočítáme emise skleníkových plynů, zkontrolujeme vstupní data a připravíme podklady pro výkaz. **Nezávislé akreditované ověřování výkazů EU ETS neposkytujeme.** S ověřením se obraťte na akreditovaného ověřovatele pro danou činnost.
 
-Více najdete u [služeb v oblasti skleníkových plynů](/sluzby/ghg-overovani/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/).
+Více najdete u [služeb v oblasti skleníkových plynů](/sluzby/ghg-overovani/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/?service=GHG&message=Pot%C5%99ebujeme%20p%C5%99ipravit%20nebo%20zkontrolovat%20emisn%C3%AD%20%C3%BAdaje.%20Obdob%C3%AD%20a%20%C3%BA%C4%8Del%3A#poptavkovy-formular).
 
 ### Právní podklady
 

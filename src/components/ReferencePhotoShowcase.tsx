@@ -10,7 +10,8 @@ import styles from "./reference-photo-showcase.module.css";
 const featuredIds = ["hala-pp", "tcp-hluk", "kovovyroba-vibrace"];
 const moreId = "dalsi-fotograficke-reference";
 
-function ReferencePhotoCard({ photo, example, locale }: { locale: Locale; photo: (typeof referencePhotographs)[number]; example: ReferenceExample }) {
+function ReferencePhotoCard({ photo: original, example, locale }: { locale: Locale; photo: (typeof referencePhotographs)[number]; example: ReferenceExample }) {
+  const photo = photoCopy(original, locale);
   const ui = showcase[locale];
   const sources = getReferencePhotographSources(photo);
   const sizes = "(max-width: 767px) calc(100vw - 40px), " +
@@ -25,7 +26,14 @@ function ReferencePhotoCard({ photo, example, locale }: { locale: Locale; photo:
     <div className={styles.body}>
       <p className={styles.category}>{example.tags.slice(0, 2).join(" · ")}{!photo.region ? <span className={styles.year}>{photo.year}</span> : null}</p>
       <h3>{example.title}</h3>
-      {photo.region ? <p className={styles.context} data-reference-context={example.id}><span>{photo.region}</span><span aria-hidden="true">·</span><span>{photo.year}</span></p> : null}
+      {photo.region ? (
+        <p className={styles.context} data-reference-context={example.id}>
+          {original.region === "Jihočeský kraj" ? (
+            <a href={localizeHref("/jihocesky-kraj", locale)}>{photo.region}</a>
+          ) : <span>{photo.region}</span>}
+          <span aria-hidden="true">·</span><span>{photo.year}</span>
+        </p>
+      ) : null}
       <p className={styles.description}>{example.scope.charAt(0).toUpperCase() + example.scope.slice(1)}</p>
       <details className={styles.details}>
         <summary>{ui.details}</summary>
@@ -51,7 +59,7 @@ export function ReferencePhotoShowcase({ examplesById, locale = "cs" }: { locale
   const render = (photo: (typeof referencePhotographs)[number]) => {
     const example = examplesById.get(photo.exampleId);
     if (!example) throw new Error("Missing photographed reference: " + photo.exampleId);
-    return <ReferencePhotoCard key={example.id} photo={photoCopy(photo, locale)} example={example} locale={locale} />;
+    return <ReferencePhotoCard key={example.id} photo={photo} example={example} locale={locale} />;
   };
   return <section className="section content-block container" id="fotograficke-reference" aria-labelledby="reference-photo-heading">
     <ReferenceHashTarget groupIds={[moreId]} />

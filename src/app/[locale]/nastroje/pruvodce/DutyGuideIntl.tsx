@@ -19,8 +19,8 @@ function subscribe(refresh: () => void) {
   return () => window.removeEventListener("hashchange", refresh);
 }
 
-export function DutyGuideIntl({ locale }: { locale: "en" | "de" }) {
-  const date = useAirGuideDate();
+export function DutyGuideIntl({ locale, initialDate }: { locale: "en" | "de"; initialDate: string }) {
+  const date = useAirGuideDate(initialDate);
   const hash = useSyncExternalStore(subscribe, () => location.hash, () => "");
   const t = (en: string, de: string) => locale === "en" ? en : de;
   const [detail, open] = useState<{ hash: string; date: string; index: number }>();

@@ -77,7 +77,7 @@ Při opakovaných stížnostech nebo kontrole [ČIŽP](/poradna/kontrola-cizp-ov
 
 ## Podklady k posouzení
 
-Pošlete nám platné povolení, situační plán areálu, popis manipulačních ploch a dosavadní záznamy nebo stížnosti. Navrhneme praktickou podobu evidence a podle potřeby upravíme provozní řád. [Kontaktujte nás](/kontakt/).
+Pošlete nám platné povolení, situační plán areálu, popis manipulačních ploch a dosavadní záznamy nebo stížnosti. Navrhneme praktickou podobu evidence a podle potřeby upravíme provozní řád. [Kontaktujte nás](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20upravit%20evidenci%20protipra%C5%A1n%C3%BDch%20opat%C5%99en%C3%AD.%20Provozovna%20a%20sou%C4%8Dasn%C3%A1%20evidence%3A#poptavkovy-formular).
 
 ### Právní podklady
 

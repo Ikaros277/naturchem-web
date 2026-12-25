@@ -109,7 +109,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "zjistovaci-rizeni-eia": {
-    contactMessage: "Poptávám odborné podklady pro zjišťovací řízení EIA. Popis záměru a požadované přílohy: ",
+    contactMessage: "Poptávám podklady pro zjišťovací řízení EIA. Záměr a dosavadní vyjádření úřadu: ",
     faqItems: [
       {
         q: "Co dodáte jako podklad pro zjišťovací řízení EIA?",
@@ -128,7 +128,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
   },
   "technicke-prilohy": {
     evidence: studyEvidence,
-    contactMessage: "Poptávám environmentální podklady pro projekt. Záměr a požadované studie nebo měření: ",
+    contactMessage: "Poptávám odborné přílohy k projektu. Místo, fáze přípravy a zadání projektanta: ",
     faqItems: [
       {
         q: "Jaké environmentální podklady připravujete pro projektanta?",
@@ -250,10 +250,10 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     evidence: studyEvidence
   },
   "akusticke-posudky": {
-    contactMessage: "Potřebujeme posoudit hluk v budově. Zařízení, dotčené místnosti a účel posudku: "
+    contactMessage: "Potřebujeme akustický posudek. Budova, zařízení a požadavek úřadu, pokud ho máme: "
   },
   "modelove-vypocty": {
-    contactMessage: "Poptávám modelový výpočet imisí nebo hluku. Záměr, zdroje a posuzované varianty: ",
+    contactMessage: "Potřebujeme porovnat možnosti umístění nebo provozu. Místo a záměr: ",
     evidence: {
       title: "Výpočtové varianty pro záměr terénních úprav",
       summary: "V rozptylové studii jsme posuzovali běžný a maximální provozní režim záměru s dopravou a manipulací s materiálem.",
@@ -373,7 +373,7 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "skoleni-chemicke-legislativy": {
-    contactMessage: "Máme zájem o školení. Počet účastníků, jejich práce a používané látky: ",
+    contactMessage: "Máme zájem o školení. Počet směn a účastníků, jejich práce a používané látky: ",
     faqItems: [
       {
         q: "Pro koho je školení chemické legislativy určeno?",

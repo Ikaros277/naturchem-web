@@ -177,7 +177,9 @@ export function SalesProductCatalog({
 
                 <div key={subgroup.title ?? "default"} className="sales-subcategory-block">
 
-                  {subgroupTitle ? <h4 className="sales-subcategory-title">{subgroupTitle}</h4> : null}
+                  {subgroupTitle && (hideCategoryHeader
+                    ? <h2 className="sales-subcategory-title">{subgroupTitle}</h2>
+                    : <h4 className="sales-subcategory-title">{subgroupTitle}</h4>)}
 
                   <SalesProductList
                     brandSlug={brand.slug}

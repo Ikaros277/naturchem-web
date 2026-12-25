@@ -175,6 +175,22 @@ async function main() {
   assert.ok(protectedTurnstile.emails[1].text.includes(protectedBody.leadId));
   assert.ok(protectedTurnstile.emails[1].text.includes("do 24 hodin"), "Confirmation email describes reaction, not a completed quotation");
 
+  const austrianRequest = api();
+  const enquiry = data({
+    phone: "+43 000 0000000",
+    message: "Lärmgutachten für ein Werk in Südböhmen",
+    "cf-turnstile-response": "valid-test-token"
+  });
+  enquiry.append("attachments", new Blob(["fixture"], { type: "application/pdf" }), "projekt.pdf");
+  const accepted = await austrianRequest.submit(enquiry, "de-AT");
+  assert.equal(accepted.status, 200);
+  assert.match(austrianRequest.emails[0].text, /Lärmgutachten für ein Werk in Südböhmen/);
+  assert.match(austrianRequest.emails[0].text, /\+43/);
+  assert.equal(austrianRequest.emails[0].attachments[0].filename, "projekt.pdf");
+  await austrianRequest.afterResponse[0]();
+  assert.match(austrianRequest.emails[1].text, /per E-Mail/);
+  assert.doesNotMatch(austrianRequest.emails[1].text, /Telefon|Anruf/);
+
   global.fetch = async () =>
     Response.json({ success: true, action: "different-form", hostname: "example.invalid" });
   const wrongTurnstileAction = api();

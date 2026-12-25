@@ -52,7 +52,7 @@ Investor potřebuje především znát posuzovanou variantu, požadovaná opatř
 
 Úvodní konzultace umožní určit, zda se záměru týká EIA, které environmentální oblasti jsou dotčené a jak podklady časově navázat. Využijeme popis investice, situaci a dostupná vyjádření úřadů.
 
-Připravíme pro Vás [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/) a [odborné přílohy](/sluzby/technicke-prilohy/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/).
+Připravíme pro Vás [oznámení záměru EIA](/sluzby/zjistovaci-rizeni-eia/) a [odborné přílohy](/sluzby/technicke-prilohy/). [Probereme s Vámi rozsah potřebných podkladů](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20up%C5%99esnit%20podklady%20pro%20z%C3%A1m%C4%9Br.%20Lokalita%20a%20f%C3%A1ze%20projektu%3A#poptavkovy-formular).
 
 ### Právní a úřední zdroje
 

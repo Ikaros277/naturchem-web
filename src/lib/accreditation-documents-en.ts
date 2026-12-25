@@ -30,8 +30,8 @@ export const accreditationDocuments: AccreditationDocument[] = [
   },
   {
     id: "autorizace-ghg",
-    title: "Authorisation for greenhouse gas emission verification",
-    description: "GHG document. The current service includes emissions calculations, data checks and carbon footprint, not independent accredited EU ETS verification.",
+    title: "Greenhouse gas emissions (GHG) document",
+    description: "We calculate emissions and carbon footprints and check the underlying data. We do not provide independent accredited EU ETS verification.",
     href: "/dokumenty/autorizace-emise-sklenikovych-plynu.pdf",
     group: "autorizace"
   },

@@ -68,6 +68,11 @@ export default async function Page({ params }: Props) {
       </PageHeroBand>
 
       <div className={styles.catalog}>
+        {locale === "de" && (
+          <aside className={styles.crossBorder}>
+            <a href={link("/jihocesky-kraj#projekt-tschechien")}>Für Unternehmen aus Oberösterreich: Projekte in Tschechien</a>
+          </aside>
+        )}
         <ServiceGroupsIndex groups={serviceGroups} locale={locale} />
       </div>
 

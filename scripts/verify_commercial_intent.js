@@ -120,11 +120,11 @@ async function main() {
       assert.ok(inquiries.length <= 1, "No repeated article inquiry blocks");
       const intent = getServiceInquiryIntent(serviceSlug);
       if (intent && locale === "cs") {
-        assert.equal(inquiries.length, 1);
+        assert.equal(inquiries.length, 1, "Missing inquiry for " + slug);
         const url = new URL(inquiries[0], "https://www.naturchem.cz");
         const prefill = readContactUrlPrefill(url.search);
         assert.equal(prefill.initialMessage, intent.contactMessage.trim());
-        assert.deepEqual(prefill.initialServices, [services.find(service => service.href === "/sluzby/" + serviceSlug).contactService]);
+        assert.deepEqual(prefill.initialServices, [services.find(service => service.href === "/sluzby/" + serviceSlug)?.contactService ?? intent.contactService]);
         assert.ok(html.includes(escape(intent.articlePrompt)));
       }
       const withInlineInquiry = renderToStaticMarkup(await ArticleRelatedServices({ locale, title: data.title, slug, topic, hasInlineInquiry: true }));

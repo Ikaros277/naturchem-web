@@ -5,7 +5,7 @@ export function regionalCopy(locale: Locale) {
   const t = (cs: string, en: string, de: string) => ({ cs, en, de })[locale];
   return {
     title: t("Měření a studie v Jihočeském kraji", "Measurements and studies in South Bohemia", "Messungen und Gutachten in Südböhmen"),
-    description: t("Z laboratoře v Českých Budějovicích vyjíždíme po celém kraji. Měříme pracovní prostředí a hluk, připravujeme podklady ke kolaudaci, hlukové a rozptylové studie.", "Our České Budějovice laboratory serves South Bohemia with workplace and noise measurements, occupancy approval reports, noise and air dispersion studies.", "Unser Labor in České Budějovice betreut ganz Südböhmen. Wir messen am Arbeitsplatz und erstellen Unterlagen zur Bauabnahme, Lärm- und Ausbreitungsgutachten."),
+    description: t("Z laboratoře v Českých Budějovicích vyjíždíme po celém kraji. Měříme pracovní prostředí a hluk, připravujeme podklady ke kolaudaci, hlukové a rozptylové studie.", "Our České Budějovice laboratory serves South Bohemia with workplace and noise measurements, occupancy approval reports, noise and air dispersion studies.", "Arbeitsplatzmessungen, Emissionsmessungen und Gutachten in Südböhmen. Für Unternehmen aus Oberösterreich mit Projekten in Tschechien: Anfragen auf Deutsch."),
     home: t("Úvod", "Home", "Startseite"),
     region: t("Jihočeský kraj", "South Bohemia", "Südböhmen"),
     intro: t("Z Českých Budějovic vyjíždíme do výroby i na stavby v celém kraji. Změříme podmínky na pracovištích, připravíme protokoly ke kolaudaci a projektantům zpracujeme hlukové a rozptylové studie.", "Based in České Budějovice, we visit factories and construction sites across the region. We measure workplace conditions, prepare reports for occupancy approval and provide noise and air dispersion studies for designers.", "Von České Budějovice aus fahren wir zu Betrieben und Baustellen in ganz Südböhmen. Wir messen am Arbeitsplatz, erstellen Prüfberichte für die Bauabnahme und erarbeiten Lärm- und Ausbreitungsgutachten für Planungsbüros."),
@@ -58,6 +58,23 @@ export function regionalCopy(locale: Locale) {
           ["/sluzby/rozptylove-studie", t("Rozptylová studie", "Air dispersion study", "Ausbreitungsrechnung")],
           ["/sluzby/vypocty-osvetleni", t("Výpočty osvětlení", "Lighting calculations", "Lichtberechnung")],
           ["/sluzby/technicke-prilohy", t("Přílohy k EIA", "EIA studies", "UVP-Fachbeiträge")]
+        ]
+      },
+      {
+        title: t("Emise a změny provozu", "Emissions and plant modifications", "Emissionen und Anlagenänderungen"),
+        text: t("Měníte filtr v lakovně nebo palivo v kotelně? Popište nám změnu. Projdeme s Vámi podmínky povolení, navrhneme rozsah měření a podle potřeby upravíme provozní řád.",
+          "Changing a filter in a paint shop or switching boiler fuel? We review the Czech permit conditions with you, propose measurements and update the operating rules where needed.",
+          "Sie tauschen den Filter einer Lackieranlage aus oder wechseln den Brennstoff? Wir prüfen mit Ihnen die Auflagen des tschechischen Bescheids, schlagen Messungen vor und passen bei Bedarf die Betriebsvorschrift an."),
+        hint: t("Co už máte k dispozici?", "Documents you may already have", "Vorhandene Unterlagen"),
+        notes: [
+          t("U stávajícího zdroje můžete přiložit povolení nebo poslední protokol.", "For an existing source, attach the permit or last report if available.", "Bei bestehenden Anlagen hilft uns der Bescheid oder der letzte Messbericht."),
+          t("U nového záměru stačí pro první domluvu místo a popis technologie.", "For a new project, start with the site and process description.", "Bei einem neuen Vorhaben genügen zunächst der Standort und eine Beschreibung der Anlage.")
+        ],
+        links: [
+          ["/sluzby/mereni-emisi", t("Měření emisí", "Emission measurement", "Emissionsmessung")],
+          ["/sluzby/provozni-rady", t("Provozní řády", "Operating rules", "Betriebsvorschriften")],
+          ["/sluzby/povoleni-provozu", t("Povolení provozu", "Operating permit", "Betriebsgenehmigung")],
+          ["/sluzby/eia-oznameni-zameru", t("Oznámení záměru EIA", "EIA project notification", "Projektanzeige (EIA)")]
         ]
       }
     ],

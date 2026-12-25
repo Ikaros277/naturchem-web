@@ -155,7 +155,7 @@ assert.equal(
     getPriorityContactServiceChoices("de"),
     eia.initialServices
   )[0].label,
-  "UVP und Absichtserklärung"
+  "UVP und Projektanzeige in Tschechien"
 );
 
 const coldStress = readContactUrlPrefill(

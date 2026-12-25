@@ -101,7 +101,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
               <a className={`button ${styles.inquiry}`} href={contactHref}>
                 <span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">↗</span>
               </a>
-              <a className={styles.textLink} href="#podklady">{ui.docs} <span aria-hidden="true">↓</span></a>
+              <a className={styles.textLink} href="#podklady">{quoteGuide ? "Cena a podklady" : ui.docs} <span aria-hidden="true">↓</span></a>
             </div>
           </div>
           <div className={styles.photo} aria-hidden={photo ? undefined : true}>
@@ -114,7 +114,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         <div className={`container ${styles.credentialInner}`}>
           <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? ui.lab : company.name}</span></p>
           <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink}</a>
-          <a href={`tel:${company.phones[0].replace(/\s/g, "")}`}>{company.phones[0]}</a>
+          {locale === "de"
+            ? <a href={`mailto:${company.email}`}>{company.email}</a>
+            : <a href={`tel:${company.phones[0].replace(/\s/g, "")}`}>{company.phones[0]}</a>}
         </div>
       </div>
       <div className={`container ${styles.body}`}>

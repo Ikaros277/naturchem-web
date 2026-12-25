@@ -1,8 +1,10 @@
 import "@/app/other.generated.css";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { notFound } from "next/navigation";
-import { DutyGuide } from "./DutyGuide";
-import { DutyGuideIntl } from "./DutyGuideIntl";
+import { DutyGuide, DutyGuideIntl } from "./GuideEntry";
+import { resolveGuide } from "./period";
+import { customerScreen } from "./customer-menu";
+import { dateInPrague } from "./prague-date";
 import { isLocale } from "@/lib/i18n/locales";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -26,8 +28,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function GuidePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  if (locale === "en" || locale === "de") return <DutyGuideIntl locale={locale} />;
+  if (locale === "en" || locale === "de") return <DutyGuideIntl locale={locale} initialDate={dateInPrague()} />;
   if (locale !== "cs") notFound();
 
-  return <DutyGuide />;
+  const initialDate = dateInPrague();
+  const state = resolveGuide("", initialDate);
+  const { canPlan, planning, limited, year2027 } = state;
+  return <DutyGuide initialDate={initialDate} first={{
+    screen: customerScreen(state), canPlan, planning, limited, year2027
+  }} />;
 }

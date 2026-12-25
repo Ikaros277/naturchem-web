@@ -46,7 +46,7 @@ Pokud se zjistí bezpečnostní nebo technická překážka, domluvíme s Vámi 
 
 ## Měření emisí v NATURCHEMu
 
-Provádíme [měření emisí ze stacionárních zdrojů](/sluzby/mereni-emisi/) a předem s Vámi prověříme podmínky na výduchu. Pro úvodní konzultaci nám můžete [poslat popis situace a fotografie](/kontakt/).
+Provádíme [měření emisí ze stacionárních zdrojů](/sluzby/mereni-emisi/) a předem s Vámi prověříme podmínky na výduchu. Pro úvodní konzultaci nám můžete [poslat popis situace a fotografie](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Pot%C5%99ebujeme%20p%C5%99ed%20m%C4%9B%C5%99en%C3%ADm%20prov%C4%9B%C5%99it%20v%C3%BDduch.%20Provozovna%20a%20za%C5%99%C3%ADzen%C3%AD%3A#poptavkovy-formular).
 
 ### Právní a odborné podklady
 

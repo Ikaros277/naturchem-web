@@ -20,7 +20,7 @@ const L = {
 export const faqPageTitle = "Häufig gestellte Fragen";
 
 export const faqPageIntro =
-  "Finden Sie heraus, ob Sie ein Aufmaß, eine Studie oder eine Betriebsanleitung benötigen – und was Sie als Erstdokumentation an ČIŽP, KHS oder an das Bauamt senden können.";
+  "Finden Sie heraus, ob Sie eine Messung, eine Studie oder eine Betriebsvorschrift benötigen – und was Sie als Erstdokumentation an ČIŽP, KHS oder an das Bauamt senden können.";
 
 export const faqIntroCtas: FaqLink[] = [
   { label: "Senden Sie Materialien zur Bewertung", href: contactUrl("Nejsem si jistý") },
@@ -71,7 +71,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Wir haben eine Aufforderung von KHS, ČIŽP, der Landesbehörde oder dem Bauamt erhalten. Was sollen wir zuerst tun?",
         paragraphs: [
-          "Senden Sie uns zunächst die vollständige Aufforderung einschließlich Anlagen, Entscheidungen, Kontrollprotokolle oder früherer Kommunikation mit der Behörde. Aus dem Wortlaut der Anforderung ermitteln wir, ob die Behörde eine Messung, ein Gutachten, eine Ausbreitungs- oder Lärmstudie, eine Betriebsanleitung, Ergänzungen zum Antrag, eine Änderung der Betriebsgenehmigung oder eine andere fachliche Unterlage verlangt.",
+          "Senden Sie uns zunächst die vollständige Aufforderung einschließlich Anlagen, Entscheidungen, Kontrollprotokolle oder früherer Kommunikation mit der Behörde. Aus dem Wortlaut der Anforderung ermitteln wir, ob die Behörde eine Messung, ein Gutachten, eine Ausbreitungs- oder Lärmstudie, eine Betriebsvorschrift, Ergänzungen zum Antrag, eine Änderung der Betriebsgenehmigung oder eine andere fachliche Unterlage verlangt.",
           "Prüfen Sie, welches Dokument, welchen Messumfang oder welche Angaben zum Betriebszustand die Behörde verlangt. Wir helfen Ihnen zu klären, was fristgerecht einzureichen ist, was Sie ergänzen können und wann zunächst eine technische Prüfung sinnvoll ist."
         ]
       },
@@ -85,7 +85,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Können wir Ihnen nur die Behördenaufforderung ohne weitere Unterlagen senden?",
         paragraphs: [
-          "Ja. Die Behördenaufforderung reicht oft für eine erste Orientierung. Anschließend fordern wir nur die Unterlagen an, die für den jeweiligen Fall wirklich erforderlich sind – zum Beispiel die Betriebsgenehmigung, die Betriebsanleitung, die Projektdokumentation, Sicherheitsdatenblätter, Fotos der Technologie, frühere Messprotokolle oder eine Beschreibung des Betriebsregimes."
+          "Ja. Die Behördenaufforderung reicht oft für eine erste Orientierung. Anschließend fordern wir nur die Unterlagen an, die für den jeweiligen Fall wirklich erforderlich sind – zum Beispiel die Betriebsgenehmigung, die Betriebsvorschrift, die Projektdokumentation, Sicherheitsdatenblätter, Fotos der Technologie, frühere Messprotokolle oder eine Beschreibung des Betriebsregimes."
         ]
       },
       {
@@ -97,7 +97,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Wie ermitteln wir, welchen Service wir benötigen?",
         paragraphs: [
-          "Senden Sie eine behördliche Entscheidung oder Anfrage, eine Betriebsanleitung, eine Projektdokumentation, eine Technologiebeschreibung oder eine kurze Beschreibung der Situation. Anhand dieser Materialien ermitteln wir, ob eine Messung, eine Studie, eine Bewertung, ein Betriebshandbuch, eine UVP-Dokumentation, ein ISPOP oder eine andere Leistung erforderlich ist."
+          "Senden Sie eine behördliche Entscheidung oder Anfrage, eine Betriebsvorschrift, eine Projektdokumentation, eine Technologiebeschreibung oder eine kurze Beschreibung der Situation. Anhand dieser Materialien ermitteln wir, ob eine Messung, eine Studie, eine Bewertung, ein Betriebshandbuch, eine UVP-Dokumentation, ein ISPOP oder eine andere Leistung erforderlich ist."
         ],
         links: [
           { label: "Emissionsmessung", href: "/sluzby/mereni-emisi" },
@@ -226,7 +226,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Wie sollen wir uns auf die Emissionsmessung vorbereiten?",
         paragraphs: [
-          "Vor der Messung sollten insbesondere der Messpunkt, der sichere Zugang zum Auslass oder Schornstein, das Betriebsregime der Technologie, die Verfügbarkeit des Bedienpersonals und die Möglichkeit, die Anlage mit repräsentativer Leistung zu betreiben, geprüft werden. Außerdem ist es sinnvoll, die Betriebsgenehmigung, die Betriebsanleitung, frühere Protokolle, Brennstoffe oder Rohstoffe, Leistungsdaten und Betriebsaufzeichnungen vorzubereiten.",
+          "Vor der Messung sollten insbesondere der Messpunkt, der sichere Zugang zum Auslass oder Schornstein, das Betriebsregime der Technologie, die Verfügbarkeit des Bedienpersonals und die Möglichkeit, die Anlage mit repräsentativer Leistung zu betreiben, geprüft werden. Außerdem ist es sinnvoll, die Betriebsgenehmigung, die Betriebsvorschrift, frühere Protokolle, Brennstoffe oder Rohstoffe, Leistungsdaten und Betriebsaufzeichnungen vorzubereiten.",
           "Bei einigen Quellen muss der Messtermin vorab über ISPOP angemeldet werden. Deshalb ist es sinnvoll, den Termin mit ausreichendem Vorlauf zu planen."
         ]
       },
@@ -508,7 +508,7 @@ export const faqCategories: FaqCategory[] = [
         q: "Kann eine Ausbreitungsstudie prüfen, ob eine Erhöhung der Produktionskapazität durchkommt?",
         paragraphs: [
           "Ja. Eine Ausbreitungsstudie kann den bestehenden und den geplanten Zustand oder mehrere Betriebsvarianten vergleichen. Sie ermöglicht die Beurteilung, ob eine Kapazitätserhöhung die Immissionsbeiträge deutlich erhöht und ob das Vorhaben aus Sicht des Luftschutzes vertretbar ist.",
-          "Bei größeren Änderungen ist es auch sinnvoll, die Anbindung an die Betriebsgenehmigung, UVP, Gutachten, Betriebsanleitung und Verkehrslärm zu klären."
+          "Bei größeren Änderungen ist es auch sinnvoll, die Anbindung an die Betriebsgenehmigung, UVP, Gutachten, Betriebsvorschrift und Verkehrslärm zu klären."
         ]
       },
       {
@@ -538,7 +538,7 @@ export const faqCategories: FaqCategory[] = [
         href: contactUrl("Odborné posudky")
       },
       {
-        label: "Fordern Sie eine Betriebsanleitung an",
+        label: "Fordern Sie eine Betriebsvorschrift an",
         href: contactUrl("Provozní řády")
       }
     ],
@@ -578,9 +578,9 @@ export const faqCategories: FaqCategory[] = [
         links: [{ label: "Experteneinschätzungen", href: "/sluzby/odborne-posudky" }]
       },
       {
-        q: "Was muss eine Quellbetriebsanleitung enthalten?",
+        q: "Was muss die Betriebsvorschrift für eine stationäre Emissionsquelle enthalten?",
         paragraphs: [
-          "Ein Betriebshandbuch enthält in der Regel eine Identifizierung der stationären Quellen und der Anlage, Daten zur Auslegungskapazität, eine Beschreibung der technologischen Abläufe, Methoden zur Betriebssteuerung und -überwachung, ein Blockdiagramm sowie Daten zu Schornsteinen, Abgasführungen und Geräten zur Emissionsreduzierung."
+          "Die Betriebsvorschrift enthält in der Regel eine Identifizierung der stationären Quellen und der Anlage, Daten zur Auslegungskapazität, eine Beschreibung der technologischen Abläufe, Methoden zur Betriebssteuerung und -überwachung, ein Blockdiagramm sowie Daten zu Schornsteinen, Abgasführungen und Geräten zur Emissionsreduzierung."
         ],
         legal: {
           summary:
@@ -591,7 +591,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Können Sie bei einer Betriebsgenehmigungsänderung helfen?",
         paragraphs: [
-          "Ja. Wir helfen bei der Erstellung technischer Dokumentationen, Beschreibungen von Technologieänderungen, Links zur Emissionsmessung, Betriebsanleitungen, Ausbreitungsstudien, Gutachten oder anderen Anhängen entsprechend den behördlichen Anforderungen."
+          "Ja. Wir helfen bei der Erstellung technischer Dokumentationen, Beschreibungen von Technologieänderungen, Links zur Emissionsmessung, Betriebsvorschriften, Ausbreitungsstudien, Gutachten oder anderen Anhängen entsprechend den behördlichen Anforderungen."
         ]
       },
       {
@@ -630,7 +630,7 @@ export const faqCategories: FaqCategory[] = [
       {
         q: "Was ist, wenn sich während des Projekts Technologie, Kapazität oder Betriebsregime ändern?",
         paragraphs: [
-          "Eine Änderung von Technologie, Kapazität oder Betriebsregime kann Emissionsmessung, Ausbreitungsstudie, Lärmstudie, Gutachten, Betriebsanleitung und Betriebsgenehmigung beeinflussen. Deshalb ist es sinnvoll, die Änderung zu beurteilen, bevor Unterlagen an die Behörde gesendet werden.",
+          "Eine Änderung von Technologie, Kapazität oder Betriebsregime kann Emissionsmessung, Ausbreitungsstudie, Lärmstudie, Gutachten, Betriebsvorschrift und Betriebsgenehmigung beeinflussen. Deshalb ist es sinnvoll, die Änderung zu beurteilen, bevor Unterlagen an die Behörde gesendet werden.",
           "Bei wesentlicheren Änderungen kann es notwendig sein, bereits erstellte Dokumentation zu aktualisieren."
         ]
       }
@@ -641,7 +641,7 @@ export const faqCategories: FaqCategory[] = [
     title: "Betriebsvorschriften, Aufzeichnungen und ISPOP",
     tileLabel: "Betriebsvorschriften und ISPOP",
     ctas: [
-      { label: "Betriebsanleitung anfordern", href: contactUrl("Provozní řády") },
+      { label: "Betriebsvorschrift anfordern", href: contactUrl("Provozní řády") },
       { label: "ISPOP / Betriebsaufzeichnungen anfordern", href: contactUrl("ISPOP") }
     ],
     items: [
@@ -685,13 +685,13 @@ export const faqCategories: FaqCategory[] = [
         links: [{ label: "Treibhausgasemissionen und CO₂-Fußabdruck", href: "/sluzby/ghg-overovani" }]
       },
       {
-        q: "Wann sollte die Betriebsanleitung aktualisiert werden?",
+        q: "Wann sollte die Betriebsvorschrift aktualisiert werden?",
         paragraphs: [
-          "Die Betriebsanleitung sollte bei Änderungen von Technologie, Quelle, Kapazität, Brennstoff, Rohstoff, Auslass, Filteranlage, Betriebsregime, Emissionsgrenzwerten oder Bedingungen der Betriebsgenehmigung aktualisiert werden. Eine Aktualisierung ist auch sinnvoll, wenn die Betriebsanleitung den tatsächlichen Zustand der Anlage nicht mehr widerspiegelt."
+          "Die Betriebsvorschrift sollte bei Änderungen von Technologie, Quelle, Kapazität, Brennstoff, Rohstoff, Auslass, Filteranlage, Betriebsregime, Emissionsgrenzwerten oder Bedingungen der Betriebsgenehmigung aktualisiert werden. Eine Aktualisierung ist auch sinnvoll, wenn die Betriebsvorschrift den tatsächlichen Zustand der Anlage nicht mehr widerspiegelt."
         ]
       },
       {
-        q: "Sollten Anfahren und Stillstand der Technologie in der Betriebsanleitung beschrieben werden?",
+        q: "Sollten Anfahren und Stillstand der Technologie in der Betriebsvorschrift beschrieben werden?",
         paragraphs: [
           "Ja, wenn diese Betriebszustände für Emissionen oder die sichere Betriebsführung bedeutsam sind. Bei zyklischen, chargenweisen, Verbrennungs-, Trocknungs-, Pyrolyse- oder sonst variablen Technologien ist es sinnvoll, Normalbetrieb, Anfahren, Stillstand, Störzustände und außergewöhnliche Situationen zu beschreiben.",
           "Die Betriebsvorschrift sollte den tatsächlichen Betrieb der Anlage beschreiben."

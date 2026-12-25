@@ -71,12 +71,31 @@ export default async function SouthBohemia({ params }: Props) {
             <Breadcrumbs breadcrumbsAria={ui.bread} items={[{ name: ui.home, href: link("/") }, { name: ui.region }]} />
             <h1>{ui.title}</h1>
             <p>{ui.intro}</p>
-            <div className={s.actions}><a href="#poptavka" className={s.cta}>{ui.quote}</a><a href={phone}>{company.phones[0]}</a></div>
+            <div className={s.actions}>
+              <a href="#poptavka" className={s.cta}>{ui.quote}</a>
+              {locale === "de" ? <a href={`mailto:${company.email}`}>{company.email}</a> : <a href={phone}>{company.phones[0]}</a>}
+            </div>
           </div>
           <figure><Photo id="hala-pp" locale={locale} hero /><figcaption>{ui.photo}</figcaption></figure>
         </div>
       </header>
       <div className={s.wrap}>
+        {locale === "de" && (
+          <section className={s.crossBorder} id="projekt-tschechien">
+            <div>
+              <h2>Von Oberösterreich nach Südböhmen: Ihr Projekt in Tschechien</h2>
+              <p>Sie planen von Linz, Wels oder Freistadt aus einen Produktionsstandort in Tschechien?
+                Für die Planung erstellen wir <a href={link("/sluzby/hlukove-studie")}>Schallgutachten</a> und{" "}
+                <a href={link("/sluzby/rozptylove-studie")}>Ausbreitungsrechnungen</a>.
+                Für bestehende Anlagen bieten wir <a href={link("/sluzby/mereni-emisi")}>Emissionsmessungen</a> und{" "}
+                <a href={link("/sluzby/pracovni-prostredi")}>Messungen am Arbeitsplatz</a> an.</p>
+              <p>Schreiben Sie uns auf Deutsch. Für den ersten Kontakt genügen der Standort in Tschechien
+                und der aktuelle Planungsstand. Ein Schreiben der Behörde können Sie beilegen.
+                Die Kommunikation auf Deutsch erfolgt ausschließlich schriftlich.</p>
+            </div>
+            <a href="#poptavka" className={s.cta}>Projekt in Südböhmen anfragen</a>
+          </section>
+        )}
         <section className={s.offer}>
           <h2>{ui.offer}</h2>
           <div className={s.cards}>
@@ -95,7 +114,7 @@ export default async function SouthBohemia({ params }: Props) {
           <section className={s.cases}>
             <h2>{ui.projects}</h2>
             <div className={s.stories}>
-              <article>
+              <article id="kovovyroba-vibrace">
                 <Photo id="kovovyroba-vibrace" locale={locale} />
                 <div><small>{ui.region}, 2025</small>
                   <h3><a href={link("/reference#reference-kovovyroba-vibrace")}>{ui.featured}</a></h3>
@@ -103,7 +122,7 @@ export default async function SouthBohemia({ params }: Props) {
                   <ProjectEnquiry service="Měření vibrací">{ui.vibrationQuote}</ProjectEnquiry>
                 </div>
               </article>
-              <div>{ui.examples.map(([id, year, title, text, service, label]) => <article key={id}>
+              <div>{ui.examples.map(([id, year, title, text, service, label]) => <article key={id} id={id}>
                 <small>{ui.region}, {year}</small>
                 <h3><a href={link(casePaths[id])}>{title}</a></h3>
                 <p>{text}</p>
@@ -117,7 +136,7 @@ export default async function SouthBohemia({ params }: Props) {
         <section className={s.contact}>
           <div><h2>{ui.contact}</h2><p>{company.labAddress.street}, {company.labAddress.postalCode} {company.labAddress.city}</p>
             <a href={link("/kontakt")}>{ui.directions}</a></div>
-          <div><a href={phone}>{company.phones[0]}</a><a href={"mailto:" + company.email}>{company.email}</a>
+          <div><a href={phone}>{company.phones[0]}{locale === "de" ? " (nicht auf Deutsch)" : ""}</a><a href={"mailto:" + company.email}>{company.email}</a>
             <a href={link("/akreditace-autorizace-dokumenty")}>{ui.proof}</a></div>
           <a className={s.cta} href="#poptavka">{ui.quote}</a>
         </section>

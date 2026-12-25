@@ -6,7 +6,7 @@ import type { ContactServiceOption } from "@/lib/contact-services";
 
 export const CONTACT_SERVICE_OPTIONS = [
   "Emission measurements",
-  "Workplace environment measurements",
+  "Workplace exposure measurements",
   "Noise measurement and acoustics",
   "Lighting measurement",
   "Vibration measurement",
@@ -14,7 +14,7 @@ export const CONTACT_SERVICE_OPTIONS = [
   "Heat and cold stress measurement",
   "Occupancy approval measurements",
   "New hall measurements",
-  "Dispersion studies",
+  "Air dispersion studies",
   "Noise studies",
   "EIA and notification of intent",
   "Expert reports",
@@ -36,7 +36,7 @@ export const CONTACT_SERVICE_OPTIONS_UI = CONTACT_SERVICE_OPTIONS;
 
 export const CONTACT_SERVICE_LABELS_EN: Record<ContactServiceOption, string> = {
   "Měření emisí": "Emission measurements",
-  "Měření pracovního prostředí": "Workplace environment measurements",
+  "Měření pracovního prostředí": "Workplace exposure measurements",
   "Měření hluku a akustika": "Noise measurement and acoustics",
   "Měření osvětlení": "Lighting measurement",
   "Měření vibrací": "Vibration measurement",
@@ -44,7 +44,7 @@ export const CONTACT_SERVICE_LABELS_EN: Record<ContactServiceOption, string> = {
   "Měření tepelné a chladové zátěže": "Heat and cold stress measurement",
   "Kolaudační měření": "Occupancy approval measurements",
   "Měření nové haly": "New hall measurements",
-  "Rozptylové studie": "Dispersion studies",
+  "Rozptylové studie": "Air dispersion studies",
   "Hlukové studie": "Noise studies",
   "EIA a oznámení záměru": "EIA and notification of intent",
   "Odborné posudky": "Expert reports",

@@ -82,7 +82,7 @@ Pokud v zimě připravujete také roční hlášení, můžete si práci rozvrhn
 
 Na ohlášení údajů [souhrnné provozní evidence za rok 2026](/poradna/souhrnna-provozni-evidence-2026-co-musi-provozovatel-zkontrolovat-pred-odeslanim/) máte čas do 31. března 2027. Pro obě podání využijete stejný seznam zdrojů a výduchů. Další změny najdete v přehledu [ochrany ovzduší 2026](/poradna/co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026/).
 
-Pošlete nám stávající rozhodnutí a stručný popis provozu. Posoudíme, zda se Vás lhůta týká, a připravíme [podklady pro změnu povolení](/sluzby/povoleni-provozu/) i případný [odborný posudek](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/).
+[Pošlete nám stávající rozhodnutí a stručný popis provozu](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=Pot%C5%99ebujeme%20posoudit%20zm%C4%9Bnu%20povolen%C3%AD%20provozu.%20Provozovna%20a%20popis%20zdroje%3A#poptavkovy-formular). Posoudíme, zda se Vás lhůta týká, a připravíme [podklady pro změnu povolení](/sluzby/povoleni-provozu/) i případný [odborný posudek](/sluzby/odborne-posudky/).
 
 ### Právní a metodické podklady
 

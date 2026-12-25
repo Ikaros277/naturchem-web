@@ -47,7 +47,7 @@ Způsob stanovení provozních hodin upravuje vyhláška. Zvlášť se posuzují
 
 Posouzení je vhodné při přidání agregátu, zapojení do jiného energetického režimu, delších výpadcích nebo změně pravidelných testů. U nového využití se ověřuje soulad s dosavadním povolením.
 
-NATURCHEM Vám pomůže s [povolením provozu](/sluzby/povoleni-provozu/) a určením potřebného [měření emisí](/sluzby/mereni-emisi/). [Probereme s Vámi skutečný režim zařízení](/kontakt/).
+NATURCHEM Vám pomůže s [povolením provozu](/sluzby/povoleni-provozu/) a určením potřebného [měření emisí](/sluzby/mereni-emisi/). [Probereme s Vámi skutečný režim zařízení](/kontakt/?category=nevim&message=Z%C3%A1lo%C5%BEn%C3%AD%20dieselagreg%C3%A1t.%20Um%C3%ADst%C4%9Bn%C3%AD%20a%20re%C5%BEim%20provozu%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

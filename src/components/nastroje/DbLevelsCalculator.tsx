@@ -377,7 +377,7 @@ export function DbLevelsCalculator() {
 
       {contrib && levels.length >= 2 ? (
         <section className="nastroj-contrib" aria-label={tx("Příspěvky jednotlivých hladin")}>
-          <h3>{mode === "sum" ? tx("Příspěvky zdrojů k součtu") : timed ? tx("Podíl činností na expozici") : tx("Podíl hodnot na průměru")}</h3>
+          <h2>{mode === "sum" ? tx("Příspěvky zdrojů k součtu") : timed ? tx("Podíl činností na expozici") : tx("Podíl hodnot na průměru")}</h2>
           <div className="nastroj-applet-table-wrap">
             <table className="nastroj-table">
               <thead>

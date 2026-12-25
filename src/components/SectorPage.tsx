@@ -1,6 +1,7 @@
 import { faqAnswerToParagraphs } from "@/components/FaqAccordionList";
 import { buildFaqPageJsonLd } from "@/lib/faq-jsonld";
 import type { FaqItem } from "@/lib/faq";
+import type { SectorDetailPageData } from "@/lib/sector-pages";
 import { IndexCard } from "@/components/IndexCard";
 import { OverviewGridCell } from "@/components/OverviewGridCell";
 import { PageCtaStrip } from "@/components/PageCtaStrip";
@@ -47,7 +48,7 @@ type Props = {
   title: string;
   slug: string;
   intro: string;
-  typicalProblems: string[];
+  typicalProblems: SectorDetailPageData["typicalProblems"];
   relatedServices: { title: string; href: string }[];
   docs: string[];
   process: string[];
@@ -145,12 +146,10 @@ export async function SectorPage(props: Props) {
               <div className="service-overview-grid">
                 <OverviewGridCell icon="audience-prumysl" title={copy.typicalProblems}>
                   <ul className="check-list">
-                    {props.typicalProblems.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                    {locale === "cs" && sectorQuestions[props.slug]?.map(item => (
-                      <li key={item.href}>{item.before}<a href={link(item.href)}>{item.label}</a></li>
-                    ))}
+                    {[...props.typicalProblems, ...(locale === "cs" ? sectorQuestions[props.slug] ?? [] : [])].map(item =>
+                      typeof item === "string" ? <li key={item}>{item}</li> :
+                        <li key={item.href}>{item.before}<a href={link(item.href)}>{item.label}</a></li>
+                    )}
                   </ul>
                 </OverviewGridCell>
 

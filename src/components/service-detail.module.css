@@ -67,7 +67,7 @@
     gap: 12px clamp(36px, 5vw, 72px); align-items: center; padding: 32px 38px;
   }
   .offer + .inquiryPanel ul, .offer + .inquiryPanel p { margin-bottom: 0; }
-  .offer + .inquiryPanel .quoteBasis { padding: 0; border: 0; }
+
   .offer + .inquiryPanel .panelCta:first-child { margin: 0; }
 }
 .panelHeading { display: flex; gap: 12px; align-items: center; }
@@ -106,8 +106,13 @@
 .panelCta { background: #fff; color: #102f42; min-height: 48px; padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 700; border-radius: 5px; text-decoration: none; }
 .panelCta:hover { background: #dceee4; }
 .inquiryPanel .response { color: #c0d5dc; font-size: 13px; margin-top: 10px; }
-.inquiryPanel .quoteBasis { border-top: 1px solid #ffffff24; padding-top: 16px; font-size: 15px; color: #d4e3e9; }
-.quoteBasis strong { display: block; margin-bottom: 6px; color: #fff; }
+.inquiryPanel .quoteBasis { margin-top: 14px; color: #e0e9ed; }
+.optionalDocs { margin-top: 10px; }
+.optionalDocs summary { display: list-item; min-height: 44px; padding-block: 10px; cursor: pointer; color: #bce7d4; font-weight: 650; line-height: 1.45; }
+.optionalDocs summary:hover, .optionalDocs[open] summary { color: #fff; }
+.optionalDocs summary:focus-visible { outline: 2px solid #bce7d4; outline-offset: 3px; }
+.inquiryPanel .optionalDocs ul { margin-block: 4px 16px; }
+
 .inquiryPanel .quoteGuide { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2px; color: #bce7d4; font-size: 15px; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 .inquiryPanel .quoteGuide:hover { color: #fff; }
 .inquiryPanel .quoteGuide:focus-visible { outline: 2px solid #bce7d4; outline-offset: 3px; }
@@ -343,8 +348,8 @@
   .inquiryPanel ul { margin: 12px 0; }
   .inquiryPanel li { padding: 8px 0 8px 16px; font-size: 16px; line-height: 1.4; }
   .inquiryPanel li::before { top: 17px; }
-  .inquiryPanel .quoteBasis { padding-top: 12px; }
-  .inquiryPanel .quoteBasis strong { margin-bottom: 4px; }
+  .inquiryPanel .quoteBasis { margin-top: 12px; }
+
   .inquiryPanel .panelCta { margin-top: 16px; }
   .inquiryPanel .response { margin-top: 8px; }
   .hero h1.longTitle { font-size: clamp(32px, 8.7vw, 42px); }

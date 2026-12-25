@@ -77,9 +77,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const decisionFirst = workplace || (locale === "cs" && content.slug === "sluzby/mereni-mikroklimatu");
   const overview = commercialIntent ?? (locale === "cs" ? getServiceOverview(content.slug) : undefined);
   const features = overview ? overview.features : emissions ? [
-    { title: "Měření u Vašeho zdroje", text: "Rozsah podle povolení provozu a zadání. Předem posoudíme měřicí místo a přípravu provozu." },
-    { title: "Vyhodnocení vůči limitům", text: "Výsledky porovnáme s limity, povolením provozu a případným požadavkem úřadu." },
-    { title: "Protokol a další postup", text: "Předáme protokol z měření, shrnutí výsledků a doporučení navazujících kroků." },
+    { title: "První měření", text: "Z popisu zařízení a dostupné dokumentace určíme rozsah měření. Předem posoudíme měřicí místo a domluvíme provozní režim." },
+    { title: "Opakované měření", text: "Máte starší protokol? Porovnáme ho s platným povolením a ověříme, co se od posledního měření změnilo." },
+    { title: "Vyhodnocení a protokol", text: "Výsledky porovnáme s emisními limity a podmínkami povolení. V protokolu uvedeme naměřené hodnoty a jejich vyhodnocení." },
   ] : [
     { title: content.scopeHeading ?? copy.scopeHeading, text: content.scope.slice(0, 2).join(". ") },
     { title: copy.whenNeededHeading, text: content.whenNeeded[0] },
@@ -96,7 +96,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             ]} />
             <p className={styles.eyebrow}>{categoryLabel}</p>
             <h1 id="service-title" className={content.title.length > 38 ? styles.longTitle : undefined}>{content.title}</h1>
-            <p className={styles.lead}><InlineEmphasis text={emissions ? "Změříme emise ze stacionárních zdrojů a vyhodnotíme výsledky vůči limitům. Získáte protokol pro provozní dokumentaci a jednání s úřady." : workplace ? "Měření hluku, prachu, chemických látek a dalších faktorů pro kategorizaci prací, BOZP a požadavky KHS." : content.intro} /></p>
+            <p className={styles.lead}><InlineEmphasis text={content.intro} /></p>
             <div className={styles.heroActions}>
               <a className={`button ${styles.inquiry}`} href={contactHref}>
                 <span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">↗</span>
@@ -120,6 +120,11 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         </div>
       </div>
       <div className={`container ${styles.body}`}>
+        {editorialEmissions && <nav className={styles.routes} aria-label="Měření podle provozu">
+          <a href={href("/mereni-emisi-kotelen")}>Měření emisí kotelen</a>
+          <a href={href("/mereni-emisi-lakoven")}>Měření emisí lakoven</a>
+          <a href="#service-details-heading">Další zdroje a měřené látky</a>
+        </nav>}
         {workplace ? <>
           <nav className={styles.routes} aria-label="Výběr podle zadání">
             <a href={href("/mereni-pracovniho-prostredi-kategorizace-praci")}>Potřebuji zařadit práci do kategorie</a>
@@ -130,7 +135,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         </> : null}
         <section className={styles.overview} aria-labelledby="service-overview-heading">
           {workplace ? <h2 className="sr-only" id="service-overview-heading">Příklad měření a podklady k nabídce</h2> : <div className={styles.offer}>
-            <h2 id="service-overview-heading">{decisionFirst ? "Měření a výstupy pro Váš provoz" : overview?.heading ?? (emissions ? "Měření, vyhodnocení a protokol." : copy.overviewHeading)}</h2>
+            <h2 id="service-overview-heading">{decisionFirst ? "Měření a výstupy pro Váš provoz" : overview?.heading ?? (emissions ? "Měření emisí v provozu" : copy.overviewHeading)}</h2>
             <div className={styles.features}>
               {decisionFirst ? <>
                 <div className={styles.feature}><ServiceDrawing slug={content.slug} category={category} index={0} /><div className={styles.featureList}><h3>{content.scopeHeading ?? copy.scopeHeading}</h3><DetailList items={content.scope} /></div></div>
@@ -189,11 +194,17 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 <ServiceIcon icon="process-vystup" variant="plain" size={30} />
                 <h2 id="service-docs-heading">{ui.docs}</h2>
               </div>
-              <DetailList items={content.docs} />
-              {editorialEmissions ? <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p> : null}
+              {quoteBasis ? <>
+                <p className={styles.quoteBasis} data-service-quote-basis>{quoteBasis}</p>
+                <details className={styles.optionalDocs}>
+                  <summary>Co se k nabídce ještě hodí</summary>
+                  <DetailList items={content.docs} />
+                  {editorialEmissions && <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p>}
+                </details>
+              </> : <DetailList items={content.docs} />}
             </div>
             <div className={styles.panelAction}>
-              {quoteBasis ? <p className={styles.quoteBasis} data-service-quote-basis><strong>Rozsah a nabídka</strong>{quoteBasis}</p> : null}
+
               {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
               <a className={styles.panelCta} href={contactHref}>{contactLabel}<span aria-hidden="true">→</span></a>
               <p className={styles.response}>{ui.responseFull}</p>
@@ -210,7 +221,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
               <div><h3>{copy.outputsHeading}</h3><DetailList items={content.outputs} /></div>
             </div></details> : null}
             {content.whenNeeded.length ? <details><summary><ServiceIcon icon="process-posouzeni" size={22} className={styles.disclosureIcon} /><span>{copy.whenNeededHeading}</span></summary><div className={styles.detailBody}>
-              {workplace ? <p className={styles.fullIntro}><InlineEmphasis text={content.intro} /></p> : null}
+
               <DetailList items={content.whenNeeded} /></div></details> : null}
             {content.practicalSituations?.length || content.commonMistakes?.length ? <details>
               <summary><ServiceIcon icon="contact-building" size={22} className={styles.disclosureIcon} /><span>{decisionFirst ? "Další situace a příprava pracoviště" : ui.preparation}</span></summary>

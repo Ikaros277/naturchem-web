@@ -21,8 +21,8 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "mereni-vibraci": {
     heading: "Měření vibrací při práci",
     features: [
-      { title: "Vibrace přenášené na ruce", text: "Při broušení nebo řezání změříme vibrace na rukojeti. Pro hodnocení potřebujeme znát i dobu práce s jednotlivými nástroji." },
-      { title: "Celkové vibrace", text: "U řidiče vysokozdvižného vozíku nebo nakladače měříme vibrace na sedadle při obvyklé jízdě a manipulaci s nákladem." },
+      { title: "Ruční nářadí", text: "Střídá pracovník brusku, vrtačku a utahovák? Podle průběhu směny vybereme nářadí a činnosti pro měření." },
+      { title: "Vozíky a nakladače", text: "U řidiče vysokozdvižného vozíku (VZV) zohledníme jízdu mezi regály, přejezdy po dvoře i manipulaci s nákladem." },
       { title: "Protokol pro kategorizaci prací", text: "Předáme výsledky a vyhodnocení vibrací pro pracovní pozice v dohodnutém rozsahu." },
     ],
     quoteBasis: "U řidiče nás zajímá vozidlo a typická trasa, u brusiče nářadí a doba práce s ním. Podle popisu směny vybereme měřené pozice a připravíme cenu.",
@@ -91,7 +91,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Výpočet a varianty", text: "Zvažujete dvě umístění vzduchotechniky? Porovnáme hluk u okolních domů ve dne i v noci a posoudíme případné odhlučnění." },
       { title: "Studie pro povolování", text: "Předáme hlukovou studii s výpočtem a vyhodnocením pro KHS, stavební úřad nebo jako přílohu EIA." },
     ],
-    quoteBasis: "U nové vzduchotechniky záleží i na tom, zda poběží v noci. Pošlete nám umístění a provozní dobu. Navrhneme, které situace porovnat, a vyčíslíme cenu.",
+    quoteBasis: "U jednoho zařízení vychází studie malého rozsahu orientačně na 5 000–15 000 Kč bez DPH. U areálu záleží na počtu zdrojů, nočním provozu i dopravě. Pošlete nám situaci a popis provozu, rozsah navrhneme my.",
     quoteGuide: {
       href: "/poradna/cena-hlukove-studie-podklady-nabidka/",
       label: "Orientační ceny hlukových studií",
@@ -179,6 +179,28 @@ const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
     articlePrompt: "Pro nabídku oznámení EIA pošlete popis záměru, lokalitu, kapacitu a dostupnou projektovou dokumentaci.",
   },
 };
+
+// Short starts for enquiries where the customer may not have the full documentation.
+const additionalQuoteBasis: Record<string, string> = {
+  "mereni-diisokyanatu": "Napište, zda přípravek mícháte, stříkáte nebo nanášíte ručně. Z bezpečnostních listů vybereme látky pro měření.",
+  "odborne-posudky": "Máte výzvu úřadu? Pošlete ji s popisem technologie. Navrhneme rozsah posudku a upřesníme, které výkresy potřebujeme.",
+  "chemicke-latky": "Stačí popsat, kde látky skladujete a jak je pracovníci používají. Můžeme začít u jedné směsi nebo jednoho pracoviště.",
+  "skoleni-chemicke-legislativy": "Uveďte, kdo se zúčastní a s jakými přípravky pracuje. Pro skladníky můžeme školení zaměřit na označování obalů a skladování.",
+  "akusticke-posudky": "Označte v půdorysu zdroj hluku a dotčenou místnost. Pokud výkres nemáte, pro první domluvu stačí popis.",
+  "modelove-vypocty": "Popište, o čem se rozhodujete, třeba kudy vést příjezdovou cestu. Navrhneme, které varianty má smysl porovnat.",
+  "imisni-dopady": "Pošlete jeden situační výkres a odhad dopravy. Pro obě studie použijeme společné zadání.",
+  "povoleni-provozu": "U nového zdroje začneme popisem zařízení. Při změně provozu využijeme i dosavadní rozhodnutí. Žádost můžeme podat za Vás.",
+  "zjistovaci-rizeni-eia": "Pokud už úřad žádá doplnění, přiložte jeho vyjádření. Vybereme z něj požadavky na měření a studie a navrhneme další postup.",
+  "technicke-prilohy": "Pošlete zadání projektanta. Můžete si objednat i jedinou přílohu, například rozptylovou studii k navržené kotelně.",
+  "provozni-rady": "Popište změnu, například výměnu filtru nebo nové odsávání. Porovnáme ji se stávajícím řádem a navrhneme úpravy.",
+  "eia-oznameni-zameru": "Pro první domluvu stačí místo, zamýšlená kapacita a popis projektu. Pokud je projekt zatím ve studii, pošlete její aktuální verzi.",
+  "eia-posudky-poradenstvi": "Pošlete nám popis změny nebo vyjádření úřadu. Rozdělíme požadavky na jednotlivé úkoly a navrhneme, v jakém pořadí je řešit.",
+};
+
+export function getServiceQuoteBasis(slug: string): string | undefined {
+  const key = slug.split("/").pop() ?? slug;
+  return getServiceInquiryIntent(key)?.quoteBasis ?? additionalQuoteBasis[key];
+}
 
 export function getServiceInquiryIntent(slug: string): ServiceInquiryIntent | undefined {
   const key = slug.split("/").pop() ?? slug;

@@ -185,8 +185,8 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
         paragraphs: ["Situaci s umístěním zdrojů a okolní zástavby, technické údaje zařízení a denní i noční provozní režim. Přiložte také údaje o dopravě a požadavek KHS, stavebního úřadu nebo projektanta. Výstupem je studie použitelná jako podklad pro řízení před KHS, stavebním úřadem nebo v EIA."]
       },
       {
-        q: "Podle čeho stanovíte cenu hlukové studie?",
-        paragraphs: ["Podle počtu a typu zdrojů, rozsahu území, posuzovaných režimů a variant. Rozhoduje také dostupnost vstupních údajů a případná potřeba terénního měření. Nabídku připravíme pro konkrétní zadání."]
+        q: "Kolik stojí hluková studie pro tepelné čerpadlo nebo výrobní areál?",
+        paragraphs: ["U jedné venkovní jednotky se známým umístěním a údaji výrobce počítejte orientačně s 5 000–15 000 Kč. Studie středního rozsahu vychází na 15 000–25 000 Kč. U rozsáhlého areálu s více technologiemi a dopravou se cena pohybuje od 25 000 Kč do vyšších desítek tisíc korun. Ceny jsou bez DPH. Přesnou nabídku připravíme podle zadání."]
       }
     ]
   },
@@ -215,13 +215,13 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     },
     faqItems: [
       {
-        q: "Měříte emise stacionárních zdrojů, nebo emise vozidel pro STK?",
-        paragraphs: ["Zaměřujeme se na stacionární zdroje: kotelny, lakovny, kogenerační jednotky a technologické výduchy. Nejde o měření emisí vozidel pro technickou kontrolu."]
+        q: "Co se měří u kotelny a co u lakovny?",
+        paragraphs: ["U kotelny vycházíme z typu kotle, paliva a příkonu. U lakovny nás zajímá také způsob nanášení, používané nátěrové hmoty a odsávání. Podle těchto údajů a podmínek provozu určíme konkrétní látky a výduchy. Měříme stacionární zdroje. Emise vozidel pro STK neměříme."]
       },
       {
         q: "Jak určíte rozsah měření emisí u našeho zdroje?",
-        paragraphs: ["Podle povolení provozu, typu technologie, měřených látek a případného požadavku úřadu. Pošlete poslední protokol, provozní režim a informace o změnách zdroje."],
-        links: [{ label: "Autorizované měření emisí", href: "/autorizovana-osoba-mereni-emisi" }]
+        paragraphs: ["Pošlete nám popis zdroje a případné rozhodnutí úřadu. Prověříme požadavky na měření a připravíme nabídku. Při výměně filtru nebo změně technologie nám napište, co se změnilo. Pokud máte protokol z minulého měření, využijeme ho pro porovnání."],
+        links: [{ label: "Jak ověřit autorizaci k měření emisí", href: "/autorizovana-osoba-mereni-emisi" }]
       }
     ]
   },
@@ -246,10 +246,41 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "imisni-dopady": {
+    faqItems: [
+      {
+        q: "Má rozšíření expedice smysl posuzovat společně pro hluk i ovzduší?",
+        paragraphs: ["Ano, pokud potřebujete znát oba dopady. Pro oba výpočty použijeme stejné počty jízd, trasy a provozní dobu. V každém posouzení tak bude popsána stejná podoba expedice."]
+      },
+      {
+        q: "Jak porovnáte dvě polohy vjezdu do areálu?",
+        paragraphs: ["Pro každou polohu zakreslíme trasu nákladních aut a porovnáme dopady na okolní zástavbu. Pokud se mezi návrhy mění i provoz, popíšeme rozdíly v zadání."],
+        links: [{ label: "Výpočty pro porovnání variant", href: "/sluzby/modelove-vypocty" }]
+      },
+      {
+        q: "Máme už jednu ze studií. Můžete doplnit druhou?",
+        paragraphs: ["Pošlete nám hotovou studii a aktuální situaci areálu. Porovnáme údaje o kapacitě, dopravě a technologiích. V nabídce oddělíme dopracování chybějící studie od případných úprav podkladů."]
+      }
+    ],
     contactMessage: "Potřebujeme společně posoudit hluk a vliv záměru na ovzduší. Místo, kapacita a doprava: ",
     evidence: studyEvidence
   },
   "akusticke-posudky": {
+    faqItems: [
+      {
+        q: "Hluk ze strojovny je slyšet v kanceláři. Čím začít?",
+        paragraphs: ["Pošlete nám půdorys s polohou strojovny a místnosti, kde hluk slyšíte. Napište, při chodu kterého zařízení se potíže projevují. Podle dispozice a provozu navrhneme posouzení a případné měření."]
+      },
+      {
+        q: "Vzduchotechniku teprve vybíráme. Lze ji posoudit před montáží?",
+        paragraphs: ["Ano. Z návrhu umístění a technických listů posoudíme hluk v dotčených místnostech. Pokud řešíte i hluk venkovní jednotky u sousedních domů, zahrneme do nabídky hlukovou studii."],
+        links: [{ label: "Hluková studie pro okolí stavby", href: "/sluzby/hlukove-studie" }]
+      },
+      {
+        q: "Co když úřad chce po spuštění protokol?",
+        paragraphs: ["Přiložte znění požadavku úřadu. Pokud máte doložit hluk při skutečném provozu, domluvíme s Vámi termín měření a režim zařízení."],
+        links: [{ label: "Měření hluku za provozu", href: "/sluzby/mereni-hluku" }]
+      }
+    ],
     contactMessage: "Potřebujeme akustický posudek. Budova, zařízení a požadavek úřadu, pokud ho máme: "
   },
   "modelove-vypocty": {
@@ -390,6 +421,22 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     ]
   },
   "odborne-posudky": {
+    faqItems: [
+      {
+        q: "Úřad žádá odborný posudek k ovzduší. Co Vám stačí poslat?",
+        paragraphs: ["Přepošlete znění požadavku a popište, jaké zařízení chcete instalovat nebo měnit. Z přiložené dokumentace zjistíme, které údaje o zdroji už máme a co bude potřeba doplnit."]
+      },
+      {
+        q: "Jaký je rozdíl mezi posudkem a rozptylovou studií?",
+        paragraphs: ["V odborném posudku hodnotíme zdroj, technologii a podmínky provozu z hlediska ochrany ovzduší. V rozptylové studii počítáme, jak se emise zdroje projeví v okolí. Podle účelu řízení s Vámi upřesníme, který výstup potřebujete."],
+        links: [{ label: "Rozptylová studie pro nový zdroj", href: "/sluzby/rozptylove-studie" }]
+      },
+      {
+        q: "Lze využít starší posudek při výměně filtru?",
+        paragraphs: ["Starší posudek nám ukáže původní stav. Porovnáme ho s parametry nové filtrace, výduchy a povolením. Potom Vám řekneme, které podklady lze převzít a které vyžadují aktualizaci."],
+        links: [{ label: "Změna povolení provozu", href: "/sluzby/povoleni-provozu" }]
+      }
+    ],
     contactMessage: "Poptávám odborný posudek pro ochranu ovzduší. Zdroj, místo a plánovaná změna: ",
     evidence: permitEvidence
   },
@@ -408,6 +455,41 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
       {
         q: "Jak zjistíte cenu měření diisokyanátů?",
         paragraphs: ["Cenu upřesníme podle rozsahu měření. Pro nabídku uveďte místo měření, počet pracovišť, používané přípravky a dobu práce s nimi. Pokud máte požadavek KHS, přiložte ho."]
+      }
+    ]
+  },
+  "mereni-tepelna-chladova-zatez": {
+    faqItems: [
+      {
+        q: "Stačí u pece změřit teplotu vzduchu?",
+        paragraphs: ["Pro hodnocení zátěže potřebujeme znát i náročnost práce, pracovní oděv a dobu u pece. Popište nám, kdy obsluha přistupuje k peci a kde pracuje po zbytek směny. Navrhneme, která místa posoudit."]
+      },
+      {
+        q: "Jak posuzujete přechody mezi chladírnou a expedicí?",
+        paragraphs: ["Vycházíme z průběhu směny. U skladníka, který opakovaně vjíždí do chladírny, nás zajímá délka jednotlivých pobytů i práce mezi nimi. Zohledníme podmínky v obou prostorech."]
+      },
+      {
+        q: "Potřebujeme řešit průvan u linky. Co objednat?",
+        paragraphs: ["Pokud potíže začaly po změně větrání, uveďte místo a dobu, kdy je průvan nejsilnější. Můžeme změřit proudění vzduchu, teplotu a vlhkost přímo u pracovního místa."],
+        links: [{ label: "Měření mikroklimatu na pracovišti", href: "/sluzby/mereni-mikroklimatu" }]
+      }
+    ]
+  },
+  "eia-posudky-poradenstvi": {
+    faqItems: [
+      {
+        q: "Chystáme rozšíření závodu. Jak zjistíme, které podklady spolu souvisejí?",
+        paragraphs: ["Napište, kde závod stojí, co se má změnit a jak se úprava projeví ve výrobě a dopravě. Projdeme Vaše rozhodnutí a projekt. Navrhneme pořadí prací a ukážeme, které údaje využijeme ve více dokumentech."]
+      },
+      {
+        q: "Oznámení EIA zpracovává projektant. Můžeme si objednat jen část prací?",
+        paragraphs: ["Ano. Domluvíme se s projektantem na rozsahu přílohy a na verzi projektu, ze které máme vycházet. Můžeme dodat například samostatnou rozptylovou studii nebo posouzení hluku."],
+        links: [{ label: "Odborné přílohy pro projektanta", href: "/sluzby/technicke-prilohy" }]
+      },
+      {
+        q: "Provoz už má integrované povolení. Jak postupovat při změně?",
+        paragraphs: ["Pošlete nám platné rozhodnutí a popis plánované úpravy. Porovnáme obě verze zařízení a navrhneme, co připravit k projednání změny."],
+        links: [{ label: "Změna integrovaného povolení IPPC", href: "/sluzby/ippc-integrovana-povoleni" }]
       }
     ]
   },

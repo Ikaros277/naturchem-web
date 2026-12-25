@@ -22,7 +22,7 @@ export const companionServices: Partial<Record<string, readonly string[]>> = {
   "mereni-tepelna-chladova-zatez": ["/sluzby/mereni-mikroklimatu", "/sluzby/pracovni-prostredi"],
   "mereni-diisokyanatu": ["/sluzby/pracovni-prostredi", "/sluzby/bezpecnostni-listy"],
   "mereni-emisi": ["/sluzby/provozni-rady", "/sluzby/ispop"],
-  "povoleni-provozu": ["/sluzby/odborne-posudky", "/sluzby/provozni-rady"],
+  "povoleni-provozu": ["/sluzby/odborne-posudky", "/sluzby/provozni-rady", "/sluzby/mereni-emisi"],
   "provozni-rady": ["/sluzby/mereni-emisi", "/sluzby/odborne-posudky"],
   "odborne-posudky": ["/sluzby/mereni-emisi", "/sluzby/provozni-rady"],
   "ispop": ["/sluzby/mereni-emisi", "/sluzby/provozni-rady"],

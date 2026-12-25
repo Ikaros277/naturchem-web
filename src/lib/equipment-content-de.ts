@@ -1,10 +1,5 @@
-export type EquipmentGroup = {
-  id: string;
-  title: string;
-  items: readonly string[];
-  serviceHref?: string;
-  serviceLabel?: string;
-};
+import type { EquipmentGroup } from "./equipment-content";
+export type { EquipmentGroup } from "./equipment-content";
 
 export const equipmentGroupAriaVerbs: Record<string, string> = {
   emise: "Emissionen und Probenahme",
@@ -67,6 +62,7 @@ export const equipmentGroups: readonly EquipmentGroup[] = [
     title: "Lärm, Vibration und Akustik",
     serviceHref: "/sluzby/mereni-hluku",
     serviceLabel: "Lärmmessung und Akustik",
+    additionalService: { href: "/sluzby/mereni-vibraci", label: "Vibrationsmessung am Arbeitsplatz" },
     items: [
       "Schallpegelmesser SVAN 979",
       "Akustischer Kalibrator Delta OHM HD 2020",

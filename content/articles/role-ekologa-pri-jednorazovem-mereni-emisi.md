@@ -91,7 +91,7 @@ Při překročení limitu nebo technické závadě řešte příčinu hned. Post
 
 Pošlete nám povolení, schéma výduchů a poslední protokol. Vymezíme s Vámi rozsah i součinnost, sladíme provozní přípravu s ohlášeným termínem a zajistíme autorizované [měření emisí](/sluzby/mereni-emisi/).
 
-[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
+[Poptat měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD&message=Popt%C3%A1v%C3%A1m%20jednor%C3%A1zov%C3%A9%20m%C4%9B%C5%99en%C3%AD%20emis%C3%AD.%20Provozovna%2C%20zdroj%20a%20provozn%C3%AD%20re%C5%BEim%3A#poptavkovy-formular).
 
 ## Zdroje
 

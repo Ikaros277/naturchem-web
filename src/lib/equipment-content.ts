@@ -4,6 +4,7 @@ export type EquipmentGroup = {
   items: readonly string[];
   serviceHref?: string;
   serviceLabel?: string;
+  additionalService?: { href: string; label: string };
 };
 
 export const equipmentGroupAriaVerbs: Record<string, string> = {
@@ -68,6 +69,7 @@ export const equipmentGroups: readonly EquipmentGroup[] = [
     title: "Hluk, vibrace a akustika",
     serviceHref: "/sluzby/mereni-hluku",
     serviceLabel: "Měření hluku a akustika",
+    additionalService: { href: "/sluzby/mereni-vibraci", label: "Měření vibrací na pracovišti" },
     items: [
       "zvukoměr SVAN 979",
       "akustický kalibrátor Delta OHM HD 2020",

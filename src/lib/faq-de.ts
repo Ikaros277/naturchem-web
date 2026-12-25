@@ -428,6 +428,10 @@ export const faqCategories: FaqCategory[] = [
         paragraphs: [
           "Vibrationsmessungen werden vor allem dann behandelt, wenn Mitarbeiter mit vibrierenden Werkzeugen, Maschinen, Fahrzeugen oder Geräten arbeiten, die Vibrationen auf Hände oder den ganzen Körper übertragen können. Typisch sind Schleifmaschinen, Hämmer, Verdichtungsgeräte, Fördertechnik, Baumaschinen, Traktoren oder Arbeitsmaschinen.",
           "Die Messung kann als Grundlage für die Arbeitskategorisierung, die Risikobewertung oder die Reaktion auf eine KHS-Anforderung dienen."
+        ],
+        links: [
+          { label: "Vibrationsmessung am Arbeitsplatz", href: "/sluzby/mereni-vibraci" },
+          { label: "Vibrationsmessung anfragen", href: contactUrl("Měření vibrací", "Wir benötigen eine Vibrationsmessung am Arbeitsplatz. Einsatzort und verwendete Werkzeuge oder Fahrzeuge:") }
         ]
       },
       {

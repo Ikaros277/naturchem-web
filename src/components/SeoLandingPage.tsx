@@ -16,6 +16,7 @@ import type { SeoLanding } from "@/lib/seo-landings";
 import { company, siteUrl } from "@/lib/site";
 
 const specificBriefs: Record<string, string> = {
+  "autorizovana-osoba-mereni-emisi": "Poptávám autorizované měření emisí. Provozovna a typ zdroje:",
   "mereni-emisi-kotelen": "Poptávám měření emisí kotelny. Místo, palivo a typ kotle:",
   "mereni-emisi-lakoven": "Poptávám měření emisí z lakovny. Místo, druh lakování a výduchy:",
   "mereni-emisi-bioplynovych-stanic": "Poptávám měření emisí bioplynové stanice. Místo a typ jednotky:",

@@ -25,26 +25,32 @@ export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
 export const scopeGroups = [
   {
     title: "Emissions from stationary sources",
+    serviceHref: "/sluzby/mereni-emisi",
     text: "Sampling, determination of emission components, TOC/VOC, particulates, NOx, CO, SO₂, O₂ and related parameters."
   },
   {
     title: "Workplace and indoor air",
+    serviceHref: "/sluzby/pracovni-prostredi",
     text: "Dust, organic substances, chemicals, aerosols, fibres and operational exposure."
   },
   {
     title: "Microclimate",
+    serviceHref: "/sluzby/mereni-mikroklimatu",
     text: "Temperature, pressure, humidity and air velocity in the workplace environment."
   },
   {
     title: "Lighting",
+    serviceHref: "/sluzby/mereni-osvetleni",
     text: "Artificial lighting in indoor and outdoor environments."
   },
   {
     title: "Vibration",
+    serviceHref: "/sluzby/mereni-vibraci",
     text: "Hand-transmitted vibration and whole-body vibration for hygiene and occupational health and safety purposes."
   },
   {
     title: "Noise",
+    serviceHref: "/sluzby/mereni-hluku",
     text: "Noise in workplace and non-workplace environments according to applicable methods."
   }
 ] as const;

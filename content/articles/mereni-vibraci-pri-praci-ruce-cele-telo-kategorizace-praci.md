@@ -52,11 +52,13 @@ U nářadí může pomoci vhodnější technologie, správný nástroj, údržba
 
 Při výběru náhrady za ruční nářadí porovnávejte stejný pracovní úkol a materiál. Nástroj s nižším deklarovaným údajem může při stejné operaci pracovat déle, než předpokládal projekt. Zaznamenejte také, kdy se v běžné směně střídá práce s nástrojem, manipulace s obrobkem a ostatní úkony. Rozhodnutí o účinnosti změny pak vychází ze skutečného způsobu práce.
 
-Měření poskytne protokol s popisem činností, podmínek a výsledků. Laboratoř určí měřicí postup; provozovatel popíše běžné používání zařízení.
+Popište nám, jak Vaši zaměstnanci nářadí nebo vozidla používají během směny. Postup měření navrhneme my. V protokolu uvedeme činnosti, podmínky měření a výsledky.
+
+V [jihočeské kovovýrobě](/jihocesky-kraj/#kovovyroba-vibrace) jsme u pěti pracovních pozic měřili vibrace přenášené z motorového nářadí na ruce. V protokolu pro kategorizaci prací jsme výsledky přiřadili ke konkrétním činnostem.
 
 Zajistíme [měření vibrací na pracovišti](/sluzby/mereni-vibraci/), včetně posouzení [vibrací řidičů VZV](/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/).
 
-[Poptat měření vibrací](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD#poptavkovy-formular).
+[Poptat měření vibrací](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD%20na%20pracovi%C5%A1ti.%20Provozovna%2C%20pou%C5%BE%C3%ADvan%C3%A9%20n%C3%A1%C5%99ad%C3%AD%20nebo%20vozidla%3A#poptavkovy-formular).
 
 ## Zdroje
 

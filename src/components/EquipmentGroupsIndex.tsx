@@ -73,6 +73,9 @@ export function EquipmentGroupsIndex({ groups, groupAriaVerbs }: Props) {
                 {group.serviceHref && group.serviceLabel ? (
                   <p className="equipment-service-link">
                     <LocaleLink href={group.serviceHref}>{group.serviceLabel} →</LocaleLink>
+                    {group.additionalService && (
+                      <LocaleLink href={group.additionalService.href}>{group.additionalService.label} →</LocaleLink>
+                    )}
                   </p>
                 ) : null}
               </div>

@@ -19,6 +19,10 @@ const S = {
   pracovni: "/sluzby/pracovni-prostredi",
   hluk: "/sluzby/mereni-hluku",
   osvetleni: "/sluzby/mereni-osvetleni",
+  vypoctyOsvetleni: "/sluzby/vypocty-osvetleni",
+  akustika: "/sluzby/akusticke-posudky",
+  dopady: "/sluzby/imisni-dopady",
+  poradenstvi: "/sluzby/eia-posudky-poradenstvi",
   mikroklima: "/sluzby/mereni-mikroklimatu",
   vibrace: "/sluzby/mereni-vibraci",
   tepelnaZatez: "/sluzby/mereni-tepelna-chladova-zatez",
@@ -46,6 +50,11 @@ function serviceCatalog(locale: Locale) {
 }
 
 function toServiceLink(href: ServiceHref, locale: Locale): ServiceLink {
+  // The combined advice page is outside the individual measurement catalogues.
+  if (href === S.poradenstvi) {
+    const title = { cs: "EIA, posudky a IPPC", de: "Umweltgutachten und Genehmigungen", en: "Environmental permitting and EIA" };
+    return { href, title: title[locale] };
+  }
   const groups: readonly ServiceMegaMenuGroup[] = locale === "en" ? serviceMegaGroupsEn : locale === "de" ? serviceMegaGroupsDe : serviceMegaGroups;
   const title = serviceCatalog(locale).find((service) => service.href === href)?.title
     ?? groups.flatMap(group => group.links).find(service => service.href === href)?.label
@@ -102,12 +111,25 @@ const specificServiceRules: { pattern: RegExp; services: ServiceHref[] }[] = [
 // This article covers the whole workplace, not only environmental noise or
 // chemical administration. Keep the follow-up offer aligned with that scope.
 const articleServiceHrefs: Record<string, ServiceHref[]> = {
+  "prejimka-led-osvetleni-pracoviste": [S.osvetleni, S.vypoctyOsvetleni],
+  "nedostatecne-osvetleni-pracoviste-co-se-meri-podklady": [S.osvetleni, S.vypoctyOsvetleni, S.pracovni],
+  "akusticke-podminky-prejimka-technologie": [S.hluk, S.akustika, S.hlukStudie],
+  "recyklacni-stredisko-stavebnich-odpadu-hluk-prach-doprava-a-eia": [S.dopady, S.rozptyl, S.hlukStudie],
+  "zmena-technologie-vyrobni-areal-ovzdusi-hluk-odpady-eia": [S.povoleni, S.poradenstvi, S.pracovni],
+  "lhuta-1-brezna-2027-zmena-povoleni-ovzdusi": [S.povoleni, S.posudky],
+  "co-se-meni-v-povolovani-zdroju-znecistovani-ovzdusi-v-roce-2026": [S.povoleni, S.posudky],
+  "galvanovna-povoleni-provozu": [S.povoleni, S.emise, S.provozni],
+  "institut-minimalni-vzdalenosti-ochrana-ovzdusi": [S.povoleni, S.posudky, S.rozptyl],
+  "odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat": [S.posudky, S.povoleni],
+  "kdy-muze-urad-pozadovat-odborny-posudek-i-u-zmeny-stavajiciho-zdroje": [S.posudky, S.povoleni],
+  "provozni-parametr-u-zdroje-emisi-kdy-ho-musi-provozovatel-sledovat-a-zaznamenavat": [S.provozni, S.povoleni, S.emise],
+  "scitaci-pravidla-u-zdroju-znecistovani-ovzdusi-proc-mohou-zmenit-povinnosti-provozovatele": [S.povoleni, S.posudky],
   "mereni-chemickych-latek-v-pracovnim-ovzdusi-co-rozhoduje-o-rozsahu-mereni": [S.pracovni, S.chemLatky],
   "prach-na-pracovisti-celkovy-prach-respirabilni-frakce-a-oxid-kremicity": [S.pracovni],
   "vyzva-khs-mereni-pracovniho-prostredi": [S.pracovni],
   "vyjmenovany-stacionarni-zdroj-povoleni-provozu": [S.povoleni, S.posudky],
   "drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje": [S.emise, S.pracovni, S.hluk],
-  "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni": [S.hlukStudie, S.hluk],
+  "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni": [S.hlukStudie, S.hluk, S.akustika],
   "co-poslat-pro-rychle-posouzeni-zameru": [S.eia, S.rozptyl, S.hlukStudie],
   "vztazne-podminky-a-b-c-vypocet": [S.emise, S.posudky],
   "toc-voc-prepocet-bilance-lakovny": [S.emise, S.ispop],

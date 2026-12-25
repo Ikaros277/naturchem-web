@@ -169,19 +169,45 @@ const reading: Record<string, readonly string[]> = {
   ],
 };
 
+const regionalServices = new Set([
+  "sluzby/mereni-emisi", "sluzby/provozni-rady", "sluzby/eia-oznameni-zameru",
+  "sluzby/mereni-hluku", "sluzby/technicke-prilohy", "sluzby/vypocty-osvetleni",
+  "sluzby/mereni-vibraci", "sluzby/mereni-mikroklimatu", "sluzby/mereni-osvetleni",
+  "sluzby/hlukove-studie", "sluzby/rozptylove-studie", "sluzby/pracovni-prostredi",
+  "mereni-pro-kolaudaci", "mereni-pracovniho-prostredi-kategorizace-praci",
+  "rozptylova-studie-povoleni", "mereni-hluku-ceske-budejovice"
+]);
+
+// Use only the projects shown on the regional page. A different scope (e.g.
+// measuring lighting vs. designing it) must not inherit another service's case.
+const regionalExamples: Record<string, [string, string, string, string]> = {
+  "sluzby/mereni-vibraci": ["kovovyroba-vibrace", "Vibrace na pěti pracovištích v jižních Čechách", "Vibration at five workstations in South Bohemia", "Vibrationen an fünf Arbeitsplätzen in Südböhmen"],
+  "sluzby/mereni-mikroklimatu": ["hala-pp", "Mikroklima ve výrobním závodě v jižních Čechách", "Thermal conditions at a South Bohemian plant", "Raumklima in einem Werk in Südböhmen"],
+  "sluzby/pracovni-prostredi": ["hala-pp", "Hluk, mikroklima a pracovní ovzduší v Jihočeském kraji", "Workplace measurements in South Bohemia", "Arbeitsplatzmessungen in Südböhmen"],
+  "sluzby/mereni-osvetleni": ["osvetleni-hala-kolaudace", "Měření osvětlení před kolaudací haly v jižních Čechách", "Lighting before occupancy approval in South Bohemia", "Beleuchtungsmessung vor der Bauabnahme in Südböhmen"],
+  "mereni-pro-kolaudaci": ["osvetleni-hala-kolaudace", "Jak jsme v jižních Čechách měřili před montáží strojů", "South Bohemia: measurements before machinery installation", "Südböhmen: Messung vor dem Maschineneinbau"],
+  "sluzby/rozptylove-studie": ["rozptyl-recyklace", "Rozptylová studie pro recyklaci v Jihočeském kraji", "Dispersion study for a South Bohemian recycling centre", "Ausbreitungsrechnung für einen Recyclingbetrieb in Südböhmen"],
+};
+
 type Props = { locale: Locale; serviceSlug: string; existing?: readonly { href: string }[] };
 
 export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Props) {
-  const slugs = reading[serviceSlug];
-  if (!slugs) return null;
+  const slugs = reading[serviceSlug] ?? [];
   const links = new Set(existing.map(item => item.href.replace(/\/$/, "")));
+  const region = regionalServices.has(serviceSlug) && !links.has("/jihocesky-kraj");
+  const project = regionalExamples[serviceSlug];
+  const target = project ? "#" + project[0] : locale === "de" ? "#projekt-tschechien" : "";
+  const regionLabel = project ? project[{ cs: 1, en: 2, de: 3 }[locale]]
+    : locale === "cs" ? "Měření a studie v jižních Čechách"
+    : locale === "de" ? "Für Auftraggeber aus Oberösterreich: Projekte in Tschechien"
+    : "Measurements and studies in South Bohemia";
   const articles = slugs.flatMap(slug => {
     const article = published[locale].find(item => item.slug === slug);
     if (!article || links.has(`/poradna/${slug}`) || links.has(article.href.replace(/\/$/, ""))) return [];
     return [article];
   });
   const example = examples[serviceSlug];
-  if (!articles.length && !example) return null;
+  if (!articles.length && !example && !region) return null;
   return (
     <nav className="context-links" aria-label={labels[locale]} data-service-reading>
       {articles.map(article => (
@@ -190,10 +216,8 @@ export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Pro
         </a>
       ))}
       {example && <a href={localizeHref(`/typicke-zakazky/${example}`, locale)}>{exampleLabel[locale]}</a>}
-      {["sluzby/hlukove-studie", "sluzby/rozptylove-studie", "sluzby/pracovni-prostredi", "mereni-pro-kolaudaci"].includes(serviceSlug) && (
-        <a href={localizeHref("/jihocesky-kraj", locale)}>
-          {locale === "cs" ? "Měření a studie v jižních Čechách" : locale === "de" ? "Messungen und Studien in Südböhmen" : "Measurements and studies in South Bohemia"}
-        </a>
+      {region && (
+        <a href={localizeHref("/jihocesky-kraj" + target, locale)}>{regionLabel}</a>
       )}
     </nav>
   );

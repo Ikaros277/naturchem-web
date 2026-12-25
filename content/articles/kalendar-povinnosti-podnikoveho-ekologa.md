@@ -64,7 +64,7 @@ Při plánování měření v lakovně vyberte směnu s obvyklým nátěrovým p
 
 Úkoly pro KHS a pro ČIŽP nebo kraj se mohou sejít ve stejném měsíci. Hygienické měření popisuje expozici zaměstnanců, emisní měření ověřuje výduch a podmínky povolení; společný kalendář sladí odstávky, protokoly zůstávají samostatné. Působnost úřadů shrnuje přehled [KHS, ČIŽP a krajský úřad: kdo co řeší](/poradna/hierarchie-uradu-khs-cizp-kraj-mzp/).
 
-Pošlete nám seznam zdrojů a platná rozhodnutí, připravíme z nich plán měření a hlášení na rok. Zajistíme [ISPOP a provozní evidenci](/sluzby/ispop/), [měření emisí](/sluzby/mereni-emisi/) i [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Kontaktujte nás](/kontakt/).
+Pošlete nám seznam zdrojů a platná rozhodnutí, připravíme z nich plán měření a hlášení na rok. Zajistíme [ISPOP a provozní evidenci](/sluzby/ispop/), [měření emisí](/sluzby/mereni-emisi/) i [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Kontaktujte nás](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20sestavit%20ro%C4%8Dn%C3%AD%20pl%C3%A1n%20m%C4%9B%C5%99en%C3%AD%20a%20hl%C3%A1%C5%A1en%C3%AD.%20Provozovna%20a%20%C4%8Dinnosti%3A#poptavkovy-formular).
 
 ### Právní a úřední zdroje
 

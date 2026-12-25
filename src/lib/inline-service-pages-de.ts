@@ -1,5 +1,6 @@
 type InlineServicePage = {
   slug: string;
+  contactService?: string;
   title: string;
   intro: string;
   scope: string[];
@@ -16,17 +17,17 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "mereni-emisi": {
     slug: "sluzby/mereni-emisi",
     faqCategoryId: "emise",
-    title: "Emissionsmessungen",
+    title: "Emissionsmessungen in Tschechien",
     intro:
-      "Behördenanfrage oder geplante Compliance-Messung? Wir messen **Emissionen aus stationären Quellen** und liefern einen akkreditierten **Bericht** für **Betriebsgenehmigungen**, ČIŽP, die regionale Behörde oder ISPOP.",
+      "Wir messen **Emissionen aus stationären Quellen** wie Heizkesseln, Lackieranlagen und industriellen Abluftanlagen. Sie erhalten einen Messbericht mit den Ergebnissen und ihrer Bewertung anhand der Genehmigungsauflagen.",
     scope: [
       "Wir messen NOx, CO, SO₂, O₂, TOC/VOC, Partikel, HCl, Metalle und andere Bestandteile gemäß Betriebserlaubnis und Auftrag",
-      "Wir beurteilen den Messpunkt, die Entlüftung und die Übereinstimmung mit der **Betriebsanleitung**",
+      "Wir prüfen die Messstelle am Abgaskanal und berücksichtigen die **Betriebsvorschrift**",
       "Wir stimmen die Vorbereitung und Durchführung der Messung mit dem Betrieb ab",
       "Wir bewerten die Ergebnisse anhand von Grenzwerten, der Genehmigung und etwaigen behördlichen Anfragen"
     ],
     whenNeeded: [
-      "Sie benötigen eine regelmäßige oder einmalige Messung gemäß der Verordnung Nr. 415/2012 Slg. und die Betriebserlaubnis",
+      "Sie benötigen eine einmalige oder wiederkehrende Messung nach der tschechischen Verordnung Nr. 415/2012 Slg. und den Auflagen der Betriebsgenehmigung",
       "Die regionale Behörde, **ČIŽP** oder Inspektionsstelle verlangt eine Messung",
       "Sie ändern Brennstoff, Rohstoff, Technologie oder Quellenkapazität",
       "Sie benötigen Unterlagen für eine **Ausbreitungsstudie**, **UVP**, Gutachten oder Betriebsdokumentation"
@@ -40,7 +41,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       "Messung auf Anfrage der regionalen Behörde oder ČIŽP"
     ],
     docs: [
-      "Betriebserlaubnisbescheid oder Auszug aus **integrierter Genehmigung**/Bedienungsanleitung",
+      "Betriebsgenehmigung, Auszug aus der **integrierten Genehmigung** oder Betriebsvorschrift",
       "technische Quellenbeschreibung, Entlüftungs- und Filterdiagramme und aktuelle Betriebsart",
       "Messhistorie oder frühere Berichte (falls verfügbar)",
       "Fotos des Schlots, der Messstelle und der Zugangsbedingungen"
@@ -51,7 +52,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       "Empfehlungen für die nächsten Schritte (Wiederholungsmessung, Technologieanpassung, Folgestudien)"
     ],
     commonMistakes: [
-      "Messung im nicht repräsentativen Betrieb (Geringelast, atypischer Betrieb, Wartungszustand)",
+      "Messung im nicht repräsentativen Betrieb (Teillast, atypischer Betrieb, Wartungszustand)",
       "Unklarer Messpunkt oder Inkonsistenz mit Zeichnungen",
       "Fehlende Betriebsdaten zu Kraftstoffen, Materialien oder aktueller Betriebsart",
       "Benachrichtigungsfristen oder Standortbedingungen wurden übersehen"
@@ -63,7 +64,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
         description: "Konsolidierte Betriebsaufzeichnungen, Emissionsdaten und Link zur Jahresberichterstattung."
       },
       {
-        title: "Gutachten und Bedienungsanleitungen",
+        title: "Gutachten und Betriebsvorschriften",
         href: "/sluzby/odborne-posudky",
         description: "Technische Bewertung der Quelle, Betriebsgenehmigung und Dokumentationsaktualisierungen."
       },
@@ -77,9 +78,9 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "mereni-hluku": {
     slug: "sluzby/mereni-hluku",
     faqCategoryId: "hluk",
-    title: "Lärmmessung und Akustik",
+    title: "Lärmmessungen und Akustik",
     intro:
-      "Lärmbeschwerde, **Belegungsgenehmigung** oder Behördenanforderung? Wir führen **Lärmmessungen** vor Ort und akustische Berechnungen entsprechend den Lärmquellen und Schutzbereichen in der Nachbarschaft durch.",
+      "Wir messen den Lärm bestehender Anlagen am Arbeitsplatz und in der Nachbarschaft. Für geplante Anlagen in Tschechien berechnen wir vorab, wie viel Lärm bei den Anwohnern ankommt.",
     scope: [
       "Wir messen LAeq und LAFmax während des normalen Betriebs im Feld",
       "Wir beurteilen Verkehrs- und Techniklärm vor Ort",
@@ -88,21 +89,21 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     whenNeeded: [
       "Die **Baugenehmigung** bzw. Nutzungsgenehmigung ist in Bearbeitung",
-      "Sie bearbeiten eine Lärmbeschwerde aus dem Betrieb",
+      "Anwohner haben sich über den Betriebslärm beschwert",
       "Sie benötigen eine **Lärmstudie** für eine **UVP** oder eine Projektänderung",
       "Sie bewerten den Lärm einer Wärmepumpe, Heizungs-, Lüftungs- und Klimatechnik, Kühlung oder eines Industriestandorts"
     ],
     practicalSituations: [
-      "Lärmmessung zur Belegungsgenehmigung oder Nutzungsänderung",
-      "Geräuschstudie für eine Wärmepumpe, HVAC oder ein Kühlsystem",
+      "Lärmmessung zur Nutzungsgenehmigung oder Nutzungsänderung",
+      "Schallgutachten für eine Wärmepumpe, Lüftungs- oder Kälteanlage",
       "Lärmstudie für einen Industriestandort mit Tag- und Nachtbetrieb",
       "Überprüfung einer Lärmbeschwerde durch Technik oder Transport vor Ort",
-      "Akustische Beurteilung als UVP oder Baugenehmigungsanlage"
+      "Schallgutachten als Anlage zur UVP oder zum Bauantrag"
     ],
     docs: [
       "Standorte der Lärmquellen und Betriebsplan",
       "bauaufsichtliche bzw. **KHS**-Anforderung",
-      "Anordnung der nächstgelegenen geschützten Siedlung, Transport und Tag-/Nachtbetriebsmodus"
+      "Lage der nächsten Wohngebäude, Verkehrsaufkommen sowie Betriebszeiten am Tag und in der Nacht"
     ],
     outputs: [
       "Lärmmessbericht",
@@ -111,7 +112,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     commonMistakes: [
       "Messung zu einem ungeeigneten Zeitpunkt oder ohne Berücksichtigung der Betriebsart",
-      "Verwirrende Messung und rechnerische Studie für ein neues Projekt",
+      "Verwechslung einer Messung im Bestand mit einer Schallprognose für das geplante Vorhaben",
       "Unvollständige Beschreibung der Lärmquellen und des Betriebsplans"
     ],
     relatedLinks: [
@@ -123,7 +124,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       {
         title: "HVAC, Kühlung und Wärmepumpen",
         href: "/provozy-a-technologie/tepelna-cerpadla-vzt",
-        description: "Lärm durch Außengeräte, Technik, Belegungsgenehmigung und Nachbarschaftsbeschwerden."
+        description: "Lärm durch Außengeräte, Technik, Nutzungsgenehmigung und Nachbarschaftsbeschwerden."
       },
       {
         title: "Ausbreitungsstudien",
@@ -131,7 +132,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
         description: "Nachfolgende Luftqualitätsbewertung für Industrie- und Verkehrsprojekte."
       },
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "Koordination der Lärmstudie mit anderen Genehmigungsunterlagen."
       }
@@ -140,27 +141,27 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   "pracovni-prostredi": {
     slug: "sluzby/pracovni-prostredi",
     faqCategoryId: "pracovni-prostredi",
-    title: "Messung der Arbeitsplatzumgebung",
+    title: "Arbeitsplatzmessungen in Tschechien",
     intro:
-      "Brauchen Sie eine Aktualisierung der **Berufseinstufung** oder eine **KHS**-Anforderung? Wir messen Lärm, Staub, Chemikalien, Mikroklima, Beleuchtung (einschließlich **künstlicher Außenbeleuchtung**) und Vibrationen — Unterlagen für KHS, Berufseinstufung und Arbeitsschutz.",
+      "Wir messen die **Exposition am Arbeitsplatz**, etwa gegenüber Staub, Schweißrauch und Lärm. Auch Vibrationen, Beleuchtung und Raumklima prüfen wir im laufenden Betrieb. Der Bericht dient der Einstufung der Tätigkeiten nach Gesundheitsrisiken in Tschechien und als Unterlage für die regionale Hygienebehörde (KHS).",
     scope: [
       "Wir messen Lärm, Staub, Chemikalien, Vibrationen, Mikroklima und Beleuchtung je nach Betriebs- und Schichtplan",
       "Wir beurteilen die Belastung in Schweißereien, Lackierereien, Hallen und Reinräumen",
-      "Wir bewerten Ergebnisse im Kontext von Grenzen und tatsächlicher Arbeitsbelastung",
-      "Wir erstellen Dokumentationen für die **Berufseinstufung**, den **Arbeitsschutz** und die KHS-Beratung"
+      "Wir vergleichen die Messwerte mit den Grenzwerten und berücksichtigen die tatsächlichen Arbeitsabläufe",
+      "Wir erstellen Messberichte für die **Einstufung der Tätigkeiten**, den **Arbeitsschutz** und die tschechische Hygienebehörde"
     ],
     whenNeeded: [
-      "Sie benötigen eine Jobkategorisierung oder ein Update",
-      "**KHS** verlangt eine Messung der Arbeitsplatzumgebung",
+      "Sie müssen Tätigkeiten erstmals nach Gesundheitsrisiken einstufen oder die Einstufung aktualisieren",
+      "**KHS** verlangt eine Messungen am Arbeitsplatz",
       "Sie ändern die Technologie oder die Arbeitsplatzgestaltung",
-      "Belegungsfreigabe, internes Arbeitsschutzaudit bzw. Überprüfung der Absaugung und technischer Maßnahmen sind in Bearbeitung"
+      "Bauabnahme, internes Arbeitsschutzaudit bzw. Überprüfung der Absaugung und technischer Maßnahmen sind in Bearbeitung"
     ],
     practicalSituations: [
-      "Messung der Arbeitsplatzumgebung in einer Schweißerei während der Aktualisierung der Jobkategorisierung",
+      "Messung der Belastung durch Schweißrauch vor der Neueinstufung der Tätigkeiten",
       "Staubmessung am Arbeitsplatz nach Technik- oder Absaugwechsel",
-      "Luftchemische Messung am Arbeitsplatz während der Beschichtung, Reinigung oder Produktion",
+      "Messung von Gefahrstoffen in der Luft beim Beschichten oder Reinigen",
       "Mikroklima-, Beleuchtungs- oder Vibrationsnachweis für Arbeitssicherheit und KHS",
-      "Dokumentation zur Belegungsfreigabe oder Hygienestationsbesichtigung"
+      "Dokumentation zur Bauabnahme oder Kontrolle durch die Hygienebehörde"
     ],
     docs: [
       "Beschreibung der Arbeitsabläufe und Schichtpläne",
@@ -170,7 +171,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     outputs: [
       "Messberichte mit Auswertung",
-      "Dokumentation zur **Berufseinstufung** und zum **Arbeitsschutz**",
+      "Dokumentation zur **Einstufung von Tätigkeiten** und zum **Arbeitsschutz**",
       "Empfehlungen für organisatorische und technische Maßnahmen"
     ],
     commonMistakes: [
@@ -187,7 +188,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       {
         title: "Beleuchtungsmessung",
         href: "/sluzby/mereni-osvetleni",
-        description: "Arbeitsplatz- und künstliche Außenbeleuchtung für KHS und Berufseinstufung."
+        description: "Arbeitsplatz- und künstliche Außenbeleuchtung für KHS und Einstufung von Tätigkeiten."
       },
       {
         title: "Mikroklimamessung",
@@ -197,7 +198,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       {
         title: "Lärmmessung und Akustik",
         href: "/sluzby/mereni-hluku",
-        description: "Lärm am Arbeitsplatz, Belegungsgenehmigung, HLK- und Technologiequellen."
+        description: "Lärm am Arbeitsplatz, Nutzungsgenehmigung, HLK- und Technologiequellen."
       },
       {
         title: "Schweißereien und Metallverarbeitung",
@@ -207,25 +208,25 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       {
         title: "Lackierereien und Oberflächenbehandlung",
         href: "/provozy-a-technologie/lakovny",
-        description: "Chemikalien, VOC, technische Datenblätter und Extraktion von Beschichtungsanlagen."
+        description: "Chemikalien, VOC, Sicherheitsdatenblätter und Absaugung in Lackieranlagen."
       }
     ]
   },
   "rozptylove-studie": {
     slug: "sluzby/rozptylove-studie",
     faqCategoryId: "studie",
-    title: "Ausbreitungsstudien",
+    title: "Ausbreitungsrechnung für Luftschadstoffe",
     intro:
-      "Hat die regionale Behörde oder die **UVP** eine **Ausbreitungsstudie** angefordert? Wir modellieren **Immissionsbeiträge** aus Quellen und Transport – Dokumentation für den Investor, Planer und die Behörde.",
+      "Für Bauvorhaben und Betriebsänderungen in Tschechien berechnen wir, wie stark Abgase und Staub die Luft in der Umgebung zusätzlich belasten. Das Gutachten berücksichtigt die Anlagen und den zugehörigen Verkehr.",
     scope: [
       "Wir modellieren den Immissionsbeitrag stationärer Quellen und des Transports vor Ort",
       "Wir bewerten betriebliche Varianten und technische Maßnahmen",
-      "Wir bewerten die Auswirkungen auf die umliegende Entwicklung",
+      "Wir beurteilen die Belastung im Bereich der benachbarten Bebauung",
       "Wir erstellen Studien für Kessel, Deponien, Recycling, Biogas, Glashütten und Lackierereien"
     ],
     whenNeeded: [
       "Sie planen ein neues Projekt oder eine Betriebserweiterung",
-      "Die regionale Behörde oder die **UVP** verlangt eine **Ausbreitungsstudie**",
+      "Sie benötigen eine **Ausbreitungsrechnung** für die Behörde oder die Umweltverträglichkeitsprüfung",
       "Sie müssen technische Lösungsvarianten vergleichen",
       "Sie ändern die Quellen-, Kapazitäts-, Kraftstoff-, Transport- oder Emissionsparameter"
     ],
@@ -233,8 +234,8 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
       "Ausbreitungsstudie für eine neue oder veränderte Luftverschmutzungsquelle",
       "Ausbreitungsstudie für eine Deponie, Recyclinganlage oder Kompostieranlage",
       "Begutachtung eines Kessels, einer Lackiererei, einer Biogasanlage oder einer Glashütte",
-      "Variantenbewertung von Kapazität, Brennstoff, Stapel oder Transportlast",
-      "Studie als UVP, Gutachten oder Betriebsgenehmigungsanlage"
+      "Vergleich unterschiedlicher Kapazitäten, Brennstoffe, Schornsteinhöhen oder Verkehrsmengen",
+      "Studie als Anlage zur UVP, zum Fachgutachten oder zum Genehmigungsantrag"
     ],
     docs: [
       "Quellparameter und Emissionsdaten",
@@ -244,8 +245,8 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     outputs: [
       "**Ausbreitungsstudie** mit Schlussfolgerungen und Empfehlungen",
-      "Variantenbewertung (falls Bestandteil des Briefings)",
-      "Dokumentation für den Investor, Designer und die Behörde"
+      "Variantenvergleich, sofern beauftragt",
+      "Unterlagen für Projektwerber, Planungsbüros und Behörden"
     ],
     commonMistakes: [
       "Veraltete Emissionsdaten oder Betriebspläne",
@@ -259,7 +260,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
         description: "Tatsächliche Emissionsdaten für die Quelle, Entlüftungsöffnung oder Technologie."
       },
       {
-        title: "UVP und Projektmeldung",
+        title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
         href: "/sluzby/eia-oznameni-zameru",
         description: "Verbindung zwischen Ausbreitungsstudie und Screening-Verfahren und Genehmigung."
       },
@@ -272,27 +273,28 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
   },
   "eia-posudky-poradenstvi": {
     slug: "sluzby/eia-posudky-poradenstvi",
+    contactService: "EIA a oznámení záměru",
     faqCategoryId: "eia",
-    title: "UVP, Bewertungen, Betriebshandbücher und IPPC",
+    title: "Umweltgutachten und Genehmigungen in Tschechien",
     intro:
-      "**UVP**, Begutachtung, Messung und Betriebshandbuch aus einer Hand? Wir koordinieren die Genehmigungsschritte, damit die Daten für die regionale Behörde konsistent sind — inklusive **IPPC** und **ISPOP**.",
+      "Wir koordinieren **Fachgutachten, Messungen und Betriebsvorschriften** für Ihr Vorhaben. Je nach Auftrag stellen wir die Unterlagen für die Umweltverträglichkeitsprüfung (EIA) oder den Antrag auf eine integrierte Genehmigung (IPPC) zusammen.",
     scope: [
       "Wir koordinieren die **UVP** – Meldung, Prüfungsverfahren, **technische Anhänge**",
-      "Wir veranlassen Gutachten und besorgen **Betriebsgenehmigungen**",
-      "Wir erstellen Betriebsanleitungen und **IPPC**-Änderungen",
+      "Wir erstellen Fachgutachten und bereiten Anträge auf **Betriebsgenehmigungen** vor",
+      "Wir erstellen Betriebsvorschriften und Anträge auf Änderung der **IPPC**-Genehmigung",
       "Wir überprüfen **ISPOP**, **konsolidierte Aufzeichnungen** und Treibhausgasemissionen"
     ],
     whenNeeded: [
       "Sie planen ein neues Projekt oder eine Kapazitätsänderung",
       "Das **UVP-Prüfungsverfahren** ist im Gange oder Sie ergänzen nach behördlichen Stellungnahmen",
-      "Sie ändern die Technik, die Betriebserlaubnis, die **Betriebsanleitung** oder die **integrierte Genehmigung**",
-      "Sie beschäftigen sich mit jährlichen **ISPOP**-, konsolidierten Aufzeichnungen oder Treibhausgasberichten"
+      "Sie ändern die Technik, die Betriebserlaubnis, die **Betriebsvorschrift** oder die **integrierte Genehmigung**",
+      "Sie bereiten Ihre Jahresmeldung über **ISPOP** oder einen Bericht zu Treibhausgasemissionen vor"
     ],
     practicalSituations: [
       "EIA-Projektbenachrichtigung wegen Kapazitätsänderung",
-      "Luftsachverständige Beurteilung bei Technologie- oder Betriebsgenehmigungsänderungen",
-      "Betriebsanleitung der Luftverschmutzungsquelle nach Modus- oder Filterwechsel",
-      "IPPC integrierte Genehmigungsänderung und Koordinierung von Sachverständigenanhängen",
+      "Fachgutachten zur Luftreinhaltung bei einer Änderung der Anlage oder ihrer Genehmigung",
+      "Aktualisierung der Betriebsvorschrift nach Änderungen am Filter oder an der Betriebsweise",
+      "Änderungsantrag zur integrierten Genehmigung mit abgestimmten Fachbeiträgen",
       "ISPOP, konsolidierte Betriebsaufzeichnungen oder Treibhausgasberichte verknüpft mit Betriebsdaten"
     ],
     docs: [
@@ -303,13 +305,13 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
     ],
     outputs: [
       "Gutachten oder technische Stellungnahme",
-      "Bedienungsanleitung oder Update",
+      "Neue oder überarbeitete Betriebsvorschrift",
       "**UVP**-Projektbenachrichtigung, **IPPC**-, ISPOP- oder GHG-Dokumentation",
       "Strukturierte Reaktion auf Autoritätskommentare"
     ],
     commonMistakes: [
       "Unkoordinierte Lärm- und Ausbreitungsstudien in der UVP",
-      "Veraltete Bedienungsanleitung nach Technologiewechsel",
+      "Veraltete Betriebsvorschrift nach Technologiewechsel",
       "Unvollständige Antwort auf Autoritätskommentare"
     ],
     relatedLinks: [
@@ -324,7 +326,7 @@ export const inlineServicePagesEn: Record<string, InlineServicePage> = {
         description: "Lärm durch Technik, Verkehr, Heizungs-, Lüftungs- und Klimatechnik und Industriestandorte."
       },
       {
-        title: "Experteneinschätzungen",
+        title: "Fachgutachten zur Luftreinhaltung",
         href: "/sluzby/odborne-posudky",
         description: "Eigenständige Details zu Expertenbewertungen für Quellen und Genehmigungen."
       }

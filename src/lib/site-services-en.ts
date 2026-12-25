@@ -50,7 +50,7 @@ export const services = [
   {
     href: "/sluzby/rozptylove-studie",
     title: "Dispersion studies",
-    short: "Immission modelling, operating variants, source impacts on project surroundings.",
+    short: "Air quality modelling, operating variants, source impacts on project surroundings.",
     cta: "Learn more about dispersion studies",
     contactCta: "Request a dispersion study",
     contactService: "Rozptylové studie"

@@ -369,7 +369,7 @@
   .heroInner { padding-block: 0 18px; grid-template-columns: minmax(0, 1fr); gap: 0; }
   .heroCopy { grid-row: 2; }
   .heroCopy :global(.breadcrumbs) { margin: 0 0 12px; }
-  .hero .photo { position: relative; inset: auto; grid-row: 1; width: auto; margin: 0 -7vw; height: clamp(150px, 42vw, 225px); }
+  .hero .photo { position: relative; inset: auto; grid-row: 1; width: auto; margin: 0 -7vw; height: clamp(116px, 32vw, 172px); }
   .hero .photo::after { background: linear-gradient(0deg, var(--ink), transparent 55%); }
   .hero .photoCaption { padding: 40px 9vw 13px; font-size: 12px; text-align: right; background: transparent; text-shadow: 0 1px 5px #071725; }
   .hero h1 { margin-bottom: 12px; }

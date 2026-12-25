@@ -50,7 +50,7 @@ Vhodné je určit rozsah EIA už při návrhu záměru. Zpracovatel potřebuje z
 
 Podmínky výsledného posouzení musí být promítnuty do navazující přípravy a provozu. Návaznost na jednotné environmentální stanovisko a další povolení je vhodné koordinovat od začátku.
 
-Zpracujeme [oznámení záměru a související podklady EIA](/sluzby/zjistovaci-rizeni-eia/). [Pro úvodní konzultaci nám pošlete popis investice a její umístění](/kontakt/).
+Zpracujeme [oznámení záměru a související podklady EIA](/sluzby/zjistovaci-rizeni-eia/). [Napište nám, co plánujete a ve které obci](/kontakt/?service=EIA%20a%20ozn%C3%A1men%C3%AD%20z%C3%A1m%C4%9Bru&message=Pot%C5%99ebujeme%20projednat%20z%C3%A1m%C4%9Br%20pro%20EIA.%20M%C3%ADsto%20a%20popis%20projektu%3A#poptavkovy-formular). Pokud už máte situační výkres, můžete ho přiložit. Navrhneme další postup.
 
 ### Právní a úřední zdroje
 

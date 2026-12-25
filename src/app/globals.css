@@ -1129,8 +1129,11 @@ main ol {
 }
 
 .nav-item-link::after {
-  content: "▾";
-  font-size: 0.7rem;
+  /* The decorative caret must not trigger a system symbol font lookup. */
+  content: "";
+  flex: none;
+  border-inline: 0.19rem solid transparent;
+  border-top: 0.24rem solid currentColor;
   opacity: 0.8;
   transition: transform 0.2s ease;
 }
@@ -9254,6 +9257,10 @@ main.home-page + .site-footer {
 }
 
 /* --- Cookie consent banner --- */
+
+.cookie-consent-root[data-initial] {
+  display: var(--nc-init, none);
+}
 
 .cookie-consent-root {
   position: fixed;

@@ -45,7 +45,7 @@ const apiMessages = {
     invalidNps: "Empfehlungswert muss eine Zahl von 0 bis 10 sein.",
     configError: "Fehler bei der Empfängerkonfiguration. Bitte kontaktieren Sie uns per E-Mail.",
     sendFailure: (email: string, phone: string) =>
-      `Der Fragebogen konnte nicht gesendet werden. E-Mail ${email} oder Anruf ${phone}.`,
+      `Der Fragebogen konnte nicht gesendet werden. Schreiben Sie uns bitte an ${email}. Telefon (nicht auf Deutsch): ${phone}.`,
     success:
       "Der Fragebogen wurde erfolgreich gesendet. Vielen Dank für Ihr Feedback — es hilft uns, die Zusammenarbeit mit Ihnen und anderen Kunden zu verbessern.",
     rateLimited: "Zu viele Nachrichten. Bitte versuchen Sie es später erneut.",

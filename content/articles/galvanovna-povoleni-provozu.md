@@ -50,7 +50,7 @@ U karcinogenních a dalších zvlášť nebezpečných látek platí zvláštní
 
 Další vana, jiná chemie nebo úprava odsávání může ovlivnit obě oblasti. Před změnou je vhodné vyjasnit soulad s povolením i potřebu nových podkladů pro kategorizaci prací.
 
-Pro galvanovny připravujeme [podklady ochrany ovzduší](/sluzby/povoleni-provozu/) a provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Pro úvodní konzultaci nám popište linku a plánované změny](/kontakt/).
+Pro galvanovny připravujeme [podklady ochrany ovzduší](/sluzby/povoleni-provozu/) a provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Pro úvodní konzultaci nám popište linku a plánované změny](/kontakt/?category=nevim&message=%C5%98e%C5%A1%C3%ADme%20zm%C4%9Bnu%20v%20galvanovn%C4%9B.%20Um%C3%ADst%C4%9Bn%C3%AD%20a%20popis%20linky%3A#poptavkovy-formular).
 
 ### Právní podklady
 

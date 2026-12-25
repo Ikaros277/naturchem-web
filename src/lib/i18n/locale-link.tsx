@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { localizeHref, stripLocaleFromPathname } from "@/lib/i18n/navigation";
 import { useLocale } from "@/lib/i18n/locale-context";
@@ -33,8 +34,31 @@ export function useLocalizedPathname(): string {
   return stripLocaleFromPathname(pathname);
 }
 
+function listenForContactChanges(notify: () => void) {
+  window.addEventListener("popstate", notify);
+  window.addEventListener("hashchange", notify);
+  return () => {
+    window.removeEventListener("popstate", notify);
+    window.removeEventListener("hashchange", notify);
+  };
+}
+
+function contactSuffix() {
+  const { pathname, search, hash } = window.location;
+  if (!/^\/(?:de\/|en\/)?kontakt\/?$/.test(pathname)) return "";
+  const params = new URLSearchParams(search);
+  const selected = new URLSearchParams();
+  for (const key of ["service", "services", "category", "sector", "message"]) {
+    const value = params.get(key);
+    if (value) selected.set(key, value);
+  }
+  return (selected.size ? "?" + selected : "") + (hash === "#poptavkovy-formular" ? hash : "");
+}
+
 export function useLocaleSwitchHref(targetLocale: Locale): string {
   const pathname = useLocalizedPathname();
+  const suffix = useSyncExternalStore(listenForContactChanges, contactSuffix, () => "");
+  if (/^\/kontakt\/?$/.test(pathname)) return localizeHref(pathname, targetLocale) + suffix;
   const listingPage = pathname.match(/^\/poradna\/strana\/(\d+)\/?$/);
   if (listingPage && Number(listingPage[1]) > poradnaPageCount(articleListingCounts[targetLocale])) {
     return localizeHref("/poradna", targetLocale);

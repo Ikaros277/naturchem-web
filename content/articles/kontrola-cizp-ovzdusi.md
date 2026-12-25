@@ -48,7 +48,7 @@ Při překročení emisního limitu je potřeba prověřit příčinu, podmínky
 
 Kontrolu upravuje také kontrolní řád. Provozovatel poskytuje součinnost a potřebné podklady; má zároveň práva spojená s kontrolním protokolem a námitkami. Konkrétní lhůty je potřeba sledovat podle doručených dokumentů.
 
-NATURCHEM Vám pomůže posoudit stav před kontrolou i odborné otázky po jejím provedení. Zajistíme [podklady pro povolení provozu](/sluzby/povoleni-provozu/), aktualizaci provozního řádu nebo [měření emisí](/sluzby/mereni-emisi/). [Obraťte se na nás s konkrétním požadavkem](/kontakt/).
+NATURCHEM Vám pomůže posoudit stav před kontrolou i odborné otázky po jejím provedení. Zajistíme [podklady pro povolení provozu](/sluzby/povoleni-provozu/), aktualizaci provozního řádu nebo [měření emisí](/sluzby/mereni-emisi/). [Obraťte se na nás s konkrétním požadavkem](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20poradit%20v%20souvislosti%20s%20kontrolou%20%C4%8CI%C5%BDP.%20Provozovna%20a%20p%C5%99edm%C4%9Bt%20kontroly%3A#poptavkovy-formular).
 
 **Po doručení protokolu.** Zkontrolujte skutková zjištění, dokumenty, z nichž inspekce vychází, a poučení. Pokud s konkrétním zjištěním nesouhlasíte, podle [§ 13 kontrolního řádu](https://mze.gov.cz/public/portal/mze/legislativa/vap77903-1303) lze podat písemné odůvodněné námitky do **15 dnů od doručení protokolu**, není-li v protokolu lhůta delší. Označte konkrétní zjištění a přiložte odpovídající podklad. Samostatně sledujte lhůty a povinnosti k nápravě, které Vám byly uloženy.
 

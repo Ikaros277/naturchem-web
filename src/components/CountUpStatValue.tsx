@@ -25,7 +25,7 @@ function parseValue(value: string): ParsedValue | null {
   return {
     target,
     suffix: match[2],
-    thousandsSeparator: match[1].includes(",")
+    thousandsSeparator: match[1].includes(".") ? "." : match[1].includes(",")
       ? ","
       : /[\s\u00a0\u202f]/u.test(match[1])
         ? "\u00a0"

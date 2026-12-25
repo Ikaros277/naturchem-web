@@ -53,7 +53,7 @@ Pokud změna zasahuje závazné podmínky, řeší se odpovídající změna pov
 
 ## Zpracování a aktualizace
 
-Pro nové i stávající zdroje zpracováváme [provozní řády](/sluzby/provozni-rady/) a podklady pro vydání či změnu povolení. Při revizi vyjdeme z dosavadního řádu, platného rozhodnutí a popisu změn. [Kontaktujte nás](/kontakt/).
+Zpracujeme [provozní řád](/sluzby/provozni-rady/) i podklady pro vydání nebo změnu povolení. [Napište nám, jaký zdroj provozujete a co se má změnit](/kontakt/?service=Provozn%C3%AD%20%C5%99%C3%A1dy&message=Popt%C3%A1v%C3%A1m%20zpracov%C3%A1n%C3%AD%20nebo%20aktualizaci%20provozn%C3%ADho%20%C5%99%C3%A1du%20zdroje.%20Zdroj%20a%20pl%C3%A1novan%C3%A1%20zm%C4%9Bna%3A#poptavkovy-formular). Pokud máte stávající řád nebo rozhodnutí, můžete je přiložit. Projdeme je a navrhneme úpravy.
 
 ### Právní podklady
 

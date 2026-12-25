@@ -9,10 +9,10 @@ export const services = [
   },
   {
     href: "/sluzby/pracovni-prostredi",
-    title: "Messungen der Arbeitsplatzumgebung",
-    short: "Staub, chemische Substanzen, Lärm, Vibration, Mikroklima, Berufseinteilung.",
-    cta: "Erfahren Sie mehr über Messungen der Arbeitsplatzumgebung",
-    contactCta: "Fordern Sie Messungen der Arbeitsplatzumgebung an",
+    title: "Messungen am Arbeitsplatz",
+    short: "Staub, chemische Substanzen, Lärm, Vibration, Mikroklima, Einstufung von Tätigkeiten.",
+    cta: "Erfahren Sie mehr über Messungen am Arbeitsplatz",
+    contactCta: "Fordern Sie Messungen am Arbeitsplatz an",
     contactService: "Měření pracovního prostředí"
   },
   {
@@ -81,10 +81,10 @@ export const services = [
   },
   {
     href: "/sluzby/provozni-rady",
-    title: "Betriebsregeln",
+    title: "Betriebsvorschriften",
     short: "Erstellung und Aktualisierung von Betriebsvorschriften für Luftverschmutzungsquellen.",
-    cta: "Erfahren Sie mehr über die Betriebsregeln",
-    contactCta: "Betriebsordnung anfordern",
+    cta: "Erfahren Sie mehr über die Betriebsvorschriften",
+    contactCta: "Betriebsvorschrift anfragen",
     contactService: "Provozní řády"
   },
   {
@@ -97,7 +97,7 @@ export const services = [
   },
   {
     href: "/sluzby/eia-oznameni-zameru",
-    title: "UVP und Projektmeldung",
+    title: "Umweltverträglichkeitsprüfung (EIA) in Tschechien",
     short: "Projektanmeldung, Fachanhänge und Koordination der UVP-Dokumentation.",
     cta: "Erfahren Sie mehr über UVP",
     contactCta: "Fordern Sie eine UVP-Dokumentation an",
@@ -117,7 +117,7 @@ export const services = [
     short: "Berechnung von Treibhausgasemissionen, Prüfung von Emissionsdaten und CO₂-Fußabdruck.",
     cta: "Erfahren Sie mehr über Treibhausgasemissionen",
     contactCta: "Fordern Sie Treibhausgas-Dienstleistungen an",
-    contactService: "Treibhausgas"
+    contactService: "GHG"
   },
   {
     href: "/sluzby/skoleni-chemicke-legislativy",
@@ -137,7 +137,7 @@ export const services = [
   },
   {
     href: "/sluzby/chemicke-latky",
-    title: "Chemische Substanzen im Einsatz",
+    title: "Chemikalien im Betrieb",
     short: "Regeln für die Verwendung, Lagerung und Kennzeichnung chemischer Stoffe im Betrieb.",
     cta: "Erfahren Sie mehr über chemische Stoffe im Betrieb",
     contactCta: "Fordern Sie Unterstützung für chemische Substanzen an",

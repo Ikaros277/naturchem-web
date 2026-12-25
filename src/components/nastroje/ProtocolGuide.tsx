@@ -381,7 +381,7 @@ export function ProtocolGuide() {
             const bodyId = `${baseId}-${t.id}`;
             return (
               <li key={t.id} className={`nastroj-term${isOpen ? " is-open" : ""}`}>
-                <h3 className="nastroj-term-heading">
+                <h2 className="nastroj-term-heading">
                   <button
                     type="button"
                     className="nastroj-term-btn"
@@ -393,7 +393,7 @@ export function ProtocolGuide() {
                     <span className="nastroj-term-plain">{t.plain}</span>
                     <span className="nastroj-term-chevron" aria-hidden="true" />
                   </button>
-                </h3>
+                </h2>
                 <div id={bodyId} className="nastroj-term-body" hidden={!isOpen}>
                   <p className="nastroj-term-summary">{t.summary}</p>
                   <dl className="nastroj-term-facts">

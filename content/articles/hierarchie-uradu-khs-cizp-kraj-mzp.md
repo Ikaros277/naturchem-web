@@ -92,7 +92,7 @@ Podle toho, zda žádáte povolení, odpovídáte na kontrolní zjištění, neb
 
 Interně pomáhá vědět, kdo drží rozhodnutí, kdo SPE/ISPOP, kdo hygienické protokoly a kdo píše úřadu. Při souběhu výzev jinak každý odbor pošle jiný popis téže linky.
 
-Pošlete nám rozhodnutí, výzvu a popis provozu. Sladíme rozsah dokumentace a měření pro dotčené orgány. [Kontaktujte nás](/kontakt/).
+Pošlete nám rozhodnutí, výzvu a popis provozu. Sladíme rozsah dokumentace a měření pro dotčené orgány. [Kontaktujte nás](/kontakt/?category=nevim&message=Obdr%C5%BEeli%20jsme%20po%C5%BEadavek%20%C3%BA%C5%99adu.%20M%C3%ADsto%20a%20p%C5%99edm%C4%9Bt%20v%C3%BDzvy%3A#poptavkovy-formular).
 
 ### Právní rámec
 

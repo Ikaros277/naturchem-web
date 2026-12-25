@@ -59,7 +59,7 @@ Roční hlášení za rok 2026 bude vycházet z údajů vedených v průběhu to
 
 Odborné posouzení je vhodné při připravované změně výroby, nejasném zařazení zdroje nebo nesouladu staršího povolení s provozem. U již probíhajícího řízení se vychází také z požadavků příslušného úřadu.
 
-Zajistíme [odborné podklady ochrany ovzduší](/sluzby/odborne-posudky/) a [měření emisí](/sluzby/mereni-emisi/). [Napište nám, jakou technologii provozujete](/kontakt/).
+Zajistíme [odborné podklady ochrany ovzduší](/sluzby/odborne-posudky/) a [měření emisí](/sluzby/mereni-emisi/). [Napište nám, jakou technologii provozujete](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=Pot%C5%99ebujeme%20posoudit%20povolen%C3%AD%20provozu.%20Technologie%20a%20m%C3%ADsto%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

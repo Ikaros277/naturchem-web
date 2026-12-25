@@ -52,7 +52,7 @@ Nový box, jiná nátěrová hmota nebo delší provoz mohou změnit spotřebu r
 
 Změna může mít dopad také na expozici zaměstnanců chemickým látkám. Ochrana pracovního prostředí se posuzuje podle jiných pravidel než emise do venkovního ovzduší.
 
-Pro lakovny provádíme [měření emisí](/sluzby/mereni-emisi/) a připravujeme podklady pro [povolení provozu](/sluzby/povoleni-provozu/). [Napište nám, jaké nátěrové hmoty používáte](/kontakt/).
+Pro lakovny provádíme [měření emisí](/sluzby/mereni-emisi/) a připravujeme podklady pro [povolení provozu](/sluzby/povoleni-provozu/). [Napište nám, jaké nátěrové hmoty používáte](/kontakt/?category=nevim&message=Lakovna.%20M%C3%ADsto%2C%20druh%20n%C3%A1t%C4%9Brov%C3%BDch%20hmot%20a%20dotaz%3A#poptavkovy-formular).
 
 ### Právní podklady
 

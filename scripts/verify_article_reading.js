@@ -67,7 +67,7 @@ const usefulFormats = renderToStaticMarkup(renderArticleMarkdown([
   '## Zdroje',
   '- [Dokument](/sluzby/)\n- Doplňkový podklad',
 ].join('\n\n')).content);
-assert.match(usefulFormats, /<div class="article-table-wrap" data-article-table-compact=""><table>/, 'A short comparison remains a semantic table without a redundant scroll region');
+assert.match(usefulFormats, /<div class="article-table-wrap" data-article-table-compact=""><table aria-labelledby="kapitola-emisni-limity">/, 'Short comparisons retain their chapter name without a redundant scroll region');
 assert.doesNotMatch(usefulFormats, /article-table-hint/);
 assert.match(usefulFormats, /<ol start="3" class="article-stage-list">/, 'Ordered stages preserve native numbering, including a non-default start');
 assert.match(usefulFormats, /<ul role="list" class="article-situation-list">/, 'Independent examples remain an accessible list, not steps');

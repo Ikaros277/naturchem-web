@@ -58,7 +58,7 @@ Společné plánování může omezit zbytečné opakování měření. Zaměstn
 
 ## Měření pro Vaši provozovnu
 
-Zajistíme [měření pro kolaudaci](/mereni-pro-kolaudaci/) a [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pošlete nám podmínky povolení, případné stanovisko KHS a stručný popis haly. Domluvíme potřebné faktory i vhodný termín jejich ověření.
+Zajistíme [měření pro kolaudaci](/mereni-pro-kolaudaci/) i [měření pracovního prostředí](/sluzby/pracovni-prostredi/). [Napište nám, kde hala stojí a kdy ji chcete uvést do provozu](/kontakt/?service=Kolauda%C4%8Dn%C3%AD%20m%C4%9B%C5%99en%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20ke%20kolaudaci%20haly.%20M%C3%ADsto%20a%20pl%C3%A1novan%C3%A9%20zah%C3%A1jen%C3%AD%20provozu%3A#poptavkovy-formular). Máte-li podmínky povolení nebo stanovisko KHS, můžete je přiložit. Navrhneme rozsah a termín měření.
 
 ### Právní podklady
 

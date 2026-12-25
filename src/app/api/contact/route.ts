@@ -86,17 +86,17 @@ const apiMessages = {
     emptyAttachment: "Bitte entfernen Sie leere Dateien.",
     configError: "Fehler bei der Empfängerkonfiguration. Bitte kontaktieren Sie uns per E-Mail.",
     sendFailure: (email: string, phone: string) =>
-      `Die Nachricht konnte nicht gesendet werden. E-Mail ${email} oder Anruf ${phone}.`,
+      `Die Nachricht konnte nicht gesendet werden. Schreiben Sie uns bitte an ${email}. Telefon (nicht auf Deutsch): ${phone}.`,
     success:
-      "Wir melden uns innerhalb von 24 Stunden bei Ihnen. Falls weitere Unterlagen erforderlich sind, stimmen wir uns per E-Mail oder Telefon mit Ihnen ab.",
-    rateLimited: "Zu viele Nachrichten. Bitte versuchen Sie es später erneut oder rufen Sie uns an.",
+      "Wir melden uns innerhalb von 24 Stunden. Falls wir weitere Unterlagen benötigen, teilen wir Ihnen das mit.",
+    rateLimited: "Zu viele Nachrichten. Bitte versuchen Sie es später erneut oder schreiben Sie uns eine E-Mail.",
     fieldTooLong: "Ein Feld ist zu lang. Bitte kürzen Sie den Text.",
     tooManyAttachments: "Sie können höchstens 5 Anhänge hochladen.",
     invalidAttachment: "Nicht unterstützter Dateityp. Erlaubt: PDF, Word, Excel, Bild oder ZIP.",
     securityConfigError:
-      "Das Kontaktformular ist vorübergehend nicht verfügbar. Bitte kontaktieren Sie uns per E-Mail oder Telefon.",
+      "Das Kontaktformular ist vorübergehend nicht verfügbar. Bitte kontaktieren Sie uns per E-Mail.",
     securityCheckFailed:
-      "Die Sicherheitsprüfung ist fehlgeschlagen. Laden Sie die Seite neu und versuchen Sie es erneut oder kontaktieren Sie uns per E-Mail oder Telefon.",
+      "Die Sicherheitsprüfung ist fehlgeschlagen. Laden Sie die Seite neu und versuchen Sie es erneut oder kontaktieren Sie uns per E-Mail.",
     confirmationSubject: "Bestätigung Ihrer Nachricht — NATURCHEM",
     confirmationBody: (focus: string, leadId: string) =>
       [
@@ -107,7 +107,7 @@ const apiMessages = {
         `Anfrage-ID: ${leadId}`,
         "",
         "Wir melden uns innerhalb von 24 Stunden bei Ihnen.",
-        "Falls wir weitere Angaben benötigen, informieren wir Sie per E-Mail oder Telefon.",
+        "Falls wir weitere Angaben benötigen, schreiben wir Ihnen per E-Mail.",
         "",
         "NATURCHEM, s.r.o."
       ].join("\n")

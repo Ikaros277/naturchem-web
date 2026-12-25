@@ -50,7 +50,7 @@ Při změně výroby je proto vhodné porovnat plánovaný stav s kategorizací 
 
 Vedle výrobních strojů má význam vzduchotechnika, chlazení, nakládka a doprava. Přechod na noční provoz může vyžadovat nové akustické posouzení i bez stavebních změn.
 
-NATURCHEM zajistí [měření pracovního prostředí](/sluzby/pracovni-prostredi/), [měření emisí](/sluzby/mereni-emisi/) a [hlukové studie](/sluzby/hlukove-studie/). [Probereme s Vámi změnu výroby nebo požadavek úřadu](/kontakt/).
+NATURCHEM zajistí [měření pracovního prostředí](/sluzby/pracovni-prostredi/), [měření emisí](/sluzby/mereni-emisi/) a [hlukové studie](/sluzby/hlukove-studie/). [Probereme s Vámi změnu výroby nebo požadavek úřadu](/kontakt/?category=nevim&message=V%C3%BDroba%20pro%20automobilov%C3%BD%20pr%C5%AFmysl.%20Provozovna%20a%20pl%C3%A1novan%C3%A1%20zm%C4%9Bna%3A#poptavkovy-formular).
 
 ### Právní podklady
 

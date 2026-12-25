@@ -45,7 +45,7 @@ Zaměstnavatel při hodnocení zdravotního rizika používá údaje o látkách
 
 Hranice **0,1 % hmotnostních** v omezení REACH se týká obsahu diisokyanátů jednotlivě a dohromady v používané látce nebo směsi. Při průmyslovém nebo profesionálním použití na této hranici a nad ní musí uživatelé před prací absolvovat [školení pro bezpečné používání diisokyanátů](/poradna/izokyanaty-ve-vyrobe-skoleni-bezpecnostni-listy-mereni-pracovniho-ovzdusi/). Hygienické limity v tabulce se vztahují ke koncentraci v pracovním ovzduší. Provoz může řešit obě povinnosti současně.
 
-Pro posouzení, zda je potřeba [měření diisokyanátů](/sluzby/mereni-diisokyanatu/), nám pošlete bezpečnostní listy, popis pracovních operací a případný starší protokol. Pomůžeme Vám určit, jaký podklad bude odpovídat současné technologii a účelu hodnocení.
+[Popište nám, jak s výrobky pracujete](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20pracovn%C3%ADho%20prost%C5%99ed%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20diisokyan%C3%A1t%C5%AF.%20Pou%C5%BE%C3%ADvan%C3%A9%20v%C3%BDrobky%20a%20pr%C3%A1ce%20s%20nimi%3A#poptavkovy-formular). Můžete přiložit bezpečnostní listy nebo starší protokol. Navrhneme rozsah [měření diisokyanátů](/sluzby/mereni-diisokyanatu/) pro současný provoz.
 
 ## Zdroje
 

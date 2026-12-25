@@ -54,7 +54,7 @@ Také postupné rozšiřování může ovlivnit zařazení zařízení. Režim I
 
 ## Žádost o integrované povolení a podklady
 
-Zajistíme [žádost o integrované povolení a jeho změny](/sluzby/ippc-integrovana-povoleni/) včetně dohodnutého podání a zastupování. Pro první posouzení využijeme popis technologií, kapacity a dostupná rozhodnutí. [Kontaktujte nás](/kontakt/).
+Zajistíme [žádost o integrované povolení a jeho změny](/sluzby/ippc-integrovana-povoleni/) včetně dohodnutého podání a zastupování. Pro první posouzení využijeme popis technologií, kapacity a dostupná rozhodnutí. [Kontaktujte nás](/kontakt/?service=IPPC%20a%20integrovan%C3%A1%20povolen%C3%AD&message=Pot%C5%99ebujeme%20posoudit%20rozsah%20podklad%C5%AF%20pro%20IPPC.%20Za%C5%99%C3%ADzen%C3%AD%20a%20provozovna%3A#poptavkovy-formular).
 
 ### Právní a úřední zdroje
 

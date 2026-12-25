@@ -48,7 +48,7 @@ U svařování může být potřeba také samostatné posouzení podle zákona o
 
 ## Měření a odborné podklady
 
-Ve svařovnách provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a podle potřeby také [měření emisí](/sluzby/mereni-emisi/), včetně [měření kovů v emisích](/mereni-tezkych-kovu-emise/). Pomůžeme rozlišit, které podklady potřebujete pro ochranu zaměstnanců a které pro provoz zdroje. [Kontaktujte nás s popisem svařovny](/kontakt/).
+Ve svařovnách provádíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) a podle potřeby také [měření emisí](/sluzby/mereni-emisi/), včetně [měření kovů v emisích](/mereni-tezkych-kovu-emise/). Pomůžeme rozlišit, které podklady potřebujete pro ochranu zaměstnanců a které pro provoz zdroje. [Kontaktujte nás s popisem svařovny](/kontakt/?category=nevim&message=Sva%C5%99ovna.%20Provozovna%2C%20zp%C5%AFsob%20sva%C5%99ov%C3%A1n%C3%AD%20a%20dotaz%3A#poptavkovy-formular).
 
 ### Právní podklady
 

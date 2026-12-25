@@ -150,6 +150,14 @@ export function ContactForm({
       return;
     }
 
+    if (turnstileSiteKey && !formData.get("cf-turnstile-response")) {
+      setStatus("error");
+      setFeedback(locale === "cs"
+        ? "Vyčkejte na ověření proti spamu a zkuste zprávu odeslat znovu. Vyplněné údaje zůstanou ve formuláři."
+        : locale === "de" ? "Bitte warten Sie auf die Sicherheitsprüfung und senden Sie die Anfrage erneut. Ihre Eingaben bleiben erhalten."
+        : "Please wait for verification and submit again. Your entries will stay in the form.");
+      return;
+    }
     submitting.current = true;
     setStatus("loading");
     setFeedback(t.sending);

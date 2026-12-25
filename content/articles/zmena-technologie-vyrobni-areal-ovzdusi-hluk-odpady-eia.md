@@ -54,7 +54,7 @@ Tento postup umožní spojit sběr technických údajů, i když pro jednotlivé
 
 Pro úvodní posouzení je užitečný popis současného a budoucího provozu spolu s platnými rozhodnutími. Díky tomu lze vymezit potřebné odborné práce a jejich návaznost na dodávku zařízení. V [automobilové výrobě](/poradna/automotive-provoz-co-se-typicky-meri-a-posuzuje/) se při změnách linek často současně řeší pracovní ovzduší, hluk a emise z výduchů.
 
-Zpracujeme [studie a povolovací podklady](/sluzby/) a zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/) podle konkrétní změny ve Vašem areálu.
+[Napište nám, co v areálu měníte](/kontakt/?category=nevim&message=Pl%C3%A1nujeme%20zm%C4%9Bnu%20technologie.%20M%C3%ADsto%20provozu%20a%20popis%20zm%C4%9Bny%3A#poptavkovy-formular). Podle rozsahu změny Vám zpracujeme [studie a povolovací podklady](/sluzby/eia-posudky-poradenstvi/) a zajistíme [měření pracovního prostředí](/sluzby/pracovni-prostredi/).
 
 ### Právní podklady
 

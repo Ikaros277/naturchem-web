@@ -26,7 +26,13 @@ const options: [ContactServiceOption, string, string, string][] = [
   ["Výpočty osvětlení", "Výpočty osvětlení", "Lighting calculations", "Lichtberechnung"],
   ["Technické přílohy pro investory", "Přílohy k EIA", "EIA studies", "UVP-Fachbeiträge"]
 ];
-const serviceIds = options.map(([key]) => key);
+// Append new choices after the original indices (restored from browser history).
+const airOptions: typeof options = [
+  ["Měření emisí", "Měření emisí", "Emission measurement", "Emissionsmessung"],
+  ["Provozní řády", "Provozní řád", "Operating rules", "Betriebsvorschrift"],
+  ["EIA a oznámení záměru", "Oznámení záměru EIA", "EIA project notification", "Projektanzeige (EIA in Tschechien)"]
+];
+const serviceIds = [...options, ...airOptions].map(([key]) => key);
 
 const EnquiryLink = createContext<((service?: ContactServiceOption) => string) | null>(null);
 
@@ -60,20 +66,40 @@ export function DistrictEnquiry({ locale, children }: { locale: Locale; children
     return () => { cancelAnimationFrame(frame); window.removeEventListener("pageshow", restore); };
   }, []);
   const location = district ? t("Okres ", "District: ", "Bezirk: ") + district : t("Jihočeský kraj", "South Bohemia", "Südböhmen");
-  function enquiryHref(service?: ContactServiceOption) {
-    const services = service ? [service, ...selected.filter(item => item !== service)] : selected;
+  function choices(group: typeof options) {
+    return <div className={s.options}>
+      {group.map(([id, cs, en, de]) => (
+        <label key={id}><input type="checkbox" autoComplete="off" checked={selected.includes(id)}
+          onChange={() => choose(district, selected.includes(id) ? selected.filter(v => v !== id) : [...selected, id])} />
+          {t(cs, en, de)}</label>
+      ))}
+    </div>;
+  }
+  function enquiryHref(service?: ContactServiceOption, companion?: ContactServiceOption) {
+    const services = [...new Set([...(service ? [service] : []), ...(companion ? [companion] : []), ...selected])];
     const params = new URLSearchParams();
     if (services.length) params.set("service", services[0]);
     if (services.length > 1) params.set("services", services.slice(1).join(","));
-    params.set("message", location + "\n" + t("Obec a popis zakázky:", "Town and project details:", "Ort und Projektbeschreibung:"));
+    params.set("message", location + "\n" + t("Obec a popis zakázky:", "Town and project details in Czechia:", "Projektort in Tschechien und Vorhaben:"));
     return localizeHref("/kontakt?" + params.toString() + "#" + CONTACT_FORM_ID, locale);
   }
   return (
     <>
+      <nav className={s.combined} aria-label={t("Společné zadání", "Combined enquiries", "Gemeinsame Anfrage")}>
+        <strong>{selected.length
+          ? t("Přidat k Vašemu výběru a přejít k poptávce", "Include your selection and request a quote", "Mit Ihrer Auswahl zusammen anfragen")
+          : t("Dvě služby v jedné poptávce", "Request two services together", "Zwei Leistungen gemeinsam anfragen")}</strong>
+        <Link prefetch={false} href={enquiryHref("Hlukové studie", "Rozptylové studie")}>
+          {t("Hluková a rozptylová studie", "Noise and air dispersion studies", "Schallgutachten und Ausbreitungsrechnung")}
+        </Link>
+        <Link prefetch={false} href={enquiryHref("Měření emisí", "Provozní řády")}>
+          {t("Měření emisí a provozní řád", "Emission measurements and operating rules", "Emissionsmessung und Betriebsvorschrift")}
+        </Link>
+      </nav>
       <section className={s.planner} id="poptavka" aria-labelledby="region-inquiry">
         <div className={s.area}>
           <h2 id="region-inquiry">{t("Kde je Váš provoz nebo stavba?", "Where is your site?", "Wo liegt Ihr Standort?")}</h2>
-          <p>{t("Vyberte okres zakázky. Vyjíždíme i do okolních obcí.", "Select the district. We also visit surrounding villages.", "Wählen Sie den Bezirk. Wir kommen auch in die umliegenden Gemeinden.")}</p>
+          <p>{t("Okres můžete vybrat na mapě nebo upřesnit později.", "Select the district on the map or add it later.", "Wählen Sie den Bezirk auf der Karte oder ergänzen Sie ihn später.")}</p>
           <div className={s.map} role="group" aria-label={t("Okres zakázky", "Project district", "Bezirk des Projekts")}>
             <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
               {districts.slice(1).map(([name, x, y]) =>
@@ -90,14 +116,16 @@ export function DistrictEnquiry({ locale, children }: { locale: Locale; children
         <div className={s.request}>
           <h3>{t("Co do poptávky zahrneme?", "What would you like to request?", "Welche Leistungen benötigen Sie?")}</h3>
           <p>{t("Můžete vybrat více služeb, nebo nám rovnou popsat situaci.", "Select several services or describe your situation in the form.", "Wählen Sie mehrere Leistungen oder beschreiben Sie Ihr Anliegen direkt im Formular.")}</p>
-          <div className={s.options}>
-            {options.map(([id, cs, en, de]) => (
-              <label key={id}><input type="checkbox" autoComplete="off" checked={selected.includes(id)}
-                onChange={() => choose(district, selected.includes(id) ? selected.filter(v => v !== id) : [...selected, id])} />
-                {t(cs, en, de)}</label>
-            ))}
-          </div>
-          <p aria-live="polite">{location}. {t("Vybrané služby", "Selected services", "Ausgewählte Leistungen")}: {selected.length}</p>
+          {choices(options)}
+          <details className={s.more}>
+            <summary>{t("Emise, provozní řády a EIA", "Emissions, operating rules and EIA", "Emissionen, Betriebsvorschriften und UVP")}</summary>
+            {choices(airOptions)}
+          </details>
+          <p aria-live="polite">
+            {district ? location : t("Celý kraj – okres nevybrán", "South Bohemia – no district selected", "Südböhmen – kein Bezirk ausgewählt")}
+            {selected.length > 0 && <><br />{t("Vybrané služby", "Selected services", "Ausgewählte Leistungen")} ({selected.length}): {" "}
+              {[...options, ...airOptions].filter(([id]) => selected.includes(id)).map(([, cs, en, de]) => t(cs, en, de)).join(", ")}</>}
+          </p>
           <Link prefetch={false} className={s.cta} href={enquiryHref()}>
             {t("Pokračovat k formuláři", "Continue to enquiry", "Zum Anfrageformular")}
           </Link>

@@ -7,15 +7,15 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
   "mereni-hluku": {
     heading: "Kde Vás hluk omezuje",
     features: [
-      { title: "V okolí provozovny", text: "U běžící technologie změříme hluk v okolí. Pro výběr místa a času měření potřebujeme znát provozní režim." },
-      { title: "Na pracovišti", text: "Uveďte, u kterých strojů lidé pracují a jak dlouho. Podle průběhu směny navrhneme měření hluku při práci." },
+      { title: "V okolí provozovny", text: "U ventilátoru nebo chladicí jednotky změříme, jaký hluk se za provozu dostává k okolním domům." },
+      { title: "Na pracovišti", text: "Podle průběhu směny navrhneme měření hluku pro jednotlivé profese. Zohledníme i střídání u různých strojů." },
       { title: "V bytě nebo u domu", text: "Popište, odkud hluk přichází a kdy Vás ruší. Podle zdroje s Vámi nejprve ověříme, zda má měření smysl." },
     ],
   },
   "odborne-posudky": {
     heading: "Podklady k provozu zdroje",
     features: [
-      { title: "Nový zdroj", text: "Z popisu technologie a její kapacity připravíme podklady k posouzení provozu." },
+      { title: "Nový zdroj", text: "V odborném posudku popíšeme technologii, její kapacitu a způsob omezování emisí. Vliv na okolní ovzduší vyčíslíme v rozptylové studii." },
       { title: "Změna technologie", text: "Porovnáme plánovanou úpravu se stávajícím povolením a dostupnými výsledky měření emisí." },
       { title: "Požadavek úřadu", text: "Pošlete nám přesné znění požadavku. Ověříme s Vámi, zda potřebujete posudek zdroje, rozptylovou studii, nebo obojí." },
     ],
@@ -24,7 +24,7 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     heading: "Nový provozní řád nebo aktualizace",
     features: [
       { title: "Zahájení provozu", text: "Připravíme provozní řád podle technologie a podmínek provozu zdroje." },
-      { title: "Úprava zařízení", text: "U změny filtrace, výkonu nebo paliva vyjdeme ze stávajícího řádu a popisu úprav." },
+      { title: "Úprava zařízení", text: "Po výměně filtru porovnáme dosavadní pokyny pro obsluhu s dokumentací nového zařízení a upravíme provozní řád." },
       { title: "Po změně povolení", text: "Projdeme podmínky rozhodnutí a zapracujeme je do pokynů pro obsluhu." },
     ],
   },
@@ -33,7 +33,7 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     features: [
       { title: "Příjem a skladování", text: "Ukážeme, kde v bezpečnostním listu najít podmínky skladování konkrétní směsi." },
       { title: "Označování obalů", text: "Probereme, které údaje na obalu zkontrolovat při používání přípravku." },
-      { title: "Práce ve výrobě", text: "Podle činností účastníků vybereme příklady z výroby, skladu nebo laboratoře." },
+      { title: "Práce ve výrobě", text: "Pro skladníky probereme příjem a ukládání směsí, pro obsluhu linky práci s konkrétními přípravky." },
     ],
   },
   "chemicke-latky": {
@@ -63,15 +63,15 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
   "modelove-vypocty": {
     heading: "Výpočty pro porovnání variant",
     features: [
-      { title: "Technologie a umístění", text: "Porovnáme varianty zdrojů, jejich umístění a provozní režim podle zadání projektu." },
-      { title: "Imise nebo hluk", text: "Zpracujeme výpočet pro ovzduší či hluk. Rozsah vymezíme podle účelu navazující studie." },
+      { title: "Technologie a umístění", text: "Při návrhu haly můžeme porovnat dvě polohy výduchu nebo dvě trasy nákladních aut. Výpočet pomůže vybrat variantu pro další projektování." },
+      { title: "Imise nebo hluk", text: "U výduchu spočítáme příspěvek ke koncentracím látek v okolí. U příjezdové cesty porovnáme hluk u nejbližších domů." },
       { title: "Výpočtový podklad", text: "Předáme výsledky a variantní srovnání pro rozptylovou studii, hlukovou studii nebo další posouzení." },
     ],
   },
   "imisni-dopady": {
     heading: "Společné posouzení ovzduší a hluku",
     features: [
-      { title: "Jeden investiční záměr", text: "Posoudíme souběžný vliv záměru na kvalitu ovzduší a hluk v okolí." },
+      { title: "Jeden investiční záměr", text: "Při rozšíření výroby spočítáme, kolik k dosavadnímu znečištění v okolí přidá provoz a doprava. Současně vyhodnotíme hluk." },
       { title: "Sjednocené vstupy", text: "Sladíme údaje o technologiích, dopravě a provozním režimu. Podle zadání porovnáme varianty." },
       { title: "Souhrn pro investora", text: "Propojíme výsledky posouzení a doporučení opatření jako podklad pro projektanta, EIA nebo úřad." },
     ],
@@ -80,14 +80,14 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     heading: "Akustické posouzení technologií v objektech",
     features: [
       { title: "Strojovny a technická zařízení", text: "Posoudíme hluk VZT, strojovny nebo technologie v budově při stavební úpravě či změně užívání." },
-      { title: "Návrh odhlučnění", text: "Navážeme na dostupné měření nebo akustický výpočet. Navrhneme opatření podle skutečného provozu." },
+      { title: "Návrh odhlučnění", text: "Pokud zařízení už běží, vyjdeme z měření. Před instalací můžeme posoudit návrh výpočtem." },
       { title: "Akustický posudek", text: "Připravíme vyhodnocení a doporučení pro stavební řízení, kolaudaci nebo požadavek KHS." },
     ],
   },
   "eia-oznameni-zameru": {
     heading: "Zpracování oznámení záměru",
     features: [
-      { title: "Popis záměru a provozu", text: "Zpracujeme oznámení EIA z projektových a provozních údajů k plánované investici nebo její změně." },
+      { title: "Popis záměru a provozu", text: "Máte zatím jen návrh rozšíření výroby? Projdeme s Vámi místo, kapacitu a změny dopravy. Upřesníme, které podklady k oznámení chybějí." },
       { title: "Koordinace odborných příloh", text: "Sladíme údaje pro ovzduší, hluk a dopravu, aby přílohy vycházely ze stejného zadání." },
       { title: "Oznámení a jeho doplnění", text: "Předáme oznámení s odbornými podklady. Podle zadání doplníme dokumentaci po připomínkách úřadu." },
     ],
@@ -97,7 +97,7 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     features: [
       { title: "Zadání pro zjišťovací řízení", text: "Připravíme dílčí odborné podklady pro investora nebo zpracovatele oznámení záměru." },
       { title: "Měření a studie", text: "Zajistíme technické vstupy pro emise, rozptyl a hluk podle zadání EIA." },
-      { title: "Sladění podkladů", text: "Propojíme údaje z projektu a provozu. Doplníme podklady podle připomínek ve fázi zjišťování." },
+      { title: "Sladění podkladů", text: "Pokud přišla výzva k doplnění, projdeme její znění a navážeme na už podané oznámení." },
     ],
   },
   "technicke-prilohy": {
@@ -105,7 +105,7 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     features: [
       { title: "Podle zadání projektanta", text: "Připravíme environmentální podklady pro projektovou přípravu nebo studii proveditelnosti." },
       { title: "Rozptyl, hluk a emise", text: "Zkoordinujeme měření a studie pro technologie, dopravu a varianty záměru." },
-      { title: "Návaznost na dokumentaci", text: "Sladíme odborné přílohy s projektem a provozními údaji pro investora, projektanta nebo zpracovatele EIA." },
+      { title: "Návaznost na dokumentaci", text: "Projektantovi předáme podle zadání hlukovou či rozptylovou studii, případně protokoly z měření. V přílohách použijeme stejné údaje o provozu." },
     ],
   },
   "eia-posudky-poradenstvi": {
@@ -113,14 +113,14 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     features: [
       { title: "Více agend jednoho provozu", text: "Propojíme EIA, odborný posudek, měření a provozní dokumentaci podle potřeb záměru." },
       { title: "Návaznost dokumentů", text: "Sladíme technické a provozní údaje ve studiích, povoleních a provozních řádech." },
-      { title: "Konkrétní rozsah zakázky", text: "Pro žádost IPPC, povolení provozu nebo hlášení ISPOP zvolíme příslušnou službu a potřebné podklady." },
+      { title: "Konkrétní rozsah zakázky", text: "Máte dopis z úřadu? Podle jeho znění rozlišíme, zda potřebujete doplnit přílohu, upravit provozní řád nebo změnit povolení." },
     ],
   },
   "povoleni-provozu": {
     heading: "Žádost o povolení provozu zdroje",
     features: [
       { title: "Nový zdroj nebo změna", text: "Zpracujeme žádost o vydání nebo změnu povolení provozu podle technologie a provozního režimu." },
-      { title: "Odborné podklady", text: "Zkoordinujeme potřebné měření emisí, odborný posudek a provozní řád." },
+      { title: "Odborné podklady", text: "Projdeme stávající rozhodnutí a dokumentaci zařízení. Určíme, které výsledky měření lze využít a jaké přílohy bude potřeba doplnit." },
       { title: "Podání za provozovatele", text: "Za Vás zajistíme podání a doplnění žádosti v dohodnutém rozsahu. Povolení vydává příslušný úřad." },
     ],
   },

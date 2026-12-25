@@ -57,7 +57,7 @@ Měření pomáhá určit inhalační expozici při práci a posoudit ji vůči 
 
 Při [posouzení chemických látek v provozu](/sluzby/chemicke-latky/) prověříme dostupnou dokumentaci a souvislosti s prací zaměstnanců. Pokud je potřeba ověřit expozici, navrhneme [měření pracovního prostředí](/sluzby/pracovni-prostredi/). Pro první kontakt stačí popis činnosti a bezpečnostní listy používaných výrobků. Související povinnosti: [Skladování chemikálií: povinnosti firmy](/poradna/skladovani-chemickych-latek-smesi-kontrola/).
 
-[Posoudit chemické látky na pracovišti](/kontakt/?service=Chemick%C3%A9%20l%C3%A1tky%20v%20provozu#poptavkovy-formular).
+[Posoudit chemické látky na pracovišti](/kontakt/?service=Chemick%C3%A9%20l%C3%A1tky%20v%20provozu&message=Pot%C5%99ebujeme%20prov%C4%9B%C5%99it%20pou%C5%BE%C3%ADv%C3%A1n%C3%AD%20chemick%C3%BDch%20l%C3%A1tek%20na%20pracovi%C5%A1ti.%20P%C5%99%C3%ADpravky%20a%20zp%C5%AFsob%20pou%C5%BEit%C3%AD%3A#poptavkovy-formular).
 
 ## Zdroje
 

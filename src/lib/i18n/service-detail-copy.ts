@@ -26,7 +26,7 @@ const copy = {
     scopeAndOutputs: "Umfang und Ergebnisse", preparation: "Unterlagen und Vorbereitung",
     situations: "Typische Situationen", faq: "Häufige Fragen", allFaq: "Weitere Fragen und Antworten",
     related: "Weitere Leistungen und Fachartikel", moreRelated: "Weitere Links",
-    response: "Antwort innerhalb von 24 Std.", responseFull: "Wir antworten auf Anfragen innerhalb von 24 Stunden.",
+    response: "Schriftliche Antwort in 24 Std.", responseFull: "Wir antworten innerhalb von 24 Stunden. Auf Deutsch kommunizieren wir schriftlich.",
     inquiry: "Anfrage senden", lab: "Akkreditiertes Labor Nr. 1599",
     measurement: "Messungen", studies: "Studien und Berechnungen", docsCategory: "Dokumentation und Genehmigungen",
     noiseHint: "Für geplante Gebäude oder Anlagen", noiseLink: "Lärmstudien und Berechnungen",

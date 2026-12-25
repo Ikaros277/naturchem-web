@@ -21,8 +21,8 @@ function subscribe(refresh: () => void) {
 }
 
 const today = () => czechGuideDate(new Date());
-export function useAirGuideDate() {
-  return useSyncExternalStore(subscribe, today, () => "");
+export function useAirGuideDate(initialDate = "") {
+  return useSyncExternalStore(subscribe, today, () => initialDate);
 }
 
 // Keep old links useful without extending the validity of the classification

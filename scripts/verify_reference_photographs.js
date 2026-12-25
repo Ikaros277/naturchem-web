@@ -85,6 +85,7 @@ async function main() {
   assert.equal((html.match(/loading="lazy"/g) || []).length, count);
   assert.equal((html.match(/fetchPriority="low"/g) || []).length, count);
   assert.equal((html.match(/data-reference-context=/g) || []).length, regionalCases.size);
+  assert.equal(html.split('href="/jihocesky-kraj/"').length - 1, regionalCases.size);
   for (const [id, year] of regionalCases) {
     const card = html.match(new RegExp('<article[^>]*id="reference-' + id + '"[\\s\\S]*?</article>'))?.[0];
     assert.ok(card, "Existing case anchor stays stable");
@@ -154,6 +155,8 @@ async function main() {
     const localHtml = renderToStaticMarkup(React.createElement(ReferencePhotoShowcase, { examplesById: localized, locale }));
     assert.equal(localHtml.split("data-photographic-reference=").length - 1, 9);
     assert.ok(localHtml.includes('href="/' + locale + '/kontakt/'));
+    assert.equal(localHtml.split('href="/' + locale + '/jihocesky-kraj/"').length - 1, regionalCases.size);
+    assert.ok(!localHtml.includes('href="/jihocesky-kraj/"'));
     assert.doesNotMatch(localHtml, /Průběh a výstup|O službě|Poptat podobnou|Jihočeský kraj|Fotografické reference/);
   }
   assert.ok(page.indexOf('id="zakaznici"') > page.indexOf("<ReferencePhotoShowcase"), "Czech visitors see the reviewed cases before the customer-logo directory");

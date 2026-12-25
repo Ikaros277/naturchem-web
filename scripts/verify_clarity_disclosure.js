@@ -49,13 +49,13 @@ try {
     win.sessionStorage = { removeItem() {} };
     global.window = win;
     global.document = { cookie: "" };
-    function renderBanner(locale, mode = "banner", selections = [false, false, false]) {
+    function renderBanner(locale, mode = "banner", selections = [false, false, false], visible = true, pathname = "/kontakt/") {
       let index = 0;
-      const state = [true, mode, ...selections];
+      const state = [visible, mode, ...selections];
       const fixtureLoader = require("./lib/load-typescript")({
         react: { useState: () => [state[index++], () => {}], useEffect() {} },
         "@/lib/i18n/locale-context": { useLocale: () => locale, useTranslations: ns => messages[locale][ns] },
-        "@/lib/i18n/locale-link": { LocaleLink: "a" }
+        "@/lib/i18n/locale-link": { LocaleLink: "a", useLocalizedPathname: () => pathname }
       });
       const { CookieConsentBanner } = fixtureLoader(path.join(root, "src/components/CookieConsentBanner.tsx"));
       return CookieConsentBanner();
@@ -73,6 +73,13 @@ try {
     function flags(record) { return [record.statistics, record.marketing, record.clarity]; }
     for (const locale of ["cs", "en", "de"]) {
       stored = null;
+      const early = renderBanner(locale, "banner", undefined, null);
+      assert.equal(early.props["data-initial"], "");
+      assert.equal(renderBanner(locale, "banner", undefined, null, "/"), null);
+      assert.equal(renderBanner(locale, "banner", undefined, null, "/nastroje/pruvodce").props["data-initial"], "");
+      assert.equal(descendants(early).filter(node => node.type === "button").length, 3);
+      assert.equal(renderBanner(locale, "banner", undefined, false), null);
+      assert.equal(stored, null, "Early paint never persists a choice");
       const settings = renderBanner(locale, "settings");
       const claritySwitch = descendants(settings).find(node => node.props?.id === "cookie-clarity");
       assert.equal(claritySwitch.props.checked, false, locale + ": no preselection");

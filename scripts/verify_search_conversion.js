@@ -248,7 +248,7 @@ async function main() {
   }
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/page-content-revisions.ts"), "utf8").includes("Date.now"));
   if (process.argv.includes("--rendered")) {
-    const emissionsTitles = { cs: "Autorizované měření emisí", en: "Emission measurements", de: "Emissionsmessungen" };
+    const emissionsTitles = { cs: "Autorizované měření emisí", en: "Stack emission measurements in Czechia", de: "Emissionsmessungen in Tschechien" };
     const emissionsPath = "/sluzby/mereni-emisi";
     for (const [locale, title] of Object.entries(emissionsTitles)) {
       const html = fs.readFileSync(path.join(root, ".next/server/app", locale, "sluzby/mereni-emisi.html"), "utf8");

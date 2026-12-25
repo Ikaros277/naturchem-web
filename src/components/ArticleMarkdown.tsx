@@ -71,9 +71,14 @@ function isCompactComparison(node: Element | undefined) {
 /** Attach visual labels before React renders cells. Keep full, numeric matrices scrollable. */
 function labelTables() {
   function visit(parent: Element | import("hast").Root) {
+    let heading: string | undefined;
     for (const element of parent.children) {
       if (element.type !== "element") continue;
+      if (/^h[1-6]$/.test(element.tagName)) {
+        heading = typeof element.properties.id === "string" ? element.properties.id : undefined;
+      }
       if (element.tagName !== "table") { visit(element); continue; }
+      if (heading && !childElements(element, "caption").length) element.properties.ariaLabelledBy = heading;
       const header = childElements(childElements(element, "thead")[0], "tr")[0];
       const labels = childElements(header, "th").map(cell => textContent(cell).trim());
       const rows = childElements(childElements(element, "tbody")[0], "tr").map(row => childElements(row, "td"));
@@ -150,7 +155,7 @@ function articleMarkdownComponents(locale: Locale, aliases: () => ReadonlyMap<st
             aria-label={compact ? undefined : articleReadingCopy[locale].table}
             tabIndex={compact ? undefined : 0}
           >
-            <table>{children}</table>
+            <table aria-labelledby={typeof node?.properties.ariaLabelledBy === "string" ? node.properties.ariaLabelledBy : undefined}>{children}</table>
           </div>
         </div>
       );

@@ -9,12 +9,12 @@ export const companyStats: ReadonlyArray<{
   icon: ServiceIconKey;
 }> = [
   {
-    value: "14,000+",
+    value: "14.000+",
     label: "Projekte",
     icon: "process-vystup"
   },
   {
-    value: "7,000+",
+    value: "7.000+",
     label: "Messungen",
     icon: "emise"
   },
@@ -25,7 +25,7 @@ export const companyStats: ReadonlyArray<{
   },
   {
     value: "36 Jahre",
-    label: "der Erfahrung",
+    label: "Erfahrung",
     icon: "process-posouzeni"
   }
 ];
@@ -44,7 +44,7 @@ export const practiceFromRecordsTitle = "Erfahrung durch abgeschlossene Projekte
 
 export const practiceFromRecordsParagraphs = [
   "Wir bauen auf Langzeitaufzeichnungen von Projekten, Vor-Ort-Messungen und Protokollausgaben. Langfristig arbeiten wir für Kunden aus Industrie, Energie, Landwirtschaft, Kommunen und der öffentlichen Hand.",
-  "Am häufigsten befassen wir uns mit Emissionsmessungen, Arbeitsplatzumgebungen, Lärm-, Ausbreitungs- und Lärmstudien, Gutachten, Betriebsvorschriften, UVP-Dokumentation, ISPOP, Betriebsaufzeichnungen und der Überprüfung von Emissionsdaten.",
+  "Am häufigsten befassen wir uns mit Emissionsmessungen, Arbeitsplatzumgebungen, Schallgutachten und Ausbreitungsrechnungen, Gutachten, Betriebsvorschriften, UVP-Dokumentation, ISPOP, Betriebsaufzeichnungen und der Überprüfung von Emissionsdaten.",
   "Deshalb betrachten wir ein Projekt nicht isoliert als einzelne Messung, sondern im Kontext des Zwecks des Ergebnisses — für Betreiber, Planer, Investoren, KHS, ČIŽP, Kreisbehörde, Baugenehmigung oder UVP."
 ] as const;
 

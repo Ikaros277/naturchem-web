@@ -38,7 +38,7 @@ Pokud povolení stanoví jako parametr tlakový rozdíl na filtru, domluvte s do
 
 Starší rozhodnutí může vyžadovat změnu. Odborné posouzení pomůže určit, zda je navržený parametr pro danou technologii vhodný a zda je dostupné potřebné sledování. Změnu závazných podmínek řeší příslušný úřad.
 
-Připravíme [odborný posudek](/sluzby/odborne-posudky/) a podklady pro úpravu povolení či provozního řádu. [Pro konzultaci nám pošlete popis technologie a aktuální povolení](/kontakt/).
+Připravíme [odborný posudek](/sluzby/odborne-posudky/) a podklady pro úpravu povolení či provozního řádu. [Pro konzultaci nám pošlete popis technologie a aktuální povolení](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20prov%C4%9B%C5%99it%20sledov%C3%A1n%C3%AD%20provozn%C3%ADho%20parametru.%20Technologie%20a%20provozovna%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

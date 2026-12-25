@@ -45,7 +45,7 @@ U stížností na prach bývá příčina také na manipulačních plochách a p
 
 Pro prvotní posouzení je užitečný popis činnosti, kapacita, situace areálu, pracovní doba a současná rozhodnutí úřadů. Z nich lze určit potřebný rozsah odborných podkladů.
 
-Zpracujeme [hlukovou studii](/sluzby/hlukove-studie/), [rozptylovou studii](/sluzby/rozptylove-studie/) a [oznámení záměru EIA](/sluzby/eia-oznameni-zameru/). Pošlete nám popis zamýšleného nebo stávajícího provozu.
+Zpracujeme [hlukovou studii](/sluzby/hlukove-studie/), [rozptylovou studii](/sluzby/rozptylove-studie/) a [oznámení záměru EIA](/sluzby/eia-oznameni-zameru/). [Pošlete nám popis zamýšleného nebo stávajícího provozu](/kontakt/?service=Imisn%C3%AD%20a%20hlukov%C3%A9%20dopady%20z%C3%A1m%C4%9Br%C5%AF&message=Pot%C5%99ebujeme%20posoudit%20vliv%20recykla%C4%8Dn%C3%ADho%20st%C5%99ediska%20na%20okol%C3%AD.%20Obec%2C%20druh%20provozu%20a%20pl%C3%A1novan%C3%A1%20zm%C4%9Bna%3A#poptavkovy-formular).
 
 ### Právní podklady
 

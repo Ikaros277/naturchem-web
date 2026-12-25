@@ -49,7 +49,7 @@ Vhodným podkladem je proto platné rozhodnutí se všemi změnami a stručné p
 
 Změna může vyžadovat také aktualizaci provozního řádu, posouzení vlivu na okolní ovzduší nebo úpravu rozsahu měření. Jednotlivé podklady připravujeme společně, aby odpovídaly stejnému technickému řešení.
 
-Zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a posoudíme návaznost na [rozptylovou studii](/sluzby/rozptylove-studie/). [Pošlete nám popis připravované změny](/kontakt/).
+Zpracujeme [odborný posudek](/sluzby/odborne-posudky/) a posoudíme návaznost na [rozptylovou studii](/sluzby/rozptylove-studie/). [Pošlete nám popis připravované změny](/kontakt/?service=Odborn%C3%A9%20posudky&message=%C5%98e%C5%A1%C3%ADme%20odborn%C3%BD%20posudek%20ke%20zm%C4%9Bn%C4%9B%20zdroje.%20M%C3%ADsto%20a%20p%C5%99ipravovan%C3%A1%20zm%C4%9Bna%3A#poptavkovy-formular).
 
 ### Právní podklady
 

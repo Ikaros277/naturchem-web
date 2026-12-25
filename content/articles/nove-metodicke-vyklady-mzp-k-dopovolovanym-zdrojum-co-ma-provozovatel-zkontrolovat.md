@@ -48,7 +48,7 @@ Odborný posudek a rozptylová studie mají odlišný účel a odlišné podmín
 
 Při přípravě žádosti posoudíme konkrétní řízení, předchozí povolení a plánovaný stav. U prašných činností se řeší také provozní opatření, například zakrytí materiálu, skrápění nebo čistota komunikací.
 
-Zajistíme [odborné posudky](/sluzby/odborne-posudky/) a navazující dokumentaci. [Pošlete nám stávající rozhodnutí a popis provozu](/kontakt/).
+Zajistíme [odborné posudky](/sluzby/odborne-posudky/) a navazující dokumentaci. [Pošlete nám stávající rozhodnutí a popis provozu](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=Pot%C5%99ebujeme%20prov%C4%9B%C5%99it%20podklady%20k%20povolen%C3%AD.%20Provozovna%20a%20zdroj%3A#poptavkovy-formular).
 
 **Máte existující deponii, kterou novela nově zařadila pod kód 12.1?** Pokud pro ni potřebujete první povolení provozu, podle sdělení MŽP se předkládá odborný posudek. U již provozovaného zdroje, který byl nově zařazen bez změny jeho kapacity a vlivů, MŽP vykládá § 11 odst. 8 tak, že pro toto řízení není třeba rozptylová studie. Odlišně se posuzuje nový záměr nebo rozšíření. U plochy již zahrnuté v povolení nejdřív porovnejte jeho výrok a podmínky se skutečnou činností.
 

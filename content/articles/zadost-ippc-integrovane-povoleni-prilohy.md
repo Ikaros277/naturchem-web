@@ -56,7 +56,7 @@ Při přípravě koordinujeme technické podklady, studie a návrh podmínek s p
 
 ## Příprava a zastupování
 
-Zpracujeme [žádost o integrované povolení](/sluzby/ippc-integrovana-povoleni/) včetně odborných podkladů. Po dohodě žádost také podáme a budeme Vás při řízení zastupovat. Pro začátek nám stačí popis zařízení, údaje o kapacitě a dostupná povolení. [Napište nám, jaký záměr připravujete](/kontakt/).
+Zpracujeme [žádost o integrované povolení](/sluzby/ippc-integrovana-povoleni/) včetně odborných podkladů. Po dohodě žádost také podáme a budeme Vás při řízení zastupovat. Pro začátek nám stačí popis zařízení, údaje o kapacitě a dostupná povolení. [Napište nám, jaký záměr připravujete](/kontakt/?service=IPPC%20a%20integrovan%C3%A1%20povolen%C3%AD&message=Popt%C3%A1v%C3%A1me%20p%C5%99%C3%ADpravu%20%C5%BE%C3%A1dosti%20o%20integrovan%C3%A9%20povolen%C3%AD.%20Za%C5%99%C3%ADzen%C3%AD%20a%20z%C3%A1m%C4%9Br%3A#poptavkovy-formular).
 
 *Úvodní fotografie je ilustrační snímek průmyslového areálu z fototéky NATURCHEM.*
 

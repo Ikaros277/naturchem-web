@@ -44,6 +44,21 @@ try {
     gtag: (...args) => events.push(args)
   };
   const gtag = global.window.gtag;
+  const { contactPageContext } = load(path.join(root, "src/lib/gtag.ts"));
+  const priorDocument = global.document;
+  try {
+    global.document = { referrer: "https://www.naturchem.cz/kontakt/?message=synthetic-secret" };
+    for (const prefix of ["", "/de", "/en"]) {
+      const base = "https://www.naturchem.cz" + prefix + "/kontakt/";
+      global.window.location = { href: base + "?message=synthetic-secret&service=GHG&utm_source=fixture#poptavkovy-formular" };
+      assert.deepEqual(contactPageContext(), { page_location: base + "?utm_source=fixture", page_referrer: "https://www.naturchem.cz/kontakt/" });
+      assert.ok(global.window.location.href.includes("synthetic-secret"), "Never rewrite the customer's prefill");
+    }
+  } finally {
+    delete global.window.location;
+    if (priorDocument === undefined) delete global.document;
+    else global.document = priorDocument;
+  }
 
   emit();
   assert.equal(events.length, 0, "The consent-bootstrap gtag queue is not a consent choice");

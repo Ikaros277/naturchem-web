@@ -10,16 +10,16 @@ import {
   type CookieConsentRecord
 } from "@/lib/cookie-consent";
 import { useLocale, useTranslations } from "@/lib/i18n/locale-context";
-import { LocaleLink } from "@/lib/i18n/locale-link";
+import { LocaleLink, useLocalizedPathname } from "@/lib/i18n/locale-link";
 import { legalPaths } from "@/lib/legal";
 import { getClarityPilotId } from "@/lib/clarity-config";
 
 type PanelMode = "banner" | "settings";
 
 const clarityCopy = {
-  cs: { label: "Analýza používání webu (Microsoft Clarity)", detail: "Vytváří mapy kliknutí a rekonstrukci používání vybraných veřejných stránek. Formuláře nesnímáme. Podrobnosti jsou v zásadách soukromí.", manage: "Volba „Přijmout vše“ povolí také Microsoft Clarity: mapy kliknutí a rekonstrukci návštěvy vybraných veřejných stránek, bez formulářů. Jednotlivé účely můžete zvolit v nastavení." },
-  en: { label: "Website interaction analysis (Microsoft Clarity)", detail: "Creates click heatmaps and reconstructs visits to selected public pages. Forms are excluded. See our privacy policy for details.", manage: "“Accept all” also enables Microsoft Clarity: click heatmaps and visit reconstruction on selected public pages, excluding forms. You can choose individual purposes in settings." },
-  de: { label: "Analyse der Websitenutzung (Microsoft Clarity)", detail: "Erstellt Klick-Heatmaps und rekonstruiert Besuche ausgewählter öffentlicher Seiten. Formulare sind ausgeschlossen. Einzelheiten finden Sie in der Datenschutzerklärung.", manage: "„Alle akzeptieren“ erlaubt auch Microsoft Clarity: Klick-Heatmaps und eine Rekonstruktion des Besuchs ausgewählter öffentlicher Seiten, ohne Formulare. Einzelne Zwecke können Sie in den Einstellungen auswählen." }
+  cs: { label: "Analýza používání webu (Microsoft Clarity)", detail: "Vytváří mapy kliknutí a rekonstrukci používání vybraných veřejných stránek. Formuláře nesnímáme. Podrobnosti jsou v zásadách soukromí.", manage: "„Přijmout vše“ zapne i Microsoft Clarity: mapy kliknutí a rekonstrukci návštěv vybraných veřejných stránek bez formulářů. Účely lze vybrat v nastavení." },
+  en: { label: "Website interaction analysis (Microsoft Clarity)", detail: "Creates click heatmaps and reconstructs visits to selected public pages. Forms are excluded. See our privacy policy for details.", manage: "“Accept all” enables Microsoft Clarity click maps and visit replays on selected public pages, excluding forms. Choose purposes in settings." },
+  de: { label: "Analyse der Websitenutzung (Microsoft Clarity)", detail: "Erstellt Klick-Heatmaps und rekonstruiert Besuche ausgewählter öffentlicher Seiten. Formulare sind ausgeschlossen. Einzelheiten finden Sie in der Datenschutzerklärung.", manage: "„Alle akzeptieren“ aktiviert auch Microsoft Clarity: Klickkarten und Sitzungswiedergaben auf ausgewählten öffentlichen Seiten ohne Formulare. Zwecke sind einzeln wählbar." }
 };
 
 function CookieToggle({
@@ -58,7 +58,9 @@ export function CookieConsentBanner() {
   const t = useTranslations("cookies");
   const behavior = clarityCopy[useLocale()];
   const showClarity = Boolean(getClarityPilotId());
-  const [visible, setVisible] = useState(false);
+  const path = useLocalizedPathname().replace(/\/$/, "");
+  const paintEarly = path === "/kontakt" || path === "/nastroje/pruvodce";
+  const [visible, setVisible] = useState<boolean | null>(null);
   const [mode, setMode] = useState<PanelMode>("banner");
   const [statistics, setStatistics] = useState(false);
   const [marketing, setMarketing] = useState(false);
@@ -67,6 +69,7 @@ export function CookieConsentBanner() {
   useEffect(() => {
     const existing = readCookieConsent();
     if (existing) {
+      setVisible(false);
       setStatistics(existing.statistics);
       setMarketing(existing.marketing);
       setClarity(existing.clarity === true);
@@ -110,10 +113,10 @@ export function CookieConsentBanner() {
     persist({ statistics, marketing, ...(showClarity ? { clarity } : {}) });
   }
 
-  if (!visible) return null;
+  if (visible === false || (visible === null && !paintEarly)) return null;
 
   return (
-    <div className="cookie-consent-root" role="dialog" aria-modal="false" aria-labelledby="cookie-consent-title">
+    <div className="cookie-consent-root" data-initial={visible === null ? "" : undefined} role="dialog" aria-modal="false" aria-labelledby="cookie-consent-title">
       <div className={mode === "banner" ? "cookie-consent-panel cookie-consent-panel--banner" : "cookie-consent-panel"}>
         <h2 id="cookie-consent-title">{mode === "banner" ? t.bannerTitle : t.settingsTitle}</h2>
 

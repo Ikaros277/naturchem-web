@@ -72,7 +72,7 @@ Firma, která přidává noční směnu, nemění denní emise na výduchu, a p�
 
 ## Podklady k posouzení
 
-Pošlete nám popis změny, platné povolení se všemi změnami, poslední rozptylovou studii, situační výkres s výduchy a okolní zástavbou a údaje o provozní době. Podle nich určíme, zda stačí vysvětlení k původní studii, nebo je nutné výpočet aktualizovat. Zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) i [odborný posudek](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/).
+Pošlete nám popis změny, platné povolení se všemi změnami, poslední rozptylovou studii, situační výkres s výduchy a okolní zástavbou a údaje o provozní době. Podle nich určíme, zda stačí vysvětlení k původní studii, nebo je nutné výpočet aktualizovat. Zpracujeme [rozptylovou studii](/sluzby/rozptylove-studie/) i [odborný posudek](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/?service=Rozptylov%C3%A9%20studie&message=Pot%C5%99ebujeme%20posoudit%20rozsah%20rozptylov%C3%A9%20studie.%20M%C3%ADsto%20a%20zm%C4%9Bna%20provozu%3A#poptavkovy-formular).
 
 ### Právní podklady
 

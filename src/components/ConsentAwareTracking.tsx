@@ -5,6 +5,7 @@ import Script from "next/script";
 
 import { useCookieConsentState } from "@/components/CookieConsentBanner";
 import { applyGoogleConsentMode } from "@/lib/google-consent-mode";
+import { contactPageContext } from "@/lib/gtag";
 import { getClarityPilotId, mountClarityPilot } from "@/lib/clarity-pilot";
 
 const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
@@ -21,11 +22,12 @@ function GoogleTagScripts() {
   if (!primaryId) return null;
 
   const configLines: string[] = [];
+  const context = JSON.stringify(contactPageContext()).replace(/</g, "\\u003c");
   if (gaId) {
-    configLines.push(`gtag('config', '${gaId}', { anonymize_ip: true });`);
+    configLines.push(`gtag('config', '${gaId}', { anonymize_ip: true, ...${context} });`);
   }
   if (googleAdsId) {
-    configLines.push(`gtag('config', '${googleAdsId}');`);
+    configLines.push(`gtag('config', '${googleAdsId}', ${context});`);
   }
 
   return (

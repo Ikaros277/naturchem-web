@@ -127,7 +127,7 @@ export default async function Home({ params }: Props) {
             </aside>
           ) : (
             <a className={styles.textLink} href={link("/jihocesky-kraj")}>
-              {locale === "de" ? "Messungen und Studien in Südböhmen" : "Measurements and studies in South Bohemia"}
+              {locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich" : "Measurements and studies in South Bohemia"}
             </a>
           )}
         </div>

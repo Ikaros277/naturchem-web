@@ -61,7 +61,7 @@ Od 1. ledna 2028 se u vyjmenovaných zdrojů kódu 4.13 snižuje emisní limit p
 
 V lednu porovnejte seznam zdrojů a platná rozhodnutí se skutečným provozem. Během ledna a února uzavřete evidenci za rok 2026 a připravte podklady k případné změně povolení. Pokud se Vás březnová lhůta týká, doporučujeme podat žádost už v únoru. SPE a poplatkové přiznání podejte do 31. března, pokud Vám příslušná povinnost vznikla. Dubnové měření v příkladu výše je součástí plánu konkrétního provozu. Vlastní termín určete podle požadavků pro Váš zdroj.
 
-Pošlete nám seznam zdrojů a platná rozhodnutí. Sestavíme plán na Váš areál a navážeme [měřením emisí](/sluzby/mereni-emisi/), [ISPOP a evidencí](/sluzby/ispop/) nebo [odbornými podklady](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/).
+Pošlete nám seznam zdrojů a platná rozhodnutí. Sestavíme plán na Váš areál a navážeme [měřením emisí](/sluzby/mereni-emisi/), [ISPOP a evidencí](/sluzby/ispop/) nebo [odbornými podklady](/sluzby/odborne-posudky/). [Kontaktujte nás](/kontakt/?category=nevim&message=Pot%C5%99ebujeme%20pl%C3%A1n%20m%C4%9B%C5%99en%C3%AD%20a%20hl%C3%A1%C5%A1en%C3%AD%20pro%20rok%202027.%20Provozovna%20a%20zdroje%3A#poptavkovy-formular).
 
 ### Právní a metodické podklady
 

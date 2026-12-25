@@ -2,6 +2,9 @@
 export type ServiceQuoteGuide = { href: string; label: string };
 
 export type ServiceInquiryIntent = {
+  /** Broad topics can match unrelated articles. Keep direct offers editorially selected. */
+  articleSlugs?: readonly string[];
+  contactService?: import("@/lib/contact-services").ContactServiceOption;
   contactMessage: string;
   articlePrompt: string;
   quoteBasis?: string;
@@ -22,7 +25,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Celkové vibrace", text: "U řidiče vysokozdvižného vozíku nebo nakladače měříme vibrace na sedadle při obvyklé jízdě a manipulaci s nákladem." },
       { title: "Protokol pro kategorizaci prací", text: "Předáme výsledky a vyhodnocení vibrací pro pracovní pozice v dohodnutém rozsahu." },
     ],
-    quoteBasis: "Cenu určíme podle počtu strojů, pracovních činností a měřených pozic. Uveďte také dobu práce se stroji.",
+    quoteBasis: "U řidiče nás zajímá vozidlo a typická trasa, u brusiče nářadí a doba práce s ním. Podle popisu směny vybereme měřené pozice a připravíme cenu.",
     contactMessage: "Poptávám měření vibrací. Stroje nebo vozidla, pracovní činnosti a doba práce: ",
     articlePrompt: "Pro nabídku měření vibrací napište typy strojů nebo vozidel, pracovní činnosti a dobu práce s nimi.",
   },
@@ -33,7 +36,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Denní osvětlení", text: "Porovnáme varianty oken a světlíků. V půdorysu uvidíte, kam denní světlo dosáhne a kde má smysl doplnit ho svítidly." },
       { title: "Venkovní a rušivé světlo", text: "U rampy nebo parkoviště porovnáme sklon a clonění svítidel. Ukážeme, jak se změna projeví na ploše i u oken sousedních domů." },
     ],
-    quoteBasis: "Cenu stanovíme podle počtu prostorů a variant. Pro první domluvu stačí stručně popsat záměr.",
+    quoteBasis: "Příklad zadání: Ve skladu přibudou vysoké regály. Ze situace svítidel a nového půdorysu porovnáme osvětlení uliček před úpravou a po ní.",
     contactMessage: "Poptávám výpočet osvětlení. Místo stavby, typ prostoru a co potřebujeme ověřit: ",
     articlePrompt: "Před výběrem svítidel porovnáme varianty podle rozmístění pracovišť.",
   },
@@ -44,7 +47,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Rozsah podle účelu měření", text: "Zohledníme pracovní činnosti, rozmístění pracovišť a zadání pro KHS, kolaudaci nebo interní kontrolu." },
       { title: "Výsledky s vyhodnocením", text: "Předáme protokol s měřicími místy, podmínkami a výsledky. Při nedostatcích doporučíme úpravy osvětlení." },
     ],
-    quoteBasis: "Rozsah a cenu určíme podle počtu prostorů, pracovních míst a typu osvětlení.",
+    quoteBasis: "Před kolaudací nám stačí půdorys a popis práce. Pokud stroje ještě nestojí, využijeme jejich plánované rozmístění.",
     contactMessage: "Poptávám měření osvětlení. Místo, pracovní činnosti a účel měření: ",
     articlePrompt: "Pro nabídku měření osvětlení nám pošlete půdorys, popis práce a případný požadavek KHS.",
   },
@@ -56,7 +59,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Používání chemie v provozu", text: "Zkontrolujeme souvislost bezpečnostního listu s označováním, skladováním a pracovními postupy." },
     ],
     quoteBasis: "Cenu určíme podle počtu produktů, požadované úpravy a dostupnosti údajů o složení.",
-    contactMessage: "Poptávám zpracování nebo revizi bezpečnostního listu. Produkt, počet listů a dostupné podklady: ",
+    contactMessage: "Potřebujeme vytvořit, upravit nebo zkontrolovat bezpečnostní list. Výrobek a požadovaná služba: ",
     articlePrompt: "Potřebujete nový bezpečnostní list nebo revizi? Uveďte produkt a dostupné podklady ke složení.",
   },
   "ispop": {
@@ -66,8 +69,8 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Zpracování hlášení", text: "Připravíme souhrnnou provozní evidenci nebo další dohodnuté hlášení. Předem vymezíme agendu a ohlašovaný rok." },
       { title: "Podání za provozovatele", text: "Se zmocněním zajistíme podání do ISPOP. K odeslanému hlášení předáme potvrzení podání." },
     ],
-    quoteBasis: "Pro nabídku potřebujeme ohlašovaný rok, agendu a přehled zdrojů. Rozsah podání a zastoupení dohodneme předem.",
-    contactMessage: "Poptávám zpracování a podání hlášení do ISPOP. Agenda, ohlašovaný rok a provozovna: ",
+    quoteBasis: "Napište nám rok a provozovnu. Uveďte, zda chcete hlášení zkontrolovat, připravit nebo také podat. Přihlašovací údaje neposílejte.",
+    contactMessage: "ISPOP – provozovna, ohlašovaný rok a požadovaná služba: ",
     articlePrompt: "Zajistíme zpracování i podání do ISPOP. Napište agendu, ohlašovaný rok a provozovnu; přiložte předchozí hlášení.",
   },
   "ghg-overovani": {
@@ -88,7 +91,7 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Výpočet a varianty", text: "Zvažujete dvě umístění vzduchotechniky? Porovnáme hluk u okolních domů ve dne i v noci a posoudíme případné odhlučnění." },
       { title: "Studie pro povolování", text: "Předáme hlukovou studii s výpočtem a vyhodnocením pro KHS, stavební úřad nebo jako přílohu EIA." },
     ],
-    quoteBasis: "Cena závisí na počtu zdrojů, variantách a rozsahu posouzení okolí.",
+    quoteBasis: "U nové vzduchotechniky záleží i na tom, zda poběží v noci. Pošlete nám umístění a provozní dobu. Navrhneme, které situace porovnat, a vyčíslíme cenu.",
     quoteGuide: {
       href: "/poradna/cena-hlukove-studie-podklady-nabidka/",
       label: "Orientační ceny hlukových studií",
@@ -103,8 +106,8 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
       { title: "Imisní příspěvek záměru", text: "Vypočítáme dopad zdrojů na kvalitu ovzduší v okolí. Podle zadání porovnáme varianty technologie nebo provozu." },
       { title: "Studie pro úřad či EIA", text: "Předáme rozptylovou studii s použitými vstupy, výsledky a vyhodnocením pro požadovaný účel." },
     ],
-    quoteBasis: "Cena závisí na počtu zdrojů, hodnocených látkách a posuzovaných variantách.",
-    contactMessage: "Poptávám zpracování rozptylové studie. Záměr, zdroje emisí, výduchy a účel studie: ",
+    quoteBasis: "Popište místo a plánovaný provoz. Navrhneme rozsah výpočtu a v nabídce oddělíme případný odborný posudek od rozptylové studie.",
+    contactMessage: "Poptávám rozptylovou studii. Místo, záměr a účel studie: ",
     articlePrompt: "Pro nabídku rozptylové studie pošlete situaci, parametry zdrojů a výduchů a dostupné emisní údaje.",
   },
   "ippc-integrovana-povoleni": {
@@ -126,7 +129,39 @@ export function getServiceCommercialIntent(slug: string): ServiceCommercialInten
 
 /** Inquiry context without adding another offer section to the service page. */
 const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
+  "mereni-emisi": {
+    articleSlugs: [
+      "brouseni-kovu-plastu-emisni-limit-2028",
+      "kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox",
+      "merici-misto-na-vyduchu-nejcastejsi-chyby-ktere-zkomplikuji-mereni-emisi",
+      "merici-misto-na-vyduchu-proc-je-dulezite-uz-ve-fazi-projektu",
+      "zalozni-dieselagregat-emise-povoleni-provozni-hodiny"
+    ],
+    contactMessage: "Poptávám měření emisí. Provozovna, zařízení a důvod měření (první, opakované nebo po změně): ",
+    articlePrompt: "Napište nám, kde zdroj provozujete a zda jde o první měření, pravidelnou kontrolu nebo změnu technologie.",
+    quoteBasis: "Stačí nám popis zařízení. Pokud máte povolení nebo starší protokol, můžete je přiložit. Určíme, které látky je třeba měřit.",
+  },
+  "mereni-hluku": {
+    articleSlugs: [],
+    contactMessage: "Potřebuji posoudit hluk. Odkud vychází, kde a kdy je slyšet: ",
+    articlePrompt: "Popište, kde hluk slyšíte a v kterou denní dobu. Podle toho Vám doporučíme další postup.",
+    quoteBasis: "U běžícího provozu rozlišíme hluk na pracovišti a v okolí. U plánované stavby posoudíme, zda pro Váš účel potřebujete hlukovou studii.",
+  },
+  "pracovni-prostredi": {
+    articleSlugs: [],
+    contactMessage: "Poptávám měření pracovního prostředí. Provozovna, pracovní činnost a důvod měření: ",
+    articlePrompt: "Popište práci ve směně. Pokud zavádíte novou profesi nebo měníte technologii, uveďte, co se na pracovišti změní.",
+    quoteBasis: "Pro novou profesi i po změně technologie navrhneme rozsah měření podle práce ve směně. Máte-li požadavek hygieny, stačí ho přiložit.",
+  },
+  "mereni-tepelna-chladova-zatez": {
+    contactService: "Měření tepelné a chladové zátěže",
+    contactMessage: "Potřebuji posoudit práci v teple nebo chladu. Místo, činnost a doba práce ve směně: ",
+    articlePrompt: "Napište nám, jakou práci lidé v teple nebo chladu vykonávají a jak dlouho tam během směny pracují.",
+    quoteBasis: "Popište jednu typickou směnu, například střídání práce u pece a mimo ni. Navrhneme, při kterých činnostech zátěž posoudit.",
+  },
   "eia-posudky-poradenstvi": {
+    articleSlugs: [],
+    contactService: "EIA a oznámení záměru",
     contactMessage: "Potřebujeme sladit více podkladů pro jeden záměr. Místo, současná fáze a požadované dokumenty: ",
     articlePrompt: "Uveďte místo, fázi záměru a podklady, které již máte.",
   },
@@ -140,7 +175,7 @@ const serviceInquiryIntent: Record<string, ServiceInquiryIntent> = {
     articlePrompt: "Potřebujete zpracovat nebo aktualizovat provozní řád? Pošlete popis zdroje, povolení provozu a stávající řád, pokud ho máte.",
   },
   "eia-oznameni-zameru": {
-    contactMessage: "Potřebujeme zpracovat nebo doplnit oznámení záměru EIA. Lokalita, kapacita a dostupná dokumentace: ",
+    contactMessage: "Řešíme EIA. Místo, záměr a co potřebujeme probrat nebo zpracovat: ",
     articlePrompt: "Pro nabídku oznámení EIA pošlete popis záměru, lokalitu, kapacitu a dostupnou projektovou dokumentaci.",
   },
 };

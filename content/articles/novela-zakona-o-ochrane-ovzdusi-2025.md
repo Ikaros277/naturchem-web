@@ -48,7 +48,7 @@ U připravované investice doporučujeme prověřit ochranu ovzduší před obje
 
 ## Posouzení dopadu novely na Váš zdroj
 
-Podle stávajícího povolení a popisu provozu posoudíme, které změny se Vás týkají. Připravíme potřebné [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/) i další dokumentaci. [Kontaktujte nás](/kontakt/).
+Podle stávajícího povolení a popisu provozu posoudíme, které změny se Vás týkají. Připravíme potřebné [odborné posudky](/sluzby/odborne-posudky/), [rozptylové studie](/sluzby/rozptylove-studie/) i další dokumentaci. [Kontaktujte nás](/kontakt/?category=nevim&message=Co%20se%20m%C4%9Bn%C3%AD%20pro%20n%C3%A1%C5%A1%20zdroj%3F%20Druh%20za%C5%99%C3%ADzen%C3%AD%2C%20m%C3%ADsto%20a%20re%C5%BEim%20provozu%3A#poptavkovy-formular).
 
 ### Právní podklady
 

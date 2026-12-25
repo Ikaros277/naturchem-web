@@ -31,7 +31,9 @@ Současně musí hodnotit zdravotní rizika práce. Podle nařízení vlády č.
 | Ochrana zaměstnanců | Omezování expozice a osobní ochranné prostředky |
 | Únik, požár nebo zasažení | První pomoc, hašení a opatření při úniku |
 
-Podrobné pracovní instrukce mají odpovídat Vašemu pracovišti. Údaje z bezpečnostního listu se do nich promítají spolu s hodnocením rizik. Další podklady k chemickým látkám: [Bezpečnostní list: kdy jej firma potřebuje](/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/).
+Podrobné pracovní instrukce mají odpovídat Vašemu pracovišti. Údaje z bezpečnostního listu se do nich promítají spolu s hodnocením rizik.
+
+Dodáváte vlastní směs na trh? Přečtěte si, [kdy k ní potřebujete bezpečnostní list](/poradna/bezpecnostni-list-novy-vyrobek-podklady-revize/). Můžeme Vám ho [vypracovat nebo aktualizovat](/sluzby/bezpecnostni-listy/).
 
 **Kde v listu hledat.** Oddíl 2 uvádí nebezpečnost a prvky označení, oddíl 3 složení v rozsahu bezpečnostního listu. Pro sklad a použití je důležitý oddíl 7; ochranná opatření a expoziční údaje hledejte v oddílu 8. Při úniku porovnejte postup v oddílu 6 s tím, co mají pracovníci skutečně k dispozici. Strukturu upravuje [příloha II REACH ve znění nařízení (EU) 2020/878](https://eur-lex.europa.eu/eli/reg/2020/878/oj).
 

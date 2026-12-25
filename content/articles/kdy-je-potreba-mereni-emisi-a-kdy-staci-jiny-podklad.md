@@ -32,11 +32,11 @@ Pod pojem jednorázové měření spadá i měření pravidelně opakované. Ozn
 
 | Podklad | Jakou otázku řeší |
 | --- | --- |
-| Autorizované měření emisí | Skutečné emise za posouzených provozních podmínek |
+| [Autorizované měření emisí](/sluzby/mereni-emisi/) | Skutečné emise za posouzených provozních podmínek |
 | Výpočet emisí | Stanovení množství způsobem přípustným pro daný účel |
-| Odborný posudek | Posouzení technologie a podmínek ochrany ovzduší v příslušném řízení |
-| Rozptylová studie | Dopad zdroje na kvalitu ovzduší v okolí |
-| Provozní řád | Podmínky a opatření pro provoz, pokud je vyžadován |
+| [Odborný posudek](/sluzby/odborne-posudky/) | Posouzení technologie a podmínek ochrany ovzduší v příslušném řízení |
+| [Rozptylová studie](/sluzby/rozptylove-studie/) | Dopad zdroje na kvalitu ovzduší v okolí |
+| [Provozní řád](/sluzby/provozni-rady/) | Podmínky a opatření pro provoz, pokud je vyžadován |
 
 Posudek nebo studie mohou být potřebné při přípravě záměru. Nenahrazují automaticky předepsané měření provozovaného zdroje.
 
@@ -60,9 +60,9 @@ Chybí-li na výduchu měřicí místo, proberte s měřicí skupinou jeho úpra
 
 ## Termín a ohlášení
 
-U povinného jednorázového měření si s autorizovanou osobou domluvte provozní režim a bezpečný přístup k měřicímu místu. Ověřte také, kdo ve stanovené lhůtě ohlásí termín v ISPOP.
+U povinného jednorázového měření si s [autorizovanou osobou](/autorizovana-osoba-mereni-emisi/) domluvte provozní režim a bezpečný přístup k měřicímu místu. Ověřte také, kdo ve stanovené lhůtě ohlásí termín v ISPOP.
 
-Z povolení a popisu provozu zjistíme, zda pro Váš zdroj připadá v úvahu [měření emisí](/autorizovana-osoba-mereni-emisi/) nebo jiný způsob zjišťování emisí. Potřebné podklady Vám připravíme.
+Pošlete nám povolení a stručný popis provozu. Ověříme, zda máte emise měřit, nebo je u Vašeho zdroje můžete zjišťovat jiným způsobem. Pokud je měření potřeba, navrhneme jeho rozsah a termín.
 
 [Ověřit povinnost měření emisí](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20emis%C3%AD#poptavkovy-formular).
 

@@ -51,7 +51,7 @@ Při nové kabině, jiné peci nebo zvýšení projektované spotřeby se posuzu
 
 Od dodavatele si vyžádejte schéma toku vzduchu z kabiny a pece včetně míst, kde proud odchází ven nebo se vrací do haly. Přiložte projektovanou spotřebu prášku a popis běžného chodu. U přestavby označte, která zařízení zůstanou v provozu. Díky tomu lze odlišit změnu v aplikaci prášku od změny spalovacího režimu nebo vypalování.
 
-NATURCHEM zajistí [podklady pro povolení provozu](/sluzby/povoleni-provozu/), provozní řád a potřebné [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis linky a dostupnou dokumentaci](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=Pr%C3%A1%C5%A1kov%C3%A1%20lakovna.%20M%C3%ADsto%2C%20popis%20linky%20a%20po%C5%BEadavek%3A#poptavkovy-formular).
+Připravíme [podklady pro povolení provozu](/sluzby/povoleni-provozu/), [provozní řád](/sluzby/provozni-rady/) a provedeme potřebné [měření emisí](/sluzby/mereni-emisi/). [Pošlete nám popis linky a dostupnou dokumentaci](/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje&message=Pr%C3%A1%C5%A1kov%C3%A1%20lakovna.%20M%C3%ADsto%2C%20popis%20linky%20a%20po%C5%BEadavek%3A#poptavkovy-formular).
 
 ### Právní podklady
 

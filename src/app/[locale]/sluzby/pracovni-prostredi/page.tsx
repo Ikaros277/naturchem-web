@@ -6,7 +6,7 @@ const czech = {
   faqCategoryId: "pracovni-prostredi",
   title: "Měření pracovního prostředí",
   intro:
-    "Potřebujete aktualizovat **kategorizaci** nebo máte výzvu **KHS**? Změříme hluk, prach, chemické látky, mikroklima, osvětlení (včetně **venkovního umělého osvětlení**) a vibrace v provozu — výstupy pro KHS, kategorizaci prací a BOZP.",
+    "Pro **kategorizaci prací**, BOZP a jednání s **KHS** měříme hluk, vibrace, prach, chemické látky, mikroklima a osvětlení včetně **venkovního umělého osvětlení**.",
   scope: [
     "Změříme hluk, prašnost, **chemické látky**, vibrace, mikroklima a osvětlení podle operací a směnnosti",
     "Posoudíme expozici ve svařovnách, lakovnách, halách i čistých prostorech",

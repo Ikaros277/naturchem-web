@@ -561,8 +561,8 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     faqCategoryId: "pracovni-prostredi",
     faqItems: [
       {
-        q: "Jaké vibrace na pracovišti měříte?",
-        paragraphs: ["Měříme vibrace přenášené na ruce při práci s ručním nářadím. Posuzujeme také celkové vibrace při obsluze strojů, vozidel a manipulační techniky. Vyhodnocení zohledňuje skutečné pracovní operace a dobu expozice."]
+        q: "Kolik stojí měření vibrací na pracovišti?",
+        paragraphs: ["Cenu Vám pošleme po upřesnění rozsahu měření. Napište nám, kde pracoviště je a kdo během směny používá jaké nářadí nebo vozidla. I dva brusiči mohou se stejnou bruskou pracovat různě dlouho. Podle popisu jejich práce navrhneme, u koho a při kterých činnostech budeme měřit."]
       },
       {
         q: "Jak posoudíte práci, při které zaměstnanec střídá nářadí a vozík?",
@@ -576,7 +576,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       }
     ],
     scope: [
-      "Změříme HAV — vibrace na ruce u ručního nářadí a strojů",
+      "Změříme vibrace přenášené na ruce (HAV) při práci s nářadím a stroji",
       "Posoudíme vibrace celého těla u strojů, manipulační techniky a vozidel",
       "Vyhodnotíme expozici podle skutečných operací a směnnosti",
       "Navrhneme střídání práce nebo technické opatření při překročení"

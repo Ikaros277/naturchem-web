@@ -19,7 +19,7 @@ export type ServiceCommercialIntent = ServiceInquiryIntent & {
 
 export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = {
   "mereni-vibraci": {
-    heading: "Měření vibrací při práci",
+    heading: "Měření vibrací pro kategorizaci prací",
     features: [
       { title: "Vibrace přenášené na ruce", text: "Střídá pracovník brusku, vrtačku a utahovák? Podle průběhu směny vybereme nářadí a činnosti pro měření." },
       { title: "Celkové vibrace řidičů VZV a nakladačů", text: "Při měření u řidiče vysokozdvižného vozíku zohledníme jízdu mezi regály, přejezdy po dvoře i manipulaci s nákladem." },

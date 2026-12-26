@@ -5,6 +5,7 @@ import { CaseStudyTileThumb } from "@/components/CaseStudyTileThumb";
 import { LocaleLink } from "@/lib/i18n/locale-link";
 import { useTranslations } from "@/lib/i18n/locale-context";
 import { contactFormHref } from "@/lib/contact-url";
+import { caseMeasurement } from "@/lib/case-measurement";
 import { getCaseStudyById } from "@/lib/case-studies-client";
 import {
   getServiceCategoryFromCaseStudyCategoryId
@@ -134,6 +135,7 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
   };
 
   const activeListing = openId ? caseStudyListings.find((study) => study.id === openId) : undefined;
+  const measurement = activeStudy && activeStudy.id === openId ? caseMeasurement(activeStudy.id, locale) : undefined;
 
   return (
     <div className="case-studies-hub">
@@ -315,8 +317,8 @@ export function CaseStudiesHub({ locale, caseStudyListings, serviceTitles, categ
 
                   <p className="case-study-hub-cta muted">{activeStudy.ctaText}</p>
                   <p className="btn-row case-study-modal-actions">
-                    <LocaleLink href={contactFormHref} className="button" onClick={close}>
-                      {common.requestService}
+                    <LocaleLink href={measurement?.href ?? contactFormHref} className="button" onClick={close}>
+                      {measurement?.action ?? common.requestService}
                     </LocaleLink>
                   </p>
                 </>

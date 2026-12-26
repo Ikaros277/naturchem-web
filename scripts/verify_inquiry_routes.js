@@ -142,9 +142,44 @@ function checkGuideLinks(folder, lang, guide) {
     }
   }
 }
+function checkVibrationCases(folder, lang, prefix) {
+  const main = slug => fs.readFileSync(path.join(folder, slug + ".html"), "utf8")
+    .match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+  const workplace = main("typicke-zakazky/hygienicka-mereni");
+  const noise = main("typicke-zakazky/hlukove-studie");
+  const target = prefix + "/sluzby/mereni-vibraci/";
+  for (const [id, services, pattern] of [
+    ["mereni-vibraci-ruce", ["Měření vibrací"], /nářadí|hand-arm|Hand-Arm/],
+    ["mereni-vibraci-cele-telo", ["Měření vibrací"], /řidič|whole-body|Ganzkörper/],
+    ["hluk-vibrace-mobilni-cinnost", ["Měření vibrací", "Měření hluku a akustika"], /terénu|field work|Außeneinsatz/]
+  ]) {
+    const key = 'id="' + id + '"';
+    assert.equal(workplace.split(key).length, 2, lang + ": one workplace card for " + id);
+    assert.ok(!noise.includes(key), lang + ": do not route " + id + " to noise studies");
+    const card = workplace.split(key)[1].split("</article>")[0];
+    assert.ok(card.includes('href="' + target + '"'), id);
+    const href = card.match(/href="([^"]*kontakt[^"]*)"/)?.[1];
+    assert.ok(href, id);
+    const url = new URL(href.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+    assert.equal(url.pathname, prefix + "/kontakt/");
+    assert.equal(url.hash, "#poptavkovy-formular");
+    const data = readContactUrlPrefill(url.search);
+    assert.deepEqual(data.initialServices, services, id);
+    assert.equal(data.initialCategory, "mereni");
+    assert.match(data.initialMessage, pattern);
+    if (lang !== "cs") assert.doesNotMatch(data.initialMessage, /Poptávám/);
+  }
+  assert.ok(noise.includes('id="mereni-hluku-dieselgenerator"'));
+  const mobile = main("provozy-a-technologie").split('id="lesnictvi-doprava"')[1].split("</article>")[0];
+  assert.ok(mobile.includes('href="' + target + '"'), lang);
+  assert.ok(mobile.includes('href="' + prefix + '/sluzby/pracovni-prostredi/"'), lang);
+  if (lang === "cs") assert.ok(main("provozy-a-technologie/odpady-recyklace").includes('href="' + target + '"'));
+}
+
 for (const lang of ["cs", "en", "de"]) {
   const folder = path.join(root, ".next/server/app", lang);
   const prefix = lang === "cs" ? "" : "/" + lang;
+  checkVibrationCases(folder, lang, prefix);
   const guide = fs.readFileSync(path.join(folder, "nastroje/pruvodce.html"), "utf8").split("</main>")[0];
   const firstQuestion = { cs: "Co potřebujete vyřešit?", en: "What do you need help with?", de: "Worum geht es?" };
   assert.ok(guide.includes(firstQuestion[lang]), lang + ": render the first question before hydration");

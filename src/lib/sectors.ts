@@ -312,10 +312,10 @@ export const sectors: Sector[] = [
   sector(
     "lesnictvi-doprava",
     "Lesnictví, stavební firmy, doprava a údržba",
-    "U lesnictví, stavebních firem a dopravy řešíme hluk, vibrace a kategorizaci prací pro KHS.",
+    "U pracovníků s motorovou pilou měříme vibrace na ruce, u řidičů nakladačů celkové vibrace. Pro kategorizaci prací změříme i hluk.",
     "Pracovní prostředí, hluk, vibrace, kategorizace prací",
-    "hluk, vibrace HAV/WBV, ruční nářadí, stroje",
-    ["/sluzby/pracovni-prostredi", "/sluzby/mereni-hluku"],
+    "ruční nářadí, pracovní stroje",
+    ["/sluzby/pracovni-prostredi", "/sluzby/mereni-hluku", "/sluzby/mereni-vibraci"],
     ["hluk-vibrace-mobilni-cinnost", "mereni-vibraci-ruce", "mereni-vibraci-cele-telo"]
   ),
   sector(

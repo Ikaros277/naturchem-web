@@ -36,6 +36,7 @@ export function SectorCard({ sector, serviceTitles, labels }: Props) {
 
   const linkedStudyId = sector.caseStudyIds[0];
   const primaryService = sector.serviceHrefs[0];
+  const vibrationService = sector.serviceHrefs.find(href => href === "/sluzby/mereni-vibraci" && href !== primaryService);
   const serviceTitleByHref = new Map(serviceTitles.map((item) => [item.href, item.title]));
   const hasDetailPage = sector.href.startsWith("/provozy-a-technologie/") && !sector.href.includes("#");
   const cardHref = hasDetailPage ? sector.href : (primaryService ?? sector.href);
@@ -87,6 +88,11 @@ export function SectorCard({ sector, serviceTitles, labels }: Props) {
           {primaryService && (!hasDetailPage || primaryService !== cardHref) ? (
             <LocaleLink href={primaryService} className="sector-card-footer-link card-interactive-nested">
               {serviceTitleByHref.get(primaryService) ?? labels.detailPage}
+            </LocaleLink>
+          ) : null}
+          {vibrationService ? (
+            <LocaleLink href={vibrationService} className="sector-card-footer-link card-interactive-nested">
+              {serviceTitleByHref.get(vibrationService)}
             </LocaleLink>
           ) : null}
           {linkedStudyId ? (

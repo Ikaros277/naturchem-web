@@ -5,6 +5,7 @@ import { useTranslations } from "@/lib/i18n/locale-context";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { contactFormHref, contactUrl } from "@/lib/contact-url";
+import { caseMeasurement } from "@/lib/case-measurement";
 import styles from "./case-content.module.css";
 
 const trainingCopy = {
@@ -71,7 +72,7 @@ export function CaseStudiesView({ category, categories, locale }: Props) {
         <p className="muted">{caseStudies.intro}</p>
         <div className={styles.cases}>
           {category.cases.map((item) => (
-            <CaseCard key={item.title} item={item} serviceHref={category.serviceHref} outputLabel={common.output} />
+            <CaseCard key={item.id} item={item} locale={locale} serviceHref={category.serviceHref} outputLabel={common.output} />
           ))}
         </div>
         <p className={styles.actions}>
@@ -113,21 +114,30 @@ export function CaseStudiesView({ category, categories, locale }: Props) {
 
 function CaseCard({
   item,
+  locale,
   serviceHref,
   outputLabel
 }: {
   item: LegacyCaseStudy;
+  locale: Locale;
   serviceHref?: string;
   outputLabel: string;
 }) {
+  const measurement = caseMeasurement(item.id, locale);
   return (
-    <article className="card case-study-card">
-      {serviceHref ? <ServiceIcon href={serviceHref} /> : null}
+    <article className="card case-study-card" id={item.id}>
+      {serviceHref ? <ServiceIcon href={measurement?.service ?? serviceHref} /> : null}
       <h2>{item.title}</h2>
       <p>{item.narrative}</p>
       <p className="muted">
         <strong>{outputLabel}:</strong> {item.output}
       </p>
+      {measurement && (
+        <div className={styles.choices}>
+          <LocaleLink href={measurement.service}>{measurement.label}</LocaleLink>
+          <LocaleLink href={measurement.href}>{measurement.action}</LocaleLink>
+        </div>
+      )}
     </article>
   );
 }

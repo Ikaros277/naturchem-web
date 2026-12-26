@@ -38,7 +38,10 @@ const sectorQuestions: Record<string, { before: string; label: string; href: str
   sklarstvi: [{ before: "Práce u pece: ", label: "posouzení tepelné zátěže", href: "/sluzby/mereni-tepelna-chladova-zatez" }],
   kotelny: [{ before: "Hluk ventilátorů v okolí kotelny: ", label: "měření hluku", href: "/sluzby/mereni-hluku" }],
   "bioplyn-biometan": [{ before: "Kogenerační jednotka v provozu: ", label: "měření emisí", href: "/mereni-emisi-bioplynovych-stanic" }],
-  "odpady-recyklace": [{ before: "Rozšíření areálu: ", label: "společné posouzení ovzduší a hluku", href: "/sluzby/imisni-dopady" }],
+  "odpady-recyklace": [
+    { before: "Rozšíření areálu: ", label: "společné posouzení ovzduší a hluku", href: "/sluzby/imisni-dopady" },
+    { before: "Obsluha nakladače: ", label: "měření celkových vibrací u řidiče", href: "/sluzby/mereni-vibraci" }
+  ],
   "zemedelske-provozy": [{ before: "Sušení plodin: ", label: "měření emisí sušáren", href: "/mereni-emisi-susaren" }],
   svarovny: [{ before: "Nové pracoviště: ", label: "měření pro kategorizaci prací", href: "/mereni-pracovniho-prostredi-kategorizace-praci" }]
 };

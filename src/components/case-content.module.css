@@ -6,6 +6,11 @@
   hyphens: auto;
 }
 .cases > article { min-width: 0; border-top: 3px solid #347363; }
+.cases > article[id] { scroll-margin-top: 9rem; }
+.choices { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; padding-top: .75rem; border-top: 1px solid #cbded7; }
+.choices a { display: flex; align-items: center; min-height: 44px; color: #19584a; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+.choices a:last-child { padding: .5rem .8rem; background: #e4f2ee; text-decoration: none; }
+.choices a:hover, .choices a:focus-visible { color: #102b40; text-decoration: underline; }
 .cases > article h2, .training h2 { font-size: clamp(1.25rem, 2vw, 1.65rem); line-height: 1.2; text-wrap: pretty; }
 .training { padding: clamp(20px, 4vw, 44px); background: #f9f4e9; border-top: 3px solid #8a6424; align-items: center; }
 .training p { max-width: 49ch; line-height: 1.6; }

@@ -15,6 +15,9 @@ const revisedCzechLandings = new Map([
 ]);
 
 export function getPageContentRevision(route: string, locale: Locale): Date | undefined {
+  if (route === "/typicke-zakazky/hygienicka-mereni" || route === "/typicke-zakazky/hlukove-studie") {
+    return new Date(REGIONAL_SERVICES_REVISION);
+  }
   if (route === "/jihocesky-kraj" || (locale === "cs" && (route === "/sluzby/mereni-vibraci" || route === "/sluzby/mereni-emisi"))) {
     return new Date(REGIONAL_SERVICES_REVISION);
   }

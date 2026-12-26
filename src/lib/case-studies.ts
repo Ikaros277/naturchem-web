@@ -5,6 +5,7 @@ import {
   type CaseStudy,
   type CaseStudyCategoryId
 } from "@/data/case-study-builder";
+import { buildCaseStudyCategories } from "@/lib/case-studies-locale";
 
 export type { CaseStudy, CaseStudyCategoryId };
 export { CASE_STUDY_CATEGORIES };
@@ -21,6 +22,7 @@ export type CaseStudyFacilityTypeId = string;
 
 /** @deprecated Legacy shape for category pages — derived from caseStudies. */
 export type LegacyCaseStudy = {
+  id: string;
   title: string;
   narrative: string;
   output: string;
@@ -36,17 +38,6 @@ export type CaseStudyCategory = {
 
 export const caseStudies: CaseStudy[] = caseStudiesCs;
 
-const CATEGORY_SLUG_MAP: Record<string, CaseStudyCategoryId | CaseStudyCategoryId[]> = {
-  "mereni-emisi": "mereni-emisi",
-  "hygienicka-mereni": "pracovni-prostredi",
-  "rozptylove-studie": "rozptylove-studie",
-  "hlukove-studie": ["hlukove-studie", "hluk-vibrace"],
-  "odborne-posudky": "odborne-posudky",
-  eia: "eia-jes",
-  "skoleni-chemicke-legislativy": [],
-  dalsi: ["provozni-rady", "ispop-evidence", "odborne-posudky", "specificke-technologie"]
-};
-
 const CATEGORY_META: Record<string, { title: string; short: string; serviceHref: string }> = {
   "mereni-emisi": {
     title: "Měření emisí",
@@ -55,7 +46,7 @@ const CATEGORY_META: Record<string, { title: string; short: string; serviceHref:
   },
   "hygienicka-mereni": {
     title: "Hygienická měření",
-    short: "Pracovní prostředí, kategorizace prací.",
+    short: "Měření vibrací na ruce i celé tělo, hluku a dalších faktorů pro kategorizaci prací.",
     serviceHref: "/sluzby/pracovni-prostredi"
   },
   "rozptylove-studie": {
@@ -90,30 +81,7 @@ const CATEGORY_META: Record<string, { title: string; short: string; serviceHref:
   }
 };
 
-function toLegacyCase(study: CaseStudy): LegacyCaseStudy {
-  return {
-    title: study.title,
-    narrative: `${study.situation} ${study.task} ${study.naturchemApproach}`.trim(),
-    output: study.output
-  };
-}
-
-function studiesForCategorySlug(slug: string): CaseStudy[] {
-  const mapping = CATEGORY_SLUG_MAP[slug];
-  if (!mapping) return [];
-  const ids = Array.isArray(mapping) ? mapping : [mapping];
-  return caseStudies.filter((study) => ids.includes(study.categoryId));
-}
-
-export const caseStudyCategories: CaseStudyCategory[] = Object.keys(CATEGORY_META).map((slug) => {
-  const meta = CATEGORY_META[slug]!;
-  const studies = studiesForCategorySlug(slug);
-  return {
-    slug,
-    ...meta,
-    cases: studies.map(toLegacyCase)
-  };
-});
+export const caseStudyCategories = buildCaseStudyCategories(caseStudies, CATEGORY_META);
 
 export function getCaseStudy(id: string): CaseStudy | undefined {
   return caseStudies.find((study) => study.id === id);

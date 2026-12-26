@@ -59,7 +59,14 @@ function studiesForCategorySlug(caseStudies: CaseStudy[], slug: string): CaseStu
   const mapping = CATEGORY_SLUG_MAP[slug];
   if (!mapping) return [];
   const ids = Array.isArray(mapping) ? mapping : [mapping];
-  return caseStudies.filter((study) => ids.includes(study.categoryId));
+  return caseStudies.filter((study) => {
+    // Keep the shared noise / vibration filter on the hub. On service pages
+    // workplace vibration belongs to occupational hygiene, not noise studies.
+    if (study.categoryId === "hluk-vibrace" && study.serviceHrefs.includes("/sluzby/mereni-vibraci")) {
+      return slug === "hygienicka-mereni";
+    }
+    return ids.includes(study.categoryId);
+  });
 }
 
 export function buildCaseStudyCategories(
@@ -73,6 +80,7 @@ export function buildCaseStudyCategories(
       slug,
       ...meta,
       cases: studies.map((study) => ({
+        id: study.id,
         title: study.title,
         narrative: `${study.situation} ${study.task} ${study.naturchemApproach}`.trim(),
         output: study.output
@@ -101,7 +109,7 @@ export const CATEGORY_META_EN: Record<string, CategoryMeta> = {
   },
   "hygienicka-mereni": {
     title: "Hygiene measurements",
-    short: "Workplace environment, job categorisation.",
+    short: "Hand-arm and whole-body vibration, noise and other workplace measurements for job categorisation.",
     serviceHref: "/sluzby/pracovni-prostredi"
   },
   "rozptylove-studie": {
@@ -144,7 +152,7 @@ export const CATEGORY_META_DE: Record<string, CategoryMeta> = {
   },
   "hygienicka-mereni": {
     title: "Hygienische Messungen",
-    short: "Arbeitsumfeld, Einstufung der Arbeiten.",
+    short: "Hand-Arm- und Ganzkörpervibrationen, Lärm und weitere Arbeitsplatzmessungen zur Einstufung der Tätigkeiten.",
     serviceHref: "/sluzby/pracovni-prostredi"
   },
   "rozptylove-studie": {

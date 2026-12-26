@@ -30,6 +30,7 @@
 .offer, .cases { padding-block: clamp(34px, 4vw, 56px); }
 .cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; margin-top: 23px; }
 .cards article:nth-child(4) { --accent: #334f68; background: #eef2f5; }
+.cards article[id] { scroll-margin-top: 9rem; }
 .cards article { --accent: #136653; display: flex; flex-direction: column; border-top: 4px solid var(--accent); background: #eaf5f1; padding: clamp(18px, 2vw, 28px); }
 .cards article:nth-child(2) { --accent: #825110; background: #fcf4e3; }
 .cards article:nth-child(3) { --accent: #23558c; background: #edf4fc; }
@@ -60,7 +61,7 @@
 .more { margin-top: 8px; border: 1px solid #a6c2bf; background: #fff; }
 .more summary { padding: 12px; color: var(--sea); font-weight: 700; cursor: pointer; }
 .more[open] .options { padding: 0 8px 8px; }
-.more label:last-child { grid-column: 1 / -1; }
+.more label:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .map button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 .map button:hover, .map button[aria-pressed=true] { color: var(--ink); background: #ffca65; border-color: #ffca65; }
 .request p { margin-block: 10px 16px; font-size: 16px; }

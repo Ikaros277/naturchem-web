@@ -171,6 +171,8 @@ const reading: Record<string, readonly string[]> = {
 };
 
 const regionalServices = new Set([
+  "mereni-emisi-kotelen", "mereni-emisi-lakoven", "mereni-emisi-susaren",
+  "mereni-emisi-dieselagregat", "mereni-emisi-bioplynovych-stanic", "mereni-emisi-drevozpracujicich-provoze",
   "sluzby/mereni-emisi", "sluzby/provozni-rady", "sluzby/eia-oznameni-zameru",
   "sluzby/mereni-hluku", "sluzby/technicke-prilohy", "sluzby/vypocty-osvetleni",
   "sluzby/mereni-vibraci", "sluzby/mereni-mikroklimatu", "sluzby/mereni-osvetleni",
@@ -197,8 +199,10 @@ export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Pro
   const links = new Set(existing.map(item => item.href.replace(/\/$/, "")));
   const region = regionalServices.has(serviceSlug) && !links.has("/jihocesky-kraj");
   const project = regionalExamples[serviceSlug];
-  const target = project ? "#" + project[0] : locale === "de" ? "#projekt-tschechien" : "";
+  const air = serviceSlug === "sluzby/mereni-emisi" || serviceSlug.startsWith("mereni-emisi-");
+  const target = project ? "#" + project[0] : air ? "#mereni-emisi" : locale === "de" ? "#projekt-tschechien" : "";
   const regionLabel = project ? project[{ cs: 1, en: 2, de: 3 }[locale]]
+    : air ? { cs: "Měření emisí v Jihočeském kraji", en: "Emission measurements in South Bohemia", de: "Emissionsmessungen in Südböhmen" }[locale]
     : locale === "cs" ? "Měření a studie v jižních Čechách"
     : locale === "de" ? "Für Auftraggeber aus Oberösterreich: Projekte in Tschechien"
     : "Measurements and studies in South Bohemia";

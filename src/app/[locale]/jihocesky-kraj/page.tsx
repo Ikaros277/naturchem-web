@@ -99,7 +99,7 @@ export default async function SouthBohemia({ params }: Props) {
         <section className={s.offer}>
           <h2>{ui.offer}</h2>
           <div className={s.cards}>
-            {ui.groups.map(group => <article key={group.title}>
+            {ui.groups.map(group => <article key={group.title} id={group.anchor}>
               <ServiceIcon href={group.links[0][0]} size={35} variant="plain" />
               <h3>{group.title}</h3>
               <p>{group.text}</p>

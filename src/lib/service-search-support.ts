@@ -215,11 +215,11 @@ export const czechServiceSearchSupport: Record<string, ServiceSearchSupport> = {
     },
     faqItems: [
       {
-        q: "Co se měří u kotelny a co u lakovny?",
-        paragraphs: ["U kotelny vycházíme z typu kotle, paliva a příkonu. U lakovny nás zajímá také způsob nanášení, používané nátěrové hmoty a odsávání. Podle těchto údajů a podmínek provozu určíme konkrétní látky a výduchy. Měříme stacionární zdroje. Emise vozidel pro STK neměříme."]
+        q: "Co potřebujete pro nabídku měření emisí kotelny nebo lakovny?",
+        paragraphs: ["U kotelny nám pomůže typ kotle, palivo a příkon. U lakovny popište způsob nanášení, používané nátěrové hmoty a odsávání. Máte-li povolení provozu, přiložte ho. Měřené látky a výduchy vybereme my. Měříme stacionární zdroje. Emise vozidel pro STK neměříme."]
       },
       {
-        q: "Jak určíte rozsah měření emisí u našeho zdroje?",
+        q: "Jak ověříte rozsah měření emisí po výměně filtru nebo změně technologie?",
         paragraphs: ["Pošlete nám popis zdroje a případné rozhodnutí úřadu. Prověříme požadavky na měření a připravíme nabídku. Při výměně filtru nebo změně technologie nám napište, co se změnilo. Pokud máte protokol z minulého měření, využijeme ho pro porovnání."],
         links: [{ label: "Jak ověřit autorizaci k měření emisí", href: "/autorizovana-osoba-mereni-emisi" }]
       }

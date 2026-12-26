@@ -144,11 +144,26 @@ function checkGuideLinks(folder, lang, guide) {
 }
 for (const lang of ["cs", "en", "de"]) {
   const folder = path.join(root, ".next/server/app", lang);
+  const prefix = lang === "cs" ? "" : "/" + lang;
   const guide = fs.readFileSync(path.join(folder, "nastroje/pruvodce.html"), "utf8").split("</main>")[0];
   const firstQuestion = { cs: "Co potřebujete vyřešit?", en: "What do you need help with?", de: "Worum geht es?" };
   assert.ok(guide.includes(firstQuestion[lang]), lang + ": render the first question before hydration");
   checkGuideLinks(folder, lang, guide);
   const regional = fs.readFileSync(path.join(folder, "jihocesky-kraj.html"), "utf8").split("</main>")[0];
+  const regionBody = regional.split(/<main\b[^>]*>/).at(-1);
+  assert.ok(regionBody.includes('id="mereni-emisi"'), lang + ": South Bohemia emission target");
+  for (const related of ["mereni-emisi-kotelen", "mereni-emisi-lakoven", "poradna/mereni-vibraci-ridicu-vzv-priprava-smeny", "sluzby/mereni-vibraci"]) {
+    assert.ok(regionBody.includes('href="' + prefix + "/" + related + '/"'), lang + ": missing regional link to " + related);
+  }
+  for (const source of ["sluzby/mereni-emisi", "mereni-emisi-kotelen", "mereni-emisi-lakoven", "mereni-emisi-bioplynovych-stanic", "mereni-emisi-susaren", "mereni-emisi-dieselagregat", "mereni-emisi-drevozpracujicich-provoze"]) {
+    const body = fs.readFileSync(path.join(folder, source + ".html"), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(body?.includes('href="' + prefix + '/jihocesky-kraj/#mereni-emisi"'), lang + ": return link from " + source);
+  }
+  const mainChoices = regionBody.split('id="poptavka"').at(-1).split("<details")[0];
+  assert.equal((mainChoices.match(/type="checkbox"/g) || []).length, 10, lang + ": keep ten primary services");
+  for (const name of { cs: ["Vibrace", "Měření emisí"], en: ["Vibration", "Emission measurement"], de: ["Vibrationen", "Emissionsmessung"] }[lang]) {
+    assert.ok(mainChoices.includes(name), lang + ": visible choice " + name);
+  }
   const bundles = [...regional.matchAll(/href="([^"]*kontakt\/\?[^"]*&amp;services=[^"]+)"/g)]
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"));
   const pairs = [["Hlukové studie", "Rozptylové studie"], ["Měření emisí", "Provozní řády"]];
@@ -170,7 +185,6 @@ for (const lang of ["cs", "en", "de"]) {
       .map(match => JSON.parse(match[1])).find(schema => schema["@type"] === "ItemList");
     assert.ok(related, lang + "/" + slug + ": missing related list");
     const urls = related.itemListElement.map(row => new URL(row.url).pathname);
-    const prefix = lang === "cs" ? "" : "/" + lang;
     assert.ok(urls.some(url => url.startsWith(prefix + "/provozy-a-technologie/")), lang + "/" + slug + ": missing industry links");
     if (slug === "mereni-vibraci") {
       for (const target of ["/sluzby/pracovni-prostredi/", "/sluzby/mereni-hluku/", "/provozy-a-technologie/drevozpracujici/"]) {

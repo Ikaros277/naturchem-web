@@ -246,7 +246,8 @@ async function main() {
       assert.equal(readContactUrlPrefill(url.search).initialMessage, intent.contactMessage.trim());
       assert.equal(url.hash, "#poptavkovy-formular");
     }
-    assert.equal(getPageContentRevision("/sluzby/" + slug, "cs").toISOString(), "2026-10-26T00:00:00.000Z");
+    const updated = slug === "mereni-vibraci" ? "2026-12-25T23:00:00.000Z" : "2026-10-26T00:00:00.000Z";
+    assert.equal(getPageContentRevision("/sluzby/" + slug, "cs").toISOString(), updated);
     for (const locale of ["en", "de"]) assert.equal(getPageContentRevision("/sluzby/" + slug, locale), undefined);
   }
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/page-content-revisions.ts"), "utf8").includes("Date.now"));

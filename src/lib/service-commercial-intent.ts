@@ -21,12 +21,12 @@ export const serviceCommercialIntent: Record<string, ServiceCommercialIntent> = 
   "mereni-vibraci": {
     heading: "Měření vibrací při práci",
     features: [
-      { title: "Ruční nářadí", text: "Střídá pracovník brusku, vrtačku a utahovák? Podle průběhu směny vybereme nářadí a činnosti pro měření." },
-      { title: "Vozíky a nakladače", text: "U řidiče vysokozdvižného vozíku (VZV) zohledníme jízdu mezi regály, přejezdy po dvoře i manipulaci s nákladem." },
+      { title: "Vibrace přenášené na ruce", text: "Střídá pracovník brusku, vrtačku a utahovák? Podle průběhu směny vybereme nářadí a činnosti pro měření." },
+      { title: "Celkové vibrace řidičů VZV a nakladačů", text: "Při měření u řidiče vysokozdvižného vozíku zohledníme jízdu mezi regály, přejezdy po dvoře i manipulaci s nákladem." },
       { title: "Protokol pro kategorizaci prací", text: "Předáme výsledky a vyhodnocení vibrací pro pracovní pozice v dohodnutém rozsahu." },
     ],
     quoteBasis: "U řidiče nás zajímá vozidlo a typická trasa, u brusiče nářadí a doba práce s ním. Podle popisu směny vybereme měřené pozice a připravíme cenu.",
-    contactMessage: "Poptávám měření vibrací. Stroje nebo vozidla, pracovní činnosti a doba práce: ",
+    contactMessage: "Poptávám měření vibrací na pracovišti. Obec, nářadí nebo vozidla a popis směny: ",
     articlePrompt: "Pro nabídku měření vibrací napište typy strojů nebo vozidel, pracovní činnosti a dobu práce s nimi.",
   },
   "vypocty-osvetleni": {

@@ -5,10 +5,10 @@ export function regionalCopy(locale: Locale) {
   const t = (cs: string, en: string, de: string) => ({ cs, en, de })[locale];
   return {
     title: t("Měření a studie v Jihočeském kraji", "Measurements and studies in South Bohemia", "Messungen und Gutachten in Südböhmen"),
-    description: t("Z laboratoře v Českých Budějovicích vyjíždíme po celém kraji. Měříme pracovní prostředí a hluk, připravujeme podklady ke kolaudaci, hlukové a rozptylové studie.", "Our České Budějovice laboratory serves South Bohemia with workplace and noise measurements, occupancy approval reports, noise and air dispersion studies.", "Arbeitsplatzmessungen, Emissionsmessungen und Gutachten in Südböhmen. Für Unternehmen aus Oberösterreich mit Projekten in Tschechien: Anfragen auf Deutsch."),
+    description: t("V Jihočeském kraji měříme hluk, vibrace a emise. Z laboratoře v Českých Budějovicích zajišťujeme také měření pro kolaudaci, hlukové a rozptylové studie.", "Our České Budějovice laboratory serves South Bohemia with workplace and noise measurements, occupancy approval reports, noise and air dispersion studies.", "Arbeitsplatzmessungen, Emissionsmessungen und Gutachten in Südböhmen. Für Unternehmen aus Oberösterreich mit Projekten in Tschechien: Anfragen auf Deutsch."),
     home: t("Úvod", "Home", "Startseite"),
     region: t("Jihočeský kraj", "South Bohemia", "Südböhmen"),
-    intro: t("Z Českých Budějovic vyjíždíme do výroby i na stavby v celém kraji. Změříme podmínky na pracovištích, připravíme protokoly ke kolaudaci a projektantům zpracujeme hlukové a rozptylové studie.", "Based in České Budějovice, we visit factories and construction sites across the region. We measure workplace conditions, prepare reports for occupancy approval and provide noise and air dispersion studies for designers.", "Von České Budějovice aus fahren wir zu Betrieben und Baustellen in ganz Südböhmen. Wir messen am Arbeitsplatz, erstellen Prüfberichte für die Bauabnahme und erarbeiten Lärm- und Ausbreitungsgutachten für Planungsbüros."),
+    intro: t("Z Českých Budějovic vyjíždíme do provozů a na stavby po celém kraji. Měříme pracovní prostředí i emise, připravujeme protokoly ke kolaudaci a zpracováváme hlukové a rozptylové studie.", "Based in České Budějovice, we visit factories and construction sites across the region. We measure workplace conditions, prepare reports for occupancy approval and provide noise and air dispersion studies for designers.", "Von České Budějovice aus fahren wir zu Betrieben und Baustellen in ganz Südböhmen. Wir messen am Arbeitsplatz, erstellen Prüfberichte für die Bauabnahme und erarbeiten Lärm- und Ausbreitungsgutachten für Planungsbüros."),
     quote: t("Připravit poptávku", "Plan an enquiry", "Anfrage vorbereiten"),
     offer: t("Měření v provozu a podklady pro projekt", "On-site measurements and project support", "Messungen vor Ort und Planungsunterlagen"),
     groups: [
@@ -20,11 +20,12 @@ export function regionalCopy(locale: Locale) {
           t("Řidič vozíku: popište povrch tras a dobu jízdy. U vibrací nás zajímá přenos přes sedadlo.", "Forklift driving: describe the surfaces and driving time. We look at vibration transmitted through the seat.", "Staplerfahrer: Beschreiben Sie Fahrbahnbelag und Fahrzeit. Wir betrachten die über den Sitz übertragenen Vibrationen."),
           t("Obsluha linky: rozlište dobu u zdroje tepla a práci na ostatních stanovištích.", "Production lines: distinguish time near heat sources from time at other stations.", "Anlagenbedienung: Unterscheiden Sie die Zeit an Wärmequellen von der Zeit an anderen Arbeitsplätzen.")
         ],
-        text: t("Pro kategorizaci prací nám stačí stručně popsat, co lidé během směny dělají. Navrhneme, u kterých profesí má smysl měřit hluk, vibrace, prach nebo mikroklima.", "For work categorisation, tell us what people do during a shift. We will suggest which jobs to assess for noise, vibration, dust or thermal conditions.", "Beschreiben Sie kurz die Tätigkeiten während einer Schicht. Wir schlagen vor, bei welchen Tätigkeiten wir für die Arbeitskategorisierung Lärm, Vibrationen, Staub oder Raumklima messen sollten."),
+        text: t("U brusičů měříme vibrace přenášené na ruce, u řidičů vozíků vibrace celého těla. Podle popisu směny navrhneme i další měření pro kategorizaci prací.", "For work categorisation, tell us what people do during a shift. We will suggest which jobs to assess for noise, vibration, dust or thermal conditions.", "Beschreiben Sie kurz die Tätigkeiten während einer Schicht. Wir schlagen vor, bei welchen Tätigkeiten wir für die Arbeitskategorisierung Lärm, Vibrationen, Staub oder Raumklima messen sollten."),
         links: [
           ["/sluzby/pracovni-prostredi", t("Hygienická měření", "Workplace measurements", "Arbeitshygiene")],
           ["/mereni-pracovniho-prostredi-kategorizace-praci", t("Kategorizace prací", "Work categorisation", "Tätigkeitskategorisierung")],
-          ["/sluzby/mereni-vibraci", t("Vibrace", "Vibration", "Vibrationen")],
+          ["/sluzby/mereni-vibraci", t("Měření vibrací", "Vibration measurement", "Vibrationsmessung")],
+          ["/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny", t("Vibrace řidičů VZV", "Forklift drivers and vibration", "Vibrationen bei Staplerfahrern")],
           ["/sluzby/mereni-mikroklimatu", t("Mikroklima", "Thermal conditions", "Raumklima")]
         ]
       },
@@ -61,8 +62,9 @@ export function regionalCopy(locale: Locale) {
         ]
       },
       {
-        title: t("Emise a změny provozu", "Emissions and plant modifications", "Emissionen und Anlagenänderungen"),
-        text: t("Měníte filtr v lakovně nebo palivo v kotelně? Popište nám změnu. Projdeme s Vámi podmínky povolení, navrhneme rozsah měření a podle potřeby upravíme provozní řád.",
+        anchor: "mereni-emisi",
+        title: t("Měření emisí a změny provozu", "Emissions and plant modifications", "Emissionen und Anlagenänderungen"),
+        text: t("Provádíme autorizované měření emisí z kotelen, lakoven a dalších stacionárních zdrojů. Při změně paliva nebo filtrace prověříme podmínky povolení a podle potřeby upravíme provozní řád.",
           "Changing a filter in a paint shop or switching boiler fuel? We review the Czech permit conditions with you, propose measurements and update the operating rules where needed.",
           "Sie tauschen den Filter einer Lackieranlage aus oder wechseln den Brennstoff? Wir prüfen mit Ihnen die Auflagen des tschechischen Bescheids, schlagen Messungen vor und passen bei Bedarf die Betriebsvorschrift an."),
         hint: t("Co už máte k dispozici?", "Documents you may already have", "Vorhandene Unterlagen"),
@@ -72,6 +74,8 @@ export function regionalCopy(locale: Locale) {
         ],
         links: [
           ["/sluzby/mereni-emisi", t("Měření emisí", "Emission measurement", "Emissionsmessung")],
+          ["/mereni-emisi-kotelen", t("Emise z kotelen", "Boiler emissions", "Kesselemissionen")],
+          ["/mereni-emisi-lakoven", t("Emise z výduchů lakoven", "Emissions from paint shop exhausts", "Abluft aus Lackieranlagen")],
           ["/sluzby/provozni-rady", t("Provozní řády", "Operating rules", "Betriebsvorschriften")],
           ["/sluzby/povoleni-provozu", t("Povolení provozu", "Operating permit", "Betriebsgenehmigung")],
           ["/sluzby/eia-oznameni-zameru", t("Oznámení záměru EIA", "EIA project notification", "Projektanzeige (EIA)")]
@@ -79,7 +83,7 @@ export function regionalCopy(locale: Locale) {
       }
     ],
     projects: t("Naše práce v jižních Čechách", "Our work in South Bohemia", "Unsere Projekte in Südböhmen"),
-    featured: t("Vibrace v kovovýrobě", "Vibration in metalworking", "Vibrationen in der Metallbearbeitung"),
+    featured: t("Měření vibrací na ruce v kovovýrobě", "Vibration in metalworking", "Vibrationen in der Metallbearbeitung"),
     story: t("Na pěti pracovních pozicích jsme měřili vibrace přenášené z motorového nářadí na ruce. V protokolu pro kategorizaci prací jsme výsledky přiřadili ke konkrétním činnostem.", "We measured hand-arm vibration from power tools at five workstations. Our report for work categorisation matched the results to each task.", "An fünf Arbeitsplätzen haben wir Hand-Arm-Vibrationen durch motorbetriebene Werkzeuge gemessen und die Ergebnisse im Bericht den einzelnen Tätigkeiten zugeordnet."),
     vibrationQuote: t("Poptat měření vibrací", "Request vibration measurements", "Vibrationsmessung anfragen"),
     examples: [

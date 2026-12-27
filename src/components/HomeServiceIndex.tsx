@@ -9,7 +9,7 @@ const copy = {
   cs: [
     ["Měření emisí", "Kotelny, lakovny a výrobní linky"],
     ["Měření hluku", "Hluk na pracovišti i v okolí provozu"],
-    ["Pracovní prostředí", "Hluk, prach a chemické látky"],
+    ["Pracovní prostředí", "Prach, vibrace, osvětlení a mikroklima"],
     ["Hlukové studie", "Akustické výpočty pro Váš projekt"],
     ["Rozptylové studie", "Posouzení vlivu na ovzduší"],
     ["EIA a dokumentace", "Oznámení záměru a odborné posudky"]
@@ -17,7 +17,7 @@ const copy = {
   en: [
     ["Emission measurements", "Boiler plants, paint shops and production lines"],
     ["Noise measurements", "Noise at work and around the premises"],
-    ["Workplace environment", "Noise, dust and chemical substances"],
+    ["Workplace environment", "Dust, vibration, lighting and thermal conditions"],
     ["Noise studies", "Acoustic calculations for your project"],
     ["Dispersion studies", "Assessment of air quality impacts"],
     ["EIA and documentation", "Project notifications and expert reports"]
@@ -25,7 +25,7 @@ const copy = {
   de: [
     ["Emissionsmessungen", "Kesselanlagen, Lackierereien und Fertigungslinien"],
     ["Lärmmessungen", "Lärm am Arbeitsplatz und in der Umgebung"],
-    ["Arbeitsumfeld", "Lärm, Staub und chemische Stoffe"],
+    ["Arbeitsumfeld", "Staub, Vibrationen, Beleuchtung und Raumklima"],
     ["Lärmstudien", "Akustische Berechnungen für Ihr Projekt"],
     ["Ausbreitungsstudien", "Bewertung der Luftqualitätsauswirkungen"],
     ["UVP und Dokumentation", "Vorhabenanzeigen und Gutachten"]

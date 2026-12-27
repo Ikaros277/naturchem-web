@@ -342,6 +342,12 @@ async function main() {
         const intro = main.split(/<h1\b/)[0];
         const label = intro.match(/<p\b[^>]*data-service-coverage="CZ"[^>]*>([^<]+)<\/p>/)?.[1];
         assert.match(label ?? "", coverage, locale + "/" + file + ": national coverage above service title");
+        if (file === "pracovni-prostredi.html") {
+          for (const slug of ["mereni-vibraci", "mereni-osvetleni", "mereni-mikroklimatu"]) {
+            const href = localizeHref("/sluzby/" + slug, locale);
+            assert.ok(main.includes('href="' + href + '"'), "Workplace tile must lead to a page linking to " + href);
+          }
+        }
         if (file === "mereni-hluku.html") {
           const links = [...main.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]);
           for (const city of ["praha", "havlickuv-brod", "ceske-budejovice"]) {
@@ -350,18 +356,18 @@ async function main() {
           }
         }
       }
+      const offer = mainContent(home).split('id="home-offer-heading"')[1]?.split("</section>")[0];
+      assert.ok(offer, locale + ": missing homepage service section");
+      const cards = offer.split("</ul>")[0];
+      assert.equal((cards.match(/<a\b/g) || []).length, 7, "One catalogue link and six cards");
+      assert.equal((offer.match(/<a\b/g) || []).length, locale === "cs" ? 9 : 8, "No extra link rows after the cards and regional information");
       const localLab = home.match(/<aside\b[^>]*id="laborator-ceske-budejovice"[\s\S]*?<\/aside>/)?.[0];
       if (locale === "cs") {
         assert.ok(localLab, "Czech homepage must show the verified regional lab");
         assert.match(localLab, /<h3 id="home-regional-lab-heading">Měření a studie v celé ČR<\/h3>/);
         assert.match(localLab, /v Plzni[^<]+v Jihlavě[^<]+v Praze/);
-        assert.match(localLab, /href="\/kontakt\/#poptavkovy-formular"/);
-        assert.match(localLab, /href="\/mereni-hluku-praha\/"/);
-        assert.match(localLab, /href="\/mereni-hluku-havlickuv-brod\/"/);
+        assert.equal((localLab.match(/<a\b/g) || []).length, 2, "Keep only the lab and contact links with the map");
         assert.match(localLab, /Rudolfovská 119\/57, České Budějovice/, "Retain the exact laboratory address");
-        assert.match(localLab, /href="\/mereni-hluku-ceske-budejovice\/"/);
-        assert.doesNotMatch(localLab, /href="\/sluzby\/mereni-vibraci/);
-        assert.match(home.split('id="home-offer-heading"')[1].split('<aside')[0], /href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Link directly to workplace measurements without relying on opening the dynamic menu");
         assert.match(localLab, /href="\/jihocesky-kraj\/"/);
         assert.match(localLab, /href="\/kontakt\/"/);
       } else {

@@ -1,5 +1,4 @@
 import { preload } from "react-dom";
-import { contactFormHref } from "@/lib/contact-url";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { dutyGuidePath } from "@/lib/duty-guide-path";
 
@@ -20,10 +19,10 @@ type Props = {
 
 /** Server komponenta — H1, lead a LCP fotka v prvním HTML bez čekání na JS. */
 export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credential }: Props) {
-  const [guide, subtitle, enquiry, browse] = {
-    cs: ["Zjistit své povinnosti", "Interaktivní průvodce", "Nezávazně poptat", "Vybrat službu"],
-    en: ["Check my obligations", "Interactive guide", "Request a quote", "View services"],
-    de: ["Pflichten prüfen", "Interaktiver Leitfaden", "Angebot anfragen", "Leistungen"]
+  const [guide, subtitle] = {
+    cs: ["Zjistit své povinnosti", "Interaktivní průvodce"],
+    en: ["Check my obligations", "Interactive guide"],
+    de: ["Pflichten prüfen", "Interaktiver Leitfaden"]
   }[locale];
   const { src, avifSrc, mobileAvifSrc } = getHeroLcpSources(theme);
   if (avifSrc && mobileAvifSrc) {
@@ -63,8 +62,6 @@ export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credent
             <path d="M2 10h15m-6-6 6 6-6 6" />
           </svg>
         </a>
-        <a className={styles.directInquiry} href={localizeHref(contactFormHref, locale)}>{enquiry}</a>
-        <a className={styles.serviceJump} href="#sluzby">{browse}<span aria-hidden="true">↓</span></a>
       </div>
     </HomeHeroShell>
   );

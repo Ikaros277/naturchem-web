@@ -3,7 +3,6 @@ import "@/app/runtime.generated.css";
 import { HomeHeroSection } from "@/components/HomeHeroSection";
 import { CountUpStatValue } from "@/components/CountUpStatValue";
 import { HomeServiceIndex } from "@/components/HomeServiceIndex";
-import { noiseAreas } from "@/components/ContextualPageLinks";
 import { JsonLd } from "@/components/Schema";
 import { referenceClients } from "@/lib/client-logos";
 import styles from "@/components/homepage.module.css";
@@ -101,30 +100,20 @@ export default async function Home({ params }: Props) {
         aria-labelledby="home-offer-heading"
       >
         <div className={styles.container}>
-          <h2 className={styles.offerHeading} id="home-offer-heading">{messages.home.offerTitle}</h2>
-          <HomeServiceIndex locale={locale} />
-          <nav className={styles.moreServices} aria-label={locale === "cs" ? "Další měření" : locale === "de" ? "Weitere Messungen" : "More measurements"}>
-            <a href={link("/sluzby/mereni-vibraci")} className={styles.textLink}>{locale === "cs" ? "Měření vibrací na pracovišti" : locale === "de" ? "Vibrationen am Arbeitsplatz" : "Workplace vibration"}</a>
-            <a href={link("/sluzby/mereni-osvetleni")} className={styles.textLink}>{locale === "cs" ? "Měření osvětlení" : locale === "de" ? "Beleuchtungsmessung" : "Lighting measurements"}</a>
-            <a href={link("/sluzby/mereni-mikroklimatu")} className={styles.textLink}>{locale === "cs" ? "Měření mikroklimatu" : locale === "de" ? "Raumklimamessung" : "Thermal conditions"}</a>
-            <a href={link("/sluzby")} className={styles.catalogLink}>
+          <div className={styles.offerHeader}>
+            <h2 id="home-offer-heading">{messages.home.offerTitle}</h2>
+            <a href={link("/sluzby")} className={styles.textLink}>
               {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
             </a>
-          </nav>
+          </div>
+          <HomeServiceIndex locale={locale} />
           {locale === "cs" ? (
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
                 <h3 id="home-regional-lab-heading">Měření a studie v celé ČR</h3>
-                <p>Na měření přijedeme přímo k Vám. Do <a href={link("/kontakt#poptavkovy-formular")}>jedné poptávky</a> můžete zahrnout více pracovišť, třeba výrobu v Plzni, sklad v Jihlavě a kanceláře v Praze.</p>
-                <nav aria-label="Měření hluku podle místa" className={styles.noiseAreas}>
-                  <strong>Měření hluku</strong>
-                  {noiseAreas.map(({ href, area }) => <a key={href} href={link(href)}>{area}</a>)}
-                </nav>
-                <div className={styles.labServices}>
-                  <a href={link("/jihocesky-kraj")} className={styles.textLink}>Služby v Jihočeském kraji</a>
-                </div>
+                <p>Na měření přijedeme přímo k Vám. Do jedné poptávky můžete zahrnout více provozoven, třeba výrobu v Plzni, sklad v Jihlavě i kanceláře v Praze.</p>
               </div>
-              <a className={styles.labLocation} href={link("/kontakt")}>
+              <div className={styles.labLocation}>
                 <svg aria-hidden="true" viewBox="0 0 256 154" fill="none" strokeLinejoin="round">
                   <use href="/graphics/cesko-pracoviste-20261227.svg#offices" />
                   <g stroke="#fff" strokeWidth="2" fill="#12604f">
@@ -136,10 +125,10 @@ export default async function Home({ params }: Props) {
                 </svg>
                 <span><strong>Naše pracoviště</strong>
                   <span className={styles.officeCities}>Praha 5 a Havlíčkův Brod</span>
-                  <span className={styles.officeLab}>Laboratoř: {`${company.labAddress.street}, ${company.labAddress.city}`}</span>
-                  <span className={styles.mapLabel}>Mapa a kontakty</span>
+                  <span className={styles.officeLab}><a href={link("/jihocesky-kraj")}>Laboratoř v Jihočeském kraji</a><br />{`${company.labAddress.street}, ${company.labAddress.city}`}</span>
+                  <a className={styles.mapLabel} href={link("/kontakt")}>Mapa a kontakty</a>
                 </span>
-              </a>
+              </div>
             </aside>
           ) : (
             <a className={styles.textLink} href={link(locale === "de" ? "/jihocesky-kraj#projekt-tschechien" : "/jihocesky-kraj")}>

@@ -49,15 +49,18 @@ if (process.argv.includes("--rendered")) {
     const catalogIndex = html.indexOf('id="home-offer-heading"');
     const catalog = html.slice(catalogIndex, html.indexOf('id="home-demand-paths-heading"', catalogIndex));
     const prefix = locale === "cs" ? "" : "/" + locale;
-    assert.ok(catalogIndex > 0 && catalog.includes('href="' + prefix + '/sluzby/"'), "A single full catalogue link follows the service tiles");
-    for (const slug of ["mereni-emisi", "hlukove-studie", "eia-posudky-poradenstvi"]) {
+    const allServices = 'href="' + prefix + '/sluzby/"';
+    assert.ok(catalogIndex > 0 && catalog.indexOf(allServices) >= 0 && catalog.indexOf(allServices) < catalog.indexOf('data-service-placement="home_service_index"'), "Place the catalogue link next to the services title");
+    assert.equal(catalog.split(allServices).length - 1, 1, "Only one catalogue link in the section");
+    for (const slug of ["mereni-emisi", "mereni-hluku", "pracovni-prostredi", "hlukove-studie", "rozptylove-studie", "eia-posudky-poradenstvi"]) {
       assert.ok(catalog.includes('href="' + prefix + '/sluzby/' + slug + '/"'), "Direct links to all three service areas: " + slug);
     }
     assert.equal(html.includes('href="/nastroje/pruvodce/"'), locale === "cs");
     const intro = html.split("<h1>")[1].split('data-service-placement="home_situation_paths"')[0];
-    for (const href of [prefix + "/nastroje/pruvodce/", prefix + "/kontakt/#poptavkovy-formular", "#sluzby"]) {
-      assert.ok(intro.includes('href="' + href + '"'), locale + ": home hero path " + href);
-    }
+    const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "";
+    const inquiry = 'href="' + prefix + '/kontakt/#poptavkovy-formular"';
+    assert.equal(header.split(inquiry).length - 1, 1, locale + ": keep one inquiry in the header");
+    assert.deepEqual([...intro.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]), [prefix + "/nastroje/pruvodce/"], locale + ": only the guide below the homepage introduction");
     assert.equal((html.match(/data-b2b-audience="environmental_partner"/g) || []).length, 1);
     assert.ok(html.includes('id="home-demand-paths-heading"') && html.includes('id="home-poradna-heading"'));
     assert.match(html, /<h1>[^<]+<\/h1>/);

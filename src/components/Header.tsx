@@ -34,7 +34,7 @@ export async function Header({ locale }: Props) {
       <div className="topbar">
         <div className="container topbar-inner">
           <span className="topbar-label">
-            {locale === "cs" ? "České Budějovice, Praha a Havlíčkův Brod" : locale === "de" ? "Deutschsprachige Anfragen bitte schriftlich" : "Measurements and studies across Czechia"}
+            {locale === "cs" ? "Působíme po celé ČR" : locale === "de" ? "Deutschsprachige Anfragen bitte schriftlich" : "Measurements and studies across Czechia"}
           </span>
           <span className="topbar-contact">
             <a className="topbar-link topbar-link--email" href={`mailto:${company.email}`}>

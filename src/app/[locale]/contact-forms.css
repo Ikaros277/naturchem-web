@@ -172,6 +172,13 @@ main.contact-page + .site-footer {
 .contact-form-supplements-grid > * { min-width: 0; }
 
 .contact-quick-form { position: relative; }
+.contact-add-service {
+  display: block; min-height: 44px; margin: 0; border: 0; padding: 6px 0; text-align: left;
+  background: transparent; color: #155541; font: inherit; font-weight: 650;
+  text-decoration: underline; text-underline-offset: .2em; cursor: pointer;
+}
+.contact-add-service:focus-visible { outline: 3px solid #b88727; outline-offset: 2px; }
+.contact-add-service:hover { color: #102d40; }
 .contact-quick-form[data-file-drag] {
   outline: 2px dashed #25735b;
   outline-offset: 6px;
@@ -802,6 +809,12 @@ main.contact-page + .site-footer {
 .contact-selected-services { padding: 12px 16px; border-left: 3px solid #25735b; background: #eef5f1; color: #234a3b; line-height: 1.5; }
 .contact-form-details { border-block: 1px solid #d7e2df; margin-block: 12px; }
 .contact-form-details > summary { padding: 12px 4px; min-height: 44px; cursor: pointer; color: #1b5845; font-weight: 650; line-height: 1.45; }
+.contact-form-supplements > summary { display: flex; align-items: center; gap: .55rem; padding: 12px; background: #edf6f3; list-style: none; }
+.contact-form-supplements > summary::-webkit-details-marker { display: none; }
+.contact-form-supplements > summary svg { flex: none; }
+.contact-form-supplements > summary::after { content: ""; flex: 0 0 8px; height: 8px; margin: -4px 5px 0 auto; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.contact-form-supplements[open] > summary::after { transform: rotate(225deg); margin-top: 4px; }
+.contact-form-supplements > summary:hover { background: #dcefe9; }
 .contact-form-details > summary:focus-visible { outline: 3px solid #b88727; outline-offset: 3px; }
 .contact-form-details .contact-service-choices { border: 0; padding: 8px 0 16px; margin: 0; }
 .contact-form-details .contact-service-choice { min-height: 44px; }

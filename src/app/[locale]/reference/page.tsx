@@ -80,6 +80,14 @@ export default async function ReferencePage({ params }: Props) {
         <h2>{messages.reference.customersTitle}</h2>
         <p className="muted section-intro">{reference.referenceCustomersIntro}</p>
         <ClientLogosGrid expandable />
+        <div className="btn-row">
+          <a className="button secondary" href={link("/o-spolecnosti-naturchem#tym")}>
+            {locale === "cs" ? "Kdo na zakázkách pracuje" : locale === "de" ? "Unser Team" : "Meet the team"}
+          </a>
+          <a className="button secondary" href={link("/akreditace-autorizace-dokumenty")}>
+            {locale === "cs" ? "Akreditace a autorizace" : locale === "de" ? "Akkreditierung und Zulassungen" : "Accreditation and authorisations"}
+          </a>
+        </div>
       </section>
 
       <section className="section section-surface accordion-index-surface content-block container" id="priklady">

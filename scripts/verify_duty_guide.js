@@ -595,7 +595,7 @@ for (const dir of [".", "../pruvodce-stacionarnim-zdrojem", "../pruvodce-plynovo
   } else assert.match(page, /index: false/);
 }
 const hero = fs.readFileSync(path.resolve(__dirname, "../src/components/HomeHeroSection.tsx"), "utf8");
-assert.match(hero, /locale === "cs" \? \(\s*<a[^>]*href=\{dutyGuidePath\}/);
+assert.match(hero, /<a[^>]*href=\{localizeHref\(dutyGuidePath, locale\)\}/);
 assert.equal(load(path.resolve(__dirname, "../src/lib/duty-guide-path.ts")).dutyGuidePath, "/nastroje/pruvodce/");
 console.log("Navigace: " + Object.keys(questions).length + " otázek, " + count + " cest k " + Object.keys(results).length + " výsledkům, " + services.size + " služeb, " + links + " cest do průvodce zdrojem.");
 require("./verify_guide_screens.js");

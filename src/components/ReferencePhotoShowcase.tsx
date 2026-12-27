@@ -53,11 +53,11 @@ function ReferencePhotoCard({ photo: original, example, locale }: { locale: Loca
         </p>
       ) : null}
       <p className={styles.description}>{example.scope.charAt(0).toUpperCase() + example.scope.slice(1)}</p>
+      <div className={styles.output}><span>{ui.output}</span><p>{example.output}</p></div>
       <details className={styles.details}>
         <summary>{ui.details}</summary>
         <p>{example.text}</p>
         <p><strong>{ui.site}</strong> {example.operationType}</p>
-        <div className={styles.output}><span>{ui.output}</span><p>{example.output}</p></div>
       </details>
       <div className={styles.actions}>
         <a href={localizeHref(example.href, locale)} className={styles.service}>{serviceLabel}</a>
@@ -84,7 +84,7 @@ export function ReferencePhotoShowcase({ examplesById, locale = "cs" }: { locale
     <div className={styles.heading}><h2 id="reference-photo-heading">{ui.title}</h2>
       <a href="#priklady" className={styles.overview}>{ui.overview} <span aria-hidden="true">↓</span></a>
     </div>
-    <nav className={styles.shortcuts} aria-label={ui.nav}><a href="#reference-hala-pp">{ui.workplace}</a><a href="#reference-tcp-hluk">{ui.noise}</a><a href="#reference-kovovyroba-vibrace">{ui.vibration}</a><a href="#reference-lak-automotive-emise">{ui.emissions}</a><a href={"#" + moreId}>{ui.all} ({referencePhotographs.length})</a></nav>
+    <nav className={styles.shortcuts} aria-label={ui.nav}><a href="#reference-hala-pp">{ui.workplace}</a><a href="#reference-tcp-hluk">{ui.noise}</a><a href="#reference-kovovyroba-vibrace">{ui.vibration}</a><a href="#reference-lak-automotive-emise">{ui.emissions}</a><a href="#studie-posudky">{locale === "cs" ? "Studie a posudky" : locale === "de" ? "Studien und Gutachten" : "Studies and assessments"}</a><a href="#eia-povolovani">{locale === "cs" ? "EIA a povolení" : locale === "de" ? "UVP und Genehmigungen" : "EIA and permits"}</a><a href={"#" + moreId}>{ui.all} ({referencePhotographs.length})</a></nav>
     <div className={`${styles.grid} ${styles.featured}`}>{featured.map(render)}</div>
     <details id={moreId} className={styles.more}>
       <summary>{ui.more} <span>{remaining.length} {ui.projects}</span></summary>

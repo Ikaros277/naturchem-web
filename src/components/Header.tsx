@@ -11,6 +11,8 @@ import { careerNavLink } from "@/lib/careers";
 import { getContactServiceChoice } from "@/lib/i18n/contact-inquiry-i18n";
 import { contactUrl } from "@/lib/contact-url";
 
+import { pageEnquiries } from "@/lib/page-enquiries";
+
 type Props = {
   locale: Locale;
 };
@@ -20,17 +22,20 @@ export async function Header({ locale }: Props) {
   const t = messages.header;
   const vibration = getContactServiceChoice(locale, "Měření vibrací");
   const salesNavLink = getSalesNavLink(locale);
-  const [serviceMegaGroups, oNasMegaGroups, experienceMegaGroups] = await Promise.all([
+  const [serviceMegaGroups, oNasMegaGroups, experienceMegaGroups, enquiries] = await Promise.all([
     getServiceMegaGroups(locale),
     getONasMegaGroups(locale),
-    getExperienceMegaGroups(locale)
+    getExperienceMegaGroups(locale),
+    pageEnquiries(locale)
   ]);
 
   return (
     <header className="site-header">
       <div className="topbar">
         <div className="container topbar-inner">
-          <span className="topbar-label">{t.topbarLabel}</span>
+          <span className="topbar-label">
+            {locale === "cs" ? "České Budějovice, Praha a Havlíčkův Brod" : locale === "de" ? "Deutschsprachige Anfragen bitte schriftlich" : "Measurements and studies across Czechia"}
+          </span>
           <span className="topbar-contact">
             <a className="topbar-link topbar-link--email" href={`mailto:${company.email}`}>
               <svg className="topbar-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -56,6 +61,7 @@ export async function Header({ locale }: Props) {
       </div>
       <HeaderClient
         labels={t}
+        enquiries={enquiries}
         vibrationInquiry={{ href: contactUrl(vibration.value), label: vibration.label }}
         experienceMegaGroups={experienceMegaGroups}
         careerNavLink={careerNavLink(locale)}

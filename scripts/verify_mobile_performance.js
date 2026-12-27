@@ -54,6 +54,10 @@ if (process.argv.includes("--rendered")) {
       assert.ok(catalog.includes('href="' + prefix + '/sluzby/' + slug + '/"'), "Direct links to all three service areas: " + slug);
     }
     assert.equal(html.includes('href="/nastroje/pruvodce/"'), locale === "cs");
+    const intro = html.split("<h1>")[1].split('data-service-placement="home_situation_paths"')[0];
+    for (const href of [prefix + "/nastroje/pruvodce/", prefix + "/kontakt/#poptavkovy-formular", "#sluzby"]) {
+      assert.ok(intro.includes('href="' + href + '"'), locale + ": home hero path " + href);
+    }
     assert.equal((html.match(/data-b2b-audience="environmental_partner"/g) || []).length, 1);
     assert.ok(html.includes('id="home-demand-paths-heading"') && html.includes('id="home-poradna-heading"'));
     assert.match(html, /<h1>[^<]+<\/h1>/);

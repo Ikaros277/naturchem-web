@@ -324,6 +324,24 @@ async function main() {
 
   // The static contact page renders first, then receives the URL/guide defaults.
   // Changing the selection must not restore a category that the visitor removed.
+  for (const [service, extra] of [
+    ["Měření vibrací", "Měření hluku a akustika"], ["Měření hluku a akustika", "Měření vibrací"],
+    ["Hlukové studie", "Rozptylové studie"], ["Rozptylové studie", "Hlukové studie"],
+    ["Měření emisí", "Provozní řády"], ["Provozní řády", "Měření emisí"],
+    ["Kolaudační měření", "Měření osvětlení"], ["Měření nové haly", "Měření pracovního prostředí"]
+  ]) {
+    const ui = client(data());
+    const inputs = () => descendants(ui.render({ initialServices: [service] }));
+    const selected = () => inputs().filter(n => n.props?.name === "services" && n.props.checked).map(n => n.props.value);
+    const toggle = () => inputs().find(n => n.props?.className === "contact-add-service").props;
+    assert.deepEqual(selected(), [service]);
+    assert.equal(toggle().type, "button");
+    toggle().onClick();
+    assert.deepEqual(selected(), [service, extra]);
+    toggle().onClick();
+    assert.deepEqual(selected(), [service]);
+    assert.equal(ui.requests.length + ui.events.length, 0, "Changing services is not a lead");
+  }
   const delayed = client(data());
   const defaults = {
     initialCategory: "mereni",

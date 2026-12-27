@@ -159,20 +159,34 @@ async function main() {
     const evidence = renderToStaticMarkup(await ServiceEvidence({ locale, slug: "sluzby/pracovni-prostredi" }));
     assert.ok(evidence.includes(prefix + "/reference/#pracovni-prostredi"));
     const labels = require(path.join(root, "messages", locale + ".json")).header;
+    const { pageEnquiries } = load(path.join(root, "src/lib/page-enquiries.ts"));
+    const enquiries = await pageEnquiries(locale);
     for (const className of ["button nav-cta-main", "button nav-mobile-cta"]) {
       const vibration = getContactServiceChoice(locale, "Měření vibrací");
       const vibrationInquiry = { href: contactUrl(vibration.value), label: vibration.label };
       const renderHeaderLink = pathname => renderToStaticMarkup(React.createElement(LocaleProvider, {
         locale, messages: require(path.join(root, "messages", locale + ".json"))
-      }, React.createElement(HeaderInquiryCta, { labels, className, pathname, vibrationInquiry })));
+      }, React.createElement(HeaderInquiryCta, { labels, className, pathname, vibrationInquiry, enquiries })));
       const cta = renderHeaderLink("/");
       assert.equal((cta.match(/<a /g) || []).length, 1, "Keep one inquiry link per header variant");
       // LocaleLink is mocked as an anchor, without URL localization or normalization.
       assert.ok(cta.includes('href="/kontakt#poptavkovy-formular"'));
       assert.ok(cta.includes(labels.cta) && cta.includes(labels.responseTime));
       assert.ok(cta.indexOf("data-header-inquiry-response") < cta.indexOf("</a>"));
-      for (const pathname of ["/jihocesky-kraj/", "/sluzby/mereni-hluku", "/sluzby/pracovni-prostredi/", "/poradna/mereni-vibraci-ostatni/", "/poradna/vibrace-stroje-obsluha-a-sousedni-budova/"]) {
+      for (const pathname of ["/jihocesky-kraj/", "/sluzby/", "/reference/", "/poradna/mereni-vibraci-ostatni/", "/poradna/vibrace-stroje-obsluha-a-sousedni-budova/"]) {
         assert.equal(renderHeaderLink(pathname), cta);
+      }
+      for (const [route, [service, message]] of Object.entries(enquiries)) {
+        const html = renderHeaderLink(route);
+        assert.equal(html, renderHeaderLink(route + "/"));
+        const href = html.match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&");
+        if (service) assert.equal(href, contactUrl(service, message), route);
+        else {
+          const url = new URL(href, "https://www.naturchem.cz");
+          assert.equal(url.searchParams.get("category"), "nevim");
+          assert.equal(url.searchParams.get("message"), message.trim());
+          assert.equal(url.searchParams.has("service"), false);
+        }
       }
       for (const route of ["/sluzby/mereni-vibraci", "/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci", "/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny",
         "/poradna/vibrace-vice-nastroju-v-jedne-smene", "/poradna/vibrace-voziku-pojezd-dva-povrchy"]) {
@@ -182,6 +196,7 @@ async function main() {
         const url = new URL(html.match(/href="([^"]+)"/)[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz");
         assert.equal(url.pathname + url.hash, "/kontakt#poptavkovy-formular");
         const expected = [["service", "Měření vibrací"]];
+        if (route === "/sluzby/mereni-vibraci") expected.push(["message", enquiries[route][1].trim()]);
         if (route === "/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny") {
           const dir = locale === "cs" ? "articles" : "articles-" + locale;
           const md = fs.readFileSync(path.join(root, "content", dir, path.basename(route) + ".md"), "utf8");

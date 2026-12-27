@@ -20,6 +20,19 @@ import { TurnstileField } from "@/components/TurnstileField";
 import { DraftGuard } from "./DraftGuard";
 import { MunicipalityInput } from "./MunicipalityInput";
 
+// Only offer a companion for an explicit, single-service brief. Keep the
+// existing form checkboxes as the sole source of submitted service values.
+const companion: Partial<Record<ContactServiceOption, ContactServiceOption>> = {
+  "Měření vibrací": "Měření hluku a akustika",
+  "Měření hluku a akustika": "Měření vibrací",
+  "Hlukové studie": "Rozptylové studie",
+  "Rozptylové studie": "Hlukové studie",
+  "Měření emisí": "Provozní řády",
+  "Provozní řády": "Měření emisí",
+  "Kolaudační měření": "Měření osvětlení",
+  "Měření nové haly": "Měření pracovního prostředí"
+};
+
 const examples: Partial<Record<ContactServiceOption, string>> = {
   "Měření hluku a akustika": "Například: Potřebujeme změřit hluk z nové vzduchotechniky v Táboře. V provozu je i v noci.",
   "Hlukové studie": "Například: Projektujeme výrobní halu poblíž obytné zástavby. Potřebujeme posoudit hluk z dopravy a chlazení.",
@@ -87,11 +100,21 @@ export function ContactForm({
   const hasDraft = edited || attachments.length > 0 ||
     selectedServices.length !== initialServices.length ||
     selectedServices.some(service => !initialServices.includes(service));
+  const extra = initialServices.length === 1 ? companion[initialServices[0]] : undefined;
   const visibleServiceChoices = includeInitialContactServiceChoices(
     locale,
     serviceChoices,
-    initialServices
+    extra ? [...initialServices, extra] : initialServices
   );
+  const suggested = extra && selectedServices.includes(initialServices[0]) &&
+    selectedServices.every(service => service === initialServices[0] || service === extra)
+    ? visibleServiceChoices.find(choice => choice.value === extra) : undefined;
+  function changeService(value: ContactServiceOption, add: boolean) {
+    setSelectedServices(current => {
+      const services = current ?? initialServices;
+      return add ? [...new Set([...services, value])] : services.filter(item => item !== value);
+    });
+  }
   const inquiryCategory =
     selectedServices.length > 0 || initialServices.length > 0
       ? resolveInquiryCategory(selectedServices)
@@ -305,6 +328,15 @@ export function ContactForm({
         <p className="contact-selected-services" aria-live="polite">
           <strong>{t.selectedServices}</strong>{" "}
           {selectedServices.map(value => visibleServiceChoices.find(choice => choice.value === value)?.label ?? value).join(", ")}
+          {suggested && (
+            <button type="button" className="contact-add-service" aria-pressed={selectedServices.includes(suggested.value)}
+              onClick={() => changeService(suggested.value, !selectedServices.includes(suggested.value))}>
+              {selectedServices.includes(suggested.value)
+                ? (locale === "cs" ? "Odebrat" : locale === "de" ? "Entfernen" : "Remove")
+                : (locale === "cs" ? "Přidat" : locale === "de" ? "Hinzufügen" : "Add")}
+              {": "}{suggested.label}
+            </button>
+          )}
         </p>
       ) : null}
 
@@ -401,7 +433,10 @@ export function ContactForm({
 
       <details className="contact-form-details contact-form-supplements">
         <summary>
-          {initialDistrict ? t.optionalAttachmentsDeadline : t.optionalDetails}
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <path d="M20 11 11 20a6 6 0 0 1-8-8l9-9a4 4 0 0 1 6 6l-9 9a2 2 0 0 1-3-3l8-8" />
+          </svg>
+          <span>{initialDistrict ? t.optionalAttachmentsDeadline : t.optionalDetails}</span>
           {attachments.length > 0 && <span className="contact-file-count"> ({attachments.length})</span>}
         </summary>
         <div className="contact-form-supplements-grid">
@@ -524,14 +559,7 @@ export function ContactForm({
                   name="services"
                   value={service.value}
                   checked={checked}
-                  onChange={(event) => {
-                    const add = event.target.checked;
-                    setSelectedServices(current => {
-                      const services = current ?? initialServices;
-                      return add ? [...new Set([...services, service.value])]
-                        : services.filter(value => value !== service.value);
-                    });
-                  }}
+                  onChange={event => changeService(service.value, event.target.checked)}
                 />
                 <span>{service.label}</span>
               </label>

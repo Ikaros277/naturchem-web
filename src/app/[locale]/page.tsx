@@ -103,9 +103,14 @@ export default async function Home({ params }: Props) {
         <div className={styles.container}>
           <h2 className={styles.offerHeading} id="home-offer-heading">{messages.home.offerTitle}</h2>
           <HomeServiceIndex locale={locale} />
-          <a href={link("/sluzby")} className={styles.catalogLink}>
-            {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
-          </a>
+          <nav className={styles.moreServices} aria-label={locale === "cs" ? "Další měření" : locale === "de" ? "Weitere Messungen" : "More measurements"}>
+            <a href={link("/sluzby/mereni-vibraci")} className={styles.textLink}>{locale === "cs" ? "Měření vibrací na pracovišti" : locale === "de" ? "Vibrationen am Arbeitsplatz" : "Workplace vibration"}</a>
+            <a href={link("/sluzby/mereni-osvetleni")} className={styles.textLink}>{locale === "cs" ? "Měření osvětlení" : locale === "de" ? "Beleuchtungsmessung" : "Lighting measurements"}</a>
+            <a href={link("/sluzby/mereni-mikroklimatu")} className={styles.textLink}>{locale === "cs" ? "Měření mikroklimatu" : locale === "de" ? "Raumklimamessung" : "Thermal conditions"}</a>
+            <a href={link("/sluzby")} className={styles.catalogLink}>
+              {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
+            </a>
+          </nav>
           {locale === "cs" ? (
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
@@ -116,16 +121,17 @@ export default async function Home({ params }: Props) {
                   {noiseAreas.map(({ href, area }) => <a key={href} href={link(href)}>{area}</a>)}
                 </nav>
                 <div className={styles.labServices}>
-                  <a href={link("/sluzby/mereni-vibraci")} className={styles.textLink}>Měření vibrací na pracovišti</a>
                   <a href={link("/jihocesky-kraj")} className={styles.textLink}>Služby v Jihočeském kraji</a>
                 </div>
               </div>
               <a className={styles.labLocation} href={link("/kontakt")}>
-                <svg aria-hidden="true" viewBox="0 0 220 140" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
-                  <use href="/graphics/home-symbols-20261215.svg#map" />
-                  <g data-motif="pin">
-                    <path d="M112 90Q86 62 86 48a26 26 0 1 1 52 0q0 14-26 42Z" fill="#12604f" stroke="white" strokeWidth="3" />
-                    <circle cx="112" cy="48" r="9" fill="white" stroke="none" />
+                <svg aria-hidden="true" viewBox="0 0 256 154" fill="none" strokeLinejoin="round">
+                  <use href="/graphics/cesko-pracoviste-20261227.svg#offices" />
+                  <g stroke="#fff" strokeWidth="2" fill="#12604f">
+                    <g data-motif="pin">
+                      <path d="M93 118Q81 104 81 98a12 12 0 0 1 24 0q0 6-12 20Z" fill="#133f52" />
+                      <circle cx="93" cy="98" r="4" fill="#ffc65d" stroke="none" />
+                    </g>
                   </g>
                 </svg>
                 <span><strong>Naše pracoviště</strong>

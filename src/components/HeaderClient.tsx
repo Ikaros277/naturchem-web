@@ -76,6 +76,7 @@ function useDelayedHover(delayMs = 240) {
 export function HeaderClient({
   labels: t,
   vibrationInquiry,
+  enquiries,
   experienceMegaGroups,
   careerNavLink,
   salesNavLink,
@@ -251,7 +252,7 @@ export function HeaderClient({
                   {t.contact}
                 </LocaleLink>
                 {careerNavLink ? (
-                  <LocaleLink href={careerNavLink.href} className="nav-mobile-link" aria-current={careerIsActive ? "page" : undefined} onClick={closeMenu}>
+                  <LocaleLink href={careerNavLink.href} className="nav-mobile-link nav-secondary-link" aria-current={careerIsActive ? "page" : undefined} onClick={closeMenu}>
                     {careerNavLink.label}
                   </LocaleLink>
                 ) : null}
@@ -263,7 +264,7 @@ export function HeaderClient({
                 <div className="nav-mobile-lang-row">
                   <LanguageSwitcher />
                 </div>
-                <HeaderInquiryCta className="button nav-mobile-cta" labels={t} pathname={pathname} vibrationInquiry={vibrationInquiry} onClick={closeMenu} />
+                <HeaderInquiryCta className="button nav-mobile-cta" labels={t} pathname={pathname} enquiries={enquiries} vibrationInquiry={vibrationInquiry} onClick={closeMenu} />
               </div>
             </div>
           </div>,
@@ -383,14 +384,14 @@ export function HeaderClient({
             </div>
             <LocaleLink href={kontaktNav.href}>{t.contact}</LocaleLink>
             {careerNavLink ? (
-              <LocaleLink href={careerNavLink.href} aria-current={careerIsActive ? "page" : undefined}>{careerNavLink.label}</LocaleLink>
+              <LocaleLink href={careerNavLink.href} className="nav-secondary-link" aria-current={careerIsActive ? "page" : undefined}>{careerNavLink.label}</LocaleLink>
             ) : null}
             <LocaleLink href={salesNavLink.href} className="nav-sales-link nav-secondary-link" prefetch={false}>
               {salesNavLink.label}
             </LocaleLink>
           </nav>
 
-          <HeaderInquiryCta className="button nav-cta-main" labels={t} pathname={pathname} vibrationInquiry={vibrationInquiry} />
+          <HeaderInquiryCta className="button nav-cta-main" labels={t} pathname={pathname} enquiries={enquiries} vibrationInquiry={vibrationInquiry} />
             <button
               ref={mobileToggleRef}
               type="button"

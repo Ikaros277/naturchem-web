@@ -360,7 +360,8 @@ async function main() {
         assert.match(localLab, /href="\/mereni-hluku-havlickuv-brod\/"/);
         assert.match(localLab, /Rudolfovská 119\/57, České Budějovice/, "Retain the exact laboratory address");
         assert.match(localLab, /href="\/mereni-hluku-ceske-budejovice\/"/);
-        assert.match(localLab, /href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Link directly to workplace measurements without relying on opening the dynamic menu");
+        assert.doesNotMatch(localLab, /href="\/sluzby\/mereni-vibraci/);
+        assert.match(home.split('id="home-offer-heading"')[1].split('<aside')[0], /href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Link directly to workplace measurements without relying on opening the dynamic menu");
         assert.match(localLab, /href="\/jihocesky-kraj\/"/);
         assert.match(localLab, /href="\/kontakt\/"/);
       } else {

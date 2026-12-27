@@ -15,21 +15,7 @@ import { renderRichText, stripRichText } from "@/lib/rich-text";
 import type { SeoLanding } from "@/lib/seo-landings";
 import { company, siteUrl } from "@/lib/site";
 
-const specificBriefs: Record<string, string> = {
-  "autorizovana-osoba-mereni-emisi": "Poptávám autorizované měření emisí. Provozovna a typ zdroje:",
-  "mereni-emisi-kotelen": "Poptávám měření emisí kotelny. Místo, palivo a typ kotle:",
-  "mereni-emisi-lakoven": "Poptávám měření emisí z lakovny. Místo, druh lakování a výduchy:",
-  "mereni-emisi-bioplynovych-stanic": "Poptávám měření emisí bioplynové stanice. Místo a typ jednotky:",
-  "mereni-emisi-drevozpracujicich-provoze": "Poptávám měření emisí z odsávání při zpracování dřeva. Provoz a výduchy:",
-  "mereni-emisi-dieselagregat": "Poptávám měření emisí dieselagregátu. Místo, typ a způsob využití (např. záložní zdroj):",
-  "mereni-emisi-susaren": "Poptávám měření emisí ze sušárny. Místo, sušený materiál a palivo:",
-  "ispop-rocni-hlaseni-emise": "Poptávám roční hlášení emisí do ISPOP. Provozovna a ohlašovaný rok:",
-  "mereni-prasnosti": "Poptávám měření prašnosti na pracovišti. Místo, činnost a zpracovávaný materiál:",
-  "mereni-hluku-ceske-budejovice": "Poptávám měření hluku. Obec, zdroj hluku a účel měření:",
-  "mereni-hluku-tepelneho-cerpadla-vzt": "Poptávám měření hluku zařízení. Typ zařízení, obec a doba provozu:",
-  "mereni-pracovniho-prostredi-kategorizace-praci": "Potřebujeme měření pro kategorizaci prací. Místo, profese a činnosti během směny:",
-  "rozptylova-studie-povoleni": "Poptávám rozptylovou studii pro povolení provozu. Místo, zdroj a plánovaná změna:"
-};
+import { landingBrief } from "@/lib/page-enquiries";
 
 type Props = {
   landing: SeoLanding;
@@ -45,7 +31,7 @@ export async function SeoLandingPage({ landing, locale }: Props) {
   const brief = getOpenLandingBrief(landing.slug, locale);
   const contactHref = link(brief
     ? contactCategoryUrl("nevim", brief.message)
-    : contactUrl(landing.contactService, locale === "cs" ? specificBriefs[landing.slug] : undefined));
+    : contactUrl(landing.contactService, landingBrief(landing.slug, locale)));
 
   const serviceData = {
     "@context": "https://schema.org",

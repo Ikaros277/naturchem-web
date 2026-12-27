@@ -9923,6 +9923,13 @@ body:has(.live-chat-whatsapp) .tawk-min-container {
   text-align: left;
 }
 
+.nav-desktop .nav-secondary-link,
+.nav-mobile-nav .nav-secondary-link {
+  font-size: .94rem;
+  color: #526573;
+  font-weight: 500;
+}
+.nav-desktop .nav-secondary-link:first-of-type { margin-inline-start: .3rem; }
 .nav-sales-link.nav-secondary-link,
 .nav-sales-link.nav-secondary-link:hover {
   color: #526573 !important;

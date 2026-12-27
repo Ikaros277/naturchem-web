@@ -236,6 +236,15 @@ function checkVibrationCases(folder, lang, prefix) {
 for (const lang of ["cs", "en", "de"]) {
   const folder = path.join(root, ".next/server/app", lang);
   const prefix = lang === "cs" ? "" : "/" + lang;
+  // Match the exact editable brief, not just a broad service category.
+  for (const route of [...Object.keys(expected).map(slug => "sluzby/" + slug),
+    "mereni-pro-kolaudaci", "mereni-nove-haly", "pro-stavebni-firmy", "mereni-emisi-kotelen"]) {
+    const html = fs.readFileSync(path.join(folder, route + ".html"), "utf8");
+    const header = html.match(/<a\b(?=[^>]*nav-cta-main)[^>]*href="([^"]+)"/)?.[1];
+    const primary = html.split(/<main\b/)[1]?.match(/href="([^"]*\/kontakt\/\?[^"]*#poptavkovy-formular)"/)?.[1];
+    assert.ok(primary, lang + "/" + route + ": business inquiry link missing");
+    assert.equal(header, primary, lang + "/" + route + ": header lost service or customer brief");
+  }
   checkVibrationCases(folder, lang, prefix);
   checkLandingBriefs(folder, lang, prefix);
   const guide = fs.readFileSync(path.join(folder, "nastroje/pruvodce.html"), "utf8").split("</main>")[0];

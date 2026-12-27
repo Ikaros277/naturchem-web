@@ -110,9 +110,11 @@ for (const locale of ["cs", "en", "de"]) {
   assert.equal((nav.match(/<a\b/g) || []).length, 6, "Keep all six category destinations without introducing redundant links");
   const messages = require(path.join(root, "messages", locale + ".json"));
   const quickContacts = renderToStaticMarkup(React.createElement(ContactQuickLinks, {
-    phoneLabel: messages.contact.phone, emailLabel: messages.contact.email
+    phoneLabel: messages.contact.phone, emailLabel: messages.contact.email, writtenFirst: locale === "de"
   }));
   assert.equal((quickContacts.match(/<a\b/g) || []).length, 2);
+  assert.equal(quickContacts.indexOf('href="mailto:') < quickContacts.indexOf('href="tel:'), locale === "de");
+  assert.equal(/aria-label="[^"]*\(Tschechisch\)"/.test(quickContacts), locale === "de");
   assert.ok(quickContacts.includes('href="tel:' + company.phones[0].replaceAll(" ", "") + '"'));
   assert.ok(quickContacts.includes('href="mailto:' + company.email + '"'));
   for (const label of [messages.contact.phone, messages.contact.email]) assert.ok(quickContacts.includes('aria-label="' + label + ': '), "Direct contacts must have localized accessible names");

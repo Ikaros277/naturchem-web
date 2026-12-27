@@ -18,7 +18,10 @@ export type ExperienceHeaderMegaGroup = ExperienceMegaMenuGroup;
 /** @deprecated Use ServiceHeaderMegaGroup or ONasHeaderMegaGroup */
 export type HeaderMegaGroup = ServiceHeaderMegaGroup;
 
+export type PageEnquiries = Record<string, [service: string | null, message?: string]>;
+
 export type HeaderClientProps = {
+  enquiries: PageEnquiries;
   labels: HeaderLabels;
   vibrationInquiry: HeaderNavLink;
   experienceMegaGroups: readonly ExperienceHeaderMegaGroup[];

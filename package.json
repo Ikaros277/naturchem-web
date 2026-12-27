@@ -15,7 +15,7 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit --incremental false",
-    "test:contact-prefill": "node scripts/verify_contact_prefill.js",
+    "test:contact-prefill": "node scripts/verify_contact_prefill.js && node scripts/verify_regional_prefill.js",
     "test:cache-budget": "node scripts/verify_cache_budget.js",
     "test:article-routing": "node scripts/verify_article_routing.js",
     "test:article-reading": "node scripts/verify_article_reading.js",

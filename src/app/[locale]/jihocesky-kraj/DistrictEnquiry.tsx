@@ -1,18 +1,13 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import Link from "next/link";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { CONTACT_FORM_ID } from "@/lib/contact-url";
+import { shareRegionalInquiry } from "@/lib/regional-inquiry-link";
 import type { ContactServiceOption } from "@/lib/contact-services";
+import { southBohemiaDistricts as districts } from "@/lib/south-bohemia-districts";
 import s from "./region.module.css";
-
-// Schematic dispatch area, not client locations. Coordinates are percentages.
-const districts = [
-  ["České Budějovice", 50, 58], ["Český Krumlov", 42, 84], ["Jindřichův Hradec", 82, 40],
-  ["Písek", 33, 18], ["Prachatice", 15, 60], ["Strakonice", 15, 36], ["Tábor", 59, 14]
-] as const;
 
 const options: [ContactServiceOption, string, string, string][] = [
   ["Měření pracovního prostředí", "Pracovní prostředí", "Workplace exposure", "Arbeitsplatz"],
@@ -45,7 +40,7 @@ const EnquiryLink = createContext<((service?: ContactServiceOption) => string) |
 export function ProjectEnquiry({ service, children }: { service: ContactServiceOption; children: ReactNode }) {
   const href = useContext(EnquiryLink);
   if (!href) throw new Error("ProjectEnquiry requires DistrictEnquiry");
-  return <Link prefetch={false} className={s.projectLink} href={href(service)}>{children}</Link>;
+  return <a className={s.projectLink} href={href(service)}>{children}</a>;
 }
 
 export function DistrictEnquiry({ locale, children }: { locale: Locale; children: ReactNode }) {
@@ -72,6 +67,7 @@ export function DistrictEnquiry({ locale, children }: { locale: Locale; children
     return () => { cancelAnimationFrame(frame); window.removeEventListener("pageshow", restore); };
   }, []);
   const location = district ? t("Okres ", "District: ", "Bezirk: ") + district : t("Jihočeský kraj", "South Bohemia", "Südböhmen");
+  const districtKey = districts.find(([name]) => name === district)?.[3];
   function choices(group: typeof options) {
     return <div className={s.options}>
       {group.map(([id, cs, en, de]) => (
@@ -88,30 +84,47 @@ export function DistrictEnquiry({ locale, children }: { locale: Locale; children
     if (services.length > 1) params.set("services", services.slice(1).join(","));
     const vibration = services.includes("Měření vibrací");
     const emission = services.includes("Měření emisí");
-    const brief = vibration && emission
-      ? t("Obec, zdroj emisí a práce s nářadím nebo vozidly:", "Town, emission source and work with tools or vehicles:", "Ort, Emissionsquelle und Tätigkeiten mit Werkzeugen oder Fahrzeugen:")
+    const detail = vibration && emission
+      ? t("zdroj emisí a práce s nářadím nebo vozidly:", "emission source and work with tools or vehicles:", "Emissionsquelle und Tätigkeiten mit Werkzeugen oder Fahrzeugen:")
       : vibration
-        ? t("Obec, používané nářadí nebo vozidla a popis směny:", "Town, tools or vehicles used and typical shift:", "Ort, Werkzeuge oder Fahrzeuge und typischer Schichtablauf:")
+        ? t("používané nářadí nebo vozidla a popis směny:", "tools or vehicles used and typical shift:", "Werkzeuge oder Fahrzeuge und typischer Schichtablauf:")
         : emission
-          ? t("Obec, zařízení a důvod měření emisí:", "Town, equipment and reason for emission testing:", "Ort, Anlage und Anlass der Emissionsmessung:")
-          : t("Obec a popis zakázky:", "Town and project details in Czechia:", "Projektort in Tschechien und Vorhaben:");
-    params.set("message", location + "\n" + brief);
+          ? t("zařízení a důvod měření emisí:", "equipment and reason for emission testing:", "Anlage und Anlass der Emissionsmessung:")
+          : t("popis zakázky:", "project details in Czechia:", "Vorhaben:");
+    if (districtKey) {
+      params.set("district", districtKey);
+      params.set("message", detail.charAt(0).toUpperCase() + detail.slice(1));
+    } else {
+      const place = vibration || emission
+        ? t("Obec, ", "Town, ", "Ort, ")
+        : t("Obec a ", "Town and ", "Projektort in Tschechien und ");
+      params.set("message", location + "\n" + place + detail);
+    }
     return localizeHref("/kontakt?" + params.toString() + "#" + CONTACT_FORM_ID, locale);
   }
+  const formHref = enquiryHref();
+  const selectionHref = district || selected.length > 0 ? formHref : undefined;
+  useEffect(() => {
+    if (selectionHref) return shareRegionalInquiry(selectionHref);
+  }, [selectionHref]);
+
   return (
     <>
-      <nav className={s.combined} aria-label={t("Společné zadání", "Combined enquiries", "Gemeinsame Anfrage")}>
+      <nav id="poptavka" className={s.combined} aria-label={t("Společné zadání", "Combined enquiries", "Gemeinsame Anfrage")}>
         <strong>{selected.length
           ? t("Přidat k Vašemu výběru a přejít k poptávce", "Include your selection and request a quote", "Mit Ihrer Auswahl zusammen anfragen")
           : t("Dvě služby v jedné poptávce", "Request two services together", "Zwei Leistungen gemeinsam anfragen")}</strong>
-        <Link prefetch={false} href={enquiryHref("Hlukové studie", "Rozptylové studie")}>
+        <a href={enquiryHref("Měření vibrací", "Měření hluku a akustika")}>
+          {t("Měření hluku a vibrací na pracovišti", "Workplace noise and vibration measurements", "Lärm- und Vibrationsmessung am Arbeitsplatz")}
+        </a>
+        <a href={enquiryHref("Hlukové studie", "Rozptylové studie")}>
           {t("Hluková a rozptylová studie", "Noise and air dispersion studies", "Schallgutachten und Ausbreitungsrechnung")}
-        </Link>
-        <Link prefetch={false} href={enquiryHref("Měření emisí", "Provozní řády")}>
+        </a>
+        <a href={enquiryHref("Měření emisí", "Provozní řády")}>
           {t("Měření emisí a provozní řád", "Emission measurements and operating rules", "Emissionsmessung und Betriebsvorschrift")}
-        </Link>
+        </a>
       </nav>
-      <section className={s.planner} id="poptavka" aria-labelledby="region-inquiry">
+      <section className={s.planner} aria-labelledby="region-inquiry">
         <div className={s.area}>
           <h2 id="region-inquiry">{t("Kde je Váš provoz nebo stavba?", "Where is your site?", "Wo liegt Ihr Standort?")}</h2>
           <p>{t("Okres můžete vybrat na mapě nebo upřesnit později.", "Select the district on the map or add it later.", "Wählen Sie den Bezirk auf der Karte oder ergänzen Sie ihn später.")}</p>
@@ -141,9 +154,9 @@ export function DistrictEnquiry({ locale, children }: { locale: Locale; children
             {selected.length > 0 && <><br />{t("Vybrané služby", "Selected services", "Ausgewählte Leistungen")} ({selected.length}): {" "}
               {allOptions.filter(([id]) => selected.includes(id)).map(([, cs, en, de]) => t(cs, en, de)).join(", ")}</>}
           </p>
-          <Link prefetch={false} className={s.cta} href={enquiryHref()}>
+          <a className={s.cta} href={formHref}>
             {t("Pokračovat k formuláři", "Continue to enquiry", "Zum Anfrageformular")}
-          </Link>
+          </a>
         </div>
       </section>
       <EnquiryLink.Provider value={enquiryHref}>{children}</EnquiryLink.Provider>

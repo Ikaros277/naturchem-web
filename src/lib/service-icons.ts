@@ -140,19 +140,6 @@ export function getPoradnaTopicIconKey(topic: string): ServiceIconKey {
   return poradnaTopicToIcon[topic] ?? "default";
 }
 
-const accreditationScopeToIcon: Record<string, ServiceIconKey> = {
-  "Emise ze stacionárních zdrojů": "emise",
-  "Pracovní a vnitřní ovzduší": "pracovni-prostredi",
-  Mikroklima: "mikroklima",
-  Osvětlení: "osvetleni",
-  Vibrace: "vibrace",
-  Hluk: "hluk"
-};
-
-export function getAccreditationScopeIconKey(title: string): ServiceIconKey {
-  return accreditationScopeToIcon[title] ?? "default";
-}
-
 const authorizationToIcon: Record<string, ServiceIconKey> = {
   EIA: "eia",
   "Rozptylové studie": "rozptyl",

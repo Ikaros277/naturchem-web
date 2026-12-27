@@ -40,4 +40,4 @@ Die tschechischen [Vorschriften zum Schutz vor Vibrationen](https://e-sbirka.gov
 
 Für eine [Schwingungsmessung](/de/sluzby/mereni-vibraci/) senden Sie uns Tätigkeiten, Werkzeuge und Einsatzzeiten. Wenn die Arbeit je nach Auftrag wechselt, legen Sie zwei typische Schichtabläufe bei. Wir schlagen vor, wie sich beide in der Beurteilung berücksichtigen lassen.
 
-[Ihre Anfrage an NATURCHEM](/de/kontakt/#poptavkovy-formular)
+[Hand-Arm-Vibrationen messen lassen](/de/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Bitte%20erstellen%20Sie%20mir%20ein%20Angebot%20f%C3%BCr%20die%20Messung%20von%20Hand-Arm-Vibrationen.%20Einsatzort%2C%20Werkzeuge%20und%20Einsatzdauer%20je%20Werkzeug%20und%20Schicht%3A#poptavkovy-formular)

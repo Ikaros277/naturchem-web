@@ -34,9 +34,9 @@ export function caseMeasurement(id: string, locale: Locale) {
         label: t("Vibrace na pracovišti", "Workplace vibration", "Vibrationen am Arbeitsplatz"),
         action: t("Poptat měření hluku a vibrací", "Request noise and vibration measurements", "Lärm- und Vibrationsmessung anfragen"),
         href: contactUrl("Měření vibrací", t(
-          "Poptávám měření hluku a vibrací při práci v terénu. Místo a činnosti během směny:",
-          "Please quote for noise and vibration measurements during field work. Site and tasks during a shift:",
-          "Bitte um ein Angebot für Lärm- und Vibrationsmessungen im Außeneinsatz. Ort und Tätigkeiten während der Schicht:"
+          "Prosím o nabídku měření při práci v terénu. Místo a činnosti během směny:",
+          "Please quote for measurements during field work. Site and tasks during a shift:",
+          "Bitte um ein Angebot für Messungen im Außeneinsatz. Ort und Tätigkeiten während der Schicht:"
         ), ["Měření hluku a akustika"])
       };
   }

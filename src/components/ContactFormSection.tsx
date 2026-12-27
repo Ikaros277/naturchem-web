@@ -61,14 +61,19 @@ export function ContactFormSection({ serviceChoices }: Props) {
   useEffect(() => {
     if (initialized.current) return;
     initialized.current = true;
-    setPrefill(takeGuideDraft(window.location.search) ??
-      { ...readContactUrlPrefill(window.location.search), fromGuide: false });
+    const defaults = takeGuideDraft(window.location.search) ??
+      { ...readContactUrlPrefill(window.location.search), fromGuide: false };
+    // A visitor can type before the client bundle arrives. Keep the existing
+    // town input in place if replacing it with the district would lose an edit.
+    const town = document.querySelector<HTMLInputElement>(`#${CONTACT_FORM_ID} input[name=location]`);
+    setPrefill(town?.value ? { ...defaults, initialDistrict: undefined } : defaults);
   }, []);
 
   useEffect(() => {
     function shouldScrollToForm() {
       const hasQueryPrefill =
         Boolean(prefill.initialMessage) ||
+        Boolean(prefill.initialDistrict) ||
         prefill.initialCategory !== undefined ||
         prefill.initialServices.length > 0;
       const hasFormHash = window.location.hash === `#${CONTACT_FORM_ID}`;
@@ -78,28 +83,22 @@ export function ContactFormSection({ serviceChoices }: Props) {
     function scrollToForm() {
       if (!shouldScrollToForm()) return;
       const el = document.getElementById(CONTACT_FORM_ID);
-      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (el && !el.contains(document.activeElement)) el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
     scrollToForm();
     window.addEventListener("hashchange", scrollToForm);
     return () => window.removeEventListener("hashchange", scrollToForm);
-  }, [prefill.initialCategory, prefill.initialMessage, prefill.initialServices.length]);
-
-  const formKey = [
-    prefill.initialCategory ?? "nevim",
-    prefill.initialMessage,
-    ...prefill.initialServices
-  ].join("|");
+  }, [prefill.initialCategory, prefill.initialMessage, prefill.initialDistrict, prefill.initialServices.length]);
 
   return (
     <ContactFormErrorBoundary>
       <ContactForm
-        key={formKey}
         fromGuide={prefill.fromGuide}
         serviceChoices={serviceChoices}
         initialCategory={prefill.initialCategory}
         initialMessage={prefill.initialMessage}
+        initialDistrict={prefill.initialDistrict}
         initialServices={prefill.initialServices}
       />
     </ContactFormErrorBoundary>

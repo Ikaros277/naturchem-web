@@ -257,7 +257,7 @@
 .advice h2, .summary aside h2 { font-size: 1.31rem; margin-bottom: .33rem; }
 .summary aside { padding: clamp(20px, 2.2vw, 29px); }
 .summary .offer { background: linear-gradient(135deg,#102c44,#133e4a); border-top: 4px solid #44b897; }
-.offer h2, .offer p, .offer .detail { color: white; }
+.offer h2, .offer p, .offer label, .offer .detail { color: white; }
 .offer p, .tip p { margin-top: .75rem; }
 .tip { background: var(--wash); border-top: 4px solid var(--tone); }
 .offer .detail { display: inline-block; font-size: .99rem; margin-top: 15px; }

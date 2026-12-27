@@ -1,33 +1,51 @@
 import type { Locale } from "@/lib/i18n/locales";
-import { locales } from "@/lib/i18n/locales";
 import { localizedCanonical } from "@/lib/i18n/metadata-helpers";
 import { getOrganizationSchemaCopy } from "@/lib/organization-jsonld-i18n";
-import { company, getCompanyOffices, services, siteUrl } from "@/lib/site";
+import { company, getCompanyOffices, siteUrl, type CompanyOffice } from "@/lib/site";
+import type { ServiceGroup } from "@/lib/service-groups";
 
-export type OrganizationCatalogService = {
-  href: string;
-  title: string;
-  short: string;
-};
+const labId = `${siteUrl}/#localbusiness`;
 
-function resolveCatalogServices(
-  locale: Locale,
-  catalogServices?: readonly OrganizationCatalogService[]
-): readonly OrganizationCatalogService[] {
-  if (catalogServices?.length) return catalogServices;
-  return services.map((service) => ({
-    href: service.href,
-    title: service.title,
-    short: service.short
-  }));
+function isLab(office: CompanyOffice) {
+  return office.street === company.labAddress.street && office.city === company.labAddress.city;
 }
 
-export function buildOrganizationJsonLd(
-  locale: Locale = "cs",
-  catalogServices?: readonly OrganizationCatalogService[]
-) {
+function coordinates(office: CompanyOffice) {
+  return { "@type": "GeoCoordinates", latitude: office.lat, longitude: office.lng };
+}
+
+function catalogRef(locale: Locale) {
+  const url = localizedCanonical("/sluzby", locale);
+  return { "@id": url + "#catalog", "@type": "OfferCatalog", url };
+}
+
+// Publish the full offer list only alongside the actual localized service cards.
+// The shared organization points to it instead of repeating an abridged copy.
+export function buildServiceCatalogJsonLd(locale: Locale, groups: readonly ServiceGroup[]) {
+  return {
+    "@context": "https://schema.org",
+    ...catalogRef(locale),
+    name: getOrganizationSchemaCopy(locale).offerCatalogName,
+    itemListElement: groups.flatMap(group => group.items.map(service => {
+      const url = localizedCanonical(service.href, locale);
+      return {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          "@id": url + "#service",
+          name: service.title,
+          url,
+          description: service.text,
+          provider: { "@id": `${siteUrl}/#organization` },
+          areaServed: "CZ"
+        }
+      };
+    }))
+  };
+}
+
+export function buildOrganizationJsonLd(locale: Locale = "cs") {
   const copy = getOrganizationSchemaCopy(locale);
-  const offerServices = resolveCatalogServices(locale, catalogServices);
 
   return {
     "@context": "https://schema.org",
@@ -53,7 +71,7 @@ export function buildOrganizationJsonLd(
       name: credential.name,
       credentialCategory: credential.category
     })),
-    location: getCompanyOffices().map((office) => ({
+    location: getCompanyOffices().map(office => isLab(office) ? { "@id": labId } : {
       "@type": "Place",
       name: `NATURCHEM — ${office.label}`,
       address: {
@@ -63,12 +81,8 @@ export function buildOrganizationJsonLd(
         addressLocality: office.city,
         addressCountry: "CZ"
       },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: office.lat,
-        longitude: office.lng
-      }
-    })),
+      geo: coordinates(office)
+    }),
     address: {
       "@type": "PostalAddress",
       streetAddress: company.address.street,
@@ -81,37 +95,31 @@ export function buildOrganizationJsonLd(
         "@type": "ContactPoint",
         contactType: "customer support",
         telephone: company.phones[0],
+        areaServed: "CZ",
+        availableLanguage: ["cs", "en"]
+      },
+      {
+        "@type": "ContactPoint",
+        contactType: "customer support",
         email: company.email,
         areaServed: "CZ",
-        availableLanguage: [...locales]
+        availableLanguage: ["cs", "en", "de"]
       }
     ],
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: copy.offerCatalogName,
-      itemListElement: offerServices.map((service, index) => ({
-        "@type": "ListItem",
-        position: index + 1,
-        item: {
-          "@type": "Service",
-          name: service.title,
-          url: localizedCanonical(service.href, locale),
-          description: service.short,
-          provider: { "@id": `${siteUrl}/#organization` },
-          areaServed: "CZ"
-        }
-      }))
-    }
+    hasOfferCatalog: catalogRef(locale)
   };
 }
 
 export function buildLocalBusinessJsonLd(locale: Locale = "cs") {
   const copy = getOrganizationSchemaCopy(locale);
+  const lab = company.branchAddresses.find(isLab);
 
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": `${siteUrl}/#localbusiness`,
+    "@id": labId,
+    sameAs: ["https://www.firmy.cz/detail/1316006-naturchem-s-r-o-ceske-budejovice-4.html"],
+    ...(lab && { geo: coordinates(lab) }),
     name: company.name,
     alternateName: "NATURCHEM",
     url: localizedCanonical("/", locale),

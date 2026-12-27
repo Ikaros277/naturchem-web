@@ -7,6 +7,7 @@ export type ServiceInquiryIntent = {
   contactService?: import("@/lib/contact-services").ContactServiceOption;
   contactMessage: string;
   articlePrompt: string;
+  articleAction?: string;
   quoteBasis?: string;
   quoteGuide?: ServiceQuoteGuide;
 };
@@ -205,8 +206,42 @@ export function getServiceQuoteBasis(slug: string): string | undefined {
   return getServiceInquiryIntent(key)?.quoteBasis ?? additionalQuoteBasis[key];
 }
 
+// A reader asking about a project may not yet know which document is needed.
+const articleEnquiries = new Map<string, ServiceInquiryIntent & { primary: string }>([
+  ["protiprasna-opatreni-na-stavbe-dokumentace-urad", {
+    primary: "technicke-prilohy",
+    contactService: "Technické přílohy pro investory",
+    articlePrompt: "Kde se bude stavět a jaké práce plánujete? Podle popisu stavby a požadavků úřadu Vám navrhneme rozsah podkladů.",
+    articleAction: "Poptat posouzení prašnosti ze stavby",
+    contactMessage: "Potřebujeme posoudit prašnost ze stavby. Místo a plánované práce: ",
+  }],
+  ["skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi", {
+    primary: "odborne-posudky",
+    contactService: "Odborné posudky",
+    articlePrompt: "Popište nám zařízení a plánovanou změnu. Pokud už máte vyjádření úřadu, můžete ho přiložit.",
+    articleAction: "Poptat podklady pro odpadové zařízení",
+    contactMessage: "Potřebujeme podklady pro odpadové zařízení. Místo, typ zařízení a plánovaná změna: ",
+  }],
+  ["skladky-ovzdusi-povinnosti-2027", {
+    primary: "povoleni-provozu",
+    contactService: "Povolení provozu zdroje",
+    articlePrompt: "Pošlete nám současné povolení skládky. Probereme s Vámi, jaké podklady budete potřebovat k jeho změně.",
+    articleAction: "Probrat změnu povolení skládky",
+    contactMessage: "Potřebujeme probrat změnu povolení provozu skládky. Lokalita a popis změny: ",
+  }],
+  ["zapach-z-provozovny-stiznost-pachove-latky", {
+    primary: "odborne-posudky",
+    contactService: "Odborné posudky",
+    articlePrompt: "Kdy a kde je zápach cítit? Napište, co v té době v provozu probíhá. Navrhneme Vám další postup.",
+    articleAction: "Probrat zápach z provozovny",
+    contactMessage: "Potřebujeme řešit zápach z provozovny. Místo, doba výskytu a činnost v provozu: ",
+  }],
+]);
+
 export function getServiceInquiryIntent(slug: string, articleSlug?: string): ServiceInquiryIntent | undefined {
   const key = slug.split("/").pop() ?? slug;
+  const enquiry = articleSlug && articleEnquiries.get(articleSlug);
+  if (enquiry && enquiry.primary === key) return enquiry;
   if (key === "mereni-emisi" && articleSlug === "kontinualni-mereni-emisi-hlaseni-isko-2028") {
     return {
       contactService: "Měření emisí",

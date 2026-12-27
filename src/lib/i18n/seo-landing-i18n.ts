@@ -1,5 +1,21 @@
 import type { Locale } from "@/lib/i18n/locales";
 
+const inquiryLabels: Record<Locale, Partial<Record<string, string>>> = {
+  cs: {
+    "mereni-hluku-ceske-budejovice": "Poptat měření hluku",
+    "mereni-pro-kolaudaci": "Poptat měření pro kolaudaci",
+    "mereni-nove-haly": "Poptat měření nové haly"
+  },
+  en: {
+    "mereni-pro-kolaudaci": "Request measurements for occupancy approval",
+    "mereni-nove-haly": "Request measurements for a new hall"
+  },
+  de: {
+    "mereni-pro-kolaudaci": "Messungen zur Abnahme anfragen",
+    "mereni-nove-haly": "Messungen für eine neue Halle anfragen"
+  }
+};
+
 const copy = {
   cs: {
     processEyebrow: "Postup spolupráce",
@@ -67,5 +83,35 @@ const copy = {
 } as const;
 
 export function getSeoLandingCopy(locale: Locale) {
-  return copy[locale];
+  return { ...copy[locale], inquiryLabels: inquiryLabels[locale] };
+}
+
+// These pages describe a customer's situation. The right service depends on
+// the assignment, so the button and the editable enquiry share one subject.
+type OpenBrief = { label: string; message: string };
+const openBriefs: Record<string, Record<Locale, OpenBrief>> = {
+  "podklady-pro-khs": {
+    cs: { label: "Poptat podklady pro KHS", message: "Potřebujeme podklady pro hygienickou stanici. Provozovna a požadavek KHS:" },
+    en: { label: "Request documents for the KHS", message: "We need documents for the Czech public health authority (KHS). Site and details of the request:" },
+    de: { label: "Unterlagen für die KHS anfragen", message: "Wir benötigen Unterlagen für die tschechische Gesundheitsbehörde (KHS). Betriebsstätte und Anliegen der Behörde:" }
+  },
+  "podklady-pro-cizp": {
+    cs: { label: "Poptat podklady pro úřad", message: "Potřebujeme podklady pro ČIŽP nebo krajský úřad. Zdroj a požadavek úřadu:" },
+    en: { label: "Request documents for the authority", message: "We need documents for the Czech Environmental Inspectorate (ČIŽP) or the regional authority. Emission source and details of the request:" },
+    de: { label: "Unterlagen für die Behörde anfragen", message: "Wir benötigen Unterlagen für die tschechische Umweltinspektion (ČIŽP) oder die Regionalbehörde. Emissionsquelle und Anliegen der Behörde:" }
+  },
+  "mereni-tezkych-kovu-emise": {
+    cs: { label: "Poptat měření kovů", message: "Poptávám měření kovů. Místo odběru (výduch nebo pracoviště) a sledované látky:" },
+    en: { label: "Request metals testing", message: "We need measurements of metals. Sampling location (stack or workplace) and metals of interest:" },
+    de: { label: "Metallmessung anfragen", message: "Wir benötigen eine Messung von Metallen. Ort der Probenahme (Abgaskanal oder Arbeitsplatz) und relevante Metalle:" }
+  },
+  "pro-stavebni-firmy": {
+    cs: { label: "Poptat podklady pro stavbu", message: "Poptávám podklady pro stavbu. Místo, fáze projektu a požadavek:" },
+    en: { label: "Request project documents", message: "We need documents for a construction project. Location, project stage and requirements:" },
+    de: { label: "Unterlagen zum Bauvorhaben anfragen", message: "Wir benötigen Unterlagen für ein Bauvorhaben. Ort, Projektphase und Anforderungen:" }
+  }
+};
+
+export function getOpenLandingBrief(slug: string, locale: Locale): OpenBrief | undefined {
+  return openBriefs[slug]?.[locale];
 }

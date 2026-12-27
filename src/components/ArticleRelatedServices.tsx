@@ -61,7 +61,7 @@ export async function ArticleRelatedServices({ locale, title, slug, topic, hasIn
       </div>
       {intent && contextualInquiry ? <div className={styles.inquiry} data-article-service-inquiry>
         <p>{intent.articlePrompt}</p>
-        <a href={localizeHref(contextualInquiry, locale)}>{service?.contactCta ?? getServiceDetailCopy(locale).inquiry} <span aria-hidden="true">→</span></a>
+        <a href={localizeHref(contextualInquiry, locale)}>{intent.articleAction ?? service?.contactCta ?? getServiceDetailCopy(locale).inquiry} <span aria-hidden="true">→</span></a>
       </div> : isIppc && !hasInlineInquiry ? <p className="article-ippc-inquiry">
         {locale === "cs" ? "Ke změně IPPC nám pošlete aktuální povolení a popis plánované změny."
           : locale === "de" ? "Senden Sie uns für die IPPC-Änderung die aktuelle Genehmigung und eine Beschreibung der geplanten Änderung."

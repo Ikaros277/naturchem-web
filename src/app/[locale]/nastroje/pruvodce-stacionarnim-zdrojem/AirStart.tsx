@@ -1,7 +1,8 @@
 "use client";
 
+import { contactFormHref } from "@/lib/contact-url";
+import { localizeHref } from "@/lib/i18n/navigation";
 import { useState, useRef, useEffect } from "react";
-import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useAirGuideDate } from "./AirGuidePeriod";
 import { goals } from "@/lib/air-advice";
@@ -32,7 +33,7 @@ export function AirStart(){
     if (returning && !goal) focusGuideHeading(header.current);
   },[goal,returning]);
   if(!today) return <p role="status">Načítáme průvodce…</p>;
-  if(today<"2026-11-21"||today>"2027-12-31")return <p>Pro tento den nemáme ověřená pravidla. <Link prefetch={false} href="/kontakt/#poptavkovy-formular">Probrat zdroj s námi</Link></p>;
+  if(today<"2026-11-21"||today>"2027-12-31")return <p>Pro tento den nemáme ověřená pravidla. <a href={localizeHref(contactFormHref, "cs")}>Probrat zdroj s námi</a></p>;
   const direct = typeof window!=="undefined" && window.location.hash==="#kod" && !returning;
   const selected = goal ?? (direct?"all":undefined);
   function back(){setReturning(true);choose(undefined);plan(nextYear);}

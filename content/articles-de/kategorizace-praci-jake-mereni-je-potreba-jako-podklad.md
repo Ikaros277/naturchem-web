@@ -32,7 +32,7 @@ Rechtfertigt eine Änderung die gewöhnliche Kategorie 2, beginnt die 30-Tage-Fr
 | Faktor | Typischer Zusammenhang |
 | --- | --- |
 | Staub und Chemikalien | Materialien und verfahrensbedingt entstehende Stoffe |
-| Lärm und Vibrationen | Technik und Expositionsdauer |
+| Lärm und [Vibrationen](/de/sluzby/mereni-vibraci/) | Technik und Expositionsdauer |
 | Hitze und Kälte | Arbeitsschwere und Umgebungsbedingungen |
 | Weitere Faktoren | Körperliche Belastung, Haltung oder Sehanforderungen |
 
@@ -48,7 +48,7 @@ Neue Materialien, Maschinen oder längere Schichten können ältere Unterlagen v
 
 Wir übernehmen Arbeitsplatzmessungen und erläutern ihre Bedeutung für Tätigkeit und Einstufungsunterlagen. Bei Werkzeugen und Fahrzeugen kann es darauf ankommen, die [Vibrationen während der Arbeit](/de/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/) zu beurteilen.
 
-[Arbeitsplatzmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
+[Arbeitsplatzmessungen anfragen](/de/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20pracovn%C3%ADho%20prost%C5%99ed%C3%AD#poptavkovy-formular) · [Arbeitsplatzmessungen](/de/sluzby/pracovni-prostredi/).
 
 ### Quellen
 

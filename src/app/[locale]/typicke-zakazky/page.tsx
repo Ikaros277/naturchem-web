@@ -1,7 +1,6 @@
 import { PracticeNav } from "@/components/PracticeNav";
 import "@/app/cases.generated.css";
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import { CaseStudiesHub } from "@/components/CaseStudiesHub";
 import { JsonLd } from "@/components/Schema";
@@ -125,9 +124,9 @@ export default async function TypickeZakazkyPage({ params }: Props) {
           <a href={`tel:${company.phones[0]?.replace(/\s/g, "")}`}>{company.phones[0]}</a>
         </p>
         <div className="btn-row">
-          <Link href={link(contactFormHref)} className="button">
+          <a href={link(contactFormHref)} className="button">
             {messages.common.requestService}
-          </Link>
+          </a>
         </div>
       </section>
     </main>

@@ -10,13 +10,13 @@ export const accreditationPageMetadata = {
 
 export const accreditationFacts = [
   "Akkreditierungsurkunde Nr. 562/2023",
-  "Prüflabor Nr. 1599, ME- und PP-Abteilungen",
+  "Prüflabor Nr. 1599, Abteilung „ME a PP“",
   "ČSN EN ISO/IEC 17025:2018",
   "Akkreditierung gültig bis 26. Oktober 2028"
 ] as const;
 
 export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
-  { icon: "ippc", text: "Ergebnisse, die bei der Inspektion nachvollziehbar und vertretbar sind" },
+  { icon: "ippc", text: "Im Prüfbericht halten wir die Ergebnisse, die Messbedingungen und die angewandten Methoden fest" },
   { icon: "bezpecnostni-listy", text: "Protokolle direkt für ČIŽP, KHS oder das Bauamt erstellt" },
   { icon: "skoleni", text: "Wir werten die Ergebnisse aus und erläutern ihre Bedeutung" },
   { icon: "povoleni", text: "Immer im Einklang mit dem gültigen Zertifikat und dessen Anhang" }
@@ -44,9 +44,9 @@ export const scopeGroups = [
     text: "Künstliche Beleuchtung im Innen- und Außenbereich."
   },
   {
-    title: "Vibration",
+    title: "Vibrationsmessungen am Arbeitsplatz",
     serviceHref: "/sluzby/mereni-vibraci",
-    text: "Handübertragene Vibration und Ganzkörpervibration für Hygiene- und Arbeitsschutzzwecke."
+    text: "Hand-Arm-Vibrationen und Ganzkörpervibrationen."
   },
   {
     title: "Lärm",
@@ -58,7 +58,7 @@ export const scopeGroups = [
 export const accreditationPageContent = {
   schemaName: "Akkreditierung, Zulassungen und Berufsqualifikationen",
   breadcrumbs: [
-    { name: "Heim", href: "/" },
+    { name: "Startseite", href: "/" },
     { name: "Akkreditierung und Qualifikationen" }
   ],
   hero: {
@@ -73,7 +73,7 @@ export const accreditationPageContent = {
   },
   labScope: {
     title: "Akkreditierter Laborbereich (ISO/IEC 17025)",
-    appendixIntro: "Die vollständige Liste der Methoden und Analysten finden Sie im",
+    appendixIntro: "Die vollständige Liste der Prüfverfahren und Analyten finden Sie in der",
     appendixLinkLabel: "Anlage zur Akkreditierungsurkunde (PDF)",
     equipmentNote:
       "Das Labor nutzt Analysegeräte, Probenahmegeräte, Akustik- und Vibrationsinstrumente, Luxmeter, Pumpen und Laboreinrichtungen zur Probenvorbereitung und -auswertung.",

@@ -39,4 +39,4 @@ Comparing the repaired section tells you about the intervention. Assessing drive
 
 For [vibration measurements](/en/sluzby/mereni-vibraci/), send us the repair plan and dates when the yard will operate normally before and after the work. We will check which measurements are comparable and whether you also need a full-shift assessment.
 
-[Contact NATURCHEM about your project](/en/kontakt/#poptavkovy-formular)
+[Request a forklift vibration comparison](/en/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=We%20would%20like%20to%20compare%20vibration%20exposure%20for%20forklift%20drivers%20before%20and%20after%20the%20surface%20repair.%20Site%2C%20route%20and%20repair%20date%3A#poptavkovy-formular)

@@ -546,24 +546,24 @@ export const seoLandings: SeoLanding[] = [
       "In production and operational halls we measure workplace factors for job categorisation, occupational health and safety documentation and discussions with the hygiene station. We measure under real operating conditions and deliver reports with recommended measures.",
     sections: [
       {
-        heading: "When you need the measurement",
+        heading: "When do you need new measurements?",
         paragraphs: [
-          "The employer classifies jobs into categories according to the occurrence of factors that may affect employees' health (Section 37 of Act No. 258/2000 Coll.). You need measurements when classifying new jobs, after a significant change of technology or work organisation, or at the request of the hygiene station.",
-          "We typically address dust, chemical substances, noise, lighting, microclimate and vibration under real operating conditions."
+          "Replacing machinery or changing shifts can affect exposure. We review the tasks and any previous reports to see which results still apply and what we recommend measuring again.",
+          "For a worker using a grinder, we assess hand-arm vibration. For a forklift driver, we look at whole-body vibration, driving time and the surface along the route."
         ]
       },
       {
         heading: "Who may carry out the measurement",
         paragraphs: [
-          "Measurements for classifying jobs into the second, third or fourth category may be arranged by the employer only through a holder of an accreditation certificate or a holder of an authorisation for the relevant measurements (Section 38 of Act No. 258/2000 Coll.).",
+          "If noise or vibration measurements are needed to classify a job in category 2, 3 or 4, the provider must hold accreditation or authorisation for that measurement (Section 38 of Czech Act No. 258/2000 Coll.).",
           "NATURCHEM is an accredited testing laboratory, No. 1599. Before quoting, we verify that the required methods fall within the accredited scope."
         ]
       },
       {
-        heading: "What we need for the measurement",
+        heading: "What to send us",
         paragraphs: [
-          "A description of work activities, shift length, number of workers, raw materials used and safety data sheets, work procedures, previous reports and any communication with the hygiene station.",
-          "We prepare reports with recommendations for organisational and technical measures."
+          "For a quote, describe a typical shift, the equipment and the number of people involved. If you have previous reports or a request from the Czech regional public health authority (KHS), you can attach them.",
+          "Safety data sheets are useful for work with chemicals. We provide measurement reports with recommendations for technical and organisational measures."
         ]
       }
     ],
@@ -601,22 +601,22 @@ export const seoLandings: SeoLanding[] = [
       {
         question: "Who classifies jobs into categories?",
         answer:
-          "The employer classifies jobs into four categories according to the occurrence of factors and their risk (Section 37 of Act No. 258/2000 Coll.). Measurement results of the workplace environment often serve as the basis."
+          "In the Czech Republic, the employer normally assigns work to category 2 and notifies the relevant public health authority. The authority decides on categories 3 and 4 under Section 37 of Czech Act No. 258/2000 Coll."
       },
       {
-        question: "Who may carry out the measurement for categorisation?",
+        question: "Can an employer measure vibration in-house for job categorisation?",
         answer:
-          "A holder of an accreditation certificate or a holder of an authorisation for the relevant measurements (Section 38 of Act No. 258/2000 Coll.). NATURCHEM is an accredited testing laboratory, No. 1599; we verify the scope of methods before quoting."
+          "Yes, if the employer holds the required accreditation or authorisation for that measurement. Otherwise, you can ask us to measure vibration at your workplace."
       },
       {
         question: "Which factors are measured for categorisation?",
         answer:
-          "Depending on the operation, typically dust, chemical substances in workplace air, noise, vibration, lighting and microclimate. We propose the specific scope from the description of activities and workplaces."
+          "Depending on the tasks, we measure factors such as noise, vibration, dust or airborne chemicals. If an operator uses several machines, we also need to know how long they work at each one."
       },
       {
         question: "What if the jobs fall into the third or fourth category?",
         answer:
-          "The public health protection authority decides on classifying jobs into higher categories on the basis of the employer's documents, including deadlines counted from the start of the work. Verify the exact obligations in the current wording of the act and with the hygiene station; we supply the measurement as an expert basis."
+          "As the employer, you apply to the relevant Czech public health authority for classification. Send us a description of the work and any previous reports. We will recommend the measurements you need and prepare the measurement reports for your application."
       }
     ],
     sourcesEyebrow: "Verified information",

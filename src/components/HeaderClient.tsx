@@ -75,6 +75,7 @@ function useDelayedHover(delayMs = 240) {
 
 export function HeaderClient({
   labels: t,
+  vibrationInquiry,
   experienceMegaGroups,
   careerNavLink,
   salesNavLink,
@@ -262,7 +263,7 @@ export function HeaderClient({
                 <div className="nav-mobile-lang-row">
                   <LanguageSwitcher />
                 </div>
-                <HeaderInquiryCta className="button nav-mobile-cta" labels={t} onClick={closeMenu} />
+                <HeaderInquiryCta className="button nav-mobile-cta" labels={t} pathname={pathname} vibrationInquiry={vibrationInquiry} onClick={closeMenu} />
               </div>
             </div>
           </div>,
@@ -389,7 +390,7 @@ export function HeaderClient({
             </LocaleLink>
           </nav>
 
-          <HeaderInquiryCta className="button nav-cta-main" labels={t} />
+          <HeaderInquiryCta className="button nav-cta-main" labels={t} pathname={pathname} vibrationInquiry={vibrationInquiry} />
             <button
               ref={mobileToggleRef}
               type="button"

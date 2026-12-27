@@ -34,3 +34,5 @@ Jestliže se otřes projevuje jen u některých výrobků, uveďte, které zaká
 Otázka možného poškození budovy je odlišná od hodnocení vlivu vibrací na člověka. Pokud se objevila prasklina nebo jiná změna, zaznamenejte ji a obraťte se na odborníka na stavební konstrukce. Hygienický výsledek pro pracoviště tuto otázku nerozhodne.
 
 Vibrace na pracovištích a v chráněných vnitřních prostorech staveb upravuje [nařízení vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text). V poptávce na [měření vibrací](/sluzby/mereni-vibraci/) popište účel, vztah míst ke stroji a režimy, při nichž se jev projevuje. Podle toho potvrdíme, kterou část můžeme posoudit a jaké podklady jsou potřeba. Právní rámec ochrany zdraví před hlukem a vibracemi stanoví [zákon o ochraně veřejného zdraví](https://e-sbirka.gov.cz/sb/2000/258).
+
+[Probrat vibrace stroje s laboratoří](/kontakt/?category=nevim&message=Pros%C3%ADm%20o%20radu%2C%20kter%C3%A9%20vibrace%20m%C5%AF%C5%BEete%20v%20na%C5%A1em%20p%C5%99%C3%ADpad%C4%9B%20posoudit.%20Kde%20a%20kdy%20se%20vibrace%20stroje%20projevuj%C3%AD%3A#poptavkovy-formular)

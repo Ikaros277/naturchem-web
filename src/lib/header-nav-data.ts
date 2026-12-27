@@ -20,6 +20,7 @@ export type HeaderMegaGroup = ServiceHeaderMegaGroup;
 
 export type HeaderClientProps = {
   labels: HeaderLabels;
+  vibrationInquiry: HeaderNavLink;
   experienceMegaGroups: readonly ExperienceHeaderMegaGroup[];
   salesNavLink: HeaderNavLink;
   careerNavLink?: HeaderNavLink;

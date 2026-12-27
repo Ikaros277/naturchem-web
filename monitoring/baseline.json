@@ -1,8 +1,8 @@
 {
   "site": "https://www.naturchem.cz",
-  "sitemapUrls": 582,
+  "sitemapUrls": 657,
   "minSitemapRatio": 0.95,
-  "dailySample": 40,
+  "dailySample": 30,
   "hygieneSample": 60,
   "criticalPaths": [
     "/",
@@ -13,6 +13,16 @@
     "/reference/",
     "/en/",
     "/de/",
+    "/sluzby/mereni-vibraci/",
+    "/sluzby/mereni-emisi/",
+    "/jihocesky-kraj/",
+    "/sluzby/pracovni-prostredi/",
+    "/mereni-pro-kolaudaci/",
+    "/sluzby/mereni-hluku/",
+    "/sluzby/mereni-mikroklimatu/",
+    "/sluzby/mereni-osvetleni/",
+    "/sluzby/hlukove-studie/",
+    "/sluzby/rozptylove-studie/",
     "/autorizovana-osoba-mereni-emisi/",
     "/mereni-hluku-ke-kolaudaci/",
     "/mereni-emisi-kotelen/",
@@ -23,5 +33,14 @@
     "/de/autorizovana-osoba-mereni-emisi/"
   ],
   "files": ["/sitemap.xml", "/robots.txt", "/llms.txt"],
+  "inquiryServices": {
+    "/sluzby/mereni-vibraci/": [["Měření vibrací"]],
+    "/sluzby/mereni-emisi/": [["Měření emisí"]],
+    "/jihocesky-kraj/": [
+      ["Měření vibrací"],
+      ["Měření emisí", "Provozní řády"],
+      ["Hlukové studie", "Rozptylové studie"]
+    ]
+  },
   "contactFormAnchor": "poptavkovy-formular"
 }

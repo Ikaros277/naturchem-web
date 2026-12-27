@@ -5,11 +5,13 @@ import {
   type ContactServiceOption
 } from "@/lib/contact-services";
 import { resolveInquiryCategory, type InquiryCategoryId, isInquiryCategoryId } from "@/lib/contact-inquiry";
+import { getSelectedDistrict } from "@/lib/south-bohemia-districts";
 
 export type ContactUrlPrefill = {
   initialServices: ContactServiceOption[];
   initialCategory?: InquiryCategoryId;
   initialMessage: string;
+  initialDistrict?: string;
 };
 
 function queryParam(value: string | null): string {
@@ -32,10 +34,8 @@ function serviceName(value: string) {
   return articleServiceAliases.get(value) ?? value;
 }
 
-/** Reads contact-form prefill values from a query string on the client. */
-export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
-  const raw = search.startsWith("?") ? search.slice(1) : search;
-  const params = new URLSearchParams(raw);
+/** Shared by the form and consented CTA clicks. Never read free text here. */
+export function readContactSelection(params: URLSearchParams) {
   const serviceParam = serviceName(queryParam(params.get("service")));
   const sectorParam = queryParam(params.get("sector"));
   const extraParam = queryParam(params.get("services"));
@@ -44,11 +44,16 @@ export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
     : [];
   const initialServices = resolveContactServices(serviceParam, sectorParam, extraServices);
   const categoryParam = queryParam(params.get("category"));
-  const initialCategory = isInquiryCategoryId(categoryParam)
-    ? categoryParam
-    : initialServices.length > 0
-      ? resolveInquiryCategory(initialServices)
-      : undefined;
+  const initialCategory = initialServices.length
+    ? resolveInquiryCategory(initialServices)
+    : isInquiryCategoryId(categoryParam) ? categoryParam : undefined;
+  return { initialServices, initialCategory, serviceParam, sectorParam };
+}
+
+/** Reads contact-form prefill values from a query string on the client. */
+export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
+  const params = new URLSearchParams(search);
+  const { initialServices, initialCategory, serviceParam, sectorParam } = readContactSelection(params);
   // URLSearchParams has decoded the message already. Preserve literal "+" and "%".
   const messageParam = (params.get("message") ?? "").trim().slice(0, 1000);
   const initialMessage = messageParam
@@ -59,9 +64,6 @@ export function readContactUrlPrefill(search = ""): ContactUrlPrefill {
         ? sectorContactMessage(serviceParam)
         : "";
 
-  return {
-    initialServices: [...initialServices],
-    initialCategory,
-    initialMessage
-  };
+  const initialDistrict = getSelectedDistrict(params);
+  return { initialServices, initialCategory, initialMessage, ...(initialDistrict ? { initialDistrict } : {}) };
 }

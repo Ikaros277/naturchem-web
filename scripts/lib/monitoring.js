@@ -89,7 +89,7 @@ function normalizeUrl(url) {
 }
 
 /** Technical problems on one fetched page. `critical` breaks visibility; `warning` is an improvement. */
-function pageIssues(url, response, facts) {
+function pageIssues(url, response, facts, expectedCanonical = response.url) {
   const critical = [];
   const warning = [];
   if (!response.ok) {
@@ -99,8 +99,8 @@ function pageIssues(url, response, facts) {
   const xRobots = response.headers && response.headers.get ? response.headers.get("x-robots-tag") : null;
   if (facts.noindex || (xRobots && /noindex/i.test(xRobots))) critical.push(`${url}: stránka má noindex`);
   if (!facts.canonical) critical.push(`${url}: chybí canonical`);
-  else if (normalizeUrl(facts.canonical) !== normalizeUrl(response.url)) {
-    warning.push(`${url}: canonical míří jinam (${facts.canonical})`);
+  else if (normalizeUrl(facts.canonical) !== normalizeUrl(expectedCanonical)) {
+    warning.push(`${url}: canonical míří jinam`);
   }
   if (response.ms > 5000) critical.push(`${url}: velmi pomalá odpověď (${(response.ms / 1000).toFixed(1)} s)`);
   else if (response.ms > 3000) warning.push(`${url}: pomalá odpověď (${(response.ms / 1000).toFixed(1)} s)`);
@@ -118,6 +118,40 @@ function hygieneIssues(url, facts) {
   else if (facts.description.length < 50) issues.push({ url, kind: "description", text: `popis je krátký (${facts.description.length} znaků)` });
   if (facts.h1Count !== 1) issues.push({ url, kind: "h1", text: `počet H1: ${facts.h1Count}` });
   if (facts.jsonLdCount === 0) issues.push({ url, kind: "schema", text: "chybí strukturovaná data" });
+  return issues;
+}
+
+// A 200 on a different service is still a broken landing page. Read only the
+// public HTML, never submit the form or copy query parameters into alerts.
+function priorityIssues(page, response, facts, baseline) {
+  if (!response.ok) return []; // pageIssues already reports the HTTP error.
+  const issues = [];
+  const expected = new URL(page, baseline.site);
+  if (facts.canonical && facts.canonical !== expected.href) issues.push(page + ": nesprávná kanonická adresa");
+  const services = baseline.inquiryServices[page] || [];
+  if (!services.length && page !== "/kontakt/") return issues;
+
+  const visible = response.text.replace(/<!--[\s\S]*?-->|<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi, "");
+  const main = visible.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] || "";
+  const attr = (tag, name) => decodeEntities(tag.match(new RegExp("\\s" + name + "\\s*=\\s*([\"'])(.*?)\\1", "i"))?.[2] || "");
+  if (page === "/kontakt/") {
+    const form = (main.match(/<form\b[^>]*>/gi) || []).find(tag => attr(tag, "id") === baseline.contactFormAnchor);
+    if (!form || attr(form, "method").toLowerCase() !== "post" || attr(form, "action") !== "/api/contact/") {
+      issues.push(page + ": chybí poptávkový formulář nebo má chybný cíl");
+    }
+    return issues;
+  }
+  const serviceKey = names => [...new Set(names)].sort().join(" + ");
+  const missing = new Set(services.map(serviceKey));
+  for (const tag of main.match(/<a\b[^>]*>/gi) || []) {
+    let dest;
+    try { dest = new URL(attr(tag, "href"), expected); } catch { continue; }
+    if (dest.origin !== expected.origin || dest.pathname !== "/kontakt/" || dest.hash !== "#" + baseline.contactFormAnchor) continue;
+    // A combined offer must not replace the standalone request.
+    const additional = (dest.searchParams.get("services") || "").split(",").map(s => s.trim());
+    missing.delete(serviceKey([dest.searchParams.get("service"), ...additional].filter(Boolean)));
+  }
+  for (const service of missing) issues.push(page + ": chybí přímá poptávka – " + service);
   return issues;
 }
 
@@ -443,6 +477,7 @@ module.exports = {
   fetchText,
   analyzePage,
   pageIssues,
+  priorityIssues,
   hygieneIssues,
   parseSitemap,
   robotsProblems,

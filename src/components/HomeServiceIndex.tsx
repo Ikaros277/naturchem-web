@@ -81,7 +81,7 @@ export function HomeServiceIndex({ locale }: { locale: Locale }) {
                 </div>
               )}
               <div className={styles.serviceBody}>
-                <div className={styles.serviceTitle}><h3>{title}</h3></div>
+                <h3>{title}</h3>
                 <p>{description}</p>
               </div>
             </a>

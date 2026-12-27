@@ -7,6 +7,38 @@ const { renderToStaticMarkup } = require("react-dom/server");
 const root = path.resolve(__dirname, "..");
 const load = require("./lib/load-typescript")();
 const { renderArticleMarkdown } = load(path.join(root, "src/components/ArticleMarkdown.tsx"));
+const { readContactUrlPrefill } = load(path.join(root, "src/lib/contact-url-prefill.ts"));
+function articleInquiry(rendered, locale, slug) {
+  const links = [...rendered.matchAll(/<a\b[^>]*href="([^"]*#poptavkovy-formular)"/g)];
+  assert.equal(links.length, 1, "One localized inquiry: " + locale + "/" + slug);
+  const href = links[0][1].replaceAll("&amp;", "&");
+  const target = new URL(href, "https://www.naturchem.cz");
+  assert.equal(target.origin + target.pathname, "https://www.naturchem.cz" + (locale === "cs" ? "" : "/" + locale) + "/kontakt/");
+  if (slug === "mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci" || slug === "mereni-vibraci-ridicu-vzv-priprava-smeny") {
+    const data = readContactUrlPrefill(target.search);
+    assert.deepEqual(data.initialServices, ["Měření vibrací"]);
+    assert.match(data.initialMessage, locale === "de" ? /[Vv]ibration/ : /vibration/i);
+    if (slug.includes("ridicu-vzv")) assert.match(data.initialMessage, locale === "de" ? /Staplerfahrer/ : /forklift drivers/);
+    else assert.ok(rendered.includes('href="/' + locale + '/reference/#reference-kovovyroba-vibrace"'));
+  } else if (vibrationScenarios.has(slug)) {
+    const data = readContactUrlPrefill(target.search);
+    if (slug === "vibrace-stroje-obsluha-a-sousedni-budova") {
+      assert.deepEqual(data.initialServices, [], "Do not assume the problem is occupational or promise structural assessment");
+      assert.equal(data.initialCategory, "nevim");
+    } else {
+      assert.deepEqual(data.initialServices, ["Měření vibrací"]);
+    }
+    assert.match(data.initialMessage, vibrationScenarios.get(slug)[locale]);
+  } else if (slug === "kategorizace-praci-jake-mereni-je-potreba-jako-podklad") {
+    assert.deepEqual(readContactUrlPrefill(target.search).initialServices, ["Měření pracovního prostředí"]);
+    assert.ok(rendered.includes('href="/' + locale + '/sluzby/mereni-vibraci/"'), locale + ": go directly from job categorisation to workplace vibrations");
+  } else if (slug === "kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu") {
+    assert.deepEqual(readContactUrlPrefill(target.search).initialServices, ["Povolení provozu zdroje"]);
+  } else {
+    assert.equal(href, "/" + locale + "/kontakt/#poptavkovy-formular");
+  }
+  return href;
+}
 const { parseArticleHeadingIds, parseArticleHeadingAliases } = load(path.join(root, "src/lib/article-reading.ts"));
 const ledger = JSON.parse(fs.readFileSync(path.join(root, "naturchem-projekt/revize-poradny-2026-11-19.json"), "utf8"));
 function articles(folder) {
@@ -23,6 +55,18 @@ for (const row of ledger.articles.filter(a => a.locale === "en" || a.locale === 
 }
 assert.deepEqual([...de.keys()].sort(), [...en.keys()].sort(), "Pair every locale by public slug, not CMS filename");
 let chapterTargets = 0, tables = 0;
+const vibrationScenarios = new Map([
+  ["vibrace-vice-nastroju-v-jedne-smene", { cs: /nářadí/, en: /tools/i, de: /Werkzeuge/ }],
+  ["vibrace-voziku-pojezd-dva-povrchy", { cs: /oprav/, en: /repair/i, de: /Reparatur/ }],
+  ["vibrace-stroje-obsluha-a-sousedni-budova", { cs: /stroje/, en: /machine/i, de: /Maschine/ }]
+]);
+for (const slug of vibrationScenarios.keys()) {
+  const czech = matter(fs.readFileSync(path.join(root, "content/articles", slug + ".md"), "utf8"));
+  const reading = renderArticleMarkdown(czech.content, "cs");
+  assert.ok(reading.hasInquiry, "Avoid a duplicate fallback inquiry: " + slug);
+  articleInquiry(renderToStaticMarkup(reading.content), "cs", slug);
+  for (const pair of [en, de]) assert.equal(pair.get(slug).data.publishedAt, czech.data.publishedAt);
+}
 for (const [slug, german] of de) {
   const english = en.get(slug);
   for (const key of ["slug", "publishedAt", "author", "heroImage"]) assert.deepEqual(german.data[key], english.data[key], "Locale identity: " + slug + "/" + key);
@@ -37,7 +81,7 @@ for (const [slug, german] of de) {
     // Future CMS articles need no historical revision row; every baseline URL remains protected.
     const legacyIds = row?.originalHeadingIds ?? [];
     for (const id of legacyIds) assert.ok(targets.includes(id), "Preserve original chapter URL: " + locale + "/" + slug + "#" + id);
-    assert.equal((rendered.match(new RegExp('href="/' + locale + '/kontakt/#poptavkovy-formular"', "g")) || []).length, 1, "One localized inquiry: " + locale + "/" + slug);
+    const inquiry = articleInquiry(rendered, locale, slug);
     assert.ok(article.content.trim(), "Non-empty article body: " + locale + "/" + slug);
     assert.match(article.content, /\]\(https?:\/\//, "Keep the article's source links: " + locale + "/" + slug);
     chapterTargets += legacyIds.length;
@@ -58,7 +102,8 @@ for (const [slug, german] of de) {
       }
       const built = fs.readFileSync(file, "utf8");
       for (const id of legacyIds) assert.ok(ids(built).includes(id), "Built legacy target: " + locale + "/" + slug + "#" + id);
-      assert.ok(built.includes('href="/' + locale + '/kontakt/#poptavkovy-formular"'), "Built localized inquiry");
+      const body = built.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+      assert.equal(articleInquiry(body, locale, slug), inquiry, "Built localized inquiry");
       assert.equal((built.match(/class="article-table-wrap"/g) || []).length, (rendered.match(/class="article-table-wrap"/g) || []).length, "All revised tables reach public HTML");
     }
   }

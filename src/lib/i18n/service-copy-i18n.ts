@@ -20,6 +20,7 @@ const copy = {
     breadcrumbHome: "Úvod",
     breadcrumbServices: "Služby",
     accreditationLink: "Akreditace a oprávnění",
+    vibrationScopeLink: "Rozsah akreditace pro vibrace",
     entityBlurb:
       "NATURCHEM je akreditovaná zkušební laboratoř č. 1599 (ČIA) a autorizovaná osoba pro měření emisí, pracovního prostředí a hluku v celé ČR. Více o oprávněních a zkušenostech: ",
     relatedListName: (title: string) => `Související odkazy pro ${title}`
@@ -43,6 +44,7 @@ const copy = {
     breadcrumbHome: "Home",
     breadcrumbServices: "Services",
     accreditationLink: "Accreditation & authorisations",
+    vibrationScopeLink: "Accredited vibration measurements",
     entityBlurb:
       "NATURCHEM is an accredited testing laboratory No. 1599 (ČIA) and an authorised body for emission, workplace and noise measurements across the Czech Republic. More on credentials and experience: ",
     relatedListName: (title: string) => `Related links for ${title}`
@@ -66,6 +68,7 @@ const copy = {
     breadcrumbHome: "Startseite",
     breadcrumbServices: "Leistungen",
     accreditationLink: "Akkreditierung und Autorisierungen",
+    vibrationScopeLink: "Akkreditierte Vibrationsmessungen",
     entityBlurb:
       "NATURCHEM ist akkreditiertes Prüflabor Nr. 1599 (ČIA) und autorisierte Stelle für Emissions-, Arbeitsumfeld- und Lärmmessungen in der gesamten Tschechischen Republik. Mehr zu Berechtigungen und Erfahrung: ",
     relatedListName: (title: string) => `Verwandte Links für ${title}`

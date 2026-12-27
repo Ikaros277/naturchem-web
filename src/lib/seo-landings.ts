@@ -567,24 +567,24 @@ export const seoLandings: SeoLanding[] = [
       "Zavádíte novou práci, měníte technologii nebo Vás oslovila krajská hygienická stanice? Podle činností a délky expozice navrhneme rozsah měření pracovního prostředí. Výsledky předáme v protokolech pro kategorizaci prací.",
     sections: [
       {
-        heading: "Kdy měření potřebujete",
+        heading: "Kdy je potřeba nové měření?",
         paragraphs: [
-          "Zaměstnavatel zařazuje práce do kategorií podle míry výskytu faktorů, které mohou ovlivnit zdraví zaměstnanců (§ 37 zákona č. 258/2000 Sb.). Měření potřebujete při zařazení nových prací, po podstatné změně technologie či organizace práce nebo na výzvu hygienické stanice.",
-          "Typicky řešíme prašnost, chemické látky, hluk, osvětlení, mikroklima a vibrace v reálném provozu."
+          "Po výměně stroje nebo změně směn se může lišit i zátěž zaměstnanců. Z popisu práce a dosavadních protokolů posoudíme, které výsledky můžete dál použít a co doporučujeme přeměřit.",
+          "U pracovníka s bruskou posuzujeme vibrace přenášené na ruce. U řidiče vysokozdvižného vozíku nás zajímají vibrace přenášené na celé tělo, doba jízdy a povrch trasy."
         ]
       },
       {
         heading: "Kdo smí měřit",
         paragraphs: [
-          "Měření pro účely zařazení prací do druhé, třetí nebo čtvrté kategorie může zaměstnavatel zajistit jen prostřednictvím držitele osvědčení o akreditaci nebo držitele autorizace k příslušným měřením (§ 38 zákona č. 258/2000 Sb.).",
+          "Pokud je pro zařazení práce do druhé až čtvrté kategorie potřeba změřit hluk nebo vibrace, měření provádí držitel akreditace nebo autorizace pro dané měření (§ 38 zákona č. 258/2000 Sb.).",
           "NATURCHEM je akreditovaná zkušební laboratoř č. 1599. Před nabídkou ověříme, že požadované metody spadají do akreditovaného rozsahu."
         ]
       },
       {
-        heading: "Co pro měření potřebujeme",
+        heading: "Jaké podklady nám můžete poslat",
         paragraphs: [
-          "Popis pracovních činností, délku směny, počet pracovníků, používané suroviny a bezpečnostní listy, pracovní postupy, předchozí protokoly a případnou komunikaci s KHS.",
-          "Protokoly připravujeme s doporučením organizačních a technických opatření."
+          "Pro první nabídku nám popište běžnou směnu, používané stroje a počet pracovníků. Pokud máte starší protokoly nebo výzvu KHS, můžete je přiložit.",
+          "U práce s chemickými látkami nám pomohou také bezpečnostní listy. Po měření Vám předáme protokoly s doporučením organizačních a technických opatření."
         ]
       }
     ],
@@ -622,22 +622,22 @@ export const seoLandings: SeoLanding[] = [
       {
         question: "Kdo práce do kategorií zařazuje?",
         answer:
-          "Práce zařazuje zaměstnavatel podle míry výskytu faktorů a jejich rizikovosti do čtyř kategorií (§ 37 zákona č. 258/2000 Sb.). Podkladem bývají výsledky měření pracovního prostředí."
+          "Do druhé kategorie práci zpravidla zařadí zaměstnavatel a oznámí to příslušnému orgánu ochrany veřejného zdraví. O zařazení do třetí nebo čtvrté kategorie rozhoduje tento orgán (§ 37 zákona č. 258/2000 Sb.)."
       },
       {
-        question: "Kdo smí měření pro kategorizaci provést?",
+        question: "Může měření vibrací provést sám zaměstnavatel?",
         answer:
-          "Držitel osvědčení o akreditaci nebo držitel autorizace k příslušným měřením (§ 38 zákona č. 258/2000 Sb.). NATURCHEM je akreditovaná zkušební laboratoř č. 1599; rozsah metod ověříme před nabídkou."
+          "Ano, pokud má pro toto měření potřebnou akreditaci nebo autorizaci. Jinak si u nás můžete objednat měření vibrací přímo na Vašem pracovišti."
       },
       {
         question: "Jaké faktory se pro kategorizaci měří?",
         answer:
-          "Podle provozu typicky prašnost, chemické látky v pracovním ovzduší, hluk, vibrace, osvětlení a mikroklima. Konkrétní rozsah navrhneme z popisu činností a pracovišť."
+          "Podle činností během směny měříme například hluk, vibrace, prach nebo chemické látky v pracovním ovzduší. U pracovníka, který střídá několik strojů, potřebujeme znát i dobu práce u každého z nich."
       },
       {
         question: "Co dělat, když jde o práce ve třetí nebo čtvrté kategorii?",
         answer:
-          "O zařazení prací do vyšších kategorií rozhoduje orgán ochrany veřejného zdraví na základě podkladů zaměstnavatele, včetně lhůt od zahájení prací. Přesné povinnosti ověřte v aktuálním znění zákona a s KHS; měření Vám dodáme jako odborný podklad."
+          "Jako zaměstnavatel podáváte žádost o zařazení práce příslušnému orgánu ochrany veřejného zdraví. Pošlete nám popis práce a případné starší protokoly. Navrhneme rozsah měření a připravíme protokoly k žádosti."
       }
     ],
     sourcesEyebrow: "Ověřené informace",
@@ -1300,7 +1300,8 @@ export const seoLandings: SeoLanding[] = [
         paragraphs: [
           "Typicky řešíme hluk na pracovišti, prašnost, chemické látky, mikroklima, osvětlení a vibrace. Navrhneme rozsah měření podle operací a požadavku úřadu.",
           "Protokoly slouží jako odborný podklad pro zařazení prací do kategorií a komunikaci s hygienickou stanicí."
-        ]
+        ],
+        nextStep: { href: "/sluzby/mereni-vibraci", label: "Měření vibrací pro kategorizaci prací" }
       },
       {
         heading: "Pracoviště, nebo okolí provozu",
@@ -1703,7 +1704,8 @@ export const seoLandings: SeoLanding[] = [
         heading: "Co lze změřit",
         paragraphs: [
           "Před instalací strojů s Vámi ověříme, zda už lze změřit osvětlení haly. Měření hluku, vibrací, mikroklimatu, prachu a chemických látek naplánujeme podle skutečné práce."
-        ]
+        ],
+        nextStep: { href: "/sluzby/mereni-vibraci", label: "Měření vibrací u řidičů VZV a při práci s nářadím" }
       },
       {
         heading: "Kdy měření naplánovat",

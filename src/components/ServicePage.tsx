@@ -76,9 +76,17 @@ export async function ServicePage(props: ServicePageProps) {
   const seoLandingLinks = await getSeoLandingsForService(`/sluzby/${bareSlug}`, locale, 3);
   const relatedLinks = props.relatedLinks ?? [];
   const sectorLabel = await getProvozyNavLabel(locale);
-  const faqTeaserItems = props.faqItems ?? searchSupport?.faqItems ?? (props.faqCategoryId
-    ? await getFaqTeaserItemsForLocale(props.faqCategoryId, locale, 5)
+  // Category teasers show only the question and paragraphs. Use that same
+  // projection for the accordion and JSON-LD, leaving the full FAQ intact.
+  const serviceFaq = props.faqItems ?? searchSupport?.faqItems;
+  const faqTeaserItems = serviceFaq ?? (props.faqCategoryId
+    ? (await getFaqTeaserItemsForLocale(props.faqCategoryId, locale, 5)).map(({ q, paragraphs }) => ({ q, paragraphs }))
     : []);
+  const faqLabels = {
+    cs: { tip: "Poznámka:", legal: "Odborné podklady", related: "Související:" },
+    en: { tip: "Note:", legal: "Sources", related: "Related:" },
+    de: { tip: "Hinweis:", legal: "Quellen", related: "Zum Thema:" }
+  };
   const mergedRelated = [
     ...(searchSupport?.relatedLinks ?? []).map((l) => ({
       ...l,
@@ -130,6 +138,7 @@ export async function ServicePage(props: ServicePageProps) {
   const serviceData = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": pageUrl + "#service",
     serviceType: props.title,
     name: props.title,
     provider: { "@id": `${siteUrl}/#organization`, "@type": "Organization", name: company.name },
@@ -171,9 +180,7 @@ export async function ServicePage(props: ServicePageProps) {
       contactHref={quickContactHref}
       contactLabel={contactCta}
       faqItems={faqTeaserItems}
-      faqUiLabels={locale === "cs" && (props.faqItems || searchSupport?.faqItems)
-        ? { tip: "Poznámka:", legal: "Odborné podklady", related: "Související:" }
-        : undefined}
+      faqUiLabels={serviceFaq ? faqLabels[locale] : undefined}
       evidence={searchSupport?.evidence}
       commercialIntent={commercialIntent}
       quoteBasis={locale === "cs" ? getServiceQuoteBasis(bareSlug) : undefined}

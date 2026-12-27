@@ -5,10 +5,10 @@ import { Resend } from "resend";
 import { checkRateLimit, getClientIp } from "@/lib/rate-limit";
 import { FORM_LIMITS } from "@/lib/form-validation-limits";
 import { getAttachmentError } from "@/lib/attachment-validation";
-import { INQUIRY_CATEGORY_LABELS, isInquiryCategoryId } from "@/lib/contact-inquiry";
+import { INQUIRY_CATEGORY_LABELS, readSubmittedInquiry } from "@/lib/contact-inquiry";
 import { INQUIRY_CATEGORY_LABELS as INQUIRY_CATEGORY_LABELS_EN } from "@/lib/contact-inquiry-en";
 import { INQUIRY_CATEGORY_LABELS as INQUIRY_CATEGORY_LABELS_DE } from "@/lib/contact-inquiry-de";
-import { isValidContactService } from "@/lib/contact-services";
+import { getContactServiceChoice } from "@/lib/i18n/contact-inquiry-i18n";
 import type { Locale } from "@/lib/i18n/locales";
 import { company } from "@/lib/site";
 import { verifyTurnstileToken } from "@/lib/turnstile";
@@ -39,7 +39,7 @@ const apiMessages = {
         "Dobrý den,",
         "",
         "děkujeme za zprávu z webu NATURCHEM.",
-        `Týká se oblasti: ${focus}.`,
+        ...(focus ? [`Předmět poptávky: ${focus}`] : []),
         `ID poptávky: ${leadId}`,
         "",
         "Ozveme se Vám do 24 hodin.",
@@ -71,7 +71,7 @@ const apiMessages = {
         "Hello,",
         "",
         "thank you for your message from the NATURCHEM website.",
-        `It concerns: ${focus}.`,
+        ...(focus ? [`Enquiry: ${focus}`] : []),
         `Inquiry ID: ${leadId}`,
         "",
         "We will contact you within 24 hours.",
@@ -103,7 +103,7 @@ const apiMessages = {
         "Guten Tag,",
         "",
         "vielen Dank für Ihre Nachricht über die NATURCHEM-Website.",
-        `Sie betrifft den Bereich: ${focus}.`,
+        ...(focus ? [`Ihre Anfrage: ${focus}`] : []),
         `Anfrage-ID: ${leadId}`,
         "",
         "Wir melden uns innerhalb von 24 Stunden bei Ihnen.",
@@ -204,23 +204,8 @@ export async function POST(request: Request) {
     const name = getString(formData, "name");
     const email = getString(formData, "email");
     const phone = getString(formData, "phone");
-    const inquiryCategoryRaw = getString(formData, "inquiryCategory");
-    const inquiryCategory = isInquiryCategoryId(inquiryCategoryRaw)
-      ? apiLocale === "en"
-        ? INQUIRY_CATEGORY_LABELS_EN[inquiryCategoryRaw]
-        : apiLocale === "de"
-          ? INQUIRY_CATEGORY_LABELS_DE[inquiryCategoryRaw]
-          : INQUIRY_CATEGORY_LABELS[inquiryCategoryRaw]
-      : inquiryCategoryRaw || "neuvedeno";
-    const selectedServices = [
-      ...new Set(
-        formData
-          .getAll("services")
-          .filter((item): item is string => typeof item === "string")
-          .map((item) => item.trim())
-          .filter(isValidContactService)
-      )
-    ];
+    const { selectedServices, category } = readSubmittedInquiry(formData);
+    const inquiryCategory = category === "nevim" ? "Obecná poptávka" : INQUIRY_CATEGORY_LABELS[category];
     const detailedService =
       selectedServices.length > 0 ? selectedServices.join(", ") : "neuvedeno";
     const location = getString(formData, "location");
@@ -397,8 +382,11 @@ export async function POST(request: Request) {
       })
     );
 
-    const confirmationFocus =
-      detailedService !== "neuvedeno" ? detailedService : inquiryCategory;
+    const labels = apiLocale === "en" ? INQUIRY_CATEGORY_LABELS_EN
+      : apiLocale === "de" ? INQUIRY_CATEGORY_LABELS_DE : INQUIRY_CATEGORY_LABELS;
+    const confirmationFocus = selectedServices.length
+      ? selectedServices.map(service => getContactServiceChoice(apiLocale, service).label).join(", ")
+      : category === "nevim" ? "" : labels[category];
     const confirmationBody = msg.confirmationBody(confirmationFocus, leadId);
 
     // Do not turn the form into an unprotected autoresponder. Without a verified

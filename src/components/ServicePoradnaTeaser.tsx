@@ -184,7 +184,7 @@ const regionalServices = new Set([
 // Use only the projects shown on the regional page. A different scope (e.g.
 // measuring lighting vs. designing it) must not inherit another service's case.
 const regionalExamples: Record<string, [string, string, string, string]> = {
-  "sluzby/mereni-vibraci": ["kovovyroba-vibrace", "Vibrace na pěti pracovištích v jižních Čechách", "Vibration at five workstations in South Bohemia", "Vibrationen an fünf Arbeitsplätzen in Südböhmen"],
+  "sluzby/mereni-vibraci": ["kovovyroba-vibrace", "Měření vibrací v jihočeské kovovýrobě", "Hand-arm vibration in a South Bohemian metalworking plant", "Hand-Arm-Vibrationen in einem südböhmischen Metallbetrieb"],
   "sluzby/mereni-mikroklimatu": ["hala-pp", "Mikroklima ve výrobním závodě v jižních Čechách", "Thermal conditions at a South Bohemian plant", "Raumklima in einem Werk in Südböhmen"],
   "sluzby/pracovni-prostredi": ["hala-pp", "Hluk, mikroklima a pracovní ovzduší v Jihočeském kraji", "Workplace measurements in South Bohemia", "Arbeitsplatzmessungen in Südböhmen"],
   "sluzby/mereni-osvetleni": ["osvetleni-hala-kolaudace", "Měření osvětlení před kolaudací haly v jižních Čechách", "Lighting before occupancy approval in South Bohemia", "Beleuchtungsmessung vor der Bauabnahme in Südböhmen"],

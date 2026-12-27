@@ -8,7 +8,7 @@ export const serviceOverviews: Record<string, ServiceOverview> = {
     heading: "Kde Vás hluk omezuje",
     features: [
       { title: "V okolí provozovny", text: "U ventilátoru nebo chladicí jednotky změříme, jaký hluk se za provozu dostává k okolním domům." },
-      { title: "Na pracovišti", text: "Podle průběhu směny navrhneme měření hluku pro jednotlivé profese. Zohledníme i střídání u různých strojů." },
+      { title: "Na pracovišti", text: "Podle průběhu směny navrhneme měření hluku pro jednotlivé profese." },
       { title: "V bytě nebo u domu", text: "Popište, odkud hluk přichází a kdy Vás ruší. Podle zdroje s Vámi nejprve ověříme, zda má měření smysl." },
     ],
   },

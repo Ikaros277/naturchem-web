@@ -8,16 +8,58 @@ const root = path.resolve(__dirname, "..");
 const searchControl = /<input\b[^>]*\btype=["']search["']|\brole=["']search(?:box)?["']/i;
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
 
+function checkCatalog(app, locale, groups) {
+  const prefix = locale === "cs" ? "" : "/" + locale;
+  const origin = "https://www.naturchem.cz";
+  const page = slug => fs.readFileSync(path.join(app, locale, slug + ".html"), "utf8");
+  const jsonLd = html => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map(match => JSON.parse(match[1]));
+  const html = page("sluzby");
+  const nodes = jsonLd(html);
+  const catalog = nodes.find(node => node["@type"] === "OfferCatalog");
+  const org = nodes.find(node => node["@type"] === "Organization");
+  assert.ok(catalog && org, locale + ": missing service catalog or organization");
+  assert.equal(catalog["@id"], org.hasOfferCatalog["@id"]);
+  assert.equal(catalog.url, origin + prefix + "/sluzby/");
+  const expected = new Map(groups.flatMap(group => group.items.map(item => [origin + prefix + item.href + "/", item])));
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+  for (const offer of catalog.itemListElement) {
+    assert.equal(offer["@type"], "Offer");
+    const item = offer.itemOffered;
+    const card = expected.get(item.url);
+    assert.ok(card, "Duplicate or unknown service " + item.url);
+    expected.delete(item.url);
+    assert.equal(item.name, card.title);
+    assert.equal(item.description, card.text);
+    assert.equal(item.provider["@id"], org["@id"]);
+    assert.ok(main.includes('href="' + new URL(item.url).pathname + '"'), "Missing service card link: " + item.url);
+    const detail = jsonLd(page(card.href.slice(1))).find(node => node["@type"] === "Service");
+    assert.equal(detail.url, item.url);
+    assert.equal(detail["@id"], item.url + "#service");
+    assert.equal(item["@id"], detail["@id"]);
+    assert.equal(detail.provider["@id"], org["@id"]);
+  }
+  assert.deepEqual([...expected.keys()], [], "Service cards omitted from the catalog");
+  for (const slug of ["proc-naturchem", "o-spolecnosti-naturchem", "akreditace-autorizace-dokumenty", "jihocesky-kraj"]) {
+    const data = jsonLd(page(slug));
+    assert.equal(data.filter(node => node["@type"] === "Organization").length, 1, slug);
+    assert.equal(data.filter(node => node["@type"] === "LocalBusiness").length, 1, slug);
+  }
+  console.log("PASS linked service catalog:", locale, catalog.itemListElement.length, "offers and detail pages");
+}
+
 async function main() {
   if (process.argv.includes("--rendered")) {
     const app = path.join(root, ".next/server/app");
     const loadModule = require("./lib/load-typescript.js")();
     const { articleTopicCounts } = loadModule(path.join(root, "src/lib/poradna-topic.ts"));
+    const { getServiceGroups } = loadModule(path.join(root, "src/lib/i18n/content.ts"));
     const { getPoradnaTopicLabels } = loadModule(path.join(root, "src/lib/i18n/poradna-topic-i18n.ts"));
     const files = fs.readdirSync(app, { recursive: true }).filter(file => /^(cs|en|de)(?:\/|\\|\.html)/.test(file) && file.endsWith(".html"));
     assert.ok(files.length > 500, "Inspect the complete localized static website");
     for (const file of files) assert.doesNotMatch(fs.readFileSync(path.join(app, file), "utf8"), searchControl, "Public pages have no text-search controls: " + file);
     for (const locale of ["cs", "en", "de"]) {
+      checkCatalog(app, locale, await getServiceGroups(locale));
       const faq = fs.readFileSync(path.join(app, locale, "faq.html"), "utf8");
       assert.ok(faq.includes('id="faq-topics"') && faq.includes('id="faq-search"'), "Keep topic navigation and the legacy fragment");
       const poradna = fs.readFileSync(path.join(app, locale, "poradna.html"), "utf8");

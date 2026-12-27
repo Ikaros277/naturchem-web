@@ -36,6 +36,10 @@ const expected = {
   "zjistovaci-rizeni-eia": "EIA a oznámení záměru"
 };
 const articles = {
+  "protiprasna-opatreni-na-stavbe-dokumentace-urad": "Technické přílohy pro investory",
+  "skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi": "Odborné posudky",
+  "skladky-ovzdusi-povinnosti-2027": "Povolení provozu zdroje",
+  "zapach-z-provozovny-stiznost-pachove-latky": "Odborné posudky",
   "elektronicke-oznamovani-mereni-emisi-a-predavani-protokolu-prakticky-dopad-na-provozovatele": "Měření emisí",
   "ispop-u-jednorazoveho-mereni-emisi-co-musi-zajistit-provozovatel-a-co-autorizovana-osoba": "Měření emisí",
   "kdy-je-potreba-mereni-emisi-a-kdy-staci-jiny-podklad": "Měření emisí",
@@ -62,10 +66,18 @@ function check(lang, segment, slug, choice, count) {
   const page = path.join(root, ".next/server/app", lang, segment, slug + ".html");
   const main = fs.readFileSync(page, "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(main, page);
-  const links = [...main.matchAll(/href="([^"]*kontakt[^"]*)"/g)]
+  const primary = segment === "sluzby" && slug === "mereni-vibraci"
+    ? require("./lib/check-field-inquiry")(main, readContactUrlPrefill, lang)
+    : main;
+  const links = [...primary.matchAll(/href="([^"]*kontakt[^"]*)"/g)]
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"))
     .filter(u => u.searchParams.has("service") || u.searchParams.has("services"));
   const label = lang + "/" + slug;
+  if (lang === "cs" && segment === "sluzby" && slug === "mereni-hluku") {
+    const workplace = main.split("<h3>Na pracovišti</h3>")[1]?.split("</div>")[0];
+    assert.match(workplace ?? "", /href="\/sluzby\/mereni-vibraci\/#podklady">měření vibrací<\/a>/);
+    assert.equal(main.split("/sluzby/mereni-vibraci/#podklady").length, 2, "Only in the workplace scenario");
+  }
   assert.equal(links.length, count, label);
   for (const url of links) {
     assert.equal(url.pathname, (lang === "cs" ? "" : "/" + lang) + "/kontakt/", label);
@@ -142,12 +154,56 @@ function checkGuideLinks(folder, lang, guide) {
     }
   }
 }
+// A letter from an authority or a construction brief does not identify a
+// measurement. Test the actual label and destination together in both CTAs.
+function checkLandingBriefs(folder, lang, prefix) {
+  const cases = {
+    "podklady-pro-khs": { cs: /KHS/, en: /KHS/, de: /KHS/ },
+    "podklady-pro-cizp": { cs: /úřad/, en: /authority/, de: /Behörde/ },
+    "mereni-tezkych-kovu-emise": { cs: /kovů/, en: /metals/, de: /Metall/ },
+    "pro-stavebni-firmy": { cs: /stavbu/, en: /project/, de: /Bauvorhaben/ },
+    "mereni-nove-haly": { cs: /nové haly/, en: /new hall/, de: /neue Halle/, service: "Měření nové haly" },
+    "mereni-pro-kolaudaci": { cs: /kolaudaci/, en: /occupancy approval/, de: /Abnahme/, service: "Kolaudační měření" }
+  };
+  for (const [slug, topic] of Object.entries(cases)) {
+    const id = lang + "/" + slug;
+    const main = fs.readFileSync(path.join(folder, slug + ".html"), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+    assert.ok(main, id);
+    const links = [...main.matchAll(/<a\b[^>]*href="([^"]*\/kontakt\/\?[^"]*)"[^>]*>([\s\S]*?)<\/a>/g)];
+    assert.equal(links.length, 2, id);
+    assert.equal(links[0][1], links[1][1], id);
+    for (const [, href, html] of links) {
+      const label = html.split("<small")[0].replace(/<[^>]+>/g, "").trim();
+      assert.match(label, topic[lang], id + ": " + label);
+      const url = new URL(href.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+      assert.equal(url.pathname + url.hash, prefix + "/kontakt/#poptavkovy-formular", id);
+      const form = readContactUrlPrefill(url.search);
+      assert.deepEqual(form.initialServices, topic.service ? [topic.service] : [], id);
+      if (!topic.service) {
+        assert.equal(form.initialCategory, "nevim", id);
+        assert.match(form.initialMessage, topic[lang], id);
+      }
+    }
+    if (slug === "podklady-pro-khs" && lang === "cs") {
+      assert.ok(main.includes('href="/sluzby/mereni-vibraci/"'), id);
+    }
+  }
+}
+
 function checkVibrationCases(folder, lang, prefix) {
   const main = slug => fs.readFileSync(path.join(folder, slug + ".html"), "utf8")
     .match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
   const workplace = main("typicke-zakazky/hygienicka-mereni");
   const noise = main("typicke-zakazky/hlukove-studie");
   const target = prefix + "/sluzby/mereni-vibraci/";
+  const references = main("reference");
+  if (lang !== "cs") assert.doesNotMatch(references, /Fotografické reference/);
+  const metal = references.split('id="reference-kovovyroba-vibrace"')[1].split("</article>")[0];
+  const quote = new URL(metal.match(/href="([^"]*kontakt[^"]*)"/)[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+  assert.equal(quote.pathname + quote.hash, prefix + "/kontakt/#poptavkovy-formular");
+  const hand = readContactUrlPrefill(quote.search);
+  assert.deepEqual(hand.initialServices, ["Měření vibrací"]);
+  assert.match(hand.initialMessage, {cs: /na ruce.*nářadí/, en: /hand-arm.*tools/, de: /Hand-Arm.*Werkzeuge/}[lang]);
   for (const [id, services, pattern] of [
     ["mereni-vibraci-ruce", ["Měření vibrací"], /nářadí|hand-arm|Hand-Arm/],
     ["mereni-vibraci-cele-telo", ["Měření vibrací"], /řidič|whole-body|Ganzkörper/],
@@ -167,6 +223,7 @@ function checkVibrationCases(folder, lang, prefix) {
     assert.deepEqual(data.initialServices, services, id);
     assert.equal(data.initialCategory, "mereni");
     assert.match(data.initialMessage, pattern);
+    if (services.length > 1) assert.doesNotMatch(data.initialMessage, /hluk|vibr|noise|lärm|schwingung/i);
     if (lang !== "cs") assert.doesNotMatch(data.initialMessage, /Poptávám/);
   }
   assert.ok(noise.includes('id="mereni-hluku-dieselgenerator"'));
@@ -180,6 +237,7 @@ for (const lang of ["cs", "en", "de"]) {
   const folder = path.join(root, ".next/server/app", lang);
   const prefix = lang === "cs" ? "" : "/" + lang;
   checkVibrationCases(folder, lang, prefix);
+  checkLandingBriefs(folder, lang, prefix);
   const guide = fs.readFileSync(path.join(folder, "nastroje/pruvodce.html"), "utf8").split("</main>")[0];
   const firstQuestion = { cs: "Co potřebujete vyřešit?", en: "What do you need help with?", de: "Worum geht es?" };
   assert.ok(guide.includes(firstQuestion[lang]), lang + ": render the first question before hydration");
@@ -194,22 +252,33 @@ for (const lang of ["cs", "en", "de"]) {
     const body = fs.readFileSync(path.join(folder, source + ".html"), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
     assert.ok(body?.includes('href="' + prefix + '/jihocesky-kraj/#mereni-emisi"'), lang + ": return link from " + source);
   }
-  const mainChoices = regionBody.split('id="poptavka"').at(-1).split("<details")[0];
+  assert.equal(regionBody.split('id="poptavka"').length, 2, lang + ": one regional enquiry anchor");
+  assert.ok(regionBody.includes('href="#poptavka"'), lang + ": direct jump to all enquiry choices");
+  const enquiry = regionBody.split('id="poptavka"')[1];
+  const mainChoices = enquiry.split("<details")[0];
   assert.equal((mainChoices.match(/type="checkbox"/g) || []).length, 10, lang + ": keep ten primary services");
   for (const name of { cs: ["Vibrace", "Měření emisí"], en: ["Vibration", "Emission measurement"], de: ["Vibrationen", "Emissionsmessung"] }[lang]) {
     assert.ok(mainChoices.includes(name), lang + ": visible choice " + name);
   }
-  const bundles = [...regional.matchAll(/href="([^"]*kontakt\/\?[^"]*&amp;services=[^"]+)"/g)]
+  const bundles = [...enquiry.split("</nav>")[0].matchAll(/href="([^"]*kontakt\/\?[^"]*&amp;services=[^"]+)"/g)]
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"));
-  const pairs = [["Hlukové studie", "Rozptylové studie"], ["Měření emisí", "Provozní řády"]];
-  assert.equal(bundles.length, pairs.length, lang + ": both combined enquiries are available");
+  const pairs = [["Měření vibrací", "Měření hluku a akustika"], ["Hlukové studie", "Rozptylové studie"], ["Měření emisí", "Provozní řády"]];
+  assert.equal(bundles.length, pairs.length, lang + ": show all combinations after jumping to the enquiry");
   for (const [i, url] of bundles.entries()) {
     assert.equal(url.pathname, (lang === "cs" ? "" : "/" + lang) + "/kontakt/");
     assert.equal(url.hash, "#poptavkovy-formular");
     const request = readContactUrlPrefill(url.search);
     assert.deepEqual(request.initialServices, pairs[i]);
     assert.ok(request.initialMessage.trim());
+    if (i === 0) {
+      assert.equal(request.initialCategory, "mereni");
+      assert.match(request.initialMessage, {cs: /Jihočeský kraj\nObec.*nářadí/, en: /South Bohemia\nTown.*tools/, de: /Südböhmen\nOrt.*Werkzeuge/}[lang]);
+    }
   }
+  const plant = regionBody.split('id="kovovyroba-vibrace"')[1].split("</article>")[0];
+  assert.match(plant, {cs: /pěti pracovních pozicích/, en: /five job roles/, de: /fünf Tätigkeitsprofile/}[lang]);
+  const serviceHtml = fs.readFileSync(path.join(folder, "sluzby/mereni-vibraci.html"), "utf8");
+  assert.doesNotMatch(plant + serviceHtml, /pěti pracovištích|five workstations|fünf Arbeitsplätzen/i, lang + ": job roles do not establish the number of workstations");
   const pages = fs.readdirSync(path.join(root, ".next/server/app", lang, "sluzby"))
     .filter(name => name.endsWith(".html")).map(name => name.slice(0, -5));
   assert.deepEqual(pages.sort(), Object.keys(expected).sort(), "Review service coverage in " + lang);
@@ -278,6 +347,10 @@ for (const lang of ["cs", "en", "de"]) {
   };
   const { getRelatedServicesForArticle } = load(path.join(root, "src/lib/poradna-service-links.ts"));
   const airTopics = {
+    "protiprasna-opatreni-na-stavbe-dokumentace-urad": ["technicke-prilohy", "rozptylove-studie", "eia-oznameni-zameru"],
+    "skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi": ["odborne-posudky", "hlukove-studie", "ippc-integrovana-povoleni"],
+    "skladky-ovzdusi-povinnosti-2027": ["povoleni-provozu", "provozni-rady", "mereni-emisi"],
+    "zapach-z-provozovny-stiznost-pachove-latky": ["odborne-posudky", "provozni-rady", "povoleni-provozu"],
     "co-resit-v-ochrane-ovzdusi-v-roce-2027": ["povoleni-provozu", "ispop", "mereni-emisi"],
     "kontrola-cizp-ovzdusi": ["povoleni-provozu", "provozni-rady", "mereni-emisi"],
     "novela-zakona-o-ochrane-ovzdusi-2025": ["povoleni-provozu", "odborne-posudky", "rozptylove-studie"],
@@ -309,6 +382,30 @@ for (const lang of ["cs", "en", "de"]) {
     const urls = [...main.matchAll(/href="([^"]+)"/g)].map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"));
     for (const service of ["mereni-vibraci", "mereni-emisi"]) {
       assert.ok(urls.some(u => u.pathname === prefix + "/sluzby/" + service + "/"), [lang, slug, service].join("/"));
+    }
+    if (slug === "akreditace-autorizace-dokumenty") {
+      const icons = Array.from(main.matchAll(/<article\b[^>]*class="card scope-card"[^>]*>([\s\S]*?)<\/article>/g),
+        match => match[1].match(/<svg\b[\s\S]*?<\/svg>/)?.[0]).filter(Boolean);
+      assert.equal(icons.length, 6, lang + ": six measurement groups");
+      assert.equal(new Set(icons).size, 6, lang + ": use service icons regardless of translated titles");
+      if (lang === "en") assert.match(main, /test methods and analytes/);
+      if (lang === "de") assert.match(main, /Prüfverfahren und Analyten finden Sie in der/);
+      const section = "mereni-vibraci";
+      const page = fs.readFileSync(path.join(root, ".next/server/app", lang, "sluzby", section + ".html"), "utf8")
+        .match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+      assert.ok(page?.includes('href="' + prefix + '/akreditace-autorizace-dokumenty/#' + section + '"'), lang + ": direct scope link");
+      assert.equal((main.match(/ id="mereni-vibraci"/g) || []).length, 1, lang + ": unique vibration scope");
+      const card = main.match(/<article\b[^>]* id="mereni-vibraci"[^>]*>([\s\S]*?)<\/article>/)?.[1];
+      assert.ok(card?.includes('href="' + prefix + '/sluzby/mereni-vibraci/"'), lang + ": return to service");
+      const registry = "https://www.cai.cz/" + (lang === "en" ? "en/" : "") + "?subjekt=1599-naturchem-s-r-o";
+      assert.ok(card.includes('href="' + registry + '"'), lang + ": official CAI profile");
+      const contact = card.match(/href="([^"]*\/kontakt\/\?[^"]*)"/)?.[1];
+      assert.ok(contact && page.includes('href="' + contact + '"'), lang + ": same enquiry as on service");
+      const url = new URL(contact.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+      assert.equal(url.pathname, prefix + "/kontakt/");
+      assert.equal(url.hash, "#poptavkovy-formular");
+      assert.equal(url.searchParams.get("service"), "Měření vibrací");
+      assert.match(readContactUrlPrefill(url.search).initialMessage, {cs: /vibrací/, en: /Vibration/, de: /Vibrationsmessung/}[lang]);
     }
     if (slug === "faq") {
       const request = urls.find(u => u.pathname === prefix + "/kontakt/" && u.searchParams.get("service") === "Měření vibrací");

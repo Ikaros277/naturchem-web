@@ -33,7 +33,7 @@ U změny podmínek, která odůvodňuje běžné zařazení do 2. kategorie, se 
 
 ## Co se hodnotí
 
-Podle skutečné práce mohou být relevantní chemické látky, prach, hluk, vibrace, tepelná a chladová zátěž, fyzická zátěž, pracovní polohy nebo další faktory vyhlášky. Samotný název pozice jejich význam neurčuje.
+Podle skutečné práce mohou být relevantní chemické látky, prach, hluk, [vibrace přenášené na ruce nebo celé tělo](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/), tepelná a chladová zátěž, fyzická zátěž, pracovní polohy nebo další faktory vyhlášky. Samotný název pozice jejich význam neurčuje.
 
 [Osvětlení](/sluzby/mereni-osvetleni/) souvisí s podmínkami pracoviště a posouzením zrakové zátěže. Není vhodné je zaměňovat za automaticky samostatnou kategorii „osvětlení“. Každý faktor má vlastní kritéria.
 
@@ -43,7 +43,7 @@ Podle skutečné práce mohou být relevantní chemické látky, prach, hluk, vi
 
 Měření objektivně určuje úroveň relevantních faktorů a expozici. Pro účely zařazení práce do druhé až čtvrté kategorie nebo změny takového zařazení stanoví § 38 podmínky akreditace či autorizace. U některých faktorů se uplatňuje odborné hodnocení podle příslušných pravidel.
 
-Rozsah se volí podle práce. U svařování mohou být důležité složky aerosolu, hluk a další expozice. U řidiče VZV zase [vibrace přenášené na celé tělo](/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/), doba řízení a konkrétní provoz. Laboratoř určí potřebné měřicí postupy.
+U svařování mohou být důležité složky aerosolu, hluk a další expozice. Při [měření vibrací u řidiče VZV](/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/) nás zajímá, jak dlouho řidič jezdí a po jakém povrchu. Podle těchto údajů zvolíme postup měření.
 
 ## Kdy je vhodné podklady přezkoumat
 

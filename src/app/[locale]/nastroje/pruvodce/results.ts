@@ -134,9 +134,18 @@ export function getService(key: Service) {
   return catalogue.find(item => item.href === path);
 }
 
-// Do not pass answers, permit status, address or contact data to the form URL.
-export function enquiryLink(result: Guidance, selectedService?: ContactServiceOption) {
-  const base = contactUrl(result.service ? routing[result.service][1] : selectedService ?? "Jiný požadavek");
+// Optional commercial choice only. A complaint or a review of a report is
+// not a request for a second measurement. Never infer this from a service alone.
+export function workplaceExtra(path: string[], result: Guidance) {
+  const route = path.join("/");
+  if (result.service === "vibrace" && /^prace\/vibrace\/(ruce|telo|stanoviste)\/\1-(nova|kontrola|rizika)$/.test(route)) return "hluk";
+  if (result.service === "hluk" && /^(prace|hluk)\/hlukPrace\/hlukPrace-(nova|kontrola|rizika)$/.test(route)) return "vibrace";
+}
+
+// Only service names explicitly requested may travel in the link. Never pass answers.
+export function enquiryLink(result: Guidance, selectedService?: ContactServiceOption, extra?: "hluk" | "vibrace") {
+  const base = contactUrl(result.service ? routing[result.service][1] : selectedService ?? "Jiný požadavek",
+    undefined, extra ? [routing[extra][1]] : []);
   return localizeHref(base.replace("#", "&from=pruvodce#"), "cs");
 }
 

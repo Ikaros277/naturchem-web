@@ -15,7 +15,7 @@ import { TrustBand } from "@/components/TrustBand";
 import { getHomeTrustBandItems } from "@/lib/i18n/home-content";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
-import { isLocale, locales, type Locale } from "@/lib/i18n/locales";
+import { isLocale, type Locale } from "@/lib/i18n/locales";
 import { company, siteUrl } from "@/lib/site";
 import { expertAuthorId, expertAuthorUrl } from "@/lib/article-author";
 import { ContextualPageLinks } from "@/components/ContextualPageLinks";
@@ -54,24 +54,8 @@ export default async function ONaturchemPage({ params }: Props) {
     "@type": "AboutPage",
     name: content.schemaName,
     url: pageUrl,
+    mainEntity: { "@id": `${siteUrl}/#organization` },
     description: (await getAboutPage(locale)).metadata.description
-  };
-
-  const orgData = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: company.name,
-    url: siteUrl,
-    contactPoint: [
-      {
-        "@type": "ContactPoint",
-        contactType: "customer support",
-        telephone: "+420 603 216 983",
-        email: "naturchem@naturchem.cz",
-        areaServed: "CZ",
-        availableLanguage: [...locales]
-      }
-    ]
   };
 
   const personData = {
@@ -81,7 +65,7 @@ export default async function ONaturchemPage({ params }: Props) {
     url: expertAuthorUrl(locale),
     name: "Ing. František Hezina",
     jobTitle: content.personSchema.jobTitle,
-    worksFor: { "@type": "Organization", name: company.name, url: siteUrl }
+    worksFor: { "@id": `${siteUrl}/#organization`, "@type": "Organization", name: company.name }
   };
 
   const breadcrumbData = {
@@ -96,7 +80,6 @@ export default async function ONaturchemPage({ params }: Props) {
   return (
     <main className="section about-page premium-page">
       <JsonLd data={aboutPageData} />
-      <JsonLd data={orgData} />
       <JsonLd data={personData} />
       <JsonLd data={breadcrumbData} />
       <PageHeroBand

@@ -39,7 +39,7 @@ Technische Angaben, Lageplan und Bescheide ermöglichen eine erste Prüfung. Dar
 
 Wir erstellen Luftreinhalteunterlagen und übernehmen die passenden Messungen.
 
-[Betriebsgenehmigungen anfragen](/de/kontakt/#poptavkovy-formular) · [Betriebsgenehmigungen](/de/sluzby/povoleni-provozu/).
+[Betriebsgenehmigungen anfragen](/de/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje#poptavkovy-formular) · [Betriebsgenehmigungen](/de/sluzby/povoleni-provozu/).
 
 ### Quellen
 

@@ -36,4 +36,4 @@ Eine arbeitsmedizinisch ausgerichtete Schwingungsmessung beantwortet keine Frage
 
 Die [tschechische Regierungsverordnung Nr. 272/2011 Slg.](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text) behandelt Vibrationen an Arbeitsplätzen und in geschützten Innenräumen. Beschreiben Sie bei der [Anfrage zur Schwingungsmessung](/de/sluzby/mereni-vibraci/) Zweck, Lage zur Maschine und Betriebszustände. Wir klären, was wir untersuchen können und welche Unterlagen nötig sind. Den rechtlichen Rahmen für den Gesundheitsschutz vor Lärm und Vibrationen bildet das [Gesetz zum Schutz der öffentlichen Gesundheit](https://e-sbirka.gov.cz/sb/2000/258).
 
-[Ihre Anfrage an NATURCHEM](/de/kontakt/#poptavkovy-formular)
+[Umfang der Untersuchung mit dem Labor klären](/de/kontakt/?category=nevim&message=Bitte%20teilen%20Sie%20uns%20mit%2C%20was%20Sie%20in%20unserem%20Fall%20beurteilen%20k%C3%B6nnen.%20Wo%20und%20wann%20die%20Vibrationen%20der%20Maschine%20zu%20sp%C3%BCren%20sind%3A#poptavkovy-formular)

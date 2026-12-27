@@ -110,7 +110,10 @@ export default async function Home({ params }: Props) {
               <div>
                 <h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji</h3>
                 <p><a href={link("/jihocesky-kraj")}>Měříme a zpracováváme studie v celém kraji.</a> Vyjíždíme po celé ČR.</p>
-                <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>Měření hluku v Českých Budějovicích</a>
+                <div className={styles.labServices}>
+                  <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>Měření hluku v Českých Budějovicích</a>
+                  <a href={link("/sluzby/mereni-vibraci")} className={styles.textLink}>Měření vibrací na pracovišti</a>
+                </div>
               </div>
               <a className={styles.labLocation} href={link("/kontakt")}>
                 <svg aria-hidden="true" viewBox="0 0 220 140" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">

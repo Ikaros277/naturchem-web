@@ -41,7 +41,7 @@ Pro měření k zařazení práce do druhé až čtvrté kategorie platí požad
 | Práce se nezměnila | Zda protokol a případné požadavky na opakování stále odpovídají účelu |
 | Přibyl nový materiál či výrobek | Dopad na chemické látky nebo prach |
 | Změnily se směny | Délku a průběh expozice |
-| Je jiná trasa vozíku nebo nářadí | Použitelnost dosavadního hodnocení vibrací |
+| Změnila se [trasa vysokozdvižného vozíku](/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/) nebo používané nářadí | Použitelnost dosavadního hodnocení vibrací |
 | Proběhla úprava odsávání | Potřebu ověřit nové podmínky |
 
 Odborné porovnání pomůže zaměřit nové měření na skutečně chybějící údaje.

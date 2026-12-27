@@ -13,21 +13,67 @@ for (const [block] of xml.matchAll(/<url>[\s\S]*?<\/url>/g)) {
 }
 
 const labAndReferenceDate = "2026-11-10T00:00:00.000Z";
+const linksDate = "2026-12-26T23:00:00.000Z";
+const prefixes = ["", "/en", "/de"];
+// Revisions to an older article don't move cards on any of the listing pages.
+let listingCount = 0;
+for (const prefix of prefixes) {
+  const firstPage = path.join(__dirname, "../.next/server/app", prefix.slice(1) || "cs", "poradna.html");
+  const published = fs.readFileSync(firstPage, "utf8").match(/<time class="article-card-date muted" datetime="([^"]+)"/i)?.[1];
+  assert.ok(published, prefix + "/poradna/: missing newest publication date");
+  const base = "https://www.naturchem.cz" + prefix + "/poradna/";
+  assert.ok(entries.has(base));
+  for (const [url, modified] of entries) {
+    if (!url.startsWith(base) || !/^(?:strana\/[0-9]+\/)?$/.test(url.slice(base.length))) continue;
+    assert.equal(modified, published, url + " must track actual publications in this language, not an article body edit");
+    listingCount++;
+  }
+}
 const expected = [
   ...["", "/en", "/de"].flatMap(prefix => ["hygienicka-mereni", "hlukove-studie"]
     .map(slug => [prefix + "/typicke-zakazky/" + slug + "/", "2026-12-25T23:00:00.000Z"])),
-  ...["/jihocesky-kraj/", "/en/jihocesky-kraj/", "/de/jihocesky-kraj/", "/sluzby/mereni-vibraci/", "/sluzby/mereni-emisi/"]
-    .map(route => [route, "2026-12-25T23:00:00.000Z"]),
+  ["/sluzby/mereni-emisi/", "2026-12-25T23:00:00.000Z"],
+  ...prefixes.flatMap(prefix => ["/reference/", "/jihocesky-kraj/", "/sluzby/mereni-vibraci/", "/mereni-pracovniho-prostredi-kategorizace-praci/"]
+    .map(route => [prefix + route, linksDate])),
+  ...["/", "/sluzby/mereni-hluku/", "/mereni-nove-haly/", "/podklady-pro-khs/"].flatMap(route =>
+    prefixes.map(prefix => [prefix + route, prefix ? "2026-10-13T00:00:00.000Z" : linksDate])),
   ...["", "/en", "/de"].map(prefix => [prefix + "/sluzby/vypocty-osvetleni/", "2026-12-20T00:00:00.000Z"]),
   ["/mereni-pro-kolaudaci/", labAndReferenceDate],
-  ["/akreditace-autorizace-dokumenty/", labAndReferenceDate],
-  ["/en/akreditace-autorizace-dokumenty/", labAndReferenceDate],
-  ["/de/akreditace-autorizace-dokumenty/", labAndReferenceDate],
-  ["/mereni-hluku-ceske-budejovice/", "2026-11-05T00:00:00.000Z"],
+  ["/akreditace-autorizace-dokumenty/", linksDate],
+  ["/en/akreditace-autorizace-dokumenty/", linksDate],
+  ["/de/akreditace-autorizace-dokumenty/", linksDate],
+  ["/mereni-hluku-ceske-budejovice/", linksDate],
   ["/mereni-hluku-praha/", "2026-10-29T00:00:00.000Z"]
 ];
 for (const [route, lastmod] of expected) {
   const location = "https://www.naturchem.cz" + route;
   assert.equal(entries.get(location), lastmod, route + " must report its verified semantic revision");
 }
-console.log(`PASS sitemap dates: ${expected.length} verified locale-specific revisions across ${entries.size} entries`);
+// Use the editorial dates actually rendered by the CMS, including later updates.
+const articleLinks = new Map([
+  ["kategorizace-praci-jake-mereni-je-potreba-jako-podklad", prefixes],
+  ["kategorizace-praci-po-zmene-technologie-nove-mereni", [""]],
+  ["vyzva-khs-mereni-pracovniho-prostredi", [""]],
+  ["kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu", []], // prefill parameters only
+  ["mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci", prefixes],
+  ["protiprasna-opatreni-na-stavbe-dokumentace-urad", prefixes],
+  ["skladka-a-odpadove-zarizeni-jake-environmentalni-podklady-se-obvykle-resi", prefixes],
+  ["skladky-ovzdusi-povinnosti-2027", [""]],
+  ["zapach-z-provozovny-stiznost-pachove-latky", [""]],
+  ["mereni-vibraci-ridicu-vzv-priprava-smeny", []] // prefill parameters only
+]);
+let articleCount = 0;
+for (const [slug, changed] of articleLinks) {
+  for (const prefix of prefixes) {
+    const url = "https://www.naturchem.cz" + prefix + "/poradna/" + slug + "/";
+    const file = path.join(__dirname, "../.next/server/app", prefix.slice(1) || "cs", "poradna", slug + ".html");
+    if (!entries.has(url) && !fs.existsSync(file)) continue; // withdrawn translation
+    const html = fs.readFileSync(file, "utf8");
+    const edited = html.match(/"dateModified":"([^"]+)"/)?.[1];
+    assert.ok(edited && Number.isFinite(Date.parse(edited)), url + ": missing editorial date");
+    const revision = changed.includes(prefix) && Date.parse(linksDate) > Date.parse(edited) ? linksDate : edited;
+    assert.equal(entries.get(url), new Date(revision).toISOString(), url + ": regional links vs. editorial date");
+    articleCount++;
+  }
+}
+console.log(`PASS sitemap dates: ${expected.length} pages, ${listingCount} listings and ${articleCount} articles across ${entries.size} entries`);

@@ -13,6 +13,7 @@ import { ServiceDrawing } from "./ServiceDrawing";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { getServiceCopy } from "@/lib/i18n/service-copy-i18n";
 import { getServiceDetailCopy } from "@/lib/i18n/service-detail-copy";
+import { jointWorkplaceEnquiry } from "@/lib/i18n/service-enquiry";
 import { getServiceCategoryFromHref } from "@/lib/service-categories";
 import { getServiceHeroTheme } from "@/lib/hero-images";
 import { getAuthenticPhoto } from "@/lib/authentic-photos";
@@ -73,6 +74,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const evidenceSources = evidencePhoto ? getReferencePhotographSources(evidencePhoto) : undefined;
   const workplace = locale === "cs" && content.slug === "sluzby/pracovni-prostredi";
   const permit = locale === "cs" && content.slug === "sluzby/povoleni-provozu";
+  const vibration = content.slug === "sluzby/mereni-vibraci";
+  const jointInquiry = vibration ? jointWorkplaceEnquiry(locale) : null;
+  const labLabel = vibration ? ui.lab + " " + ui.labLocation : ui.lab;
   const alternative = locale === "cs" ? alternativeAssignments[content.slug] : undefined;
   const decisionFirst = workplace || (locale === "cs" && content.slug === "sluzby/mereni-mikroklimatu");
   const overview = commercialIntent ?? (locale === "cs" ? getServiceOverview(content.slug) : undefined);
@@ -112,8 +116,10 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
       </section>
       <div className={styles.credentials}>
         <div className={`container ${styles.credentialInner}`}>
-          <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? ui.lab : company.name}</span></p>
-          <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink}</a>
+          <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? labLabel : company.name}</span></p>
+          {vibration
+            ? <a href={href("/akreditace-autorizace-dokumenty#mereni-vibraci")}>{copy.vibrationScopeLink}</a>
+            : <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink}</a>}
           {locale === "de"
             ? <a href={`mailto:${company.email}`}>{company.email}</a>
             : <a href={`tel:${company.phones[0].replace(/\s/g, "")}`}>{company.phones[0]}</a>}
@@ -143,6 +149,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
               </> : features.filter(item => item.text).map((item, index) => <div className={styles.feature} key={item.title}>
                 <ServiceDrawing slug={content.slug} category={category} index={index} />
                 <div><h3>{item.title}</h3><p><InlineEmphasis text={item.text} /></p>
+                  {locale === "cs" && content.slug === "sluzby/mereni-hluku" && item.title === "Na pracovišti" ? <p className={styles.contextNote}>
+                    U brusičů a řidičů vozíků můžete poptat i <a href={href("/sluzby/mereni-vibraci/#podklady")}>měření vibrací</a>.
+                  </p> : null}
                   {permit && item.title === "Odborné podklady" ? <p className={styles.contextNote} data-service-context="dispersion">
                     Pokud potřebujete posoudit vliv zdroje na kvalitu ovzduší v okolí, zpracujeme <a href={href("/sluzby/rozptylove-studie")}>rozptylovou studii</a>.
                   </p> : null}
@@ -207,7 +216,9 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
 
               {quoteGuide ? <a className={styles.quoteGuide} href={href(quoteGuide.href)} data-service-quote-guide>{quoteGuide.label}</a> : null}
               <a className={styles.panelCta} href={contactHref}>{contactLabel}<span aria-hidden="true">→</span></a>
+              {jointInquiry && <a className={styles.quoteGuide} href={href(jointInquiry.href)} data-joint-workplace-inquiry>{jointInquiry.label}</a>}
               <p className={styles.response}>{ui.responseFull}</p>
+              {jointInquiry && <a className={styles.quoteGuide} href={jointInquiry.file} download>{jointInquiry.template}</a>}
             </div>
           </aside>
         </section>

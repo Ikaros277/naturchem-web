@@ -3,9 +3,10 @@
 import { useRef, useState } from "react";
 
 import { legalPaths } from "@/lib/legal";
-import { resolveInquiryCategory, type InquiryCategoryId } from "@/lib/contact-inquiry";
+import { readSubmittedInquiry, resolveInquiryCategory, type InquiryCategoryId } from "@/lib/contact-inquiry";
 import type { ContactServiceOption } from "@/lib/contact-services";
 import { sendGtagEvent } from "@/lib/gtag";
+import { serviceInterest } from "@/lib/service-interest";
 import {
   includeInitialContactServiceChoices,
   type getPriorityContactServiceChoices
@@ -35,6 +36,14 @@ const examples: Partial<Record<ContactServiceOption, string>> = {
 
 type Status = "idle" | "loading" | "success" | "error";
 
+function hasTextEdits(form: HTMLFormElement) {
+  return ["name", "email", "phone", "message", "location", "deadline"].some(key => {
+    const field = form.elements.namedItem(key);
+    return (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) &&
+      field.value !== field.defaultValue;
+  });
+}
+
 function fileSize(bytes: number, locale: string) {
   const mb = bytes >= 1024 * 1024;
   const amount = mb ? bytes / (1024 * 1024) : Math.ceil(bytes / 1024);
@@ -46,6 +55,7 @@ type Props = {
   serviceChoices: ReturnType<typeof getPriorityContactServiceChoices>;
   initialCategory?: InquiryCategoryId;
   initialMessage?: string;
+  initialDistrict?: string;
   initialServices?: ContactServiceOption[];
 };
 
@@ -54,6 +64,7 @@ export function ContactForm({
   serviceChoices,
   initialCategory = "nevim",
   initialMessage = "",
+  initialDistrict,
   initialServices = []
 }: Props) {
   const locale = useLocale();
@@ -68,7 +79,11 @@ export function ContactForm({
   const attachmentBytes = attachments.reduce((sum, file) => sum + file.size, 0);
   const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const submitting = useRef(false);
-  const [selectedServices, setSelectedServices] = useState<ContactServiceOption[]>(initialServices);
+  // The initial selection arrives after hydration. An explicit empty list
+  // means the visitor cleared the selection and must not be prefilled again.
+  const [serviceEdits, setSelectedServices] = useState<ContactServiceOption[] | null>(null);
+  const selectedServices = serviceEdits ?? initialServices;
+  const checkedEarlyEdits = useRef(false);
   const hasDraft = edited || attachments.length > 0 ||
     selectedServices.length !== initialServices.length ||
     selectedServices.some(service => !initialServices.includes(service));
@@ -78,7 +93,9 @@ export function ContactForm({
     initialServices
   );
   const inquiryCategory =
-    selectedServices.length > 0 ? resolveInquiryCategory(selectedServices) : initialCategory;
+    selectedServices.length > 0 || initialServices.length > 0
+      ? resolveInquiryCategory(selectedServices)
+      : initialCategory;
   const turnstileSiteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim();
 
   const sendFailureMessage = t.sendFailure
@@ -89,6 +106,23 @@ export function ContactForm({
     const error = getAttachmentError(files);
     setAttachments(files);
     setAttachmentError(error ? t[error] : "");
+  }
+
+  function adoptEarlyEdits(form: HTMLFormElement | null) {
+    if (!form || checkedEarlyEdits.current) return;
+    checkedEarlyEdits.current = true;
+    if (hasTextEdits(form)) setEdited(true);
+    const early = Array.from(form.querySelectorAll<HTMLInputElement>("input[name=services]:checked"));
+    if (early.length && !initialServices.length) {
+      setSelectedServices(visibleServiceChoices
+        .filter(({ value }) => early.some(field => field.value === value))
+        .map(({ value }) => value));
+    }
+    const picker = form.querySelector<HTMLInputElement>("#contact-attachments-input");
+    if (picker?.files?.length) {
+      updateAttachments(Array.from(picker.files));
+      picker.value = "";
+    }
   }
 
   function addFiles(form: HTMLFormElement, files: File[], focus: boolean) {
@@ -183,8 +217,7 @@ export function ContactForm({
 
       setStatus("success");
       setFeedback(result.message || t.successMessage);
-      const categoryForEvent = inquiryCategory;
-      const servicesForEvent = [...selectedServices];
+      const { category: categoryForEvent, selectedServices: servicesForEvent } = readSubmittedInquiry(formData);
       const locationProvided = Boolean(String(formData.get("location") ?? "").trim());
       const deadlineProvided = Boolean(String(formData.get("deadline") ?? "").trim());
       form.reset();
@@ -195,7 +228,7 @@ export function ContactForm({
           form_id: "poptavkovy-formular",
           ...(fromGuide ? { inquiry_origin: "pruvodce" } : {}),
           inquiry_category: categoryForEvent,
-          service_interest: servicesForEvent.join(" | ") || categoryForEvent,
+          service_interest: serviceInterest(servicesForEvent) || categoryForEvent,
           service_count: servicesForEvent.length,
           lead_has_location: locationProvided,
           lead_has_deadline: deadlineProvided,
@@ -228,6 +261,7 @@ export function ContactForm({
 
   return (
     <form
+      ref={adoptEarlyEdits}
       id="poptavkovy-formular"
       data-clarity-mask="true"
       className="contact-quick-form"
@@ -249,14 +283,7 @@ export function ContactForm({
       }}
       onDrop={handleDrop}
       onPaste={handlePaste}
-      onInput={(event) => {
-        const fields = event.currentTarget.elements;
-        setEdited(["name", "email", "phone", "message", "location", "deadline"].some(key => {
-          const field = fields.namedItem(key);
-          return field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement
-            ? field.value !== field.defaultValue : false;
-        }));
-      }}
+      onInput={event => setEdited(hasTextEdits(event.currentTarget))}
     >
       {hasDraft && <DraftGuard message={t.leaveDraft} />}
       {draggingFiles && <div className="contact-file-drop-hint">{t.dropFiles}</div>}
@@ -347,6 +374,9 @@ export function ContactForm({
         </div>
 
         <div className="contact-form-col contact-form-col--message">
+          {initialDistrict && (
+            <MunicipalityInput name="location" defaultValue={t.districtPrefix + " " + initialDistrict} />
+          )}
           <p className="contact-form-message-field">
             <label>
               {t.messageLabel}
@@ -371,7 +401,7 @@ export function ContactForm({
 
       <details className="contact-form-details contact-form-supplements">
         <summary>
-          {t.optionalDetails}
+          {initialDistrict ? t.optionalAttachmentsDeadline : t.optionalDetails}
           {attachments.length > 0 && <span className="contact-file-count"> ({attachments.length})</span>}
         </summary>
         <div className="contact-form-supplements-grid">
@@ -467,7 +497,7 @@ export function ContactForm({
           </details>
           </div>
           <div className="contact-form-col">
-            <MunicipalityInput name="location" />
+            {!initialDistrict && <MunicipalityInput name="location" />}
             <p>
               <label>
                 {t.deadlineLabel}
@@ -495,11 +525,12 @@ export function ContactForm({
                   value={service.value}
                   checked={checked}
                   onChange={(event) => {
-                    setSelectedServices((current) =>
-                      event.target.checked
-                        ? [...new Set([...current, service.value])]
-                        : current.filter((value) => value !== service.value)
-                    );
+                    const add = event.target.checked;
+                    setSelectedServices(current => {
+                      const services = current ?? initialServices;
+                      return add ? [...new Set([...services, service.value])]
+                        : services.filter(value => value !== service.value);
+                    });
                   }}
                 />
                 <span>{service.label}</span>

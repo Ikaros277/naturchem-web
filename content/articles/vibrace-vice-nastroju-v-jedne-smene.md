@@ -38,3 +38,5 @@ Hodnota od výrobce nástroje pomůže s orientací a porovnáním výrobků za 
 České požadavky na [ochranu před vibracemi](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text) zahrnují rozlišení vibrací na ruce a celkových vibrací. Pro kategorizaci platí také [vyhláška č. 432/2003 Sb.](https://e-sbirka.gov.cz/sb/2003/432/2026-01-01). O výsledném režimu hodnocení nerozhodujte podle tabulky časů nebo podle počtu nástrojů bez odborných údajů.
 
 Pro [měření vibrací](/sluzby/mereni-vibraci/) nám pošlete seznam úloh, nářadí a dob použití. Pokud se práce mění se zakázkami, přiložte dvě běžné varianty směny. Navrhneme, jak je pro zamýšlené posouzení pokrýt.
+
+[Poptat měření vibrací na ruce](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD%20na%20ruce%20p%C5%99i%20pr%C3%A1ci%20s%20n%C4%9Bkolika%20n%C3%A1stroji.%20M%C3%ADsto%2C%20pou%C5%BE%C3%ADvan%C3%A9%20n%C3%A1%C5%99ad%C3%AD%20a%20doba%20pr%C3%A1ce%20s%20ka%C5%BEd%C3%BDm%20z%20n%C3%A1stroj%C5%AF%3A#poptavkovy-formular)

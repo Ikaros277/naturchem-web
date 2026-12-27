@@ -32,9 +32,9 @@ export default async function LocaleNotFound() {
               <p>{t.authorityNote}</p>
             </aside>
             <nav className="btn-row not-found-links" aria-label={t.navAria}>
-              <Link href={link("/kontakt")} className="button">
+              <a href={link("/kontakt")} className="button">
                 {t.ctaContact}
-              </Link>
+              </a>
               <Link href={link("/sluzby")} className="button secondary">
                 {t.services}
               </Link>

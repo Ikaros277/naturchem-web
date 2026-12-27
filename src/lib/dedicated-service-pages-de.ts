@@ -526,13 +526,30 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-vibraci",
     title: "Vibrationsmessung",
     description:
-      "Akkreditierte Schwingungsmessung an Arbeitsplätzen für Einstufung von Tätigkeiten, Arbeitssicherheit und KHS-Anforderungen. Handwerkzeuge, Maschinen, Transportgeräte.",
+      "Unser akkreditiertes Labor in České Budějovice misst Hand-Arm- und Ganzkörpervibrationen an Arbeitsplätzen in ganz Tschechien. Sie erhalten einen Messbericht.",
     intro:
       "Wir messen **Hand-Arm- und Ganzkörpervibrationen** während der Arbeit. Der Messbericht dient der Einstufung der Tätigkeiten, dem Arbeitsschutz oder als Unterlage für die regionale Hygienebehörde (**KHS**).",
     contactService: "Měření vibrací",
     faqCategoryId: "pracovni-prostredi",
+    faqItems: [
+      {
+        q: "Was kostet eine Vibrationsmessung am Arbeitsplatz?",
+        paragraphs: ["Zwei Beschäftigte können denselben Winkelschleifer unterschiedlich lange benutzen. Schreiben Sie uns, wo Ihr Betrieb in Tschechien liegt, wer welche Werkzeuge oder Fahrzeuge nutzt und wie lange. Wir schlagen vor, bei welchen Personen und Tätigkeiten wir messen, und erstellen Ihnen ein Angebot."]
+      },
+      {
+        q: "Wie beurteilen Sie den Wechsel zwischen Handwerkzeugen und Gabelstapler?",
+        paragraphs: ["Beschreiben Sie uns eine typische Schicht. Wir fragen nach der Einsatzdauer der einzelnen Werkzeuge. Beim Stapler interessieren uns Fahrstrecke, Bodenbelag und Fahrzeit. Wir bewerten Hand-Arm- und Ganzkörpervibrationen getrennt."],
+        links: [{ label: "Vibrationen bei Staplerfahrern", href: "/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny" }]
+      },
+      {
+        q: "Reicht der Vibrationswert in der Anleitung des Schleifers für die ganze Schicht?",
+        paragraphs: ["Der Wert hilft bei einer ersten Schätzung, wenn die Prüfbedingungen zur Arbeit in Ihrem Betrieb passen. Beim Schleifen von Schweißnähten kommt es auch darauf an, wie lange tatsächlich geschliffen wird und welche weiteren Werkzeuge zum Einsatz kommen.",
+          "Schicken Sie uns eine kurze Beschreibung der Arbeit. Falls die Anleitung vorliegt, können Sie die Seite mit den Vibrationswerten beilegen. Wir schlagen den Messumfang vor und erstellen den Messbericht für die Einstufung der Tätigkeiten in Tschechien."],
+        links: [{ label: "Messungen zur Einstufung von Tätigkeiten", href: "/mereni-pracovniho-prostredi-kategorizace-praci" }]
+      }
+    ],
     scope: [
-      "Wir messen HAV – Hand-Arm-Vibrationen von Handwerkzeugen und Maschinen",
+      "Wir messen Hand-Arm-Vibrationen bei der Arbeit mit Schleifern, Bohrmaschinen und anderen handgeführten Geräten",
       "Wir beurteilen Ganzkörperschwingungen von Maschinen, Fördergeräten und Fahrzeugen",
       "Wir bewerten die Gefährdung auf der Grundlage tatsächlicher Abläufe und Schichtmuster",
       "Bei Grenzwertüberschreitungen schlagen wir Jobrotation oder technische Maßnahmen vor"
@@ -541,19 +558,19 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Sie müssen Tätigkeiten erstmals nach Gesundheitsrisiken einstufen oder die Einstufung aktualisieren",
       "**KHS** oder ein internes Arbeitsschutzaudit erfordern eine Schwingungsmessung",
       "Sie führen neue Technologien ein oder ändern Arbeitsabläufe",
-      "Sie überprüfen Mitarbeiterbeschwerden oder messen die Wirksamkeit"
+      "Sie gehen Beschwerden von Beschäftigten nach oder prüfen die Wirkung von Schutzmaßnahmen"
     ],
     practicalSituations: [
       "Vibrationsmessung an Schleifmaschinen und Druckluftwerkzeugen in der Produktion",
-      "Vibrationsmessung für Maschinenbediener und Handhabungsgeräte",
+      "Messung von Ganzkörpervibrationen bei Staplerfahrern und Maschinenführern",
       "Schwingungsbeurteilung bei Wartungs- oder Bauarbeiten",
       "Unterlagen zur Neueinstufung der Tätigkeiten nach Gesundheitsrisiken"
     ],
     docs: [
-      "Beschreibung der Arbeitsabläufe und Schichtpläne",
-      "Liste der verwendeten Werkzeuge und Maschinen",
-      "Arbeitsplatzgestaltung und Anzahl der exponierten Arbeitnehmer",
-      "**KHS**-Anforderung oder interne Auditdokumentation"
+      "Standort in Tschechien und betroffene Tätigkeiten",
+      "Werkzeuge und Einsatzdauer je Tätigkeit",
+      "bei Fahrern: Fahrzeug, Fahrstrecke und Fahrzeit",
+      "falls vorhanden: Schreiben der **KHS** oder Unterlagen aus dem internen Audit"
     ],
     outputs: [
       "Schwingungsmessbericht mit Auswertung",
@@ -561,9 +578,8 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "Empfehlungen für technische und organisatorische Maßnahmen"
     ],
     commonMistakes: [
-      "Messung ohne Berücksichtigung der tatsächlichen Belichtungsdauer und Schichtmuster",
-      "Vibration mit Lärm oder einem anderen Faktor am Arbeitsplatz verwechseln",
-      "Unvollständige Beschreibung der verwendeten Werkzeuge und Vorgänge"
+      "Unterscheiden Sie die reine Schleifzeit von der Zeit zum Einrichten und Einspannen der Teile.",
+      "Geben Sie beim Stapler an, wie lange der Fahrer in der Halle und wie lange er auf dem Hof unterwegs ist."
     ],
     relatedLinks: [
       {

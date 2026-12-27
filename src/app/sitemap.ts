@@ -93,20 +93,22 @@ function articleLastModified(article: { updatedAt?: string; publishedAt: string 
 
 function staticRouteLastModified(route: string, locale: Locale, poradnaHubDate?: Date): Date {
   const revised = getPageContentRevision(route, locale);
+  if (poradnaHubDate && (route === "/poradna" || route.startsWith("/poradna/strana/"))) {
+    return revised && revised > poradnaHubDate ? revised : poradnaHubDate;
+  }
   if (revised) return revised;
-  if (route === "/poradna" && poradnaHubDate) return poradnaHubDate;
   if (route.startsWith("/prodej")) return CATALOG_REFRESH;
   return CONTENT_REFRESH;
 }
 
 function staticSitemapEntries(
   staticPaths: string[],
-  poradnaHubDate: Date
+  listingDates: ReadonlyMap<Locale, Date>
 ): MetadataRoute.Sitemap {
   return locales.flatMap((locale) =>
     staticPaths.map((route) => ({
       url: localizedCanonical(route, locale),
-      lastModified: latestRevision(staticRouteLastModified(route, locale, poradnaHubDate)),
+      lastModified: latestRevision(staticRouteLastModified(route, locale, listingDates.get(locale))),
       changeFrequency: "monthly" as const,
       priority: route === "/" ? 1 : 0.8,
       alternates: {
@@ -127,10 +129,14 @@ function articleSitemapEntries(
     for (const article of articles) {
       const route = `/poradna/${article.slug}`;
       const availableLocales = slugLocaleMap.get(article.slug) ?? [locale];
+      // The service links are part of the rendered page, not the CMS article.
+      // Keep later editorial changes and leave the article and listing dates alone.
+      const linkRevision = getPageContentRevision(route, locale);
+      const edited = articleLastModified(article);
 
       entries.push({
         url: localizedCanonical(route, locale),
-        lastModified: latestRevision(articleLastModified(article)),
+        lastModified: latestRevision(linkRevision && linkRevision > edited ? linkRevision : edited),
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: {
@@ -170,13 +176,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     )
   );
 
-  let poradnaHubDate = new Date("2020-01-01T00:00:00.000Z");
-  for (const articles of articlesByLocale.values()) {
-    for (const article of articles) {
-      const modified = articleLastModified(article);
-      if (modified > poradnaHubDate) poradnaHubDate = modified;
-    }
-  }
+  // A new publication shifts the cards on every page of that language.
+  // Editing article text leaves the listing and the other languages unchanged.
+  const listingDates = new Map(Array.from(articlesByLocale, ([locale, articles]) => [
+    locale, articles.length ? new Date(articles[0].publishedAt) : CONTENT_REFRESH
+  ] as const));
 
   const slugLocaleMap = await getArticleSlugLocaleMap();
   const counts = new Map(locales.map(locale => [locale, poradnaPageCount(articlesByLocale.get(locale)?.length ?? 0)]));
@@ -186,7 +190,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const availableLocales = locales.filter(lang => (counts.get(lang) ?? 1) >= page);
     return {
       url: localizedCanonical(path, locale),
-      lastModified: latestRevision(poradnaHubDate),
+      lastModified: latestRevision(staticRouteLastModified(path, locale, listingDates.get(locale))),
       changeFrequency: "monthly" as const,
       priority: 0.5,
       alternates: { languages: buildLocaleAlternatesLanguages(path, availableLocales) }
@@ -194,7 +198,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   return [
-    ...staticSitemapEntries(staticPaths, poradnaHubDate),
+    ...staticSitemapEntries(staticPaths, listingDates),
     ...locales.map(locale => ({
       url: localizedCanonical(dutyGuidePath, locale),
       changeFrequency: "monthly" as const,

@@ -10,13 +10,13 @@ export const accreditationPageMetadata = {
 
 export const accreditationFacts = [
   "Certificate of accreditation No. 562/2023",
-  "Testing laboratory No. 1599, ME and PP departments",
+  "Testing laboratory No. 1599, ‘ME a PP’ unit",
   "ČSN EN ISO/IEC 17025:2018",
   "Accreditation valid until 26 October 2028"
 ] as const;
 
 export const customerBenefits: Array<{ icon: ServiceIconKey; text: string }> = [
-  { icon: "ippc", text: "Results that are traceable and defensible during inspection" },
+  { icon: "ippc", text: "Our reports include the results, measurement conditions and methods used" },
   { icon: "bezpecnostni-listy", text: "Protocols prepared directly for ČIŽP, KHS or the building authority" },
   { icon: "skoleni", text: "We interpret the results and explain what they mean" },
   { icon: "povoleni", text: "Always in line with the valid certificate and its annex" }
@@ -44,9 +44,9 @@ export const scopeGroups = [
     text: "Artificial lighting in indoor and outdoor environments."
   },
   {
-    title: "Vibration",
+    title: "Workplace vibration measurements",
     serviceHref: "/sluzby/mereni-vibraci",
-    text: "Hand-transmitted vibration and whole-body vibration for hygiene and occupational health and safety purposes."
+    text: "Hand-arm vibration and whole-body vibration."
   },
   {
     title: "Noise",
@@ -73,7 +73,7 @@ export const accreditationPageContent = {
   },
   labScope: {
     title: "Accredited laboratory scope (ISO/IEC 17025)",
-    appendixIntro: "The full list of methods and analysts is in the",
+    appendixIntro: "For the full list of test methods and analytes, see the",
     appendixLinkLabel: "annex to the certificate of accreditation (PDF)",
     equipmentNote:
       "The laboratory uses analysers, sampling equipment, acoustic and vibration instruments, lux meters, pumps and laboratory facilities for sample preparation and evaluation.",

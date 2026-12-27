@@ -1,5 +1,7 @@
 "use client";
 
+import { contactFormHref } from "@/lib/contact-url";
+import { localizeHref } from "@/lib/i18n/navigation";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { AirDutyWizard } from "../pruvodce-stacionarnim-zdrojem/AirDutyWizard";
@@ -140,10 +142,10 @@ function GuideResult({ result, assessedOn, headingRef, onDuties }: {
       <div className={styles.resultLinks}>
         {result.kind === "listed"
           ? <button className={styles.primary} type="button" onClick={onDuties}>Pokračovat k povinnostem kotelny <span aria-hidden="true">→</span></button>
-          : <Link className={styles.primary} href="/kontakt/#poptavkovy-formular" prefetch={false}>
+          : <a className={styles.primary} href={localizeHref(contactFormHref, "cs")}>
             {needsReview ? "Probrat zařazení zdroje" : "Probrat povinnosti kotelny"}
-          </Link>}
-        {result.kind === "listed" && <Link href="/kontakt/#poptavkovy-formular" prefetch={false}>Probrat kotelnu s námi</Link>}
+          </a>}
+        {result.kind === "listed" && <a href={localizeHref(contactFormHref, "cs")}>Probrat kotelnu s námi</a>}
         {result.kind === "listed" && (
           limits?.kind === "standard" && limits.permit === "yes"
             ? <Link href="/sluzby/mereni-emisi/" prefetch={false}>Měření emisí</Link>

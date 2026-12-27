@@ -55,7 +55,8 @@ export function OutboundLinkTelemetry() {
       }
 
       // Čistý krok do poptávkové cesty. Původní click_cta zůstává kvůli historické návaznosti.
-      if (inquiryParams) {
+      // A language switch carries the current form target, not a new order intent.
+      if (inquiryParams && !a.hreflang) {
         sendGtagEvent("click_inquiry_cta", { ...params, ...inquiryParams });
       }
 

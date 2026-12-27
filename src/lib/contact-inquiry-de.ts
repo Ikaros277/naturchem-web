@@ -14,6 +14,8 @@ export const INQUIRY_CATEGORY_LABELS: Record<InquiryCategoryId, string> = {
   studie: "Studien / Gutachten",
   eia: "Behörde, Genehmigung oder UVP",
   pristroj: "Geräteanfrage",
-  skoleni: "Ausbildung",
+  skoleni: "Schulung",
+  chemie: "Chemikalien und Sicherheitsdatenblätter",
+  kombinace: "Leistungen aus mehreren Bereichen",
   nevim: "Ich bin mir noch nicht sicher – ich brauche Rat"
 };

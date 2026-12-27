@@ -48,6 +48,7 @@ export async function ReferenceExamplesIndex({ examplesById, groups, locale, fea
   const messages = await getMessages(locale);
   const accordion = messages.accordion;
   const common = messages.common;
+  const photoLabel = { cs: "Fotografické reference", en: "Project photos", de: "Projektfotos" }[locale];
 
   return (
     <div className="service-groups-accordion-inner reference-examples-groups">
@@ -104,8 +105,8 @@ export async function ReferenceExamplesIndex({ examplesById, groups, locale, fea
               </span>
             </summary>
             {photoExamples.length ? (
-              <nav className="reference-photo-shortcuts" aria-label={({ cs: "Fotografické reference", en: "Project photos", de: "Projektfotos" }[locale]) + " — " + group.title}>
-                <span>Fotografické reference:</span>
+              <nav className="reference-photo-shortcuts" aria-label={photoLabel + " – " + group.title}>
+                <span>{photoLabel}:</span>
                 <ul>
                   {photoExamples.map(example => <li key={example.id}><a href={"#reference-" + example.id}>{example.title} <span aria-hidden="true">↑</span></a></li>)}
                 </ul>

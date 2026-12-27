@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import type { ReferenceArea } from "@/lib/reference-content";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
@@ -45,9 +44,9 @@ export function ReferenceAreasGrid({ areas, locale, heading }: Props) {
             </div>
             <h3>{area.title}</h3>
             <p className="muted">{area.description}</p>
-            <Link href={link(contactUrl(area.contactService))} className="reference-area-cta">
+            <a href={link(contactUrl(area.contactService))} className="reference-area-cta">
               {contactServiceLabel(area.contactService, locale)}
-            </Link>
+            </a>
           </article>
         ))}
       </div>

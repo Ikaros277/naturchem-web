@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { leaveGuide } from "@/lib/guide-handoff";
+import { openGuideInquiry } from "@/lib/guide-handoff";
 import { contactUrl } from "@/lib/contact-url";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { airSources, operatingHref2027, type AirSourceRef } from "@/lib/air-regulation-sources";
@@ -71,10 +71,10 @@ export function OperatorPlan({locale='cs',today,year,goal,code="",label,cards,an
     <div className={css.help}>
       <h3>{t("S čím Vám pomůžeme", "How we can help", "So unterstützen wir Sie")}</h3><p>{plan.help}</p>
       <p>{t("Stačí stručný popis provozu. Pokud máte po ruce podklady, můžete je přiložit.","A short description of your operation is enough. Feel free to attach any documents you have.","Eine kurze Beschreibung Ihres Betriebs genügt. Vorhandene Unterlagen können Sie beifügen.")}</p>
-      <Link prefetch={false} href={href} onClick={e=>{
-        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey && e.button===0)
-          leaveGuide({services:[plan.service],message});
-      }}>{plan.button} <GuideIcon name="arrow"/></Link>
+      <Link prefetch={false} href={href}
+        onNavigate={event => openGuideInquiry(event, href, { services: [plan.service], message })}>
+        {plan.button} <GuideIcon name="arrow"/>
+      </Link>
       <details><summary>{t("Náhled poptávky", "Preview enquiry", "Anfrage ansehen")}</summary><p>{message}</p><small>{t("Text můžete ve formuláři upravit. Nic se neodešle automaticky.", "You can edit this in the form. Nothing is sent automatically.", "Sie können den Text im Formular bearbeiten. Es wird nichts automatisch gesendet.")}</small></details>
     </div>
     {rows.length>0 && <section className={css.calendar} aria-label={t("Kalendář povinností", "Compliance calendar", "Fristenkalender")}>

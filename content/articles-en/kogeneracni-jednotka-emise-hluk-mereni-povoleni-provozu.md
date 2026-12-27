@@ -39,7 +39,7 @@ The initial assessment can use equipment information, site layout and existing p
 
 We prepare air protection documents and arrange the measurements appropriate to your cogeneration installation.
 
-[Air-source permits: request an assessment](/en/kontakt/#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
+[Air-source permits: request an assessment](/en/kontakt/?service=Povolen%C3%AD%20provozu%20zdroje#poptavkovy-formular) · [Air-source permits](/en/sluzby/povoleni-provozu/).
 
 ### Sources
 

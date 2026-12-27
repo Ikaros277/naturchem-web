@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/Schema";
 import { getCtaCopy } from "@/lib/i18n/cta-i18n";
 import { getMessages } from "@/lib/i18n/get-messages";
 import { localizeHref } from "@/lib/i18n/navigation";
-import { getSeoLandingCopy } from "@/lib/i18n/seo-landing-i18n";
+import { getOpenLandingBrief, getSeoLandingCopy } from "@/lib/i18n/seo-landing-i18n";
 import type { Locale } from "@/lib/i18n/locales";
 import { contactCategoryUrl, contactUrl } from "@/lib/contact-url";
 import { getExtraLandingFaq } from "@/lib/landing-blocks";
@@ -31,14 +31,6 @@ const specificBriefs: Record<string, string> = {
   "rozptylova-studie-povoleni": "Poptávám rozptylovou studii pro povolení provozu. Místo, zdroj a plánovaná změna:"
 };
 
-// Where one page covers different assignments, carry the subject, not a guessed service.
-const openBriefs: Record<string, string> = {
-  "pro-stavebni-firmy": "Poptávám podklady pro stavbu. Místo, fáze projektu a požadavek:",
-  "podklady-pro-khs": "Potřebujeme podklady pro hygienickou stanici. Provozovna a požadavek KHS:",
-  "podklady-pro-cizp": "Potřebujeme podklady pro ČIŽP nebo krajský úřad. Zdroj a požadavek úřadu:",
-  "mereni-tezkych-kovu-emise": "Poptávám měření kovů. Místo odběru (výduch nebo pracoviště) a sledované látky:"
-};
-
 type Props = {
   landing: SeoLanding;
   locale: Locale;
@@ -50,14 +42,15 @@ export async function SeoLandingPage({ landing, locale }: Props) {
   const ctaCopy = getCtaCopy(locale);
   const link = (href: string) => localizeHref(href, locale);
   const pageUrl = `${siteUrl}${link(`/${landing.slug}`)}/`.replace(/([^:]\/)\/+/g, "$1");
-  const brief = locale === "cs" ? openBriefs[landing.slug] : undefined;
+  const brief = getOpenLandingBrief(landing.slug, locale);
   const contactHref = link(brief
-    ? contactCategoryUrl("nevim", brief)
+    ? contactCategoryUrl("nevim", brief.message)
     : contactUrl(landing.contactService, locale === "cs" ? specificBriefs[landing.slug] : undefined));
 
   const serviceData = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": pageUrl + "#service",
     serviceType: landing.h1,
     name: landing.h1,
     provider: { "@id": `${siteUrl}/#organization`, "@type": "Organization", name: company.name },
@@ -97,7 +90,7 @@ export async function SeoLandingPage({ landing, locale }: Props) {
     .replace("{service}", landing.h1);
 
   if (landing.layout === "demand") {
-    return <DemandLandingLayout landing={landing} locale={locale} contactHref={contactHref} faq={allFaq} schemas={<>
+    return <DemandLandingLayout landing={landing} locale={locale} contactHref={contactHref} briefLabel={brief?.label} faq={allFaq} schemas={<>
       <JsonLd data={serviceData} /><JsonLd data={breadcrumbData} />{faqData ? <JsonLd data={faqData} /> : null}
     </>} />;
   }

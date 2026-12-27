@@ -39,4 +39,4 @@ Der Streckenvergleich zeigt die Wirkung der Maßnahme. Zur Beurteilung der Fahre
 
 Für die [Schwingungsmessung](/de/sluzby/mereni-vibraci/) senden Sie uns den Lageplan der Reparatur und Termine mit Regelbetrieb vor und nach den Arbeiten. Wir prüfen, welche Messungen vergleichbar sind und ob Sie zusätzlich eine Schichtbeurteilung benötigen.
 
-[Ihre Anfrage an NATURCHEM](/de/kontakt/#poptavkovy-formular)
+[Vibrationen bei Staplerfahrern vergleichen lassen](/de/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Wir%20m%C3%B6chten%20die%20Vibrationen%20beim%20Staplerfahren%20vor%20und%20nach%20der%20Reparatur%20der%20Fahrbahn%20vergleichen.%20Standort%2C%20Fahrstrecke%20und%20Reparaturtermin%3A#poptavkovy-formular)

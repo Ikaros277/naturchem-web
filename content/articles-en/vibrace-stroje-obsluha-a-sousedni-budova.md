@@ -36,4 +36,4 @@ A workplace health assessment cannot establish whether a building is being damag
 
 [Czech Government Regulation No. 272/2011 Coll.](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text) addresses vibration at work and in protected indoor spaces. When [requesting vibration measurements](/en/sluzby/mereni-vibraci/), describe the purpose, locations relative to the machine and operating modes involved. We will confirm what we can assess and what records are needed. The [Public Health Protection Act](https://e-sbirka.gov.cz/sb/2000/258) provides the legal framework for health protection against noise and vibration.
 
-[Contact NATURCHEM about your project](/en/kontakt/#poptavkovy-formular)
+[Ask which vibrations the laboratory can assess](/en/kontakt/?category=nevim&message=Please%20advise%20what%20you%20can%20assess%20in%20our%20case.%20Where%20and%20when%20we%20feel%20vibration%20from%20the%20machine%3A#poptavkovy-formular)

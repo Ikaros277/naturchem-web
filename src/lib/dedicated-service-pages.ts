@@ -554,7 +554,7 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-vibraci",
     title: "Měření vibrací na pracovišti",
     description:
-      "Měříme vibrace přenášené na ruce při práci s nářadím i celkové vibrace řidičů VZV. Předáme protokol pro kategorizaci prací a KHS.",
+      "Měříme vibrace přenášené na ruce i celkové vibrace řidičů VZV. Z Českých Budějovic vyjíždíme do celé ČR. Předáme protokol pro kategorizaci prací a KHS.",
     intro:
       "U brusiče měříme **vibrace přenášené na ruce**, u řidiče vozíku **vibrace celého těla**. Vyhodnotíme expozici za směnu a předáme protokol pro kategorizaci prací, BOZP a jednání s KHS.",
     contactService: "Měření vibrací",
@@ -570,8 +570,18 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
         links: [{ label: "Měření vibrací u řidičů VZV", href: "/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny" }]
       },
       {
-        q: "Jaký výstup z měření vibrací dostaneme?",
-        paragraphs: ["Dostanete protokol z měření vibrací s vyhodnocením expozice a doporučením dalších opatření. Slouží jako podklad pro kategorizaci prací, BOZP a jednání s KHS."],
+        q: "Stačí k posouzení vibrací za směnu údaj z návodu k brusce?",
+        paragraphs: [
+          "Ne. Hodnota z návodu pomůže s prvním odhadem, pokud podmínky zkoušky odpovídají práci u Vás. Při broušení svarů záleží i na tom, kolik času pracovník skutečně brousí a jaké další nářadí během směny používá.",
+          "Pošlete nám stručný popis práce. Máte-li návod po ruce, můžete přiložit stránku s údaji o vibracích. Navrhneme rozsah měření, vyhodnotíme expozici za směnu a předáme Vám protokol pro kategorizaci prací."
+        ],
+        legal: {
+          summary: "U každé práce se posuzují konkrétní činnosti na daném pracovišti. Rozsah naší akreditace pro měření vibrací najdete v příloze osvědčení v registru ČIA.",
+          refs: [
+            { label: "Ministerstvo zdravotnictví – kategorizace prací", href: "https://mzd.gov.cz/kategorizace-praci-podle-zakona-o-ochrane-verejneho-zdravi/" },
+            { label: "Český institut pro akreditaci – laboratoř NATURCHEM", href: "https://www.cai.cz/?subjekt=1599-naturchem-s-r-o" }
+          ]
+        },
         links: [{ label: "Měření pro kategorizaci prací", href: "/mereni-pracovniho-prostredi-kategorizace-praci" }]
       }
     ],
@@ -594,10 +604,9 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "podklad pro aktualizaci kategorizace prací"
     ],
     docs: [
-      "popis pracovních operací, skutečné doby práce se zdroji vibrací a směnnosti",
-      "seznam používaného nářadí a strojů",
-      "plánek pracoviště a počet exponovaných pracovníků",
-      "požadavek **KHS** nebo interní auditní podklad"
+      "K určení typu nářadí nám pomůže fotografie štítku. U vozíku můžete přiložit plánek trasy.",
+      "Pokud se u stroje střídá více lidí, hodí se jejich počet a rozvržení směn.",
+      "Máte-li vyjádření **KHS** nebo zápis z auditu, přiložte ho k poptávce. Požadavky na měření projdeme za Vás."
     ],
     outputs: [
       "**protokol** z měření vibrací s vyhodnocením",
@@ -605,9 +614,9 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
       "doporučení technických a organizačních opatření"
     ],
     commonMistakes: [
-      "Měření bez zohlednění skutečné doby expozice a směnnosti",
-      "Záměna vibrací s hlukem nebo jiným faktorem pracovního prostředí",
-      "Neúplný popis používaného nářadí a operací"
+      "U brusiče rozlište čas, kdy brousí, a čas, kdy připravuje a upíná díly.",
+      "Pokud se řidiči na vozíku střídají, zajímá nás doba jízdy každého z nich.",
+      "Máte starší protokol? Napište, zda se od měření změnilo nářadí, povrch trasy nebo rozdělení práce ve směně."
     ],
     relatedLinks: [
       {

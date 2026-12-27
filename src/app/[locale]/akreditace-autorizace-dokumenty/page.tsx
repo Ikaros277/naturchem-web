@@ -7,17 +7,21 @@ import { JsonLd } from "@/components/Schema";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { EmissionAuthorizationScope, FullAccreditedScope } from "@/components/AccreditedMeasurementScope";
 import { getPageCtaPresets } from "@/lib/i18n/cta-i18n";
+import { contactUrl } from "@/lib/contact-url";
+import { serviceEnquiry } from "@/lib/i18n/service-enquiry";
+import { getServiceInquiryIntent } from "@/lib/service-commercial-intent";
 import {
   getAccreditationDocuments,
   getAccreditationPage,
-  getAccreditationScope
+  getAccreditationScope,
+  getSiteServices
 } from "@/lib/i18n/content";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { isLocale, type Locale } from "@/lib/i18n/locales";
 import { getPageHeroTheme } from "@/lib/hero-images";
 import {
-  getAccreditationScopeIconKey,
+  getServiceIconKey,
   getAuthorizationIconKey
 } from "@/lib/service-icons";
 import { company, siteUrl } from "@/lib/site";
@@ -25,14 +29,17 @@ import { company, siteUrl } from "@/lib/site";
 const labRegisterCopy = {
   cs: {
     addressLabel: "Adresa akreditované laboratoře",
+    verify: "Ověřit u ČIA",
     registerLink: "Ověřit akreditaci v registru ČIA"
   },
   en: {
     addressLabel: "Accredited laboratory address",
+    verify: "Check the CAI register",
     registerLink: "Verify the accreditation in the Czech Accreditation Institute register"
   },
   de: {
     addressLabel: "Adresse des akkreditierten Prüflabors",
+    verify: "Im ČIA-Register prüfen",
     registerLink: "Akkreditierung im Register des Tschechischen Akkreditierungsinstituts prüfen"
   }
 } as const;
@@ -61,6 +68,11 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
   const accreditationDocuments = await getAccreditationDocuments(locale);
   const pageCtaPresets = getPageCtaPresets(locale);
   const labCopy = labRegisterCopy[locale];
+  const registry = locale === "en" ? "https://www.cai.cz/en/?subjekt=1599-naturchem-s-r-o" : "https://www.cai.cz/?subjekt=1599-naturchem-s-r-o";
+  const vibration = (await getSiteServices(locale)).find(service => service.href === "/sluzby/mereni-vibraci");
+  const vibrationBrief = locale === "cs"
+    ? getServiceInquiryIntent("mereni-vibraci")?.contactMessage
+    : serviceEnquiry("mereni-vibraci", locale);
   const { street: labStreet, postalCode: labPostalCode, city: labCity } = company.labAddress;
   const link = (href: string) => localizeHref(href, locale);
   const pageUrl = `${siteUrl}${link("/akreditace-autorizace-dokumenty")}/`.replace(/([^:]\/)\/+/g, "$1");
@@ -70,20 +82,13 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
     "@type": "WebPage",
     name: content.schemaName,
     url: pageUrl,
+    about: [{ "@id": `${siteUrl}/#organization` }, { "@id": `${siteUrl}/#localbusiness` }],
     description: (await getAccreditationPage(locale)).metadata.description
-  };
-
-  const orgData = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: company.name,
-    url: siteUrl
   };
 
   return (
     <main className="section accreditation-page premium-page">
       <JsonLd data={webPageData} />
-      <JsonLd data={orgData} />
       <PageHeroBand
         locale={locale}
         theme={getPageHeroTheme("/akreditace-autorizace-dokumenty")}
@@ -116,7 +121,7 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
               ))}
               <li>{labCopy.addressLabel}: {labStreet}, {labPostalCode} {labCity}</li>
             </ul>
-            <a href={locale === "en" ? "https://www.cai.cz/en/?subjekt=1599-naturchem-s-r-o" : "https://www.cai.cz/?subjekt=1599-naturchem-s-r-o"}>
+            <a href={registry}>
               {labCopy.registerLink}
             </a>
           </article>
@@ -135,12 +140,18 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
           <p className="muted">{accreditedLabScope.summary}</p>
           <div className="scope-card-grid">
             {scopeGroups.map((group) => (
-              <article key={group.title} className="card scope-card">
+              <article key={group.serviceHref} className="card scope-card" id={group.serviceHref.split("/").pop()}>
                 <div className="scope-card-head">
-                  <ServiceIcon icon={getAccreditationScopeIconKey(group.title)} size={20} />
+                  <ServiceIcon icon={getServiceIconKey(group.serviceHref)} size={20} />
                   <h3><Link href={link(group.serviceHref)}>{group.title}</Link></h3>
                 </div>
                 <p className="muted">{group.text}</p>
+                {vibration?.contactService && group.serviceHref === vibration.href && (
+                  <div className="scope-card-actions">
+                    <a href={registry}>{labCopy.verify}</a>
+                    <a href={link(contactUrl(vibration.contactService, vibrationBrief))}>{vibration.contactCta}</a>
+                  </div>
+                )}
               </article>
             ))}
           </div>

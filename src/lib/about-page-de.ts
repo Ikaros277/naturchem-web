@@ -9,7 +9,7 @@ export const aboutPageMetadata = {
 export const aboutPageContent = {
   schemaName: "Über NATURCHEM",
   breadcrumbs: [
-    { name: "Heim", href: "/" },
+    { name: "Startseite", href: "/" },
     { name: "Über NATURCHEM" }
   ],
   hero: {
@@ -48,6 +48,6 @@ export const aboutPageContent = {
     jobTitle: "Geschäftsführer, professionelle Betreuung von Projekten"
   },
   breadcrumbSchema: {
-    home: "Heim"
+    home: "Startseite"
   }
 } as const;

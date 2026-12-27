@@ -526,13 +526,30 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
     slug: "sluzby/mereni-vibraci",
     title: "Vibration measurement",
     description:
-      "Accredited vibration measurement at workplaces for job categorisation, occupational health and safety and KHS requirements. Hand tools, machinery, transport equipment.",
+      "Our accredited lab in České Budějovice measures hand-arm and whole-body vibration at workplaces across Czechia. We provide reports for job categorisation.",
     intro:
       "We measure **hand-arm and whole-body vibration** during normal work. The report documents exposure for job categorisation, occupational health and safety, or a request from the regional public health authority (**KHS**).",
     contactService: "Měření vibrací",
     faqCategoryId: "pracovni-prostredi",
+    faqItems: [
+      {
+        q: "How much does workplace vibration measurement cost?",
+        paragraphs: ["Two operators using the same grinder may spend very different amounts of time grinding. Tell us where your site is in Czechia, who uses each tool or vehicle and for how long. We will suggest which tasks and operators to include and send you a quote."]
+      },
+      {
+        q: "What if the same person uses power tools and drives a forklift?",
+        paragraphs: ["Describe a typical shift. We will ask how long each tool is in use, where the forklift travels, what the surfaces are like and how long the operator drives. We assess hand-arm vibration and whole-body vibration separately."],
+        links: [{ label: "Vibration exposure of forklift drivers", href: "/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny" }]
+      },
+      {
+        q: "Can I use the vibration value in the grinder manual to assess a whole shift?",
+        paragraphs: ["The value can help with an initial estimate if the test conditions match the work on site. For an operator grinding welds, we also need the actual grinding time and details of other tools used during the shift.",
+          "Send us a short description of the work. If you have the manual, you can attach the page with the vibration data. We will propose what to measure and report the results for job categorisation in Czechia."],
+        links: [{ label: "Measurements for job categorisation", href: "/mereni-pracovniho-prostredi-kategorizace-praci" }]
+      }
+    ],
     scope: [
-      "We measure HAV — hand-arm vibration from hand tools and machinery",
+      "We measure hand-arm vibration from power tools such as grinders and drills",
       "We assess whole-body vibration from machinery, handling equipment and vehicles",
       "We evaluate exposure based on actual operations and shift patterns",
       "We propose job rotation or technical measures when limits are exceeded"
@@ -541,19 +558,19 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "You need **job categorisation** or an update",
       "**KHS** or an internal occupational health and safety audit requires vibration measurement",
       "You are introducing new technology or changing work operations",
-      "You are verifying employee complaints or measure effectiveness"
+      "You are investigating employee concerns or checking whether a change has reduced exposure"
     ],
     practicalSituations: [
       "vibration measurement at grinders and pneumatic tools in production",
-      "vibration measurement for machine operators and handling equipment",
+      "whole-body vibration measurements for forklift drivers and machine operators",
       "vibration assessment during maintenance or construction work",
       "documentation for job categorisation update"
     ],
     docs: [
-      "description of work operations and shift patterns",
-      "list of tools and machinery in use",
-      "workplace layout and number of exposed workers",
-      "**KHS** requirement or internal audit documentation"
+      "site location in Czechia and the jobs you need assessed",
+      "tools used and time spent on each task",
+      "for drivers, the vehicle, route and driving time",
+      "if available, the request from **KHS** or your internal audit team"
     ],
     outputs: [
       "vibration measurement **report** with evaluation",
@@ -561,9 +578,8 @@ export const dedicatedServicePagesEn: Record<string, DedicatedServicePage> = {
       "recommendations for technical and organisational measures"
     ],
     commonMistakes: [
-      "Measurement without considering actual exposure duration and shift patterns",
-      "Confusing vibration with noise or another workplace factor",
-      "Incomplete description of tools and operations in use"
+      "For grinding, distinguish time spent grinding from time spent positioning and clamping parts.",
+      "For forklift work, tell us how much driving takes place inside the warehouse and how much in the yard."
     ],
     relatedLinks: [
       {

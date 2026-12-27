@@ -11,8 +11,6 @@ import { getHomeTrustBandItems } from "@/lib/i18n/home-content";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { isLocale, type Locale } from "@/lib/i18n/locales";
-import { buildOrganizationJsonLd } from "@/lib/organization-jsonld";
-import { getSiteServices } from "@/lib/i18n/content";
 import { getMessages } from "@/lib/i18n/get-messages";
 import { siteUrl } from "@/lib/site";
 import { ServiceIcon } from "@/components/ServiceIcon";
@@ -42,7 +40,6 @@ export default async function ProcNaturchemPage({ params }: Props) {
   const messages = await getMessages(locale);
   const trustItems = getHomeTrustBandItems(locale);
   const pageCtaPresets = getPageCtaPresets(locale);
-  const siteServices = await getSiteServices(locale);
   const link = (href: string) => localizeHref(href, locale);
   const pageUrl = `${siteUrl}${link("/proc-naturchem")}/`.replace(/([^:]\/)\/+/g, "$1");
   const s = content.sections;
@@ -78,7 +75,6 @@ export default async function ProcNaturchemPage({ params }: Props) {
   return (
     <main className="section why-naturchem-page premium-page">
       <JsonLd data={webPageData} />
-      <JsonLd data={buildOrganizationJsonLd(locale, siteServices)} />
       <JsonLd data={breadcrumbData} />
       <PageHeroBand
         locale={locale}

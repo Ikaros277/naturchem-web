@@ -1,4 +1,5 @@
 import { archivedPractice } from "@/lib/archived-practice";
+import { caseMeasurement } from "@/lib/case-measurement";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { ServiceIcon } from "./ServiceIcon";
 import styles from "./service-detail.module.css";
@@ -26,8 +27,11 @@ export function PracticeCases({ slug }: { slug: string }) {
         {cases.map(key => {
           const item = archivedPractice[key];
           const target = "sluzby/" + item.slug;
+          const fieldInquiry = key === "forestry" && slug === "mereni-hluku-ceske-budejovice"
+            ? caseMeasurement("hluk-vibrace-mobilni-cinnost", "cs")
+            : undefined;
           return (
-            <details key={item.id} data-practice-case={item.id}>
+            <details key={item.id} data-practice-case={item.id} open={Boolean(fieldInquiry)}>
               <summary>
                 <ServiceIcon href={"/" + target} variant="plain" size={26} />
                 <span><small>{item.operationType}</small>{item.title}</span>
@@ -35,7 +39,12 @@ export function PracticeCases({ slug }: { slug: string }) {
               <div>
                 <p>{item.summary}</p>
                 <p><strong>Výstup:</strong> {item.output}</p>
-                {target !== slug && <a className={styles.textLink} href={localizeHref("/" + target, "cs")}>{item.contactService}</a>}
+                {target !== slug && (
+                  <div className={styles.practiceLinks}>
+                    <a className={styles.textLink} href={localizeHref("/" + target, "cs")}>{item.contactService}</a>
+                    {fieldInquiry && <a className={styles.textLink} href={localizeHref(fieldInquiry.href, "cs")}>{fieldInquiry.action}</a>}
+                  </div>
+                )}
               </div>
             </details>
           );

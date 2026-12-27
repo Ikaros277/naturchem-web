@@ -1,5 +1,7 @@
 "use client";
 
+import { contactFormHref } from "@/lib/contact-url";
+import { localizeHref } from "@/lib/i18n/navigation";
 import Link from "next/link";
 import { useSyncExternalStore, type ReactNode } from "react";
 import { czechGuideDate } from "@/lib/boiler-guide";
@@ -40,7 +42,7 @@ export function AirGuidePeriod({ children }: { children: ReactNode }) {
         : "Pošlete nám popis technologie a její parametry. Pokud už máte povolení, přiložte i podmínky pro daný zdroj."}</p>
       <div className={styles.actions}>
         {is2027 && <Link className={styles.primary} href={dutyGuidePath + "#emise/zdrojRok"} prefetch={false}>Posoudit zdroj pro rok 2027</Link>}
-        <Link className={is2027 ? styles.secondary : styles.primary} href="/kontakt/#poptavkovy-formular" prefetch={false}>Probrat zdroj s námi</Link>
+        <a className={is2027 ? styles.secondary : styles.primary} href={localizeHref(contactFormHref, "cs")}>Probrat zdroj s námi</a>
       </div>
     </section>
   );

@@ -10,7 +10,6 @@ import { Header } from "@/components/Header";
 import { SkipToContent } from "@/components/SkipToContent";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/Schema";
-import { getSiteServices } from "@/lib/i18n/content";
 import { siteUrl } from "@/lib/site";
 import {
   buildLocalBusinessJsonLd,
@@ -78,8 +77,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   const locale: Locale = localeParam;
   const messages = await getMessages(locale);
 
-  const siteServices = await getSiteServices(locale);
-  const orgData = buildOrganizationJsonLd(locale, siteServices);
+  const orgData = buildOrganizationJsonLd(locale);
   const localBusinessData = buildLocalBusinessJsonLd(locale);
   const websiteData = buildWebSiteJsonLd(locale);
 

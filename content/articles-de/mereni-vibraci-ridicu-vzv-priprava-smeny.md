@@ -5,7 +5,7 @@ excerpt: "Was beeinflusst die Vibrationsbelastung beim Staplerfahren? Pflichten 
 author: NATURCHEM
 status: published
 publishedAt: '2026-10-19'
-updatedAt: '2026-11-19'
+updatedAt: '2026-12-20'
 topic: Pracovní prostředí
 topics:
   - Hluk a vibrace
@@ -52,7 +52,7 @@ Der Bericht stellt die Messwerte in Bezug zu den Tätigkeiten und Expositionszei
 
 Bei NATURCHEM [messen wir Vibrationen am Arbeitsplatz](/de/sluzby/mereni-vibraci/). Für eine erste Einschätzung genügen eine Liste der Stapler und eine kurze Beschreibung ihres üblichen Einsatzes.
 
-[Vibrationsmessung für Staplerfahrer anfragen](/de/kontakt/#poptavkovy-formular).
+[Vibrationsmessung für Staplerfahrer anfragen](/de/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Bitte%20um%20ein%20Angebot%20f%C3%BCr%20die%20Messung%20von%20Ganzk%C3%B6rpervibrationen%20bei%20Staplerfahrern.%20Standort%2C%20Staplertypen%20und%20%C3%BCbliche%20Fahrwege%3A#poptavkovy-formular).
 
 ## Quellen
 

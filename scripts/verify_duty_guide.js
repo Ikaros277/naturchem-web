@@ -5,7 +5,9 @@ const path = require("node:path");
 const load = require("./lib/load-typescript.js")();
 const folder = path.resolve(__dirname, "../src/app/[locale]/nastroje/pruvodce");
 const { airGuidePath } = load(path.join(folder, "questions.ts"));
-const { sources, getService, routing, enquiryLink, sourceHref } = load(path.join(folder, "results.ts"));
+const { sources, getService, routing, enquiryLink, sourceHref, workplaceExtra } = load(path.join(folder, "results.ts"));
+const { readContactUrlPrefill } = load(path.resolve(__dirname, "../src/lib/contact-url-prefill.ts"));
+const { intlStep } = load(path.join(folder, "intl-step.ts"));
 assert.equal(sourceHref("measurement", true), "https://e-sbirka.gov.cz/sb/2012/201/2027-01-01#par_6");
 assert.equal(sourceHref("decree", true), "https://e-sbirka.gov.cz/sb/2012/415/2027-01-01");
 assert.equal(sourceHref("parametr", true), "https://e-sbirka.gov.cz/sb/2012/415/2027-01-01#pril_19");
@@ -17,7 +19,7 @@ const { isValidContactService } = load(path.resolve(__dirname, "../src/lib/conta
 const { resolveGuide } = load(path.join(folder, "period.ts"));
 const { choiceMenu } = load(path.join(folder, "choices.ts"));
 const { prepareDraft, sectionsFor } = load(path.join(folder, "brief.ts"));
-const { leaveGuide, takeGuideDraft } = load(path.resolve(__dirname, "../src/lib/guide-handoff.ts"));
+const { leaveGuide, takeGuideDraft, openGuideInquiry } = load(path.resolve(__dirname, "../src/lib/guide-handoff.ts"));
 function verifyBrief(state) {
   const { result, graph, path: steps } = state;
   const groups = sectionsFor(steps, result);
@@ -81,6 +83,34 @@ assert.equal(prefill.initialMessage, hallDraft.message);
 assert.equal(takeGuideDraft(hallQuery), undefined);
 leaveGuide(hallDraft);
 assert.equal(takeGuideDraft("?from=pruvodce&service=ISPOP"), undefined);
+// Both paths pass only the existing guide summary, never an edited form.
+for (const allowed of [true, false]) {
+  const storage = new Map();
+  const destinations = [];
+  global.window = {
+    location: { assign: href => destinations.push(href) },
+    get sessionStorage() {
+      if (!allowed) throw Error("Storage blocked");
+      return {
+        setItem: (key, value) => storage.set(key, value),
+        getItem: key => storage.get(key),
+        removeItem: key => storage.delete(key)
+      };
+    }
+  };
+  const target = "/kontakt/" + hallQuery + "#poptavkovy-formular";
+  let intercepted = false;
+  openGuideInquiry({ preventDefault() { intercepted = true; } }, target, hallDraft);
+  assert.equal(intercepted, allowed);
+  assert.deepEqual(destinations, allowed ? [target] : []);
+  assert.equal(storage.size, allowed ? 1 : 0);
+  const received = takeGuideDraft(hallQuery);
+  assert.deepEqual(received.initialServices, hallDraft.services);
+  assert.equal(received.initialMessage, hallDraft.message);
+  assert.equal(storage.size, 0);
+  assert.equal(takeGuideDraft(hallQuery), undefined);
+  delete global.window;
+}
 function visibleOptions(key, options) {
   const menu = choiceMenu(key, options);
   assert.ok(menu.length >= 2 && menu.length <= 6, key + ": " + menu.length);
@@ -373,6 +403,43 @@ for (const key of ["bezPovoleni", "novyZdroj"]) {
 console.log("Obsah: " + cases.length + " modelových situací ve čtyřech termínech.");
 
 const visits = new Set();
+const paired = new Map();
+for (const topic of ["ruce", "telo", "stanoviste", "hlukPrace"]) {
+  const starts = topic === "hlukPrace" ? ["prace", "hluk"] : ["prace/vibrace"];
+  for (const prefix of starts) for (const reason of ["nova", "kontrola", "rizika"]) {
+    paired.set(prefix + "/" + topic + "/" + topic + "-" + reason, topic === "hlukPrace" ? "vibrace" : "hluk");
+  }
+}
+function verifyWorkplacePair(steps) {
+  const route = steps.join("/");
+  const extra = paired.get(route);
+  for (const date of ["2026-12-27", "2027-01-01"]) {
+    const { result, year2027 } = resolveGuide(route, date);
+    assert.equal(workplaceExtra(steps, result), extra, route);
+    if (!extra) continue;
+    const services = [routing[result.service][1], routing[extra][1]];
+    const basic = prepareDraft(result, [], [], year2027, undefined, steps.at(-1));
+    assert.deepEqual(basic.services, services.slice(0, 1));
+    const both = prepareDraft(result, ["Popis činnosti"], [], year2027, undefined, steps.at(-1), extra);
+    assert.deepEqual(both.services, services);
+    assert.match(both.message, /hluku i vibrací/);
+    const query = new URL(enquiryLink(result, basic.services[0], extra), "https://www.naturchem.cz").search;
+    assert.deepEqual([...new URLSearchParams(query).keys()], ["service", "services", "from"]);
+    assert.deepEqual(readContactUrlPrefill(query).initialServices, services);
+    leaveGuide(both);
+    assert.equal(takeGuideDraft(query).initialMessage, both.message);
+    assert.equal(takeGuideDraft(query), undefined);
+    for (const locale of ["en", "de"]) {
+      const state = intlStep(locale, route, date);
+      const read = url => readContactUrlPrefill(new URL(url, "https://www.naturchem.cz").search);
+      assert.deepEqual(read(state.contactPath).initialServices, basic.services);
+      assert.deepEqual(read(state.combinedPath).initialServices, services);
+      assert.equal(read(state.combinedPath).initialMessage, "");
+      assert.equal(intlStep(locale, route, "2028-01-01").combinedPath, undefined);
+    }
+  }
+  paired.delete(route);
+}
 const services = new Set();
 let count = 0;
 let links = 0;
@@ -414,6 +481,7 @@ function visit(key, steps) {
       assert.ok(view.result.context?.some(([heading]) => heading === "Výzva úřadu"), steps.join("/"));
   }
   const answer = results[key];
+  verifyWorkplacePair(steps);
   verifyBrief(resolveGuide(steps.join("/"), "2026-12-16"));
   assert.ok(answer, steps.join("/"));
   for (const field of ["title", "answer", "rule", "action", "docs", "offer"]) assert.ok(answer[field].trim(), key);
@@ -450,6 +518,7 @@ function visit(key, steps) {
   }
 }
 visit("start", []);
+assert.equal(paired.size, 0);
 assert.deepEqual([...Object.keys(questions), ...Object.keys(results)].filter(key => !visits.has(key)), []);
 assert.deepEqual(services, new Set(serviceGroups.flatMap(group => group.items.map(item => item.href))));
 assert.match(results["mereni-plan"].answer, /5 pracovních/);

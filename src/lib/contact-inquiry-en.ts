@@ -15,5 +15,7 @@ export const INQUIRY_CATEGORY_LABELS: Record<InquiryCategoryId, string> = {
   eia: "Authority, permitting or EIA",
   pristroj: "Instrument inquiry",
   skoleni: "Training",
+  chemie: "Chemicals and safety data sheets",
+  kombinace: "Services across several areas",
   nevim: "Not sure yet — I need advice"
 };

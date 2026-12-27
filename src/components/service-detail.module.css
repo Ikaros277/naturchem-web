@@ -21,6 +21,7 @@
 .hero .inquiry { background: var(--light); color: #0d2b37; border: 0; }
 .hero .inquiry:hover { background: #fff; color: #0d2b37; }
 .page .hero .heroCopy .textLink { color: #f0f8fc; }
+.regionalLinks { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
 .hero a:focus-visible { outline-color: #ffda98; }
 .inquiry { gap: 24px; padding: 13px 22px; text-align: left; box-shadow: none; border-radius: 6px; font-size: 17px; }
 .inquiry small { display: block; margin-top: 2px; font-size: 13px; font-weight: 450; }
@@ -156,6 +157,18 @@
 .faq :global(.faq-accordion) { border: 0; border-bottom: 1px solid #dfe6e2; border-radius: 0; background: transparent; box-shadow: none; margin: 0; }
 .faq :global(.faq-accordion-summary) { min-height: 54px; padding: 14px 20px 14px 0; font-size: 16px; line-height: 1.45; }
 .faq :global(.faq-accordion-body) { padding: 0 0 16px; }
+.faq :global(.faq-related) a {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 44px;
+  padding-block: 6px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.faq :global(.faq-related) > span:only-of-type a { display: flex; }
 .faq .textLink { font-size: 15px; }
 .related { margin-top: 32px; padding-top: 8px; }
 .related h2 { font-size: 24px; margin: 0 0 18px; }
@@ -222,6 +235,7 @@
 .practiceGrid summary :is(svg,small), .practiceGrid summary::after { color: var(--detail-accent); }
 .practiceGrid small { display: block; font-size: 14px; margin-bottom: 4px; font-weight: 600; }
 .practiceGrid details > div { max-width: 78ch; padding: 0 20px 14px; }
+.practiceLinks { display: flex; flex-wrap: wrap; column-gap: 24px; }
 .practiceGrid p { margin: 0 0 8px; line-height: 1.55; color: #284254; font-size: 16px; }
 .approvalCaseOutput { display: flex; align-items: center; gap: 12px; border-top: 1px solid #d9c9b3; padding-top: 14px; }
 .approvalCaseOutput > :first-child { flex: 0 0 auto; color: #75542f; padding: 6px; width: 45px; height: 45px; background: #fffaf0; }

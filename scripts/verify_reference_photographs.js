@@ -134,7 +134,31 @@ async function main() {
   const cardStyles = fs.readFileSync(path.join(root, "src/components/reference-photo-showcase.module.css"), "utf8");
   assert.match(cardStyles, /@media \(min-width: 768px\)\s*\{\s*\.figure figcaption \{ min-block-size: calc\(3em \+ 20px\); \}/, "Multi-column captions reserve two lines without clipping longer text or adding empty height on mobile");
   assert.doesNotMatch(source, /(?:from ["']next\/link|<Link\b)/, "Static photo-card navigation must not add hydrated router instances");
-  assert.ok(source.includes('href={localizeHref(example.href, locale)}') && source.includes('href={localizeHref(contactUrl(example.contactService), locale)}'), "Keep contextual service and inquiry native links");
+  function verifyCardLinks(markup, locale) {
+    const prefix = locale === "cs" ? "" : "/" + locale;
+    for (const id of ids) {
+      const example = examplesById.get(id);
+      const card = markup.split('id="reference-' + id + '"')[1].split('</article>')[0];
+      const serviceLabel = card.split('href="' + prefix + example.href + '/"')[1]?.match(/^[^>]*>([^<]+)<\/a>/)?.[1];
+      assert.ok(serviceLabel, id + " must link directly to the localized service");
+      assert.doesNotMatch(serviceLabel, /^(O službě|About the service|Zur Leistung|undefined)$/i);
+      if (id === "kovovyroba-vibrace") assert.equal(serviceLabel, { cs: "Měření vibrací", en: "Vibration measurement", de: "Vibrationsmessung" }[locale]);
+      const actions = [...card.matchAll(/<a [^>]*href="([^"]*kontakt[^"]*)"/g)];
+      assert.equal(actions.length, 1, id);
+      const target = new URL(actions[0][1].replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+      assert.equal(target.pathname, prefix + "/kontakt/");
+      const data = readContactUrlPrefill(target.search);
+      assert.deepEqual(data.initialServices, [example.contactService], id);
+      assert.ok(data.initialMessage && !data.initialMessage.includes(example.title), id);
+      if (id === "kovovyroba-vibrace") assert.match(data.initialMessage, { cs: /na ruce.*nářadí/, en: /hand-arm.*tools/, de: /Hand-Arm.*Werkzeuge/ }[locale]);
+      if (id === "lakovna-diisokyanaty") {
+        const chemical = locale === "cs" ? /diisokyanát/i : /diisocyanat/i;
+        assert.match(serviceLabel, chemical);
+        assert.match(data.initialMessage, chemical);
+      }
+    }
+  }
+  verifyCardLinks(html, "cs");
   const more = html.slice(html.indexOf('<details id="dalsi-fotograficke-reference"'));
   assert.equal((more.match(/data-photographic-reference=/g) || []).length, 6, "Six further photographed cases remain in native disclosure");
   assert.equal((html.slice(0, html.indexOf('<details id="dalsi-fotograficke-reference"')).match(/data-photographic-reference=/g) || []).length, 3, "Lead with three different specialisms");
@@ -153,6 +177,7 @@ async function main() {
     const localized = load(path.join(root, "src/lib/reference-content-" + locale + ".ts")).getReferenceExamplesById();
     assert.deepEqual([...localized.keys()].sort(), [...examplesById.keys()].sort());
     const localHtml = renderToStaticMarkup(React.createElement(ReferencePhotoShowcase, { examplesById: localized, locale }));
+    verifyCardLinks(localHtml, locale);
     assert.equal(localHtml.split("data-photographic-reference=").length - 1, 9);
     assert.ok(localHtml.includes('href="/' + locale + '/kontakt/'));
     assert.equal(localHtml.split('href="/' + locale + '/jihocesky-kraj/"').length - 1, regionalCases.size);

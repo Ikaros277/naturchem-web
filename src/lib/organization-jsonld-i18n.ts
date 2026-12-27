@@ -26,6 +26,7 @@ const organizationSchemaCopy: Record<Locale, OrganizationSchemaCopy> = {
     knowsAbout: [
       "měření emisí ze stacionárních zdrojů",
       "měření pracovního prostředí",
+      "měření vibrací na pracovišti",
       "měření hluku a akustické posudky",
       "rozptylové studie",
       "hlukové studie",
@@ -69,6 +70,7 @@ const organizationSchemaCopy: Record<Locale, OrganizationSchemaCopy> = {
     knowsAbout: [
       "emission measurements from stationary sources",
       "workplace environment measurements",
+      "workplace vibration measurements",
       "noise measurements and acoustic assessments",
       "dispersion studies",
       "noise studies",
@@ -111,6 +113,7 @@ const organizationSchemaCopy: Record<Locale, OrganizationSchemaCopy> = {
     knowsAbout: [
       "Emissionsmessungen von stationären Quellen",
       "Messungen der Arbeitsplatzumgebung",
+      "Vibrationsmessungen am Arbeitsplatz",
       "Lärmmessungen und akustische Gutachten",
       "Ausbreitungsstudien",
       "Lärmstudien",

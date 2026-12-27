@@ -64,6 +64,14 @@ const nextConfig: NextConfig = {
         headers: securityHeaders
       },
       {
+        // The service page is the search result, not a blank attachment.
+        source: "/dokumenty/podklady-mereni/:file",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex" },
+          { key: "Content-Disposition", value: "attachment" }
+        ]
+      },
+      {
         source: "/search/:path*",
         headers: [
           {

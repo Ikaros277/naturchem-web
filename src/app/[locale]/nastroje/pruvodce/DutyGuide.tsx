@@ -3,7 +3,7 @@
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { leaveGuide, type GuideDraft } from "@/lib/guide-handoff";
+import { openGuideInquiry, type GuideDraft } from "@/lib/guide-handoff";
 import { sendGtagEvent } from "@/lib/gtag";
 import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
@@ -16,7 +16,8 @@ import { art, Arrow, GuideOpening } from "./GuideOpening";
 import { choiceMenu } from "./choices";
 import { airGuidePath } from "./questions";
 import { checklists, helpFor, results, readGuidePath, relatedQuestion } from "./journey";
-import { enquiryLink, getService, sourceHref, sources, type Guidance } from "./results";
+import { enquiryLink, getService, sourceHref, sources, workplaceExtra, type Guidance } from "./results";
+import { WorkplaceChoice } from "./WorkplaceChoice";
 import styles from "./guide.module.css";
 
 const requests = {
@@ -32,12 +33,12 @@ const requests = {
   chemie: "Probrat práci s chemikáliemi", skoleni: "Poptat školení", list: "Poptat bezpečnostní list"
 } satisfies Record<NonNullable<Guidance["service"]>, string>;
 
-function Request({ result, draft, label, primary = false }: { result: Guidance; draft: GuideDraft; label: string; primary?: boolean }) {
-  return <Link prefetch={false} href={enquiryLink(result, draft.services[0])} className={primary ? styles.cta : undefined}
-    onClick={event => {
-      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      leaveGuide(draft);
-    }}>
+function Request({ result, draft, label, primary = false, extra }: {
+  result: Guidance; draft: GuideDraft; label: string; primary?: boolean; extra?: "hluk" | "vibrace";
+}) {
+  const href = enquiryLink(result, draft.services[0], extra);
+  return <Link prefetch={false} href={href} className={primary ? styles.cta : undefined}
+    onNavigate={event => openGuideInquiry(event, href, draft)}>
     {label} <Arrow />
   </Link>;
 }
@@ -89,7 +90,10 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
     offerHeading.current?.focus({ preventScroll: true });
     offerHeading.current?.scrollIntoView({ block: "start" });
   }
-  const draft = prepareDraft(result, labels, selected, year2027, origin, path.at(-1));
+  const option = refine && !origin ? workplaceExtra(path, result) : undefined;
+  const [combined, setCombined] = useState(false);
+  const extra = combined ? option : undefined;
+  const draft = prepareDraft(result, labels, selected, year2027, origin, path.at(-1), extra);
   // The detailed check can invalidate the original assumption about a permit.
   // Replace the entire preliminary advice, including its heading and print trail.
   if (canCheck && checking) return <>
@@ -146,7 +150,10 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
         <h2 ref={offerHeading} tabIndex={-1}>{headings.offer}</h2>
         <p>{result.offer}</p>
         {showContact && <>
-          <Request result={result} draft={draft} primary label={draft.services.length > 1 ? "Poptat společný rozsah" :
+          {option && <WorkplaceChoice checked={combined} onChange={setCombined}>
+            {option === "hluk" ? "Přidat do poptávky měření hluku na pracovišti" : "Přidat do poptávky měření vibrací na pracovišti"}
+          </WorkplaceChoice>}
+          <Request result={result} draft={draft} primary extra={extra} label={extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
             result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} />
           {section && <button className={styles.customize} type="button" onClick={() => {
             if (extras.current) extras.current.open = true;

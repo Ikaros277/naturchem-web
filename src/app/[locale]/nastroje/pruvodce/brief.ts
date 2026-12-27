@@ -212,11 +212,13 @@ function requestText(id: string, subject: string) {
 }
 
 export function prepareDraft(
-  result: Guidance, labels: string[], selected: Detail[], year2027: boolean, origin?: string, id = ""
+  result: Guidance, labels: string[], selected: Detail[], year2027: boolean, origin?: string, id = "",
+  extra?: "hluk" | "vibrace"
 ): GuideDraft {
   const subject = result.enquiry ?? result.title;
   const services = new Set<GuideDraft["services"][number]>();
   if (result.service) services.add(routing[result.service][1]);
+  if (extra) services.add(routing[extra][1]);
   for (const detail of selected) if (detail.service) services.add(routing[detail.service][1]);
   if (!services.size) services.add("Jiný požadavek");
   const lines = [...new Set([origin, ...labels])].filter(label => label && label !== subject);
@@ -225,7 +227,8 @@ export function prepareDraft(
     year2027 && "Rok posouzení: 2027.",
     lines.length && "Naše situace:\n– " + lines.join("\n– "),
     selected.length && "Upřesnění zadání:\n– " + selected.map(d => d.label).join("\n– "),
-    services.size > 1 && "Prosíme o společnou nabídku pro uvedené oblasti."
+    extra ? "Do nabídky prosím zahrňte měření hluku i vibrací na pracovišti." :
+      services.size > 1 && "Prosíme o společnou nabídku pro uvedené oblasti."
   ].filter(Boolean).join("\n\n");
   return { services: [...services], message: message + "\n" };
 }

@@ -20,6 +20,7 @@ const load = require("./lib/load-typescript.js")({
   "@/components/ServiceDrawing": { ServiceDrawing: () => null },
   "@/components/ServiceIcon": { ServiceIcon: () => null },
   "./guide.module.css": {},
+  "./workplace-choice.module.css": {},
   "../pruvodce-plynovou-kotelnou/guide.module.css": {}
 });
 const { DutyGuide } = load(path.join(folder, "DutyGuide.tsx"));

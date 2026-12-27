@@ -35,18 +35,17 @@ async function pool(items, limit, fn) {
   return results;
 }
 
-async function checkPages(urls, { requireContactForm = false } = {}) {
+async function checkPages(urls, { priority = false } = {}) {
   const critical = [];
   const warnings = [];
   await pool(urls, 5, async (url) => {
-    const response = await lib.fetchText(url);
+    const response = await lib.fetchText(url, { redirect: priority ? "manual" : "follow" });
     const facts = response.ok ? lib.analyzePage(response.text) : {};
-    const found = lib.pageIssues(url, response, facts);
+    const page = new URL(url).pathname;
+    const found = lib.pageIssues(url, response, facts, baseline.site + page);
     critical.push(...found.critical);
     warnings.push(...found.warning);
-    if (requireContactForm && response.ok && !response.text.includes(baseline.contactFormAnchor)) {
-      critical.push(`${url}: chybí poptávkový formulář (#${baseline.contactFormAnchor})`);
-    }
+    if (priority) critical.push(...lib.priorityIssues(page, response, facts, baseline));
   });
   return { critical, warnings };
 }
@@ -57,17 +56,14 @@ async function runChecks() {
   const stats = {};
 
   const keyUrls = baseline.criticalPaths.map((p) => `${site}${p}`);
-  const keyResult = await checkPages(keyUrls.filter((u) => !u.endsWith("/kontakt/")));
+  const keyResult = await checkPages(keyUrls, { priority: true });
   critical.push(...keyResult.critical);
   warnings.push(...keyResult.warnings);
-  const contactResult = await checkPages([`${site}/kontakt/`], { requireContactForm: true });
-  critical.push(...contactResult.critical);
-  warnings.push(...contactResult.warnings);
   stats.keyPages = keyUrls.length;
 
   const robots = await lib.fetchText(`${site}/robots.txt`);
   if (!robots.ok) critical.push(`${site}/robots.txt: odpověď ${robots.status || "bez odpovědi"}`);
-  else critical.push(...lib.robotsProblems(robots.text, site).map((p) => `${site}/robots.txt: ${p}`));
+  else critical.push(...lib.robotsProblems(robots.text, baseline.site).map((p) => `${site}/robots.txt: ${p}`));
 
   const llms = await lib.fetchText(`${site}/llms.txt`);
   if (!llms.ok) warnings.push(`${site}/llms.txt: odpověď ${llms.status || "bez odpovědi"}`);
@@ -87,7 +83,13 @@ async function runChecks() {
   }
 
   if (urls.length) {
-    const sample = lib.sampleUrls(urls, baseline.dailySample, new Date().toISOString().slice(0, 10));
+    const listed = new Set(urls);
+    for (const page of baseline.criticalPaths) {
+      if (!listed.delete(baseline.site + page)) critical.push(`sitemap.xml: chybí ${page}`);
+    }
+    // Sample the remaining paths once, on the host being tested (including local dry runs).
+    const candidates = [...listed].filter(u => u.startsWith(baseline.site + "/")).map(u => site + u.slice(baseline.site.length));
+    const sample = lib.sampleUrls(candidates, baseline.dailySample, new Date().toISOString().slice(0, 10));
     const sampleResult = await checkPages(sample);
     critical.push(...sampleResult.critical);
     warnings.push(...sampleResult.warnings.slice(0, 10));

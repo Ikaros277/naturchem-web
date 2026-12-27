@@ -20,11 +20,11 @@ async function loadTowns() {
 type Places = Awaited<ReturnType<typeof loadTowns>>;
 let loading: Promise<Places> | undefined;
 
-export function MunicipalityInput({ name }: { name: string }) {
+export function MunicipalityInput({ name, defaultValue = "" }: { name: string; defaultValue?: string }) {
   const t = useTranslations("contactForm");
   const input = useRef<HTMLInputElement>(null);
   const [places, setPlaces] = useState<Places>();
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(defaultValue);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
   const term = normalizeTown(query);
@@ -46,6 +46,7 @@ export function MunicipalityInput({ name }: { name: string }) {
   return <div className="contact-town">
     <label htmlFor="contact-town">{t.locationLabel}</label>
     <input id="contact-town" ref={input} name={name} autoComplete="off" maxLength={200}
+      defaultValue={defaultValue}
       role="combobox" aria-autocomplete="list" aria-expanded={visible}
       aria-controls={visible ? "contact-town-list" : undefined}
       aria-activedescendant={options[active] ? "town-" + active : undefined}

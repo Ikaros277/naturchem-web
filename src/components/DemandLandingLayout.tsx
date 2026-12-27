@@ -34,10 +34,10 @@ const exampleBriefs: Record<string, string> = {
   "mereni-emisi-drevozpracujicich-provoze": "Po připojení nové brusky na společné odsávání potřebujeme změřit prašnost na výduchu za filtrem.",
 };
 
-type Props = { landing: SeoLanding; locale: Locale; schemas: ReactNode; contactHref: string; faq: { question: string; answer: string }[] };
+type Props = { landing: SeoLanding; locale: Locale; schemas: ReactNode; contactHref: string; briefLabel?: string; faq: { question: string; answer: string }[] };
 
 /** One visual system, while every approved technical paragraph stays server-rendered. */
-export async function DemandLandingLayout({ landing, locale, schemas, contactHref, faq }: Props) {
+export async function DemandLandingLayout({ landing, locale, schemas, contactHref, briefLabel, faq }: Props) {
   const ui = getServiceDetailCopy(locale);
   const copy = getSeoLandingCopy(locale);
   const process = getWorkProcessCopy(locale);
@@ -55,7 +55,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const docsChecklist = locale === "cs" ? docsSection?.checklist : undefined;
   const overview = landing.sections.filter(section => section !== docsSection)
     .slice(0, locale === "cs" && landing.slug === "pro-stavebni-firmy" ? 3 : 2);
-  const categorisation = locale === "cs" && landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci";
+  const categorisation = landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci";
   const localNoise = locale === "cs" && landing.slug === "mereni-hluku-ceske-budejovice";
   const kolaudace = locale === "cs" && landing.slug === "mereni-pro-kolaudaci";
   const hall = locale === "cs" && landing.slug === "mereni-nove-haly";
@@ -72,10 +72,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
     : landing.slug === "autorizovana-osoba-mereni-emisi" && locale === "cs"
       ? "Naši autorizaci najdete v registru Ministerstva životního prostředí. Přehled akreditovaných metod uvádí příloha osvědčení laboratoře."
     : splitLeadSentence(landing.intro)?.lead ?? stripRichText(landing.intro);
-  const contactLabel = localNoise ? "Poptat měření hluku"
-    : kolaudace ? "Poptat měření pro kolaudaci"
-    : hall ? "Poptat měření nové haly"
-    : service?.contactCta ?? ui.inquiry;
+  const contactLabel = briefLabel ?? copy.inquiryLabels[landing.slug] ?? service?.contactCta ?? ui.inquiry;
   const categoryLabel = category === "measurement" ? ui.measurement : category === "studies" ? ui.studies : ui.docsCategory;
 
   return <main className={`${styles.page} seo-demand-page${kolaudace ? " " + styles.approvalPilot : ""}`} data-service-layout="compact" data-category={category} data-approval-pilot={kolaudace ? "schematic" : undefined}>
@@ -91,7 +88,10 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             <a href={contactHref} className={`button ${styles.inquiry}`}><span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">→</span></a>
             <a href="#podklady" className={styles.textLink}>{ui.docs} <span aria-hidden="true">↓</span></a>
           </div>
-          {localNoise ? <a href={href("/sluzby/hlukove-studie")} className={styles.textLink} data-regional-study-link>Hlukové studie pro plánovaný provoz</a> : null}
+          {localNoise ? <div className={styles.regionalLinks}>
+            <a href={href("/sluzby/hlukove-studie")} className={styles.textLink} data-regional-study-link>Hlukové studie pro plánovaný provoz</a>
+            <a href={href("/sluzby/mereni-vibraci")} className={styles.textLink}>Měření vibrací na pracovišti</a>
+          </div> : null}
           {!kolaudace && landing.highlights?.length ? <ul className={styles.highlights}>{landing.highlights.map(item => <li key={item}>{item}</li>)}</ul> : null}
         </div>
         <div className={styles.photo}><HeroPhoto theme={theme} priority />{photo ? <span className={styles.photoCaption}>{photo.caption[locale]}</span> : null}</div>
@@ -112,7 +112,9 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             <ServiceDrawing slug={landing.slug} category={category} index={index} />
             <div><h3>{section.heading}</h3><p>{renderRichText(section.paragraphs[0] ?? "")}</p>
               {categorisation && index === 0 ? <p className={styles.contextNote} data-service-context="workplace-factors">
-                Podle činností na pracovišti navrhneme i rozsah <a href={href("/sluzby/mereni-mikroklimatu")}>měření mikroklimatu</a> a <a href={href("/sluzby/mereni-vibraci")}>měření vibrací</a>.
+                {locale === "cs" ? <>Při práci v horku Vám pomůže <a href={href("/sluzby/mereni-mikroklimatu")}>měření mikroklimatu</a>, u řidičů vozíků a obsluhy ručního nářadí <a href={href("/sluzby/mereni-vibraci")}>měření vibrací</a>.</>
+                  : locale === "de" ? <>Bei Hitze am Arbeitsplatz helfen <a href={href("/sluzby/mereni-mikroklimatu")}>Klimamessungen</a>, bei der Arbeit mit Gabelstaplern oder Handwerkzeugen <a href={href("/sluzby/mereni-vibraci")}>Vibrationsmessungen</a>.</>
+                  : <>For hot workplaces, see <a href={href("/sluzby/mereni-mikroklimatu")}>microclimate measurements</a>. For forklift drivers and power tool users, see <a href={href("/sluzby/mereni-vibraci")}>vibration measurements</a>.</>}
               </p> : null}
               {locale === "cs" && section.nextStep ? <a href={href(section.nextStep.href)} className={styles.textLink} data-landing-next-step={section.nextStep.href}>{section.nextStep.label}</a> : null}
             </div>
@@ -157,7 +159,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
       </section>
       {locale === "cs" && <PracticeCases slug={landing.slug} />}
       <ServicePoradnaTeaser locale={locale} serviceSlug={landing.slug} existing={landing.relatedLinks} />
-      {categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
+      {locale === "cs" && categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
       <section className={styles.detailsSection} aria-labelledby="service-details-heading">
         <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
         <div className={faq.length ? styles.detailsGrid : styles.detailsGridSolo}>

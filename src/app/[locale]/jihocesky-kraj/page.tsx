@@ -57,6 +57,7 @@ export default async function SouthBohemia({ params }: Props) {
       <JsonLd data={{
         "@context": "https://schema.org", "@type": "CollectionPage", name: ui.title, url,
         description: ui.description, inLanguage: locale, publisher: { "@id": siteUrl + "/#organization" },
+        about: { "@id": siteUrl + "/#localbusiness" },
         spatialCoverage: { "@type": "AdministrativeArea", name: "Jihočeský kraj" },
         mainEntity: { "@type": "ItemList", itemListElement: ui.groups.flatMap(group => group.links)
           .map(([path, name], i) => ({ "@type": "ListItem", position: i + 1, name, url: localizedCanonical(path, locale) })) },

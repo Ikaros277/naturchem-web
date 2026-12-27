@@ -159,6 +159,8 @@
     "formTitle": "Schreiben Sie uns",
     "formLead": "Für eine Antwort auf Deutsch geben Sie bitte Ihre E-Mail-Adresse an. Vorhandene Unterlagen können Sie beifügen.",
     "optionalDetails": "Anhänge, Ort und Termin (optional)",
+    "optionalAttachmentsDeadline": "Anhänge und Termin (optional)",
+    "districtPrefix": "Bezirk:",
     "selectedServices": "Ihre Anfrage:",
     "changeServices": "Leistungsauswahl ändern",
     "chooseServices": "Leistung auswählen (optional)",
@@ -266,6 +268,8 @@
     "articleMetaFallback": "NATURCHEM Wissensartikel.",
     "tldrAria": "Artikelzusammenfassung",
     "tldrLabel": "Kurz zusammengefasst",
+    "publishedLabel": "Veröffentlicht",
+    "updatedLabel": "Aktualisiert",
     "relatedArticlesTitle": "Verwandte Wissensartikel",
     "relatedServicesTitle": "Verwandte NATURCHEM-Leistungen",
     "allArticles": "Alle Wissensartikel"

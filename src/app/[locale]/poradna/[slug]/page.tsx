@@ -70,7 +70,8 @@ export default async function CmsArticlePage({ params }: Props) {
   }
 
   const link = (href: string) => localizeHref(href, locale);
-  const displayDate = formatArticleDate(article.updatedAt || article.publishedAt, locale);
+  const published = formatArticleDate(article.publishedAt, locale);
+  const updated = article.updatedAt && formatArticleDate(article.updatedAt, locale);
   const topicLabel = getPoradnaTopicLabel(article.topic, locale);
   const reading = renderArticleMarkdown(article.body, locale, article.headingIds, article.headingAliases,
     article.excerpt, await pendingArticleSlugs(locale));
@@ -141,7 +142,10 @@ export default async function CmsArticlePage({ params }: Props) {
           <h1 id="article-title">{article.title}</h1>
           <p className="article-hero-meta muted">
             {article.author === expertAuthorName ? <a href={link("/o-spolecnosti-naturchem#frantisek-hezina")}>{article.author}</a> : article.author || "NATURCHEM"}
-            {displayDate ? ` · ${displayDate}` : null}
+            {published && <span>{messages.poradna.publishedLabel} <time dateTime={article.publishedAt}>{published}</time></span>}
+            {updated && updated !== published && (
+              <span>{messages.poradna.updatedLabel} <time dateTime={article.updatedAt}>{updated}</time></span>
+            )}
           </p>
         </header>
       </PageHeroBand>

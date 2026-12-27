@@ -2,6 +2,12 @@ import { photoCopy, showcase } from "@/lib/i18n/reference-photos";
 import type { Locale } from "@/lib/i18n/locales";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { contactUrl } from "@/lib/contact-url";
+import { isValidContactService } from "@/lib/contact-services";
+import { getContactServiceChoice } from "@/lib/i18n/contact-inquiry-i18n";
+import { serviceEnquiry } from "@/lib/i18n/service-enquiry";
+import { getCzechServiceSearchSupport } from "@/lib/service-search-support";
+import { getServiceInquiryIntent } from "@/lib/service-commercial-intent";
+import { caseMeasurement } from "@/lib/case-measurement";
 import type { ReferenceExample } from "@/lib/reference-content";
 import { getReferencePhotographSources, referencePhotographs } from "@/lib/reference-photographs";
 import { ReferenceHashTarget } from "./ReferenceHashTarget";
@@ -14,6 +20,18 @@ function ReferencePhotoCard({ photo: original, example, locale }: { locale: Loca
   const photo = photoCopy(original, locale);
   const ui = showcase[locale];
   const sources = getReferencePhotographSources(photo);
+  const enquiry = example.id === "kovovyroba-vibrace"
+    ? caseMeasurement("mereni-vibraci-ruce", locale)
+    : undefined;
+  const slug = example.href.replace(/^\/sluzby\//, "");
+  if (!isValidContactService(example.contactService)) throw Error("Unknown photo service: " + example.id);
+  // The paint shop has its own service page but shares the workplace form option.
+  const serviceLabel = slug === "mereni-diisokyanatu"
+    ? ui.diisocyanates
+    : getContactServiceChoice(locale, example.contactService).label;
+  const brief = locale === "cs"
+    ? getCzechServiceSearchSupport(slug)?.contactMessage ?? getServiceInquiryIntent(slug)?.contactMessage
+    : serviceEnquiry(slug, locale);
   const sizes = "(max-width: 767px) calc(100vw - 40px), " +
     (featuredIds.includes(example.id) ? "(max-width: 1260px) 48vw, 600px" : "(max-width: 1023px) calc((100vw - 72px) / 2), 371px");
   return <article id={"reference-" + example.id} className={styles.card} data-photographic-reference={example.id}>
@@ -42,8 +60,8 @@ function ReferencePhotoCard({ photo: original, example, locale }: { locale: Loca
         <div className={styles.output}><span>{ui.output}</span><p>{example.output}</p></div>
       </details>
       <div className={styles.actions}>
-        <a href={localizeHref(example.href, locale)} className={styles.service}>{ui.service}</a>
-        <a href={localizeHref(contactUrl(example.contactService), locale)} className={styles.inquiry} aria-label={ui.inquiry + ": " + example.title}>{ui.inquiry} <span aria-hidden="true">→</span></a>
+        <a href={localizeHref(example.href, locale)} className={styles.service}>{serviceLabel}</a>
+        <a href={localizeHref(enquiry?.href ?? contactUrl(example.contactService, brief), locale)} className={styles.inquiry} aria-label={ui.inquiry + ": " + example.title}>{ui.inquiry} <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </article>;

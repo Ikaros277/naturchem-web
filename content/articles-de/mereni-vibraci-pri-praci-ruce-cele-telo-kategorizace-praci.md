@@ -8,7 +8,7 @@ publishedAt: "2026-06-21"
 topic: "Work environment"
 topics: ["Lärm und Vibration"]
 heroImage: "/uploads/chatgpt-image-21.-6.-2026-13_15_45.webp"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-27"
 ---
 
 Vibrationen können bei Werkzeugen, Maschinen und Fahrzeugen auf Beschäftigte einwirken. Hand-Arm- und Ganzkörpervibrationen sind wegen unterschiedlicher Gesundheitsrisiken und Kriterien getrennt zu beurteilen.
@@ -22,15 +22,33 @@ Vibrationen können bei Werkzeugen, Maschinen und Fahrzeugen auf Beschäftigte e
 
 Tätigkeit, Gerätezustand, Untergrund und Dauer beeinflussen das Ergebnis. Katalogwerte können eine erste Grundlage bieten, beschreiben aber nicht zwangsläufig die reale Anwendung.
 
-> **Fallbeispiel (fiktiv)** Ein Monteur nutzt einen Schlagschrauber und fährt Stapler. Erfassen Sie die Laufzeit des Werkzeugs sowie Fahrdauer und Fahrbahn getrennt für Hand-Arm- und Ganzkörpervibrationen.
+> **Fallbeispiel (fiktiv)**
+> Ein Monteur zieht mit einem Schlagschrauber Schrauben an und verteilt mit dem Stapler Bauteile. Für die Belastung der Hände zählt die Zeit, in der das Werkzeug in seinen Händen läuft. Beim Fahren kommt es darauf an, wie lange er auf dem glatten Hallenboden und wie lange auf dem unebenen Hof unterwegs ist. Eine Messung in der Halle allein kann die Belastung auf der gesamten Strecke unterschätzen.
 
 ## Pflichten in Tschechien
 
-Die Lärm- und Vibrationsverordnung regelt die Expositionsanforderungen. Ergebnisse unterstützen Gefährdungsbeurteilung und gesetzliche Arbeitseinstufung. Welche Messungen dafür infrage kommen, erläutern wir unter [Tätigkeitseinstufung und Messungen in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
+In Tschechien müssen Arbeitgeber Vibrationen am Arbeitsplatz regelmäßig beurteilen und messen. Ändern sich die Arbeitsbedingungen, müssen sie beides wiederholen. Nach § 17 Abs. 1 der tschechischen Regierungsverordnung Nr. 272/2011 Slg. fließen die Herstellerangaben in die Gefährdungsbeurteilung ein. Sie ersetzen die Messung nicht. Die Ergebnisse können als Grundlage für die [Einstufung der Tätigkeiten in Tschechien](/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/) dienen.
 
 Maßnahmen können Geräteauswahl, Wartung, passende Sitze, bessere Fahrwege und Organisation umfassen. Entscheidend ist die konkrete Belastungsursache.
 
-*Eine Person kann in derselben Schicht mit einer Handschleifmaschine arbeiten und später einen Stapler fahren.* Beurteilt werden zwei Belastungen: Hand-Arm-Vibrationen am Werkzeug und Ganzkörpervibrationen beim Fahren. Geben Sie die übliche Dauer je Tätigkeit und beim Fahrzeug auch Fahrwege und Belag an. Der Bericht zur einen Tätigkeit deckt die andere nicht ab.
+## Grenzwerte für Vibrationen am Arbeitsplatz in Tschechien
+
+Suchen Sie im Messbericht nach dem Ergebnis für die gesamte Schicht. Für eine Achtstundenschicht gelten nach § 13 der tschechischen Regierungsverordnung Nr. 272/2011 Slg. folgende Expositionsgrenzwerte:
+
+| Art der Vibration | Gewichtete Beschleunigung über 8 Stunden |
+| --- | --- |
+| Hand-Arm-Vibrationen | 2,5 m/s² |
+| Ganzkörpervibrationen | 0,5 m/s² |
+
+Bei Hand-Arm-Vibrationen gehen drei Messrichtungen in den Gesamtwert ein (§ 13 Abs. 1 und 2). Für Ganzkörpervibrationen gilt der Grenzwert in vertikaler und horizontaler Richtung (§ 13 Abs. 4).
+
+Der Messwert während des Schleifens beschreibt nur diesen Arbeitsgang. Für den Vergleich mit dem Grenzwert zählt das Schichtergebnis. Es berücksichtigt die Schleifdauer und die Arbeit mit weiteren vibrierenden Werkzeugen.
+
+**Wann andere Grenzwerte gelten**
+
+Bei einer längeren oder kürzeren Schicht werden die Grenzwerte für diese beiden Vibrationsarten nach § 14 angepasst. Für kurze Einwirkungen gelten dort eigene Grenzwerte: bis einschließlich 20 Minuten bei Hand-Arm-Vibrationen und bis einschließlich 10 Minuten bei Ganzkörpervibrationen.
+
+Für eine besondere Übertragung, bei der der obere Teil der Wirbelsäule und der Kopf stark schwingen, gelten eigene Regeln (§ 13 Abs. 3). Vertikale Vibrationen unter 0,5 Hz an selbstfahrenden Maschinen werden gesondert beurteilt (§ 16).
 
 ## Änderungen und typische Fragen
 
@@ -38,9 +56,11 @@ Neue Staplerrouten oder beschädigte Böden können Ganzkörpervibrationen erhö
 
 Eine Messung sollte repräsentative Tätigkeiten erfassen. Das Labor bestimmt die Methode; der Betreiber informiert über Arbeitsablauf und Dauer.
 
-Wir übernehmen Vibrationsmessungen und erläutern Ergebnisse für die untersuchten Tätigkeiten. Daraus lassen sich weitere Maßnahmen und Einstufungsgrundlagen ableiten.
+Wir übernehmen [Vibrationsmessungen am Arbeitsplatz](/de/sluzby/mereni-vibraci/) und erläutern die Ergebnisse für die untersuchten Tätigkeiten. Daraus lassen sich weitere Maßnahmen und Einstufungsgrundlagen ableiten.
 
-[Vibrationsmessungen anfragen](/de/kontakt/#poptavkovy-formular) · [Vibrationsmessungen](/de/sluzby/mereni-vibraci/).
+Beispiel aus der Praxis: [Messung von Hand-Arm-Vibrationen in einem südböhmischen Metallbetrieb](/de/reference/#reference-kovovyroba-vibrace).
+
+[Vibrationsmessungen anfragen](/de/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Vibrationsmessung%3A%20Standort%2C%20Fahrzeuge%20oder%20Werkzeuge%20und%20Einsatzdauer%3A#poptavkovy-formular).
 
 ### Quellen
 

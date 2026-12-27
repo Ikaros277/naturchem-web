@@ -4,12 +4,35 @@ import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { useGuideModule } from "./use-guide-module";
+import { WorkplaceChoice } from "./WorkplaceChoice";
 import type { intlStep } from "./intl-step";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
 
 const loadIntl = () => import("./intl-step").then(m => m.intlStep);
 function warm() {
   void loadIntl().catch(() => {});
+}
+
+function Offer({ locale, state }: { locale: "en" | "de"; state: ReturnType<typeof intlStep> }) {
+  const [combined, setCombined] = useState(false);
+  const { outcome, servicePath, contactPath, combinedPath, sourceGuide } = state;
+  const t = (en: string, de: string) => locale === "en" ? en : de;
+  const both = combined && combinedPath;
+  return <>
+    {combinedPath && <WorkplaceChoice checked={combined} onChange={setCombined}>
+      {outcome?.service === "vibrace"
+        ? t("Include workplace noise measurements", "Lärmmessung am Arbeitsplatz mit anfragen")
+        : t("Include workplace vibration measurements", "Vibrationsmessung am Arbeitsplatz mit anfragen")}
+    </WorkplaceChoice>}
+    <div className={styles.actions}>
+      <a href={localizeHref(both || contactPath, locale)} className={styles.primary}>
+        {both ? t("Request noise and vibration measurements", "Lärm- und Vibrationsmessung anfragen") :
+          outcome?.contactLabel || t("Contact us", "Kontakt aufnehmen")}
+      </a>
+      {servicePath && <Link href={localizeHref(servicePath, locale)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
+      {outcome?.airGuide && <Link href={sourceGuide} prefetch={false}>{t("Check classification","Einstufung prüfen")}</Link>}
+    </div>
+  </>;
 }
 
 export function DutyGuideIntl({ locale, initialDate, first }: {
@@ -33,7 +56,7 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
     </div> : <p role="status">{t("Loading the guide…","Wegweiser wird geladen…")}</p>}
   </main>;
   const state = engine ? engine(locale, hash, date) : first;
-  const { question, path, active, outcome, showContact, labels, items, sourceGuide, citations, servicePath } = state;
+  const { question, path, active, outcome, showContact, labels, items, sourceGuide, citations } = state;
   const group = detail?.hash === hash && detail.date === date ? items[detail.index]?.followUp : undefined;
   const options = group?.items ?? items;
   function go(route: string[], plan = state.planning && state.canPlan) {
@@ -76,11 +99,7 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
           {pairs(outcome.context)}
           <h3>{labels.offer}</h3>
           <p>{outcome.offer}</p>
-          {showContact && <div className={styles.actions}>
-            <Link href={contact} prefetch={false} className={styles.primary}>{outcome.contactLabel || t("Contact us","Kontakt aufnehmen")}</Link>
-            {servicePath && <Link href={link(servicePath)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
-            {outcome.airGuide && <Link href={sourceGuide} prefetch={false}>{t("Check classification","Einstufung prüfen")}</Link>}
-          </div>}
+          {showContact && <Offer key={hash + date} locale={locale} state={state} />}
           <h3>{labels.docs}</h3>
           <p>{outcome.docs}</p>
           {!!citations?.length && <details className={styles.sources}>
@@ -97,7 +116,7 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
         {state.canPlan && <button className={styles.secondary} onClick={() => go([], !state.planning)}>
           {state.planning ? t("Return to 2026","Zurück zu 2026") : t("Plan for 2027","Für 2027 planen")}
         </button>}
-        {!outcome && <p><Link href={contact} prefetch={false}>{t("Discuss your situation with us","Ihre Situation mit uns besprechen")}</Link></p>}
+        {!outcome && <p><a href={contact}>{t("Discuss your situation with us","Ihre Situation mit uns besprechen")}</a></p>}
       </div></aside>}
     </div>
   </main>;

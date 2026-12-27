@@ -5,7 +5,7 @@ excerpt: "What affects forklift drivers’ vibration exposure? Employer duties a
 author: NATURCHEM
 status: published
 publishedAt: '2026-10-19'
-updatedAt: '2026-11-19'
+updatedAt: '2026-12-20'
 topic: Pracovní prostředí
 topics:
   - Hluk a vibrace
@@ -52,7 +52,7 @@ The report relates measured vibration to the tasks and exposure times. It inform
 
 At NATURCHEM we [measure workplace vibration](/en/sluzby/mereni-vibraci/). For an initial assessment, send us a list of the trucks and a brief description of how they are normally used.
 
-[Request vibration measurements for forklift drivers](/en/kontakt/#poptavkovy-formular).
+[Request vibration measurements for forklift drivers](/en/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Please%20quote%20for%20whole-body%20vibration%20measurements%20for%20forklift%20drivers.%20Site%2C%20trucks%20and%20typical%20routes%3A#poptavkovy-formular).
 
 ## Sources
 

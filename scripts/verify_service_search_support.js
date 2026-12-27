@@ -20,9 +20,38 @@ const { ServicePage } = load(path.join(root, "src/components/ServicePage.tsx"));
 const { getDedicatedService } = load(path.join(root, "src/lib/i18n/service-pages.ts"));
 const { czechServiceSearchSupport } = load(path.join(root, "src/lib/service-search-support.ts"));
 const { readContactUrlPrefill } = load(path.join(root, "src/lib/contact-url-prefill.ts"));
+const { getAttachmentError } = load(path.join(root, "src/lib/attachment-validation.ts"));
+
+function checkShiftTemplate(html, slug, locale) {
+  const links = [...html.matchAll(/<a\b[^>]*href="(\/dokumenty\/podklady-mereni\/[^"]+)"[^>]*>/g)];
+  assert.equal(links.length, slug === "mereni-vibraci" ? 1 : 0);
+  if (!links.length) return;
+  const [tag, href] = links[0];
+  assert.match(tag, /\bdownload\b/);
+  assert.equal(href, "/dokumenty/podklady-mereni/prehled-smeny-vibrace" + (locale === "cs" ? "" : "-" + locale) + ".xlsx");
+  assert.ok(html.indexOf("data-joint-workplace-inquiry") > 0 && html.indexOf("data-joint-workplace-inquiry") < links[0].index);
+  const file = fs.readFileSync(path.join(root, "public", href));
+  assert.equal(file.subarray(0, 4).toString("hex"), "504b0304");
+  assert.equal(getAttachmentError([{ name: path.basename(href), size: file.length,
+    type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }]), null);
+}
 const { normalizeBreadcrumbJsonLd } = load(path.join(root, "src/lib/breadcrumb-jsonld.ts"));
 const { localizeHref } = load(path.join(root, "src/lib/i18n/navigation.ts"));
 const escape = value => value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+
+function checkFaqAnswers(html, page) {
+  const faq = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
+    .map(match => JSON.parse(match[1])).find(schema => schema["@type"] === "FAQPage");
+  const cards = html.replace(/<script[\s\S]*?<\/script>/g, "").split('<details class="faq-accordion">').slice(1);
+  assert.equal(faq?.mainEntity.length ?? 0, cards.length, page);
+  for (const [i, card] of cards.entries()) {
+    const item = faq.mainEntity[i];
+    assert.ok(card.includes('class="faq-accordion-summary">' + escape(item.name) + "</summary>"), page);
+    for (const part of item.acceptedAnswer.text.split("\n\n")) {
+      assert.ok(card.includes(escape(part)), page + ": hidden FAQ text on " + item.name);
+    }
+  }
+}
 
 async function main() {
   assert.equal(Object.keys(czechServiceSearchSupport).length, 26);
@@ -35,6 +64,8 @@ async function main() {
       : await getDedicatedService(slug, "cs");
     const html = renderToStaticMarkup(await ServicePage({ ...content, locale: "cs" }));
     const body = html.replace(/<script[\s\S]*?<\/script>/g, "");
+    checkShiftTemplate(body, slug, "cs");
+    checkFaqAnswers(html, "cs/" + slug);
     assert.equal((body.match(/<h1\b/g) || []).length, 1);
     const schemas = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
     assert.equal(schemas.find(schema => schema["@type"] === "Service").url, "https://www.naturchem.cz/sluzby/" + slug + "/");
@@ -45,8 +76,13 @@ async function main() {
       assert.equal(schemaFaq.mainEntity.length, expectedFaq.length);
       for (const [index, item] of expectedFaq.entries()) {
         assert.ok(body.includes(escape(item.q)));
-        for (const paragraph of item.paragraphs) assert.ok(body.includes(escape(paragraph)), slug);
-        assert.equal(schemaFaq.mainEntity[index].acceptedAnswer.text, item.paragraphs.join("\n\n"));
+        const visibleParts = [...item.paragraphs, item.legal?.summary, item.tip].filter(Boolean);
+        for (const paragraph of visibleParts) assert.ok(body.includes(escape(paragraph)), slug);
+        assert.equal(schemaFaq.mainEntity[index].acceptedAnswer.text, visibleParts.join("\n\n"));
+        for (const ref of item.legal?.refs ?? []) {
+          assert.ok(body.includes('href="' + escape(ref.href) + '"') && body.includes(escape(ref.label)),
+            "Show the source link and its purpose: " + slug);
+        }
         for (const link of item.links ?? []) assert.ok(body.includes('href="' + escape(localizeHref(link.href, "cs")) + '"'), "FAQ links must be visible, not lost in the data: " + slug);
       }
     }
@@ -57,7 +93,8 @@ async function main() {
     for (const item of schemas.find(schema => schema["@type"] === "BreadcrumbList").itemListElement) {
       assert.ok(!new URL(item.item).pathname.includes("//"), "Canonical breadcrumb paths");
     }
-    const inquiries = [...body.matchAll(/href="([^"]*kontakt[^"]*)"/g)].map(match => match[1].replace(/&amp;/g, "&"));
+    const primary = slug === "mereni-vibraci" ? require("./lib/check-field-inquiry")(body, readContactUrlPrefill) : body;
+    const inquiries = [...primary.matchAll(/href="([^"]*kontakt[^"]*)"/g)].map(match => match[1].replace(/&amp;/g, "&"));
     assert.equal(inquiries.length, 2, "Do not add more inquiry buttons");
     for (const href of inquiries) {
       const url = new URL(href, "https://www.naturchem.cz");
@@ -78,6 +115,8 @@ async function main() {
         ? load(path.join(root, "src/lib/inline-service-pages-" + locale + ".ts")).inlineServicePagesEn[slug]
         : await getDedicatedService(slug, locale);
       const localizedHtml = renderToStaticMarkup(await ServicePage({ ...localized, locale }));
+      checkShiftTemplate(localizedHtml, slug, locale);
+      checkFaqAnswers(localizedHtml, locale + "/" + slug);
       assert.ok(!localizedHtml.includes("data-service-evidence"), "Do not leak untranslated cases");
       assert.ok(!localizedHtml.includes("Z naší praxe"));
       if (support.faqItems) assert.ok(!localizedHtml.includes(escape(support.faqItems[0].q)));

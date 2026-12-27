@@ -1,0 +1,18 @@
+.choice {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-top: .75rem;
+  min-height: 44px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.choice input {
+  flex: 0 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: #166351;
+  cursor: pointer;
+}
+.choice:focus-within { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print { .choice { display: none; } }

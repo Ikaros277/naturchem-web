@@ -8,6 +8,8 @@ import { getServiceMegaGroups } from "@/lib/i18n/service-megamenu";
 import type { Locale } from "@/lib/i18n/locales";
 import { company } from "@/lib/site";
 import { careerNavLink } from "@/lib/careers";
+import { getContactServiceChoice } from "@/lib/i18n/contact-inquiry-i18n";
+import { contactUrl } from "@/lib/contact-url";
 
 type Props = {
   locale: Locale;
@@ -16,6 +18,7 @@ type Props = {
 export async function Header({ locale }: Props) {
   const messages = await getMessages(locale);
   const t = messages.header;
+  const vibration = getContactServiceChoice(locale, "Měření vibrací");
   const salesNavLink = getSalesNavLink(locale);
   const [serviceMegaGroups, oNasMegaGroups, experienceMegaGroups] = await Promise.all([
     getServiceMegaGroups(locale),
@@ -53,6 +56,7 @@ export async function Header({ locale }: Props) {
       </div>
       <HeaderClient
         labels={t}
+        vibrationInquiry={{ href: contactUrl(vibration.value), label: vibration.label }}
         experienceMegaGroups={experienceMegaGroups}
         careerNavLink={careerNavLink(locale)}
         salesNavLink={salesNavLink}

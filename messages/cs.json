@@ -159,6 +159,8 @@
     "formTitle": "Napište nám",
     "formLead": "Pokud máte výzvu úřadu nebo část projektu, která se zakázky týká, přiložte ji ke zprávě.",
     "optionalDetails": "Přílohy, místo a termín (nepovinné)",
+    "optionalAttachmentsDeadline": "Přílohy a termín (nepovinné)",
+    "districtPrefix": "Okres",
     "selectedServices": "Poptáváte:",
     "changeServices": "Upravit výběr služeb",
     "chooseServices": "Vybrat službu (nepovinné)",
@@ -266,6 +268,8 @@
     "articleMetaFallback": "Odborný článek NATURCHEM.",
     "tldrAria": "Shrnutí článku",
     "tldrLabel": "Stručně",
+    "publishedLabel": "Vydáno",
+    "updatedLabel": "Aktualizováno",
     "relatedArticlesTitle": "Související odborné články",
     "relatedServicesTitle": "Související služby NATURCHEM",
     "allArticles": "Všechny odborné články"

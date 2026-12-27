@@ -8,7 +8,7 @@ publishedAt: "2026-06-21"
 topic: "Work environment"
 topics: ["Noise and vibration"]
 heroImage: "/uploads/chatgpt-image-21.-6.-2026-13_15_45.webp"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-27"
 ---
 
 Vibration can affect employees using powered tools, machinery or vehicles. Employers need to distinguish hand-arm vibration from whole-body vibration because the health risks and assessment criteria differ.
@@ -22,15 +22,33 @@ Vibration can affect employees using powered tools, machinery or vehicles. Emplo
 
 The work performed, equipment condition, surfaces and exposure duration influence the result. A catalogue value can support an initial assessment but may not describe actual use.
 
-> **Illustrative example** A fitter uses an impact wrench and drives a forklift. Record trigger time for the wrench and driving time and surface for the truck. These describe two distinct vibration exposures.
+> **Illustrative example**
+> A fitter tightens bolts with an impact wrench and delivers parts by forklift. For the hands, we need to know how long the tool runs in the fitter’s grip. For the driver, it matters how much time is spent on the smooth floor inside and how much on uneven ground outside. Measurements taken indoors alone may not represent the whole route.
 
 ## Employer duties in Czechia
 
-The noise and vibration regulation sets exposure requirements. Results can support risk assessment and statutory [job categorisation](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
+Employers in Czechia must assess and measure workplace vibration regularly and repeat both whenever working conditions change. Under Section 17(1) of Czech Government Regulation No. 272/2011 Coll., the manufacturer's data inform the risk assessment. They cannot replace measurement. The results can support [job categorisation](/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/).
 
 Protective measures may include equipment selection, maintenance, suitable seats, improved travel surfaces and work organisation. The most useful measure depends on the source of exposure.
 
-*A maintenance worker may use a grinder and later drive a lift truck in the same shift.* These are separate assessments: hand-arm exposure from the tool and whole-body exposure during driving. Record the normal time on each task and, for the vehicle, the routes and surfaces. A report for one task does not describe the other.
+## Czech workplace vibration limits
+
+Look for the shift exposure in the report. Section 13 of Czech Government Regulation No. 272/2011 Coll. sets these exposure limits for an eight-hour shift:
+
+| Type of vibration | Weighted acceleration over 8 hours |
+| --- | --- |
+| Hand-arm vibration | 2.5 m/s² |
+| Whole-body vibration | 0.5 m/s² |
+
+The hand-arm value combines three axes (Section 13(1) and (2)). The whole-body limit applies to vertical and horizontal vibration (Section 13(4)).
+
+A reading taken while a grinder is running tells you about that task. The shift result also takes account of the time spent grinding and any other vibrating tools used.
+
+**When other limits apply**
+
+Section 14 adjusts the limits for these two types of vibration if the shift is longer or shorter. It also sets separate limits for short exposures: up to and including 20 minutes for hand-arm vibration and 10 minutes for whole-body vibration.
+
+Special rules cover vibration transmitted in a way that causes intense movement of the upper spine and head (Section 13(3)). Vertical vibration below 0.5 Hz on self-propelled machinery is assessed separately (Section 16).
 
 ## Changes and common questions
 
@@ -38,9 +56,11 @@ A new forklift route or damaged floor can increase whole-body vibration without 
 
 The measurement should correspond to representative tasks. The laboratory defines the technical method; the operator provides information on the work and its duration.
 
-We provide vibration measurements and explain the results in relation to the assessed tasks. This helps identify appropriate follow-up measures and categorisation inputs.
+We provide [workplace vibration measurements](/en/sluzby/mereni-vibraci/) and explain the results in relation to the assessed tasks. This helps identify appropriate follow-up measures and categorisation inputs.
 
-[Vibration measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Vibration measurements](/en/sluzby/mereni-vibraci/).
+See [how we measured hand-arm vibration in a South Bohemian metalworking plant](/en/reference/#reference-kovovyroba-vibrace).
+
+[Request a quote for vibration measurements](/en/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Vibration%20measurement%3A%20site%2C%20vehicles%20or%20tools%20and%20duration%20of%20use%3A#poptavkovy-formular).
 
 ### Sources
 

@@ -7,6 +7,7 @@ import { PageHeroBand } from "@/components/PageHeroBand";
 import { ServiceGroupsIndex } from "@/components/ServiceGroupsIndex";
 import { getPageCtaPresets } from "@/lib/i18n/cta-i18n";
 import { getServiceGroups } from "@/lib/i18n/content";
+import { buildServiceCatalogJsonLd } from "@/lib/organization-jsonld";
 import { getMessages } from "@/lib/i18n/get-messages";
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
@@ -51,6 +52,7 @@ export default async function Page({ params }: Props) {
   return (
     <main className="section services-index-page premium-page">
       <JsonLd data={breadcrumbData} />
+      <JsonLd data={buildServiceCatalogJsonLd(locale, serviceGroups)} />
       <PageHeroBand
         locale={locale}
         className="page-hero-band--compact"

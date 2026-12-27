@@ -1,5 +1,6 @@
 "use client";
 
+import { contactFormHref } from "@/lib/contact-url";
 import Link from "next/link";
 import { useState, useRef, useEffect } from "react";
 import { boilerRules } from "@/lib/boiler-guide";
@@ -43,7 +44,7 @@ export function AirGuideIntl({ locale, mode }: { locale: Language; mode: "boiler
         {mode==="boiler" && !detail && available && date <= boilerRules.reviewThrough && <button type="button" className={styles.primary} onClick={()=>setDetail(true)}>{t("Check limits and measurement intervals by code","Grenzwerte und Messturnus nach Code prüfen")}</button>}
         <h2>{t("Discuss your installation", "Ihre Anlage besprechen")}</h2>
         <p>{t("We can check the classification, permit conditions and required measurements.", "Wir prüfen die Einstufung, die Genehmigungsauflagen und den Messbedarf.")}</p>
-        <Link prefetch={false} href={localizeHref("/kontakt/#poptavkovy-formular",locale)}>{t("Contact NATURCHEM", "Kontakt zu NATURCHEM")}</Link>
+        <a href={localizeHref(contactFormHref, locale)}>{t("Contact NATURCHEM", "Kontakt zu NATURCHEM")}</a>
       </div></aside>
     </div>
   </main>;

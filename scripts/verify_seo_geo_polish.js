@@ -14,6 +14,14 @@ const fonts = require("../src/lib/font-manifest.json");
 let articles = 0;
 for (const locale of ["cs", "en", "de"]) {
   const organization = buildOrganizationJsonLd(locale);
+  assert.equal(organization.hasOfferCatalog.itemListElement, undefined, "Keep catalog items on the actual services index");
+  assert.ok(organization.sameAs.includes("https://www.cai.cz/?subjekt=1599-naturchem-s-r-o"));
+  assert.ok(organization.knowsAbout.some(subject => /vibra/i.test(subject)));
+  const germanSupport = organization.contactPoint.filter(channel => channel.availableLanguage.includes("de"));
+  assert.equal(germanSupport.length, 1);
+  assert.equal(germanSupport[0].email, "naturchem@naturchem.cz");
+  assert.equal(germanSupport[0].telephone, undefined, "Only written communication in German");
+  assert.ok(organization.contactPoint.some(channel => channel.telephone && channel.availableLanguage.includes("cs")));
   assert.doesNotMatch(JSON.stringify(organization.hasCredential), /GHG|greenhouse|skleníkov|Treibhaus/i);
   assert.doesNotMatch(JSON.stringify(organization.knowsAbout), /GHG.*verification|ověřování emisí skleníkových|Überprüfung von Treibhausgasemissionen/i);
   const lab = buildLocalBusinessJsonLd(locale);
@@ -21,6 +29,11 @@ for (const locale of ["cs", "en", "de"]) {
   assert.ok(lab["@id"].endsWith("/#localbusiness") && lab.parentOrganization["@id"] === organization["@id"], "Preserve the linked business identity");
   assert.equal(lab.address.addressLocality, "České Budějovice", "Preserve the actual South Bohemian laboratory");
   assert.equal(organization.location.length, 3, "Preserve all known workplaces, without adding fictitious businesses");
+  assert.equal(organization.location.filter(place => place["@id"] === lab["@id"]).length, 1);
+  assert.ok(lab.sameAs.some(url => url.startsWith("https://www.firmy.cz/detail/1316006-")));
+  assert.equal(lab.address.streetAddress, "Rudolfovská 119/57");
+  assert.equal(lab.geo.latitude, 48.97766);
+  assert.equal(lab.geo.longitude, 14.488814);
   assert.equal(lab.priceRange, undefined, "No invented price tier");
   const person = buildArticleAuthor("Ing. František Hezina", locale);
   assert.equal(person["@type"], "Person");

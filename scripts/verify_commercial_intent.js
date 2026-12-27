@@ -65,7 +65,7 @@ async function main() {
     } else {
       assert.ok(!body.includes("data-service-quote-guide"));
     }
-    const inquiries = inquiryHrefs(body);
+    const inquiries = inquiryHrefs(slug === "mereni-vibraci" ? require("./lib/check-field-inquiry")(body, readContactUrlPrefill) : body);
     assert.equal(inquiries.length, 2, "Preserve the compact contact path");
     for (const href of inquiries) {
       const url = new URL(href, "https://www.naturchem.cz");

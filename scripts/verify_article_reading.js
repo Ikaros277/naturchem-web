@@ -188,6 +188,12 @@ for (const name of ['headingIds', 'headingAliases']) {
 }
 console.log('PASS article reader: '+checked+' source articles, '+repeatedSummariesOmitted+' repeated opening summaries omitted, '+compactOutlines+' compact outlines ('+compactPublic+' published), server-rendered text/links and unique anchors');
 if (process.argv.includes('--rendered')) {
+  const { formatArticleDate } = load(path.join(root, 'src/lib/format-date.ts'));
+  const app = path.join(root, '.next/server/app');
+  const sitemap = fs.readFileSync(path.join(app, 'sitemap.xml.body'), 'utf8');
+  const lastmod = new Map([...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(([, block]) => [
+    new URL(block.match(/<loc>(.*?)<\/loc>/)[1]).pathname, block.match(/<lastmod>(.*?)<\/lastmod>/)?.[1]
+  ]));
   function files(dir) { return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?files(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]); }
   let count=0;
   for (const file of files(path.join(root,'.next/server/app'))) {
@@ -197,6 +203,23 @@ if (process.argv.includes('--rendered')) {
     const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
     for (const [,target] of html.matchAll(/<a\b[^>]*href="#(kapitola-[^"]+)"[^>]*data-article-outline-link/g)) assert.equal(ids.filter(id=>id===target).length,1,'Rendered outline target: ' + file);
     assert.match(html,/"@type":"Article"/);
+    const [locale, , slug] = path.relative(app, file).split(path.sep);
+    const route = (locale === 'cs' ? '' : '/' + locale) + '/poradna/' + path.basename(slug, '.html') + '/';
+    const labels = require(path.join(root, 'messages', locale + '.json')).poradna;
+    const byline = (html.match(/<p class="article-hero-meta muted">([\s\S]*?)<\/p>/)?.[1] || '').replaceAll('<!-- -->', '');
+    const published = html.match(/"datePublished":"([^"]+)"/)?.[1];
+    const modified = html.match(/"dateModified":"([^"]+)"/)?.[1];
+    assert.ok(Date.parse(modified) >= Date.parse(published), route + ': publication and revision order');
+    assert.ok(Date.parse(lastmod.get(route)) >= Date.parse(modified), route + ': sitemap must cover the last editorial change');
+    const visible = [...byline.matchAll(/<span>([^<]*)<time datetime="([^"]+)">([^<]+)<\/time><\/span>/gi)]
+      .map(([, label, iso, date]) => [label.trim(), iso, date]);
+    const expected = [[labels.publishedLabel, published, formatArticleDate(published, locale)]];
+    if (formatArticleDate(modified, locale) !== expected[0][2]) {
+      expected.push([labels.updatedLabel, modified, formatArticleDate(modified, locale)]);
+    }
+    assert.deepEqual(visible, expected, route + ': dates in the byline must agree with Article structured data');
+    assert.ok(html.includes('property="article:published_time" content="' + published + '"'), route);
+    assert.ok(html.includes('property="article:modified_time" content="' + modified + '"'), route);
     assert.match(html,/class="article-body" data-article-reading-body/);
     const tableCount = [...html.matchAll(/class="article-table-wrap"/g)].length;
     const compactTables = [...html.matchAll(/class="article-table-wrap" data-article-table-compact=""><table/g)].length;

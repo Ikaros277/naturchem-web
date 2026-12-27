@@ -66,6 +66,7 @@ collections:
           label: "Datum aktualizace",
           name: "updatedAt",
           widget: "datetime",
+          hint: "Uveďte den, kdy jste doplnili příklad, změnili doporučení nebo jinak podstatně upravili obsah. Při opravě překlepu datum neměňte. Původní datum publikace zachovejte.",
           format: "YYYY-MM-DD",
           date_format: "YYYY-MM-DD",
           time_format: false,

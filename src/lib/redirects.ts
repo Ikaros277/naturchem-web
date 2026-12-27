@@ -174,6 +174,13 @@ const redirectRules: { source: string; destination: string; permanent: true }[] 
   { source: "/technicke-prilohy", destination: "/sluzby/technicke-prilohy", permanent: true },
   { source: "/technicke-prilohy/", destination: "/sluzby/technicke-prilohy", permanent: true },
 
+  // Only these two historical article aliases; other numbered slugs may be distinct articles.
+  // Next also matches the trailing slash. Keep literal sources for gsc_import_404_redirects.py.
+  { source: "/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad-1", destination: "/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/", permanent: true },
+  { source: "/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad-1", destination: "/en/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/", permanent: true },
+  { source: "/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad-1", destination: "/de/poradna/kategorizace-praci-jake-mereni-je-potreba-jako-podklad/", permanent: true },
+  { source: "/en/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu-1", destination: "/en/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/", permanent: true },
+  { source: "/de/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu-1", destination: "/de/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu/", permanent: true },
   {
     source: "/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu-1",
     destination: "/poradna/kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu",

@@ -5,7 +5,7 @@ import { sourceGuidePath } from "@/lib/stationary-source-guide";
 import { choiceMenu } from "./choices";
 import { resolveGuide } from "./period";
 import { customerGuidance, resultLabels } from "./customer-guidance";
-import { routing, sources, sourceHref } from "./results";
+import { routing, sources, sourceHref, workplaceExtra } from "./results";
 import { helpFor } from "./journey";
 
 // Only the view for the current question crosses the server/client boundary.
@@ -18,12 +18,14 @@ export function intlStep(locale: "en" | "de", hash: string, date: string) {
   const tx = (s?: string) => s ? guideText(locale, s) : "";
   const outcome = active && result ? customerGuidance(locale, path, localizeGuidance(locale, result)) : undefined;
   const showContact = Boolean(outcome?.service || outcome?.enquiry);
+  const extra = outcome && !state.origin ? workplaceExtra(path, outcome) : undefined;
   return {
     active, path, canPlan, planning, annualResult, year2027, outcome, showContact,
     sourceGuide: "/" + locale + sourceGuidePath,
     servicePath: outcome?.service && routing[outcome.service][0],
     // Same service key as on the commercial page; never transfer guide answers.
     contactPath: outcome?.service ? contactUrl(routing[outcome.service][1]) : "/kontakt/#poptavkovy-formular",
+    combinedPath: extra && outcome?.service ? contactUrl(routing[outcome.service][1], undefined, [routing[extra][1]]) : undefined,
     citations: outcome?.sources.map(key => ({
       key, label: sources[key].label, href: sourceHref(key, canPlan && year2027 && !annualResult)
     })),

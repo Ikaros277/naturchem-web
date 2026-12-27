@@ -9,7 +9,21 @@ let memory: string | undefined;
 // No answers in URLs, analytics, permanent storage or server-side profiles.
 export function leaveGuide(draft: GuideDraft) {
   memory = JSON.stringify({ ...draft, created: Date.now() });
-  try { window.sessionStorage.setItem(key, memory); } catch { /* same-document navigation */ }
+  try {
+    window.sessionStorage.setItem(key, memory);
+    memory = undefined;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+// Use a document boundary so Back can warn about unsent edits. With session
+// storage disabled, Next must stay in this document to pass the guide summary.
+export function openGuideInquiry(event: { preventDefault(): void }, href: string, draft: GuideDraft) {
+  if (!leaveGuide(draft)) return;
+  event.preventDefault();
+  window.location.assign(href);
 }
 
 export function takeGuideDraft(search: string) {

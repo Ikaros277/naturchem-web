@@ -40,4 +40,4 @@ Czech [vibration protection rules](https://e-sbirka.gov.cz/sb/2011/272?zalozka=t
 
 For [vibration measurements](/en/sluzby/mereni-vibraci/), send us the task list, tools and actual use times. If the mix varies by order, include two typical shift patterns. We will suggest how to cover both in the assessment.
 
-[Contact NATURCHEM about your project](/en/kontakt/#poptavkovy-formular)
+[Request a quote for hand-arm vibration measurements](/en/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Please%20quote%20for%20hand-arm%20vibration%20measurements.%20Site%2C%20tools%20used%20and%20time%20spent%20using%20each%20tool%20per%20shift%3A#poptavkovy-formular)

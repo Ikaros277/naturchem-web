@@ -98,14 +98,34 @@ check_html("/", "cs", "https://www.naturchem.cz/")
 check_html("/sluzby/", "cs", "https://www.naturchem.cz/sluzby/")
 check_html("/en/sluzby/", "en", "https://www.naturchem.cz/en/sluzby/")
 check_html("/de/sluzby/", "de", "https://www.naturchem.cz/de/sluzby/")
+check_html("/sluzby/mereni-vibraci/", "cs", "https://www.naturchem.cz/sluzby/mereni-vibraci/")
+check_html("/jihocesky-kraj/", "cs", "https://www.naturchem.cz/jihocesky-kraj/")
 
 redirect_cases = (
     ("/cs/", "/"),
     ("/cs/sluzby/", "/sluzby/"),
     ("/cs/kontakt/?service=mereni-emisi", "/kontakt/?service=mereni-emisi"),
     ("/mereni-emisi/", "/sluzby/mereni-emisi/"),
+    ("/mereni-vibraci/", "/sluzby/mereni-vibraci/"),
+    ("/sluzby/pracovni-prostredi/vibrace/", "/sluzby/mereni-vibraci/"),
+    (
+        "/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci",
+        "/poradna/mereni-vibraci-pri-praci-ruce-cele-telo-kategorizace-praci/",
+    ),
     ("/redakce/", "/poradna/"),
 )
+# The old CMS emitted numbered article names before the locale URLs were aligned.
+# Preserve each language and the inbound campaign without creating a redirect chain.
+legacy_articles = (
+    "kategorizace-praci-jake-mereni-je-potreba-jako-podklad",
+    "kogeneracni-jednotka-emise-hluk-mereni-povoleni-provozu",
+)
+for prefix, language in (("", "cs"), ("/en", "en"), ("/de", "de")):
+    for slug in legacy_articles:
+        article = f"{prefix}/poradna/{slug}"
+        redirect_cases += ((f"{article}-1/?utm_source=archive", f"{article}/?utm_source=archive"),)
+        check_html(f"{article}/", language, f"https://www.naturchem.cz{article}/")
+
 for source, destination in redirect_cases:
     response = fetch(source)
     check(f"redirect {source}", response.status == 308, f"got {response.status}")

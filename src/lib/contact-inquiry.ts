@@ -1,4 +1,4 @@
-import type { ContactServiceOption } from "@/lib/contact-services";
+import { isValidContactService, type ContactServiceOption } from "@/lib/contact-services";
 
 export const INQUIRY_CATEGORIES = [
   { id: "mereni", label: "Měření" },
@@ -9,7 +9,9 @@ export const INQUIRY_CATEGORIES = [
   { id: "nevim", label: "Ještě nevím — chci poradit" }
 ] as const;
 
-export type InquiryCategoryId = (typeof INQUIRY_CATEGORIES)[number]["id"];
+// Derived categories are not extra choices in the satisfaction survey or URL.
+type StandaloneCategoryId = (typeof INQUIRY_CATEGORIES)[number]["id"];
+export type InquiryCategoryId = StandaloneCategoryId | "kombinace" | "chemie";
 
 export const INQUIRY_CATEGORY_LABELS: Record<InquiryCategoryId, string> = {
   mereni: "Měření",
@@ -17,6 +19,8 @@ export const INQUIRY_CATEGORY_LABELS: Record<InquiryCategoryId, string> = {
   eia: "Úřad, povolení nebo EIA",
   pristroj: "Poptávka přístroje",
   skoleni: "Školení",
+  chemie: "Chemické látky a bezpečnostní listy",
+  kombinace: "Služby z více oblastí",
   nevim: "Ještě nevím — chci poradit"
 };
 
@@ -54,30 +58,35 @@ const EIA_SERVICES = new Set<ContactServiceOption>([
   "ISPOP a GHG"
 ]);
 
-const TRAINING_SERVICES = new Set<ContactServiceOption>([
-  "Školení chemického zákona / chemické legislativy",
-  "Bezpečnostní listy",
-  "Chemické látky v provozu"
-]);
-
 export function serviceToInquiryCategory(service: ContactServiceOption): InquiryCategoryId {
   if (service === "Jiný požadavek" || service === "Nejsem si jistý") return "nevim";
   if (MEASUREMENT_SERVICES.has(service)) return "mereni";
   if (STUDY_SERVICES.has(service)) return "studie";
   if (EIA_SERVICES.has(service)) return "eia";
-  if (TRAINING_SERVICES.has(service)) return "skoleni";
+  if (service === "Školení chemického zákona / chemické legislativy") return "skoleni";
+  if (service === "Bezpečnostní listy" || service === "Chemické látky v provozu") return "chemie";
   return "nevim";
 }
 
-export function resolveInquiryCategory(services: ContactServiceOption[]): InquiryCategoryId {
+export function resolveInquiryCategory(services: readonly ContactServiceOption[]): InquiryCategoryId {
   if (services.length === 0) return "nevim";
-  if (services.includes("Jiný požadavek") || services.includes("Nejsem si jistý")) return "nevim";
-
-  const categories = new Set(services.map(serviceToInquiryCategory));
-  if (categories.size === 1) return [...categories][0];
-  return "nevim";
+  const first = serviceToInquiryCategory(services[0]);
+  return services.every(service => serviceToInquiryCategory(service) === first) ? first : "kombinace";
 }
 
-export function isInquiryCategoryId(value: string): value is InquiryCategoryId {
+export function isInquiryCategoryId(value: string): value is StandaloneCategoryId {
   return (INQUIRY_CATEGORIES as readonly { id: string }[]).some((item) => item.id === value);
+}
+
+// Use the checked values in the actual request, including native form submissions.
+// A hidden field may still refer to the selection made before the visitor edited it.
+export function readSubmittedInquiry(data: FormData) {
+  const selectedServices = [...new Set(data.getAll("services")
+    .map(item => typeof item === "string" ? item.trim() : "")
+    .filter(isValidContactService))];
+  const fallback = data.get("inquiryCategory");
+  const category = !selectedServices.length && typeof fallback === "string" && isInquiryCategoryId(fallback)
+    ? fallback
+    : resolveInquiryCategory(selectedServices);
+  return { selectedServices, category };
 }

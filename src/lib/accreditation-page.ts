@@ -44,9 +44,9 @@ export const scopeGroups = [
     text: "Umělé osvětlení ve vnitřním i venkovním prostředí."
   },
   {
-    title: "Vibrace",
+    title: "Měření vibrací na pracovišti",
     serviceHref: "/sluzby/mereni-vibraci",
-    text: "Vibrace přenášené na ruce a celkové vibrace pro hygienické a BOZP účely."
+    text: "Vibrace přenášené na ruce a celkové vibrace."
   },
   {
     title: "Hluk",

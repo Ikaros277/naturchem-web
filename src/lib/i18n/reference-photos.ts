@@ -5,19 +5,19 @@ export const showcase = {
     title: "Fotografické reference", overview: "Další reference", nav: "Výběr fotografických referencí",
     workplace: "Pracovní prostředí", noise: "Hluk v okolí", vibration: "Vibrace", emissions: "Emise",
     all: "Všechny fotografické reference", more: "Další fotografické reference", projects: "zakázek",
-    details: "Průběh a výstup zakázky", site: "Provoz:", output: "Výstup zakázky", service: "O službě", inquiry: "Poptat podobnou zakázku"
+    details: "Průběh a výstup zakázky", site: "Provoz:", output: "Výstup zakázky", diisocyanates: "Měření diisokyanátů", inquiry: "Poptat podobnou zakázku"
   },
   en: {
     title: "Projects in pictures", overview: "Other projects", nav: "Selected project photos",
     workplace: "Workplace", noise: "Environmental noise", vibration: "Vibration", emissions: "Emissions",
     all: "All project photos", more: "More project photos", projects: "projects",
-    details: "What we did and delivered", site: "Site:", output: "Deliverable", service: "About the service", inquiry: "Request a similar project"
+    details: "What we did and delivered", site: "Site:", output: "Deliverable", diisocyanates: "Diisocyanate measurement", inquiry: "Request a similar project"
   },
   de: {
     title: "Projekte in Bildern", overview: "Weitere Projekte", nav: "Ausgewählte Projektfotos",
     workplace: "Arbeitsplatz", noise: "Umgebungslärm", vibration: "Vibrationen", emissions: "Emissionen",
     all: "Alle Projektfotos", more: "Weitere Projektfotos", projects: "Projekte",
-    details: "Durchführung und Ergebnisse", site: "Betrieb:", output: "Ergebnis", service: "Zur Leistung", inquiry: "Ähnliches Projekt anfragen"
+    details: "Durchführung und Ergebnisse", site: "Betrieb:", output: "Ergebnis", diisocyanates: "Diisocyanat-Messung", inquiry: "Ähnliches Projekt anfragen"
   }
 };
 

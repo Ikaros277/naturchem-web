@@ -7,7 +7,7 @@ excerpt: "Co ovlivňuje expozici řidičů vysokozdvižných vozíků, jaké pov
 author: "NATURCHEM"
 status: "published"
 publishedAt: "2026-10-19"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-22"
 topic: "Pracovní prostředí"
 topics: ["Hluk a vibrace"]
 heroImage: "/uploads/poradna-2026/vibrace-vzv.webp"
@@ -30,7 +30,7 @@ Pro kategorizaci se používají také kritéria vyhlášky č. 432/2003 Sb. a p
 | Doba řízení ve směně | Rozdílná celková expozice |
 | Rampa a přechody povrchů | Opakující se zatěžující úseky |
 
-Pro skupinu vozíků se srovnatelným použitím lze odborně posoudit reprezentativní situace. Odlišná trasa nebo pracovní režim mohou vyžadovat vlastní vyhodnocení. Rozsah určí laboratoř podle provozu.
+U vozíků s podobným využitím posoudíme, které jízdy vystihují práci celé skupiny. Rozsah [měření vibrací u řidičů](/sluzby/mereni-vibraci/) navrhneme podle tras a provozu ve směně. Pokud část řidičů vyjíždí z haly na nerovný dvůr, může jejich trasa vyžadovat samostatné vyhodnocení.
 
 ## Změny provozu a jejich posouzení
 
@@ -49,7 +49,7 @@ Plánujete-li opravit venkovní povrch, zdokumentujte dotčené úseky a zachove
 
 Měření spojuje zjištěné vibrace s popisem práce a dobami expozice. Výsledek pomůže rozhodnout o technických opatřeních, organizaci jízd a návaznosti na kategorizaci. Zdravotní obtíže zaměstnance se řeší také s pracovnělékařskými službami.
 
-Před [měřením vibrací u řidičů](/sluzby/mereni-vibraci/) nám pošlete přehled vozíků. U každého popište, kudy řidič jezdí a kolik času stráví jízdou během obvyklé směny.
+Pro nabídku nám pošlete přehled vozíků. U každého popište, kudy řidič jezdí a kolik času stráví jízdou během obvyklé směny.
 
 [Poptat měření vibrací VZV](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Popt%C3%A1v%C3%A1m%20m%C4%9B%C5%99en%C3%AD%20celkov%C3%BDch%20vibrac%C3%AD%20%C5%99idi%C4%8D%C5%AF%20VZV.#poptavkovy-formular).
 

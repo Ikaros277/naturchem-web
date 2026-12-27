@@ -546,24 +546,24 @@ export const seoLandings: SeoLanding[] = [
       "In Produktions- und Betriebshallen messen wir Arbeitsplatzfaktoren für die Kategorisierung von Arbeiten, die Arbeitsschutzdokumentation und Gespräche mit der Hygienestation. Wir messen im realen Betrieb und liefern Berichte mit Maßnahmenempfehlungen.",
     sections: [
       {
-        heading: "Wann Sie die Messung benötigen",
+        heading: "Wann sind neue Messungen sinnvoll?",
         paragraphs: [
-          "Der Arbeitgeber ordnet Arbeiten nach dem Auftreten von Faktoren, die die Gesundheit der Beschäftigten beeinflussen können, in Kategorien ein (§ 37 des Gesetzes Nr. 258/2000 Sb.). Messungen benötigen Sie bei der Einstufung neuer Arbeiten, nach einer wesentlichen Änderung der Technologie oder Arbeitsorganisation oder auf Aufforderung der Hygienestation.",
-          "Typischerweise befassen wir uns mit Staub, chemischen Stoffen, Lärm, Beleuchtung, Mikroklima und Vibrationen unter realen Betriebsbedingungen."
+          "Neue Maschinen oder andere Schichtzeiten können die Belastung verändern. Anhand Ihrer Tätigkeitsbeschreibung und früherer Messberichte prüfen wir, welche Ergebnisse noch passen und wo wir eine neue Messung empfehlen.",
+          "Bei Arbeiten mit einem Schleifgerät beurteilen wir Hand-Arm-Vibrationen. Bei Gabelstaplerfahrern berücksichtigen wir Ganzkörpervibrationen, die Fahrzeit und die Beschaffenheit der Fahrwege."
         ]
       },
       {
         heading: "Wer messen darf",
         paragraphs: [
-          "Messungen für die Einstufung von Arbeiten in die zweite, dritte oder vierte Kategorie darf der Arbeitgeber nur durch einen Inhaber eines Akkreditierungszertifikats oder einen Inhaber einer Autorisierung für die jeweiligen Messungen veranlassen (§ 38 des Gesetzes Nr. 258/2000 Sb.).",
+          "Sind für die Einstufung in die Kategorien 2 bis 4 Lärm- oder Vibrationsmessungen erforderlich, muss die Messstelle für die jeweilige Messung akkreditiert oder autorisiert sein (§ 38 des tschechischen Gesetzes Nr. 258/2000 Sb.).",
           "NATURCHEM ist ein akkreditiertes Prüflabor Nr. 1599. Vor dem Angebot prüfen wir, ob die geforderten Methoden im akkreditierten Umfang liegen."
         ]
       },
       {
-        heading: "Was wir für die Messung benötigen",
+        heading: "Unterlagen für ein Angebot",
         paragraphs: [
-          "Eine Beschreibung der Arbeitstätigkeiten, die Schichtlänge, die Zahl der Beschäftigten, eingesetzte Rohstoffe und Sicherheitsdatenblätter, Arbeitsabläufe, frühere Berichte und gegebenenfalls die Kommunikation mit der Hygienestation.",
-          "Wir erstellen Berichte mit Empfehlungen für organisatorische und technische Maßnahmen."
+          "Beschreiben Sie uns bitte den Ablauf einer typischen Schicht, die Maschinen und die Zahl der Beschäftigten. Frühere Messberichte oder ein Schreiben der zuständigen tschechischen Gesundheitsbehörde (KHS) können Sie beifügen.",
+          "Bei Arbeiten mit Chemikalien helfen uns auch die Sicherheitsdatenblätter. Mit den Messberichten erhalten Sie Empfehlungen für technische und organisatorische Maßnahmen."
         ]
       }
     ],
@@ -601,22 +601,22 @@ export const seoLandings: SeoLanding[] = [
       {
         question: "Wer ordnet Arbeiten in Kategorien ein?",
         answer:
-          "Der Arbeitgeber ordnet Arbeiten nach dem Auftreten von Faktoren und deren Risiko in vier Kategorien ein (§ 37 des Gesetzes Nr. 258/2000 Sb.). Grundlage sind häufig die Ergebnisse von Messungen der Arbeitsumgebung."
+          "In Tschechien stuft der Arbeitgeber die Tätigkeit in der Regel selbst in Kategorie 2 ein und meldet dies der zuständigen Gesundheitsbehörde. Über die Einstufung in Kategorie 3 oder 4 entscheidet die Behörde (§ 37 des tschechischen Gesetzes Nr. 258/2000 Sb.)."
       },
       {
-        question: "Wer darf die Messung für die Kategorisierung durchführen?",
+        question: "Darf der Arbeitgeber Vibrationen für die Einstufung selbst messen?",
         answer:
-          "Ein Inhaber eines Akkreditierungszertifikats oder ein Inhaber einer Autorisierung für die jeweiligen Messungen (§ 38 des Gesetzes Nr. 258/2000 Sb.). NATURCHEM ist ein akkreditiertes Prüflabor Nr. 1599; den Methodenumfang prüfen wir vor dem Angebot."
+          "Ja, wenn er für diese Messung akkreditiert oder autorisiert ist. Andernfalls können Sie uns mit der Vibrationsmessung an Ihren Arbeitsplätzen beauftragen."
       },
       {
         question: "Welche Faktoren werden für die Kategorisierung gemessen?",
         answer:
-          "Je nach Betrieb typischerweise Staub, chemische Stoffe in der Arbeitsluft, Lärm, Vibrationen, Beleuchtung und Mikroklima. Den konkreten Umfang schlagen wir anhand der Beschreibung der Tätigkeiten und Arbeitsplätze vor."
+          "Je nach Tätigkeit messen wir zum Beispiel Lärm, Vibrationen, Staub oder chemische Stoffe in der Arbeitsplatzluft. Wer an mehreren Maschinen arbeitet, ist unterschiedlich lange belastet. Für die Beurteilung benötigen wir die Einsatzzeit je Maschine."
       },
       {
         question: "Was gilt, wenn Arbeiten in die dritte oder vierte Kategorie fallen?",
         answer:
-          "Über die Einstufung von Arbeiten in höhere Kategorien entscheidet die Behörde für den Schutz der öffentlichen Gesundheit auf Grundlage der Unterlagen des Arbeitgebers, einschließlich Fristen ab Beginn der Arbeiten. Die genauen Pflichten prüfen Sie bitte in der aktuellen Gesetzesfassung und mit der Hygienestation; die Messung liefern wir als fachliche Grundlage."
+          "Als Arbeitgeber beantragen Sie die Einstufung bei der zuständigen tschechischen Gesundheitsbehörde. Schicken Sie uns eine Tätigkeitsbeschreibung und, falls vorhanden, frühere Messberichte. Wir schlagen Ihnen den Messumfang vor und erstellen die Messberichte für den Antrag."
       }
     ],
     sourcesEyebrow: "Geprüfte Informationen",

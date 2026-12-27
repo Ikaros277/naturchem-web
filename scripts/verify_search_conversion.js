@@ -69,8 +69,8 @@ function assertContextualServiceLinks(html, route, locale) {
   const { note, links } = contextualServiceLinks[route];
   const main = html.match(/<main\b[^>]*>[\s\S]*?<\/main>/)?.[0];
   assert.ok(main, route + " main content");
-  if (locale !== "cs") {
-    assert.ok(!main.includes("data-service-context"), "Keep English and German offers unchanged");
+  if (locale !== "cs" && route !== workplaceLandingSlug) {
+    assert.ok(!main.includes("data-service-context"), "Keep the other English and German offers unchanged");
     return;
   }
   const overview = main.match(/<section\b[^>]*aria-labelledby="service-overview-heading"[^>]*>[\s\S]*?<\/section>/)?.[0];
@@ -80,7 +80,21 @@ function assertContextualServiceLinks(html, route, locale) {
   assert.ok(offer, route + ": missing visible offer");
   const paragraph = offer.match(new RegExp('<p\\b[^>]*data-service-context="' + note + '"[^>]*>([\\s\\S]*?)<\\/p>'))?.[1];
   assert.ok(paragraph, "The links belong within the explanatory paragraph");
-  assert.deepEqual([...paragraph.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(match => match.slice(1)), links);
+  const translatedLabels = {
+    en: ["microclimate measurements", "vibration measurements"],
+    de: ["Klimamessungen", "Vibrationsmessungen"]
+  };
+  const expected = links.map(([url, label], index) => [localizeHref(url, locale), translatedLabels[locale]?.[index] ?? label]);
+  assert.deepEqual([...paragraph.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(match => match.slice(1)), expected);
+  if (route === workplaceLandingSlug) {
+    const roles = {
+      cs: /druhé kategorie[^.]*zaměstnavatel[^.]*oznámí[^.]*\. O zařazení do třetí nebo čtvrté kategorie rozhoduje tento orgán/,
+      en: /employer normally assigns work to category 2[^.]*notifies[^.]*\. The authority decides on categories 3 and 4/,
+      de: /Arbeitgeber[^.]*Kategorie 2[^.]*meldet[^.]*\. Über die Einstufung in Kategorie 3 oder 4 entscheidet die Behörde/
+    };
+    assert.match(main, roles[locale], locale + ": distinguish notification by the employer from a public authority decision");
+    assert.doesNotMatch(main, /Měření potřebujete při zařazení nových prací|You need measurements when classifying new jobs|Messungen benötigen Sie bei der Einstufung neuer Arbeiten/);
+  }
   assert.equal(formLinks(main).length, 2, "Retain the two existing ways to submit an inquiry");
 }
 
@@ -121,8 +135,11 @@ async function main() {
     { href: "/poradna/kolaudace-vyrobni-haly-provozovny-khs-mereni", label: "Jaká měření řešit u výrobní haly" },
     { href: "/mereni-hluku-ke-kolaudaci", label: "Kdy řešit měření a kdy hlukovou studii" }
   ];
+  const vibrationPath = "/sluzby/mereni-vibraci";
   assert.deepEqual(nextSteps, [
+    { slug: "podklady-pro-khs", link: { href: vibrationPath, label: "Měření vibrací pro kategorizaci prací" } },
     ...approvalNextSteps.map(link => ({ slug: "mereni-pro-kolaudaci", link })),
+    { slug: "mereni-nove-haly", link: { href: vibrationPath, label: "Měření vibrací u řidičů VZV a při práci s nářadím" } },
     { slug: "pro-stavebni-firmy", link: { href: "/sluzby/technicke-prilohy", label: "Podklady pro projektanta" } },
     { slug: "pro-stavebni-firmy", link: { href: "/sluzby/vypocty-osvetleni", label: "Výpočty osvětlení" } },
     { slug: "pro-stavebni-firmy", link: { href: "/mereni-nove-haly", label: "Měření před předáním haly" } },
@@ -157,7 +174,7 @@ async function main() {
         assert.match(panel, /Chybějící podklady s Vámi upřesníme/);
         const beforeInquiry = body.slice(0, body.indexOf('id="podklady"'));
         const nextStepHrefs = [...body.matchAll(/data-landing-next-step="([^"]+)"/g)].map(match => match[1]);
-        assert.deepEqual(nextStepHrefs, approvalPilot ? approvalNextSteps.map(link => link.href) : [], "Keep contextual routes within the corresponding technical sections");
+        assert.deepEqual(nextStepHrefs, approvalPilot ? approvalNextSteps.map(link => link.href) : [vibrationPath], "Keep contextual routes within the corresponding technical sections");
         if (slug === "mereni-pro-kolaudaci") assert.match(panel, /Pokud požadavek úřadu ještě nemáte/);
         if (approvalPilot) {
           assert.match(body, /<h1 id="service-title">Měření pro kolaudaci<\/h1>/);
@@ -187,18 +204,39 @@ async function main() {
   }
   assert.ok(referenceExamples.some(example => example.id === "hala-pp" && example.documented));
   assert.ok(referencePhotographs.some(photo => photo.exampleId === "hala-pp" && photo.relationship === "case"));
+  for (const slug of ["podklady-pro-khs", "mereni-nove-haly"]) {
+    const landing = getSeoLanding(slug);
+    for (const locale of ["cs", "en", "de"]) {
+      const body = renderToStaticMarkup(await DemandLandingLayout({ landing, locale, schemas: null, contactHref: contactUrl(landing.contactService), faq: landing.faq }));
+      const overview = body.split('id="podklady"')[0];
+      assert.equal(overview.split('href="' + vibrationPath + '/"').length - 1, locale === "cs" ? 1 : 0, slug + ": one contextual Czech link to workplace vibration measurements");
+      assert.ok(body.includes('href="' + escape(contactUrl(landing.contactService)) + '"'), slug + ": preserve the original inquiry");
+    }
+  }
   const localNoise = getSeoLanding("mereni-hluku-ceske-budejovice");
   for (const locale of ["cs", "en", "de"]) {
     const body = renderToStaticMarkup(await DemandLandingLayout({ landing: localNoise, locale, schemas: null, contactHref: contactUrl(localNoise.contactService), faq: localNoise.faq }));
     const hero = body.slice(0, body.indexOf("</section>"));
     if (locale === "cs") {
       assert.match(hero, /href="\/sluzby\/hlukove-studie\/"[^>]*data-regional-study-link/);
+      assert.match(hero, /<a href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Visitors arriving for vibrations can switch before the noise brief");
       assert.match(hero, /<span>Poptat měření hluku<small>/);
       const directInquiry = new URL(hero.match(/href="([^"]*kontakt[^"]*)"/)[1], "https://www.naturchem.cz");
       assert.equal(directInquiry.hash, "#poptavkovy-formular");
       assert.deepEqual(readContactUrlPrefill(directInquiry.search).initialServices, ["Měření hluku a akustika"]);
+      const fieldCase = body.match(/<details\b[^>]*data-practice-case="lesni-provoz-hluk-vibrace"[^>]*>[\s\S]*?<\/details>/)?.[0];
+      assert.ok(fieldCase, "Keep the local workplace case on the noise page");
+      assert.match(fieldCase, /^<details\b[^>]*\sopen(?:[=>\s])/, "Show the paired enquiry without requiring an extra click");
+      assert.ok(fieldCase.includes('href="/sluzby/mereni-vibraci/"'));
+      const joint = new URL(fieldCase.match(/href="([^"]*kontakt[^"]*)"/)[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+      assert.equal(joint.pathname + joint.hash, "/kontakt/#poptavkovy-formular");
+      const prefill = readContactUrlPrefill(joint.search);
+      assert.deepEqual(prefill.initialServices, ["Měření vibrací", "Měření hluku a akustika"]);
+      assert.match(prefill.initialMessage, /měření při práci v terénu.*činnosti během směny/);
     } else {
       assert.ok(!hero.includes("data-regional-study-link"), "Czech regional pilot must not change other locales");
+      assert.ok(!hero.includes("mereni-vibraci"), "Limit the new shortcut to the Czech regional page");
+      assert.ok(!body.includes("lesni-provoz-hluk-vibrace"));
     }
   }
   for (const locale of ["cs", "en", "de"]) {
@@ -215,7 +253,8 @@ async function main() {
       assert.doesNotMatch(JSON.stringify(schema), /"(?:offers|price|review|aggregateRating)"|"@type":"Product/);
       assert.equal(getPageContentRevision(route, locale).toISOString(), "2026-10-26T00:00:00.000Z");
     }
-    for (const route of ["/", "/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/kontakt"])
+    assert.equal(getPageContentRevision("/", locale)?.toISOString(), locale === "cs" ? "2026-12-26T23:00:00.000Z" : undefined);
+    for (const route of ["/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/kontakt"])
       assert.equal(getPageContentRevision(route, locale), undefined, "Do not fake freshness: " + route);
   }
   for (const [slug, id] of [["mereni-vibraci", "kovovyroba-vibrace"], ["mereni-mikroklimatu", "hala-pp"]]) {
@@ -239,16 +278,19 @@ async function main() {
     assert.ok(!body.includes("/_next/image"));
     const intent = getServiceInquiryIntent(slug);
     assert.ok(body.includes(escape(intent.quoteBasis)));
-    const inquiryHrefs = [...body.matchAll(/href="([^"]*kontakt[^"]*)"/g)].map(match => match[1].replaceAll("&amp;", "&"));
+    const primary = slug === "mereni-vibraci" ? require("./lib/check-field-inquiry")(body, readContactUrlPrefill) : body;
+    const inquiryHrefs = [...primary.matchAll(/href="([^"]*kontakt[^"]*)"/g)].map(match => match[1].replaceAll("&amp;", "&"));
     assert.equal(inquiryHrefs.length, 2);
     for (const href of inquiryHrefs) {
       const url = new URL(href, "https://www.naturchem.cz");
       assert.equal(readContactUrlPrefill(url.search).initialMessage, intent.contactMessage.trim());
       assert.equal(url.hash, "#poptavkovy-formular");
     }
-    const updated = slug === "mereni-vibraci" ? "2026-12-25T23:00:00.000Z" : "2026-10-26T00:00:00.000Z";
+    const updated = slug === "mereni-vibraci" ? "2026-12-26T23:00:00.000Z" : "2026-10-26T00:00:00.000Z";
     assert.equal(getPageContentRevision("/sluzby/" + slug, "cs").toISOString(), updated);
-    for (const locale of ["en", "de"]) assert.equal(getPageContentRevision("/sluzby/" + slug, locale), undefined);
+    for (const locale of ["en", "de"]) {
+      assert.equal(getPageContentRevision("/sluzby/" + slug, locale)?.toISOString(), slug === "mereni-vibraci" ? updated : undefined);
+    }
   }
   assert.ok(!fs.readFileSync(path.join(root, "src/lib/page-content-revisions.ts"), "utf8").includes("Date.now"));
   if (process.argv.includes("--rendered")) {
@@ -290,6 +332,9 @@ async function main() {
         assert.match(localLab, /Měříme a zpracováváme studie v celém kraji\./, "Show service coverage for the whole region");
         assert.match(localLab, /Rudolfovská 119\/57, České Budějovice/, "Retain the exact laboratory address");
         assert.match(localLab, /href="\/mereni-hluku-ceske-budejovice\/"/);
+        assert.match(localLab, /href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Link directly to workplace measurements without relying on opening the dynamic menu");
+        assert.match(localLab, /href="\/jihocesky-kraj\/"/);
+        assert.match(localLab, /href="\/kontakt\/"/);
       } else {
         assert.equal(localLab, undefined, "Czech regional pilot must not leak into translations");
       }

@@ -112,6 +112,27 @@ assert.deepStrictEqual(quiet.alerts, [], "a stable site raises no alert");
 // --- wiring
 const baseline = JSON.parse(fs.readFileSync(path.join(root, "monitoring", "baseline.json"), "utf8"));
 assert.ok(baseline.sitemapUrls > 100 && baseline.criticalPaths.includes("/kontakt/") && baseline.criticalPaths.includes("/"));
+const vibrace = "/sluzby/mereni-vibraci/";
+const kraj = "/jihocesky-kraj/";
+assert.strictEqual(new Set(baseline.criticalPaths).size, baseline.criticalPaths.length);
+for (const page of [vibrace, kraj, "/sluzby/mereni-emisi/", ...Object.keys(baseline.inquiryServices)]) {
+  assert.ok(baseline.criticalPaths.includes(page), "check every day: " + page);
+}
+const issues = (page, text, canonical = baseline.site + page) =>
+  lib.priorityIssues(page, { ...okResponse, text }, { canonical }, baseline);
+const offer = (service, extra = "") => `<a href="/kontakt/?service=${encodeURIComponent(service)}&amp;services=${encodeURIComponent(extra)}#poptavkovy-formular">Poptat</a>`;
+const single = offer("Měření vibrací");
+const pair = offer("Měření vibrací", "Měření hluku a akustika");
+const good = `<main>${single}${pair}</main>`;
+assert.deepStrictEqual(issues(vibrace, good), []);
+assert.strictEqual(issues(vibrace, good, baseline.site + "/sluzby/mereni-hluku/").length, 1);
+assert.strictEqual(issues(vibrace, `<header>${single}</header><main>${pair}<script>${single}</script></main>`).length, 1);
+assert.strictEqual(issues(vibrace, good.replaceAll("/kontakt/", "https://example.org/kontakt/")).length, 1);
+assert.deepStrictEqual(issues(kraj, `<main>${single}${offer("Provozní řády", "Měření emisí")}${offer("Hlukové studie", "Rozptylové studie")}</main>`), []);
+const form = '<form action="/api/contact/" id="poptavkovy-formular" method="POST"></form>';
+assert.deepStrictEqual(issues("/kontakt/", "<main>" + form + "</main>"), []);
+assert.strictEqual(issues("/kontakt/", '<main><a href="#poptavkovy-formular">Napsat</a></main>').length, 1);
+assert.strictEqual(issues("/kontakt/", "<main>" + form.replace("POST", "GET") + "</main>").length, 1);
 for (const [file, script] of [["site-monitor.yml", "scripts/monitor_site.js"], ["weekly-traffic-report.yml", "scripts/gsc_weekly_report.js"]]) {
   const workflow = fs.readFileSync(path.join(root, ".github", "workflows", file), "utf8");
   assert.ok(workflow.includes(script), `${file} runs ${script}`);

@@ -1,3 +1,36 @@
+import { contactUrl } from "@/lib/contact-url";
+import type { Locale } from "@/lib/i18n/locales";
+
+// The customer can deselect either service. Keep the editable brief independent of the checkboxes.
+const workplaceNoiseAndVibration = {
+  cs: {
+    label: "Poptat měření hluku a vibrací",
+    brief: "Prosím o nabídku měření na pracovišti. Obec, pracovní pozice a činnosti během směny:",
+  },
+  en: {
+    label: "Request noise and vibration measurements",
+    brief: "Please quote for workplace measurements. Site, job roles and tasks during a shift:",
+  },
+  de: {
+    label: "Lärm- und Vibrationsmessung anfragen",
+    brief: "Bitte um ein Angebot für Messungen am Arbeitsplatz. Ort, Tätigkeiten und Schichtablauf:",
+  },
+};
+
+export function jointWorkplaceEnquiry(locale: Locale) {
+  const { label, brief } = workplaceNoiseAndVibration[locale];
+  const template = {
+    cs: "Stáhnout vzor popisu směny (XLSX, volitelné)",
+    en: "Download a shift template (XLSX, optional)",
+    de: "Vorlage zur Schichtbeschreibung (XLSX, optional)"
+  }[locale];
+  return {
+    label, href: contactUrl("Měření vibrací", brief, ["Měření hluku a akustika"]),
+    template,
+    file: "/dokumenty/podklady-mereni/prehled-smeny-vibrace" + (locale === "cs" ? "" : "-" + locale) + ".xlsx"
+  };
+}
+
 // The translated label is not a form ID. Preserve the actual brief even when
 // several offerings share a single option in the enquiry form.
 const briefs: Record<string, readonly [de: string, en: string]> = {

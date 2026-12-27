@@ -159,6 +159,8 @@
     "formTitle": "Write to us",
     "formLead": "If you have a request from an authority or relevant drawings, attach them to your message.",
     "optionalDetails": "Attachments, location and timing (optional)",
+    "optionalAttachmentsDeadline": "Attachments and timing (optional)",
+    "districtPrefix": "District:",
     "selectedServices": "Your inquiry:",
     "changeServices": "Change selected services",
     "chooseServices": "Select a service (optional)",
@@ -266,6 +268,8 @@
     "articleMetaFallback": "NATURCHEM knowledge article.",
     "tldrAria": "Article summary",
     "tldrLabel": "In brief",
+    "publishedLabel": "Published",
+    "updatedLabel": "Updated",
     "relatedArticlesTitle": "Related knowledge articles",
     "relatedServicesTitle": "Related NATURCHEM services",
     "allArticles": "All knowledge articles"

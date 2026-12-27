@@ -87,7 +87,7 @@ function client(formData, response) {
   global.FormData = class { constructor(value) { return value.fixtureData; } };
   global.fetch = async (...args) => { requests.push(args); return response ? await response() : Response.json({ ok: true, leadId: "test-lead-id", message: "OK" }); };
   return { events, requests, states, focus, supplements, form,
-    render: () => { stateIndex = 0; tree = ContactForm({ serviceChoices: [] }); return tree; },
+    render: (props = {}) => { stateIndex = 0; tree = ContactForm({ serviceChoices: [], ...props }); return tree; },
     submit: () => tree.props.onSubmit({ preventDefault() {}, currentTarget: form }) };
 }
 
@@ -174,6 +174,44 @@ async function main() {
   assert.equal(protectedTurnstile.emails.length, 2);
   assert.ok(protectedTurnstile.emails[1].text.includes(protectedBody.leadId));
   assert.ok(protectedTurnstile.emails[1].text.includes("do 24 hodin"), "Confirmation email describes reaction, not a completed quotation");
+
+  for (const locale of ["cs", "en", "de"]) {
+    const sample = api();
+    const form = data({ inquiryCategory: "mereni", "cf-turnstile-response": "valid-test-token" });
+    form.set("services", "Měření vibrací");
+    const name = "prehled-smeny-vibrace" + (locale === "cs" ? "" : "-" + locale) + ".xlsx";
+    const bytes = require("node:fs").readFileSync(path.join(root, "public/dokumenty/podklady-mereni", name));
+    form.append("attachments", new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }), name);
+    assert.equal((await sample.submit(form, locale)).status, 200);
+    assert.equal(sample.emails.length, 1);
+    assert.deepEqual(sample.emails[0].attachments, [{ filename: name, content: bytes }]);
+    await sample.afterResponse[0]();
+    assert.equal(sample.emails[1].attachments, undefined, "Do not forward shift details as a confirmation attachment");
+    const label = {cs: "Měření vibrací", en: "Vibration measurement", de: "Vibrationsmessung"}[locale];
+    assert.ok(sample.emails[1].text.includes(label));
+    if (locale !== "cs") assert.ok(!sample.emails[1].text.includes("Měření vibrací"));
+  }
+
+  // The actual fields take precedence over a stale hidden category, also without JS.
+  for (const [locale, localized] of [
+    ["cs", "Měření vibrací, Hlukové studie"],
+    ["en", "Vibration measurement, Noise studies"],
+    ["de-AT", "Vibrationsmessung, Schallgutachten"]
+  ]) {
+    const mixed = api();
+    const form = data({ inquiryCategory: "nevim", "cf-turnstile-response": "valid-test-token" });
+    form.set("services", "Měření vibrací");
+    form.append("services", "Hlukové studie");
+    form.append("services", "Měření vibrací");
+    form.append("services", "ignore-unlisted");
+    assert.equal((await mixed.submit(form, locale)).status, 200);
+    assert.match(mixed.emails[0].text, /Čeho se poptávka týká: Služby z více oblastí/);
+    assert.match(mixed.emails[0].text, /Upřesnění typu služby: Měření vibrací, Hlukové studie\n/);
+    await mixed.afterResponse[0]();
+    assert.ok(mixed.emails[1].text.includes(localized));
+    if (locale !== "cs") assert.doesNotMatch(mixed.emails[1].text, /Měření vibrací|Hlukové studie/);
+    assert.doesNotMatch(JSON.stringify(mixed.emails), /ignore-unlisted|Ještě nevím/);
+  }
 
   const austrianRequest = api();
   const enquiry = data({
@@ -283,6 +321,27 @@ async function main() {
   assert.equal(draft.value, "Prosím o nabídku.");
   assert.equal(draft.focused, true);
   assert.deepEqual(draft.range, [draft.value.length, draft.value.length]);
+
+  // The static contact page renders first, then receives the URL/guide defaults.
+  // Changing the selection must not restore a category that the visitor removed.
+  const delayed = client(data());
+  const defaults = {
+    initialCategory: "mereni",
+    initialServices: ["Měření vibrací", "Měření hluku a akustika"],
+    initialMessage: "Offline fixture"
+  };
+  const fields = () => descendants(delayed.render(defaults));
+  const category = () => fields().find(n => n.props?.name === "inquiryCategory").props.value;
+  const checked = () => fields().filter(n => n.props?.name === "services" && n.props.checked);
+  assert.deepEqual(checked().map(n => n.props.value), defaults.initialServices);
+  for (const service of defaults.initialServices) {
+    assert.equal(category(), "mereni");
+    checked().find(n => n.props.value === service).props.onChange({ target: { checked: false } });
+  }
+  assert.equal(checked().length, 0);
+  assert.equal(category(), "nevim");
+  assert.equal(descendants(client(data()).render({ initialCategory: "studie" }))
+    .find(n => n.props?.name === "inquiryCategory").props.value, "studie", "Keep a standalone category");
   assert.ok(!descendants(blockedUpload.render()).some(node => node.props?.id === "contact-attachments-error"));
   assert.equal(blockedUpload.requests.length, 0);
   assert.equal(descendants(blockedUpload.render()).find(node => node.props?.className === "contact-form-details contact-form-supplements").props.open, undefined, "React must not close the native disclosure again when a corrected attachment clears the error");
@@ -361,6 +420,26 @@ async function main() {
   await first;
   assert.equal(duplicate.events.length, 1);
   assert.equal(duplicate.events[0].params.lead_id, "accepted-test-id");
+  for (const [choices, category, interest] of [
+    [["Měření vibrací", "Hlukové studie"], "kombinace", "Měření vibrací | Hlukové studie"],
+    [["Měření hluku a akustika", "Měření vibrací"], "mereni", "Měření vibrací | Měření hluku a akustika"],
+    [["Měření vibrací"], "mereni", "Měření vibrací"],
+    [[], "pristroj", "pristroj"]
+  ]) {
+    const form = data({ inquiryCategory: "pristroj" });
+    form.delete("services");
+    for (const choice of [...choices, ...choices, "not-a-public-service"]) form.append("services", choice);
+    const fixture = client(form);
+    fixture.render({ initialServices: ["Měření emisí"] });
+    await fixture.submit();
+    assert.equal(fixture.events.length, 1);
+    const [{name, params}] = fixture.events;
+    assert.equal(name, "generate_lead");
+    assert.equal(params.service_interest, interest);
+    assert.equal(params.inquiry_category, category);
+    assert.equal(params.service_count, choices.length);
+    assert.doesNotMatch(JSON.stringify(params), /not-a-public-service|Synthetic test|test@example/);
+  }
   for (const form of [data({ website: "bot" }), data()]) {
     const fixture = client(form, () => Response.json({ ok: true, message: "OK" }));
     await fixture.submit();

@@ -37,3 +37,5 @@ Pro obě ověření se snažte zachovat stejnou trasu, podobné zatížení a st
 Srovnání opraveného úseku odpovídá na otázku účinku opatření. Posouzení expozice řidiče zahrnuje i další úseky a doby práce. Řídí se [nařízením vlády č. 272/2011 Sb.](https://e-sbirka.gov.cz/sb/2011/272?zalozka=text) a pro kategorizaci také [vyhláškou č. 432/2003 Sb.](https://e-sbirka.gov.cz/sb/2003/432/2026-01-01). Přehled obecných povinností najdete v textu [Vibrace řidičů VZV](/poradna/mereni-vibraci-ridicu-vzv-priprava-smeny/).
 
 K [měření vibrací](/sluzby/mereni-vibraci/) pošlete plánek opravy a termíny, kdy má být dvůr v původním a v opraveném stavu běžně v provozu. Ověříme, která měření lze srovnat a zda potřebujete také podklad pro posouzení celé směny.
+
+[Poptat měření vibrací u řidičů VZV](/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20vibrac%C3%AD&message=Pot%C5%99ebujeme%20porovnat%20vibrace%20p%C5%99i%20j%C3%ADzd%C4%9B%20VZV%20p%C5%99ed%20opravou%20povrchu%20a%20po%20n%C3%AD.%20M%C3%ADsto%2C%20trasa%20a%20term%C3%ADn%20opravy%3A#poptavkovy-formular)

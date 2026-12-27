@@ -32,7 +32,7 @@ If a change warrants ordinary category 2, the 30 calendar days run from that cha
 | Factor | Typical relevance |
 | --- | --- |
 | Dust and chemicals | Materials and process-generated substances |
-| Noise and vibration | Equipment and exposure duration |
+| Noise and [vibration](/en/sluzby/mereni-vibraci/) | Equipment and exposure duration |
 | Heat and cold | Workload and environmental conditions |
 | Other listed factors | Physical strain, posture or visual demands |
 
@@ -48,7 +48,7 @@ A new material, machine or longer shift may make older evidence unsuitable. Exis
 
 We provide workplace measurements and explain their relevance to the assessed work and your categorisation documents. If a request prompted the assessment, the guide to [KHS requests for workplace measurements](/en/poradna/mereni-pracovniho-prostredi-kdy-ho-muze-pozadovat-khs/) explains how to agree the scope.
 
-[Workplace measurements: request an assessment](/en/kontakt/#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
+[Workplace measurements: request an assessment](/en/kontakt/?service=M%C4%9B%C5%99en%C3%AD%20pracovn%C3%ADho%20prost%C5%99ed%C3%AD#poptavkovy-formular) · [Workplace measurements](/en/sluzby/pracovni-prostredi/).
 
 ### Sources
 

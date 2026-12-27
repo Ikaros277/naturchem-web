@@ -1797,7 +1797,7 @@ export const seoLandings: SeoLanding[] = [
       "Noise measurement in Havlíčkův Brod and the Vysočina Region for operations, workplaces, technologies and occupancy approval. NATURCHEM is based in Havlíčkův Brod.",
     h1: "Noise measurement in Havlíčkův Brod and the Vysočina Region",
     intro:
-      "We measure the noise of an operation, technology or workplace in Havlíčkův Brod and the Vysočina Region. We align the purpose of the measurement with the requirement of the hygiene station (KHS) or building authority.",
+      "Our team in Havlíčkův Brod measures noise in Jihlava and across the Vysočina Region. We plan the measurements around your operations and the requirements of the regional public health authority (KHS) or building authority.",
     sections: [
       {
         heading: "What we measure",

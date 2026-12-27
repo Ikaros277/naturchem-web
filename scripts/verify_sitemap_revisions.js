@@ -33,9 +33,10 @@ const expected = [
   ...["", "/en", "/de"].flatMap(prefix => ["hygienicka-mereni", "hlukove-studie"]
     .map(slug => [prefix + "/typicke-zakazky/" + slug + "/", "2026-12-25T23:00:00.000Z"])),
   ["/sluzby/mereni-emisi/", "2026-12-25T23:00:00.000Z"],
-  ...prefixes.flatMap(prefix => ["/reference/", "/jihocesky-kraj/", "/sluzby/mereni-vibraci/", "/mereni-pracovniho-prostredi-kategorizace-praci/"]
+  ...prefixes.flatMap(prefix => ["/", "/sluzby/", "/kontakt/", "/faq/", "/sluzby/mereni-hluku/", "/mereni-hluku-havlickuv-brod/",
+    "/reference/", "/jihocesky-kraj/", "/sluzby/mereni-vibraci/", "/mereni-pracovniho-prostredi-kategorizace-praci/"]
     .map(route => [prefix + route, linksDate])),
-  ...["/", "/sluzby/mereni-hluku/", "/mereni-nove-haly/", "/podklady-pro-khs/"].flatMap(route =>
+  ...["/mereni-nove-haly/", "/podklady-pro-khs/"].flatMap(route =>
     prefixes.map(prefix => [prefix + route, prefix ? "2026-10-13T00:00:00.000Z" : linksDate])),
   ...["", "/en", "/de"].map(prefix => [prefix + "/sluzby/vypocty-osvetleni/", "2026-12-20T00:00:00.000Z"]),
   ["/mereni-pro-kolaudaci/", labAndReferenceDate],

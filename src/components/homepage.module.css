@@ -19,9 +19,17 @@
 .regionalLab h3 { margin: 0; color: var(--home-ink); font-size: clamp(22px, 2vw, 27px); line-height: 1.18; letter-spacing: -.02em; }
 .regionalLab p { margin: 8px 0 2px; color: #355565; font-size: 16px; max-width: 57ch; line-height: 1.45; }
 .regionalLab p a { color: var(--home-green); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
-.labServices { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.noiseAreas, .labServices { display: flex; align-items: center; flex-wrap: wrap; gap: 0 22px; }
+.noiseAreas { margin-top: 8px; border-bottom: 1px solid #c1dbd4; }
+.noiseAreas a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; color: var(--home-green); text-decoration: underline; text-underline-offset: .22em; }
+.officeCities, .officeLab { display: block; margin-top: 6px; }
+.officeLab { font-size: 15px; color: #355565; }
+@media (max-width: 550px) {
+  .noiseAreas { column-gap: 16px; }
+  .noiseAreas strong { flex-basis: 100%; }
+}
 .labLocation { display: flex; align-items: center; gap: 14px; padding-right: 22px; color: var(--home-ink); text-decoration: none; line-height: 1.32; background: #d3ebe452; }
-.labLocation svg { width: 43%; max-width: 232px; color: #80b4a8; }
+.labLocation svg { width: 37%; max-width: 200px; flex-shrink: 0; color: #80b4a8; }
 .labLocation strong { display: block; font-size: 18px; text-wrap: balance; }
 .mapLabel { display: inline-block; margin-top: 6px; color: var(--home-green); font-weight: 650; text-decoration: underline; text-underline-offset: .22em; }
 .labLocation:hover, .labLocation:focus-visible { background: #cce8df; }

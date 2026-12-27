@@ -120,15 +120,15 @@ export const faqCategories: FaqCategory[] = [
         ]
       },
       {
-        q: "Wo sind Sie tätig?",
+        q: "Wo liegen Ihre Standorte?",
         paragraphs: [
-          "Wir sind in Havlíčkův Brod, České Budějovice und Prag ansässig. Abhängig von der Leistungsart, der Erreichbarkeit des Standorts, der repräsentativen Betriebsweise und etwaigen Anmeldefristen wickeln wir auch Projekte in anderen Regionen ab."
+          "Unsere Standorte sind Prag 5, Havlíčkův Brod und České Budějovice. In České Budějovice befindet sich auch unser Labor."
         ]
       },
       {
         q: "Arbeitet NATURCHEM in der gesamten Tschechischen Republik?",
         paragraphs: [
-          "Ja. Feldmessungen von Emissionen, Arbeitsumfeld, Lärm und weiteren Parametern führen wir in der gesamten Tschechischen Republik durch. Studien, Gutachten und Betriebsdokumentation erstellen wir unabhängig vom Standort — entscheidend sind Zugang zur Technologie und ein repräsentativer Betriebszustand."
+          "Ja. Wir messen Emissionen, Lärm und Belastungen am Arbeitsplatz vor Ort in ganz Tschechien. Sie können mehrere Standorte in einer Anfrage angeben, etwa ein Werk in Pilsen und ein Lager in Jihlava. Wir erstellen auch Gutachten und Betriebsunterlagen für Projekte im ganzen Land."
         ],
         links: [{ label: "Akkreditierung und Autorisierungen", href: "/akreditace-autorizace-dokumenty" }]
       },

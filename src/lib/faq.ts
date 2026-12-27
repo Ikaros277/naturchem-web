@@ -145,15 +145,15 @@ export const faqCategories: FaqCategory[] = [
         ]
       },
       {
-        q: "Kde působíte?",
+        q: "Kde máte pracoviště?",
         paragraphs: [
-          "Působíme z Havlíčkova Brodu, Českých Budějovic a Prahy. Zakázky řešíme i v dalších regionech podle typu služby, dostupnosti provozu, reprezentativního režimu a případných oznamovacích lhůt."
+          "Pracoviště máme v Praze 5, Havlíčkově Brodě a Českých Budějovicích. V Českých Budějovicích sídlí také naše laboratoř."
         ]
       },
       {
         q: "Pracuje NATURCHEM po celé České republice?",
         paragraphs: [
-          "Ano. Terénní měření emisí, pracovního prostředí, hluku a dalších veličin zajišťujeme v celé ČR. Studie, posudky a provozní dokumentaci zpracováváme bez ohledu na lokalitu provozu — důležitá je dostupnost technologie a reprezentativní provozní režim."
+          "Ano. Na měření emisí, hluku i pracovního prostředí přijedeme přímo do Vašeho provozu v kterémkoli kraji. Máte například závod v Plzni a sklad v Jihlavě? Obě místa můžete uvést v jedné poptávce. Studie, posudky a provozní dokumentaci zpracujeme pro projekty po celé ČR."
         ],
         links: [{ label: "Akreditace a oprávnění", href: "/akreditace-autorizace-dokumenty" }]
       },

@@ -253,8 +253,9 @@ async function main() {
       assert.doesNotMatch(JSON.stringify(schema), /"(?:offers|price|review|aggregateRating)"|"@type":"Product/);
       assert.equal(getPageContentRevision(route, locale).toISOString(), "2026-10-26T00:00:00.000Z");
     }
-    assert.equal(getPageContentRevision("/", locale)?.toISOString(), locale === "cs" ? "2026-12-26T23:00:00.000Z" : undefined);
-    for (const route of ["/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/kontakt"])
+    for (const route of ["/", "/sluzby", "/kontakt", "/sluzby/mereni-hluku", "/mereni-hluku-havlickuv-brod"])
+      assert.equal(getPageContentRevision(route, locale)?.toISOString(), "2026-12-26T23:00:00.000Z");
+    for (const route of ["/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/sluzby/rozptylove-studie"])
       assert.equal(getPageContentRevision(route, locale), undefined, "Do not fake freshness: " + route);
   }
   for (const [slug, id] of [["mereni-vibraci", "kovovyroba-vibrace"], ["mereni-mikroklimatu", "hala-pp"]]) {
@@ -325,11 +326,38 @@ async function main() {
     }
     for (const locale of ["cs", "en", "de"]) {
       const home = fs.readFileSync(path.join(root, ".next/server/app", locale + ".html"), "utf8");
+      const coverage = { cs: /cel(?:é|ou) ČR/, en: /across Czechia/, de: /ganz Tschechien/ }[locale];
+      const directory = path.join(root, ".next/server/app", locale);
+      const mainContent = html => (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? "")
+        .replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
+      for (const route of ["", "sluzby", "kontakt"]) {
+        const html = route ? fs.readFileSync(path.join(directory, route + ".html"), "utf8") : home;
+        assert.match(mainContent(html).replace(/<[^>]+>/g, " "), coverage, locale + "/" + route + ": national coverage in main content");
+      }
+      const serviceDir = path.join(directory, "sluzby");
+      const services = fs.readdirSync(serviceDir).filter(file => file.endsWith(".html"));
+      assert.ok(services.length >= 27);
+      for (const file of services) {
+        const main = mainContent(fs.readFileSync(path.join(serviceDir, file), "utf8"));
+        const intro = main.split(/<h1\b/)[0];
+        const label = intro.match(/<p\b[^>]*data-service-coverage="CZ"[^>]*>([^<]+)<\/p>/)?.[1];
+        assert.match(label ?? "", coverage, locale + "/" + file + ": national coverage above service title");
+        if (file === "mereni-hluku.html") {
+          const links = [...main.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]);
+          for (const city of ["praha", "havlickuv-brod", "ceske-budejovice"]) {
+            const href = localizeHref("/mereni-hluku-" + city, locale);
+            assert.equal(links.filter(link => link === href).length, 1, "One link to " + href);
+          }
+        }
+      }
       const localLab = home.match(/<aside\b[^>]*id="laborator-ceske-budejovice"[\s\S]*?<\/aside>/)?.[0];
       if (locale === "cs") {
         assert.ok(localLab, "Czech homepage must show the verified regional lab");
-        assert.match(localLab, /<h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji<\/h3>/);
-        assert.match(localLab, /Měříme a zpracováváme studie v celém kraji\./, "Show service coverage for the whole region");
+        assert.match(localLab, /<h3 id="home-regional-lab-heading">Měření a studie v celé ČR<\/h3>/);
+        assert.match(localLab, /v Plzni[^<]+v Jihlavě[^<]+v Praze/);
+        assert.match(localLab, /href="\/kontakt\/#poptavkovy-formular"/);
+        assert.match(localLab, /href="\/mereni-hluku-praha\/"/);
+        assert.match(localLab, /href="\/mereni-hluku-havlickuv-brod\/"/);
         assert.match(localLab, /Rudolfovská 119\/57, České Budějovice/, "Retain the exact laboratory address");
         assert.match(localLab, /href="\/mereni-hluku-ceske-budejovice\/"/);
         assert.match(localLab, /href="\/sluzby\/mereni-vibraci\/"[^>]*>Měření vibrací na pracovišti<\/a>/, "Link directly to workplace measurements without relying on opening the dynamic menu");

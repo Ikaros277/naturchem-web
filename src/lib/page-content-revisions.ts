@@ -11,6 +11,12 @@ const REGIONAL_SERVICES_REVISION = "2026-12-25T23:00:00.000Z";
 // Query-only prefill changes and shared layout changes do not revise a page.
 const WORKPLACE_LINKS_REVISION = "2026-12-26T23:00:00.000Z";
 const revisedServicePaths = new Set([
+  "/",
+  "/sluzby",
+  "/kontakt",
+  "/faq",
+  "/sluzby/mereni-hluku",
+  "/mereni-hluku-havlickuv-brod",
   "/sluzby/mereni-vibraci",
   "/akreditace-autorizace-dokumenty",
   "/reference",
@@ -24,8 +30,6 @@ const revisedServicePaths = new Set([
 const revisedCatalogPages = new Set(pcfElettronicaProducts.map(product => "/prodej/pcf-elettronica/" + product.slug));
 const revisedCzechLandings = new Map([
   ["/mereni-hluku-praha", "2026-10-29T00:00:00.000Z"],
-  ["/", WORKPLACE_LINKS_REVISION],
-  ["/sluzby/mereni-hluku", WORKPLACE_LINKS_REVISION],
   ["/mereni-hluku-ceske-budejovice", WORKPLACE_LINKS_REVISION],
   ["/mereni-nove-haly", WORKPLACE_LINKS_REVISION],
   ["/podklady-pro-khs", WORKPLACE_LINKS_REVISION],

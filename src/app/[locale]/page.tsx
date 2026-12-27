@@ -3,6 +3,7 @@ import "@/app/runtime.generated.css";
 import { HomeHeroSection } from "@/components/HomeHeroSection";
 import { CountUpStatValue } from "@/components/CountUpStatValue";
 import { HomeServiceIndex } from "@/components/HomeServiceIndex";
+import { noiseAreas } from "@/components/ContextualPageLinks";
 import { JsonLd } from "@/components/Schema";
 import { referenceClients } from "@/lib/client-logos";
 import styles from "@/components/homepage.module.css";
@@ -108,11 +109,15 @@ export default async function Home({ params }: Props) {
           {locale === "cs" ? (
             <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
               <div>
-                <h3 id="home-regional-lab-heading">Laboratoř v Jihočeském kraji</h3>
-                <p><a href={link("/jihocesky-kraj")}>Měříme a zpracováváme studie v celém kraji.</a> Vyjíždíme po celé ČR.</p>
+                <h3 id="home-regional-lab-heading">Měření a studie v celé ČR</h3>
+                <p>Na měření přijedeme přímo k Vám. Do <a href={link("/kontakt#poptavkovy-formular")}>jedné poptávky</a> můžete zahrnout více pracovišť, třeba výrobu v Plzni, sklad v Jihlavě a kanceláře v Praze.</p>
+                <nav aria-label="Měření hluku podle místa" className={styles.noiseAreas}>
+                  <strong>Měření hluku</strong>
+                  {noiseAreas.map(({ href, area }) => <a key={href} href={link(href)}>{area}</a>)}
+                </nav>
                 <div className={styles.labServices}>
-                  <a href={link("/mereni-hluku-ceske-budejovice")} className={styles.textLink}>Měření hluku v Českých Budějovicích</a>
                   <a href={link("/sluzby/mereni-vibraci")} className={styles.textLink}>Měření vibrací na pracovišti</a>
+                  <a href={link("/jihocesky-kraj")} className={styles.textLink}>Služby v Jihočeském kraji</a>
                 </div>
               </div>
               <a className={styles.labLocation} href={link("/kontakt")}>
@@ -123,14 +128,16 @@ export default async function Home({ params }: Props) {
                     <circle cx="112" cy="48" r="9" fill="white" stroke="none" />
                   </g>
                 </svg>
-                <span><strong>{`${company.labAddress.street}, ${company.labAddress.city}`}</strong>
+                <span><strong>Naše pracoviště</strong>
+                  <span className={styles.officeCities}>Praha 5 a Havlíčkův Brod</span>
+                  <span className={styles.officeLab}>Laboratoř: {`${company.labAddress.street}, ${company.labAddress.city}`}</span>
                   <span className={styles.mapLabel}>Mapa a kontakty</span>
                 </span>
               </a>
             </aside>
           ) : (
-            <a className={styles.textLink} href={link("/jihocesky-kraj")}>
-              {locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich" : "Measurements and studies in South Bohemia"}
+            <a className={styles.textLink} href={link(locale === "de" ? "/jihocesky-kraj#projekt-tschechien" : "/jihocesky-kraj")}>
+              {locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich und Bayern" : "Measurements and studies in South Bohemia"}
             </a>
           )}
         </div>

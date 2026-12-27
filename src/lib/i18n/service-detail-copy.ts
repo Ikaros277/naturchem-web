@@ -10,6 +10,7 @@ const copy = {
     inquiry: "Poptat službu", lab: "Akreditovaná laboratoř č. 1599",
     labLocation: "v Českých Budějovicích",
     measurement: "Měření", studies: "Studie a výpočty", docsCategory: "Dokumentace a povolení",
+    coverage: { measurement: "Měření po celé ČR", studies: "Studie a výpočty pro celou ČR", docs: "Služby pro celou ČR" },
     noiseHint: "Pro plánovanou stavbu nebo technologii", noiseLink: "Hlukové studie a výpočty",
   },
   en: {
@@ -21,6 +22,7 @@ const copy = {
     inquiry: "Request this service", lab: "Accredited laboratory No. 1599",
     labLocation: "in České Budějovice",
     measurement: "Measurements", studies: "Studies and calculations", docsCategory: "Documentation and permits",
+    coverage: { measurement: "Measurements across Czechia", studies: "Studies and calculations across Czechia", docs: "Services across Czechia" },
     noiseHint: "For planned buildings or equipment", noiseLink: "Noise studies and calculations",
   },
   de: {
@@ -32,6 +34,7 @@ const copy = {
     inquiry: "Anfrage senden", lab: "Akkreditiertes Labor Nr. 1599",
     labLocation: "in České Budějovice",
     measurement: "Messungen", studies: "Studien und Berechnungen", docsCategory: "Dokumentation und Genehmigungen",
+    coverage: { measurement: "Messungen in ganz Tschechien", studies: "Gutachten für ganz Tschechien", docs: "Leistungen in ganz Tschechien" },
     noiseHint: "Für geplante Gebäude oder Anlagen", noiseLink: "Lärmstudien und Berechnungen",
   },
 } as const;

@@ -204,7 +204,7 @@ export function ServicePoradnaTeaser({ locale, serviceSlug, existing = [] }: Pro
   const regionLabel = project ? project[{ cs: 1, en: 2, de: 3 }[locale]]
     : air ? { cs: "Měření emisí v Jihočeském kraji", en: "Emission measurements in South Bohemia", de: "Emissionsmessungen in Südböhmen" }[locale]
     : locale === "cs" ? "Měření a studie v jižních Čechách"
-    : locale === "de" ? "Für Auftraggeber aus Oberösterreich: Projekte in Tschechien"
+    : locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich und Bayern"
     : "Measurements and studies in South Bohemia";
   const articles = slugs.flatMap(slug => {
     const article = published[locale].find(item => item.slug === slug);

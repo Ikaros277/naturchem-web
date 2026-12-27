@@ -120,15 +120,15 @@ export const faqCategories: FaqCategory[] = [
         ]
       },
       {
-        q: "Where do you operate?",
+        q: "Where are your offices?",
         paragraphs: [
-          "We are based in Havlíčkův Brod, České Budějovice and Prague. We also handle projects in other regions depending on the service type, site accessibility, representative operating mode and any notification deadlines."
+          "We have offices in Prague 5, Havlíčkův Brod and České Budějovice. Our laboratory is in České Budějovice."
         ]
       },
       {
         q: "Does NATURCHEM work across the entire Czech Republic?",
         paragraphs: [
-          "Yes. We carry out field measurements of emissions, workplace environment, noise and other parameters throughout the Czech Republic. Studies, expert reports and operational documentation are prepared regardless of site location — what matters is access to the technology and a representative operating regime."
+          "Yes. We measure emissions, noise and workplace conditions on site across Czechia. If you have a factory in Plzeň and a warehouse in Jihlava, for example, you can include both sites in one enquiry. We also prepare studies, expert reports and operating documents for projects throughout the country."
         ],
         links: [{ label: "Accreditation & authorisations", href: "/akreditace-autorizace-dokumenty" }]
       },

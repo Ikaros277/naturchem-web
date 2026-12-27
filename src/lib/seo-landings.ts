@@ -1850,10 +1850,10 @@ export const seoLandings: SeoLanding[] = [
     slug: "mereni-hluku-havlickuv-brod",
     title: "Měření hluku Havlíčkův Brod: provozy a kolaudace",
     metaDescription:
-      "Měření hluku v Havlíčkově Brodě a na Vysočině pro provozy, pracoviště, technologie a kolaudace. Sídlo NATURCHEM v Havlíčkově Brodě.",
+      "Měření hluku v Havlíčkově Brodě, Jihlavě a na celé Vysočině. Měříme hluk na pracovištích i v okolí provozů. Připravíme protokol pro kolaudaci.",
     h1: "Měření hluku Havlíčkův Brod a Vysočina",
     intro:
-      "Změříme hluk provozu, technologie nebo pracoviště v Havlíčkově Brodě a na Vysočině. Účel měření sladíme s požadavkem KHS či stavebního úřadu.",
+      "Z Havlíčkova Brodu vyjíždíme měřit hluk do Jihlavy i dalších měst a obcí na Vysočině. Rozsah měření navrhneme podle provozu a požadavků KHS nebo stavebního úřadu.",
     sections: [
       {
         heading: "Co měříme",

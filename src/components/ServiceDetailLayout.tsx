@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { PracticeCases } from "./PracticeCases";
 import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
-import { ContextualPageLinks } from "@/components/ContextualPageLinks";
+import { ContextualPageLinks, noiseAreas } from "@/components/ContextualPageLinks";
 import type { ServicePageProps } from "./ServicePage";
 import type { FaqItem } from "@/lib/faq";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -60,13 +60,12 @@ const alternativeAssignments: Record<string, [string, string, string]> = {
 };
 
 /** Shared server-rendered layout with an explicit, service-specific presentation option. */
-export function ServiceDetailLayout({ content, contactHref, contactLabel, faqItems, relatedItems, schemas, evidence, commercialIntent, quoteBasis, quoteGuide, faqUiLabels }: Props) {
+export function ServiceDetailLayout({ content, contactHref, contactLabel, faqItems, relatedItems: related, schemas, evidence, commercialIntent, quoteBasis, quoteGuide, faqUiLabels }: Props) {
   const { locale } = content;
   const href = (path: string) => localizeHref(path, locale);
   const copy = getServiceCopy(locale);
   const ui = getServiceDetailCopy(locale);
   const category = getServiceCategoryFromHref("/" + content.slug);
-  const categoryLabel = category === "measurement" ? ui.measurement : category === "studies" ? ui.studies : ui.docsCategory;
   const emissions = locale === "cs" && content.slug === "sluzby/mereni-emisi";
   const editorialEmissions = emissions && content.detailPresentation === "emissions-editorial";
   const photo = getAuthenticPhoto(getServiceHeroTheme(content.slug));
@@ -75,6 +74,11 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
   const workplace = locale === "cs" && content.slug === "sluzby/pracovni-prostredi";
   const permit = locale === "cs" && content.slug === "sluzby/povoleni-provozu";
   const vibration = content.slug === "sluzby/mereni-vibraci";
+  const noise = content.slug === "sluzby/mereni-hluku";
+  // The regional links have their own visible navigation, outside the disclosure.
+  const relatedItems = noise
+    ? related.filter(item => !noiseAreas.some(area => area.href === item.href.replace(/\/$/, "")))
+    : related;
   const jointInquiry = vibration ? jointWorkplaceEnquiry(locale) : null;
   const labLabel = vibration ? ui.lab + " " + ui.labLocation : ui.lab;
   const alternative = locale === "cs" ? alternativeAssignments[content.slug] : undefined;
@@ -98,7 +102,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             <Breadcrumbs breadcrumbsAria={ui.breadcrumbs} items={[
               { name: copy.breadcrumbHome, href: href("/") }, { name: copy.breadcrumbServices, href: href("/sluzby") }, { name: content.title },
             ]} />
-            <p className={styles.eyebrow}>{categoryLabel}</p>
+            <p className={styles.eyebrow} data-service-coverage="CZ">{ui.coverage[category ?? "docs"]}</p>
             <h1 id="service-title" className={content.title.length > 38 ? styles.longTitle : undefined}>{content.title}</h1>
             <p className={styles.lead}><InlineEmphasis text={content.intro} /></p>
             <div className={styles.heroActions}>
@@ -251,7 +255,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         </section>}
         <ServicePoradnaTeaser locale={locale} serviceSlug={content.slug} existing={relatedItems} />
         {!editorialEmissions && content.slug === "sluzby/mereni-emisi" ? <ContextualPageLinks locale={locale} topic="emissions" /> : null}
-        {content.slug === "sluzby/mereni-hluku" ? <ContextualPageLinks locale={locale} topic="noise" /> : null}
+        {noise ? <ContextualPageLinks locale={locale} topic="noise" /> : null}
         {relatedItems.length ? <nav className={styles.related} aria-label={ui.related}>
           <h2>{ui.related}</h2>
           <ul>{relatedItems.slice(0, 3).map(item => <li key={item.href}><a href={href(item.href)}><ServiceIcon href={item.href} size={24} className={styles.relatedIcon} /><span className={styles.relatedTitle}>{item.title}</span></a></li>)}</ul>

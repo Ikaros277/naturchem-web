@@ -84,8 +84,8 @@ export default async function SouthBohemia({ params }: Props) {
         {locale === "de" && (
           <section className={s.crossBorder} id="projekt-tschechien">
             <div>
-              <h2>Von Oberösterreich nach Südböhmen: Ihr Projekt in Tschechien</h2>
-              <p>Sie planen von Linz, Wels oder Freistadt aus einen Produktionsstandort in Tschechien?
+              <h2>Projekte in Tschechien für Unternehmen aus Oberösterreich und Bayern</h2>
+              <p>Sie planen von Linz, Wels, Freistadt oder Passau aus einen Produktionsstandort in Südböhmen?
                 Für die Planung erstellen wir <a href={link("/sluzby/hlukove-studie")}>Schallgutachten</a> und{" "}
                 <a href={link("/sluzby/rozptylove-studie")}>Ausbreitungsrechnungen</a>.
                 Für bestehende Anlagen bieten wir <a href={link("/sluzby/mereni-emisi")}>Emissionsmessungen</a> und{" "}

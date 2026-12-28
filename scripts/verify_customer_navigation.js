@@ -57,7 +57,20 @@ async function main() {
     const { getPoradnaTopicLabels } = loadModule(path.join(root, "src/lib/i18n/poradna-topic-i18n.ts"));
     const files = fs.readdirSync(app, { recursive: true }).filter(file => /^(cs|en|de)(?:\/|\\|\.html)/.test(file) && file.endsWith(".html"));
     assert.ok(files.length > 500, "Inspect the complete localized static website");
-    for (const file of files) assert.doesNotMatch(fs.readFileSync(path.join(app, file), "utf8"), searchControl, "Public pages have no text-search controls: " + file);
+    for (const file of files) {
+      const html = fs.readFileSync(path.join(app, file), "utf8");
+      assert.doesNotMatch(html, searchControl, "Public pages have no text-search controls: " + file);
+      const footer = html.match(/<footer\b[^>]*class="site-footer"[^>]*>([\s\S]*?)<\/footer>/)?.[1];
+      if (!footer) continue;
+      const prefix = file.startsWith("cs") ? "" : "/" + file.slice(0, 2);
+      const zones = new Map([...footer.matchAll(/<section class="footer-zone footer-zone--(\w+)"[^>]*>([\s\S]*?)<\/section>/g)].map(m => [m[1], m[2]]));
+      assert.doesNotMatch(footer, /document-shortcuts|href="[^"]*\.pdf\b/i, "No direct downloads in footer: " + file);
+      for (const [zone, slug] of [["brand", "akreditace-autorizace-dokumenty"], ["contact", "dotaznik-spokojenosti"]]) {
+        const href = 'href="' + prefix + "/" + slug + '/"';
+        assert.ok(zones.get(zone)?.includes(href), file + ": missing " + slug + " under " + zone);
+        assert.equal(footer.split(href).length - 1, 1, file + ": duplicate " + slug);
+      }
+    }
     for (const locale of ["cs", "en", "de"]) {
       checkCatalog(app, locale, await getServiceGroups(locale));
       const faq = fs.readFileSync(path.join(app, locale, "faq.html"), "utf8");

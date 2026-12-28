@@ -115,13 +115,8 @@ export default async function Home({ params }: Props) {
               </div>
               <div className={styles.labLocation}>
                 <svg aria-hidden="true" viewBox="0 0 256 154" fill="none" strokeLinejoin="round">
-                  <use href="/graphics/cesko-pracoviste-20261227.svg#offices" />
-                  <g stroke="#fff" strokeWidth="2" fill="#12604f">
-                    <g data-motif="pin">
-                      <path d="M93 118Q81 104 81 98a12 12 0 0 1 24 0q0 6-12 20Z" fill="#133f52" />
-                      <circle cx="93" cy="98" r="4" fill="#ffc65d" stroke="none" />
-                    </g>
-                  </g>
+                  <use href="/graphics/cesko-pracoviste-ruian-20261227.svg#offices" />
+                  <use data-motif="pin" href="/graphics/cesko-pracoviste-ruian-20261227.svg#laboratory" />
                 </svg>
                 <span><strong>Naše pracoviště</strong>
                   <span className={styles.officeCities}>Praha 5 a Havlíčkův Brod</span>

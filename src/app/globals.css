@@ -8078,10 +8078,11 @@ main.home-page + .site-footer {
 .site-footer .footer-grid {
   display: grid;
   gap: 24px;
-  align-items: start;
 }
 
 .site-footer .footer-zone {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
   min-width: 0;
 }
 
@@ -8154,23 +8155,16 @@ main.home-page + .site-footer {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
-.site-footer .footer-key-links {
-  display: grid;
-  gap: 8px;
-  margin: 18px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
 .site-footer .footer-key-link {
   display: grid;
+  margin-top: 18px;
   grid-template-columns: 22px minmax(0, 1fr) 16px;
   gap: 10px;
   align-items: center;
   min-height: 48px;
   padding: 11px 13px;
   border: 1px solid rgba(184, 214, 202, 0.45);
-  border-radius: 8px;
+  border-radius: var(--radius-sharp);
   background: rgba(184, 214, 202, 0.1);
   color: #f8fafc;
   font-size: 0.9375rem;

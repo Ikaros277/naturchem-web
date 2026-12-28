@@ -1,6 +1,5 @@
 ﻿import type { ReactNode } from "react";
 import { FooterLegalBar } from "@/components/FooterLegalBar";
-import { DocumentShortcuts } from "@/components/DocumentShortcuts";
 import { getFooterNav } from "@/lib/i18n/nav-content";
 import { getMessages } from "@/lib/i18n/get-messages";
 import { localizeHref } from "@/lib/i18n/navigation";
@@ -30,18 +29,31 @@ function FooterColumn({
   title,
   ariaLabel,
   children,
+  highlight,
   className = ""
 }: {
   title: string;
   ariaLabel: string;
   children: ReactNode;
+  highlight?: ReactNode;
   className?: string;
 }) {
   return (
     <section className={`footer-zone ${className}`.trim()} aria-label={ariaLabel}>
       <p className="footer-heading">{title}</p>
       <div className="footer-panel">{children}</div>
+      {highlight}
     </section>
+  );
+}
+
+function FooterHighlight({ item, icon, locale }: { item: FooterLink; icon: "povoleni" | "provozni-rad"; locale: Locale }) {
+  return (
+    <a className="footer-key-link" href={localizeHref(item.href, locale)}>
+      <ServiceIcon icon={icon} size={22} variant="plain" />
+      <span className="footer-key-link-label">{item.label}</span>
+      <span className="footer-key-link-arrow" aria-hidden="true" />
+    </a>
   );
 }
 
@@ -64,34 +76,29 @@ export async function Footer({ locale }: Props) {
   const contactHref = localizeHref(footerContactPageLink.href, locale);
   const accreditationHref = "/akreditace-autorizace-dokumenty";
   const companyLinks = footerCompanyLinks.filter((item) => item.href !== accreditationHref);
-  const featuredLinks = [
-    ...footerCompanyLinks.filter((item) => item.href === accreditationHref),
-    footerSurveyLink
-  ];
+  const accreditation = footerCompanyLinks.find((item) => item.href === accreditationHref);
 
   return (
     <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-grid">
-          <FooterColumn title={t.company} ariaLabel={t.companyAria} className="footer-zone--brand">
+          <FooterColumn
+            title={t.company}
+            ariaLabel={t.companyAria}
+            className="footer-zone--brand"
+            highlight={accreditation && <FooterHighlight item={accreditation} icon="povoleni" locale={locale} />}
+          >
             <FooterLinkList links={companyLinks} locale={locale} />
-            <ul className="footer-key-links">
-              {featuredLinks.map((item) => (
-                <li key={item.href}>
-                  <a className="footer-key-link" href={localizeHref(item.href, locale)}>
-                    <ServiceIcon icon={item.href === accreditationHref ? "povoleni" : "provozni-rad"} size={22} variant="plain" />
-                    <span className="footer-key-link-label">{item.label}</span>
-                    <span className="footer-key-link-arrow" aria-hidden="true" />
-                  </a>
-                </li>
-              ))}
-            </ul>
           </FooterColumn>
           <FooterColumn title={t.services} ariaLabel={t.servicesAria} className="footer-zone--services">
             <FooterLinkList links={footerServiceLinks} locale={locale} />
-            <DocumentShortcuts locale={locale} />
           </FooterColumn>
-          <FooterColumn title={t.contact} ariaLabel={t.contactAria} className="footer-zone--contact">
+          <FooterColumn
+            title={t.contact}
+            ariaLabel={t.contactAria}
+            className="footer-zone--contact"
+            highlight={<FooterHighlight item={footerSurveyLink} icon="provozni-rad" locale={locale} />}
+          >
             <p className="footer-contact-meta">{footerLocationLine}</p>
             <p className="footer-contact-lines">
               {footerPhones.map((phone) => (

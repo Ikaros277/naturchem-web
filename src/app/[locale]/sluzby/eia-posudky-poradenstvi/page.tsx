@@ -6,9 +6,9 @@ const czech = {
   faqCategoryId: "eia",
   title: "EIA, posudky, provozní řády a IPPC",
   intro:
-    "**EIA**, posudek, měření i provozní řád u jednoho zdroje? Zkoordinujeme povolovací kroky tak, aby údaje pro krajský úřad byly konzistentní — včetně **IPPC** a **ISPOP**.",
+    "Při stavbě nebo rozšíření provozu připravíme navazující studie, posudky a žádosti. Pro **EIA**, povolení provozu i změnu **IPPC** vycházíme ze stejného popisu technologie, kapacity a dopravy.",
   scope: [
-    "Zkoordinujeme **EIA** — oznámení, **zjišťovací řízení**, technické přílohy",
+    "Připravíme oznámení záměru **EIA** i odborné přílohy pro **zjišťovací řízení**",
     "Zajistíme odborné posudky a **povolení provozu** zdroje",
     "Připravíme provozní řády a změny **IPPC**",
     "Zkontrolujeme **ISPOP**, **souhrnnou evidenci** a GHG"

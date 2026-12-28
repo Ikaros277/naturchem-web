@@ -32,42 +32,42 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Měření pracovního prostředí",
         href: "/sluzby/pracovni-prostredi",
-        text: "Měření pro kategorizaci prací, BOZP a požadavky hygieny. Pomůžeme Vám vybrat faktory podle činnosti."
+        text: "Podle práce ve směně vybereme, co změřit pro kategorizaci prací nebo na žádost hygieny."
       },
       {
         title: "Měření tepelné a chladové zátěže",
         href: "/sluzby/mereni-tepelna-chladova-zatez",
-        text: "Práce u pece nebo v chladu. Zohledníme fyzickou náročnost práce a dobu expozice."
+        text: "Posoudíme práci u pece i v chladírně. Zohledníme, jak je práce namáhavá a jak dlouho ji lidé vykonávají."
       },
       {
         title: "Měření diisokyanátů (MDI, TDI, HDI)",
         href: "/sluzby/mereni-diisokyanatu",
-        text: "Expozice při práci s PUR pěnami, dvousložkovými laky a lepidly."
+        text: "Měříme expozici MDI, TDI a HDI při práci s PUR pěnami, dvousložkovými laky a lepidly."
       },
       {
         title: "Měření hluku a akustika",
         href: "/sluzby/mereni-hluku",
-        text: "Změříme hluk u strojů, na pracovištích i v okolí provozovny."
+        text: "U běžícího stroje změříme hluk na pracovišti. Hluk z celého areálu posoudíme u okolních domů."
       },
       {
-        title: "Měření emisí ze stacionárních zdrojů",
+        title: "Autorizované měření emisí",
         href: "/sluzby/mereni-emisi",
-        text: "Měříme emise z kotelen, lakoven, kogeneračních jednotek a výrobních linek."
+        text: "Měříme emise z kotelen, lakoven i výrobních linek. V protokolu vyhodnotíme výsledky měření."
       },
       {
-        title: "Měření vibrací",
+        title: "Měření vibrací na pracovišti",
         href: "/sluzby/mereni-vibraci",
-        text: "Vibrace z ručního nářadí i celkové vibrace u řidičů strojů a vozíků."
+        text: "U brusičů měříme vibrace přenášené na ruce, u řidičů vysokozdvižných vozíků vibrace celého těla."
       },
       {
         title: "Měření osvětlení",
         href: "/sluzby/mereni-osvetleni",
-        text: "Skutečný stav po instalaci svítidel. Protokol pro kolaudaci nebo kategorizaci prací."
+        text: "Po montáži svítidel změříme osvětlení pracovišť. Předáme protokol ke kolaudaci nebo kategorizaci prací."
       },
       {
         title: "Měření mikroklimatu",
         href: "/sluzby/mereni-mikroklimatu",
-        text: "Teplota, vlhkost a proudění vzduchu u pracovních míst."
+        text: "Při průvanu nebo přehřívání haly změříme teplotu, vlhkost a proudění vzduchu přímo u obsluhy."
       }
     ]
   },
@@ -80,32 +80,32 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Rozptylové studie",
         href: "/sluzby/rozptylove-studie",
-        text: "Vypočteme, jak nový nebo upravený provoz ovlivní kvalitu ovzduší v okolí. Podle zadání porovnáme varianty."
+        text: "Spočítáme, jak se po spuštění nebo rozšíření provozu změní koncentrace znečišťujících látek v okolí."
       },
       {
         title: "Hlukové studie",
         href: "/sluzby/hlukove-studie",
-        text: "Posoudíme, jak se hluk plánované technologie, areálu nebo dopravy projeví v okolí stavby."
+        text: "Před stavbou nebo montáží spočítáme, jaký hluk se od zařízení a z dopravy dostane k okolním domům."
       },
       {
         title: "Akustické posudky uvnitř budov",
         href: "/sluzby/akusticke-posudky",
-        text: "Posoudíme hluk strojoven a zařízení uvnitř budov. Podle výsledku navrhneme opatření."
+        text: "Posoudíme hluk strojovny nebo vzduchotechniky v místnostech budovy a navrhneme úpravy."
       },
       {
         title: "Výpočty osvětlení",
         href: "/sluzby/vypocty-osvetleni",
-        text: "Porovnáme rozmístění svítidel, oken a světlíků. Výsledky vyznačíme v půdorysu pracoviště."
+        text: "Před montáží porovnáme návrhy osvětlení haly. V půdorysu ukážeme vliv svítidel, oken a světlíků."
       },
       {
         title: "Modelové výpočty pro porovnání variant",
         href: "/sluzby/modelove-vypocty",
-        text: "Výpočtem porovnáme umístění technologie nebo odlišné režimy provozu. Výsledky lze využít v navazujících studiích."
+        text: "Porovnáme dvě polohy výduchu nebo různé trasy nákladních aut. Výsledky Vám pomohou vybrat variantu."
       },
       {
         title: "Hluk a ovzduší pro jeden záměr",
         href: "/sluzby/imisni-dopady",
-        text: "Hluk a ovzduší posoudíme pro stejnou variantu projektu. Investor dostane společné shrnutí obou výsledků."
+        text: "Společně posoudíme dopad výroby a dopravy v areálu na hluk a ovzduší v okolí."
       }
     ]
   },
@@ -118,22 +118,22 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Odborné posudky",
         href: "/sluzby/odborne-posudky",
-        text: "Zpracujeme odborný posudek podle zákona o ochraně ovzduší pro nový zdroj nebo změnu technologie."
+        text: "K povolení nového zdroje nebo změně technologie zpracujeme odborný posudek podle zákona o ochraně ovzduší."
       },
       {
         title: "Provozní řády",
         href: "/sluzby/provozni-rady",
-        text: "Vypracujeme nový provozní řád nebo stávající upravíme podle skutečného provozu zdroje."
+        text: "Pro nový zdroj připravíme provozní řád. Při změně odsávání nebo filtrace upravíme stávající řád."
       },
       {
         title: "Povolení provozu zdroje",
         href: "/sluzby/povoleni-provozu",
-        text: "Připravíme žádost a odborné podklady pro vydání či změnu povolení. Podání můžeme zajistit za Vás."
+        text: "Zpracujeme žádost o vydání nebo změnu povolení provozu zdroje. Připravíme přílohy a žádost za Vás můžeme podat."
       },
       {
         title: "IPPC a změny povolení",
         href: "/sluzby/ippc-integrovana-povoleni",
-        text: "Zpracujeme žádost o integrované povolení nebo jeho změnu včetně odborných příloh a podání v dohodnutém rozsahu."
+        text: "Pro nové zařízení i rozšíření provozu připravíme žádost, odborné přílohy a dohodneme s Vámi podání."
       }
     ]
   },
@@ -146,17 +146,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "EIA a oznámení záměru",
         href: "/sluzby/eia-oznameni-zameru",
-        text: "Vypracujeme oznámení záměru a sladíme odborné přílohy podle podoby projektu."
+        text: "Pro investora zpracujeme celé oznámení záměru a zajistíme návaznost jednotlivých studií."
       },
       {
         title: "Podklady pro zjišťovací řízení EIA",
         href: "/sluzby/zjistovaci-rizeni-eia",
-        text: "Zpracovatelům EIA dodáme dílčí posouzení pro zjišťovací řízení."
+        text: "Zpracovateli oznámení dodáme dílčí posouzení a podklady k připomínkám úřadu."
       },
       {
         title: "Technické přílohy pro investory",
         href: "/sluzby/technicke-prilohy",
-        text: "Podle zadání projektanta připravíme přílohy k rozptylu, hluku, dopravě a emisím."
+        text: "Projektantům dodáme jednotlivé studie a výpočty k hluku, ovzduší, dopravě nebo emisím."
       }
     ]
   },
@@ -169,17 +169,17 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "ISPOP a souhrnná provozní evidence",
         href: "/sluzby/ispop",
-        text: "Zkontrolujeme provozní evidenci a vyplníme hlášení. Na základě zmocnění je za Vás podáme v ISPOP."
+        text: "Připravíme roční hlášení podle provozní evidence. Na základě zmocnění ho za Vás podáme v ISPOP."
       },
       {
         title: "Uhlíková stopa a emisní data (GHG)",
         href: "/sluzby/ghg-overovani",
-        text: "Vypočteme emise skleníkových plynů, zkontrolujeme vstupní data a připravíme podklad k vykázání."
+        text: "Spočítáme uhlíkovou stopu firmy a připravíme přehled emisí skleníkových plynů pro odběratele."
       },
       {
         title: "Chemické látky v provozu",
         href: "/sluzby/chemicke-latky",
-        text: "Prověříme skladování, označení a bezpečnostní listy k látkám, které používáte ve výrobě."
+        text: "Zkontrolujeme skladování chemických látek, značení obalů a bezpečnostní listy ve Vašem provozu."
       }
     ]
   },
@@ -192,12 +192,12 @@ export const serviceGroups: ServiceGroup[] = [
       {
         title: "Školení chemického zákona a chemické legislativy",
         href: "/sluzby/skoleni-chemicke-legislativy",
-        text: "Školení stavíme na látkách a směsích, s nimiž Vaši zaměstnanci pracují."
+        text: "S pracovníky skladu a výroby projdeme značení obalů a bezpečnostní listy přípravků, které používají."
       },
       {
         title: "Bezpečnostní listy a označování",
         href: "/sluzby/bezpecnostni-listy",
-        text: "Zpracujeme nový bezpečnostní list, upravíme stávající nebo zkontrolujeme údaje pro označení výrobku."
+        text: "Vypracujeme bezpečnostní list pro novou směs nebo zkontrolujeme a aktualizujeme stávající list."
       }
     ]
   }

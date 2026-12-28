@@ -66,72 +66,74 @@ export default async function Home({ params }: Props) {
         credential={`${trustItems[0]} (${trustItems[1]})`}
       />
 
-      <section
-        className={styles.stats}
-        aria-label={messages.home.statsAria}
-      >
-        <div className={`${styles.container} ${styles.statsGrid}`}>
-          {statsContent.companyStats.map((stat) => (
-            <div key={stat.label} className={styles.stat}>
-              <CountUpStatValue value={stat.value} />
-              <span className={styles.statLabel}>{stat.label}</span>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <div className={`${styles.container} ${styles.clients}`}>
-        <a href={link("/reference#zakaznici")} className={styles.clientsLabel}>
-          {messages.home.clientsTitle}
-        </a>
-        <div className={styles.clientLogos}>
-          {referenceClients.slice(0, 5).map((client) => (
-            <a key={client.name} href={link("/reference#zakaznici")} aria-label={client.name}>
-              {/* eslint-disable-next-line @next/next/no-img-element -- Pre-sized static logos avoid image transformations. */}
-              <img src={client.logo} alt={client.name} width={120} height={40} loading="lazy" decoding="async" />
-            </a>
-          ))}
-        </div>
-      </div>
-
-      <section
-        className={`${styles.section} ${styles.servicesSection}`}
-        id="sluzby"
-        aria-labelledby="home-offer-heading"
-      >
-        <div className={styles.container}>
-          <div className={styles.offerHeader}>
-            <h2 id="home-offer-heading">{messages.home.offerTitle}</h2>
-            <a href={link("/sluzby")} className={styles.textLink}>
-              {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
-            </a>
+      <div className={styles.offerFlow}>
+        <section
+          className={styles.stats}
+          aria-label={messages.home.statsAria}
+        >
+          <div className={`${styles.container} ${styles.statsGrid}`}>
+            {statsContent.companyStats.map((stat) => (
+              <div key={stat.label} className={styles.stat}>
+                <CountUpStatValue value={stat.value} />
+                <span className={styles.statLabel}>{stat.label}</span>
+              </div>
+            ))}
           </div>
-          <HomeServiceIndex locale={locale} />
-          {locale === "cs" ? (
-            <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
-              <div>
-                <h3 id="home-regional-lab-heading">Měření a studie v celé ČR</h3>
-                <p>Na měření přijedeme přímo k Vám. Do jedné poptávky můžete zahrnout více provozoven, třeba výrobu v Plzni, sklad v Jihlavě i kanceláře v Praze.</p>
-              </div>
-              <div className={styles.labLocation}>
-                <svg aria-hidden="true" viewBox="0 0 256 154" fill="none" strokeLinejoin="round">
-                  <use href="/graphics/cesko-pracoviste-ruian-20261227.svg#offices" />
-                  <use data-motif="pin" href="/graphics/cesko-pracoviste-ruian-20261227.svg#laboratory" />
-                </svg>
-                <span><strong>Naše pracoviště</strong>
-                  <span className={styles.officeCities}>Praha 5 a Havlíčkův Brod</span>
-                  <span className={styles.officeLab}><a href={link("/jihocesky-kraj")}>Laboratoř v Jihočeském kraji</a><br />{`${company.labAddress.street}, ${company.labAddress.city}`}</span>
-                  <a className={styles.mapLabel} href={link("/kontakt")}>Mapa a kontakty</a>
-                </span>
-              </div>
-            </aside>
-          ) : (
-            <a className={styles.textLink} href={link(locale === "de" ? "/jihocesky-kraj#projekt-tschechien" : "/jihocesky-kraj")}>
-              {locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich und Bayern" : "Measurements and studies in South Bohemia"}
-            </a>
-          )}
-        </div>
-      </section>
+        </section>
+
+        <a className={`${styles.container} ${styles.clients}`} href={link("/reference#zakaznici")}>
+          <span className={styles.clientsLabel}>
+            {messages.home.clientsTitle}
+          </span>
+          <span className={styles.clientLogos}>
+            {referenceClients.slice(0, 5).map((client) => (
+              <span key={client.name}>
+                {/* eslint-disable-next-line @next/next/no-img-element -- Pre-sized static logos avoid image transformations. */}
+                <img src={client.logo} alt={client.name} width={120} height={40} loading="lazy" decoding="async" />
+              </span>
+            ))}
+          </span>
+        </a>
+
+        <section
+          className={`${styles.section} ${styles.servicesSection}`}
+          id="sluzby"
+          aria-labelledby="home-offer-heading"
+        >
+          <div className={styles.container}>
+            <div className={styles.offerHeader}>
+              <h2 id="home-offer-heading">{messages.home.offerTitle}</h2>
+              <a href={link("/sluzby")} className={styles.textLink}>
+                {locale === "cs" ? "Všechny služby" : locale === "de" ? "Alle Leistungen" : "All services"}
+              </a>
+            </div>
+            <HomeServiceIndex locale={locale} />
+            {locale === "cs" ? (
+              <aside id="laborator-ceske-budejovice" className={styles.regionalLab} aria-labelledby="home-regional-lab-heading">
+                <div>
+                  <h3 id="home-regional-lab-heading">Měření a studie v celé ČR</h3>
+                  <p>Na měření přijedeme přímo k Vám. Do jedné poptávky můžete zahrnout více provozoven, třeba výrobu v Plzni, sklad v Jihlavě i kanceláře v Praze.</p>
+                </div>
+                <div className={styles.labLocation}>
+                  <svg aria-hidden="true" viewBox="0 0 256 154" fill="none" strokeLinejoin="round">
+                    <use href="/graphics/cesko-pracoviste-ruian-20261227.svg#offices" />
+                    <use data-motif="pin" href="/graphics/cesko-pracoviste-ruian-20261227.svg#laboratory" />
+                  </svg>
+                  <span><strong>Naše pracoviště</strong>
+                    <span className={styles.officeCities}>Praha 5 a Havlíčkův Brod</span>
+                    <span className={styles.officeLab}><a href={link("/jihocesky-kraj")}>Laboratoř v Jihočeském kraji</a><br />{`${company.labAddress.street}, ${company.labAddress.city}`}</span>
+                    <a className={styles.mapLabel} href={link("/kontakt")}>Mapa a kontakty</a>
+                  </span>
+                </div>
+              </aside>
+            ) : (
+              <a className={styles.textLink} href={link(locale === "de" ? "/jihocesky-kraj#projekt-tschechien" : "/jihocesky-kraj")}>
+                {locale === "de" ? "Projekte in Südböhmen für Unternehmen aus Oberösterreich und Bayern" : "Measurements and studies in South Bohemia"}
+              </a>
+            )}
+          </div>
+        </section>
+      </div>
 
       <HomeDemandPaths locale={locale} />
       <HomePoradnaStrip locale={locale} />

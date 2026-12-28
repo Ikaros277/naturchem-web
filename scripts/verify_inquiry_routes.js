@@ -73,6 +73,14 @@ function check(lang, segment, slug, choice, count) {
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"))
     .filter(u => u.searchParams.has("service") || u.searchParams.has("services"));
   const label = lang + "/" + slug;
+  if (lang === "cs" && segment === "sluzby" && slug === "pracovni-prostredi") {
+    const intro = main.split("</h1>")[1]?.match(/<p\b[^>]*>[\s\S]*?<\/p>/)?.[0] ?? "";
+    for (const [factor, target] of [["hluk", "sluzby/mereni-hluku"], ["vibrace", "sluzby/mereni-vibraci"],
+      ["prach", "mereni-prasnosti"], ["mikroklima", "sluzby/mereni-mikroklimatu"], ["osvětlení", "sluzby/mereni-osvetleni"]]) {
+      assert.ok(intro.includes('href="/' + target + '/">' + factor + '</a>'), "Direct workplace path: " + factor);
+    }
+    assert.match(intro, /<strong>kategorizaci prací<\/strong>/);
+  }
   if (lang === "cs" && segment === "sluzby" && slug === "mereni-hluku") {
     const workplace = main.split("<h3>Na pracovišti</h3>")[1]?.split("</div>")[0];
     assert.match(workplace ?? "", /href="\/sluzby\/mereni-vibraci\/#podklady">měření vibrací<\/a>/);

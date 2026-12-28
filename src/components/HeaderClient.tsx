@@ -78,13 +78,10 @@ export function HeaderClient({
   vibrationInquiry,
   enquiries,
   experienceMegaGroups,
-  careerNavLink,
-  salesNavLink,
   serviceMegaGroups,
   oNasMegaGroups
 }: HeaderClientProps) {
   const pathname = useLocalizedPathname();
-  const careerIsActive = Boolean(careerNavLink && pathname.replace(/\/$/, "") === careerNavLink.href);
   const [menuOpen, setMenuOpen] = useState(false);
   const servicesMenu = useDelayedHover();
   const experienceMenu = useDelayedHover();
@@ -251,14 +248,6 @@ export function HeaderClient({
                 <LocaleLink href={kontaktNav.href} className="nav-mobile-link" onClick={closeMenu}>
                   {t.contact}
                 </LocaleLink>
-                {careerNavLink ? (
-                  <LocaleLink href={careerNavLink.href} className="nav-mobile-link nav-secondary-link" aria-current={careerIsActive ? "page" : undefined} onClick={closeMenu}>
-                    {careerNavLink.label}
-                  </LocaleLink>
-                ) : null}
-                <LocaleLink href={salesNavLink.href} className="nav-mobile-link nav-sales-link nav-secondary-link" prefetch={false} onClick={closeMenu}>
-                  {salesNavLink.label}
-                </LocaleLink>
               </nav>
               <div className="nav-mobile-sheet-foot">
                 <div className="nav-mobile-lang-row">
@@ -383,12 +372,6 @@ export function HeaderClient({
               ) : null}
             </div>
             <LocaleLink href={kontaktNav.href}>{t.contact}</LocaleLink>
-            {careerNavLink ? (
-              <LocaleLink href={careerNavLink.href} className="nav-secondary-link" aria-current={careerIsActive ? "page" : undefined}>{careerNavLink.label}</LocaleLink>
-            ) : null}
-            <LocaleLink href={salesNavLink.href} className="nav-sales-link nav-secondary-link" prefetch={false}>
-              {salesNavLink.label}
-            </LocaleLink>
           </nav>
 
           <HeaderInquiryCta className="button nav-cta-main" labels={t} pathname={pathname} enquiries={enquiries} vibrationInquiry={vibrationInquiry} />

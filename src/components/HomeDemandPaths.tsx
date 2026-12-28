@@ -24,9 +24,9 @@ const copy = {
     summaries: [
       "Vyberte typ provozu a zjistěte, jaká měření připadají v úvahu.",
       "Pro Vaše klienty zajistíme měření a připravíme podklady pro jednání s úřady.",
-      "Pro návrh stavby zpracujeme hlukovou či rozptylovou studii a podklady pro EIA."
+      "K projektu dodáme i jedinou přílohu, třeba rozptylovou studii k navržené kotelně."
     ],
-    actions: ["Vybrat provoz","Podklady ke stavbě"],
+    actions: ["Vybrat provoz","Technické přílohy"],
     partnerLink: "Projednat spolupráci", partnerMessage: "Poptávka spolupráce pro klienta externího ekologa / environmentální firmy.\nPožadovaný rozsah a termín: ", items: [
     ["Měření pro kolaudaci", "Protokoly podle projektu nebo požadavku úřadu."],
     ["Kategorizace prací", "Měření hluku, prachu a dalších faktorů práce."],
@@ -36,9 +36,9 @@ const copy = {
     summaries: [
       "Find measurements relevant to your type of operation.",
       "We measure on your clients’ sites and prepare reports for the authorities.",
-      "We prepare noise and dispersion studies and EIA documentation for your project."
+      "We can supply an individual technical report, such as a dispersion study for a proposed boiler plant."
     ],
-    actions: ["Explore industries","Project documentation"],
+    actions: ["Explore industries","Technical reports"],
     partnerLink: "Discuss cooperation", partnerMessage: "Cooperation inquiry for a client of an environmental consultant / service provider.\nRequired scope and deadline: ", items: [
     ["Building approval measurements", "Reports for your project or the authority's requirements."],
     ["Work categorisation", "Measurements of noise, dust and other workplace factors."],
@@ -48,9 +48,9 @@ const copy = {
     summaries: [
       "Welche Messungen passen zu Ihrem Betrieb? Wählen Sie Ihre Branche.",
       "Wir messen bei Ihren Kunden vor Ort und erstellen Unterlagen für die Behörden.",
-      "Für Ihr Bauvorhaben erstellen wir Lärm- und Ausbreitungsstudien sowie UVP-Unterlagen."
+      "Wir erstellen auch einzelne Fachbeiträge, etwa eine Ausbreitungsrechnung für eine geplante Heizzentrale."
     ],
-    actions: ["Branche wählen","Bauunterlagen ansehen"],
+    actions: ["Branche wählen","Fachbeiträge ansehen"],
     partnerLink: "Zusammenarbeit besprechen", partnerMessage: "Anfrage zur Zusammenarbeit für einen Kunden eines Umweltberaters / Umweltdienstleisters.\nGewünschter Umfang und Termin: ", items: [
     ["Messungen zur Bauabnahme", "Protokolle nach Projekt oder Behördenvorgabe."],
     ["Arbeitskategorisierung", "Messungen von Lärm, Staub und weiteren Arbeitsplatzfaktoren."],
@@ -68,7 +68,7 @@ export function HomeDemandPaths({ locale }: { locale: Locale }) {
           {content.audiences.map((title, index) => {
             const partner = index === 1;
             const target = partner ? contactCategoryUrl("nevim", content.partnerMessage)
-              : index === 0 ? "/provozy-a-technologie" : "/pro-stavebni-firmy";
+              : index === 0 ? "/provozy-a-technologie" : "/sluzby/technicke-prilohy";
             return (
               <li key={title} className={styles.audienceItem} data-b2b-role={index === 0 ? "business_ehs" : partner ? "environmental_partner" : "project_public_sector"}>
                 <a className={styles.audienceLink} href={localizeHref(target, locale)} data-b2b-audience={partner ? "environmental_partner" : undefined}>

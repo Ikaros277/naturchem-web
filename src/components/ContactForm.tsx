@@ -311,10 +311,15 @@ export function ContactForm({
       {hasDraft && <DraftGuard message={t.leaveDraft} />}
       {draggingFiles && <div className="contact-file-drop-hint">{t.dropFiles}</div>}
       <header className="contact-form-header">
-        <h2 id="poptavka-heading" className="contact-form-title">
-          {t.formTitle}
+        <h2 id="poptavka-heading" className="contact-form-title" aria-live="polite">
+          {selectedServices.length ? <>
+            <span className="contact-form-topic">{t.selectedServices}</span>
+            <span className={selectedServices.length > 1 ? "contact-form-topics" : undefined}>
+              {selectedServices.map(value => visibleServiceChoices.find(choice => choice.value === value)?.label ?? value).join(", ")}
+            </span>
+          </> : t.formTitle}
         </h2>
-        <p className="contact-form-lead">{t.formLead}</p>
+        {locale === "de" && <p className="contact-form-lead">{t.formLead}</p>}
       </header>
       {turnstileSiteKey && (
         <noscript>
@@ -324,21 +329,6 @@ export function ContactForm({
           </div>
         </noscript>
       )}
-      {selectedServices.length > 0 ? (
-        <p className="contact-selected-services" aria-live="polite">
-          <strong>{t.selectedServices}</strong>{" "}
-          {selectedServices.map(value => visibleServiceChoices.find(choice => choice.value === value)?.label ?? value).join(", ")}
-          {suggested && (
-            <button type="button" className="contact-add-service" aria-pressed={selectedServices.includes(suggested.value)}
-              onClick={() => changeService(suggested.value, !selectedServices.includes(suggested.value))}>
-              {selectedServices.includes(suggested.value)
-                ? (locale === "cs" ? "Odebrat" : locale === "de" ? "Entfernen" : "Remove")
-                : (locale === "cs" ? "Přidat" : locale === "de" ? "Hinzufügen" : "Add")}
-              {": "}{suggested.label}
-            </button>
-          )}
-        </p>
-      ) : null}
 
       <div className="contact-form-honeypot" hidden aria-hidden="true" data-nosnippet="">
         <label>
@@ -350,6 +340,29 @@ export function ContactForm({
       <input type="hidden" name="inquiryCategory" value={inquiryCategory} />
 
       <div className="contact-form-grid">
+        <div className="contact-form-col contact-form-col--message">
+          {initialDistrict && (
+            <MunicipalityInput name="location" defaultValue={t.districtPrefix + " " + initialDistrict} />
+          )}
+          <p className="contact-form-message-field">
+            <label>
+              {t.messageLabel}
+              <br />
+              <textarea
+                name="message"
+                rows={6}
+                required
+                maxLength={10000}
+                defaultValue={initialMessage}
+                placeholder={locale === "cs"
+                  ? (selectedServices.length === 1 && examples[selectedServices[0]]) ||
+                    "Popište prosím provoz, místo a to, s čím potřebujete pomoci."
+                  : t.messagePlaceholder}
+              />
+              <span className="contact-file-meta contact-paste-hint">{t.pasteHint}</span>
+            </label>
+          </p>
+        </div>
         <div className="contact-form-col contact-form-col--identity">
           <p>
             <label>
@@ -404,31 +417,6 @@ export function ContactForm({
             </label>
           </p>
         </div>
-
-        <div className="contact-form-col contact-form-col--message">
-          {initialDistrict && (
-            <MunicipalityInput name="location" defaultValue={t.districtPrefix + " " + initialDistrict} />
-          )}
-          <p className="contact-form-message-field">
-            <label>
-              {t.messageLabel}
-              <br />
-              <textarea
-                name="message"
-                rows={6}
-                required
-                maxLength={10000}
-                defaultValue={initialMessage}
-                placeholder={locale === "cs"
-                  ? (selectedServices.length === 1 && examples[selectedServices[0]]) ||
-                    "Popište prosím provoz, místo a to, s čím potřebujete pomoci."
-                  : t.messagePlaceholder}
-              />
-              <span className="contact-file-meta contact-paste-hint">{t.pasteHint}</span>
-            </label>
-          </p>
-
-        </div>
       </div>
 
       <details className="contact-form-details contact-form-supplements">
@@ -458,6 +446,7 @@ export function ContactForm({
                 </span>
               </span>
             </span>
+            {locale !== "de" && <span className="contact-file-meta">{t.formLead}</span>}
             <span className="contact-file-picker">
               <span className="contact-file-action" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -544,6 +533,15 @@ export function ContactForm({
         </div>
       </details>
 
+      {suggested && (
+        <button type="button" className="contact-add-service" aria-pressed={selectedServices.includes(suggested.value)}
+          onClick={() => changeService(suggested.value, !selectedServices.includes(suggested.value))}>
+          {selectedServices.includes(suggested.value)
+            ? (locale === "cs" ? "Odebrat" : locale === "de" ? "Entfernen" : "Remove")
+            : (locale === "cs" ? "Přidat" : locale === "de" ? "Hinzufügen" : "Add")}
+          {": "}{suggested.label}
+        </button>
+      )}
       <details className="contact-form-details contact-form-services">
         <summary>{selectedServices.length > 0 ? t.changeServices : t.chooseServices}</summary>
       <fieldset className="contact-service-choices">

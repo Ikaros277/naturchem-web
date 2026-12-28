@@ -49,6 +49,14 @@ if (process.argv.includes("--rendered")) {
     const catalogIndex = html.indexOf('id="home-offer-heading"');
     const catalog = html.slice(catalogIndex, html.indexOf('id="home-demand-paths-heading"', catalogIndex));
     const prefix = locale === "cs" ? "" : "/" + locale;
+    const main = html.match(/<main\b[^>]*>[\s\S]*?<\/main>/)?.[0] ?? "";
+    const customers = main.match(/<a\b[^>]*href="[^"]*\/reference\/?#zakaznici"[^>]*>[\s\S]*?<\/a>/g) ?? [];
+    assert.equal(customers.length, 1, locale + ": one keyboard stop for the customer logos");
+    assert.equal((customers[0].match(/<img\b/g) ?? []).length, 5);
+    assert.ok(main.includes('href="' + prefix + '/pro-stavebni-firmy/"'));
+    assert.ok(main.split('data-b2b-role="project_public_sector"')[1]?.split("</li>")[0]
+      .includes('href="' + prefix + '/sluzby/technicke-prilohy/"'), locale + ": specialist project reports");
+    assert.ok(html.includes('href="' + prefix + '/prodej/"'), locale + ": preserve a static link to equipment");
     const allServices = 'href="' + prefix + '/sluzby/"';
     assert.ok(catalogIndex > 0 && catalog.indexOf(allServices) >= 0 && catalog.indexOf(allServices) < catalog.indexOf('data-service-placement="home_service_index"'), "Place the catalogue link next to the services title");
     assert.equal(catalog.split(allServices).length - 1, 1, "Only one catalogue link in the section");

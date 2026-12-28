@@ -18,6 +18,8 @@
 .hero h1.longTitle { font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; }
 .lead { font-size: clamp(18px, 1.65vw, 21px); line-height: 1.45; max-width: 46ch; margin: 0; color: #e1edf0; }
 .heroCopy .lead strong { color: #fff; }
+.heroCopy .lead a { color: inherit; text-decoration: underline; text-decoration-color: #84c9b8; text-underline-offset: .17em; }
+.heroCopy .lead a:is(:hover, :focus-visible) { color: #ffe2a1; text-decoration-color: currentColor; }
 .heroActions { margin-top: 24px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 24px; }
 .hero .inquiry { background: var(--light); color: #0d2b37; border: 0; }
 .hero .inquiry:hover { background: #fff; color: #0d2b37; }
@@ -37,6 +39,11 @@
 .credentialInner { display: flex; gap: 18px 32px; align-items: center; padding-block: 6px; font-size: 15px; }
 .credentialInner p { margin: 0; display: flex; gap: 12px; align-items: center; margin-right: auto; }
 .credentialInner a { color: #245d4a; display: inline-flex; align-items: center; gap: 14px; min-height: 44px; font-weight: 600; }
+.credentialInner .studyProof { min-width: 0; line-height: 1.4; padding-block: 4px; color: #214e70; overflow-wrap: anywhere; }
+.studyProof > :first-child { flex-shrink: 0; }
+.credentialInner .studyProof a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.credentialInner:has(.studyProof) > a { flex-shrink: 0; }
+.credentialInner:has(.studyProof) { flex-wrap: wrap; row-gap: 4px; }
 .seal { border: 1px solid #b9d6c6; color: #247151; border-radius: 50%; width: 30px; height: 30px; display: inline-grid; place-items: center; flex-shrink: 0; }
 .body { padding-block: clamp(30px, 3.75vw, 52px) 48px; }
 .body > section[id="akreditovany-rozsah"]:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
@@ -56,6 +63,11 @@
 .feature h3 { margin: 0 0 7px; font-size: clamp(20px, 1.76vw, 24px); line-height: 1.2; letter-spacing: -.014em; }
 .feature p { margin: 0; color: #355260; font-size: 17px; line-height: 1.5; max-width: 50ch; }
 .offer > .textLink { margin-top: 7px; }
+.lightingExample { border-block: 1px solid var(--detail-border); margin-block: 18px; color: var(--detail-accent); }
+.lightingExample summary { padding: 14px 0; cursor: pointer; font-weight: 700; }
+.lightingExample p, .lightingExample dd { color: #355260; max-width: 72ch; margin: 0 0 16px; }
+.lightingExample dl { border-left: 3px solid currentColor; padding-left: 16px; margin: 16px 0; }
+.lightingExample dt { font-weight: 700; margin-bottom: 4px; }
 .offer > .situations { margin-top: 8px; padding-top: 0; border-top: 0; }
 .offer > .situations a { color: #155945; text-decoration: underline; text-underline-offset: 3px; font-weight: 650; }
 .offer > .situations { font-size: 16px; }

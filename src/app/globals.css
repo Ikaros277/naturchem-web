@@ -5596,8 +5596,9 @@ main.services-index-page:has(> .page-hero-band) {
   margin: 0 0 1.25rem;
 }
 
+/* The document already accounts for the sticky header via scroll-padding. */
 #poptavkovy-formular {
-  scroll-margin-top: calc(var(--site-header-offset, 5rem) + 0.75rem);
+  scroll-margin-top: 1.75rem;
 }
 
 .contact-info-panel,
@@ -9480,10 +9481,20 @@ main.home-page + .site-footer {
 .cookie-consent-panel--banner .cookie-consent-actions { display: grid; grid-template-columns: 1fr 1fr auto; gap: 0.5rem; }
 .cookie-consent-panel--banner .cookie-consent-choice { min-height: 44px; padding: 0.65rem 0.8rem; background: #eef6f0; border: 1px solid #eef6f0; color: #16372b; box-shadow: none; font-size: 0.94rem; font-weight: 700; }
 .cookie-consent-panel--banner .cookie-consent-choice:hover { background: #dcece2; border-color: #dcece2; }
-@media (max-width: 480px) {
-  .cookie-consent-root { padding: 0.65rem; }
-  .cookie-consent-panel--banner .cookie-consent-actions { grid-template-columns: 1fr 1fr; }
-  .cookie-consent-panel--banner .cookie-consent-actions .ghost { grid-column: 1 / -1; min-height: 44px; }
+@media (max-width: 640px) {
+  .cookie-consent-root { padding: 0.5rem; }
+  .cookie-consent-panel--banner { padding: 0.75rem; }
+  .cookie-consent-panel--banner h2 { margin-bottom: 0.25rem; font-size: 1rem; }
+  .cookie-consent-panel--banner p { margin-bottom: 0.6rem; font-size: 0.92rem; line-height: 1.38; }
+  .cookie-consent-panel--banner .cookie-consent-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.35rem; }
+  .cookie-consent-panel--banner .cookie-consent-actions .button {
+    min-height: 44px; min-width: 0; height: auto; padding: 0.4rem 0.15rem; font-size: 0.9rem;
+    line-height: 1.2; white-space: normal; overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 349px), (max-width: 440px) and (prefers-contrast: more) {
+  .cookie-consent-panel--banner .cookie-consent-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cookie-consent-panel--banner .cookie-consent-actions .ghost { grid-column: 1 / -1; }
 }
 /* Compact catalogue/guide headers: bring the actual choice above the fold. */
 /* Tablet uses a full-width text column but retains the right-side photograph.
@@ -9525,7 +9536,7 @@ main.home-page + .site-footer {
 .service-situation-visual .article-card-thumb { width: 100%; height: 100%; aspect-ratio: auto; }
 .service-situation-visual .article-card-thumb-overlay { display: none; }
 .service-situation-arrow { flex: 0 0 32px; display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #a3bdaf; border-radius: 50%; color: #205c48; background: #f4faf6; position: relative; }
-.service-catalog-situations { min-width: 0; padding-top: 24px; margin-bottom: 24px; }
+.service-catalog-situations { min-width: 0; margin-block: 4px 8px; }
 .service-catalog-situations h2 { font-size: 17px; margin: 0 0 8px; }
 .service-catalog-situations > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 14px; }
 .service-catalog-situations a { background: #dcece2; border-left: 4px solid #24634e; }
@@ -9545,7 +9556,7 @@ main.home-page + .site-footer {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
-  margin-bottom: 20px;
+  margin-top: 20px;
 }
 .service-category-nav-group {
   --index-accent: #205b48;

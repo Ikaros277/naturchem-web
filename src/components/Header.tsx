@@ -1,13 +1,11 @@
 import { HeaderClient } from "@/components/HeaderClient";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { getMessages } from "@/lib/i18n/get-messages";
-import { getSalesNavLink } from "@/lib/i18n/nav-content";
 import { getExperienceMegaGroups } from "@/lib/i18n/experience-megamenu";
 import { getONasMegaGroups } from "@/lib/i18n/o-nas-megamenu";
 import { getServiceMegaGroups } from "@/lib/i18n/service-megamenu";
 import type { Locale } from "@/lib/i18n/locales";
 import { company } from "@/lib/site";
-import { careerNavLink } from "@/lib/careers";
 import { getContactServiceChoice } from "@/lib/i18n/contact-inquiry-i18n";
 import { contactUrl } from "@/lib/contact-url";
 
@@ -21,7 +19,6 @@ export async function Header({ locale }: Props) {
   const messages = await getMessages(locale);
   const t = messages.header;
   const vibration = getContactServiceChoice(locale, "Měření vibrací");
-  const salesNavLink = getSalesNavLink(locale);
   const [serviceMegaGroups, oNasMegaGroups, experienceMegaGroups, enquiries] = await Promise.all([
     getServiceMegaGroups(locale),
     getONasMegaGroups(locale),
@@ -64,8 +61,6 @@ export async function Header({ locale }: Props) {
         enquiries={enquiries}
         vibrationInquiry={{ href: contactUrl(vibration.value), label: vibration.label }}
         experienceMegaGroups={experienceMegaGroups}
-        careerNavLink={careerNavLink(locale)}
-        salesNavLink={salesNavLink}
         serviceMegaGroups={serviceMegaGroups}
         oNasMegaGroups={oNasMegaGroups}
       />

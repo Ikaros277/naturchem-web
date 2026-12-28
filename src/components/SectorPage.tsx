@@ -52,7 +52,7 @@ type Props = {
   slug: string;
   intro: string;
   typicalProblems: SectorDetailPageData["typicalProblems"];
-  relatedServices: { title: string; href: string }[];
+  relatedServices: SectorDetailPageData["relatedServices"];
   docs: string[];
   process: string[];
   outputs: string[];
@@ -220,7 +220,7 @@ export async function SectorPage(props: Props) {
                 serviceCategory={getServiceCategoryFromHref(service.href)}
                 icon={<ServiceIcon href={service.href} variant="inline" size={20} />}
               >
-                <p className="muted">{serviceCatalog.find(item => item.href === service.href)?.short}</p>
+                <p className="muted">{service.description ?? serviceCatalog.find(item => item.href === service.href)?.short}</p>
               </IndexCard>
             ))}
           </div>

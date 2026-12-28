@@ -122,7 +122,9 @@ export function MobileONasMegaGroups({
   return (
     <>
       {groups.map((group) => {
-        const headHref = group.id ? oNasMegaGroupHeadHrefs[group.id] : group.links[0]?.href;
+        // The mobile About overview already links to the company page above the groups.
+        const headHref = group.id === "spolecnost" ? undefined
+          : group.id ? oNasMegaGroupHeadHrefs[group.id] : group.links[0]?.href;
 
         return (
         <details
@@ -160,7 +162,7 @@ export function MobileONasMegaGroups({
             </MobileNavSummaryRow>
           </summary>
           <ul className="mega-menu-link-list mega-menu-link-list--mobile">
-            {group.links.map((item) => (
+            {group.links.filter(item => item.href !== oNasMegaGroupHeadHrefs.spolecnost).map((item) => (
               <MegaMenuLinkRow
                 key={`${group.title}-${item.href}`}
                 href={item.href}

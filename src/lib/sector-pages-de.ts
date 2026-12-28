@@ -325,8 +325,8 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
       "technische Lösung ohne nachgewiesene Wirksamkeit"
     ],
     relatedServices: [
-      { title: "Lärmmessung und Lärmstudien", href: "/sluzby/mereni-hluku" },
-      { title: "Lärmstudien", href: "/sluzby/hlukove-studie" },
+      { title: "Schallprognose vor der Montage", href: "/sluzby/hlukove-studie", description: "Anhand des Lageplans und der Gerätedaten berechnen wir die Schallpegel an den benachbarten Wohnhäusern." },
+      { title: "Schallmessung nach Inbetriebnahme", href: "/sluzby/mereni-hluku", description: "Wir messen die Geräusche des Außengeräts oder der Lüftungsanlage im Betrieb." },
       { title: "Kontakt", href: "/kontakt" }
     ],
     faq: [

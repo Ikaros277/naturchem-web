@@ -25,8 +25,6 @@ export type HeaderClientProps = {
   labels: HeaderLabels;
   vibrationInquiry: HeaderNavLink;
   experienceMegaGroups: readonly ExperienceHeaderMegaGroup[];
-  salesNavLink: HeaderNavLink;
-  careerNavLink?: HeaderNavLink;
   serviceMegaGroups: readonly ServiceHeaderMegaGroup[];
   oNasMegaGroups: readonly ONasHeaderMegaGroup[];
 };

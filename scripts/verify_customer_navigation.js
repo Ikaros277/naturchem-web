@@ -132,7 +132,7 @@ async function main() {
       const links = [...content.matchAll(/<a\b[^>]*href="([^"]+)"/g)];
       assert.ok(links.some(match => match[1] === target), "Missing contextual link: " + page + " → " + target);
     }
-    assert.ok([...home.matchAll(/<a\b[^>]*href="\/kariera\/"[^>]*>Kariéra<\/a>/g)].length >= 2, "Career has a direct Czech header and footer link");
+    assert.match(home.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] ?? "", /<a\b[^>]*href="\/kariera\/"[^>]*>Kariéra<\/a>/, "Keep a crawlable career link outside the About menu");
     const career = fs.readFileSync(path.join(app, "cs", "kariera.html"), "utf8");
     assert.match(career, /<h1 id="kariera-heading">Volné pracovní pozice<\/h1>/);
     assert.doesNotMatch(career, /NATURCHEMu/i, "Keep the career headings and metadata in a natural Czech voice");

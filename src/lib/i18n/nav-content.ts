@@ -135,7 +135,8 @@ export function getFooterNav(locale: Locale) {
     { href: "/sluzby/pracovni-prostredi", label: serviceLabels.workplace },
     { href: "/sluzby/rozptylove-studie", label: serviceLabels.dispersion },
     { href: "/autorizovana-osoba-mereni-emisi", label: serviceLabels.authorizedEmissions },
-    { href: "/mereni-prasnosti", label: serviceLabels.dust }
+    { href: "/mereni-prasnosti", label: serviceLabels.dust },
+    getSalesNavLink(locale)
   ];
 
   const footerContactPageLink: FooterLink = {
@@ -173,9 +174,9 @@ export function getHeaderMainNav(locale: Locale) {
 }
 
 const salesNavLabels: Record<Locale, string> = {
-  cs: "Měřicí technika",
-  en: "Measuring equipment",
-  de: "Messtechnik"
+  cs: "Prodej měřicí techniky",
+  en: "Equipment sales",
+  de: "Verkauf von Messtechnik"
 };
 
 const salesNavHref = "/prodej";

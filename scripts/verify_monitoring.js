@@ -10,6 +10,26 @@ const lib = require("./lib/monitoring");
 
 const root = path.join(__dirname, "..");
 
+// Service position report: count only primary queries, never add page impressions.
+{
+  const { summarize, report } = require("./inspect_service_queries");
+  const services = require("../monitoring/service-queries-cs.json");
+  const phrases = Object.values(services).flat().map(q => q.toLocaleLowerCase("cs"));
+  assert.equal(phrases.length, new Set(phrases).size);
+  assert.ok(phrases.every(q => /^[\p{L}\d -]+$/u.test(q)), "Use plain queries only");
+  assert.deepStrictEqual(Object.keys(services).sort(),
+    fs.readdirSync(path.join(root, "src/app/[locale]/sluzby"), {withFileTypes: true})
+      .filter(entry => entry.isDirectory() && !entry.name.startsWith("[")).map(entry => entry.name).sort());
+  const row = (keys, position) => ({ keys, impressions: 9, clicks: 1, position });
+  const now = [row(["hluková studie"], 10), row(["Autorizované měření emisí"], 10.1), row(["hluková studie cena"], 4),
+    row(["měření hluku české budějovice"], 2), row(["naturchem hluková studie"], 1)];
+  assert.deepStrictEqual(summarize(now).counts, { top10: 1, outside: 1, missing: 25 });
+  const text = report({ before: [], now, devices: [row(["hluková studie", "MOBILE"], 8)],
+    pages: [row(["hluková studie", "https://www.naturchem.cz/sluzby/hlukove-studie/?test=omitted"], 11)] });
+  assert.ok(text.includes("M 1/9/8.0* PC —") && text.includes("✓ /sluzby/hlukove-studie/"));
+  assert.ok(text.includes("Místní dotaz měření hluku české budějovice") && !text.includes("omitted"));
+}
+
 // --- HTML facts and technical issues
 const html = `<!doctype html><html><head>
 <title>Autorizované měření emisí stacionárních zdrojů | NATURCHEM</title>

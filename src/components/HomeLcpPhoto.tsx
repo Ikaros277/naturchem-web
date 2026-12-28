@@ -9,15 +9,15 @@ type Props = {
  * Statický hero obrázek pro LCP — responzivní picture bez /_next/image v kritické cestě.
  */
 export function HomeLcpPhoto({ theme }: Props) {
-  const { src, avifSrc, mobileSrc, mobileAvifSrc } = getHeroLcpSources(theme);
+  const { src, avifSrc } = getHeroLcpSources(theme);
   const { position = "center center" } = getHeroImageConfig(theme);
   const photo = getAuthenticPhoto(theme);
 
   return (
     <picture>
-      {mobileAvifSrc ? <source media="(max-width: 767px)" srcSet={mobileAvifSrc} type="image/avif" /> : null}
+      {/* On small screens the three illustrated choices replace the decorative photo. */}
+      <source media="(max-width: 767px)" srcSet="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" />
       {avifSrc ? <source srcSet={avifSrc} type="image/avif" /> : null}
-      <source media="(max-width: 767px)" srcSet={mobileSrc} type="image/webp" />
       <img
         src={src}
         alt=""

@@ -990,7 +990,7 @@ export const seoLandings: SeoLanding[] = [
       "Ověřte si autorizaci společnosti NATURCHEM v registru MŽP a rozsah akreditovaných metod. Podle popisu zdroje a povolení upřesníme, co a kde změřit.",
     h1: "Jak ověřit autorizaci k měření emisí",
     intro:
-      "Jednorázové měření emisí smí podle zákona provádět jen autorizovaná osoba. Změříme emise z kotelen, lakoven, sušáren i dalších zdrojů a pomůžeme s oznámením v ISPOP.",
+      "V registru MŽP najdete rozsah naší autorizace. V příloze osvědčení o akreditaci si můžete ověřit jednotlivé metody měření. Pokud potřebujete termín, pošlete nám typ zdroje a místo provozu.",
     sections: [
       {
         heading: "Kdo smí emise měřit",
@@ -1022,8 +1022,8 @@ export const seoLandings: SeoLanding[] = [
     relatedLinks: [
       {
         href: "/sluzby/mereni-emisi",
-        label: "Měření emisí podle typu zdroje",
-        description: "Rozsah měření, podklady, výstupy a příklady provozů."
+        label: "Autorizované měření emisí pro Váš zdroj",
+        description: "Vyberte kotelnu, lakovnu nebo jiný provoz a pošlete nám podklady pro nabídku."
       },
       {
         href: "/poradna/priprava-na-mereni-emisi",

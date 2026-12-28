@@ -44,6 +44,23 @@ function DetailList({ items }: { items: string[] }) {
   return <ul>{items.map(item => <li key={item}><InlineEmphasis text={item} /></li>)}</ul>;
 }
 
+// Keep the approved introduction as the single source for visible text and schema.
+const workplaceFactors = new Map([
+  ["hluk", "/sluzby/mereni-hluku/"],
+  ["vibrace", "/sluzby/mereni-vibraci/"],
+  ["prach", "/mereni-prasnosti/"],
+  ["mikroklima", "/sluzby/mereni-mikroklimatu/"],
+  ["osvětlení", "/sluzby/mereni-osvetleni/"],
+]);
+
+function WorkplaceIntro({ text }: { text: string }) {
+  return text.split(/(\*\*.+?\*\*|\p{L}+)/gu).map((part, index) => {
+    const target = workplaceFactors.get(part);
+    if (target) return <a key={index} href={target}>{part}</a>;
+    return part.startsWith("**") ? <InlineEmphasis key={index} text={part} /> : part;
+  });
+}
+
 const alternativeAssignments: Record<string, [string, string, string]> = {
   "sluzby/technicke-prilohy": ["Porovnáváte několik variant projektu?", "/sluzby/modelove-vypocty", "Modelové výpočty hluku a rozptylu"],
   "sluzby/hlukove-studie": ["Další možnosti:", "/sluzby/akusticke-posudky", "akustický posudek uvnitř budovy"],
@@ -56,7 +73,13 @@ const alternativeAssignments: Record<string, [string, string, string]> = {
   "sluzby/eia-oznameni-zameru": ["Oznámení už má svého zpracovatele?", "/sluzby/technicke-prilohy", "Jednotlivé přílohy k projektu a EIA"],
   "sluzby/zjistovaci-rizeni-eia": ["Potřebujete zpracovat celé oznámení?", "/sluzby/eia-oznameni-zameru", "Oznámení záměru EIA"],
   "sluzby/ispop": ["Připravujete roční hlášení za zdroje ovzduší?", "/ispop-rocni-hlaseni-emise", "Roční hlášení emisí"],
-  "sluzby/mereni-mikroklimatu": ["Práce u pece nebo v chladu", "/sluzby/mereni-tepelna-chladova-zatez", "Tepelná a chladová zátěž"]
+  "sluzby/mereni-mikroklimatu": ["Práce u pece nebo v chladu", "/sluzby/mereni-tepelna-chladova-zatez", "Tepelná a chladová zátěž"],
+  "sluzby/akusticke-posudky": ["Hluk z plánované strojovny u okolních domů", "/sluzby/hlukove-studie", "Hluková studie pro venkovní prostor"],
+  "sluzby/modelove-vypocty": ["Potřebujete přílohu k projektu?", "/sluzby/technicke-prilohy", "Technické přílohy pro projektanty"],
+  "sluzby/imisni-dopady": ["Zadáváte posouzení pouze pro ovzduší?", "/sluzby/rozptylove-studie", "Samostatná rozptylová studie"],
+  "sluzby/provozni-rady": ["Měníte také technologii zdroje?", "/sluzby/povoleni-provozu", "Změna povolení provozu"],
+  "sluzby/eia-posudky-poradenstvi": ["Potřebujete jen oznámení záměru?", "/sluzby/eia-oznameni-zameru", "Zpracování oznámení EIA"],
+
 };
 
 /** Shared server-rendered layout with an explicit, service-specific presentation option. */
@@ -104,7 +127,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             ]} />
             <p className={styles.eyebrow} data-service-coverage="CZ">{ui.coverage[category ?? "docs"]}</p>
             <h1 id="service-title" className={content.title.length > 38 ? styles.longTitle : undefined}>{content.title}</h1>
-            <p className={styles.lead}><InlineEmphasis text={content.intro} /></p>
+            <p className={styles.lead}>{workplace ? <WorkplaceIntro text={content.intro} /> : <InlineEmphasis text={content.intro} />}</p>
             <div className={styles.heroActions}>
               <a className={`button ${styles.inquiry}`} href={contactHref}>
                 <span>{contactLabel}<small>{ui.response}</small></span><span aria-hidden="true">↗</span>
@@ -120,7 +143,14 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
       </section>
       <div className={styles.credentials}>
         <div className={`container ${styles.credentialInner}`}>
-          <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? labLabel : company.name}</span></p>
+          {category === "studies" && (evidence || content.outputs[0]) ? (
+            <p className={styles.studyProof}>
+              <ServiceIcon icon="process-vystup" variant="plain" size={24} />
+              {evidence
+                ? <a href="#ukazka-realizace">Naše realizace: {evidence.title}</a>
+                : <span>{copy.outputsHeading}: <InlineEmphasis text={content.outputs[0]} /></span>}
+            </p>
+          ) : <p><span className={styles.seal} aria-hidden="true">✓</span><span>{category === "measurement" ? labLabel : company.name}</span></p>}
           {vibration
             ? <a href={href("/akreditace-autorizace-dokumenty#mereni-vibraci")}>{copy.vibrationScopeLink}</a>
             : <a href={href("/akreditace-autorizace-dokumenty")}>{copy.accreditationLink}</a>}
@@ -162,6 +192,19 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 </div>
               </div>)}
             </div>
+            {locale === "cs" && content.slug === "sluzby/vypocty-osvetleni" && (
+              <details className={styles.lightingExample}>
+                <summary>Modelový příklad: vyšší regály ve skladové hale</summary>
+                <p>Ve skladu se mají zvýšit regály. Projektant potřebuje vědět, zda mohou svítidla zůstat na původních místech.</p>
+                <dl>
+                  <dt>Původní poloha svítidel</dt>
+                  <dd>Do půdorysu s novými regály vyznačíme osvětlenost v uličkách a na místech, kde pracovníci čtou štítky.</dd>
+                  <dt>Přesun svítidel nad uličky</dt>
+                  <dd>U stejných regálů porovnáme druhé rozmístění svítidel. V obou variantách hodnotíme stejná pracovní místa.</dd>
+                </dl>
+                <p>Ze dvou výkresů a průvodní zprávy projektant pozná, kterým místům přesun pomůže a kde připadá v úvahu místní přisvětlení.</p>
+              </details>
+            )}
             {alternative && <p className={styles.situations}>
               <strong>{alternative[0]}</strong><a href={href(alternative[1])}>{alternative[2]}</a>
               {content.slug === "sluzby/hlukove-studie" && <> nebo <a href={href("/sluzby/mereni-hluku")}>měření současného stavu</a></>}
@@ -176,11 +219,10 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
             {locale === "cs" && ["sluzby/chemicke-latky", "sluzby/mereni-diisokyanatu"].includes(content.slug) &&
               <p className={styles.situations}>
                 <strong>Další služby pro práci s chemikáliemi</strong>
-                <a href={href("/sluzby/bezpecnostni-listy")}>Bezpečnostní listy</a>, <a href={href("/sluzby/skoleni-chemicke-legislativy")}>školení pracovníků</a>
-                {content.slug === "sluzby/chemicke-latky" && <>, <a href={href("/sluzby/pracovni-prostredi")}>měření expozice při práci</a></>}
+                <a href={href("/sluzby/bezpecnostni-listy")}>Bezpečnostní listy</a>, <a href={href("/sluzby/skoleni-chemicke-legislativy")}>školení pracovníků</a>, <a href={href("/sluzby/pracovni-prostredi")}>měření expozice při práci</a>
               </p>}
           </div>}
-          {evidence && !editorialEmissions ? <aside className={styles.evidence} aria-label="Ukázka realizace" data-service-evidence>
+          {evidence && !editorialEmissions ? <aside id="ukazka-realizace" className={styles.evidence} aria-label="Ukázka realizace" data-service-evidence>
               {evidencePhoto && evidenceSources ? <figure className={styles.evidenceFigure} data-service-reference-photo={evidencePhoto.exampleId}>
                 <picture>
                   <source type="image/avif" srcSet={evidenceSources.avifSrcSet} sizes="(max-width: 720px) calc(100vw - 84px), (max-width: 1100px) 44vw, 560px" />

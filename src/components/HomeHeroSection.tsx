@@ -24,23 +24,13 @@ export function HomeHeroSection({ title, lead, theme, ariaLabel, locale, credent
     en: ["Check my obligations", "Interactive guide"],
     de: ["Pflichten prüfen", "Interaktiver Leitfaden"]
   }[locale];
-  const { src, avifSrc, mobileAvifSrc } = getHeroLcpSources(theme);
-  if (avifSrc && mobileAvifSrc) {
-    preload(mobileAvifSrc, {
-      as: "image",
-      type: "image/avif",
-      fetchPriority: "high",
-      media: "(max-width: 767px)"
-    });
-    preload(avifSrc, {
-      as: "image",
-      type: "image/avif",
-      fetchPriority: "high",
-      media: "(min-width: 768px)"
-    });
-  } else {
-    preload(src, { as: "image", fetchPriority: "high" });
-  }
+  const { src, avifSrc } = getHeroLcpSources(theme);
+  preload(avifSrc || src, {
+    as: "image",
+    type: avifSrc ? "image/avif" : "image/webp",
+    fetchPriority: "high",
+    media: "(min-width: 768px)"
+  });
 
   return (
     <HomeHeroShell

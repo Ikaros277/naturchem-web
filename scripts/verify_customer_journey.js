@@ -85,8 +85,16 @@ async function main() {
   assert.ok(section.includes("<MobileServiceMegaGroups") && section.includes(" topLevel"));
   assert.ok(!section.includes("<details"), "No redundant service disclosure around the three categories");
   assert.ok(header.includes('href="/reference"'), "Direct, understandable reference destination");
-  const mobile = header.slice(header.indexOf("const mobileMenu"), header.indexOf('className="container nav"'));
-  assert.ok(mobile.indexOf('href={salesNavLink.href}') > mobile.indexOf('href={kontaktNav.href}'), "Equipment is retained as a secondary path");
+  const { getONasMegaGroups } = load(path.join(root, "src/lib/i18n/o-nas-megamenu.ts"));
+  assert.match(header, /<MobileONasMegaGroups groups=\{oNasMegaGroups\}/);
+  assert.match(header, /<ONasMegaMenu labels=\{t\} oNasMegaGroups=\{oNasMegaGroups\}/);
+  for (const language of ["cs", "en", "de"]) {
+    const groups = await getONasMegaGroups(language);
+    for (const [section, target] of [["spolecnost", "/kariera"], ["odbornost", "/prodej"]]) {
+      const links = groups.find(group => group.id === section).links;
+      assert.equal(links.filter(link => link.href === target && link.label).length, 1, language + ": retain secondary path " + target);
+    }
+  }
   console.log("PASS customer journey: complete immutable catalog, native anchors and priorities in 3 locales, precise article next steps and VZV prefill, 2 content-preserving service pilots, one mobile category level and secondary equipment path; no network");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

@@ -163,19 +163,6 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
   return (
     <section className="section section-surface accordion-index-surface service-groups-accordion">
       <div className="container service-groups-accordion-inner">
-        {catalog.situations.length ? <section className="service-catalog-situations" aria-labelledby="service-situations-heading">
-          <h2 id="service-situations-heading">{copy.situations}</h2>
-          <div>{catalog.situations.map(item => <a key={item.href} href={localizeHref(item.href, locale)}>
-            <div className="service-situation-visual"><ServiceCardThumb href={item.href} alt="" sizes="(max-width: 767px) 112px, 240px" /></div>
-            <ServiceIcon href={item.href} size={26} />
-            <span className="service-situation-copy">
-              <strong>{item.title}</strong>
-              <small className="service-situation-description">{item.text}</small>
-              <small className="service-situation-short">{copy.shortDescriptions[item.href] ?? item.text}</small>
-            </span>
-            <span className="service-situation-arrow" aria-hidden="true">→</span>
-          </a>)}</div>
-        </section> : null}
         <nav className="service-category-nav" aria-label={navigation.label}>
           {primaryCategories.map((category, categoryIndex) => {
             const categoryGroups = groups.filter(group =>
@@ -206,10 +193,23 @@ export function ServiceGroupsIndex({ groups, locale }: Props) {
             </div>;
           })}
         </nav>
+        {catalog.situations.length ? <section className="service-catalog-situations" aria-labelledby="service-situations-heading">
+          <h2 id="service-situations-heading">{copy.situations}</h2>
+          <div>{catalog.situations.map(item => <a key={item.href} href={localizeHref(item.href, locale)}>
+            <div className="service-situation-visual"><ServiceCardThumb href={item.href} alt="" sizes="(max-width: 767px) 112px, 240px" /></div>
+            <ServiceIcon href={item.href} size={26} />
+            <span className="service-situation-copy">
+              <strong>{item.title}</strong>
+              <small className="service-situation-description">{item.text}</small>
+              <small className="service-situation-short">{copy.shortDescriptions[item.href] ?? item.text}</small>
+            </span>
+            <span className="service-situation-arrow" aria-hidden="true">→</span>
+          </a>)}</div>
+        </section> : null}
         {locale === "cs" ? <div data-catalog-help="">
           <a href={localizeHref("/nastroje/pruvodce", locale)}>Pomoc s výběrem služby</a>
           <a href={localizeHref("/provozy-a-technologie", locale)}>Výběr podle provozu</a>
-          <a href={localizeHref("/sluzby/eia-posudky-poradenstvi", locale)}>Více podkladů pro jeden záměr</a>
+          <a href={localizeHref("/sluzby/eia-posudky-poradenstvi", locale)}>Studie a povolení pro jeden záměr</a>
         </div> : null}
         {catalog.groups.map((group) => {
           const ariaVerb = ariaVerbs[group.id] ?? group.title;

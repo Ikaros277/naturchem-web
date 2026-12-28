@@ -325,8 +325,8 @@ export const sectorPagesEn: Record<string, SectorPageData> = {
       "technical solution without verified effectiveness"
     ],
     relatedServices: [
-      { title: "Noise measurement and noise studies", href: "/sluzby/mereni-hluku" },
-      { title: "Noise studies", href: "/sluzby/hlukove-studie" },
+      { title: "Noise study before installation", href: "/sluzby/hlukove-studie", description: "We use the site plan and equipment data to predict noise levels at nearby homes." },
+      { title: "Noise measurement after start-up", href: "/sluzby/mereni-hluku", description: "We measure the noise from the outdoor unit or ventilation system while it is running." },
       { title: "Contact", href: "/kontakt" }
     ],
     faq: [

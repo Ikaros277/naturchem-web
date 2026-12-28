@@ -98,16 +98,18 @@
 .heroMedia picture { display: block; width: 100%; height: 100%; }
 .heroMedia img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .photoCaption { position: absolute; inset: auto 0 0; margin: 0; padding: 30px 22px 14px; background: linear-gradient(transparent, #102b3bef 76%); color: #fff; font-size: 13px; font-weight: 550; line-height: 1.4; }
+.offerFlow { display: contents; }
 .stats { border-bottom: 1px solid var(--home-line); background: #f1f6f4; }
 .statsGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-block: 24px; gap: 22px; }
 .stat { min-width: 0; padding-left: 22px; border-left: 1px solid #b9cec5; contain: layout style; }
 .stat:first-child { padding-left: 0; border-left: 0; }
 .stat :global(.stat-value) { display: inline-grid; font-size: clamp(27px, 2.5vw, 36px); color: #155541; font-weight: 750; line-height: 1.2; letter-spacing: -.035em; }
 .statLabel { display: block; color: #35584b; font-size: 15px; line-height: 1.4; margin-top: 5px; }
-.clients { padding-block: 18px; display: flex; align-items: center; gap: 28px; border-bottom: 1px solid var(--home-line); }
+.clients { text-decoration: none; padding-block: 18px; display: flex; align-items: center; gap: 28px; border-bottom: 1px solid var(--home-line); }
 .clientsLabel { color: var(--home-muted); flex: 0 0 145px; font-size: 14px; line-height: 1.4; }
+.clients:is(:hover, :focus-visible) .clientsLabel { color: var(--home-green); text-decoration: underline; text-underline-offset: 3px; }
 .clientLogos { flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center; gap: 24px; }
-.clientLogos a { min-height: 48px; display: grid; place-items: center; }
+.clientLogos > span { min-height: 48px; display: grid; place-items: center; }
 .clientLogos img { width: 100%; max-width: 100px; height: 32px; object-fit: contain; }
 .servicesGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 0; padding: 0; list-style: none; }
 .servicesGrid li { min-width: 0; }
@@ -310,13 +312,15 @@
   .sectionHeader { flex-wrap: wrap; gap: 4px 16px; margin-bottom: 20px; }
   .sectionHeader h2 { font-size: 28px; flex: 1 1 100%; }
   .heroGrid {
-    grid-template: "intro" auto "situations" auto "media" auto / minmax(0, 1fr);
+    grid-template: "intro" auto "situations" auto / minmax(0, 1fr);
     gap: 14px; padding-block: 14px 16px;
   }
   .hero h1 { font-size: clamp(28px, 8vw, 36px); line-height: 1.09; margin: 8px 0 10px; }
   .heroLead { font-size: 16px; line-height: 1.44; }
   .credential { font-size: 13px; min-height: 36px; }
-  .heroMedia { min-height: 0; height: clamp(106px, 30vw, 156px); clip-path: none; }
+  .heroMedia { display: none; }
+  .offerFlow { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .stats { order: 1; }
   .photoCaption { padding: 24px 14px 12px; font-size: 12px; }
   .statsGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-block: 14px; }
   .stat, .stat:first-child { padding-left: 12px; border-left: 2px solid #b9cec5; }
@@ -326,7 +330,7 @@
   .clientsLabel { flex: 1 1 100%; font-size: 13px; }
   .clientLogos { gap: 9px; }
   .clientLogos img { height: 25px; max-width: 76px; }
-  .clientLogos a { min-height: 40px; }
+  .clientLogos > span { min-height: 40px; }
   .offerHeader { gap: 12px; margin-bottom: 14px; }
   .offerHeader h2 { display: block; font-size: clamp(22px, 7vw, 28px); }
   .offerHeader .textLink { font-size: 15px; }

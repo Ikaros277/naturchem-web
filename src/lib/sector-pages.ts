@@ -5,7 +5,7 @@ export type SectorDetailPageData = {
   slug: string;
   intro: string;
   typicalProblems: (string | { before: string; label: string; href: string })[];
-  relatedServices: { title: string; href: string }[];
+  relatedServices: { title: string; href: string; description?: string }[];
   docs: string[];
   process: string[];
   outputs: string[];
@@ -359,8 +359,8 @@ export const sectorPages: Record<string, SectorPageData> = {
       "technické řešení bez ověření účinnosti"
     ],
     relatedServices: [
-      { title: "Měření hluku a hlukové studie", href: "/sluzby/mereni-hluku" },
-      { title: "Hlukové studie", href: "/sluzby/hlukove-studie" },
+      { title: "Hluková studie před montáží", href: "/sluzby/hlukove-studie", description: "Z výkresu a technických údajů spočítáme, jaký hluk se dostane k okolním domům." },
+      { title: "Měření hluku po spuštění", href: "/sluzby/mereni-hluku", description: "Změříme hluk venkovní jednotky nebo vzduchotechniky přímo za provozu." },
       { title: "Kontakt", href: "/kontakt" }
     ],
     faq: [

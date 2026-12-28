@@ -10,7 +10,7 @@ export const pcfElettronicaBrand: SalesBrand = {
   website: "https://www.pcfelettronica.it/",
   logoSrc: "/graphics/brands/pcf-elettronica.png",
   heroTheme: "prodej-pcf-elettronica",
-  tagline: "Analytické přístroje pro VOC, THC a měření emisí",
+  tagline: "Analyzátory FID a další přístroje pro měření VOC, THC a emisí",
   introParagraphs: [
     "Italský výrobce PCF Elettronica S.r.l. vyvíjí a vyrábí analyzátory a monitory organických látek ve vzduchu již od roku 1985. Přístroje využívají detektory FID, PID a TCD a jsou určeny pro laboratoře, emisní měření i průmyslové provozy.",
     "V nabídce najdete stacionární analyzátory kvality ovzduší, emisní monitory, přenosné FID přístroje s ohřátým odběrem, procesní GC analyzátory a kompletní příslušenství — sondy, ohřáté linky, generátory nulového vzduchu a kalibrátory.",

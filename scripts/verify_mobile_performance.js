@@ -56,7 +56,12 @@ if (process.argv.includes("--rendered")) {
     assert.ok(main.includes('href="' + prefix + '/pro-stavebni-firmy/"'));
     assert.ok(main.split('data-b2b-role="project_public_sector"')[1]?.split("</li>")[0]
       .includes('href="' + prefix + '/sluzby/technicke-prilohy/"'), locale + ": specialist project reports");
-    assert.ok(html.includes('href="' + prefix + '/prodej/"'), locale + ": preserve a static link to equipment");
+    const header = html.match(/<header\b[^>]*>[\s\S]*?<\/header>/)?.[0] ?? "";
+    for (const slug of ["prodej", "kariera"]) {
+      const link = 'href="' + prefix + '/' + slug + '/"';
+      assert.equal(header.split(link).length - 1, 1, locale + ": one direct header link to " + slug);
+      assert.ok(html.slice(html.indexOf("<footer")).includes(link), locale + ": keep footer link to " + slug);
+    }
     const allServices = 'href="' + prefix + '/sluzby/"';
     assert.ok(catalogIndex > 0 && catalog.indexOf(allServices) >= 0 && catalog.indexOf(allServices) < catalog.indexOf('data-service-placement="home_service_index"'), "Place the catalogue link next to the services title");
     assert.equal(catalog.split(allServices).length - 1, 1, "Only one catalogue link in the section");
@@ -65,7 +70,6 @@ if (process.argv.includes("--rendered")) {
     }
     assert.equal(html.includes('href="/nastroje/pruvodce/"'), locale === "cs");
     const intro = html.split("<h1>")[1].split('data-service-placement="home_situation_paths"')[0];
-    const header = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "";
     const inquiry = 'href="' + prefix + '/kontakt/#poptavkovy-formular"';
     assert.equal(header.split(inquiry).length - 1, 1, locale + ": keep one inquiry in the header");
     assert.deepEqual([...intro.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(m => m[1]), [prefix + "/nastroje/pruvodce/"], locale + ": only the guide below the homepage introduction");

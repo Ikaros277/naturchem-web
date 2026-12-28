@@ -88,11 +88,13 @@ async function main() {
   const { getONasMegaGroups } = load(path.join(root, "src/lib/i18n/o-nas-megamenu.ts"));
   assert.match(header, /<MobileONasMegaGroups groups=\{oNasMegaGroups\}/);
   assert.match(header, /<ONasMegaMenu labels=\{t\} oNasMegaGroups=\{oNasMegaGroups\}/);
+  assert.match(header, /<nav className="nav-mobile-nav"[^>]*>(?:(?!<\/nav>)[\s\S])*\{directLinks\(true\)\}/);
+  assert.match(header, /<nav className="nav-links nav-desktop"(?:(?!<\/nav>)[\s\S])*\{directLinks\(\)\}/);
   for (const language of ["cs", "en", "de"]) {
     const groups = await getONasMegaGroups(language);
-    for (const [section, target] of [["spolecnost", "/kariera"], ["odbornost", "/prodej"]]) {
-      const links = groups.find(group => group.id === section).links;
-      assert.equal(links.filter(link => link.href === target && link.label).length, 1, language + ": retain secondary path " + target);
+    for (const target of ["/kariera", "/prodej"]) {
+      assert.ok(!groups.some(group => group.links.some(link => link.href === target)),
+        language + ": avoid duplicating a direct navigation link in About: " + target);
     }
   }
   console.log("PASS customer journey: complete immutable catalog, native anchors and priorities in 3 locales, precise article next steps and VZV prefill, 2 content-preserving service pilots, one mobile category level and secondary equipment path; no network");

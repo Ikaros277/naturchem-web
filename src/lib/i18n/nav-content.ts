@@ -176,7 +176,7 @@ export function getHeaderMainNav(locale: Locale) {
 const salesNavLabels: Record<Locale, string> = {
   cs: "Prodej měřicí techniky",
   en: "Equipment sales",
-  de: "Verkauf von Messtechnik"
+  de: "Geräteverkauf"
 };
 
 const salesNavHref = "/prodej";

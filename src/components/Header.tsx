@@ -1,6 +1,8 @@
 import { HeaderClient } from "@/components/HeaderClient";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { getMessages } from "@/lib/i18n/get-messages";
+import { getSalesNavLink } from "@/lib/i18n/nav-content";
+import { careerNavLink } from "@/lib/careers";
 import { getExperienceMegaGroups } from "@/lib/i18n/experience-megamenu";
 import { getONasMegaGroups } from "@/lib/i18n/o-nas-megamenu";
 import { getServiceMegaGroups } from "@/lib/i18n/service-megamenu";
@@ -60,6 +62,8 @@ export async function Header({ locale }: Props) {
         labels={t}
         enquiries={enquiries}
         vibrationInquiry={{ href: contactUrl(vibration.value), label: vibration.label }}
+        salesLink={getSalesNavLink(locale)}
+        careersLink={careerNavLink(locale)}
         experienceMegaGroups={experienceMegaGroups}
         serviceMegaGroups={serviceMegaGroups}
         oNasMegaGroups={oNasMegaGroups}

@@ -46,7 +46,7 @@ export const salesContentEn: SalesContent = {
       website: "https://www.pcfelettronica.it/",
       logoSrc: "/graphics/brands/pcf-elettronica.png",
       heroTheme: "prodej-pcf-elettronica",
-      tagline: "Analytical instruments for VOC, THC and emission monitoring",
+      tagline: "FID analysers and other instruments for VOC, THC and emissions monitoring",
       introParagraphs: [
         "Italian manufacturer PCF Elettronica S.r.l. has developed and built analyzers and monitors for organic compounds in air since 1985. Instruments use FID, PID and TCD detectors for laboratories, emission monitoring and industrial plants.",
         "The range includes stationary air quality analyzers, emission monitors, portable heated FID units, process GC analyzers and full accessories — probes, heated lines, zero-air generators and calibrators.",

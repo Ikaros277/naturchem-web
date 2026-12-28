@@ -78,6 +78,8 @@ export function HeaderClient({
   vibrationInquiry,
   enquiries,
   experienceMegaGroups,
+  salesLink,
+  careersLink,
   serviceMegaGroups,
   oNasMegaGroups
 }: HeaderClientProps) {
@@ -187,6 +189,34 @@ export function HeaderClient({
     mobileToggleRef.current?.focus();
   };
 
+  const currentPath = pathname.replace(/\/$/, "");
+  const directLinks = (mobile = false) => (
+    <div className="nav-direct-links">
+      <LocaleLink
+        href={salesLink.href}
+        aria-current={currentPath === salesLink.href ? "page" : undefined}
+        onClick={mobile ? closeMenu : undefined}
+      >
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="14" rx="2" />
+          <path d="M5 11h3l2-4 3 8 2-4h4M8 21h8" />
+        </svg>
+        {salesLink.label}
+      </LocaleLink>
+      <LocaleLink
+        href={careersLink.href}
+        aria-current={currentPath === careersLink.href ? "page" : undefined}
+        onClick={mobile ? closeMenu : undefined}
+      >
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <rect x="2" y="7" width="20" height="14" rx="2" />
+          <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12l10 2 10-2M12 13v3" />
+        </svg>
+        {careersLink.label}
+      </LocaleLink>
+    </div>
+  );
+
   const mobileMenu =
     mounted && menuOpen
       ? createPortal(
@@ -223,6 +253,7 @@ export function HeaderClient({
                     {t.servicesOverview}
                   </LocaleLink>
                 </section>
+                {directLinks(true)}
                 <details className="nav-mobile-details">
                   <summary>
                     <MobileNavSummaryRow>{t.experience}</MobileNavSummaryRow>
@@ -372,6 +403,7 @@ export function HeaderClient({
               ) : null}
             </div>
             <LocaleLink href={kontaktNav.href}>{t.contact}</LocaleLink>
+            {directLinks()}
           </nav>
 
           <HeaderInquiryCta className="button nav-cta-main" labels={t} pathname={pathname} enquiries={enquiries} vibrationInquiry={vibrationInquiry} />

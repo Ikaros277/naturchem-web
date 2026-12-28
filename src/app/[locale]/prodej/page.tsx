@@ -1,237 +1,123 @@
 import "@/app/sales.generated.css";
+import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { StaticContentImage } from "@/components/StaticContentImage";
+import { getPcfCategoryImageSrc } from "@/lib/sales-category-images";
+import { contactCategoryUrl } from "@/lib/contact-url";
+import { equipment, equipmentGroups } from "@/lib/i18n/equipment";
+import { guides, guideLabels } from "@/lib/equipment-guides";
+import styles from "./equipment.module.css";
 import type { Metadata } from "next";
-
-
 
 import { PageCtaStrip } from "@/components/PageCtaStrip";
 
-import { PageHeroBand } from "@/components/PageHeroBand";
-
 import { JsonLd } from "@/components/Schema";
 
-import { SalesBrandsGrid } from "@/components/SalesBrandsGrid";
-
 import { WorkProcessTimeline } from "@/components/WorkProcessTimeline";
-
 import { getPageCtaPresets } from "@/lib/i18n/cta-i18n";
-
 import { getSalesContent } from "@/lib/i18n/content";
-
 import { getMessages } from "@/lib/i18n/get-messages";
-
 import { pageMetadata } from "@/lib/i18n/metadata-helpers";
-
 import { localizeHref } from "@/lib/i18n/navigation";
-
 import { isLocale, type Locale } from "@/lib/i18n/locales";
 
-import { formatSalesProductCount } from "@/lib/sales-i18n";
-
-import { getPageHeroTheme } from "@/lib/hero-images";
-
 import { getSalesInquiryStepIconKey } from "@/lib/service-icons";
-
 import { siteUrl } from "@/lib/site";
 
-
-
 type Props = {
-
   params: Promise<{ locale: string }>;
-
 };
 
-
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-
   const { locale: localeParam } = await params;
-
   const locale: Locale = isLocale(localeParam) ? localeParam : "cs";
-
-  const sales = await getSalesContent(locale);
-
+  const copy = equipment(locale);
   return pageMetadata({
-
     locale,
-
     path: "/prodej",
-
-    absoluteTitle: sales.hub.metaTitle,
-
-    description: sales.hub.metaDescription
-
+    absoluteTitle: copy.meta,
+    description: copy.lead
   });
-
 }
 
-
-
 export default async function ProdejPage({ params }: Props) {
-
   const { locale: localeParam } = await params;
-
   const locale: Locale = isLocale(localeParam) ? localeParam : "cs";
-
   const messages = await getMessages(locale);
-
   const sales = await getSalesContent(locale);
-
   const pageCtaPresets = getPageCtaPresets(locale);
-
   const link = (href: string) => localizeHref(href, locale);
-
-  const productCountLabel = (count: number) => formatSalesProductCount(count, messages.sales);
-
+  const copy = equipment(locale);
+  const base = "/prodej/pcf-elettronica/";
   const pageUrl = `${siteUrl}${link("/prodej")}/`.replace(/([^:]\/)\/+/g, "$1");
-
-  const showIntroSection =
-    sales.hub.introParagraphs.length > 0 ||
-    sales.hub.highlights.length > 0 ||
-    Boolean(sales.hub.distributorNote);
-
-
-
   const breadcrumbData = {
-
     "@context": "https://schema.org",
-
     "@type": "BreadcrumbList",
-
     itemListElement: [
-
-      { "@type": "ListItem", position: 1, name: messages.common.breadcrumbHome, item: `${siteUrl}${link("/")}/` },
-
+      { "@type": "ListItem", position: 1, name: messages.common.breadcrumbHome, item: `${siteUrl}${link("/")}` },
       { "@type": "ListItem", position: 2, name: messages.sales.breadcrumb, item: pageUrl }
-
     ]
-
   };
-
-
 
   const webPageData = {
-
     "@context": "https://schema.org",
-
     "@type": "WebPage",
-
-    name: sales.hub.schemaName,
-
+    name: copy.title,
     url: pageUrl,
-
-    description: sales.hub.metaDescription
-
+    description: copy.lead
   };
 
-
-
   return (
-
-    <main className="section premium-page sales-page">
-
+    <main className={`premium-page sales-page ${styles.store}`}>
       <JsonLd data={breadcrumbData} />
-
       <JsonLd data={webPageData} />
-
-      <PageHeroBand
-
-        locale={locale}
-
-        theme={getPageHeroTheme("/prodej")}
-
-        breadcrumbs={[
-
-          { name: messages.common.breadcrumbHome, href: link("/") },
-
-          { name: messages.sales.breadcrumb }
-
-        ]}
-
-      >
-
-        <header className="premium-page-hero page-hero--photo sales-hero">
-
-          <p className="eyebrow sales-eyebrow">{sales.hub.eyebrow}</p>
-
-          <h1>{sales.hub.pageTitle}</h1>
-
-          <p className="page-lead">{sales.hub.lead}</p>
-
-        </header>
-
-      </PageHeroBand>
-
-
-
-      <section
-        className="section section-surface sales-surface-section page-first-section page-below-fold"
-        aria-labelledby="sales-brands-heading"
-      >
-        <div className="content-block container">
-          <h2 id="sales-brands-heading">{sales.hub.brandsHeading}</h2>
-          <SalesBrandsGrid
-            brands={sales.brands}
-            locale={locale}
-            ctaLabel={messages.sales.brandCta}
-            productCountLabel={productCountLabel}
-          />
+      <section className={styles.hero}>
+        <div className={`container ${styles.split}`}>
+          <div>
+            <Breadcrumbs breadcrumbsAria={copy.label} items={[{ name: messages.common.breadcrumbHome, href: link("/") }, { name: copy.label }]} />
+            <p className={styles.kicker}>PCF Elettronica</p>
+            <h1>{copy.title}</h1>
+            <p className={styles.lead}>{copy.lead}</p>
+            <div className={styles.actions}>
+              <a className="button primary" href={link(contactCategoryUrl("pristroj", copy.brief))}>{copy.help}</a>
+              <a href={link(base + "portable-monitors")}>{copy.compare}</a>
+            </div>
+          </div>
+          <a className={styles.feature} href={link(base + "mod-2005-for-total-voc")}>
+            <StaticContentImage src="/graphics/pcf-elettronica/mod-2005-for-total-voc.jpg" alt="" priority
+              sizes="(max-width: 760px) 42vw, 390px" width={440} height={224} className="sales-product-figure-img" />
+            <span><strong>PCF 2005</strong>{copy.example}</span>
+          </a>
         </div>
       </section>
-
-      {showIntroSection ? (
-        <section className="section content-block container sales-intro-section">
-          <article className="sales-intro-panel">
-            {sales.hub.introHeading ? <h2>{sales.hub.introHeading}</h2> : null}
-            {sales.hub.introParagraphs.length > 0 ? (
-              <div className="sales-intro-copy">
-                {sales.hub.introParagraphs.map((paragraph) => (
-                  <p key={paragraph.slice(0, 48)}>{paragraph}</p>
-                ))}
-              </div>
-            ) : null}
-            {sales.hub.highlights.length > 0 ? (
-              <ul className="sales-feature-chips" aria-label={sales.hub.introHeading || undefined}>
-                {sales.hub.highlights.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            ) : null}
-            {sales.hub.distributorNote ? (
-              <p className="sales-distributor-note">{sales.hub.distributorNote}</p>
-            ) : null}
-          </article>
-        </section>
-      ) : null}
-
+      <section className={`container ${styles.range}`}>
+        <h2>{copy.categories}</h2>
+        <div className={styles.grid}>
+          {equipmentGroups.map((id, i) => <a key={id} href={link(base + id)}>
+            <StaticContentImage src={getPcfCategoryImageSrc(id)!} alt="" width={136} height={110}
+              className="sales-category-list-thumb-img" sizes="(max-width: 500px) 80px, 118px" />
+            <span><strong>{copy.groups[i][0]}</strong>{copy.groups[i][1]}</span>
+          </a>)}
+        </div>
+        <a className={styles.brand} href={link("/prodej/pcf-elettronica")}>{copy.brand}</a>
+      </section>
       <section
         className="section content-block container sales-cooperation-process"
         aria-labelledby="sales-cooperation-heading"
       >
-
-        <h2 id="sales-cooperation-heading">{sales.hub.cooperationHeading}</h2>
-
-        <p className="muted section-intro">{sales.hub.cooperationLead}</p>
-
+        <h2 id="sales-cooperation-heading">{copy.support}</h2>
         <WorkProcessTimeline
-
           steps={sales.hub.cooperationSteps}
-
           processAria={messages.common.cooperationProcess}
-
           iconForStep={getSalesInquiryStepIconKey}
-
         />
-
       </section>
 
-
-
+      <section className={`container ${styles.reading}`}>
+        <h2>{guideLabels[locale][0]}</h2>
+        <div>{guides.map(g => <a key={g.slug} href={link("/prodej/radce/" + g.slug)}>{g[locale].title}</a>)}</div>
+      </section>
       <PageCtaStrip {...pageCtaPresets.sales} className="container" />
-
     </main>
-
   );
-
 }
 

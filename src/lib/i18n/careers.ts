@@ -14,7 +14,7 @@ const english: CareerOpening[] = [
     requirements: [
       "An interest in measurement equipment and willingness to travel to industrial sites.",
       "Care in handling instruments and processing results.",
-      "Previous experience with measurements is an advantage."
+      "A category B driving licence is required. Graduates without experience are welcome."
     ],
     onboarding: {
       heading: "Training on site",
@@ -51,7 +51,7 @@ const german: CareerOpening[] = [
     requirements: [
       "Interesse an Messtechnik und Bereitschaft zu Außeneinsätzen.",
       "Sorgfalt im Umgang mit Messgeräten und bei der Auswertung.",
-      "Erfahrung mit Messungen ist von Vorteil."
+      "Führerschein der Klasse B erforderlich. Absolventen ohne Berufserfahrung sind willkommen."
     ],
     onboarding: {
       heading: "Einarbeitung vor Ort",

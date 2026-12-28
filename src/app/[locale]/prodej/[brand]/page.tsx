@@ -135,9 +135,9 @@ export default async function SalesBrandPage({ params }: Props) {
 
     itemListElement: [
 
-      { "@type": "ListItem", position: 1, name: messages.common.breadcrumbHome, item: `${siteUrl}${link("/")}/` },
+      { "@type": "ListItem", position: 1, name: messages.common.breadcrumbHome, item: `${siteUrl}${link("/")}` },
 
-      { "@type": "ListItem", position: 2, name: messages.sales.breadcrumb, item: `${siteUrl}${link("/prodej")}/` },
+      { "@type": "ListItem", position: 2, name: messages.sales.breadcrumb, item: `${siteUrl}${link("/prodej")}` },
 
       { "@type": "ListItem", position: 3, name: brand.name, item: pageUrl }
 
@@ -179,19 +179,7 @@ export default async function SalesBrandPage({ params }: Props) {
           {brand.legalName ? <p className="sales-brand-legal-name">{brand.legalName}</p> : null}
           <p className="page-lead">{brand.tagline}</p>
 
-          {brand.website ? (
-
-            <p className="btn-row sales-brand-website">
-
-              <a href={brand.website} className="button secondary" target="_blank" rel="noopener noreferrer">
-
-                {messages.sales.manufacturerWebsite}
-
-              </a>
-
-            </p>
-
-          ) : null}
+          <a className="button primary" href={pageCtaPresets.sales.primaryHref}>{pageCtaPresets.sales.primaryLabel}</a>
 
         </header>
 
@@ -222,6 +210,7 @@ export default async function SalesBrandPage({ params }: Props) {
 
           <div className="sales-brand-intro-copy">
 
+            {brand.website && <a className="why-proof-link" href={brand.website} rel="noopener noreferrer" target="_blank">{messages.sales.manufacturerWebsite}</a>}
             {brand.introParagraphs.map((paragraph: string) => (
 
               <p key={paragraph.slice(0, 48)}>{paragraph}</p>

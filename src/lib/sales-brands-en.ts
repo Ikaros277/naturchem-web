@@ -21,18 +21,9 @@ export const salesContentEn: SalesContent = {
     cooperationHeading: "How to inquire",
     cooperationLead: "Three steps from your inquiry to instrument delivery.",
     cooperationSteps: [
-      {
-        title: "Describe your need",
-        text: "State the parameter, standard, source type or attach an authority notice. A brief process description helps."
-      },
-      {
-        title: "We propose a solution",
-        text: "We recommend a suitable instrument, accessories and indicative lead time, then prepare a quote."
-      },
-      {
-        title: "Delivery and support",
-        text: "We coordinate delivery, commissioning and service contacts. Accredited measurements can be arranged if required."
-      }
+      { title: "Selection and demonstration", text: "Describe your application. We will select the equipment, arrange a demonstration and quote for the complete setup." },
+      { title: "Commissioning", text: "We commission the instrument and train your operators." },
+      { title: "Service and calibration", text: "We service the instruments and arrange calibration through a partner laboratory." }
     ],
     brandsHeading: "Manufacturer in our range",
     distributorNote: "",
@@ -55,7 +46,7 @@ export const salesContentEn: SalesContent = {
       offerItems: [
         "Consultation on instrument choice by parameter, standard and site conditions",
         "Quotes including accessories and calibration gases",
-        "Coordination of delivery, commissioning and manufacturer service",
+        "Demonstrations, commissioning, training and service. Calibration through a partner laboratory.",
         "Connection to our accredited emission and air quality measurement services"
       ],
       products: localizePcfProducts(pcfElettronicaProducts, "en", {})

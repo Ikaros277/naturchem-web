@@ -12,7 +12,8 @@ import { getAllSalesCategoryParams } from "@/lib/sales-categories";
 import { pcfElettronicaProducts } from "@/lib/pcf-elettronica-catalog";
 import { poradnaPageCount, poradnaPagePath } from "@/lib/poradna-pagination";
 import { getPageContentRevision } from "@/lib/page-content-revisions";
-import { careerPagePath } from "@/lib/careers";
+import { careerOpenings, careerPagePath } from "@/lib/careers";
+import { guides } from "@/lib/equipment-guides";
 import { dutyGuidePath } from "@/lib/duty-guide-path";
 import { sitemapNastrojePaths } from "@/lib/nastroje/catalog";
 
@@ -51,6 +52,8 @@ const routes = [
   "/akreditace-autorizace-dokumenty",
   "/pristrojove-vybaveni",
   ...salesRoutes,
+  ...guides.map(g => "/prodej/radce/" + g.slug),
+  ...careerOpenings.map(job => careerPagePath + "/" + job.id),
   "/faq",
   "/o-spolecnosti-naturchem",
   "/proc-naturchem",
@@ -92,6 +95,10 @@ function articleLastModified(article: { updatedAt?: string; publishedAt: string 
 }
 
 function staticRouteLastModified(route: string, locale: Locale, poradnaHubDate?: Date): Date {
+  if (route === careerPagePath || route.startsWith(careerPagePath + "/") ||
+    route.startsWith("/prodej/radce/") || route === "/prodej" ||
+    route === "/prodej/pcf-elettronica" || route.endsWith("/portable-monitors") ||
+    route.endsWith("/mod-8807-nr-portable-gc-for-nmh-or-specifics")) return new Date("2026-12-28");
   const revised = getPageContentRevision(route, locale);
   if (poradnaHubDate && (route === "/poradna" || route.startsWith("/poradna/strana/"))) {
     return revised && revised > poradnaHubDate ? revised : poradnaHubDate;

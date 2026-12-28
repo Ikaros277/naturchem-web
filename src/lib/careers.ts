@@ -34,7 +34,7 @@ export const careerOpenings: readonly CareerOpening[] = [
     requirements: [
       "Zájem o měřicí techniku a ochota vyjíždět do provozů.",
       "Pečlivost při práci s přístroji a při zpracování výsledků.",
-      "Dosavadní praxe s měřením je výhodou."
+      "Řidičský průkaz skupiny B je podmínkou. Přijímáme i absolventy bez praxe."
     ],
     onboarding: {
       heading: "Zaškolení s kolegou",

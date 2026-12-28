@@ -15,6 +15,9 @@ import {
 import { localizedCanonical, pageMetadata } from "@/lib/i18n/metadata-helpers";
 import { localizeHref } from "@/lib/i18n/navigation";
 import { company } from "@/lib/site";
+import type { Locale } from "@/lib/i18n/locales";
+import { recruitment } from "@/lib/i18n/recruitment";
+import { WorkPhotos } from "./WorkPhotos";
 import styles from "./career.module.css";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -45,7 +48,7 @@ function Arrow({ down = false }: { down?: boolean }) {
   );
 }
 
-function JobCard({ opening, featured, ui }: { ui: CareerContent; opening: CareerOpening; featured: boolean }) {
+function JobCard({ opening, featured, ui, locale }: { locale: Locale; ui: CareerContent; opening: CareerOpening; featured: boolean }) {
   const headingId = `${opening.id}-heading`;
   return (
     <article id={opening.id} tabIndex={-1} aria-labelledby={headingId} className={featured ? styles.featured : styles.opening}>
@@ -53,6 +56,8 @@ function JobCard({ opening, featured, ui }: { ui: CareerContent; opening: Career
         <p className={styles.roleArea}>{opening.area}</p>
         <h3 id={headingId}>{opening.title}</h3>
         <p className={styles.roleDescription}>{opening.description}</p>
+        <strong className={styles.roleTerms}>{recruitment[locale].terms}</strong>
+        {featured && <p className={styles.roleDescription}>{recruitment[locale].physical}</p>}
       </header>
       {opening.onboarding ? (
         <section className={styles.onboarding} aria-labelledby={`${opening.id}-onboarding`}>
@@ -74,7 +79,9 @@ function JobCard({ opening, featured, ui }: { ui: CareerContent; opening: Career
         </section>
       </div>
       <div className={styles.roleFooter}>
-        <span className={styles.roleLocation}>{careerLocation}</span>
+        <a href={localizeHref(careerPagePath + "/" + opening.id, locale)} className={styles.detailLink}>
+          {recruitment[locale].more} <Arrow />
+        </a>
         <a
           href={careerApplicationHref(opening, ui.label)}
           data-contact-context="recruitment"
@@ -92,6 +99,7 @@ export default async function CareerPage({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const ui = careerContent[locale];
+  const copy = recruitment[locale];
   const heroPhoto = getAuthenticPhoto("homepage-mereni");
   const pageUrl = localizedCanonical(careerPagePath, locale);
 
@@ -109,10 +117,10 @@ export default async function CareerPage({ params }: Props) {
       <section className={styles.hero}>
         <div className={`container ${styles.heroInner}`}>
           <div className={styles.heroCopy}>
-            <Breadcrumbs items={[{ name: ui.home, href: "/" }, { name: ui.label }]} breadcrumbsAria={ui.crumbs} />
+            <Breadcrumbs items={[{ name: ui.home, href: localizeHref("/", locale) }, { name: ui.label }]} breadcrumbsAria={ui.crumbs} />
             <p className={styles.eyebrow}>{ui.label} · {careerLocation}</p>
-            <h1 id="kariera-heading">{ui.heading}</h1>
-            <p className={styles.intro}>{ui.intro}</p>
+            <h1 id="kariera-heading">{copy.heading}</h1>
+            <p className={styles.intro}>{copy.intro}</p>
             <nav className={styles.jumpLinks} aria-label={ui.jump}>
               {ui.openings.map((opening, index) => (
                 <a key={opening.id} href={`#${opening.id}`} className={index === 0 ? styles.heroLink : styles.heroSecondary}>
@@ -140,19 +148,22 @@ export default async function CareerPage({ params }: Props) {
           </div>
           <div className={styles.openings}>
             {ui.openings.map((opening) => (
-              <JobCard ui={ui} key={opening.id} opening={opening} featured={opening.id === "merici-technik"} />
+              <JobCard locale={locale} ui={ui} key={opening.id} opening={opening} featured={opening.id === "merici-technik"} />
             ))}
           </div>
         </section>
 
-        <section className={styles.contact} aria-labelledby="nabor-heading">
+        <WorkPhotos locale={locale} />
+        <section id="nabor" tabIndex={-1} className={styles.contact} aria-labelledby="nabor-heading">
           <div>
             <h2 id="nabor-heading">{ui.apply}</h2>
             <p>{ui.instructions}</p>
+            <p>{copy.note}</p>
           </div>
           <div className={styles.contactLinks}>
             <a href={`mailto:${careerEmail}`} data-contact-context="recruitment">{careerEmail}</a>
-            <a href={localizeHref("/o-spolecnosti-naturchem", locale)}>{ui.about} <Arrow /></a>
+            {ui.openings.map(job => <a key={job.id} data-contact-context="recruitment"
+              href={careerApplicationHref(job, copy.subject)}>{copy.question} – {job.jumpLabel}</a>)}
           </div>
         </section>
       </div>

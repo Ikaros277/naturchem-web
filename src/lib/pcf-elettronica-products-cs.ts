@@ -224,17 +224,15 @@ export const pcfProductTranslationsCs: Record<string, PcfProductTranslation> = {
     ]
   },
   "mod-8807-nr-portable-gc-for-nmh-or-specifics": {
-    title: "Mod. 8807/NR přenosný GC pro NMH nebo specifické složky",
-    tagline: "Přenosný GC-FID pro NMH a specifické HC",
+    title: "Přenosný plynový chromatograf 8807/NR",
+    tagline: "Provedení s detektorem FID nebo PID",
     intro:
-      "Mod. 8807/NR je přenosný plynový chromatograf s detekcí FID, terénní varianta řady rackových jednotek Mod. 529/NR/NMH. Měří celkové VOC, metan, NMH a další specifické sloučeniny pomocí GC separace s dvouvstřikovým cyklem a kapilární dávkovací smyčkou.",
+      "U modelu 8807/NR volíme detektor podle měřených látek a očekávaných koncentrací. Do poptávky můžete napsat název látky nebo přiložit zadání měření. Vhodné provedení s Vámi ověříme.",
     features: [
-      "Přenosný GC-FID pro NMH a specifikované uhlovodíky",
+      "Možnost volby mezi FID a PID",
       "Výsledky analýzy zobrazené na vestavěném displeji",
-      "Integrovaný systém autodiagnostiky",
-      "Dvouvstřikový cyklus pro separaci metanu/NMH",
-      "Bateriové a přenosné napájecí varianty pro terén",
-      "Podobná analytická logika jako u rackové jednotky Mod. 529/NR/NMH"
+      "Chromatogram v reálném čase na dotykovém displeji",
+      "Vestavěná kontrola nuly a rozpětí"
     ],
     applications: [
       "Terénní průzkumy NMH a VOC",

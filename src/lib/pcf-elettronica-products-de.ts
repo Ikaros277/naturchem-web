@@ -225,16 +225,14 @@ export const pcfProductTranslationsDe: Record<string, PcfProductTranslation> = {
   },
   "mod-8807-nr-portable-gc-for-nmh-or-specifics": {
     title: "Mod. 8807/NR tragbarer GC für NMH oder spezifische Komponenten",
-    tagline: "Tragbarer GC-FID für NMH und spezifische HC",
+    tagline: "Tragbarer Gaschromatograph mit FID oder PID",
     intro:
-      "Der Mod. 8807/NR ist ein tragbarer Gaschromatograph mit FID-Detektion, als Feldversion der Rack-Familie Mod. 529/NR/NMH. Er misst Gesamt-VOC, Methan, NMH und weitere spezifische Verbindungen mittels GC-Trennung mit Zwei-Injektionszyklus und kapillarer Probenschleife.",
+      "PCF fertigt den tragbaren Gaschromatographen 8807/NR mit FID oder PID. Teilen Sie uns die Zielstoffe und die erwarteten Konzentrationen mit. Wir prüfen, welche Ausführung sich für Ihre Messung eignet.",
     features: [
-      "Tragbarer GC-FID für NMH und spezifizierte Kohlenwasserstoffe",
+      "Wahl zwischen FID und PID",
       "Analyseergebnisse auf integriertem Display",
-      "Integriertes Selbstdiagnosesystem",
-      "Zwei-Injektionszyklus zur Methan/NMH-Trennung",
-      "Batterie- und mobile Stromversorgungsoptionen für den Feldeinsatz",
-      "Ähnliche Analytiklogik wie beim Rackgerät Mod. 529/NR/NMH"
+      "Chromatogramm in Echtzeit auf dem Touchscreen",
+      "Integrierte Nullpunkt- und Endpunktkontrolle"
     ],
     applications: [
       "Feldkampagnen für NMH- und VOC-Erhebungen",

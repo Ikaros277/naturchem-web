@@ -19,11 +19,25 @@ export function PcfPortableMonitorsChoiceTable({ locale, brandSlug }: Props) {
   const copy = getPortableMonitorChoiceTableCopy(locale);
   const link = (href: string) => localizeHref(href, locale);
 
+  function modelLink(row: typeof portableMonitorChoiceRows[number]) {
+    const variant = row.model.startsWith("8807/") ? "?detector=" + row.model.split("/")[1] : "";
+    return <a href={link(`/prodej/${brandSlug}/${row.productSlug}${variant}`)} className="sales-choice-table-model-link">{row.model}</a>;
+  }
+
   return (
     <section className="sales-choice-table-section" aria-labelledby="pcf-portable-choice-heading">
       <h2 id="pcf-portable-choice-heading">{copy.title}</h2>
       <p className="sales-section-lead sales-choice-table-lead">{copy.lead}</p>
 
+      <div className="pcf-compact">
+        {portableMonitorChoiceRows.map(row => (
+          <article key={row.model}>
+            <h3>{modelLink(row)}</h3>
+            <p>{copy.scenarioHeadings.filter((_, i) => row.scenarios[i]).join("; ")}</p>
+            <small>{copy.priceHeading}: {copy.priceLabels[row.price]}</small>
+          </article>
+        ))}
+      </div>
       <div className="sales-choice-table-wrap">
         <table className="sales-choice-table">
           <thead>
@@ -45,12 +59,7 @@ export function PcfPortableMonitorsChoiceTable({ locale, brandSlug }: Props) {
             {portableMonitorChoiceRows.map((row) => (
               <tr key={row.model}>
                 <th scope="row" className="sales-choice-table-model-col">
-                  <a
-                    href={link(`/prodej/${brandSlug}/${row.productSlug}`)}
-                    className="sales-choice-table-model-link"
-                  >
-                    {row.model}
-                  </a>
+                  {modelLink(row)}
                 </th>
                 {row.scenarios.map((match, index) => (
                   <td key={`${row.model}-${index}`} className="sales-choice-table-match-col">

@@ -2,6 +2,7 @@ import "@/app/sales.generated.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { DetectorChoice, VariantQuote } from "@/components/SalesQuote";
 import { PageCtaStrip } from "@/components/PageCtaStrip";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { JsonLd } from "@/components/Schema";
@@ -134,19 +135,19 @@ export default async function SalesSlugPage({ params }: Props) {
           "@type": "ListItem",
           position: 1,
           name: messages.common.breadcrumbHome,
-          item: `${siteUrl}${link("/")}/`
+          item: `${siteUrl}${link("/")}`
         },
         {
           "@type": "ListItem",
           position: 2,
           name: messages.sales.breadcrumb,
-          item: `${siteUrl}${link("/prodej")}/`
+          item: `${siteUrl}${link("/prodej")}`
         },
         {
           "@type": "ListItem",
           position: 3,
           name: brand.name,
-          item: `${siteUrl}${link(`/prodej/${brandSlug}`)}/`
+          item: `${siteUrl}${link(`/prodej/${brandSlug}`)}`
         },
         { "@type": "ListItem", position: 4, name: categoryTitle, item: pageUrl }
       ]
@@ -207,6 +208,7 @@ export default async function SalesSlugPage({ params }: Props) {
 
   const { brand, product } = match;
   const productSalesCta = getSalesProductCta(locale, product.title);
+  const selectableDetector = slug === "mod-8807-nr-portable-gc-for-nmh-or-specifics";
   const detailCopy = getServiceDetailCopy(locale);
   const categoryTitle = product.categoryId
     ? getCategoryLabel(brandSlug, product.categoryId, locale, product.category)
@@ -222,19 +224,19 @@ export default async function SalesSlugPage({ params }: Props) {
         "@type": "ListItem",
         position: 1,
         name: messages.common.breadcrumbHome,
-        item: `${siteUrl}${link("/")}/`
+        item: `${siteUrl}${link("/")}`
       },
       {
         "@type": "ListItem",
         position: 2,
         name: messages.sales.breadcrumb,
-        item: `${siteUrl}${link("/prodej")}/`
+        item: `${siteUrl}${link("/prodej")}`
       },
       {
         "@type": "ListItem",
         position: 3,
         name: brand.name,
-        item: `${siteUrl}${link(`/prodej/${brandSlug}`)}/`
+        item: `${siteUrl}${link(`/prodej/${brandSlug}`)}`
       },
       ...(product.categoryId
         ? [
@@ -242,7 +244,7 @@ export default async function SalesSlugPage({ params }: Props) {
               "@type": "ListItem" as const,
               position: 4,
               name: categoryTitle,
-              item: `${siteUrl}${link(`/prodej/${brandSlug}/${product.categoryId}`)}/`
+              item: `${siteUrl}${link(`/prodej/${brandSlug}/${product.categoryId}`)}`
             },
             { "@type": "ListItem" as const, position: 5, name: product.title, item: pageUrl }
           ]
@@ -279,8 +281,10 @@ export default async function SalesSlugPage({ params }: Props) {
           <p className="eyebrow sales-eyebrow">{categoryTitle}</p>
           <h1>{product.title}</h1>
           {product.tagline ? <p className="page-lead">{product.tagline}</p> : null}
+          {selectableDetector && <DetectorChoice locale={locale} />}
           <div className="sales-product-hero-actions">
-            <a href={productSalesCta.primaryHref} className="button primary">{productSalesCta.primaryLabel}</a>
+            {selectableDetector ? <VariantQuote cta={productSalesCta} />
+              : <a href={productSalesCta.primaryHref} className="button primary">{productSalesCta.primaryLabel}</a>}
             <a href="#sales-product-specs-heading" className="why-proof-link">{messages.sales.specificationsHeading} ↓</a>
           </div>
           <p className="sector-response">{detailCopy.responseFull}</p>
@@ -314,7 +318,8 @@ export default async function SalesSlugPage({ params }: Props) {
         />
       </section>
 
-      <PageCtaStrip {...productSalesCta} className="container" />
+      {selectableDetector ? <VariantQuote cta={productSalesCta} footer />
+        : <PageCtaStrip {...productSalesCta} className="container" />}
     </main>
   );
 }

@@ -954,16 +954,16 @@
         "slug": "mod-8807-nr-portable-gc-for-nmh-or-specifics",
         "title": "Mod. 8807/NR portable GC for NMH or specifics",
         "sourceUrl": "https://www.pcfelettronica.it/en/mod-8807-nr/",
-        "tagline": "Portable GC-FID for NMH and specific HC",
-        "intro": "Mod. 8807/NR is a portable gas chromatograph with FID detection — a field version of the rack Mod. 529/NR/NMH family. It measures total VOC, methane, NMH and other specific compounds using GC separation with a two-injection cycle and capillary sampling loop.",
+        "tagline": "Portable GC with FID or PID detection",
+        "intro": "PCF offers the portable 8807/NR gas chromatograph with an FID or PID detector. Tell us which compounds you need to measure and the expected concentrations so we can check the configuration.",
         "specifications": [
           {
             "label": "Detector",
-            "value": "FID with GC column separation"
+            "value": "FID or PID with GC separation"
           },
           {
             "label": "Parameters",
-            "value": "TVOC, CH₄, NMH and specific reactive HC"
+            "value": "Depending on configuration: methane and NMH with FID, or selected compounds"
           },
           {
             "label": "Form factor",
@@ -975,20 +975,14 @@
           },
           {
             "label": "Sampling",
-            "value": "Calibrated capillary loop (0.6 cc)"
-          },
-          {
-            "label": "Cycle",
-            "value": "Two-injection GC cycle"
+            "value": "Discontinuous loop sampling"
           }
         ],
         "features": [
-          "Portable GC-FID for NMH and speciated hydrocarbons",
+          "Choice of FID or PID detector",
           "Analysis displayed on built-in screen",
-          "Integrated self-diagnosis system",
-          "Two-injection cycle for methane/NMH separation",
-          "Battery/portable power options for field use",
-          "Similar analytical logic to Mod. 529/NR/NMH rack unit"
+          "Real-time chromatogram on the touch screen",
+          "Integrated zero and span check"
         ],
         "applications": [
           "Field NMH and VOC surveys",

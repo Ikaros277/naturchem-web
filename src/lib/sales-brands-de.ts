@@ -22,18 +22,9 @@ export const salesContentDe: SalesContent = {
     cooperationHeading: "So läuft eine Anfrage ab",
     cooperationLead: "Drei Schritte von der Anfrage bis zur Lieferung des Geräts.",
     cooperationSteps: [
-      {
-        title: "Anforderung beschreiben",
-        text: "Nennen Sie Parameter, Norm, Quellentyp oder fügen Sie eine Behördenaufforderung bei. Eine kurze Prozessbeschreibung hilft."
-      },
-      {
-        title: "Lösungsvorschlag",
-        text: "Wir empfehlen ein passendes Gerät, Zubehör und Lieferzeit und erstellen ein Angebot."
-      },
-      {
-        title: "Lieferung und Support",
-        text: "Wir koordinieren Lieferung, Inbetriebnahme und Servicekontakte. Akkreditierte Messungen sind auf Wunsch möglich."
-      }
+      { title: "Auswahl und Vorführung", text: "Beschreiben Sie Ihre Messaufgabe. Wir wählen passende Geräte aus, vereinbaren eine Vorführung und erstellen ein Angebot." },
+      { title: "Inbetriebnahme", text: "Wir nehmen das Gerät in Betrieb und schulen Ihr Team." },
+      { title: "Service und Kalibrierung", text: "Wir warten die Geräte. Zur Kalibrierung vermitteln wir ein Partnerlabor." }
     ],
     brandsHeading: "Hersteller im Sortiment",
     distributorNote: "",
@@ -56,7 +47,7 @@ export const salesContentDe: SalesContent = {
       offerItems: [
         "Beratung zur Gerätewahl nach Parameter, Norm und Betriebsbedingungen",
         "Angebote inklusive Zubehör und Kalibriergasen",
-        "Koordination von Lieferung, Inbetriebnahme und Herstellerservice",
+        "Vorführung, Inbetriebnahme, Schulung und Service. Kalibrierung durch ein Partnerlabor.",
         "Anbindung an unsere akkreditierten Emissions- und Luftqualitätsmessungen"
       ],
       products: localizePcfProducts(pcfElettronicaProducts, "de", pcfProductTranslationsDe)

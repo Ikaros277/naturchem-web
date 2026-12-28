@@ -66,7 +66,7 @@ const pcfSpecValuesCs: Record<string, string> = {
   "CH₄, CO₂, H₂, O₂ and permanent gases": "CH₄, CO₂, H₂, O₂ a inertní plyny",
   "CH₄, TVOC, NMH and specific HC compounds":
     "CH₄, TVOC, NMH a specifické uhlovodíkové sloučeniny",
-  "Calibrated capillary loop (0.6 cc)": "Kalibrovaná kapilární smyčka (0,6 cc)",
+  "Discontinuous loop sampling": "Přerušovaný odběr do dávkovací smyčky",
   "Colour graphic display with touch screen": "Barevný grafický dotykový displej",
   "Compact subsystem with PCB": "Kompaktní podsystém s deskou plošných spojů",
   "Continuous and alternating analyser modes": "Kontinuální a střídavý režim analyzátoru",
@@ -84,7 +84,7 @@ const pcfSpecValuesCs: Record<string, string> = {
   "FID emission monitoring systems": "Emisní monitorovací systémy s FID",
   "FID for high temperatures (180 °C)": "FID pro vysoké teploty (180 °C)",
   "FID or PID": "FID nebo PID",
-  "FID with GC column separation": "FID s GC separací na koloně",
+  "FID or PID with GC separation": "FID nebo PID s chromatografickou separací",
   "FID with GC separation": "FID s GC separací",
   "Field / laboratory gas organisation": "Terénní / laboratorní uspořádání plynů",
   "Field / portable monitoring kits": "Terénní / přenosné monitorovací sady",
@@ -129,8 +129,8 @@ const pcfSpecValuesCs: Record<string, string> = {
   "Standard and ex-proof": "Standardní a ex-proof provedení",
   "TCD (thermal conductivity / Wheatstone bridge)":
     "TCD (termokonduktivní detektor / Wheatstoneův most)",
-  "TVOC, CH₄, NMH and specific reactive HC":
-    "TVOC, CH₄, NMH a specifické reaktivní uhlovodíky",
+  "Depending on configuration: methane and NMH with FID, or selected compounds":
+    "Podle provedení: metan a nemetánové uhlovodíky s FID nebo vybrané látky",
   "Thermal conductivity detector (TCD)": "Termokonduktivní detektor (TCD)",
   "Two-injection GC cycle": "GC cyklus se dvěma injekcemi",
   "Typically 3 m (options available)": "Obvykle 3 m (další varianty k dispozici)",

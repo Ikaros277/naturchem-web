@@ -134,7 +134,7 @@ async function main() {
     }
     assert.match(home.match(/<footer\b[\s\S]*?<\/footer>/)?.[0] ?? "", /<a\b[^>]*href="\/kariera\/"[^>]*>Kariéra<\/a>/, "Keep a crawlable career link outside the About menu");
     const career = fs.readFileSync(path.join(app, "cs", "kariera.html"), "utf8");
-    assert.match(career, /<h1 id="kariera-heading">Volné pracovní pozice<\/h1>/);
+    assert.match(career, /<h1 id="kariera-heading">Hledáme měřicího technika v Českých Budějovicích<\/h1>/);
     assert.doesNotMatch(career, /NATURCHEMu/i, "Keep the career headings and metadata in a natural Czech voice");
     const technician = career.indexOf('id="merici-technik"');
     const consultant = career.indexOf('id="zivotni-prostredi"');
@@ -145,16 +145,16 @@ async function main() {
     const technicianCard = career.slice(technician, consultant);
     assert.ok(technicianCard.indexOf("Zaškolení s kolegou") >= 0 && technicianCard.indexOf("Zaškolení s kolegou") < technicianCard.indexOf("Náplň práce"), "Show confirmed onboarding before job details");
     assert.match(career, /rel="canonical" href="https:\/\/www\.naturchem\.cz\/kariera\/"/);
-    for (const [lang, heading] of [["en", "Current vacancies"], ["de", "Offene Stellen"]]) {
+    for (const [lang, heading] of [["en", "Field measurement technician in České Budějovice"], ["de", "Messtechniker (m/w/d) in České Budějovice gesucht"]]) {
       const local = fs.readFileSync(path.join(app, lang, "kariera.html"), "utf8");
       const url = "https://www.naturchem.cz/" + lang + "/kariera/";
       assert.ok(career.toLowerCase().includes('hreflang="' + lang + '" href="' + url + '"'));
       assert.ok(local.includes('<h1 id="kariera-heading">' + heading + '</h1>'));
       assert.ok(local.includes('rel="canonical" href="' + url + '"'));
-      assert.equal([...local.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 3);
+      assert.equal([...local.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 5);
     }
     assert.match(career, /image\/avif[^>]*prumyslove-mereni-640\.avif/, "Career uses the prepared company photograph");
-    assert.equal([...career.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 3, "All recruitment mail links opt out of inquiry telemetry");
+    assert.equal([...career.matchAll(/<a[^>]*data-contact-context="recruitment"/g)].length, 5, "All recruitment mail links opt out of inquiry telemetry");
     const sitemap = fs.readFileSync(path.join(app, "sitemap.xml.body"), "utf8");
     for (const slug of ["pruvodce", "pruvodce-stacionarnim-zdrojem", "pruvodce-plynovou-kotelnou"]) {
       const guide = fs.readFileSync(path.join(app, "cs", "nastroje", slug + ".html"), "utf8");
@@ -178,6 +178,24 @@ async function main() {
     }
     assert.equal([...sitemap.matchAll(/<loc>https:\/\/www\.naturchem\.cz\/kariera\/<\/loc>/g)].length, 1, "Exactly one canonical career URL");
     for (const lang of ["en", "de"]) assert.ok(sitemap.includes("<loc>https://www.naturchem.cz/" + lang + "/kariera/</loc>"));
+    for (const lang of ["cs", "en", "de"]) {
+      const prefix = lang === "cs" ? "" : "/" + lang;
+      const hub = fs.readFileSync(path.join(app, lang, "kariera.html"), "utf8");
+      assert.ok(!hub.includes('"@type":"JobPosting"'));
+      for (const job of ["merici-technik", "zivotni-prostredi"]) {
+        const url = prefix + "/kariera/" + job + "/";
+        assert.ok(hub.includes('href="' + url + '"'));
+        const detail = fs.readFileSync(path.join(app, lang, "kariera", job + ".html"), "utf8");
+        assert.ok(sitemap.includes("<loc>https://www.naturchem.cz" + url + "</loc>"));
+        assert.ok(detail.includes('rel="canonical" href="https://www.naturchem.cz' + url + '"'));
+        const jobs = [...detail.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
+          .map(m => JSON.parse(m[1])).filter(o => o["@type"] === "JobPosting");
+        assert.equal(jobs.length, 1, url);
+        assert.equal(jobs[0].jobLocation.address.addressLocality, "České Budějovice");
+        assert.equal(jobs[0].url, "https://www.naturchem.cz" + url);
+        assert.ok(detail.includes('href="#nabor"'));
+      }
+    }
     console.log("PASS rendered customer navigation: " + files.length + " localized HTML documents, career, preserved topic and pagination paths");
     return;
   }

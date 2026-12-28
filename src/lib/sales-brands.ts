@@ -19,7 +19,7 @@ export const pcfElettronicaBrand: SalesBrand = {
   offerItems: [
     "Konzultace výběru přístroje podle měřeného parametru, normy a provozních podmínek",
     "Cenová nabídka včetně příslušenství a kalibračních směsí",
-    "Koordinace dodání, uvedení do provozu a servisních kontaktů výrobce",
+    "Předvedení, uvedení do provozu, zaškolení a servis. Kalibraci zprostředkujeme ve spolupracující laboratoři.",
     "Propojení s našimi službami akreditovaného měření emisí a kvality ovzduší"
   ],
   products: localizePcfProducts(pcfElettronicaProducts, "cs", pcfProductTranslationsCs)
@@ -42,16 +42,16 @@ export const salesHubContent: SalesHubContent = {
   cooperationLead: "Tři kroky od popisu požadavku po dodání přístroje.",
   cooperationSteps: [
     {
-      title: "Popište požadavek",
-      text: "Uveďte měřený parametr, normu, typ zdroje nebo přiložte výzvu úřadu. Pomůže i stručný popis provozu."
+      title: "Výběr a předvedení",
+      text: "Napište nám, co a kde budete měřit. Vybereme přístroj a příslušenství, domluvíme předvedení a připravíme cenu sestavy."
     },
     {
-      title: "Navrhneme řešení",
-      text: "Doporučíme vhodný přístroj, příslušenství a orientační dodací lhůtu. Připravíme cenovou nabídku."
+      title: "Uvedení do provozu",
+      text: "Přístroj uvedeme do provozu a zaškolíme Vaši obsluhu."
     },
     {
-      title: "Dodání a podpora",
-      text: "Zkoordinujeme dodání, uvedení do provozu a servisní kontakty. V případě potřeby zajistíme i akreditované měření."
+      title: "Servis a kalibrace",
+      text: "Přístroje servisujeme. Kalibraci Vám zprostředkujeme ve spolupracující laboratoři."
     }
   ],
   brandsHeading: "Výrobce v nabídce",

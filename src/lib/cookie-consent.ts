@@ -14,6 +14,7 @@ export type CookieConsentRecord = CookieConsentCategories & {
   version: string;
   updatedAt: string;
   clarity?: boolean;
+  clarityScope?: "public-v2";
 };
 
 export const defaultCookieConsent: CookieConsentRecord = {
@@ -35,6 +36,7 @@ export function readCookieConsent(): CookieConsentRecord | null {
     if (typeof parsed.statistics !== "boolean" || typeof parsed.marketing !== "boolean") {
       return null;
     }
+    if (parsed.clarity === true && parsed.clarityScope !== "public-v2") return null;
     return { ...parsed, necessary: true };
   } catch {
     return null;
@@ -47,7 +49,7 @@ export function writeCookieConsent(categories: Pick<CookieConsentCategories, "st
     necessary: true,
     statistics: categories.statistics,
     marketing: categories.marketing,
-    ...(typeof categories.clarity === "boolean" ? { clarity: categories.clarity } : {}),
+    ...(typeof categories.clarity === "boolean" ? { clarity: categories.clarity, clarityScope: "public-v2" as const } : {}),
     updatedAt: new Date().toISOString()
   };
 

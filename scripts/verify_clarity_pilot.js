@@ -32,8 +32,8 @@ function fixture({ address = good, referrer = "", navigation = true, top = true 
     return tag;
   };
   function run() { for (const [key, fn] of Array.from(timers)) { timers.delete(key); fn(); } }
-  function choice(clarity, updatedAt = "2026-11-06T08:00:00.000Z", event = new Event(COOKIE_CONSENT_EVENT)) {
-    stored = JSON.stringify({ version: COOKIE_CONSENT_VERSION, necessary: true, statistics: true, marketing: true, updatedAt, clarity });
+  function choice(clarity, updatedAt = "2026-12-30T08:00:00.000Z", event = new Event(COOKIE_CONSENT_EVENT), clarityScope = "public-v2") {
+    stored = JSON.stringify({ version: COOKIE_CONSENT_VERSION, necessary: true, statistics: true, marketing: true, updatedAt, clarity, clarityScope });
     win.dispatchEvent(event);
   }
   return { win, doc, tags, timers, run, choice };
@@ -44,7 +44,7 @@ for (const value of ["", "https://example.com/tag", "with.dot", "a".repeat(21)])
 assert.equal(isClarityPilotPage(good, ""), true);
 for (const address of [good + "?service=example", good + "#podklady", "http://www.naturchem.cz/",
   "https://www.naturchem.cz/kontakt/", "https://www.naturchem.cz/dotaznik-spokojenosti/",
-  "https://www.naturchem.cz/admin/", "https://www.naturchem.cz/en/", "http://127.0.0.1:3000/", "https://naturchem.cz.example/"]) {
+  "https://www.naturchem.cz/admin/", "https://www.naturchem.cz/en/kontakt/", "https://www.naturchem.cz/de/nastroje/prepocet-o2/", "https://www.naturchem.cz/not-a-page/", "http://127.0.0.1:3000/", "https://naturchem.cz.example/"]) {
   assert.equal(isClarityPilotPage(address, ""), false, address);
 }
 assert.equal(isClarityPilotPage(good, "https://www.naturchem.cz/kontakt/"), false);
@@ -73,6 +73,7 @@ try {
   global.window = f.win;
   const cleanup = mountClarityPilot(syntheticId, f.win, f.doc);
   f.run();
+  f.choice(true, undefined, undefined, "old"); f.run();
   f.choice(undefined); f.run(); // Older statistics/marketing acceptance is not Clarity consent.
   f.choice(false); f.run();
   f.choice("true"); f.run();
@@ -96,6 +97,19 @@ try {
   f.choice(true); f.run(); assert.equal(f.tags.length, 1, "Revoked document never restarts");
   cleanup();
   assert.equal(f.timers.size, 0);
+
+  for (const pathname of ["/en/", "/de/reference/", "/sluzby/mereni-hluku/", "/poradna/", "/prodej/", "/provozy-a-technologie/automotive/"]) {
+    assert.equal(isClarityPilotPage(new URL(pathname, good).href, good), true, pathname);
+  }
+  const spa = fixture();
+  global.window = spa.win;
+  const release = mountClarityPilot(syntheticId, spa.win, spa.doc);
+  spa.choice(true); spa.run();
+  spa.win.history.pushState({}, "", "/sluzby/mereni-emisi/");
+  assert.equal(spa.tags[0].removed, undefined);
+  spa.win.history.replaceState({}, "", "/en/kontakt/?message=private");
+  assert.equal(spa.tags[0].removed, true);
+  release();
 
   for (const boundary of ["navigate", "click", "auxclick", "submit", "pagehide"]) {
     const d = fixture();

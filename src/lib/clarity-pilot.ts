@@ -2,7 +2,8 @@ import { COOKIE_CONSENT_EVENT, COOKIE_CONSENT_KEY, clearClarityStorage, readCook
 import { getClarityPilotId } from "@/lib/clarity-config";
 export { getClarityPilotId } from "@/lib/clarity-config";
 
-const publicPaths = new Set(["/", "/sluzby/", "/mereni-pro-kolaudaci/", "/mereni-nove-haly/", "/sluzby/pracovni-prostredi/"]);
+import paths from "./clarity-paths.json";
+const publicPaths = new Set(paths);
 const publicHosts = new Set(["www.naturchem.cz", "naturchem.cz"]);
 const delayMs = 2500;
 
@@ -23,7 +24,7 @@ type Clarity = ((...args: unknown[]) => void) & { q?: unknown[][]; t?: boolean }
 type PilotWindow = Window & { clarity?: Clarity; navigation?: EventTarget };
 
 /**
- * One allowlisted public document, not an SPA-wide tracker. No tracking where
+ * Only continue between known public documents. No tracking where
  * the browser does not provide a pre-navigation boundary.
  */
 function hasClarityChoice() {
@@ -83,11 +84,22 @@ export function mountClarityPilot(projectId: string, win: PilotWindow, doc: Docu
   function syncStorage(event: StorageEvent) {
     if (event.key === null || event.key === COOKIE_CONSENT_KEY) sync();
   }
-  function beforeNavigate() { finish(); }
+  function allowedDestination(value?: string | URL | null) {
+    if (!value) return false;
+    try {
+      const next = new URL(value, win.location.href);
+      return next.origin === new URL(win.location.href).origin && isClarityPilotPage(next.href, doc.referrer);
+    } catch { return false; }
+  }
+  function beforeNavigate(event: Event) {
+    const next = (event as Event & { destination?: { url?: string } }).destination?.url;
+    if (!allowedDestination(next)) finish();
+  }
   function beforeLink(event: Event) {
     // Stop before another click observer can capture a prefilled contact URL.
     const target = event.target as Element | null;
-    if (target?.closest?.("a[href]")) finish();
+    const link = target?.closest?.("a[href]") as HTMLAnchorElement | null;
+    if (link && !allowedDestination(link.href)) finish();
   }
 
   // A final vendor flush reads location.href. Stop before history changes it,
@@ -96,11 +108,11 @@ export function mountClarityPilot(projectId: string, win: PilotWindow, doc: Docu
   const originalPush = history.pushState;
   const originalReplace = history.replaceState;
   function pushState(this: History, ...args: Parameters<History["pushState"]>) {
-    finish();
+    if (!allowedDestination(args[2])) finish();
     return originalPush.apply(this, args);
   }
   function replaceState(this: History, ...args: Parameters<History["replaceState"]>) {
-    finish();
+    if (!allowedDestination(args[2])) finish();
     return originalReplace.apply(this, args);
   }
   try {

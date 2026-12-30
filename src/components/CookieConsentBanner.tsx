@@ -17,9 +17,9 @@ import { getClarityPilotId } from "@/lib/clarity-config";
 type PanelMode = "banner" | "settings";
 
 const clarityCopy = {
-  cs: { label: "Analýza používání webu (Microsoft Clarity)", detail: "Vytváří mapy kliknutí a rekonstrukci používání vybraných veřejných stránek. Formuláře nesnímáme. Podrobnosti jsou v zásadách soukromí.", manage: "„Přijmout vše“ zapne i mapy kliknutí a přehrání návštěv v Microsoft Clarity na vybraných stránkách bez formulářů." },
-  en: { label: "Website interaction analysis (Microsoft Clarity)", detail: "Creates click heatmaps and reconstructs visits to selected public pages. Forms are excluded. See our privacy policy for details.", manage: "“Accept all” also enables Microsoft Clarity click maps and session replays on selected pages, excluding forms." },
-  de: { label: "Analyse der Websitenutzung (Microsoft Clarity)", detail: "Erstellt Klick-Heatmaps und rekonstruiert Besuche ausgewählter öffentlicher Seiten. Formulare sind ausgeschlossen. Einzelheiten finden Sie in der Datenschutzerklärung.", manage: "„Alle akzeptieren“ aktiviert auch Klickkarten und Sitzungswiedergaben in Microsoft Clarity auf ausgewählten Seiten ohne Formulare." }
+  cs: { label: "Analýza používání webu (Microsoft Clarity)", detail: "Vytváří mapy kliknutí a rekonstrukci používání veřejných stránek. Formuláře nesnímáme. Podrobnosti jsou v zásadách soukromí.", manage: "„Přijmout vše“ zapne i mapy kliknutí a přehrání návštěv v Microsoft Clarity na veřejných stránkách bez formulářů." },
+  en: { label: "Website interaction analysis (Microsoft Clarity)", detail: "Creates click heatmaps and reconstructs visits to public pages. Forms are excluded. See our privacy policy for details.", manage: "“Accept all” also enables Microsoft Clarity click maps and session replays on public pages, excluding forms." },
+  de: { label: "Analyse der Websitenutzung (Microsoft Clarity)", detail: "Erstellt Klick-Heatmaps und rekonstruiert Besuche öffentlicher Seiten. Formulare sind ausgeschlossen. Einzelheiten finden Sie in der Datenschutzerklärung.", manage: "„Alle akzeptieren“ aktiviert auch Klickkarten und Sitzungswiedergaben in Microsoft Clarity auf öffentlichen Seiten ohne Formulare." }
 };
 
 function CookieToggle({

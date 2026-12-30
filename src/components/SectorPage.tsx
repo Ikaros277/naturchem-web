@@ -1,3 +1,4 @@
+import { OperationBrief } from "./OperationBrief";
 import { faqAnswerToParagraphs } from "@/components/FaqAccordionList";
 import { buildFaqPageJsonLd } from "@/lib/faq-jsonld";
 import type { FaqItem } from "@/lib/faq";
@@ -185,6 +186,7 @@ export async function SectorPage(props: Props) {
         </div>
       </section>
 
+      {locale === "cs" && <OperationBrief slug={props.slug} title={props.title} docs={props.docs} />}
       <section
         className="section content-block container sector-process-section typicke-zakazky-process page-below-fold"
         aria-labelledby="sector-process-heading"

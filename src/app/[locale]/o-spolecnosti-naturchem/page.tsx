@@ -142,7 +142,7 @@ export default async function ONaturchemPage({ params }: Props) {
       <section className="section content-block" id="tym">
         <div className="container">
           <h2>{content.team.title}</h2>
-          <TeamMemberCards members={teamMembers} />
+          <TeamMemberCards members={teamMembers} profiles={locale === "cs"} />
         </div>
       </section>
 

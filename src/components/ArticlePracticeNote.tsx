@@ -12,6 +12,150 @@ function target(value: string) {
 }
 
 const notes: Record<string, [string, string, string, string, string, string]> = {
+  "bezpecnostni-list-novy-vyrobek-podklady-revize": [
+    "Příprava nového výrobku",
+    "K podkladům od dodavatelů přiložte návrh štítku a popis zamýšleného použití. Při změně výrobku vyznačte rozdíly proti původní verzi.",
+    "bezpecnostni-listy",
+    "Zpracování a revize listu",
+    "skoleni-chemicke-legislativy",
+    "Školení obsluhy"
+  ],
+  "chyby-souhrnna-provozni-evidence": [
+    "Kontrola před podáním",
+    "Označte provozovnu, období a zdroje, u nichž se údaje liší od minulé evidence. Připojte dotčenou část rozhodnutí.",
+    "ispop",
+    "Pomoc s hlášením",
+    "povoleni-provozu",
+    "Změna povolení"
+  ],
+  "proc-nestaci-katalogovy-udaj-zarizeni-pro-hlukove-posouzeni": [
+    "Umístění zařízení u stavby",
+    "Přiložte technický list a situaci s nejbližšími okny. Rozlišujte plánovaný výkon a skutečný režim při provozu.",
+    "hlukove-studie",
+    "Výpočet pro projekt",
+    "mereni-hluku",
+    "Měření u stavby"
+  ],
+  "kotelna-a-plynovy-kotel-kdy-se-meri-emise-co-a-nox": [
+    "Příprava měření kotelny",
+    "Uveďte označení jednotlivých kotlů a připojte schéma vedení spalin. Vyznačte, které kotle pracují současně.",
+    "/mereni-emisi-kotelen/",
+    "Měření emisí kotelen",
+    "/provozy-a-technologie/kotelny/",
+    "Seznam podkladů pro kotelnu"
+  ],
+  "rozptylova-studie-kdy-je-povinna-a-jake-podklady-jsou-potreba": [
+    "Srovnání variant provozu",
+    "K jednotlivým variantám přiřaďte výduchy, provozní dobu a počet jízd. Vyznačte body v okolí, které chcete porovnat.",
+    "rozptylove-studie",
+    "Zadání studie",
+    "imisni-dopady",
+    "Vliv v okolí areálu"
+  ],
+  "galvanovna-povoleni-provozu": [
+    "Kde potřebujete zjistit obsah kovů?",
+    "U vany popište práci obsluhy a dobu manipulace. Pro výduch zakreslete vedení vzduchu od lázní přes odlučovač.",
+    "/mereni-tezkych-kovu-emise/#podklady",
+    "Kovy ve výduchu a na pracovišti",
+    "povoleni-provozu",
+    "Změna technologie"
+  ],
+  "brouseni-kovu-plastu-emisni-limit-2028": [
+    "Broušení plastových dílů ve výrobě",
+    "Uveďte druh plastu, příměsi, typ brusky a délku série. Oddělte prach u obsluhy od prachu odváděného z haly.",
+    "/mereni-prasnosti/#podklady",
+    "Prašnost u pracovníka",
+    "mereni-emisi",
+    "Měření na výduchu"
+  ],
+  "drevozpracujici-provoz-prach-piliny-odsavani-hluk-a-povoleni-zdroje": [
+    "Rozpis práce v truhlárně",
+    "Připojte dobu na pile, u brusky a při lepení. Zvlášť označte ruční práci a obsluhu uzavřeného stroje.",
+    "/provozy-a-technologie/drevozpracujici/",
+    "Podklady pro truhlárnu",
+    "chemicke-latky",
+    "Posouzení lepidel"
+  ],
+  "svarovna-prach-kovy-odsavani-pracovni-prostredi-a-emise": [
+    "Příprava měření ve svařovně",
+    "Ke každé metodě přiřaďte drát nebo elektrodu, základní materiál a dobu svařování. Doplňte broušení svarů.",
+    "/provozy-a-technologie/svarovny/",
+    "Seznam podkladů pro svařovnu",
+    "pracovni-prostredi",
+    "Rozsah měření u svářeče"
+  ],
+  "mereni-osvetleni-skladu-regaly-expedice": [
+    "Příjem potravin a expedice",
+    "Na plánku skladu vyznačte čtení etiket, kontrolu zboží a balení. U chlazeného skladu doplňte také pohyb mezi zónami.",
+    "mereni-osvetleni",
+    "Osvětlení pracovních ploch",
+    "mereni-tepelna-chladova-zatez",
+    "Pobyt v chladu"
+  ],
+  "dodavatel-zmenil-bezpecnostni-list-smesi": [
+    "Dokumentace a pokyny pro obsluhu",
+    "Označte změněný výrobek a pracoviště, kde se používá. Přiložte obě verze listu a štítek.",
+    "bezpecnostni-listy",
+    "Kontrola dokumentace",
+    "skoleni-chemicke-legislativy",
+    "Program školení pro směnu"
+  ],
+  "uhlikova-stopa-firmy-podklady-pro-odberatele": [
+    "Zadání od odběratele",
+    "Uveďte období a zda se požadavek týká celé firmy, provozovny nebo výrobku. Přiložte formulář odběratele.",
+    "ghg-overovani",
+    "Výpočet uhlíkové stopy",
+    "/o-spolecnosti-naturchem/#tym",
+    "Odborný tým"
+  ],
+  "podani-ispop-za-firmu-zmocneni-podklady": [
+    "Předání evidence",
+    "K provozovně přiřaďte období, poslední podání a seznam změněných zdrojů. Upřesněte, zda potřebujete jednorázovou nebo pravidelnou pomoc.",
+    "ispop",
+    "Hlášení za provozovatele",
+    "provozni-rady",
+    "Evidence a provozní řád"
+  ],
+  "odborne-prilohy-eia-hluk-rozptyl-doprava": [
+    "Společné údaje pro projektový tým",
+    "U všech příloh ověřte číslo výkresu, kapacitu a počet jízd. Rozdíly zvýrazněte ještě před zadáním výpočtů.",
+    "technicke-prilohy",
+    "Soupis podkladů",
+    "eia-oznameni-zameru",
+    "Příprava oznámení"
+  ],
+  "dve-varianty-umisteni-venkovni-jednotky": [
+    "Porovnání poloh u Vašeho objektu",
+    "Do stejného výkresu vyznačte obě polohy, směr výfuku a nejbližší okna. Přiložte technický list jednotky.",
+    "hlukove-studie",
+    "Výpočet před montáží",
+    "/poradna/cena-hlukove-studie-podklady-nabidka/",
+    "Cena podle rozsahu"
+  ],
+  "mereni-emisi-kotelna-vice-kotlu": [
+    "Co připravit k měření",
+    "Označte společné a samostatné komíny a ke každému kotli připojte plánovaný režim v době měření.",
+    "/mereni-emisi-kotelen/",
+    "Měření emisí kotelen",
+    "/provozy-a-technologie/kotelny/",
+    "Seznam podkladů pro kotelnu"
+  ],
+  "jak-cist-zaver-rozptylove-studie": [
+    "Změna projektu po výpočtu",
+    "Vyznačte změněnou polohu výduchu a domy, kterých se změna může týkat. Uveďte, zda se mění i provozní doba.",
+    "rozptylove-studie",
+    "Podklady pro studii",
+    "imisni-dopady",
+    "Dopady v okolí"
+  ],
+  "zmena-integrovaneho-povoleni-ippc-podstatna-zmena": [
+    "Přehled úprav výrobní linky",
+    "Srovnejte kapacitu, vstupy a výstupy linky před úpravou a po ní. Vyznačte, kterých částí rozhodnutí se změna týká.",
+    "ippc-integrovana-povoleni",
+    "Zadání změny IPPC",
+    "technicke-prilohy",
+    "Přehled příloh"
+  ],
   "bezpecnostni-listy-v-provozu-co-musi-zamestnavatel": [
     "Potřebujete prověřit dokumentaci výrobku, nebo podmínky při práci?",
     "U směsi začněte kontrolou bezpečnostního listu. Pro posouzení expozice popište i způsob aplikace, délku práce a odsávání.",

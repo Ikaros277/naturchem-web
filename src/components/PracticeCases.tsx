@@ -18,6 +18,12 @@ const casesByPage: Partial<Record<string, readonly (keyof typeof archivedPractic
   "sluzby/ippc-integrovana-povoleni": ["ippcLandfill"],
   "mereni-hluku-tepelneho-cerpadla-vzt": ["stationNoise"],
   "sluzby/vypocty-osvetleni": ["grocery"],
+  "sluzby/bezpecnostni-listy": ["chemicalReview"],
+  "sluzby/chemicke-latky": ["safetySheets"],
+  "sluzby/eia-posudky-poradenstvi": ["eiaRecycling", "recyclingDispersion"],
+  "sluzby/zjistovaci-rizeni-eia": ["eiaRecycling"],
+  "sluzby/odborne-posudky": ["dieselPermit"],
+  "sluzby/technicke-prilohy": ["ippcBio"],
   "sluzby/rozptylove-studie": ["earthworks"]
 };
 

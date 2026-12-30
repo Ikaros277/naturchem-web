@@ -21,6 +21,10 @@ module.exports = function createLoader(overrides = {}) {
     cache.set(resolved, mod);
     const localRequire = (name) => {
       if (Object.hasOwn(overrides, name)) return overrides[name];
+      // Field guides are shared by service, landing and sector renders in Node.
+      if (name === "./field-guide.module.css" && fs.existsSync(path.resolve(path.dirname(resolved), name))) {
+        return { __esModule: true, default: new Proxy({}, { get: (_, key) => String(key) }) };
+      }
       if (name.startsWith("@/")) return load(path.join(root, "src", name.slice(2)));
       if (name.startsWith(".")) return load(path.resolve(path.dirname(resolved), name));
       return require(name);

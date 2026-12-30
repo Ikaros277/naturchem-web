@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { contactUrl } from "@/lib/contact-url";
+import { FieldGuide } from "./FieldGuide";
 import { PracticeCases } from "./PracticeCases";
 import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -119,6 +120,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
       </nav>}
       {regional && <nav className={styles.routes} aria-label="Účel měření hluku">
         <a href={href("/mereni-hluku-ke-kolaudaci")}>Podklady ke kolaudaci</a>
+        <a href={href("/poradna/cena-hlukove-studie-podklady-nabidka")}>Cena studie před stavbou</a>
         <a href={href("/mereni-hluku-tepelneho-cerpadla-vzt")}>Hluk čerpadla a vzduchotechniky</a>
         <a href={href("/sluzby/pracovni-prostredi")}>Hluk při práci</a>
       </nav>}
@@ -190,6 +192,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         </aside>
       </section>
       {locale === "cs" && <PracticeCases slug={landing.slug} />}
+      {locale === "cs" && <FieldGuide slug={landing.slug} />}
       <ServicePoradnaTeaser locale={locale} serviceSlug={landing.slug} existing={landing.relatedLinks} />
       {locale === "cs" && categorisation ? <AccreditedMeasurementScope kind="workplace" title="Akreditovaná měření pro podklady ke kategorizaci" /> : null}
       <section className={styles.detailsSection} aria-labelledby="service-details-heading">

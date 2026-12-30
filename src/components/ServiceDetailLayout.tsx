@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { AssignmentExample } from "./AssignmentExample";
+import { FieldGuide } from "./FieldGuide";
 import { PracticeCases } from "./PracticeCases";
 import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { ContextualPageLinks, noiseAreas } from "@/components/ContextualPageLinks";
@@ -282,6 +283,7 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
           </aside>
         </section>
         {locale === "cs" && <PracticeCases slug={content.slug} />}
+      {locale === "cs" && <FieldGuide slug={content.slug} />}
         {editorialEmissions ? <EmissionsServiceDetails whenNeeded={content.whenNeeded} evidence={evidence} faqItems={faqItems} faqUiLabels={faqUiLabels} /> : <section className={styles.detailsSection} aria-labelledby="service-details-heading">
           <h2 className="sr-only" id="service-details-heading">{ui.details}</h2>
           <div className={faqItems.length ? styles.detailsGrid : styles.detailsGridSolo}>

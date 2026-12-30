@@ -434,7 +434,7 @@ export async function POST(request: Request) {
 
     let serverScheduled = false;
     try {
-      const job = serverLead(formData, leadId, category, selectedServices.length);
+      const job = serverLead(formData, leadId, category, selectedServices.length, apiLocale);
       if (job) {
         after(job);
         serverScheduled = true;

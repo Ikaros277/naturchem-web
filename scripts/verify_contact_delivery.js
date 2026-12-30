@@ -142,7 +142,10 @@ async function main() {
     const sent = [];
     global.fetch = async (_, options) => { sent.push(options.body); return Response.json({}); };
     await server.serverLead(fixtureData, id, "studie", 1)();
+    await server.serverLead(fixtureData, id, "studie", 1, "de")();
     global.fetch = blocked;
+    assert.equal(JSON.parse(sent[0]).events[0].params.page_location, "https://www.naturchem.cz/kontakt/");
+    assert.equal(JSON.parse(sent[1]).events[0].params.page_location, "https://www.naturchem.cz/de/kontakt/");
     assert.equal(JSON.parse(sent[0]).events[0].params.lead_id, id);
     assert.ok(!sent[0].includes("example.invalid"));
   } finally { process.env = saved; }

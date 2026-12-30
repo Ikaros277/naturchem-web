@@ -13,6 +13,10 @@ import type { Locale } from "@/lib/i18n/locales";
 import { company } from "@/lib/site";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
+import { serverLead } from "@/lib/server-lead";
+import { sourceTicket } from "@/lib/lead-ticket";
+import { channels } from "@/lib/lead-sources";
+
 const MAX_SUBJECT_LEN = 200;
 
 const apiMessages = {
@@ -243,7 +247,12 @@ export async function POST(request: Request) {
       : measurement === "pending" ? "načtení nepotvrzeno"
       : measurement === "inactive" ? "bez aktivního souhlasu"
       : measurement === "unavailable" ? "měření nedostupné" : "nezjištěno";
+    const eligible = measurement === "loaded" || measurement === "pending";
+    const source = eligible ? channels.find(c => c === formData.get("contactSource")) : undefined;
+    const record = ["NCLEAD1", leadId, new Date().toISOString(), apiLocale, category, source || "unknown",
+      ["loaded", "pending", "inactive", "unavailable"].includes(measurement) ? measurement : "unknown"].join(" ");
     const emailBody = [
+      record,
       `Nová poptávka z webu NATURCHEM`,
       `ID poptávky: ${leadId}`,
       `GA4 před odesláním: ${measurementLabel}`,
@@ -423,9 +432,19 @@ export async function POST(request: Request) {
       }
     }
 
+    let serverScheduled = false;
+    try {
+      const job = serverLead(formData, leadId, category, selectedServices.length);
+      if (job) {
+        after(job);
+        serverScheduled = true;
+      }
+    } catch { /* Fall back to the consent-gated browser event before scheduling only. */ }
     return NextResponse.json({
       ok: true,
       message: msg.success,
+      serverScheduled,
+      sourceTicket: sourceTicket(leadId, resendApiKey),
       leadId
     });
   } catch (error) {

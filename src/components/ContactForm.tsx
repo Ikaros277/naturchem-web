@@ -1,5 +1,8 @@
 "use client";
 
+import { InquirySource } from "@/components/InquirySource";
+import { attachSession } from "@/lib/lead-ga";
+import { contactSource } from "@/lib/lead-sources";
 import { useRef, useState } from "react";
 
 import { legalPaths } from "@/lib/legal";
@@ -95,6 +98,7 @@ export function ContactForm({
   // The initial selection arrives after hydration. An explicit empty list
   // means the visitor cleared the selection and must not be prefilled again.
   const [serviceEdits, setSelectedServices] = useState<ContactServiceOption[] | null>(null);
+  const [ticket, setTicket] = useState("");
   const selectedServices = serviceEdits ?? initialServices;
   const checkedEarlyEdits = useRef(false);
   const hasDraft = edited || attachments.length > 0 ||
@@ -220,7 +224,14 @@ export function ContactForm({
     setFeedback(t.sending);
 
     try {
-      formData.set("measurementState", leadMeasurementState());
+      if (leadMeasurementState() === "loaded" && process.env.NEXT_PUBLIC_SERVER_LEADS === "1") {
+        await attachSession(formData);
+      }
+      const measurement = leadMeasurementState();
+      formData.set("measurementState", measurement);
+      if ((measurement === "loaded" || measurement === "pending") && typeof document !== "undefined") {
+        formData.set("contactSource", contactSource(window.location.href, document.referrer));
+      }
       const response = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Accept-Language": locale },
@@ -230,6 +241,8 @@ export function ContactForm({
         ok: boolean;
         message: string;
         leadId?: string;
+        sourceTicket?: string;
+        serverScheduled?: boolean;
       };
 
       if (!response.ok || !result.ok) {
@@ -248,7 +261,8 @@ export function ContactForm({
       setAttachments([]);
       setSelectedServices([]);
       if (!isHoneypotSubmission && result.leadId) {
-        sendGtagEvent("generate_lead", {
+        setTicket(result.sourceTicket || "");
+        if (!result.serverScheduled) sendGtagEvent("generate_lead", {
           form_id: "poptavkovy-formular",
           ...(fromGuide ? { inquiry_origin: "pruvodce" } : {}),
           inquiry_category: categoryForEvent,
@@ -275,6 +289,7 @@ export function ContactForm({
           {t.successTitle}
         </h2>
         <p className="contact-form-success-message">{feedback}</p>
+        {ticket && <InquirySource ticket={ticket} locale={locale} />}
         <p className="contact-form-survey-note muted">
           {t.surveyAfterSuccess}{" "}
           <LocaleLink href="/dotaznik-spokojenosti">{t.surveyAfterSuccessLink}</LocaleLink>.

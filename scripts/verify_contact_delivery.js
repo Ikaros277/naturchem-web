@@ -106,6 +106,46 @@ async function main() {
   process.env.RESEND_API_KEY = "test-only-not-a-real-key";
   process.env.CONTACT_FROM_EMAIL = "forms@example.invalid";
   process.env.CONTACT_TO_EMAILS = "office@example.invalid";
+  const { contactSource } = load(path.join(root, "src/lib/lead-sources.ts"));
+  assert.equal(contactSource("https://example.invalid/", "https://gemini.google.com/foo"), "gemini");
+  assert.equal(contactSource("https://example.invalid/?utm_source=private", "https://fakegoogle.com/"), "unknown");
+  const { verifyTicket, sourceTicket } = load(path.join(root, "src/lib/lead-ticket.ts"));
+  const id = "00000000-0000-4000-8000-000000000000";
+  const ticket = sourceTicket(id, "fixture");
+  assert.equal(verifyTicket(ticket, "fixture"), id);
+  assert.equal(verifyTicket(ticket, "other"), undefined);
+  const calls = [];
+  const sourceApi = createLoader({
+    resend: { Resend: class { emails = { send: async (...args) => { calls.push(args); return { data: { id: "fixture" } }; } }; } }
+  })(path.join(root, "src/app/api/inquiry-source/route.ts"));
+  const postAnswer = (answer, proof) => {
+    const body = JSON.stringify({ answer, ticket: proof });
+    return sourceApi.POST(new Request("https://example.invalid/api/inquiry-source/", {
+      method: "POST", body, headers: { "Content-Type": "application/json", "Content-Length": String(body.length) }
+    }));
+  };
+  const signed = sourceTicket(id, process.env.RESEND_API_KEY);
+  assert.equal((await postAnswer("google", ticket)).status, 400);
+  assert.equal((await postAnswer("arbitrary", signed)).status, 400);
+  assert.equal((await postAnswer("chatgpt", signed)).status, 200);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0][0].text, "NCANSWER1 " + id + " chatgpt");
+  assert.equal(calls[0][1].idempotencyKey, "inquiry-source-" + id);
+  const server = load(path.join(root, "src/lib/server-lead.ts"));
+  const fixtureData = data({ measurementState: "inactive", gaClient: "123.456", gaSession: "1000" });
+  const saved = process.env;
+  try {
+    process.env = { ...saved, NEXT_PUBLIC_SERVER_LEADS: "1", NEXT_PUBLIC_GA_MEASUREMENT_ID: "G-FIXTURE", GA4_API_SECRET: "fixture" };
+    assert.equal(server.serverLead(fixtureData, id, "studie", 1), undefined);
+    fixtureData.set("measurementState", "loaded");
+    const blocked = global.fetch;
+    const sent = [];
+    global.fetch = async (_, options) => { sent.push(options.body); return Response.json({}); };
+    await server.serverLead(fixtureData, id, "studie", 1)();
+    global.fetch = blocked;
+    assert.equal(JSON.parse(sent[0]).events[0].params.lead_id, id);
+    assert.ok(!sent[0].includes("example.invalid"));
+  } finally { process.env = saved; }
   delete process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
   delete process.env.TURNSTILE_SECRET_KEY;
 
@@ -119,6 +159,9 @@ async function main() {
     assert.equal(result.status, 200);
     const body = await result.json();
     assert.equal(body.message, require(path.join(root, "messages", locale + ".json")).contactForm.successMessage, "API success and client copy must share the verified 24-hour reaction promise");
+    assert.ok(body.sourceTicket.startsWith(body.leadId + "."));
+    assert.equal(body.serverScheduled, false);
+    assert.ok(fixture.emails[0].text.startsWith("NCLEAD1 " + body.leadId));
     assert.match(body.leadId, /^[\da-f-]{36}$/);
     assert.ok(fixture.emails[0].text.includes(`ID poptávky: ${body.leadId}`));
     assert.ok(fixture.emails[0].subject.includes(body.leadId.slice(0, 8)));
@@ -435,6 +478,9 @@ async function main() {
   assert.equal((await api().submit(empty)).status, 400);
   assert.ok(compactTree.findIndex(node => node.props?.name === "message") < compactTree.indexOf(optional), "No optional section interrupts the essential name/contact/message fields");
   let finish;
+  const scheduled = client(data(), async () => Response.json({ ok: true, leadId: "test-id", serverScheduled: true }));
+  await scheduled.submit();
+  assert.equal(scheduled.events.length, 0);
   const duplicate = client(data(), () => new Promise((resolve) => { finish = resolve; }));
   const first = duplicate.submit();
   await duplicate.submit();

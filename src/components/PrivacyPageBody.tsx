@@ -45,6 +45,11 @@ export async function PrivacyPageBody({ locale }: { locale: Locale }) {
         ))}
       </ul>
       <p>{s.dataCollected.contactForm.sourceNote}</p>
+      <p>{{
+        cs: "Pro kontrolu doručení evidujeme ID, čas, jazyk a druh poptávky. Po odeslání můžete dobrovolně uvést, jak jste se o nás dozvěděli. Se souhlasem se statistikami přiřazujeme také zdroj návštěvy. Pro vyhodnocení používáme ID poptávky bez jména, kontaktů a obsahu zprávy.",
+        en: "We record the inquiry ID, time, language and category to check delivery. You may optionally tell us how you heard about us after submitting. With analytics consent we also associate the visit source. Reports use the inquiry ID without names, contact details or message content.",
+        de: "Zur Zustellkontrolle erfassen wir Anfrage-ID, Zeit, Sprache und Kategorie. Nach dem Absenden können Sie freiwillig angeben, wie Sie von uns erfahren haben. Mit Statistik-Einwilligung ordnen wir die Besuchsquelle zu. Die Auswertung nutzt die Anfrage-ID ohne Namen, Kontaktdaten oder Nachrichtentext."
+      }[locale]}</p>
 
       <h3>{s.dataCollected.emailPhone.subheading}</h3>
       <p>

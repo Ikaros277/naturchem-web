@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { AssignmentExample } from "./AssignmentExample";
 import { PracticeCases } from "./PracticeCases";
 import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { ContextualPageLinks, noiseAreas } from "@/components/ContextualPageLinks";
@@ -160,6 +161,15 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
         </div>
       </div>
       <div className={`container ${styles.body}`}>
+        {locale === "cs" && noise && <nav className={styles.routes} aria-label="Měření podle situace">
+          <a href={href("/mereni-hluku-tepelneho-cerpadla-vzt")}>Čerpadlo, VZT a stížnosti okolí</a>
+          <a href={href("/mereni-hluku-ke-kolaudaci")}>Hluk ke kolaudaci</a>
+          <a href={href("/sluzby/pracovni-prostredi")}>Hluk na pracovišti</a>
+        </nav>}
+        {locale === "cs" && content.slug === "sluzby/hlukove-studie" && <p className={styles.studyScope}>
+          <strong>Kolik stojí hluková studie?</strong>{" "}
+          {quoteBasis}
+        </p>}
         {editorialEmissions && <nav className={styles.routes} aria-label="Měření podle provozu">
           <a href={href("/mereni-emisi-kotelen")}>Měření emisí kotelen</a>
           <a href={href("/mereni-emisi-lakoven")}>Měření emisí lakoven</a>
@@ -250,13 +260,16 @@ export function ServiceDetailLayout({ content, contactHref, contactLabel, faqIte
                 <h2 id="service-docs-heading">{ui.docs}</h2>
               </div>
               {quoteBasis ? <>
-                <p className={styles.quoteBasis} data-service-quote-basis>{quoteBasis}</p>
+                <p className={styles.quoteBasis} data-service-quote-basis>{locale === "cs" && content.slug === "sluzby/hlukove-studie"
+                  ? "Pošlete nám situaci stavby, polohu zdrojů hluku a jejich provozní dobu. U čerpadla přiložte technický list, u areálu také počet jízd ve dne a v noci."
+                  : quoteBasis}</p>
                 <details className={styles.optionalDocs}>
                   <summary>Co se k nabídce ještě hodí</summary>
                   <DetailList items={content.docs} />
                   {editorialEmissions && <p className={styles.requestTiming}>Uveďte také požadovaný termín měření.</p>}
                 </details>
               </> : <DetailList items={content.docs} />}
+              {locale === "cs" && <AssignmentExample slug={content.slug} />}
             </div>
             <div className={styles.panelAction}>
 

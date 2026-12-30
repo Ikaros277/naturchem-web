@@ -129,9 +129,14 @@ export function ContactForm({
     .replace("{email}", company.email)
     .replace("{phone}", company.phones[0]);
 
+  function reportIssue(reason: "contact" | "validation" | "attachment" | "verification" | "delivery" | "connection") {
+    sendGtagEvent("inquiry_error_" + reason, { form_id: "poptavkovy-formular" });
+  }
+
   function updateAttachments(files: File[]) {
     const error = getAttachmentError(files);
     setAttachments(files);
+    if (error) reportIssue("attachment");
     setAttachmentError(error ? t[error] : "");
   }
 
@@ -191,6 +196,7 @@ export function ContactForm({
     const phone = String(formData.get("phone") ?? "").trim();
 
     if (!email && !phone) {
+      reportIssue("contact");
       setContactChannelError(true);
       setStatus("error");
       setFeedback("");
@@ -203,6 +209,7 @@ export function ContactForm({
     const uploadError = getAttachmentError(files);
     setAttachmentError(uploadError ? t[uploadError] : "");
     if (uploadError) {
+      reportIssue("attachment");
       setStatus("error");
       setFeedback("");
       const supplements = form.querySelector<HTMLDetailsElement>(".contact-form-supplements");
@@ -212,6 +219,7 @@ export function ContactForm({
     }
 
     if (turnstileSiteKey && !formData.get("cf-turnstile-response")) {
+      reportIssue("verification");
       setStatus("error");
       setFeedback(locale === "cs"
         ? "Vyčkejte na ověření proti spamu a zkuste zprávu odeslat znovu. Vyplněné údaje zůstanou ve formuláři."
@@ -243,9 +251,11 @@ export function ContactForm({
         leadId?: string;
         sourceTicket?: string;
         serverScheduled?: boolean;
+        issue?: string;
       };
 
       if (!response.ok || !result.ok) {
+        reportIssue(result.issue === "verification" ? "verification" : response.status === 400 ? "validation" : "delivery");
         setStatus("error");
         setFeedback(result.message || sendFailureMessage);
         if (turnstileSiteKey) setTurnstileResetKey((current) => current + 1);
@@ -274,6 +284,7 @@ export function ContactForm({
         });
       }
     } catch {
+      reportIssue("connection");
       setStatus("error");
       setFeedback(sendFailureMessage);
       if (turnstileSiteKey) setTurnstileResetKey((current) => current + 1);
@@ -309,6 +320,7 @@ export function ContactForm({
       action="/api/contact/"
       encType="multipart/form-data"
       onSubmit={handleSubmit}
+      onInvalidCapture={() => reportIssue("validation")}
       data-file-drag={draggingFiles || undefined}
       onDragOver={(event) => {
         if (!event.dataTransfer.types.includes("Files")) return;
@@ -335,7 +347,7 @@ export function ContactForm({
             </span>
           </> : t.formTitle}
         </h2>
-        {locale === "de" && <p className="contact-form-lead">{t.formLead}</p>}
+        <p className="contact-form-lead">{locale === "cs" ? "Na Vaše zadání odpovíme do 24 hodin." : locale === "en" ? "We will respond to your inquiry within 24 hours." : t.formLead}</p>
       </header>
       {turnstileSiteKey && (
         <noscript>
@@ -393,7 +405,7 @@ export function ContactForm({
             className={`contact-form-channel-hint ${contactChannelError ? "contact-form-feedback-error" : "muted"}`}
             role={contactChannelError ? "alert" : undefined}
           >
-            {contactChannelError ? t.contactRequired : t.contactChannelHint}
+            {contactChannelError ? t.contactRequired : <strong>{t.contactChannelHint}</strong>}
           </p>
 
           <p>

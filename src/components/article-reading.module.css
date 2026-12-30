@@ -195,3 +195,17 @@
   }
   .reading .summary { margin-bottom: 1.6rem; }
 }
+
+.reading .practiceNote {
+  margin: 1.4rem 0 2rem;
+  padding: .2rem 0 .2rem clamp(1rem, 3vw, 1.5rem);
+  border-inline-start: 3px solid #62977c;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #284552;
+}
+.practiceNote strong { color: #143747; font-size: 1.1rem; }
+.reading .practiceNote p { margin: .4rem 0; font-size: inherit; line-height: inherit; }
+.practiceNote div { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.practiceNote a { color: #165e47; font-weight: 600; padding-block: .6rem; text-decoration: underline; text-underline-offset: .22em; }
+.practiceNote a:hover, .practiceNote a:focus-visible { color: #122f42; }

@@ -152,6 +152,7 @@ export default async function CmsArticlePage({ params }: Props) {
 
       <div className="container article-page-body page-first-section">
         <ArticleReadingLayout
+          slug={article.slug}
           locale={locale}
           headings={reading.headings}
           wordCount={reading.wordCount}

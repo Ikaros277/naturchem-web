@@ -14,6 +14,10 @@ const casesByPage: Partial<Record<string, readonly (keyof typeof archivedPractic
   "mereni-hluku-ceske-budejovice": ["forestry"],
   "sluzby/mereni-vibraci": ["forestry"],
   "sluzby/pracovni-prostredi": ["forestry"],
+  "sluzby/ispop": ["ispopMunicipal"],
+  "sluzby/ippc-integrovana-povoleni": ["ippcLandfill"],
+  "mereni-hluku-tepelneho-cerpadla-vzt": ["stationNoise"],
+  "sluzby/vypocty-osvetleni": ["grocery"],
   "sluzby/rozptylove-studie": ["earthworks"]
 };
 

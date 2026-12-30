@@ -41,6 +41,7 @@ export function OutboundLinkTelemetry() {
       };
       const servicePlacement = a.closest<HTMLElement>("[data-service-placement]")?.dataset.servicePlacement;
       const placement = servicePlacement === "home_service_index" ? "home_service_index"
+        : servicePlacement === "article_practice" ? "article_practice"
         : servicePlacement === "home_situation_paths" ? "home_situation_paths"
         : a.closest(".service-groups-accordion") ? "service_catalog"
         : a.closest(".article-related-services") ? "article_related_service" : null;

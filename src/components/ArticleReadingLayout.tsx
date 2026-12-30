@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Locale } from "@/lib/i18n/locales";
 import { articleOutlineMode, articleReadingCopy, type ArticleHeading } from "@/lib/article-reading";
 import styles from "./article-reading.module.css";
+import { ArticlePracticeNote } from "./ArticlePracticeNote";
 import { ArticlePosition } from "./ArticlePosition";
 
 function OutlineLinks({ headings }: { headings: ArticleHeading[] }) {
@@ -28,12 +29,13 @@ type Props = {
   headings: ArticleHeading[];
   wordCount: number;
   excerpt: string;
+  slug?: string;
   summaryLabel: string;
   summaryAria: string;
   children: ReactNode;
 };
 
-export function ArticleReadingLayout({ locale, headings, wordCount, excerpt, summaryLabel, summaryAria, children }: Props) {
+export function ArticleReadingLayout({ slug, locale, headings, wordCount, excerpt, summaryLabel, summaryAria, children }: Props) {
   const copy = articleReadingCopy[locale];
   const mode = articleOutlineMode(headings.length, wordCount);
   const sentences = [...new Intl.Segmenter(locale, { granularity: "sentence" }).segment(excerpt)]
@@ -59,6 +61,7 @@ export function ArticleReadingLayout({ locale, headings, wordCount, excerpt, sum
           <p>{excerpt}</p>
         </details> : null}
       </aside> : null}
+      {locale === "cs" && slug && <ArticlePracticeNote slug={slug} />}
       <div className="article-content"><div className="article-body" data-article-reading-body>{children}</div></div>
       {mode === "rail" ? <p className={styles.back}><a href="#article-outline"><span aria-hidden="true">↑</span> {copy.back}</a></p> : null}
     </article>

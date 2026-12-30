@@ -483,7 +483,7 @@ export const seoLandings: SeoLanding[] = [
   },
   {
     slug: "mereni-hluku-tepelneho-cerpadla-vzt",
-    title: "Měření hluku tepelného čerpadla a VZT",
+    title: "Měření hluku tepelného čerpadla – cena a protokol",
     metaDescription:
       "Měření hluku tepelného čerpadla, VZT a chlazení. Protokol pro kolaudaci, stavební řízení nebo řešení stížností okolí.",
     h1: "Měření hluku tepelného čerpadla a VZT",

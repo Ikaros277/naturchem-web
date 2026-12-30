@@ -5,7 +5,7 @@ excerpt: "Hluková studie malého rozsahu vychází orientačně na 5 000–15 0
 author: NATURCHEM
 status: published
 publishedAt: "2026-11-02"
-updatedAt: "2026-11-08"
+updatedAt: "2026-12-30"
 topic: "Hluk a vibrace"
 heroImage: /uploads/poradna-2026/hlukova-studie-cena.webp
 ---
@@ -16,9 +16,9 @@ U jedné venkovní jednotky nás zajímá, kam ji chcete umístit a jaké údaje
 
 | Rozsah studie | Orientační cena bez DPH | Příklad zadání |
 | --- | ---: | --- |
-| Malý | 5 000–15 000 Kč | Jedna venkovní jednotka s určeným umístěním a dostupnými údaji výrobce. |
-| Střední | 15 000–25 000 Kč | Několik zařízení v jednom provozu, například vzduchotechnika a chlazení. |
-| Velký | Od 25 000 Kč až po vyšší desítky tisíc Kč | Výrobní areál s více zdroji, obslužnou dopravou a několika variantami provozu. |
+| Malý | 5 000–15 000 Kč | [Jedna venkovní jednotka](/kontakt/?service=Hlukov%C3%A9%20studie&message=Pros%C3%ADm%20o%20cenu%20hlukov%C3%A9%20studie%20pro%20jednu%20venkovn%C3%AD%20jednotku.%20Typ%2C%20um%C3%ADst%C4%9Bn%C3%AD%20a%20provozn%C3%AD%20doba%3A#poptavkovy-formular) s určeným umístěním a dostupnými údaji výrobce. |
+| Střední | 15 000–25 000 Kč | [Několik zařízení](/kontakt/?service=Hlukov%C3%A9%20studie&message=Pros%C3%ADm%20o%20cenu%20hlukov%C3%A9%20studie%20pro%20n%C4%9Bkolik%20za%C5%99%C3%ADzen%C3%AD.%20Popis%20zdroj%C5%AF%2C%20um%C3%ADst%C4%9Bn%C3%AD%20a%20soub%C4%9Bh%20provozu%3A#poptavkovy-formular) v jednom provozu, například vzduchotechnika a chlazení. |
+| Velký | Od 25 000 Kč až po vyšší desítky tisíc Kč | [Výrobní areál](/kontakt/?service=Hlukov%C3%A9%20studie&message=Pros%C3%ADm%20o%20cenu%20hlukov%C3%A9%20studie%20pro%20v%C3%BDrobn%C3%AD%20are%C3%A1l.%20Zdroje%2C%20doprava%20a%20varianty%20provozu%3A#poptavkovy-formular) s více zdroji, obslužnou dopravou a několika variantami provozu. |
 
 Při nacenění posuzujeme počet zdrojů hluku, jejich umístění vůči okolní zástavbě a provozní dobu. Výpočet se může rozšířit o noční provoz, souběh zařízení nebo srovnání více umístění. Když potřebujeme doplnit akustické údaje měřením, domluvíme s Vámi i rozsah měření.
 

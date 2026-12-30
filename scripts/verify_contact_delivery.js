@@ -519,7 +519,11 @@ async function main() {
   }
   const failed = client(data(), () => Response.json({ ok: false, message: "Synthetic failure" }, { status: 502 }));
   await failed.submit();
-  assert.equal(failed.events.length, 0);
+  assert.deepEqual(failed.events, [{name: "inquiry_error_delivery", params: {form_id: "poptavkovy-formular"}}]);
+  const missing = client(data({email: "", phone: ""}));
+  await missing.submit();
+  assert.equal(missing.requests.length, 0);
+  assert.deepEqual(missing.events, [{name: "inquiry_error_contact", params: {form_id: "poptavkovy-formular"}}]);
   console.log("PASS contact delivery: upload limits, double-submit guard, CS/EN/DE, Turnstile action and hostname validation, async confirmations, failure isolation, lead identity and spam exclusion");
 }
 

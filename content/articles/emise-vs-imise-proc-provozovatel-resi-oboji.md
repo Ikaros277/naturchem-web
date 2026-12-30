@@ -2,12 +2,12 @@
 headingIds: {"Měření emisí a posouzení vlivu na okolí":"kapitola-jak-vam-pomuzeme","Změny výduchu, plochy a režimu zdroje":"kapitola-bezne-situace"}
 headingAliases: {"kapitola-proc-je-rozdil-mezi-emisemi-a-imisemi-dulezity":"kapitola-zakladni-rozdil","kapitola-emise-ze-zdroje":"kapitola-zakladni-rozdil","kapitola-imise-v-okoli":"kapitola-zakladni-rozdil","kapitola-rozptylovy-model":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-imisni-limity":"kapitola-co-musi-resit-provozovatel","kapitola-pozadove-znecisteni":"kapitola-co-musi-resit-provozovatel","kapitola-prispevek-zameru":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-proc-nestaci-splnit-emisni-limit":"kapitola-k-cemu-slouzi-rozptylova-studie","kapitola-priklady-z-praxe":"kapitola-bezne-situace","kapitola-jake-podklady-jsou-potreba":"kapitola-bezne-situace","kapitola-nejcastejsi-chyby":"kapitola-bezne-situace","kapitola-shrnuti":"kapitola-jak-vam-pomuzeme","kapitola-vecna-opora-clanku":"kapitola-zdroje"}
 heroImage: "/hero/generated-2026-09/emise-imise.webp"
-title: "Emise a imise: co znamenají pro provozovatele"
+title: "Emise a imise: jaký je rozdíl a kdy měřit?"
 slug: "emise-vs-imise-proc-provozovatel-resi-oboji"
 excerpt: "Rozdíl mezi emisemi zdroje a kvalitou ovzduší v okolí. K čemu slouží měření, limity a rozptylová studie."
 author: "Ing. František Hezina"
 publishedAt: "2026-05-03"
-updatedAt: "2026-11-19"
+updatedAt: "2026-12-30"
 topic: "Emise"
 topics: ["Rozptylové studie"]
 ---

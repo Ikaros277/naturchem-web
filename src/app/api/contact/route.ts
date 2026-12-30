@@ -199,7 +199,7 @@ export async function POST(request: Request) {
           verification.errorCodes.join(",") || "unknown"
         );
         return NextResponse.json(
-          { ok: false, message: msg.securityCheckFailed },
+          { ok: false, message: msg.securityCheckFailed, issue: "verification" },
           { status: 400 }
         );
       }

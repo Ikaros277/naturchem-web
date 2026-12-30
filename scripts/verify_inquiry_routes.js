@@ -69,7 +69,8 @@ function check(lang, segment, slug, choice, count) {
   const primary = segment === "sluzby" && slug === "mereni-vibraci"
     ? require("./lib/check-field-inquiry")(main, readContactUrlPrefill, lang)
     : main;
-  const links = [...primary.matchAll(/href="([^"]*kontakt[^"]*)"/g)]
+  const standard = primary.replace(/<aside\b[^>]*data-service-placement="article_practice"[^>]*>[\s\S]*?<\/aside>/g, "");
+  const links = [...standard.matchAll(/href="([^"]*kontakt[^"]*)"/g)]
     .map(m => new URL(m[1].replaceAll("&amp;", "&"), "https://www.naturchem.cz"))
     .filter(u => u.searchParams.has("service") || u.searchParams.has("services"));
   const label = lang + "/" + slug;
@@ -87,6 +88,12 @@ function check(lang, segment, slug, choice, count) {
     assert.equal(main.split("/sluzby/mereni-vibraci/#podklady").length, 2, "Only in the workplace scenario");
   }
   assert.equal(links.length, count, label);
+  if (slug === "cena-hlukove-studie-podklady-nabidka") {
+    const messages = links.map(url => readContactUrlPrefill(url.search).initialMessage);
+    for (const scope of ["jednu venkovní jednotku", "několik zařízení", "výrobní areál"]) {
+      assert.equal(messages.filter(message => message.includes(scope)).length, 1, scope);
+    }
+  }
   for (const url of links) {
     assert.equal(url.pathname, (lang === "cs" ? "" : "/" + lang) + "/kontakt/", label);
     assert.equal(url.hash, "#poptavkovy-formular", label);
@@ -178,6 +185,17 @@ function checkLandingBriefs(folder, lang, prefix) {
     const main = fs.readFileSync(path.join(folder, slug + ".html"), "utf8").match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
     assert.ok(main, id);
     const links = [...main.matchAll(/<a\b[^>]*href="([^"]*\/kontakt\/\?[^"]*)"[^>]*>([\s\S]*?)<\/a>/g)];
+    if (slug === "mereni-tezkych-kovu-emise" && lang === "cs") {
+      assert.equal(links.length, 4, id);
+      const routes = links.splice(1, 2);
+      for (const [index, [, href]] of routes.entries()) {
+        const url = new URL(href.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+        assert.equal(url.pathname + url.hash, "/kontakt/#poptavkovy-formular");
+        const form = readContactUrlPrefill(url.search);
+        assert.deepEqual(form.initialServices, [index ? "Měření pracovního prostředí" : "Měření emisí"]);
+        assert.match(form.initialMessage, index ? /pracovním ovzduší/ : /na výduchu/);
+      }
+    }
     assert.equal(links.length, 2, id);
     assert.equal(links[0][1], links[1][1], id);
     for (const [, href, html] of links) {
@@ -388,7 +406,7 @@ for (const lang of ["cs", "en", "de"]) {
     assert.ok(dest?.title && !dest.title.startsWith("/"), lang + ": service label missing on " + slug);
   }
 }
-for (const [slug, choice] of Object.entries(articles)) check("cs", "poradna", slug, choice, 1);
+for (const [slug, choice] of Object.entries(articles)) check("cs", "poradna", slug, choice, slug === "cena-hlukove-studie-podklady-nabidka" ? 4 : 1);
 check("cs", "", "autorizovana-osoba-mereni-emisi", "Měření emisí", 2);
 for (const lang of ["cs", "en", "de"]) {
   const prefix = lang === "cs" ? "" : "/" + lang;
@@ -431,6 +449,30 @@ for (const lang of ["cs", "en", "de"]) {
     }
   }
 }
+for (const [article, choices] of Object.entries({
+  "bezpecnostni-listy-v-provozu-co-musi-zamestnavatel": ["bezpecnostni-listy", "pracovni-prostredi"],
+  "provozni-rad-zdroje-znecistovani-ovzdusi": ["provozni-rady", "provozni-rady"],
+  "plynova-kotelna-03-50-mw-nox-co-mereni-povoleni": ["povoleni-provozu"],
+  "praskova-lakovna-povoleni": ["povoleni-provozu"],
+  "oznameni-zameru-eia-co-to-je-a-kdy-je-potreba": ["eia-oznameni-zameru"],
+  "kalendar-povinnosti-podnikoveho-ekologa": ["ispop"],
+  "chladova-zatez-na-pracovisti": ["mereni-tepelna-chladova-zatez"],
+  "odborny-posudek-podle-zakona-o-ochrane-ovzdusi-kdy-je-potreba-a-co-musi-obsahovat": ["odborne-posudky"]
+})) {
+  const block = fs.readFileSync(path.join(root, ".next/server/app/cs/poradna", article + ".html"), "utf8")
+    .split('data-service-placement="article_practice"')[1]?.split("</aside>")[0];
+  assert.ok(block, article);
+  const links = [...block.matchAll(/href="([^"]*kontakt[^"]*)"/g)];
+  assert.equal(links.length, choices.length, article);
+  links.forEach(([, href], i) => {
+    const url = new URL(href.replaceAll("&amp;", "&"), "https://www.naturchem.cz");
+    assert.equal(url.pathname + url.hash, "/kontakt/#poptavkovy-formular");
+    const form = readContactUrlPrefill(url.search);
+    assert.deepEqual(form.initialServices, [expected[choices[i]]], article);
+    assert.ok(form.initialMessage.trim(), article);
+  });
+}
+
 const vibrationArticles = [
   "automotive-provoz-co-se-typicky-meri-a-posuzuje",
   "kategorizace-praci-jake-mereni-je-potreba-jako-podklad",

@@ -427,3 +427,8 @@
   .feature p { grid-column: 1 / -1; }
   .feature h3 { margin: 0; }
 }
+
+.studyScope { margin: 0 0 1.5rem; padding: 1rem 1.25rem; background: var(--detail-soft); color: var(--ink); line-height: 1.6; border-inline-start: 3px solid var(--detail-accent); }
+.studyScope a { color: var(--detail-accent); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.inquiryPanel details[data-assignment-example] { border-top: 1px solid #ffffff36; }
+.inquiryPanel details[data-assignment-example] p { padding-bottom: .75rem; }

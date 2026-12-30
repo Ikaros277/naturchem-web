@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { contactUrl } from "@/lib/contact-url";
 import { PracticeCases } from "./PracticeCases";
 import { ServicePoradnaTeaser } from "@/components/ServicePoradnaTeaser";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -56,6 +57,9 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
   const overview = landing.sections.filter(section => section !== docsSection)
     .slice(0, locale === "cs" && landing.slug === "pro-stavebni-firmy" ? 3 : 2);
   const categorisation = landing.slug === "mereni-pracovniho-prostredi-kategorizace-praci";
+  const pump = locale === "cs" && landing.slug === "mereni-hluku-tepelneho-cerpadla-vzt";
+  const metals = locale === "cs" && landing.slug === "mereni-tezkych-kovu-emise";
+  const regional = locale === "cs" && ["mereni-hluku-praha", "mereni-hluku-havlickuv-brod", "mereni-hluku-ceske-budejovice"].includes(landing.slug);
   const localNoise = locale === "cs" && landing.slug === "mereni-hluku-ceske-budejovice";
   const kolaudace = locale === "cs" && landing.slug === "mereni-pro-kolaudaci";
   const hall = locale === "cs" && landing.slug === "mereni-nove-haly";
@@ -105,6 +109,24 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
       <a href={href("/akreditace-autorizace-dokumenty")}>{blocks.credentials.link}</a>
     </div></div>
     <div className={`container ${styles.body}`}>
+      {pump && <nav className={styles.routes} aria-label="Podle fáze instalace">
+        <a href="#podklady">Zařízení už běží – měření hluku a protokol</a>
+        <a href={href("/sluzby/hlukove-studie")}>Instalaci plánujeme – výpočet hluku před montáží</a>
+      </nav>}
+      {metals && <nav className={styles.routes} aria-label="Místo odběru kovů" data-metals-routes>
+        <a href={href(contactUrl("Měření emisí", "Potřebujeme změřit kovy na výduchu. Technologie, počet výduchů a sledované kovy:"))}>Kovy na výduchu technologie</a>
+        <a href={href(contactUrl("Měření pracovního prostředí", "Potřebujeme měření kovů v pracovním ovzduší. Profese, materiál a délka práce:"))}>Kovy v pracovním ovzduší</a>
+      </nav>}
+      {regional && <nav className={styles.routes} aria-label="Účel měření hluku">
+        <a href={href("/mereni-hluku-ke-kolaudaci")}>Podklady ke kolaudaci</a>
+        <a href={href("/mereni-hluku-tepelneho-cerpadla-vzt")}>Hluk čerpadla a vzduchotechniky</a>
+        <a href={href("/sluzby/pracovni-prostredi")}>Hluk při práci</a>
+      </nav>}
+      {(hall || kolaudace) && <p className={styles.studyScope}>
+        <strong>Osvětlení výrobní haly. </strong>
+        Před montáží porovnáme návrhy pomocí <a href={href("/sluzby/vypocty-osvetleni")}>výpočtu osvětlení</a>.
+        Po instalaci ověříme <a href={href("/sluzby/mereni-osvetleni")}>osvětlení pracovních ploch měřením</a>.
+      </p>}
       <section className={styles.overview} aria-labelledby="service-overview-heading" id={kolaudace ? "rozsah-mereni" : undefined}>
         <div className={styles.offer}>
           <h2 id="service-overview-heading" className={!kolaudace && (!landing.overviewHeading || landing.overviewHeading === title) ? "sr-only" : undefined}>{kolaudace ? "Co při kolaudaci měříme" : landing.overviewHeading ?? title}</h2>
@@ -120,6 +142,15 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
             </div>
           </div>)}</div>}
           {!kolaudace ? <a href={href(landing.serviceHref)} className={styles.textLink}>{service?.title ?? copy.generalServicePage}</a> : null}
+          {pump && <details className={styles.lightingExample}>
+            <summary>Co najdete v protokolu z měření hluku</summary>
+            <p>U výsledku je důležité znát polohu měřicího místa a provozní režim jednotky. Při porovnání před úpravou a po ní proto uveďte, kdy zařízení pracuje na běžný a kdy na snížený výkon.</p>
+            <dl>
+              <dt>Místo měření</dt><dd>Kde jsme měřili a jak je místo situované vůči jednotce.</dd>
+              <dt>Provoz při měření</dt><dd>Které zařízení bylo v chodu a jaké další zdroje hluku se v okolí projevovaly.</dd>
+              <dt>Výsledky</dt><dd>Naměřené hodnoty a jejich vyhodnocení pro posuzovaný režim.</dd>
+            </dl>
+          </details>}
           {locale === "cs" && exampleBriefs[landing.slug] && <p className={styles.situations}>
             <strong>Příklad zadání</strong> „{exampleBriefs[landing.slug]}“
           </p>}
@@ -146,6 +177,7 @@ export async function DemandLandingLayout({ landing, locale, schemas, contactHre
         <aside className={styles.inquiryPanel} id="podklady" aria-labelledby="service-docs-heading">
           <div className={styles.panelText}>
             <div className={styles.panelHeading}><ServiceIcon icon="process-vystup" variant="plain" size={30} /><h2 id="service-docs-heading">{ui.docs}</h2></div>
+            {pump && <p><strong>Cena měření</strong> závisí na počtu měřicích míst a provozních režimech. Při stížnosti uveďte, odkud a kdy je zařízení slyšet. Fotografii umístění jednotky můžete přiložit přímo k zadání.</p>}
             {docsSection && docsChecklist ? <>
               <ul data-landing-docs-checklist>{docsSection.paragraphs.map(text => <li key={text}>{renderRichText(text)}</li>)}</ul>
               <p>{docsChecklist.note}</p>

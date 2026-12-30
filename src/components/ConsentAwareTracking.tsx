@@ -5,7 +5,7 @@ import Script from "next/script";
 
 import { useCookieConsentState } from "@/components/CookieConsentBanner";
 import { applyGoogleConsentMode } from "@/lib/google-consent-mode";
-import { contactPageContext } from "@/lib/gtag";
+import { configureGoogleTag } from "@/lib/gtag";
 import { getClarityPilotId, mountClarityPilot } from "@/lib/clarity-pilot";
 
 const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
@@ -21,27 +21,12 @@ function GoogleTagScripts() {
   const primaryId = getPrimaryGoogleTagId();
   if (!primaryId) return null;
 
-  const configLines: string[] = [];
-  const context = JSON.stringify(contactPageContext()).replace(/</g, "\\u003c");
-  if (gaId) {
-    configLines.push(`gtag('config', '${gaId}', { anonymize_ip: true, ...${context} });`);
-  }
-  if (googleAdsId) {
-    configLines.push(`gtag('config', '${googleAdsId}', ${context});`);
-  }
-
   return (
-    <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${primaryId}`} strategy="lazyOnload" />
-      <Script id="google-tags" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          ${configLines.join("\n")}
-        `}
-      </Script>
-    </>
+    <Script
+      src={`https://www.googletagmanager.com/gtag/js?id=${primaryId}`}
+      strategy="afterInteractive"
+      onReady={() => { window.naturchemGoogleLoaded = true; }}
+    />
   );
 }
 
@@ -108,6 +93,8 @@ export function ConsentAwareTracking() {
     if (!getPrimaryGoogleTagId()) return;
     if (!hasChoice) return;
     applyGoogleConsentMode(consent);
+    if (gaId && consent.statistics) configureGoogleTag(gaId, true);
+    if (googleAdsId && consent.marketing) configureGoogleTag(googleAdsId, false);
   }, [consent, hasChoice]);
 
   return (

@@ -238,9 +238,15 @@ export async function POST(request: Request) {
     }
 
     const leadId = randomUUID();
+    const measurement = getString(formData, "measurementState");
+    const measurementLabel = measurement === "loaded" ? "skript načten"
+      : measurement === "pending" ? "načtení nepotvrzeno"
+      : measurement === "inactive" ? "bez aktivního souhlasu"
+      : measurement === "unavailable" ? "měření nedostupné" : "nezjištěno";
     const emailBody = [
       `Nová poptávka z webu NATURCHEM`,
       `ID poptávky: ${leadId}`,
+      `GA4 před odesláním: ${measurementLabel}`,
       ``,
       `Jméno a firma: ${name}`,
       `E-mail: ${email || "neuvedeno"}`,

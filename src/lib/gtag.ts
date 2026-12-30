@@ -9,6 +9,8 @@ declare global {
   interface Window {
     gtag?: (...args: unknown[]) => void;
     dataLayer?: unknown[];
+    naturchemGoogleLoaded?: boolean;
+    naturchemTags?: Set<string>;
   }
 }
 
@@ -34,6 +36,27 @@ export function contactPageContext() {
   return result;
 }
 
+// Configure each destination once, even when a response beats React's effect.
+// The consent bootstrap installs the queue before hydration.
+export function configureGoogleTag(id: string, analytics: boolean) {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  const consent = readCookieConsent();
+  if (!consent?.updatedAt || !(analytics ? consent.statistics : consent.marketing)) return;
+  const tags = window.naturchemTags ??= new Set<string>();
+  if (tags.has(id)) return;
+  if (!tags.size) window.gtag("js", new Date());
+  window.gtag("config", id, { ...(analytics ? { anonymize_ip: true } : {}), ...contactPageContext() });
+  tags.add(id);
+}
+
+// Snapshot for the internal delivery receipt only. Never authorizes an event.
+export function leadMeasurementState() {
+  const consent = readCookieConsent();
+  if (!consent?.statistics || !consent.updatedAt) return "inactive";
+  if (!process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || typeof window.gtag !== "function") return "unavailable";
+  return window.naturchemGoogleLoaded ? "loaded" : "pending";
+}
+
 export function sendGtagEvent(
   eventName: string,
   params?: Record<string, string | number | boolean | undefined>
@@ -44,7 +67,10 @@ export function sendGtagEvent(
   if (!consent?.statistics || !consent.updatedAt) return;
   try {
     if (typeof window.gtag !== "function") return;
-    window.gtag("event", eventName, { ...params, ...contactPageContext() });
+    const lead = eventName === "generate_lead";
+    const id = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+    if (lead) configureGoogleTag(id, true);
+    window.gtag("event", eventName, { ...params, ...contactPageContext(), ...(lead ? { send_to: id } : {}) });
   } catch {
     // An optional tracker must never turn an accepted inquiry into a form error.
   }

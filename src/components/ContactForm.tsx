@@ -5,7 +5,7 @@ import { useRef, useState } from "react";
 import { legalPaths } from "@/lib/legal";
 import { readSubmittedInquiry, resolveInquiryCategory, type InquiryCategoryId } from "@/lib/contact-inquiry";
 import type { ContactServiceOption } from "@/lib/contact-services";
-import { sendGtagEvent } from "@/lib/gtag";
+import { leadMeasurementState, sendGtagEvent } from "@/lib/gtag";
 import { serviceInterest } from "@/lib/service-interest";
 import {
   includeInitialContactServiceChoices,
@@ -220,6 +220,7 @@ export function ContactForm({
     setFeedback(t.sending);
 
     try {
+      formData.set("measurementState", leadMeasurementState());
       const response = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Accept-Language": locale },

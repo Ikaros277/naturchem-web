@@ -4,7 +4,7 @@ const path = require("node:path");
 const createLoader = require("./lib/load-typescript.js");
 const root = path.resolve(__dirname, "..");
 const load = createLoader();
-const { sendGtagEvent } = load(path.join(root, "src/lib/gtag.ts"));
+const { leadMeasurementState, configureGoogleTag, sendGtagEvent } = load(path.join(root, "src/lib/gtag.ts"));
 const { COOKIE_CONSENT_KEY, COOKIE_CONSENT_VERSION } = load(path.join(root, "src/lib/cookie-consent.ts"));
 const originalWindow = global.window;
 const originalMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
@@ -66,14 +66,23 @@ try {
   emit();
   assert.equal(events.length, 0, "Explicit statistical denial must not queue analytics events");
   choice(false, true);
+  assert.equal(leadMeasurementState(), "inactive");
+  configureGoogleTag(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID, true);
   emit();
   assert.equal(events.length, 0, "Marketing-only consent must not enable GA4 custom events");
 
   choice(true);
+  assert.equal(leadMeasurementState(), "pending");
   emit();
+  window.naturchemGoogleLoaded = true;
+  assert.equal(leadMeasurementState(), "loaded");
+  configureGoogleTag(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID, true);
+  assert.deepEqual(events.map(e => e[0]), ["js", "config", "event"]);
+  assert.equal(events[1][1], process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID);
+  events.splice(0, 2);
   assert.equal(events.length, 1);
   assert.deepEqual(events[0], ["event", "generate_lead", {
-    form_id: "poptavkovy-formular", lead_id: "offline-synthetic-id"
+    form_id: "poptavkovy-formular", lead_id: "offline-synthetic-id", send_to: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
   }], "Keep the successful-lead event and its existing parameters intact");
 
   // Read the current persisted choice on every call, not the earlier mount state.

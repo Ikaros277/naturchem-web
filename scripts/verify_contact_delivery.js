@@ -76,7 +76,7 @@ function client(formData, response) {
     }, useRef: (value) => ({ current: value }) },
     "@/lib/i18n/locale-context": { useLocale: () => "cs", useTranslations: (ns) => require("../messages/cs.json")[ns] },
     "@/lib/i18n/locale-link": { LocaleLink: () => null },
-    "@/lib/gtag": { sendGtagEvent: (name, params) => events.push({ name, params }) }
+    "@/lib/gtag": { leadMeasurementState: () => "loaded", sendGtagEvent: (name, params) => events.push({ name, params }) }
   });
   const { ContactForm } = mocked(path.join(root, "src/components/ContactForm.tsx"));
   let tree = ContactForm({ serviceChoices: [] });
@@ -111,7 +111,11 @@ async function main() {
 
   for (const locale of ["cs", "en", "de"]) {
     const fixture = api();
-    const result = await fixture.submit(data(), locale);
+    const submission = data();
+    submission.set("measurementState", locale === "cs" ? "loaded" : "untrusted-input");
+    const result = await fixture.submit(submission, locale);
+    assert.ok(fixture.emails[0].text.includes("GA4 před odesláním: " + (locale === "cs" ? "skript načten" : "nezjištěno")));
+    assert.ok(!fixture.emails[0].text.includes("untrusted-input"));
     assert.equal(result.status, 200);
     const body = await result.json();
     assert.equal(body.message, require(path.join(root, "messages", locale + ".json")).contactForm.successMessage, "API success and client copy must share the verified 24-hour reaction promise");
@@ -173,6 +177,7 @@ async function main() {
   await protectedTurnstile.afterResponse[0]();
   assert.equal(protectedTurnstile.emails.length, 2);
   assert.ok(protectedTurnstile.emails[1].text.includes(protectedBody.leadId));
+  assert.doesNotMatch(protectedTurnstile.emails[1].text, /GA4/);
   assert.ok(protectedTurnstile.emails[1].text.includes("do 24 hodin"), "Confirmation email describes reaction, not a completed quotation");
 
   for (const locale of ["cs", "en", "de"]) {

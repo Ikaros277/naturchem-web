@@ -31,7 +31,7 @@
 .service { color: var(--muted); text-decoration: underline; }
 .inquiry { gap: 10px; color: var(--forest-dark); text-decoration: none; }
 .inquiry:hover { text-decoration: underline; }
-.overview:focus-visible, .service:focus-visible, .inquiry:focus-visible { outline: 3px solid var(--forest); outline-offset: 5px; border-radius: 3px; }
+.overview:focus-visible, .service:focus-visible, .inquiry:focus-visible { outline: 3px solid var(--forest); outline-offset: 5px; border-radius: var(--radius-ui); }
 @media (min-width: 768px) {
   .figure figcaption { min-block-size: calc(3em + 20px); }
 }

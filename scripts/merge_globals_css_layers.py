@@ -31,9 +31,8 @@ MERGED_ROOT = """:root {
   --ring: rgba(47, 111, 94, 0.24);
   --shadow-soft: 0 18px 45px rgba(12, 26, 42, 0.08);
   --shadow-card: 0 14px 34px rgba(12, 26, 42, 0.07);
-  --radius-sharp: 12px;
-  --radius-ui: 10px;
-  --radius-pill: 999px;
+  --radius-sharp: 0;
+  --radius-ui: var(--radius-sharp);
   --icon-size-card: 32px;
   --icon-size-inline: 28px;
   --icon-size-nav: 20px;

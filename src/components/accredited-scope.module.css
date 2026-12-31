@@ -32,7 +32,7 @@
 .scopeFeature .scopeFeatureCopy h2 { position: relative; max-width: 21ch; margin: 0; color: #fff; font-size: clamp(28px, 3vw, 38px); line-height: 1.12; letter-spacing: -.02em; text-wrap: balance; }
 .scopeWave { position: absolute; z-index: -1; inset: auto -10% -42px auto; width: 115%; height: 180px; color: #7fb7bc; opacity: .24; pointer-events: none; }
 .scopeFeatureTopics { position: relative; display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 24px 0 0; max-width: none; }
-.scopeFeatureTopics li { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 7px 10px; border: 1px solid #ffffff30; border-radius: 5px; background: #102f42b3; color: #e3edf1; font-size: 13px; line-height: 1.4; }
+.scopeFeatureTopics li { display: inline-flex; align-items: center; gap: 8px; margin: 0; padding: 7px 10px; border: 1px solid #ffffff30; border-radius: var(--radius-ui); background: #102f42b3; color: #e3edf1; font-size: 13px; line-height: 1.4; }
 .scopeFeatureTopics li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: #8eb9d8; }
 .scopeFeatureTopics li:nth-child(2)::before { background: #a6d7c1; }
 .scopeFeatureTopics li:nth-child(3)::before { background: #e3bd7c; }
@@ -51,7 +51,7 @@
 .scopeCards dt a::after { content: ""; position: absolute; inset: 0; }
 .scopeCards dt a:is(:hover, :focus-visible)::after { outline: 2px solid var(--scope-accent); outline-offset: -2px; }
 .scopeCards .scopeAnalytes { position: relative; z-index: 1; }
-.scopeCards .scopeIcon { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 38px; margin: 0; padding: 7px; border-radius: 9px; background: var(--scope-accent); color: #fff; }
+.scopeCards .scopeIcon { display: grid; place-items: center; width: 38px; height: 38px; flex: 0 0 38px; margin: 0; padding: 7px; border-radius: var(--radius-ui); background: var(--scope-accent); color: #fff; }
 .scopeCards .scopeIcon svg { width: 22px; height: 22px; }
 .scopeCards dd { display: flex; flex: 1; flex-direction: column; }
 .scopeCards .accreditedSummary { flex: 1; font-size: 16px; font-weight: 450; line-height: 1.5; color: #274554; }

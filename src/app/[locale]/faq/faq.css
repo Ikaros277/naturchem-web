@@ -279,7 +279,7 @@
 @media (max-width: 767px) {
   .faq-page .faq-tiles { display: none; }
   .faq-mobile-topics { display: grid; gap: 8px; margin-block: 20px; font-size: 15px; font-weight: 650; }
-  .faq-mobile-topics select { width: 100%; min-height: 48px; padding: 10px 12px; font: inherit; background: white; border: 1px solid var(--border); border-radius: 6px; }
+  .faq-mobile-topics select { width: 100%; min-height: 48px; padding: 10px 12px; font: inherit; background: white; border: 1px solid var(--border); border-radius: var(--radius-ui); }
   .faq-page .faq-category-disclosure > summary { padding: 18px 42px 18px 16px; }
   .faq-page .faq-category-disclosure > summary h2 { font-size: 19px; }
   .faq-page .faq-category-disclosure .faq-category-body { padding-inline: 16px; }

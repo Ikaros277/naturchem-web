@@ -4,8 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const postcss = require("postcss");
 const root = path.resolve(__dirname, "..");
-// Content surfaces share one token. Controls and circular icons are deliberately
-// separate: do not replace these checks with an all-element radius reset.
+// Controls follow the square content token. Keep circular artwork independent.
 const targets = {
   "src/app/globals.css": [
     ".nav-dropdown-flyout .nav-dropdown",
@@ -106,8 +105,16 @@ globals.walkDecls(declaration => {
   if (declaration.parent.selector === ":root") tokens.set(declaration.prop, declaration.value);
 });
 assert.equal(tokens.get("--radius-sharp"), "0", "All shared content tiles are square");
-assert.equal(tokens.get("--radius-ui"), "10px", "Do not change input/button controls");
-assert.equal(tokens.get("--radius-pill"), "999px", "Keep pill controls distinct");
+assert.equal(tokens.get("--radius-ui"), "var(--radius-sharp)", "Controls follow the square shape token");
+// Include route-specific styles and hover/mobile overrides in the shape check.
+const src = path.join(root, "src");
+for (const file of fs.readdirSync(src, { recursive: true })) {
+  if (!file.endsWith(".css") || file.endsWith(".generated.css")) continue;
+  postcss.parse(fs.readFileSync(path.join(src, file), "utf8")).walkDecls("border-radius", d => {
+    if (!/(?:button|\binput\b|\bselect\b|\.launcher\b|\.inquiry\b|\.panelCta\b|\.card-inline-link\b|\.topbar-link--phone\b|\.service-group-expand\b|\.live-chat-whatsapp\b|\.sales-catalog-nav-link\b|\.case-studies-filter-chip\b)/i.test(d.parent.selector)) return;
+    assert.ok(["0", "var(--radius-sharp)", "var(--radius-ui)"].includes(d.value), file + ": " + d.parent.selector + " must stay square");
+  });
+}
 let checked = 0;
 for (const [file, selectors] of Object.entries(targets)) {
   const seen = new Set();
@@ -130,8 +137,8 @@ const preserved = {
   "src/components/service-detail.module.css": {
     ".seal": "50%",
     ".disclosures summary::after": "50%",
-    ".inquiry": "6px",
-    ".panelCta": "5px"
+    ".inquiry": "var(--radius-ui)",
+    ".panelCta": "var(--radius-ui)"
   }
 };
 for (const [file, rules] of Object.entries(preserved)) {
@@ -144,4 +151,4 @@ for (const [file, rules] of Object.entries(preserved)) {
   });
   assert.equal(seen.size, Object.keys(rules).length, "Control/icon checks must not be vacuous");
 }
-console.log("PASS square content surfaces: shared token, " + checked + " explicit card/photo/panel declarations, mobile overrides, circular icons and controls.");
+console.log("PASS square content surfaces: shared token, " + checked + " explicit card/photo/panel declarations, mobile overrides, square controls and circular icons.");

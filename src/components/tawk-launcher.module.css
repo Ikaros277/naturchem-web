@@ -10,7 +10,7 @@
   height: 50px;
   padding: 0;
   border: 1px solid #2b546b;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   background: #102c47;
   color: #fff;
   font: inherit;
@@ -28,7 +28,7 @@
   width: max-content;
   max-width: calc(100vw - 40px);
   padding: 9px 13px;
-  border-radius: 6px;
+  border-radius: var(--radius-ui);
   background: #102c47;
   color: #fff;
   font-size: 14px;

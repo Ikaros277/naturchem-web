@@ -341,7 +341,7 @@ main.contact-page + .site-footer {
   height: 1.15rem;
   padding: 0;
   border: 1px solid rgba(47, 111, 94, 0.35);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-ui);
   background: #fff;
   color: var(--forest);
   font-size: 0.72rem;

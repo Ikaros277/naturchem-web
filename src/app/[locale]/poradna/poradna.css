@@ -14,7 +14,7 @@
   min-height: 44px;
   padding: 6px 10px;
   border: 1px solid #c7d6df;
-  border-radius: 8px;
+  border-radius: var(--radius-ui);
   background: #fff;
   color: #183d54;
   font: inherit;
@@ -171,7 +171,7 @@
     min-height: 46px;
     padding: 9px 12px;
     border: 1px solid #c9dbd5;
-    border-radius: 10px;
+    border-radius: var(--radius-ui);
     color: #183a4a;
     background: #fff;
     font: inherit;

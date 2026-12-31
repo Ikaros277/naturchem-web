@@ -53,7 +53,7 @@
 
 .sales-feature-chips li {
   padding: 0.42rem 0.8rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   background: rgba(255, 255, 255, 0.82);
   border: 1px solid var(--sales-accent-border);
   font-size: 0.86rem;
@@ -104,7 +104,7 @@
   justify-content: center;
   width: 1.65rem;
   height: 1.65rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   background: var(--sales-accent-soft);
   border: 1px solid var(--sales-accent-border);
   font-size: 0.9rem;
@@ -115,7 +115,7 @@
   display: inline-flex;
   align-items: center;
   padding: 0.28rem 0.62rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   background: var(--sales-accent-soft);
   border: 1px solid var(--sales-accent-border);
   font-size: 0.8rem;
@@ -256,7 +256,7 @@
   align-items: center;
   min-height: 2.25rem;
   padding: 0.35rem 0.8rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   border: 1px solid transparent;
   background: #f8fafc;
   color: #334155;
@@ -1051,7 +1051,7 @@
   justify-content: center;
   width: 1.55rem;
   height: 1.55rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   color: #94a3b8;
   font-size: 0.82rem;
   line-height: 1;
@@ -1076,7 +1076,7 @@
   justify-content: center;
   min-width: 4.75rem;
   padding: 0.22rem 0.55rem;
-  border-radius: 999px;
+  border-radius: var(--radius-ui);
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.02em;

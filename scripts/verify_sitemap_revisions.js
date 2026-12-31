@@ -46,7 +46,41 @@ const expected = [
   ["/mereni-hluku-ceske-budejovice/", linksDate],
   ["/mereni-hluku-praha/", "2026-10-29T00:00:00.000Z"]
 ];
-for (const [route, lastmod] of expected) {
+const casePages = [
+  "/de/reference/",
+  "/en/reference/",
+  "/mereni-emisi-bioplynovych-stanic/",
+  "/mereni-emisi-drevozpracujicich-provoze/",
+  "/mereni-emisi-kotelen/",
+  "/mereni-emisi-lakoven/",
+  "/mereni-emisi-susaren/",
+  "/mereni-hluku-ke-kolaudaci/",
+  "/mereni-hluku-tepelneho-cerpadla-vzt/",
+  "/mereni-prasnosti/",
+  "/mereni-tezkych-kovu-emise/",
+  "/provozy-a-technologie/bioplyn-biometan/",
+  "/provozy-a-technologie/zemedelske-provozy/",
+  "/reference/",
+  "/sluzby/akusticke-posudky/",
+  "/sluzby/bezpecnostni-listy/",
+  "/sluzby/chemicke-latky/",
+  "/sluzby/eia-posudky-poradenstvi/",
+  "/sluzby/hlukove-studie/",
+  "/sluzby/mereni-emisi/",
+  "/sluzby/mereni-hluku/",
+  "/sluzby/mereni-mikroklimatu/",
+  "/sluzby/mereni-osvetleni/",
+  "/sluzby/mereni-tepelna-chladova-zatez/",
+  "/sluzby/mereni-vibraci/",
+  "/sluzby/pracovni-prostredi/",
+  "/sluzby/provozni-rady/",
+  "/sluzby/skoleni-chemicke-legislativy/",
+  "/sluzby/vypocty-osvetleni/",
+  "/sluzby/zjistovaci-rizeni-eia/"
+];
+const revisions = new Map(expected);
+for (const path of casePages) revisions.set(path, "2026-12-31T00:00:00.000Z");
+for (const [route, lastmod] of revisions) {
   const location = "https://www.naturchem.cz" + route;
   assert.equal(entries.get(location), lastmod, route + " must report its verified semantic revision");
 }
@@ -77,4 +111,4 @@ for (const [slug, changed] of articleLinks) {
     articleCount++;
   }
 }
-console.log(`PASS sitemap dates: ${expected.length} pages, ${listingCount} listings and ${articleCount} articles across ${entries.size} entries`);
+console.log(`PASS sitemap dates: ${revisions.size} pages, ${listingCount} listings and ${articleCount} articles across ${entries.size} entries`);

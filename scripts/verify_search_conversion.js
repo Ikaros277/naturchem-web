@@ -254,9 +254,11 @@ async function main() {
       assert.equal(getPageContentRevision(route, locale).toISOString(), "2026-10-26T00:00:00.000Z");
     }
     for (const route of ["/", "/sluzby", "/kontakt", "/sluzby/mereni-hluku", "/mereni-hluku-havlickuv-brod"])
-      assert.equal(getPageContentRevision(route, locale)?.toISOString(), "2026-12-26T23:00:00.000Z");
+      assert.equal(getPageContentRevision(route, locale)?.toISOString(), locale === "cs" && route === "/sluzby/mereni-hluku" ? "2026-12-31T00:00:00.000Z" : "2026-12-26T23:00:00.000Z");
     for (const route of ["/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/sluzby/rozptylove-studie"])
-      assert.equal(getPageContentRevision(route, locale), undefined, "Do not fake freshness: " + route);
+      assert.equal(getPageContentRevision(route, locale)?.toISOString(),
+        locale === "cs" && route === "/sluzby/hlukove-studie" ? "2026-12-31T00:00:00.000Z" : undefined,
+        "Check actual content revision: " + route);
   }
   for (const [slug, id] of [["mereni-vibraci", "kovovyroba-vibrace"], ["mereni-mikroklimatu", "hala-pp"]]) {
     const evidence = getCzechServiceSearchSupport(slug).evidence;
@@ -288,7 +290,7 @@ async function main() {
       assert.equal(url.hash, "#poptavkovy-formular");
     }
     const updated = slug === "mereni-vibraci" ? "2026-12-26T23:00:00.000Z" : "2026-10-26T00:00:00.000Z";
-    assert.equal(getPageContentRevision("/sluzby/" + slug, "cs").toISOString(), updated);
+    assert.equal(getPageContentRevision("/sluzby/" + slug, "cs").toISOString(), "2026-12-31T00:00:00.000Z");
     for (const locale of ["en", "de"]) {
       assert.equal(getPageContentRevision("/sluzby/" + slug, locale)?.toISOString(), slug === "mereni-vibraci" ? updated : undefined);
     }

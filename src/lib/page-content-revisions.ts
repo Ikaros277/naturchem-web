@@ -40,7 +40,41 @@ const revisedCzechLandings = new Map([
   ["/mereni-pro-kolaudaci", SOUTH_BOHEMIA_EVIDENCE_REVISION]
 ]);
 
+// The two case-study releases changed Czech detail pages and all three reference catalogues.
+const caseStudyPages = new Set([
+  "/mereni-emisi-bioplynovych-stanic",
+  "/mereni-emisi-drevozpracujicich-provoze",
+  "/mereni-emisi-kotelen",
+  "/mereni-emisi-lakoven",
+  "/mereni-emisi-susaren",
+  "/mereni-hluku-ke-kolaudaci",
+  "/mereni-hluku-tepelneho-cerpadla-vzt",
+  "/mereni-prasnosti",
+  "/mereni-tezkych-kovu-emise",
+  "/provozy-a-technologie/bioplyn-biometan",
+  "/provozy-a-technologie/zemedelske-provozy",
+  "/sluzby/akusticke-posudky",
+  "/sluzby/bezpecnostni-listy",
+  "/sluzby/chemicke-latky",
+  "/sluzby/eia-posudky-poradenstvi",
+  "/sluzby/hlukove-studie",
+  "/sluzby/mereni-emisi",
+  "/sluzby/mereni-hluku",
+  "/sluzby/mereni-mikroklimatu",
+  "/sluzby/mereni-osvetleni",
+  "/sluzby/mereni-tepelna-chladova-zatez",
+  "/sluzby/mereni-vibraci",
+  "/sluzby/pracovni-prostredi",
+  "/sluzby/provozni-rady",
+  "/sluzby/skoleni-chemicke-legislativy",
+  "/sluzby/vypocty-osvetleni",
+  "/sluzby/zjistovaci-rizeni-eia"
+]);
+
 export function getPageContentRevision(route: string, locale: Locale): Date | undefined {
+  if (route === "/reference" || (locale === "cs" && caseStudyPages.has(route))) {
+    return new Date("2026-12-31T00:00:00.000Z");
+  }
   if (route === "/typicke-zakazky/hygienicka-mereni" || route === "/typicke-zakazky/hlukove-studie") {
     return new Date(REGIONAL_SERVICES_REVISION);
   }

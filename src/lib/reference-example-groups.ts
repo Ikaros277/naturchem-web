@@ -13,25 +13,25 @@ export const referenceExampleGroups: ReferenceExampleGroup[] = [
     title: "Měření emisí",
     intro:
       "Kotelny, lakovny, bioplyn i kogenerace — protokoly pro plnění podmínek provozu a komunikaci s úřadem.",
-    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise", "emise-praskova-lakovna-vyduchy", "emise-spaliny-drevni-biomasa", "emise-tryskaci-zarizeni"]
+    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise", "emise-praskova-lakovna-vyduchy", "emise-spaliny-drevni-biomasa", "emise-tryskaci-zarizeni", "emise-kogenerace-bioplyn", "emise-rozprachova-susarna", "emise-odsavani-pilnice"]
   },
   {
     id: "osvetleni",
     title: "Osvětlení a kolaudace",
     intro: "Kde jsme měřili před instalací strojů, při vybavování prodejen a v provozu se sklady.",
-    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "osvetleni-uceben"]
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "osvetleni-uceben", "denni-svetlo-vystavba"]
   },
   {
     id: "pracovni-prostredi",
     title: "Měření pracovního prostředí",
     intro: "Výrobní haly, svařovny a expozice na pracovištích — podklady pro KHS a kategorizaci prací.",
-    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace", "svarovani-vrtani-brouseni", "mikroklima-kontrola-odlitku"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace", "svarovani-vrtani-brouseni", "mikroklima-kontrola-odlitku", "tepelna-zatez-obsluha", "kovy-svarecske-dymy", "prasnost-vyrobni-ukony"]
   },
   {
     id: "hluk-akustika",
     title: "Hluk a akustika",
     intro: "Venkovní jednotky, VZT a technologie v okolí zástavby — měření i hlukové studie.",
-    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie", "hluk-jednotka-zatizeni"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie", "hluk-jednotka-zatizeni", "nepruzvucnost-strop-garaz", "hluk-predavaci-stanice"]
   },
   {
     id: "studie-posudky",
@@ -49,6 +49,6 @@ export const referenceExampleGroups: ReferenceExampleGroup[] = [
     id: "evidence-dokumentace",
     title: "Evidence a provozní dokumentace",
     intro: "Podaná hlášení ISPOP, kontrola emisních dat, provozní řády a dokumentace chemických směsí.",
-    exampleIds: ["ispop-vice", "ispop-kotelna-obce", "provozni-rad-odpady", "ghg-overovani", "bezpecnostni-listy-smesi", "chemie-lepidla"]
+    exampleIds: ["ispop-vice", "ispop-kotelna-obce", "provozni-rad-odpady", "ghg-overovani", "bezpecnostni-listy-smesi", "chemie-lepidla", "skoleni-chemie-smesi", "natery-listy-odbery", "provozni-rad-praskova-lakovna"]
   }
 ];

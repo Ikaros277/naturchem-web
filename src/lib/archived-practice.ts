@@ -205,6 +205,90 @@ export const archivedPractice = {
     output: "Protokol o měření emisí z tryskacího zařízení.",
     operationType: "Tryskání", tags: ["Emise"], contactService: "Měření emisí"
   },
+  chemicalTraining: {
+    id: "skoleni-chemie-smesi", slug: "skoleni-chemicke-legislativy",
+    title: "Označování a skladování směsí v praxi",
+    summary: "Pro firemní školení jsme připravili příklady práce s chemickými látkami a směsmi. Do osnovy jsme zařadili aktualizaci bezpečnostních listů, označování obalů a skladování. Na jednotlivá témata navazoval kontrolní test.",
+    output: "Osnova školení a test k ověření znalostí.",
+    operationType: "Periodické školení", tags: ["Školení"], contactService: "Školení chemického zákona / chemické legislativy"
+  },
+  daylightStudy: {
+    id: "denni-svetlo-vystavba", slug: "vypocty-osvetleni",
+    title: "Jak výstavba ovlivní denní světlo v místnostech",
+    summary: "Pro dvě místnosti jsme vypočítali činitel denní osvětlenosti. Porovnali jsme, kolik denního světla do nich proniká nyní a kolik by ho podle výpočtu měly po dokončení stavby.",
+    output: "Studie denního osvětlení s porovnáním obou variant.",
+    operationType: "Plánovaná výstavba", tags: ["Denní osvětlení"], contactService: "Výpočty osvětlení"
+  },
+  garageSound: {
+    id: "nepruzvucnost-strop-garaz", slug: "akusticke-posudky",
+    title: "Orientační měření neprůzvučnosti stropu garáže",
+    summary: "Zjišťovali jsme, jak strop mezi garáží a byty nad ní tlumí zvuk šířený vzduchem. Měření mezi garáží a vybranými obytnými místnostmi bylo orientační a proběhlo mimo rozsah akreditace.",
+    output: "Protokol o orientačním měření vzduchové neprůzvučnosti mimo rozsah akreditace.",
+    operationType: "Bytový dům", tags: ["Stavební akustika"], contactService: "Měření hluku a akustika"
+  },
+  heatStation: {
+    id: "hluk-predavaci-stanice", slug: "mereni-hluku",
+    title: "Hluk předávací stanice tepla před kolaudací",
+    summary: "Pro účely kolaudace jsme měřili hluk z provozu domovní předávací stanice tepla. Měřicí místo jsme zvolili v chráněném vnitřním prostoru stavby.",
+    output: "Protokol o měření hluku při provozu předávací stanice.",
+    operationType: "Vytápění budovy", tags: ["Hluk"], contactService: "Měření hluku a akustika"
+  },
+  heatWork: {
+    id: "tepelna-zatez-obsluha", slug: "mereni-tepelna-chladova-zatez",
+    title: "Tepelné podmínky při obsluze sušicích bubnů",
+    summary: "U obsluhy sušicích bubnů jsme měřili teplotu v různých výškách nad podlahou. Pro posouzení tepelné zátěže jsme zaznamenali také délku jednotlivých činností a pracovní oděv obsluhy.",
+    output: "Protokol s výsledky měření mikroklimatu a popisem práce během směny.",
+    operationType: "Výrobní provoz", tags: ["Tepelná zátěž"], contactService: "Měření tepelné a chladové zátěže"
+  },
+  weldingMetals: {
+    id: "kovy-svarecske-dymy", slug: "pracovni-prostredi",
+    title: "Kovy ve svářečských dýmech",
+    summary: "Do měření jsme zahrnuli svářeče pracující metodami MAG a TIG i obsluhu svařovacího robota, která sama nesvařovala. U odebraných vzorků jsme sledovali obsah kovů ve svářečských dýmech.",
+    output: "Protokol o odběru a analýze vzorků pracovního ovzduší podle pracovišť.",
+    operationType: "Svařovna", tags: ["Kovy"], contactService: "Měření pracovního prostředí"
+  },
+  dustTasks: {
+    id: "prasnost-vyrobni-ukony", slug: "pracovni-prostredi",
+    title: "Osobní odběry prachu při různých výrobních úkonech",
+    summary: "Prašnost jsme měřili přímo u pracovníků při vybraných výrobních úkonech. Osobními odběry jsme zachytili vdechovatelnou frakci aerosolu a výsledky přiřadili k jednotlivým činnostem.",
+    output: "Protokol o měření koncentrace prachu při vybraných činnostech.",
+    operationType: "Výroba", tags: ["Prašnost"], contactService: "Měření pracovního prostředí"
+  },
+  coatingSheets: {
+    id: "natery-listy-odbery", slug: "chemicke-latky",
+    title: "Od bezpečnostních listů k odběrům v lakovně",
+    summary: "Při výběru látek pro osobní odběry jsme porovnali bezpečnostní listy se štítky přípravků používaných během měření. Do výběru jsme zahrnuli i organická rozpouštědla z nátěrových systémů.",
+    output: "Přehled sledovaných látek a výsledky osobních odběrů v pracovním ovzduší.",
+    operationType: "Povrchové úpravy", tags: ["Chemické látky"], contactService: "Chemické látky v provozu"
+  },
+  paintRules: {
+    id: "provozni-rad-praskova-lakovna", slug: "provozni-rady",
+    title: "Postup při poruše v práškové lakovně",
+    summary: "Pro práškovou lakovnu jsme zpracovali provozní řád zdroje znečišťování ovzduší. Samostatně jsme popsali postup při závadách a haváriích, jejich hlášení a způsob odhadu emisí při poruše.",
+    output: "Provozní řád se samostatnou částí pro mimořádné situace.",
+    operationType: "Prášková lakovna", tags: ["Provozní řády"], contactService: "Provozní řády"
+  },
+  biogasEngine: {
+    id: "emise-kogenerace-bioplyn", slug: "mereni-emisi",
+    title: "Emise kogenerační jednotky na bioplyn",
+    summary: "Ve spalinách kogenerační jednotky jsme měřili koncentrace oxidu uhelnatého a oxidů dusíku. Současně jsme zjišťovali obsah kyslíku a parametry proudění spalin.",
+    output: "Protokol o měření emisí na výduchu kogenerační jednotky.",
+    operationType: "Bioplynová stanice", tags: ["Emise"], contactService: "Měření emisí"
+  },
+  ceramicDryer: {
+    id: "emise-rozprachova-susarna", slug: "mereni-emisi",
+    title: "Prach na výduchu rozprachové sušárny",
+    summary: "Při sušení keramické suspenze jsme na výduchu sledovali tuhé znečišťující látky. Prach jsme zachytili na filtru a jeho množství stanovili vážením.",
+    output: "Protokol o měření emisí zahrnující stanovení tuhých znečišťujících látek.",
+    operationType: "Keramická výroba", tags: ["Emise"], contactService: "Měření emisí"
+  },
+  sawmillDust: {
+    id: "emise-odsavani-pilnice", slug: "mereni-emisi",
+    title: "Emise prachu z odsávání pilnice",
+    summary: "Na výduchu odsávání od strojů v pilnici jsme měřili tuhé znečišťující látky. Zaznamenali jsme také, které stroje byly v době odběru v provozu.",
+    output: "Protokol o měření emisí prachu s popisem provozu pilnice během odběru.",
+    operationType: "Pilařská výroba", tags: ["Emise"], contactService: "Měření emisí"
+  },
   dieselPermit: {
     id: "povoleni-motorgenerator", slug: "povoleni-provozu",
     title: "Podklady k povolení dieselového motorgenerátoru",

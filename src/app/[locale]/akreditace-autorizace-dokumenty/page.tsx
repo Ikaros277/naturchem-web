@@ -202,12 +202,12 @@ export default async function AkreditaceAutorizaceDokumentyPage({ params }: Prop
                 <p className="muted">{doc.description}</p>
                 <a
                   href={doc.href}
-                  className="button secondary"
+                  className={doc.linkLabel ? "button secondary registry-link" : "button secondary"}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={`${doc.title} ${content.authorizations.downloadAriaSuffix}`}
+                  aria-label={doc.linkLabel ?? `${doc.title} ${content.authorizations.downloadAriaSuffix}`}
                 >
-                  {content.authorizations.downloadButtonLabel}
+                  {doc.linkLabel ?? content.authorizations.downloadButtonLabel}
                 </a>
               </div>
             ))}

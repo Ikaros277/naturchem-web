@@ -1,8 +1,11 @@
+import { eiaRegistryUrl } from "./eia-authorization";
+
 export type AccreditationDocument = {
   id: string;
   title: string;
   description: string;
   href: string;
+  linkLabel?: string;
   group: "akreditace" | "autorizace";
 };
 
@@ -16,9 +19,10 @@ export const accreditationDocuments: AccreditationDocument[] = [
   },
   {
     id: "autorizace-eia",
-    title: "Professional authorisation certificate (EIA)",
-    description: "Preparation of supporting documentation in environmental impact assessment processes.",
-    href: "/dokumenty/osvedceni-autorizace-eia.pdf",
+    title: "EIA/SEA authorisation",
+    description: "Ministry of the Environment decision ref. MZP/2026/910/4834 extending the authorisation. Valid until 31 December 2031.",
+    href: eiaRegistryUrl,
+    linkLabel: "Verify authorisation in the CENIA register",
     group: "autorizace"
   },
   {

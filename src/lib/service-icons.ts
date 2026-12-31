@@ -142,6 +142,7 @@ export function getPoradnaTopicIconKey(topic: string): ServiceIconKey {
 
 const authorizationToIcon: Record<string, ServiceIconKey> = {
   EIA: "eia",
+  "EIA/SEA": "eia",
   "Rozptylové studie": "rozptyl",
   "Odborné posudky": "posudek",
   "Skleníkové plyny": "ghg"

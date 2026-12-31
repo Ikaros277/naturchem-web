@@ -42,8 +42,8 @@ export const accreditedLabScope = {
 
 export const authorizations = [
   {
-    title: "UVP",
-    text: "unterstützende Dokumentation und Projektbenachrichtigung für UVP-Verfahren"
+    title: "EIA/SEA",
+    text: "Umweltverträglichkeitsprüfung (UVP) und strategische Umweltprüfung (SUP)"
   },
   {
     title: "Ausbreitungsstudien",

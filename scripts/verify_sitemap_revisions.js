@@ -40,9 +40,9 @@ const expected = [
     prefixes.map(prefix => [prefix + route, prefix ? "2026-10-13T00:00:00.000Z" : linksDate])),
   ...["", "/en", "/de"].map(prefix => [prefix + "/sluzby/vypocty-osvetleni/", "2026-12-20T00:00:00.000Z"]),
   ["/mereni-pro-kolaudaci/", labAndReferenceDate],
-  ["/akreditace-autorizace-dokumenty/", linksDate],
-  ["/en/akreditace-autorizace-dokumenty/", linksDate],
-  ["/de/akreditace-autorizace-dokumenty/", linksDate],
+  ["/akreditace-autorizace-dokumenty/", "2026-12-31T00:00:00.000Z"],
+  ["/en/akreditace-autorizace-dokumenty/", "2026-12-31T00:00:00.000Z"],
+  ["/de/akreditace-autorizace-dokumenty/", "2026-12-31T00:00:00.000Z"],
   ["/mereni-hluku-ceske-budejovice/", linksDate],
   ["/mereni-hluku-praha/", "2026-10-29T00:00:00.000Z"]
 ];

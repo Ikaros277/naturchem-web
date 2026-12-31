@@ -83,7 +83,7 @@ export const accreditationPageContent = {
     title: "Autorizace, oprávnění a dokumenty",
     intro:
       "Akreditace laboratoře a odborné autorizace jsou různé doklady. Samostatná oprávnění Ing. Heziny uvádíme níže:",
-    documentsSubheading: "Dokumenty ke stažení",
+    documentsSubheading: "Dokumenty a ověření oprávnění",
     downloadButtonLabel: "Stáhnout PDF",
     downloadAriaSuffix: "— stáhnout PDF"
   }

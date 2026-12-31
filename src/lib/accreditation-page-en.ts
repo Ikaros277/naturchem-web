@@ -83,7 +83,7 @@ export const accreditationPageContent = {
     title: "Authorisations, qualifications and documents",
     intro:
       "Laboratory accreditation and professional authorisations are different credentials. Ing. Hezina's separate authorisations are listed below:",
-    documentsSubheading: "Documents for download",
+    documentsSubheading: "Documents and verification",
     downloadButtonLabel: "Download PDF",
     downloadAriaSuffix: "— download PDF"
   }

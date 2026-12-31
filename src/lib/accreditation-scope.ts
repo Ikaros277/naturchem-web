@@ -42,8 +42,8 @@ export const accreditedLabScope = {
 
 export const authorizations = [
   {
-    title: "EIA",
-    text: "podklady a oznámení záměru pro EIA řízení"
+    title: "EIA/SEA",
+    text: "posuzování vlivů záměrů (EIA) a koncepcí (SEA) na životní prostředí"
   },
   {
     title: "Rozptylové studie",

@@ -1,8 +1,11 @@
+import { eiaRegistryUrl } from "./eia-authorization";
+
 export type AccreditationDocument = {
   id: string;
   title: string;
   description: string;
   href: string;
+  linkLabel?: string;
   group: "akreditace" | "autorizace";
 };
 
@@ -16,9 +19,10 @@ export const accreditationDocuments: AccreditationDocument[] = [
   },
   {
     id: "autorizace-eia",
-    title: "Berufsberechtigungszertifikat (EIA)",
-    description: "Erstellung unterstützender Dokumentation in Umweltverträglichkeitsprüfungsprozessen.",
-    href: "/dokumenty/osvedceni-autorizace-eia.pdf",
+    title: "EIA/SEA-Zulassung (UVP/SUP)",
+    description: "Verlängerungsbescheid des Umweltministeriums, Az. MZP/2026/910/4834. Gültig bis 31. Dezember 2031.",
+    href: eiaRegistryUrl,
+    linkLabel: "Zulassung im CENIA-Register prüfen",
     group: "autorizace"
   },
   {

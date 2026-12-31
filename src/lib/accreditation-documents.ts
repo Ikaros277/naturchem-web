@@ -1,8 +1,11 @@
+import { eiaRegistryUrl } from "./eia-authorization";
+
 export type AccreditationDocument = {
   id: string;
   title: string;
   description: string;
   href: string;
+  linkLabel?: string;
   group: "akreditace" | "autorizace";
 };
 
@@ -16,9 +19,10 @@ export const accreditationDocuments: AccreditationDocument[] = [
   },
   {
     id: "autorizace-eia",
-    title: "Osvědčení k odborné autorizaci (EIA)",
-    description: "Vypracování podkladů v procesech posuzování vlivů na životní prostředí.",
-    href: "/dokumenty/osvedceni-autorizace-eia.pdf",
+    title: "Autorizace EIA/SEA",
+    description: "Rozhodnutí MŽP o prodloužení autorizace č. j. MZP/2026/910/4834. Platnost do 31. 12. 2031.",
+    href: eiaRegistryUrl,
+    linkLabel: "Ověřit autorizaci v registru CENIA",
     group: "autorizace"
   },
   {

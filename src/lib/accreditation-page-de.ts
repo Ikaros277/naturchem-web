@@ -83,7 +83,7 @@ export const accreditationPageContent = {
     title: "Berechtigungen, Qualifikationen und Dokumente",
     intro:
       "Laborakkreditierung und fachliche Autorisierungen sind unterschiedliche Nachweise. Die gesonderten Autorisierungen von Ing. Hezina sind unten aufgeführt:",
-    documentsSubheading: "Dokumente zum Download",
+    documentsSubheading: "Dokumente und Nachweise",
     downloadButtonLabel: "PDF herunterladen",
     downloadAriaSuffix: "— PDF herunterladen"
   }

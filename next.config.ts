@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { eiaRegistryUrl } from "./src/lib/eia-authorization";
 import { permanentRedirects } from "./src/lib/redirects";
 
 const LONG_CACHE = "public, max-age=31536000, immutable";
@@ -112,7 +113,15 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [...defaultLocaleRedirects, ...permanentRedirects];
+    return [
+      {
+        source: "/dokumenty/osvedceni-autorizace-eia.pdf",
+        destination: eiaRegistryUrl,
+        permanent: true
+      },
+      ...defaultLocaleRedirects,
+      ...permanentRedirects
+    ];
   },
   async rewrites() {
     return {

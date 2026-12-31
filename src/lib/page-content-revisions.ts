@@ -72,7 +72,7 @@ const caseStudyPages = new Set([
 ]);
 
 export function getPageContentRevision(route: string, locale: Locale): Date | undefined {
-  if (route === "/reference" || (locale === "cs" && caseStudyPages.has(route))) {
+  if (route === "/reference" || route === "/akreditace-autorizace-dokumenty" || (locale === "cs" && caseStudyPages.has(route))) {
     return new Date("2026-12-31T00:00:00.000Z");
   }
   if (route === "/typicke-zakazky/hygienicka-mereni" || route === "/typicke-zakazky/hlukove-studie") {

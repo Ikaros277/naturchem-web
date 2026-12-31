@@ -42,8 +42,8 @@ export const accreditedLabScope = {
 
 export const authorizations = [
   {
-    title: "EIA",
-    text: "supporting documentation and project notification for EIA proceedings"
+    title: "EIA/SEA",
+    text: "environmental impact assessment (EIA) and strategic environmental assessment (SEA)"
   },
   {
     title: "Dispersion studies",

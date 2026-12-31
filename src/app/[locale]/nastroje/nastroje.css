@@ -34,7 +34,7 @@
   margin-top: clamp(0.75rem, 1.6vw, 1.15rem);
 }
 
-/* Colorful animated buttons */
+/* Shared action sizing. Tool categories keep their own icons and labels. */
 .nastroje-page .nastroj-btn,
 .nastroje-page button.button,
 .nastroje-page a.button {
@@ -44,12 +44,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 46px;
-  padding: 0.7rem 1.25rem;
+  min-height: var(--action-height);
+  padding: var(--action-padding);
   border: 1px solid transparent;
   border-radius: var(--radius-sharp);
-  font: inherit;
-  font-weight: 700;
+  font-size: var(--action-size);
+  font-weight: var(--action-weight);
+  line-height: var(--action-leading);
   letter-spacing: 0.01em;
   text-decoration: none;
   cursor: pointer;
@@ -100,19 +101,19 @@
 .nastroje-page .nastroj-btn--accent,
 .nastroje-page a.button.nastroj-btn--accent,
 .nastroje-page button.button:not(.secondary):not(.nastroj-btn--ghost) {
-  background: var(--nastroj-accent, var(--cta));
-  border-color: var(--nastroj-accent, var(--cta));
+  background: var(--cta);
+  border-color: var(--cta);
   color: #fff;
-  box-shadow: 0 14px 28px color-mix(in srgb, var(--nastroj-accent, var(--cta)) 28%, transparent);
+  box-shadow: var(--action-shadow);
 }
 
 .nastroje-page .nastroj-btn--accent:hover,
 .nastroje-page .nastroj-btn--accent:focus-visible,
 .nastroje-page button.button:not(.secondary):not(.nastroj-btn--ghost):hover,
 .nastroje-page button.button:not(.secondary):not(.nastroj-btn--ghost):focus-visible {
-  background: var(--nastroj-accent-dark, var(--cta-dark));
-  border-color: var(--nastroj-accent-dark, var(--cta-dark));
-  box-shadow: 0 16px 32px color-mix(in srgb, var(--nastroj-accent, var(--cta)) 38%, transparent);
+  background: var(--cta-dark);
+  border-color: var(--cta-dark);
+  box-shadow: var(--action-shadow-hover);
 }
 
 .nastroje-page .nastroj-btn--ghost,
@@ -134,19 +135,18 @@
 .nastroje-page button.button.secondary:focus-visible,
 .nastroje-page a.button.secondary:hover,
 .nastroje-page a.button.secondary:focus-visible {
-  background: var(--nastroj-accent, var(--cta));
-  border-color: var(--nastroj-accent, var(--cta));
+  background: var(--cta);
+  border-color: var(--cta);
   color: #fff;
-  box-shadow: 0 14px 28px color-mix(in srgb, var(--nastroj-accent, var(--cta)) 28%, transparent);
+  box-shadow: var(--action-shadow);
 }
 
 .nastroje-page .page-hero--photo .nastroj-btn--accent,
 .nastroje-page .page-hero--photo a.button.nastroj-btn--accent {
-  background: var(--nastroj-accent, var(--cta));
-  border-color: var(--nastroj-accent, var(--cta));
+  background: var(--cta);
+  border-color: var(--cta);
   color: #fff;
-  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28);
-  animation: nastroj-btn-pulse 2.6s ease-in-out infinite;
+  box-shadow: var(--action-shadow);
 }
 
 .nastroje-page .page-hero--photo .nastroj-btn--ghost,
@@ -164,19 +164,7 @@
   background: #fff;
   border-color: #fff;
   color: var(--navy);
-  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
-}
-
-@keyframes nastroj-btn-pulse {
-  0%,
-  100% {
-    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.24);
-  }
-  50% {
-    box-shadow:
-      0 16px 34px rgba(0, 0, 0, 0.34),
-      0 0 0 5px color-mix(in srgb, var(--nastroj-accent, var(--cta)) 35%, transparent);
-  }
+  box-shadow: var(--action-shadow);
 }
 
 .nastroje-page--studies {
@@ -842,11 +830,6 @@ button.nastroj-chip:focus-visible::before {
   cursor: not-allowed;
 }
 
-.nastroje-page button.button {
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
 
 .nastroj-add-btn {
   align-self: start;

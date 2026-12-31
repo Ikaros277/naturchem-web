@@ -51,21 +51,22 @@
   gap: 0.75rem;
   justify-content: center;
   align-items: center;
-  min-height: 46px;
-  padding: 0.7rem 1rem;
+  min-height: var(--action-height);
+  padding: var(--action-padding);
   border: 1px solid transparent;
   border-radius: var(--radius-sharp);
-  font-weight: 750;
-  line-height: 1.25;
+  font-size: var(--action-size);
+  font-weight: var(--action-weight);
+  line-height: var(--action-leading);
   text-decoration: none;
 }
-.heroLink { color: #132d30; background: #d3eee3; }
+.heroLink { color: #132d30; background: var(--on-dark-green); }
 .heroLink:hover { color: #0c2628; background: #e4f5ee; }
 .heroSecondary { color: #e0edf3; border-color: #708e99; background: #ffffff0a; }
 .heroSecondary:hover { color: #fff; background: #ffffff1a; }
 .jumpLinks svg { flex: 0 0 auto; }
-.primaryLink { color: #fff; background: #265f4e; }
-.primaryLink:hover { color: #fff; background: #19493c; }
+.primaryLink { color: #fff; background: var(--cta); }
+.primaryLink:hover { color: #fff; background: var(--cta-dark); }
 .secondaryLink { color: #19493c; border-color: #9cbbad; background: #fff; }
 .secondaryLink:hover { color: #113d31; background: #edf6f1; }
 .jumpLinks a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }

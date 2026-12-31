@@ -4,8 +4,8 @@
 .kicker { margin:1.4rem 0 .55rem; text-transform:uppercase; font-weight:750; font-size:.82rem; letter-spacing:.12em; color:#b5e5d7; }
 .split h1 { font-size:clamp(2.05rem,3.8vw,3.6rem); letter-spacing:-.03em; text-wrap:balance; line-height:1.06; color:white; margin:0; }
 .lead { color:#e4edf1; max-width:55ch; font-size:clamp(1rem,1.5vw,1.18rem); line-height:1.5; margin:1rem 0 1.4rem; }
-.actions { display:flex; flex-wrap:wrap; align-items:center; gap:.8rem 1.4rem; }
-.actions a:first-child { color:#103737; background:#bde8d9; border:0; font-weight:750; }
+.actions { display:flex; flex-wrap:wrap; align-items:center; gap:var(--action-gap) 1.5rem; }
+.actions a:first-child { color:#103737; background:var(--on-dark-green); border:0; font-weight:var(--action-weight); }
 .actions a:first-child:hover { background:#dcfff2; }
 .actions a:last-child { color:white; font-weight:650; text-decoration:underline; text-underline-offset:.25em; }
 .feature, .grid a { display:grid; background:white; color:#41576a; text-decoration:none; line-height:1.35; transition:box-shadow .2s, border-color .2s; }

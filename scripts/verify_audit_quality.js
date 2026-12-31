@@ -180,7 +180,8 @@ const telemetry = fs.readFileSync(path.join(root, "src/components/OutboundLinkTe
 assert.ok(telemetry.includes('closest<HTMLElement>("[data-service-placement]")'), "Support a shared navigation placement as well as existing anchor placements");
 assert.ok(telemetry.includes('!consent.statistics'), "Keep situation clicks behind existing statistical consent");
 const homeCss = require("postcss").parse(fs.readFileSync(path.join(root, "src/components/homepage.module.css"), "utf8"));
-const tileTitle = declarations(".page", homeCss)["--home-ink"];
+assert.equal(declarations(".page", homeCss)["--home-ink"], "var(--navy)");
+const tileTitle = declarations(":root")["--navy"];
 const tileDescription = declarations(".situationDescription", homeCss).color;
 const tileBody = declarations(".situationBody", homeCss);
 const photoPanel = declarations(".situationMedia", homeCss);

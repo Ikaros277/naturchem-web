@@ -5,6 +5,28 @@ const fs = require("node:fs");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 const root = path.resolve(__dirname, "..");
+// A native button and an anchor should not diverge because of browser defaults.
+const postcss = require("postcss");
+const theme = postcss.parse(fs.readFileSync(path.join(root, "src/app/globals.css"), "utf8"));
+const tokens = new Map();
+const action = new Map();
+theme.walkDecls(d => {
+  if (d.parent.selector === ":root" && d.parent.parent.type === "root") tokens.set(d.prop, d.value);
+  if (d.parent.selector === ".button") action.set(d.prop, d.value);
+  if (d.prop === "padding-top" && d.parent.selector?.includes(".premium-page")) {
+    assert.ok(!d.parent.selector.includes(".button"), "Page spacing must not leak into mobile actions");
+  }
+});
+for (const [property, name] of Object.entries({
+  "font-size": "size", "font-weight": "weight", "line-height": "leading",
+  "min-height": "height", padding: "padding", gap: "gap"
+})) {
+  const token = "--action-" + name;
+  assert.ok(tokens.has(token), "Missing action token " + token);
+  assert.equal(action.get(property), "var(" + token + ")", "Shared action style " + property);
+}
+assert.equal(tokens.get("--brand-green"), "var(--forest)");
+assert.equal(tokens.get("--brand-navy"), "var(--navy)");
 const css = { __esModule: true, default: new Proxy({}, { get: (_, name) => String(name) }) };
 const load = require("./lib/load-typescript")({
   "./service-detail.module.css": css,

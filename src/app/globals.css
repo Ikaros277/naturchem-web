@@ -27,10 +27,10 @@
   --icon-size-inline: 28px;
   --icon-size-nav: 20px;
 
-  --brand-navy: #0b2238;
-  --brand-green: #2f7a68;
-  --text-main: #1f3347;
-  --text-muted: #667789;
+  --brand-navy: var(--navy);
+  --brand-green: var(--forest);
+  --text-main: var(--text);
+  --text-muted: var(--muted);
   --border-soft: #dce7e3;
   --bg-soft: #f5f8f7;
 
@@ -61,7 +61,23 @@
   --service-dokumentace-icon-bg: var(--service-docs);
 
   --site-header-offset: 6.25rem;
-  --section-padding-y: clamp(2rem, 3.5vw, 3.25rem);
+  --action-height: 3rem;
+  --action-padding: 0.75rem 1.25rem;
+  --action-gap: 0.75rem;
+  --action-size: 1rem;
+  --action-leading: 1.25;
+  --action-weight: 700;
+  --action-shadow: 0 4px 12px rgba(11, 31, 53, 0.14);
+  --action-shadow-hover: 0 6px 16px rgba(11, 31, 53, 0.2);
+  --heading-section: clamp(1.75rem, 2.7vw, 2.25rem);
+  --heading-leading: 1.16;
+  --heading-tracking: -0.03em;
+  --group-gap: 1rem;
+  --grid-gap: 1.25rem;
+  --section-heading-gap: 1.5rem;
+  --highlight: #ffc65d;
+  --on-dark-green: #a7e7cd;
+  --section-padding-y: clamp(2rem, 3.5vw, 3rem);
   --hero-band-min-height-standard: 430px;
   --hero-band-min-height-service: 430px;
   /* Rezerva jen pro dokumentaci — grid sloupce auto auto rezervu řeší samy */
@@ -133,6 +149,8 @@ a:hover {
 
 button,
 input::file-selector-button {
+  font-family: inherit;
+  font-size: inherit;
   border-radius: var(--radius-ui);
 }
 
@@ -374,8 +392,8 @@ section.content-block:has(+ .container) {
 .btn-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-top: 0.75rem;
+  gap: var(--action-gap);
+  margin-top: var(--group-gap);
 }
 
 .check-list {
@@ -795,8 +813,8 @@ main ol {
 .card-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-top: 1rem;
+  gap: var(--action-gap);
+  margin-top: var(--group-gap);
   align-items: center;
 }
 
@@ -830,48 +848,6 @@ main ol {
 
 .service-faq-teaser {
   margin-top: 2rem;
-}
-
-.button {
-  display: inline-block;
-  background: var(--cta, var(--forest, #2f6f5e));
-  color: #fff;
-  padding: 0.75rem 1.1rem;
-  border-radius: var(--radius-ui);
-  font-weight: 600;
-  box-shadow: 0 8px 18px rgba(47, 111, 94, 0.22);
-  transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
-}
-
-.button:hover {
-  background: var(--cta-dark, var(--forest-dark, #245a4a));
-  transform: translateY(-1px);
-  box-shadow: 0 10px 22px rgba(47, 111, 94, 0.3);
-}
-
-.button.secondary {
-  background: var(--navy, #0b1f35);
-  border: 1px solid var(--navy, #0b1f35);
-  color: #fff;
-  box-shadow: 0 10px 22px rgba(11, 31, 53, 0.18);
-}
-
-.button.secondary:hover {
-  background: var(--navy-dark, #071827);
-  border-color: var(--navy-dark, #071827);
-  color: #fff;
-}
-
-.button.ghost {
-  background: transparent;
-  border: 1px solid #b7cff9;
-  color: #fff;
-  box-shadow: none;
-}
-
-.button.ghost:hover {
-  background: rgba(255, 255, 255, 0.12);
-  color: #fff;
 }
 
 :is(button, .button, .nav-toggle, .topic-pill, .text-link-button):focus-visible {
@@ -2980,16 +2956,16 @@ section.content-block.page-first-section + .section.equipment-groups-accordion,
 
 /* Institucionalni komponenty a layout */
 .section-header {
-  margin-bottom: 1rem;
+  margin-bottom: var(--section-heading-gap);
   max-width: 760px;
 }
 
 .section-header h2,
 .content-block h2 {
   color: var(--primary);
-  font-size: clamp(1.7rem, 3vw, 2.35rem);
-  line-height: 1.12;
-  letter-spacing: -0.035em;
+  font-size: var(--heading-section);
+  line-height: var(--heading-leading);
+  letter-spacing: var(--heading-tracking);
 }
 
 .section-intro,
@@ -3075,7 +3051,7 @@ p {
 }
 
 .grid {
-  gap: 1.25rem;
+  gap: var(--grid-gap);
 }
 
 .grid-3 {
@@ -3084,38 +3060,44 @@ p {
 
 .button {
   display: inline-flex;
-  min-height: 46px;
+  min-height: var(--action-height);
+  font-size: var(--action-size);
+  line-height: var(--action-leading);
+  text-align: center;
+  gap: var(--action-gap);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
   align-items: center;
   justify-content: center;
   border: 1px solid var(--cta);
   border-radius: var(--radius-ui);
   background: var(--cta);
   color: #fff;
-  padding: 0.78rem 1.25rem;
-  font-weight: 700;
+  padding: var(--action-padding);
+  font-weight: var(--action-weight);
   letter-spacing: 0.01em;
-  box-shadow: 0 14px 28px rgba(47, 111, 94, 0.2);
+  box-shadow: var(--action-shadow);
 }
 
 .button:hover {
+  transform: translateY(-1px);
   background: var(--cta-dark);
   border-color: var(--cta-dark);
   color: #fff;
-  box-shadow: 0 18px 34px rgba(47, 111, 94, 0.28);
+  box-shadow: var(--action-shadow-hover);
 }
 
 .button.secondary {
   background: var(--navy);
   border-color: var(--navy);
   color: #fff;
-  box-shadow: 0 10px 22px rgba(11, 31, 53, 0.18);
+  box-shadow: var(--action-shadow);
 }
 
 .button.secondary:hover {
   background: var(--navy-dark);
   border-color: var(--navy-dark);
   color: #fff;
-  box-shadow: 0 12px 26px rgba(11, 31, 53, 0.24);
+  box-shadow: var(--action-shadow-hover);
 }
 
 .button.ghost {
@@ -5751,7 +5733,7 @@ main.services-index-page:has(> .page-hero-band) {
 
 .home-demand-path-copy strong {
   color: var(--navy);
-  font-family: var(--font-heading, "IBM Plex Sans"), sans-serif;
+  font-family: inherit;
   font-size: clamp(1.08rem, 1.8vw, 1.27rem);
   line-height: 1.25;
 }
@@ -6132,12 +6114,6 @@ main.services-index-page:has(> .page-hero-band) {
     grid-template-columns: 1fr;
     width: 100%;
   }
-
-  .hero-actions .button,
-  .btn-row .button,
-  .btn-row .section-link-inline,
-  .card-actions .button,
-  .typical-scenario-actions .button,
 
   .premium-page {
     padding-top: 1.25rem;
@@ -6839,8 +6815,8 @@ main.services-index-page:has(> .page-hero-band) {
 .nav-cta-main {
   display: none;
   align-self: center;
-  min-height: 50px;
-  padding: 0.65rem 1.35rem;
+  min-height: var(--action-height);
+  padding: 0.625rem 1.25rem;
   border-radius: var(--radius-ui);
   white-space: nowrap;
 }
@@ -7837,7 +7813,7 @@ main.home-page + .site-footer {
 }
 
 .home-poradna-section .section-header {
-  margin-bottom: 1rem;
+  margin-bottom: var(--section-heading-gap);
 }
 
 .home-poradna-header h2 {
@@ -8686,8 +8662,7 @@ main.home-page + .site-footer {
     min-height: 44px;
   }
 
-  .button,
-  button:not(.nav-toggle):not(.nav-mobile-close),
+  button:not(.button):not(.nav-toggle):not(.nav-mobile-close),
   input,
   select,
   textarea {
@@ -9237,12 +9212,11 @@ main.home-page + .site-footer {
     justify-content: center;
   }
 
-  .home-section {
-    padding: clamp(1.5rem, 2.5vw, 2rem) 0;
-  }
-
-  .section {
-    padding: clamp(1.5rem, 2.5vw, 2rem) 0;
+  :root {
+    --section-padding-y: 1.5rem;
+    --section-heading-gap: 1rem;
+    --grid-gap: 1rem;
+    --action-padding: 0.75rem 1rem;
   }
 
   .container {
@@ -10052,7 +10026,7 @@ body:has(.live-chat-whatsapp) .tawk-min-container {
 .page-hero-band--plain .page-hero-band-inner { height: auto; min-height: 0; padding-block: 28px; }
 .page-hero-band--plain .hero-band-text { height: auto; max-width: 76ch; padding-right: 0; }
 .page-hero-band--plain .hero-diagonal-spacer { display: none; }
-.sector-hero-actions, .sales-product-hero-actions, .accreditation-quick-links { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 20px; }
+.sector-hero-actions, .sales-product-hero-actions, .accreditation-quick-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--action-gap); margin-top: var(--grid-gap); }
 .sector-docs-link, .why-proof-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--forest-dark); text-underline-offset: 4px; }
 .sector-response { margin: 10px 0 0; font-size: 0.88rem; color: #496272; }
 .page-hero-band .sector-response { color: #ccdcde; }

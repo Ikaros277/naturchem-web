@@ -136,22 +136,23 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .55rem;
-  min-height: 2.85rem;
-  padding: .55rem .9rem;
+  gap: var(--action-gap);
+  min-height: var(--action-height);
+  padding: var(--action-padding);
   border: 1px solid transparent;
   border-radius: 0;
   background: transparent;
   color: var(--guide-green);
-  font: inherit;
-  font-weight: 750;
+  font-size: var(--action-size);
+  font-weight: var(--action-weight);
+  line-height: var(--action-leading);
   text-align: center;
   text-decoration: none;
   cursor: pointer;
 }
 
-.primary { background: var(--guide-green); color: #fff; }
-.primary:hover { background: #104a3b; color: #fff; text-decoration: none; }
+.primary { background: var(--cta); color: #fff; }
+.primary:hover { background: var(--cta-dark); color: #fff; text-decoration: none; }
 .secondary { border-color: #8295a2; }
 .secondary:hover, .quiet:hover { background: #eaf4ef; }
 .page :is(a, button, input, select, summary):focus-visible { outline: 2px solid #2172aa; outline-offset: 3px; }

@@ -346,7 +346,7 @@
 
 .home-project-flow-step-number {
   color: #79c760;
-  font-family: var(--font-heading, "IBM Plex Sans"), sans-serif;
+  font-family: inherit;
   font-size: 1.3rem;
   font-weight: 800;
   letter-spacing: -0.04em;

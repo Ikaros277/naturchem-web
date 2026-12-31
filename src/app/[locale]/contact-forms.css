@@ -575,10 +575,10 @@ main.contact-page + .site-footer {
 
 .contact-form-panel button[type="submit"],
 .contact-form-panel .contact-form-submit {
-  min-height: 2.75rem;
+  min-height: var(--action-height);
   justify-self: stretch;
-  padding-inline: 1.25rem;
-  font-weight: 800;
+  padding: var(--action-padding);
+  font-weight: var(--action-weight);
 }
 
 .contact-company-grid {

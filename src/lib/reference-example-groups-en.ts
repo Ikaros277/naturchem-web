@@ -8,25 +8,25 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     title: "Emission measurements",
     intro:
       "Boiler plants, paint shops, biogas and cogeneration — reports for compliance and communication with authorities.",
-    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise"]
+    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise", "emise-praskova-lakovna-vyduchy", "emise-spaliny-drevni-biomasa", "emise-tryskaci-zarizeni"]
   },
   {
     id: "osvetleni",
     title: "Lighting and occupancy approval",
     intro: "Measurements in new production halls, shops and warehouses.",
-    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady"]
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "osvetleni-uceben"]
   },
   {
     id: "pracovni-prostredi",
     title: "Workplace environment measurements",
     intro: "Production halls, welding shops and workplace exposure — supporting documentation for KHS and job categorisation.",
-    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace", "svarovani-vrtani-brouseni", "mikroklima-kontrola-odlitku"]
   },
   {
     id: "hluk-akustika",
     title: "Noise and acoustics",
     intro: "Outdoor units, HVAC and technology near residential areas — measurements and noise studies.",
-    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie", "hluk-jednotka-zatizeni"]
   },
   {
     id: "studie-posudky",
@@ -38,7 +38,7 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     id: "eia-povolovani",
     title: "EIA and permitting",
     intro: "Industrial and agricultural projects and technology changes — notifications and annexes for authorities.",
-    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator"]
+    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator", "eia-uprava-bioplynu", "eia-upravy-staje"]
   },
   {
     id: "evidence-dokumentace",

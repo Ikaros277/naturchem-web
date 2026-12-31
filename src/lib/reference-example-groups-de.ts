@@ -8,25 +8,25 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     title: "Emissionsmessungen",
     intro:
       "Kesselanlagen, Lackierereien, Biogas und Kraft-Wärme-Kopplung – Berichte zur Einhaltung und Kommunikation mit Behörden.",
-    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise"]
+    exampleIds: ["lak-automotive-emise", "bps-emise", "bps-serie-emise", "plyn-kotelna-emise", "emise-praskova-lakovna-vyduchy", "emise-spaliny-drevni-biomasa", "emise-tryskaci-zarizeni"]
   },
   {
     id: "osvetleni",
     title: "Beleuchtung und Nutzungsfreigabe",
     intro: "Messungen in neuen Hallen, im Einzelhandel und im Lager.",
-    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady"]
+    exampleIds: ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "osvetleni-uceben"]
   },
   {
     id: "pracovni-prostredi",
     title: "Messungen der Arbeitsplatzumgebung",
     intro: "Produktionshallen, Schweißereien und Exposition am Arbeitsplatz – unterstützende Dokumentation für KHS und Arbeitsplatzkategorisierung.",
-    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace"]
+    exampleIds: ["lesni-provoz-hluk-vibrace", "hala-pp", "svarovna-pp", "lakovna-diisokyanaty", "kovovyroba-vibrace", "svarovani-vrtani-brouseni", "mikroklima-kontrola-odlitku"]
   },
   {
     id: "hluk-akustika",
     title: "Lärm und Akustik",
     intro: "Außengeräte, HVAC und Technik in der Nähe von Wohngebieten – Messungen und Lärmstudien.",
-    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie"]
+    exampleIds: ["tcp-hluk", "hluk-cerpaci-stanice", "vzt-hluk-studie", "hluk-jednotka-zatizeni"]
   },
   {
     id: "studie-posudky",
@@ -38,7 +38,7 @@ export const referenceExampleGroupsEn: ReferenceExampleGroup[] = [
     id: "eia-povolovani",
     title: "UVP und Genehmigung",
     intro: "Industrielle und landwirtschaftliche Projekte und Technologieänderungen – Meldungen und Anhänge für Behörden.",
-    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator"]
+    exampleIds: ["eia-lak", "slevarna-eia", "zjistovaci-zemedelstvi", "eia-recyklace-kovu", "ippc-bioodpad", "ippc-skladka", "povoleni-motorgenerator", "eia-uprava-bioplynu", "eia-upravy-staje"]
   },
   {
     id: "evidence-dokumentace",

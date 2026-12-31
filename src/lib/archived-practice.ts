@@ -61,9 +61,9 @@ export const archivedPractice = {
   earthworks: {
     id: "terenni-upravy-studie", slug: "hlukove-studie",
     title: "Hluk a prašnost při navážení materiálu",
-    summary: "U plánovaných terénních úprav jsme do výpočtu hluku zahrnuli nákladní dopravu, rozhrnování i hutnění materiálu. V rozptylové studii jsme porovnali prašnost při běžném a maximálním provozu.",
+    summary: "Při výpočtu hluku z dopravy, rozhrnování a hutnění materiálu jsme porovnali dvě polohy prací v areálu. V rozptylové studii jsme posoudili prašnost při běžném návozu i při nejvyšším očekávaném počtu jízd.",
     output: "Hluková a rozptylová studie pro jeden záměr.",
-    operationType: "Terénní úpravy, 2026", tags: ["Hluková studie", "Rozptylová studie"], contactService: "Hlukové studie"
+    operationType: "Terénní úpravy", tags: ["Hluková studie", "Rozptylová studie"], contactService: "Hlukové studie"
   },
   recyclingDispersion: {
     id: "rozptyl-recyklace", slug: "rozptylove-studie",
@@ -141,6 +141,69 @@ export const archivedPractice = {
     summary: "V lakovně jsme provedli odběry pro stanovení diisokyanátů a organických látek při běžném provozu s dvousložkovými nátěry.",
     output: "Protokol z měření pracovního ovzduší.",
     operationType: "lakovna ve výrobním závodě", tags: ["Diisokyanáty", "Pracovní prostředí"], contactService: "Měření pracovního prostředí"
+  },
+  heatPumpLoad: {
+    id: "hluk-jednotka-zatizeni", slug: "mereni-hluku",
+    title: "Hluk čerpadla při vysokém zatížení",
+    summary: "Venkovní jednotku jsme spustili s cílem dosáhnout maximálního zatížení při měření hluku. V protokolu jsme popsali i nepravidelné zvuky z okolí, které tvořily hlukové pozadí.",
+    output: "Protokol o měření hluku venkovní jednotky.",
+    operationType: "Tepelné čerpadlo", tags: ["Hluk"], contactService: "Měření hluku a akustika"
+  },
+  weldingTools: {
+    id: "svarovani-vrtani-brouseni", slug: "mereni-vibraci",
+    title: "Hluk a vibrace při přípravě dílů ke svařování",
+    summary: "V rozpisu směny svářeče jsme oddělili vrtání a broušení od svařování a přípravy materiálu. U vrtačky jsme měřili vibrace zvlášť na pravé a levé ruce.",
+    output: "Samostatné protokoly o měření hluku a vibrací.",
+    operationType: "Svařovna", tags: ["Vibrace"], contactService: "Měření vibrací"
+  },
+  powderOutlets: {
+    id: "emise-praskova-lakovna-vyduchy", slug: "mereni-emisi",
+    title: "Dva výduchy práškové lakovny",
+    summary: "Na obou výduších jsme měřili sumu uhlovodíků. U každého jsme zaznamenali také teplotu, rychlost proudění a relativní vlhkost odváděného vzduchu.",
+    output: "Protokol s výsledky pro jednotlivé výduchy.",
+    operationType: "Prášková lakovna", tags: ["Emise"], contactService: "Měření emisí"
+  },
+  woodBoiler: {
+    id: "emise-spaliny-drevni-biomasa", slug: "mereni-emisi",
+    title: "Složení spalin kotle na dřevní biomasu",
+    summary: "Ve spalinách jsme měřili oxid uhelnatý, oxid siřičitý, oxidy dusíku a tuhé znečišťující látky. U stejného kotle jsme také stanovili obsah kyslíku a parametry proudění spalin.",
+    output: "Protokol o měření emisí kotle na biomasu.",
+    operationType: "Kotelna", tags: ["Emise"], contactService: "Měření emisí"
+  },
+  biomethaneNotice: {
+    id: "eia-uprava-bioplynu", slug: "eia-oznameni-zameru",
+    title: "Změna technologie bioplynové stanice",
+    summary: "V oznámení záměru EIA jsme popsali dosavadní provoz bioplynové stanice a plánovanou úpravu technologie. Zahrnuli jsme výrobu biometanu i jeho vtláčení do distribuční sítě.",
+    output: "Oznámení záměru pro změnu stávajícího zařízení.",
+    operationType: "Výroba biometanu", tags: ["EIA"], contactService: "EIA a oznámení záměru"
+  },
+  farmNotice: {
+    id: "eia-upravy-staje", slug: "eia-oznameni-zameru",
+    title: "Modernizace zemědělského areálu",
+    summary: "Pro plánovanou modernizaci zemědělského areálu jsme zpracovali oznámení záměru EIA. Součástí popisu byly úpravy stávající stáje.",
+    output: "Oznámení záměru s popisem změn v areálu.",
+    operationType: "Zemědělství", tags: ["EIA"], contactService: "EIA a oznámení záměru"
+  },
+  foundryClimate: {
+    id: "mikroklima-kontrola-odlitku", slug: "mereni-mikroklimatu",
+    title: "Mikroklima při kontrole výrobků ve slévárně",
+    summary: "Měřili jsme podmínky na stanovištích, kde pracovníci kontrolují výrobky pomocí měrek. V protokolu jsme přiřadili stanoviště k jednotlivým lisům a popsali i podmínky v místnosti pro přestávky.",
+    output: "Protokol o měření mikroklimatu na pracovištích.",
+    operationType: "Slévárna", tags: ["Mikroklima"], contactService: "Měření mikroklimatu"
+  },
+  classroomLight: {
+    id: "osvetleni-uceben", slug: "mereni-osvetleni",
+    title: "Osvětlení učeben v přístavbě školy",
+    summary: "V učebnách jsme měřili osvětlení při současném působení denního a elektrického světla. V dokumentaci jsme rozlišili pracovní plochy a tabule, pro které projekt počítal se samostatnými svítidly.",
+    output: "Protokol o měření osvětlení učeben.",
+    operationType: "Školní budova", tags: ["Osvětlení"], contactService: "Měření osvětlení"
+  },
+  blastingDust: {
+    id: "emise-tryskaci-zarizeni", slug: "mereni-emisi",
+    title: "Prach na výduchu tryskacího zařízení",
+    summary: "Ve vzduchu odváděném z tryskacího zařízení jsme měřili obsah tuhých znečišťujících látek. Na stejném výduchu jsme zaznamenali teplotu, rychlost proudění a relativní vlhkost vzduchu.",
+    output: "Protokol o měření emisí z tryskacího zařízení.",
+    operationType: "Tryskání", tags: ["Emise"], contactService: "Měření emisí"
   },
   dieselPermit: {
     id: "povoleni-motorgenerator", slug: "povoleni-provozu",

@@ -153,7 +153,7 @@ async function main() {
   const archiveSource = fs.readFileSync(path.join(root, "src/lib/archived-practice.ts"), "utf8");
   assert.ok(!/\b[A-Z]:[/\\]|\b20\d{5}\b|\/ARCHIV\/|\.pdf\b|ISPOP_\d+|@/i.test((supportSource + archiveSource).replaceAll("@/lib/", "")), "No private paths, job IDs, source PDFs, email addresses or system IDs; client attribution needs separate approval");
   const { archivedPractice, practiceNote } = load(path.join(root, "src/lib/archived-practice.ts"));
-  assert.equal(Object.keys(archivedPractice).length, 19);
+  assert.equal(Object.keys(archivedPractice).length, 28);
   assert.equal(Object.values(czechServiceSearchSupport).filter(item => item.evidence).length, 20);
   assert.deepEqual(czechServiceSearchSupport["imisni-dopady"].evidence, czechServiceSearchSupport["hlukove-studie"].evidence);
   const recycling = archivedPractice.recyclingDispersion;
@@ -174,7 +174,7 @@ async function main() {
     const groupModule = load(path.join(root, "src/lib/reference-example-groups" + (locale === "cs" ? "" : "-" + locale) + ".ts"));
     const groups = locale === "cs" ? groupModule.referenceExampleGroups : groupModule.referenceExampleGroupsEn;
     const examples = reference.referenceExamples;
-    assert.equal(examples.length, 33, "All three locales include the same 33 projects");
+    assert.equal(examples.length, 42, "All locales include the same 42 examples");
     const ids = groups.flatMap(group => group.exampleIds);
     assert.equal(new Set(ids).size, ids.length, "Each case belongs to one reference group, not several projects");
     assert.deepEqual([...ids].sort(), examples.map(item => item.id).sort(), "Every reference is reachable");
@@ -193,6 +193,6 @@ async function main() {
       }
     }
   }
-  console.log(`PASS service support: ${Object.keys(czechServiceSearchSupport).length} pages, 20 compact evidence notes, 19 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context`);
+  console.log(`PASS service support: ${Object.keys(czechServiceSearchSupport).length} pages, 20 compact evidence notes, 28 additional documented cases, consistent references, truthful scope and preserved inquiry/SEO context`);
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });

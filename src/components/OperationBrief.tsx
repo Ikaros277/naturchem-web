@@ -10,8 +10,8 @@ const operations: Record<string, Operation> = {
   sklarstvi: ["Práce u otevřené pece", "U obsluhy pece rozlište zakládání, odběr výrobků a kontrolu dál od zdroje tepla. U každé činnosti zapište její trvání.", "mereni-tepelna-chladova-zatez", "Tepelná zátěž obsluhy"],
   "odpady-recyklace": ["Drcení, třídění a expedice", "Počty jízd, dobu chodu drtiče a objem materiálu přiřaďte vždy ke stejné variantě kapacity areálu.", "rozptylove-studie", "Posouzení prašnosti v okolí", "recyclingDispersion"],
   "tepelna-cerpadla-vzt": ["Provoz jednotek v noci", "U každé jednotky zapište nastavení výkonu po setmění a možnost samostatného vypnutí. Připojte zákres nejbližších oken.", "hlukove-studie", "Výpočet pro plánovanou instalaci", "stationNoise"],
-  "bioplyn-biometan": ["Kogenerace a čištění plynu", "Vyznačte běžný provoz jednotek a situaci při odstávce. Připojte polohu výduchů a trasu svozu vstupních materiálů.", "mereni-emisi", "Posouzení rozsahu měření emisí"],
-  "zemedelske-provozy": ["Sezónní špička provozu", "Oddělte běžný den a období sklizně. Zapište chod sušárny, ventilátorů a počet příjezdů techniky ve dne a v noci.", "hlukove-studie", "Hluk technologií a dopravy"],
+  "bioplyn-biometan": ["Kogenerace a čištění plynu", "Vyznačte běžný provoz jednotek a situaci při odstávce. Připojte polohu výduchů a trasu svozu vstupních materiálů.", "mereni-emisi", "Posouzení rozsahu měření emisí", "biomethaneNotice"],
+  "zemedelske-provozy": ["Sezónní špička provozu", "Oddělte běžný den a období sklizně. Zapište chod sušárny, ventilátorů a počet příjezdů techniky ve dne a v noci.", "hlukove-studie", "Hluk technologií a dopravy", "farmNotice"],
   drevozpracujici: ["Od formátování k lepení", "U truhláře rozdělte směnu mezi řezání, broušení a nanášení lepidla. Popište místní odsávání a úklid usazeného prachu.", "pracovni-prostredi", "Plán měření pro jednotlivé profese", "chemicalReview"],
   automotive: ["Montáž a vizuální kontrola", "U výrobní linky označte místa montáže, finální kontroly povrchu a manipulace. Do výkresu doplňte výšku pracovních ploch.", "mereni-osvetleni", "Ověření osvětlení pracoviště", "productionLighting"]
 };

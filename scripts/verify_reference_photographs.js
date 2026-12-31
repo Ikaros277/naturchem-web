@@ -30,7 +30,7 @@ async function main() {
   assert.deepEqual(referencePhotographs.map(photo => photo.exampleId), expectedCases, "Only individually reviewed photo/case pairs, not thematic substitutions");
   assert.equal(new Set(referencePhotographs.map(photo => photo.exampleId)).size, count);
   assert.equal(new Set(referencePhotographs.map(photo => getReferencePhotographSources(photo).src)).size, count, "Different photographs of the described cases");
-  assert.equal(referenceExamples.length, 33, "One case per project, including seven text-only additions");
+  assert.equal(referenceExamples.length, 42, "Include the nine new anonymised examples");
   const ids = referencePhotographs.map(photo => photo.exampleId);
   const examplesById = getReferenceExamplesById();
   const regionalCases = new Map([["hala-pp", 2026], ["kovovyroba-vibrace", 2025]]);
@@ -114,7 +114,8 @@ async function main() {
   assert.ok(recycling.documented && overview.includes(recycling.title) && overview.includes(recycling.output));
   assert.ok(!ids.includes(recycling.id), "Do not attach an unrelated photograph to the approved text-only study case");
   assert.ok(overview.indexOf(recycling.title) < overview.indexOf(examplesById.get("rozptyl-kotelna").title), "The service-to-group link reveals the new matching case first");
-  const textOnly = ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "lesni-provoz-hluk-vibrace", "hluk-cerpaci-stanice", "terenni-upravy-studie"];
+  const textOnly = ["osvetleni-hala-kolaudace", "osvetleni-prodejna-tisku", "osvetleni-samoobsluha", "osvetleni-vyroba-sklady", "lesni-provoz-hluk-vibrace", "hluk-cerpaci-stanice", "terenni-upravy-studie",
+    "hluk-jednotka-zatizeni", "svarovani-vrtani-brouseni", "emise-praskova-lakovna-vyduchy", "emise-spaliny-drevni-biomasa", "eia-uprava-bioplynu", "eia-upravy-staje", "mikroklima-kontrola-odlitku", "osvetleni-uceben", "emise-tryskaci-zarizeni"];
   for (const id of textOnly) {
     const item = examplesById.get(id);
     assert.ok(item?.documented && overview.includes(item.title) && overview.includes(item.output), id);

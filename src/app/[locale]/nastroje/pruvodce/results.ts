@@ -34,7 +34,7 @@ export const sources = {
   cold: law("361/2007", "Zátěž chladem, § 6 a 7", "par_6"),
   lighting: law("361/2007", "Osvětlení pracoviště, § 45", "par_45"),
   lightingCheck: law("361/2007", "Ověření elektrického a denního osvětlení, § 45a odst. 4", "par_45a"),
-  building2027: { label: "Kolaudace od roku 2027, § 232 odst. 2 (283/2021 Sb.)", href: "https://e-sbirka.gov.cz/sb/2021/283/2027-01-01#par_232" },
+  building2027: { label: "Kolaudace v roce 2027, § 232 odst. 2 (283/2021 Sb.)", href: "https://e-sbirka.gov.cz/sb/2021/283/2027-01-01#par_232" },
   substances: law("361/2007", "Chemické látky a prach", "par_9"),
   vibration: law("272/2011", "Vibrace, § 13 a 14", "par_13"),
   workplace: law("272/2011", "Hluk při práci", "par_3"),

@@ -1,0 +1,29 @@
+name: Guide legislation (e-Sbirka)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 6 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/guide-laws.yml'
+      - 'scripts/monitor_guide_laws.py'
+      - 'scripts/guide_laws.json'
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch official Czech legislation data
+        run: |
+          curl --fail --silent --show-error --location --proto '=https' --retry 2 --max-time 180 \
+            https://opendata.eselpoint.cz/datove-sady-esbirka/001PravniAktZneni.json.gz -o "$RUNNER_TEMP/laws.gz"
+      - name: Compare current and forthcoming editions
+        run: python3 scripts/monitor_guide_laws.py "$RUNNER_TEMP/laws.gz"

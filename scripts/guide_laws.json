@@ -1,0 +1,136 @@
+{
+  "100/2001": [
+    {
+      "start": "2027-01-01",
+      "end": null,
+      "document": 2082213,
+      "changed": "2026-11-30T14:47:33.740",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "201/2012": [
+    {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "document": 2082277,
+      "changed": "2026-11-30T14:53:55.269",
+      "repealed": false,
+      "active": true
+    },
+    {
+      "start": "2028-01-01",
+      "end": null,
+      "document": 2082281,
+      "changed": "2026-11-30T14:54:23.723",
+      "repealed": false,
+      "active": false
+    }
+  ],
+  "258/2000": [
+    {
+      "start": "2027-01-01",
+      "end": null,
+      "document": 2082199,
+      "changed": "2026-11-30T14:45:45.186",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "262/2006": [
+    {
+      "start": "2027-01-01",
+      "end": null,
+      "document": 2081293,
+      "changed": "2026-11-09T08:43:09.699",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "272/2011": [
+    {
+      "start": "2023-07-01",
+      "end": null,
+      "document": 136267,
+      "changed": "2024-05-23T05:31:42.786",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "283/2021": [
+    {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "document": 2082305,
+      "changed": "2026-11-30T14:56:54.193",
+      "repealed": false,
+      "active": true
+    },
+    {
+      "start": "2028-01-01",
+      "end": null,
+      "document": 2082307,
+      "changed": "2026-11-30T14:57:06.893",
+      "repealed": false,
+      "active": false
+    }
+  ],
+  "361/2007": [
+    {
+      "start": "2026-09-01",
+      "end": null,
+      "document": 2061591,
+      "changed": "2025-12-02T18:27:33.648",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "415/2012": [
+    {
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "document": 2060255,
+      "changed": "2025-11-04T12:12:02.442",
+      "repealed": false,
+      "active": true
+    },
+    {
+      "start": "2028-01-01",
+      "end": null,
+      "document": 2060257,
+      "changed": "2025-11-04T12:12:06.272",
+      "repealed": false,
+      "active": false
+    }
+  ],
+  "432/2003": [
+    {
+      "start": "2026-01-01",
+      "end": null,
+      "document": 2060309,
+      "changed": "2025-11-04T17:36:19.894",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "76/2002": [
+    {
+      "start": "2024-01-01",
+      "end": null,
+      "document": 112099,
+      "changed": "2024-05-23T00:11:08.825",
+      "repealed": false,
+      "active": true
+    }
+  ],
+  "89/2012": [
+    {
+      "start": "2027-01-01",
+      "end": null,
+      "document": 2077997,
+      "changed": "2026-09-18T14:16:00.382",
+      "repealed": false,
+      "active": true
+    }
+  ]
+}

@@ -94,7 +94,7 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
     <div className={styles.layout}>
       <section className={styles.panel} aria-labelledby="duty-step">
         {active && <p className={styles.eyebrow}>{state.annualResult
-          ? t("Reporting year 2026", "Berichtsjahr 2026") : state.year2027 ? "2027" : "2026"}</p>}
+          ? t("Reporting year 2026", "Berichtsjahr 2026") : state.year2027 ? t("Rules for 2027", "Regelungen für 2027") : "2026"}</p>}
         <h2 className={styles.question} id="duty-step" tabIndex={-1} ref={heading}>
           {active ? outcome?.title ?? group?.title ?? question?.title
             : t("Please check the period and your selection", "Bitte prüfen Sie Zeitraum und Auswahl")}
@@ -133,6 +133,10 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
           {(group || path.length > 0) && <button className={styles.secondary} onClick={() => group ? open(undefined) : go(path.slice(0,-1))}>{group?.returnLabel ?? t("Back","Zurück")}</button>}
           {(hash || group) && <button className={styles.secondary} onClick={() => go([],false)}>{t("Start again","Neu starten")}</button>}
         </div>
+        {active && state.year2027 && !path.includes("rocni") && <small>{t(
+          "Guidance dated 16 December 2026. We compared the cited Czech legislation as of 1 January 2027.",
+          "Hinweise vom 16. Dezember 2026. Die zitierten tschechischen Vorschriften haben wir zum 1. Januar 2027 abgeglichen."
+        )}</small>}
       </section>
       {(state.canPlan || !outcome) && <aside className={styles.sidebar}><div className={styles.sidebarInner}>
         {state.canPlan && <button className={styles.secondary} onClick={() => go([], !state.planning)}>

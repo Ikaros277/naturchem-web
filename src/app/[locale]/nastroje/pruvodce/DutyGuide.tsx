@@ -339,9 +339,9 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
 
         {year2027 && !invalid && !path.includes("rocni") && (
           <p role="status" className={styles.notice}>
-            Rok 2027 – stav k 16. 12. 2026.
+            Pravidla pro rok 2027
             {path.some(key => ["emise", "zdrojRok", "vyzvaOvzdusi", "povoleni", "mereni"].includes(key)) &&
-              " Pro přesný rozsah zohledněte také individuální podmínky provozu."}
+              " · Pro přesný rozsah zohledněte také individuální podmínky provozu."}
           </p>
         )}
         {profile && !invalid && <p className={styles.profile}>{profile}
@@ -463,7 +463,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
           <button type="button" onClick={() => go(readGuidePath(related[1]))}>{related[0]} <Arrow /></button>
         </div>}
         <footer className={styles.footer}>
-          <p>Výsledek je orientační. Pro Váš případ rozhodují platné předpisy a podmínky vydaných rozhodnutí.</p>
+          <p>{year2027 && !invalid && !path.includes("rocni") && <small>Podklady ze dne 16. 12. 2026. Znění citovaných českých předpisů jsme porovnali k 1. 1. 2027. </small>}Výsledek je orientační. Pro Váš případ rozhodují platné předpisy a podmínky vydaných rozhodnutí.</p>
           {result && !invalid && <button type="button" onClick={() => window.print()}>Vytisknout výsledek</button>}
         </footer>
       </div>

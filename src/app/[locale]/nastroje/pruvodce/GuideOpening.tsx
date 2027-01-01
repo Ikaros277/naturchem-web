@@ -112,8 +112,8 @@ export function GuideOpening({ first, warm, heading }: {
         {year2027 && (
           <p role="status" className={styles.notice}>
             {canPlan
-              ? "Průvodce nyní zohledňuje pravidla pro rok 2027 podle stavu k 16. 12. 2026. U ročních hlášení zůstává rozhodující ohlašovací rok."
-              : "Rok 2027 – stav k 16. 12. 2026."}
+              ? "Pravidla pro rok 2027. U ročních hlášení zůstává rozhodující ohlašovací rok."
+              : "Pravidla pro rok 2027"}
           </p>
         )}
         <header>
@@ -140,7 +140,7 @@ export function GuideOpening({ first, warm, heading }: {
         </div>
         <noscript><p>Pro otázky je potřeba povolit JavaScript. Případně <Link prefetch={false} href="/sluzby/">vyberte službu z přehledu</Link>.</p></noscript>
         <footer className={styles.footer}>
-          <p>Výsledek je orientační. Pro Váš případ rozhodují platné předpisy a podmínky vydaných rozhodnutí.</p>
+          <p>{year2027 && <small>Podklady ze dne 16. 12. 2026. Znění citovaných českých předpisů jsme porovnali k 1. 1. 2027. </small>}Výsledek je orientační. Pro Váš případ rozhodují platné předpisy a podmínky vydaných rozhodnutí.</p>
         </footer>
       </div>
     </main>

@@ -132,7 +132,13 @@ try {
   assert.match(render("2026-12-31", "2027"), /checked=""[^>]*value="2027"/);
   assert.match(render("2026-12-31", "2027/emise"), /Znám kód zdroje z platného povolení/);
   assert.doesNotMatch(render("2027-01-01",""), /name="guide-year"/);
-  assert.doesNotMatch(render("2026-12-31","2027/rocni"), /Rok 2027 – stav/);
+  assert.doesNotMatch(render("2026-12-31","2027/rocni"), /Pravidla pro rok 2027|16\. 12\. 2026/);
+  for (const route of ["", "emise", "emise/kontrolaCizp"]) {
+    const page = render("2027-01-01", route);
+    assert.match(page, /Pravidla pro rok 2027/);
+    assert.doesNotMatch(page.split("<footer")[0], /16\. 12\. 2026/);
+    assert.match(page, /<footer[^>]*>.*16\. 12\. 2026/s);
+  }
   assert.doesNotMatch(render("2026-12-31","prace/teplo/horko/uvnitr!bezHodnoceni"), /Máme protokol s hodnocením tepelné zátěže/);
   assert.match(render("2026-12-31","prace/teplo/horko/uvnitr/zaverTeplo/teploProtokol!teploProtokol-stavba"), /Na jak dlouho/);
   for (const date of ["2026-12-19", "2027-01-01", "2027-04-01"]) {

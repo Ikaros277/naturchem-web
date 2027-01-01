@@ -64,7 +64,6 @@ type Props = {
 export async function Footer({ locale }: Props) {
   const messages = await getMessages(locale);
   const t = messages.footer;
-  const currentYear = new Date().getFullYear();
   const {
     footerCompanyLinks,
     footerSurveyLink,
@@ -115,7 +114,6 @@ export async function Footer({ locale }: Props) {
         </div>
         <FooterLegalBar
           copyright={t.copyright
-            .replace("{year}", String(currentYear))
             .replace("{ico}", company.ico)
             .replace("{dic}", company.dic)}
           legalAria={t.legal}

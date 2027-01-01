@@ -1,3 +1,4 @@
+import { getPragueYear } from "@/lib/prague-year";
 import { FooterLegalBarClient } from "@/components/FooterLegalBarClient";
 
 type Props = {
@@ -10,6 +11,7 @@ type Props = {
 export function FooterLegalBar({ copyright, legalAria, privacy, cookies }: Props) {
   return (
     <FooterLegalBarClient
+      initialYear={getPragueYear()}
       copyright={copyright}
       legalAria={legalAria}
       privacy={privacy}

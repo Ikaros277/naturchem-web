@@ -58,9 +58,10 @@ export type CompanyOffice = {
 };
 
 /** Sídlo + provozovny — jednotný seznam pro kontakt a patičku. */
-export function getCompanyOffices(): CompanyOffice[] {
+export function getCompanyOffices(): (CompanyOffice & { isRegisteredOffice: boolean })[] {
   return [
     {
+      isRegisteredOffice: true,
       label: company.address.city,
       street: company.address.street,
       city: company.address.city,
@@ -69,6 +70,7 @@ export function getCompanyOffices(): CompanyOffice[] {
       lng: company.address.lng
     },
     ...company.branchAddresses.map((branch) => ({
+      isRegisteredOffice: false,
       label: branch.label,
       street: branch.street,
       city: branch.city,

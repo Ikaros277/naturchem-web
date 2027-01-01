@@ -13,7 +13,6 @@ const WORKPLACE_LINKS_REVISION = "2026-12-26T23:00:00.000Z";
 const revisedServicePaths = new Set([
   "/",
   "/sluzby",
-  "/kontakt",
   "/faq",
   "/sluzby/mereni-hluku",
   "/mereni-hluku-havlickuv-brod",
@@ -72,6 +71,7 @@ const caseStudyPages = new Set([
 ]);
 
 export function getPageContentRevision(route: string, locale: Locale): Date | undefined {
+  if (route === "/kontakt") return new Date("2027-01-01T00:00:00.000Z");
   if (route === "/reference" || route === "/akreditace-autorizace-dokumenty" || (locale === "cs" && caseStudyPages.has(route))) {
     return new Date("2026-12-31T00:00:00.000Z");
   }

@@ -253,7 +253,8 @@ async function main() {
       assert.doesNotMatch(JSON.stringify(schema), /"(?:offers|price|review|aggregateRating)"|"@type":"Product/);
       assert.equal(getPageContentRevision(route, locale).toISOString(), "2026-10-26T00:00:00.000Z");
     }
-    for (const route of ["/", "/sluzby", "/kontakt", "/sluzby/mereni-hluku", "/mereni-hluku-havlickuv-brod"])
+    assert.equal(getPageContentRevision("/kontakt", locale)?.toISOString(), "2027-01-01T00:00:00.000Z");
+    for (const route of ["/", "/sluzby", "/sluzby/mereni-hluku", "/mereni-hluku-havlickuv-brod"])
       assert.equal(getPageContentRevision(route, locale)?.toISOString(), locale === "cs" && route === "/sluzby/mereni-hluku" ? "2026-12-31T00:00:00.000Z" : "2026-12-26T23:00:00.000Z");
     for (const route of ["/sluzby/hlukove-studie", "/prodej", "/prodej/pcf-elettronica", "/prodej/pcf-elettronica/missing", "/poradna", "/sluzby/rozptylove-studie"])
       assert.equal(getPageContentRevision(route, locale)?.toISOString(),

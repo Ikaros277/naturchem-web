@@ -156,7 +156,11 @@ export default async function Page({ params }: PageProps) {
               </h3>
               <ul className="contact-office-list">
                 {companyOffices.map((office) => (
-                  <li key={office.label} className="contact-office-item">
+                  <li
+                    key={office.label}
+                    className={office.isRegisteredOffice ? "contact-office-item contact-office-item--registered" : "contact-office-item"}
+                  >
+                    {office.isRegisteredOffice && <span className="contact-office-label">{messages.contact.registeredOffice}</span>}
                     <strong>{office.label}</strong>
                     <span>
                       {office.street}, {office.postalCode} {office.city}

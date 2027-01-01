@@ -11,6 +11,10 @@ function byKey(groups: [string,Copy][]) {
   return values;
 }
 const scenario=byKey([
+  ["konzultace", ["Začněte tím, co má být na konci hotové. Potřebujete předat doklad úřadu, navrhnout změnu nebo zjistit příčinu potíží? Níže si můžete vybrat další krok.", "Start with the outcome you need. Is it a document for an authority, a proposed change or finding the cause of a problem? Choose a next step below.", "Was wollen Sie erreichen? Geht es um einen Nachweis für eine Behörde, eine geplante Änderung oder die Ursache eines Problems? Wählen Sie unten den nächsten Schritt."]],
+  ["prestavba", ["Vedle sebe si napište, co se změní u strojů, výkonu, směn a dopravy. Zvlášť označte zařízení, která nově poběží současně nebo v noci.", "Compare equipment, capacity, shifts and traffic before and after the change. Flag equipment that will newly run together or at night.", "Vergleichen Sie Maschinen, Leistung, Schichten und Verkehr vor und nach der Änderung. Markieren Sie Anlagen, die künftig gleichzeitig oder nachts laufen."]],
+  ["prevzeti", ["K datu předání si ke každému zařízení poznamenejte provozovatele, poslední měření a nejbližší termín. U chybějících dokladů určete, kdo je dodá.", "For each installation, record the operator at handover, last measurement and next due date. Agree who will supply any missing records.", "Notieren Sie bei der Übergabe je Anlage den Betreiber, die letzte Messung und den nächsten Termin. Klären Sie, wer fehlende Unterlagen nachreicht."]],
+  ["kontrolaCizp", ["Ve výzvě označte požadované doklady, zařízení, období a termín odpovědi. Chybějící protokol a chybějící hlášení se řeší jinak.", "Mark the requested records, equipment, period and response deadline. A missing measurement report calls for a different step than a missing filing.", "Markieren Sie die angeforderten Nachweise, Anlagen, den Zeitraum und die Antwortfrist. Ein fehlender Messbericht erfordert andere Schritte als eine fehlende Meldung."]],
   ["spe26 spe", ["Povinnost hlásit souhrnnou provozní evidenci posoudíme pro každý zdroj podle § 17 odst. 3 a 4. Pro roční podání platí termín 31. března.","We check each source under Section 17(3) and (4). The annual report is due by 31 March.","Wir prüfen jede Quelle nach § 17 Abs. 3 und 4. Die Jahresmeldung ist bis 31. März fällig."]],
   ["poplatek-nizky poplatek-vysoky poplatek-neznamy", ["Poplatkové přiznání a souhrnná provozní evidence mají odlišné podmínky. I když přiznání nepodáváte, může se Vás týkat roční hlášení.","The fee return and annual operating report have separate rules. Annual reporting may still apply even without a fee return.","Für Abgabenerklärung und Jahresmeldung gelten unterschiedliche Voraussetzungen. Auch ohne Abgabenerklärung kann eine Jahresmeldung nötig sein."]],
   ["obe-nizky obe-vysoky obe-neznamy", ["Za stejnou provozovnu se posuzuje zvlášť roční evidence a zvlášť přiznání k poplatku. Obě povinnosti prověříme ze stejných provozních údajů.","We assess the annual report and the fee return separately using the same site records.","Wir prüfen Jahresmeldung und Abgabenerklärung getrennt anhand derselben Betriebsdaten."]],
@@ -65,38 +69,17 @@ const examples=byKey([
   ["hlukPrace", ["Do hodnocení zahrneme i krátké hlučné operace, například čištění stlačeným vzduchem.","We include short noisy tasks such as cleaning with compressed air.","Wir berücksichtigen auch kurze laute Arbeiten wie die Reinigung mit Druckluft."]],
   ["teploBez teploTeplomer teploProtokol", ["U pece může zatížení obsluhy ovlivnit sálání i doba, po kterou pracovník u pece zůstává.","Radiant heat and time spent near a furnace affect the operator’s exposure.","Am Ofen beeinflussen Wärmestrahlung und Aufenthaltsdauer die Belastung."]],
 ]);
-const starter=byKey([
-  ["study", ["Máte už projekt nebo zadání? Můžete ho přiložit. Pro první domluvu stačí stručný popis záměru.","A brief project description is enough. You can attach any plans you have.","Eine kurze Projektbeschreibung genügt. Vorhandene Pläne können Sie beifügen."]],
-  ["measurement", ["Můžete nám přeposlat rozhodnutí nebo protokol, pokud je máte. Jinak stačí stručně popsat zařízení.","Send any available decision or report, or simply describe the equipment.","Schicken Sie uns vorhandene Bescheide oder Berichte. Sonst genügt eine kurze Beschreibung der Anlage."]],
-  ["work", ["Stačí nám napsat, o jakou práci jde. Pokud máte starší protokol, můžete jej přiložit bez osobních údajů.","A brief job description is enough. You can attach an earlier report without personal data.","Eine kurze Tätigkeitsbeschreibung genügt. Einen früheren Bericht können Sie ohne personenbezogene Daten beifügen."]],
-  ["new", ["Pošlete nám krátký popis toho, co plánujete. Pomůže i nabídka dodavatele nebo fotografie štítku.","Briefly describe your plans. A supplier proposal or nameplate photo can help.","Beschreiben Sie kurz Ihr Vorhaben. Ein Angebot oder ein Foto des Typenschilds hilft uns weiter."]],
-  ["building", ["Přepošlete nám stanovisko nebo rozhodnutí tak, jak jste ho dostali. Pokud ho zatím nemáte, stačí popis stavby.","Forward the opinion or decision as received. If unavailable, briefly describe the building.","Leiten Sie uns die Stellungnahme oder den Bescheid unverändert weiter. Andernfalls genügt eine Beschreibung des Bauwerks."]],
-  ["office", ["Přepošlete nám prosím výzvu úřadu, ideálně i s datem doručení. Požadavky a lhůtu z ní vyčteme sami.","Please forward the request and its delivery date if known. We will identify the requirements and deadline.","Leiten Sie uns das Schreiben möglichst mit Eingangsdatum weiter. Wir entnehmen ihm die Anforderungen und die Frist."]],
-  ["noise", ["Napište nám, kde a kdy zvuk slyšíte. Pokud jeho zdroj neznáte, stačí popis toho, co Vás ruší.","Tell us where and when you hear it. If the source is unknown, just describe the noise.","Wo und wann hören Sie das Geräusch? Ist die Quelle unbekannt, genügt eine Beschreibung."]],
-  ["chem", ["Pomůže název výrobku, fotografie etikety nebo bezpečnostní list, který máte k dispozici.","A product name, label photo or available safety data sheet helps.","Produktname, Etikettfoto oder vorhandenes Sicherheitsdatenblatt helfen uns weiter."]],
-  ["report", ["Napište nám, o kterou provozovnu a období jde. Přístupové údaje nám neposílejte.","Tell us the site and reporting period. Do not send login details.","Nennen Sie Standort und Zeitraum. Bitte senden Sie keine Zugangsdaten."]],
-  ["eia", ["Stačí dostupná dokumentace nebo stručný popis záměru a jeho umístění. Zařazení podle přílohy č. 1 prověříme my.","Send the available plans or describe the project and location. We will check the classification under Annex 1.","Vorhandene Unterlagen oder eine kurze Beschreibung mit Standort genügen. Wir prüfen die Einstufung nach Anlage 1."]],
-  ["general", ["Napište nám pár vět o své situaci. Podklady můžete přiložit v podobě, v jaké je máte.","Tell us briefly about your situation. You can attach existing documents as they are.","Schildern Sie uns kurz Ihre Situation. Vorhandene Unterlagen können Sie unverändert beifügen."]],
-  ["nocode", ["Stačí stručný popis technologie nebo fotografie štítku. Kód zdroje nemusíte znát.","A process description or nameplate photo is enough. You need not know the code.","Eine kurze Beschreibung oder ein Typenschildfoto genügt. Den Code müssen Sie nicht kennen."]],
-  ["customer", ["Přepošlete nám požadavek odběratele nebo jeho dotazník. Rozsah výpočtu navrhneme podle něj.","Forward the customer request or questionnaire and we will define the calculation scope.","Leiten Sie die Kundenanfrage oder den Fragebogen weiter. Wir schlagen den Berechnungsumfang vor."]],
-]);
-
-function handoff(id:string, path:string[], result:Guidance) {
-  const service=result.service;
-  if (result.authorityIndex!==undefined || path.includes("vyzva") || ["zadani","kontrolaCizp","zjisteni"].includes(id)) return "office";
-  if (id.startsWith("kolaudace") || ["hala","otevreni","zkusebni"].includes(id)) return "building";
-  if (["bezPovoleni","neznamKod"].includes(id)) return "nocode";
-  if (["novyZdroj","zmenaZdroje","ippcNove","ippcZmena"].includes(id)) return "new";
-  if (["hlukNejasny","hlukObcan-vlastni","doprava","akustika"].includes(id)) return "noise";
-  if (service==="ghg" && id!=="ets") return "customer";
-  if (service==="ispop") return "report";
-  if (["studie","rozptyl","dopady","model","priloha"].includes(service??"")) return "study";
-  if (["eia","zjisteni"].includes(service??"")) return "eia";
-  if (["list","chemie","skoleni"].includes(service??"")) return "chem";
-  if (["emise","povoleni","rad","ippc","posudek"].includes(service??"")) return "measurement";
-  if (path[0]==="prace") return "work";
-  return "general";
-}
+// Keep the verified legal wording for deadlines and exceptions. For practical
+// tasks the localized answer names the first step more clearly than the topic.
+const practical = new Set((
+  "hala otevreni zkusebni stavbaHluk subHluk hlukPlan akustika hlukFirma hlukDoklad hlukOpatreni vysvetleniHluk " +
+  "rozptylZadani subRozptyl priprava dopady priloha eiaMaly eiaNovy eiaZmena oznameni zjisteni eiaAno " +
+  "kotel agregat bioplyn lakovna susarna drevo kovy ostatni neznamKod oprava nejasnaEvidence pristupIspop " +
+  "ghg posudek ippcKontrola kontrolaCizp chemProvoz skoleni doprava prestavba prevzeti konzultace " +
+  "klima svetloNavrh svetlo svetloVenku protokolPrace vysvetleniPrace kategorieSoubeh hlukPrace chlad " +
+  "ruce telo stanoviste oboji iso prach vypary posouzeni teploBez teploTeplomer teploProtokol teploVenku " +
+  "teploVenkovniProtokol stridani kolaudaceHluk kolaudacePrace kolaudaceSvetlo kolaudaceKlima kolaudaceVzduch"
+).split(" "));
 
 export function customerGuidance(locale:Locale,path:string[],result:Guidance):Guidance {
   const i=language[locale];
@@ -118,13 +101,14 @@ export function customerGuidance(locale:Locale,path:string[],result:Guidance):Gu
   if(result.authorityIndex!==undefined) context.push([t("Výzva úřadu","Authority request","Behördliche Aufforderung"),t("Lhůta ve výzvě platí i během přípravy podkladů. Požadované doklady a termín projdeme předem.","The deadline still applies while documents are prepared. We will review the requested documents and timing.","Die Frist gilt auch während der Vorbereitung. Wir prüfen Nachweise und Frist vorab.")]);
   const rule=id==="otevreni"?t("Podmínky užívání haly vyplývají z povolení stavby. Zaměstnavatel řeší rizika jednotlivých profesí, provozovatel technologie její povolení a emise.","The permit sets conditions for use of the hall. The employer handles job risks and the operator handles permits and emissions.","Die Genehmigung regelt die Hallennutzung. Der Arbeitgeber verantwortet Arbeitsrisiken, der Betreiber Genehmigung und Emissionen."):result.rule;
   const action=scenario.get(id)?.[i]??phase.get(stage)?.[i]??rule;
-  const docs=starter.get(handoff(id,path,result))![i] +
-    (["eiaJedna","eiaDva"].includes(id)?t(" Zařazení podle přílohy č. 1 prověříme my."," We will check the classification under Annex 1."," Wir prüfen die Einstufung nach Anlage 1."):"");
+  const docs=result.docs;
   let offer=result.offer;
   if(id==="natura") offer=t("Projdeme stanovisko a vysvětlíme návaznost samostatného posouzení na oznámení EIA.","We review the opinion and explain how the separate assessment fits into the EIA notification.","Wir prüfen die Stellungnahme und erläutern den Zusammenhang mit der UVP-Anzeige.");
   if(id==="jinyFaktor") offer=t("Upřesníme, které faktory změříme a kde bude potřeba specializované posouzení.","We clarify what we can measure and where specialist assessment is required.","Wir klären, was wir messen können und wann eine Fachbeurteilung erforderlich ist.");
   if(id==="diisoKurz-ano") offer=t("Podle způsobu práce upřesníme požadavky na školení a odbornost školitele. Pokud potřebujete posoudit expozici, navrhneme měření.","We clarify training and trainer requirements and can propose exposure measurements.","Wir klären die Anforderungen an Schulung und Qualifikation der Lehrkraft und schlagen bei Bedarf Expositionsmessungen vor.");
-  const answer=["spe26","obe-vysoky","mereni-plan","spe","poplatek-nizky","mereni-protokol","mereni-posun","kategorieDva-bezny","kategorieTri-bezny"].includes(id)?result.answer:result.title;
+  const useStep = practical.has(base) && !["overit", "stavba", "zkusebni", "protokol"].includes(stage)
+    && !["teploProtokol-kontrola", "vysvetleniPrace"].includes(id) && base !== "teploVenkovniProtokol";
+  const answer=useStep || ["spe26","obe-vysoky","mereni-plan","spe","poplatek-nizky","mereni-protokol","mereni-posun","kategorieDva-bezny","kategorieTri-bezny"].includes(id)?result.answer:result.title;
   return {...result,answer,action,rule,offer,docs,context};
 }
 
@@ -135,6 +119,6 @@ export function resultLabels(locale: Locale, hasContact: boolean) {
     duties: ["Vaše povinnosti", "Your obligations", "Ihre Pflichten"][i],
     offer: (hasContact ? ["S čím Vám pomůžeme", "How we can help", "So unterstützen wir Sie"] :
       ["Naše doporučení", "Our recommendation", "Unsere Empfehlung"])[i],
-    docs: (hasContact ? ["Co nám můžete poslat","What you can send us","Was Sie uns schicken können"] : ["Užitečné podklady","Useful information","Nützliche Hinweise"])[i]
+    docs: (hasContact ? ["Co pomůže při přípravě nabídky","Useful information for a quote","Hilfreiche Angaben für ein Angebot"] : ["Užitečné podklady","Useful information","Nützliche Hinweise"])[i]
   };
 }

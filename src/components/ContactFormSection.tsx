@@ -1,6 +1,7 @@
 "use client";
 
 import { Component, useEffect, useRef, useState, type ReactNode } from "react";
+import { sendGtagEvent } from "@/lib/gtag";
 import { takeGuideDraft } from "@/lib/guide-handoff";
 import { CONTACT_FORM_ID } from "@/lib/contact-url";
 import { readContactUrlPrefill } from "@/lib/contact-url-prefill";
@@ -63,6 +64,7 @@ export function ContactFormSection({ serviceChoices }: Props) {
     initialized.current = true;
     const defaults = takeGuideDraft(window.location.search) ??
       { ...readContactUrlPrefill(window.location.search), fromGuide: false };
+    if (defaults.fromGuide) sendGtagEvent("guide_form_open");
     // A visitor can type before the client bundle arrives. Keep the existing
     // town input in place if replacing it with the district would lose an edit.
     const town = document.querySelector<HTMLInputElement>(`#${CONTACT_FORM_ID} input[name=location]`);

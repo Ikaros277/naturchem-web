@@ -22,6 +22,8 @@ export function intlStep(locale: "en" | "de", hash: string, date: string) {
   return {
     active, path, canPlan, planning, annualResult, year2027, outcome, showContact,
     sourceGuide: "/" + locale + sourceGuidePath,
+    requestService: outcome?.service ? routing[outcome.service][1] : "Jiný požadavek" as const,
+    additionalService: extra && routing[extra][1],
     servicePath: outcome?.service && routing[outcome.service][0],
     // Same service key as on the commercial page; never transfer guide answers.
     contactPath: outcome?.service ? contactUrl(routing[outcome.service][1]) : "/kontakt/#poptavkovy-formular",

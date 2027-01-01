@@ -1,11 +1,15 @@
 "use client";
 
+import { openGuideInquiry, type GuideDraft } from "@/lib/guide-handoff";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import { localizeHref } from "@/lib/i18n/navigation";
+import { useGuideProgress } from "./guide-progress";
 import { useGuideModule } from "./use-guide-module";
 import { WorkplaceChoice } from "./WorkplaceChoice";
 import type { intlStep } from "./intl-step";
+import { GuideChoices, nextQuestions, withPicks, draftHref, type Picks } from "./GuideChoices";
+import { GuideEvidence } from "./GuideEvidence";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
 
 const loadIntl = () => import("./intl-step").then(m => m.intlStep);
@@ -15,23 +19,39 @@ function warm() {
 
 function Offer({ locale, state }: { locale: "en" | "de"; state: ReturnType<typeof intlStep> }) {
   const [combined, setCombined] = useState(false);
-  const { outcome, servicePath, contactPath, combinedPath, sourceGuide } = state;
+  const { outcome, servicePath, combinedPath, sourceGuide } = state;
   const t = (en: string, de: string) => locale === "en" ? en : de;
   const both = combined && combinedPath;
+  const id = state.path.at(-1) ?? "";
+  const [picks, setPicks] = useState<Picks>([]);
+  const groups = id === "zadani" && outcome?.service ? [] : nextQuestions(locale, id);
+  const services: GuideDraft["services"] = [state.requestService];
+  if (both && state.additionalService) services.push(state.additionalService);
+  const message = [
+    t("Please advise on the next steps for", "Bitte beraten Sie uns zum weiteren Vorgehen für") + " " + outcome?.title,
+    state.annualResult ? t("Reporting year 2026", "Berichtsjahr 2026") : state.year2027 ? "2027" : "2026",
+    both && t("Please include both noise and vibration measurements.", "Bitte Lärm- und Vibrationsmessungen einbeziehen.")
+  ].filter(Boolean).join("\n");
+  const draft = withPicks({ services, message }, picks, locale, id);
+  const href = draftHref(draft, locale);
   return <>
+    <GuideChoices groups={groups} picks={picks} change={setPicks} locale={locale} />
     {combinedPath && <WorkplaceChoice checked={combined} onChange={setCombined}>
       {outcome?.service === "vibrace"
         ? t("Include workplace noise measurements", "Lärmmessung am Arbeitsplatz mit anfragen")
         : t("Include workplace vibration measurements", "Vibrationsmessung am Arbeitsplatz mit anfragen")}
     </WorkplaceChoice>}
     <div className={styles.actions}>
-      <a href={localizeHref(both || contactPath, locale)} className={styles.primary}>
+      <Link href={href} prefetch={false} onNavigate={event => openGuideInquiry(event, href, draft)} className={styles.primary}>
         {both ? t("Request noise and vibration measurements", "Lärm- und Vibrationsmessung anfragen") :
           outcome?.contactLabel || t("Contact us", "Kontakt aufnehmen")}
-      </a>
-      {servicePath && <Link href={localizeHref(servicePath, locale)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
+      </Link>
+      {servicePath && !(id === "kontrolaCizp" && picks.length) && <Link href={localizeHref(servicePath, locale)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
       {outcome?.airGuide && <Link href={sourceGuide} prefetch={false}>{t("Check classification","Einstufung prüfen")}</Link>}
     </div>
+    <details><summary>{t("Preview your editable enquiry", "Anfrage vorab ansehen und im Formular bearbeiten")}</summary>
+      <p style={{whiteSpace:"pre-line"}}>{draft.message}</p>
+    </details>
   </>;
 }
 
@@ -48,6 +68,8 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
       <h1>{t("Guide to your obligations", "Wegweiser zu Ihren Pflichten")}</h1>
       <p className={styles.heroDescription}>{t("Initial assessment under Czech law", "Ersteinschätzung nach tschechischem Recht")}</p>
     </div></header>;
+  const state = engine ? engine(locale, hash, date) : first;
+  useGuideProgress(hash, Boolean(state.outcome), !pending && state.active);
   if (pending) return <main className={styles.page} lang={locale}>{hero}
     {failed ? <div role="alert">
       <p>{t("The next step could not load. Your choices are saved in the link.", "Der nächste Schritt konnte nicht geladen werden. Ihre Auswahl bleibt im Link erhalten.")}</p>
@@ -55,7 +77,6 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
       <Link href={localizeHref("/sluzby/",locale)} prefetch={false}>{t("All services","Alle Leistungen")}</Link>
     </div> : <p role="status">{t("Loading the guide…","Wegweiser wird geladen…")}</p>}
   </main>;
-  const state = engine ? engine(locale, hash, date) : first;
   const { question, path, active, outcome, showContact, labels, items, sourceGuide, citations } = state;
   const group = detail?.hash === hash && detail.date === date ? items[detail.index]?.followUp : undefined;
   const options = group?.items ?? items;
@@ -101,7 +122,8 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
           <p>{outcome.offer}</p>
           {showContact && <Offer key={hash + date} locale={locale} state={state} />}
           <h3>{labels.docs}</h3>
-          <p>{outcome.docs}</p>
+          <p>{outcome.docs}</p>{showContact && <p>{t("Partial records are fine. Omit personal data and passwords.", "Auch unvollständige Unterlagen helfen. Bitte personenbezogene Daten und Passwörter weglassen.")}</p>}
+          {showContact && <GuideEvidence locale={locale} path={path} service={outcome.service} />}
           {!!citations?.length && <details className={styles.sources}>
             <summary>{t("Original sources","Originalquellen")}</summary>
             <ul>{citations.map(({key, href, label}) => <li key={key}><a lang="cs" href={href}>{label}</a></li>)}</ul>

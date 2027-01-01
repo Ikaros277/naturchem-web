@@ -237,6 +237,7 @@ export function ContactForm({
       }
       const measurement = leadMeasurementState();
       formData.set("measurementState", measurement);
+      if (fromGuide && measurement === "loaded") formData.set("inquiryOrigin", "pruvodce");
       if ((measurement === "loaded" || measurement === "pending") && typeof document !== "undefined") {
         formData.set("contactSource", contactSource(window.location.href, document.referrer));
       }

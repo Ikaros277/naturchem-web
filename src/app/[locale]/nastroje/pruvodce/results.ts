@@ -4,36 +4,8 @@ import { localizeHref } from "@/lib/i18n/navigation";
 import { serviceGroups } from "@/lib/service-groups";
 
 // The catalogue and the contact form intentionally group some services differently.
-export const routing = {
-  kolaudace: ["/mereni-pro-kolaudaci", "Kolaudační měření"],
-  hala: ["/mereni-nove-haly", "Měření nové haly"],
-  prace: ["/sluzby/pracovni-prostredi", "Měření pracovního prostředí"],
-  teplo: ["/sluzby/mereni-tepelna-chladova-zatez", "Měření tepelné a chladové zátěže"],
-  iso: ["/sluzby/mereni-diisokyanatu", "Měření pracovního prostředí"],
-  hluk: ["/sluzby/mereni-hluku", "Měření hluku a akustika"],
-  emise: ["/sluzby/mereni-emisi", "Měření emisí"],
-  vibrace: ["/sluzby/mereni-vibraci", "Měření vibrací"],
-  svetloNavrh: ["/sluzby/vypocty-osvetleni", "Výpočty osvětlení"],
-  svetlo: ["/sluzby/mereni-osvetleni", "Měření osvětlení"],
-  klima: ["/sluzby/mereni-mikroklimatu", "Měření mikroklimatu"],
-  rozptyl: ["/sluzby/rozptylove-studie", "Rozptylové studie"],
-  studie: ["/sluzby/hlukove-studie", "Hlukové studie"],
-  akustika: ["/sluzby/akusticke-posudky", "Měření hluku a akustika"],
-  model: ["/sluzby/modelove-vypocty", "Modelové výpočty"],
-  dopady: ["/sluzby/imisni-dopady", "Imisní a hlukové dopady záměrů"],
-  posudek: ["/sluzby/odborne-posudky", "Odborné posudky"],
-  rad: ["/sluzby/provozni-rady", "Provozní řády"],
-  povoleni: ["/sluzby/povoleni-provozu", "Povolení provozu zdroje"],
-  ippc: ["/sluzby/ippc-integrovana-povoleni", "IPPC a integrovaná povolení"],
-  eia: ["/sluzby/eia-oznameni-zameru", "EIA a oznámení záměru"],
-  zjisteni: ["/sluzby/zjistovaci-rizeni-eia", "EIA a oznámení záměru"],
-  priloha: ["/sluzby/technicke-prilohy", "Technické přílohy pro investory"],
-  ispop: ["/sluzby/ispop", "ISPOP"],
-  ghg: ["/sluzby/ghg-overovani", "GHG"],
-  chemie: ["/sluzby/chemicke-latky", "Chemické látky v provozu"],
-  skoleni: ["/sluzby/skoleni-chemicke-legislativy", "Školení chemického zákona / chemické legislativy"],
-  list: ["/sluzby/bezpecnostni-listy", "Bezpečnostní listy"],
-} as const satisfies Record<string, readonly [string, ContactServiceOption]>;
+import { routing } from "./routing";
+export { routing };
 
 function law(number: string, label: string, anchor: string) {
   const [id, year] = number.split("/");

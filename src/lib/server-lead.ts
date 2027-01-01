@@ -11,6 +11,7 @@ export function serverLead(data: FormData, id: string, category: string, count: 
     events: [{ name: "generate_lead", params: {
       session_id: Number(session), engagement_time_msec: 1, lead_id: id, form_id: "poptavkovy-formular",
       page_location: "https://www.naturchem.cz/" + (locale === "cs" ? "" : locale + "/") + "kontakt/",
+      ...(data.get("inquiryOrigin") === "pruvodce" ? { inquiry_origin: "pruvodce" } : {}),
       inquiry_category: category, service_count: count
     } }]
   });

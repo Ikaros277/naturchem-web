@@ -412,3 +412,31 @@
 @media print {
   .main .customize, .extras > summary, .profile button { display: none; }
 }
+
+.guideChoices, .guideEvidence {
+  margin-block: 1.25rem;
+  padding: clamp(.9rem, 3vw, 1.4rem);
+  border-left: 3px solid #136653;
+  background: #f1f6f7;
+  display: grid;
+  gap: .75rem;
+  color: #0c2b43;
+  overflow-wrap: anywhere;
+}
+.guideChoices fieldset { margin: 0; border: 0; padding: 0; min-width: 0; }
+.guideChoices legend { font-weight: 700; padding: 0 0 .4rem; }
+.guideChoices label {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  padding: .7rem;
+  background: white;
+  border: 1px solid #cbd8de;
+  margin-top: .35rem;
+  cursor: pointer;
+}
+.guideChoices label:has(:checked) { border-color: #136653; background: #e6f4ee; }
+.guideChoices label:focus-within { outline: 3px solid #0064ab; }
+.guideChoices input { flex: none; width: 1.2rem; height: 1.2rem; margin-top: .15rem; accent-color: #136653; }
+.guideChoices small { display: block; font-size: .96rem; margin-top: .25rem; }
+.guideChoices a, .guideEvidence a { color: #136653; font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }

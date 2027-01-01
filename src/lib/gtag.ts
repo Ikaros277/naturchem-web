@@ -21,6 +21,7 @@ export function contactPageContext() {
     if (!raw) return;
     try {
       const url = new URL(raw);
+      if (/^\/(?:de\/|en\/)?nastroje\/pruvodce\/?$/.test(url.pathname)) return url.origin + url.pathname;
       if (!/^\/(?:de\/|en\/)?kontakt\/?$/.test(url.pathname)) return;
       const campaign = new URLSearchParams();
       for (const [key, value] of url.searchParams) {

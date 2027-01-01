@@ -4,7 +4,7 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { openGuideInquiry, type GuideDraft } from "@/lib/guide-handoff";
-import { sendGtagEvent } from "@/lib/gtag";
+import { useGuideProgress } from "./guide-progress";
 import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
 import { ServiceIcon } from "@/components/ServiceIcon";
@@ -16,8 +16,10 @@ import { art, Arrow, GuideOpening } from "./GuideOpening";
 import { choiceMenu } from "./choices";
 import { airGuidePath } from "./questions";
 import { checklists, helpFor, results, readGuidePath, relatedQuestion } from "./journey";
-import { enquiryLink, getService, sourceHref, sources, workplaceExtra, type Guidance } from "./results";
+import { getService, sourceHref, sources, workplaceExtra, type Guidance } from "./results";
 import { WorkplaceChoice } from "./WorkplaceChoice";
+import { GuideChoices, nextQuestions, withPicks, draftHref, type Picks } from "./GuideChoices";
+import { GuideEvidence } from "./GuideEvidence";
 import styles from "./guide.module.css";
 
 const requests = {
@@ -33,10 +35,10 @@ const requests = {
   chemie: "Probrat práci s chemikáliemi", skoleni: "Poptat školení", list: "Poptat bezpečnostní list"
 } satisfies Record<NonNullable<Guidance["service"]>, string>;
 
-function Request({ result, draft, label, primary = false, extra }: {
-  result: Guidance; draft: GuideDraft; label: string; primary?: boolean; extra?: "hluk" | "vibrace";
+function Request({ draft, label, primary = false }: {
+  draft: GuideDraft; label: string; primary?: boolean;
 }) {
-  const href = enquiryLink(result, draft.services[0], extra);
+  const href = draftHref(draft, "cs");
   return <Link prefetch={false} href={href} className={primary ? styles.cta : undefined}
     onNavigate={event => openGuideInquiry(event, href, draft)}>
     {label} <Arrow />
@@ -93,7 +95,10 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
   const option = refine && !origin ? workplaceExtra(path, result) : undefined;
   const [combined, setCombined] = useState(false);
   const extra = combined ? option : undefined;
-  const draft = prepareDraft(result, labels, selected, year2027, origin, path.at(-1), extra);
+  const id = path.at(-1) ?? "";
+  const [picks, setPicks] = useState<Picks>([]);
+  const groups = showContact && refine && id !== "prevzeti" && !(id === "zadani" && result.service) ? nextQuestions("cs", id) : [];
+  const draft = withPicks(prepareDraft(result, labels, selected, year2027, origin, id, extra), picks, "cs", id);
   // The detailed check can invalidate the original assumption about a permit.
   // Replace the entire preliminary advice, including its heading and print trail.
   if (canCheck && checking) return <>
@@ -109,7 +114,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
       return <div className={styles.summary}><aside className={styles.offer} style={{ gridColumn: "1 / -1" }}>
         <h2>{missing ? "Pomůžeme Vám se zařazením zdroje" : "Prověříme Váš konkrétní provoz"}</h2>
         <p>{help}</p>
-        <Request result={target} draft={inquiry} primary label={missing ? "Probrat povolení" : "Ověřit podmínky s technikem"} />
+        <Request draft={inquiry} primary label={missing ? "Probrat povolení" : "Ověřit podmínky s technikem"} />
         <details className={styles.preview}><summary>Náhled poptávky</summary><p>{inquiry.message}</p>
           <small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small></details>
       </aside></div>;
@@ -118,6 +123,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
   return (
     <>
     {children}
+    <GuideChoices groups={groups} picks={picks} change={setPicks} locale="cs" />
     {canCheck && <section className={styles.checkEntry}>
       <div><h2>Máte kód z povolení?</h2>
         <p>Pro samostatný zdroj v běžném provozu ověříme výchozí hodnoty. U individuálního režimu Vám ukážeme, které údaje rozhodují.</p></div>
@@ -153,7 +159,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
           {option && <WorkplaceChoice checked={combined} onChange={setCombined}>
             {option === "hluk" ? "Přidat do poptávky měření hluku na pracovišti" : "Přidat do poptávky měření vibrací na pracovišti"}
           </WorkplaceChoice>}
-          <Request result={result} draft={draft} primary extra={extra} label={extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
+          <Request draft={draft} primary label={picks.length ? "Poptat vybrané oblasti" : extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
             result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} />
           {section && <button className={styles.customize} type="button" onClick={() => {
             if (extras.current) extras.current.open = true;
@@ -164,15 +170,16 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
             <p>{draft.message}</p><small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small>
           </details>
         </>}
-        {service && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
+        {service && !(id === "kontrolaCizp" && picks.length) && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
       </aside>
       <div className={styles.documents}>
         <section className={styles.advice}>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <path d="M8 5H4v16h16V5h-4M8 3h8v4H8zM8 12h8M8 16h6" />
           </svg>
-          <div><h2>{headings.docs}</h2><p>{result.docs}</p></div>
+          <div><h2>{headings.docs}</h2><p>{result.docs}</p>{showContact && <p>Stačí i část podkladů. Osobní údaje z dokumentů a přístupové kódy vynechte.</p>}</div>
         </section>
+          {showContact && <GuideEvidence locale="cs" path={path} service={result.service} />}
         {result.sources.length > 0 && (
           <details className={styles.sources}>
             <summary>Předpisy a další zdroje</summary>
@@ -181,7 +188,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
         )}
       </div>
     </div>
-    {section && <details ref={extras} className={styles.extras}>
+    {section && <details open={id === "prevzeti" || undefined} ref={extras} className={styles.extras}>
       <summary>Upřesnit poptávku <span>{selected.length ? "Vybráno: " + selected.length : "Nepovinné"}</span></summary>
       <section className={styles.brief}>
       <div className={styles.picker}>
@@ -243,15 +250,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
     navigateGuide(next, from, plan, branch, profileName);
   }
 
-  const completed = useRef(false);
-  useEffect(() => {
-    if (!fragment && snapshot) completed.current = false;
-    if (!result || invalid || preparationOnly || completed.current) return;
-    completed.current = true;
-    if (window.history.state?.guideDone) return;
-    window.history.replaceState({ ...window.history.state, guideDone: true }, "");
-    sendGtagEvent("guide_complete", { page_location: window.location.origin + window.location.pathname });
-  }, [fragment, snapshot, result, invalid, preparationOnly]);
+  useGuideProgress(fragment, Boolean(result), !invalid && !preparationOnly);
 
   const current = path.at(-1) ?? "start";
   const showTrail = !limited || !preparationOnly;
@@ -441,7 +440,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
                     <details className={styles.unsure}>
                       <summary>Nevím, kterou možnost vybrat</summary>
                       <p>{selectionHelp}</p>
-                      <Request result={results.konzultace} label="Upřesnit situaci s námi"
+                      <Request label="Upřesnit situaci s námi"
                         draft={prepareDraft(results.konzultace, labels, [], year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     </details>}
                 </div>
@@ -450,7 +449,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
                     <span className={styles.art}><ServiceDrawing slug={drawing[0]} index={drawing[1]} /></span>
                     <h2>Jak vybrat odpověď</h2>
                     <p>{selectionHelp}</p>
-                    <Request result={results.konzultace} label="Upřesnit zadání s námi" draft={prepareDraft(results.konzultace, labels, [],
+                    <Request label="Upřesnit zadání s námi" draft={prepareDraft(results.konzultace, labels, [],
                       year2027 && !path.includes("rocni"), origin && results[origin].title)} />
                     <Link prefetch={false} href="/sluzby/">Přehled všech služeb</Link>
                   </aside>

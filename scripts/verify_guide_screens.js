@@ -28,6 +28,17 @@ const { resolveGuide } = load(path.join(folder, "period.ts"));
 const { customerGuidance } = load(path.join(folder, "customer-guidance.ts"));
 const { customerScreen } = load(path.join(folder, "customer-menu.ts"));
 const { getService, routing } = load(path.join(folder, "results.ts"));
+const { withPicks, nextQuestions, draftHref } = load(path.join(folder, "GuideChoices.tsx"));
+for (const locale of ["cs", "en", "de"]) {
+  const options = nextQuestions(locale, "kontrolaCizp")[0].options;
+  const draft = withPicks({services:["ISPOP"], message:"test"}, options.filter(o => o.service === "emise"), locale, "kontrolaCizp");
+  assert.deepEqual([...draft.services], ["Měření emisí"]);
+  assert.ok(draft.message.includes(options.find(o => o.service === "emise").label));
+  const target = new URL(draftHref(draft,locale), "https://www.naturchem.cz");
+  assert.equal(target.searchParams.get("service"), draft.services[0]);
+  assert.equal(target.searchParams.get("from"), "pruvodce");
+  assert.ok(!target.searchParams.has("message"));
+}
 const { sectionsFor } = load(path.join(folder, "brief.ts"));
 function render(date, hash) {
   snapshot = date + "#" + hash;

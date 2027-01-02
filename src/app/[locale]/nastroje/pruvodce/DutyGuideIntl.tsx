@@ -10,6 +10,8 @@ import { WorkplaceChoice } from "./WorkplaceChoice";
 import type { intlStep } from "./intl-step";
 import { GuideChoices, nextQuestions, withPicks, draftHref, type Picks } from "./GuideChoices";
 import { GuideEvidence } from "./GuideEvidence";
+import { JobImpact } from "./JobImpact";
+import { MeasurementSteps } from "./MeasurementSteps";
 import styles from "../pruvodce-plynovou-kotelnou/guide.module.css";
 
 const loadIntl = () => import("./intl-step").then(m => m.intlStep);
@@ -42,6 +44,9 @@ function Offer({ locale, state }: { locale: "en" | "de"; state: ReturnType<typeo
         ? t("Include workplace noise measurements", "Lärmmessung am Arbeitsplatz mit anfragen")
         : t("Include workplace vibration measurements", "Vibrationsmessung am Arbeitsplatz mit anfragen")}
     </WorkplaceChoice>}
+    {both && <p aria-live="polite">{outcome?.service === "vibrace"
+      ? t("Note time at noisy machines. We measure noise near the ear during work.", "Notieren Sie Zeiten an lauten Maschinen. Wir messen nahe am Ohr bei der Arbeit.")
+      : t("List tools and hours of use. We measure vibration at the handle, seat or underfoot.", "Nennen Sie Geräte und Einsatzzeiten. Wir messen am Griff, am Sitz oder auf der Standfläche.")}</p>}
     <div className={styles.actions}>
       <Link href={href} prefetch={false} onNavigate={event => openGuideInquiry(event, href, draft)} className={styles.primary}>
         {both ? t("Request noise and vibration measurements", "Lärm- und Vibrationsmessung anfragen") :
@@ -115,16 +120,22 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
         {outcome && <>
           {state.basis && <p><strong>{t("Based on your selection","Ihre Auswahl")}</strong> · {state.basis}</p>}
           <div className={styles.notice}><h3>{outcome.title===outcome.answer?labels.rule:outcome.answer}</h3>
-            <p>{outcome.action}</p></div>
-          {outcome.rule!==outcome.action && <><h3>{labels.rule}</h3><p>{outcome.rule}</p></>}
-          {outcome.duties?.length ? <h3>{outcome.dutiesTitle ?? labels.duties}</h3> : null}
-          {pairs(outcome.duties)}
+            <p>{state.timing ? outcome.offer : outcome.action}</p></div>
+          {state.timing && <><h3>{t("Delivery time", "Bearbeitungszeit")}</h3><p>{state.timing}</p></>}
+          {state.timing && (!state.plan || state.plan.priority) && <><h3>{t("Your first step", "Ihr erster Schritt")}</h3><p>{outcome.action}</p></>}
+          <MeasurementSteps key={hash} locale={locale} plan={state.plan} docs={outcome.action}>
+            {outcome.rule!==outcome.action && <><h3>{labels.rule}</h3><p>{outcome.rule}</p></>}
+            {outcome.duties?.length ? <h3>{outcome.dutiesTitle ?? labels.duties}</h3> : null}
+            {pairs(outcome.duties)}
+          </MeasurementSteps>
+          <JobImpact locale={locale} path={path} />
           {pairs(outcome.context)}
           <h3>{labels.offer}</h3>
-          <p>{outcome.offer}</p>
+          <p>{state.timing ? outcome.docs : outcome.offer}</p>
+          {state.timing && <p>{t("Partial records are fine. Omit personal data and passwords.", "Auch unvollständige Unterlagen helfen. Bitte personenbezogene Daten und Passwörter weglassen.")}</p>}
           {showContact && <Offer key={hash + date} locale={locale} state={state} />}
-          <h3>{labels.docs}</h3>
-          <p>{outcome.docs}</p>{showContact && <p>{t("Partial records are fine. Omit personal data and passwords.", "Auch unvollständige Unterlagen helfen. Bitte personenbezogene Daten und Passwörter weglassen.")}</p>}
+          {!state.timing && <><h3>{labels.docs}</h3>
+          <p>{outcome.docs}</p>{showContact && <p>{t("Partial records are fine. Omit personal data and passwords.", "Auch unvollständige Unterlagen helfen. Bitte personenbezogene Daten und Passwörter weglassen.")}</p>}</>}
           {showContact && <GuideEvidence locale={locale} path={path} service={outcome.service} />}
           {!!citations?.length && <details className={styles.sources}>
             <summary>{t("Original sources","Originalquellen")}</summary>

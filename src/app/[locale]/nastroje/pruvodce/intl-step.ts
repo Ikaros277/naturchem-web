@@ -3,6 +3,8 @@ import { contactUrl } from "@/lib/contact-url";
 import { guideText, localizeGuideMenu } from "@/lib/i18n/duty-guide/menu";
 import { sourceGuidePath } from "@/lib/stationary-source-guide";
 import { choiceMenu } from "./choices";
+import { delivery } from "./customer-outcomes";
+import { measurementPlan } from "./measurement-plan";
 import { resolveGuide } from "./period";
 import { customerGuidance, decisionBasis, resultLabels } from "./customer-guidance";
 import { routing, sources, sourceHref, workplaceExtra } from "./results";
@@ -21,6 +23,8 @@ export function intlStep(locale: "en" | "de", hash: string, date: string) {
   const extra = outcome && !state.origin ? workplaceExtra(path, outcome) : undefined;
   return {
     active, path, canPlan, planning, annualResult, year2027, outcome, showContact,
+    timing: outcome && delivery(locale, path, outcome),
+    plan: outcome && measurementPlan(locale, path, outcome),
     basis: outcome && decisionBasis(path, path.map((key, index) =>
       tx(state.graph[path[index - 1] ?? "start"]?.options.find(o => o.next === key)?.label)), locale),
     sourceGuide: "/" + locale + sourceGuidePath,

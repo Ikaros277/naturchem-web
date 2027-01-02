@@ -17,7 +17,7 @@ export function nextQuestions(locale: Locale, id: string, path: string[] = []): 
   const permit = option(t("Povolení provozu", "Operating permit", "Betriebsgenehmigung"),
     t("Porovnejte seznam zařízení v povolení se skutečným stavem. Označte změny výkonu a odsávání.", "Compare the equipment list with the plant. Flag capacity and extraction changes.", "Vergleichen Sie die Geräteliste mit dem Bestand. Markieren Sie Änderungen an Leistung und Absaugung."), "povoleni");
   const emissions = option(t("Měření emisí", "Emission measurement", "Emissionsmessung"),
-    t("Ke každému výduchu přiřaďte technologii a poslední měření. Poznamenejte si, co se od té doby změnilo.", "Match each outlet to its process and latest measurement. Note subsequent changes.", "Ordnen Sie jeder Austrittsstelle Verfahren und letzte Messung zu. Notieren Sie spätere Änderungen."), "emise");
+    t("K výduchu přiřaďte zařízení a poslední protokol. Na výduchu měříme látky za chodu zařízení. Domluvte přístup s obsluhou.", "Match outlets to equipment and reports. We test at the outlet during operation. Arrange access with the operator.", "Ordnen Sie Austritte, Anlagen und Berichte zu. Wir messen am Austritt im Betrieb. Vereinbaren Sie den Zugang."), "emise");
   const records = option(t("Evidence a hlášení ISPOP", "Records and ISPOP filings", "Aufzeichnungen und ISPOP-Meldungen"),
     t("Rozlište uložený formulář a potvrzení o podání. Uveďte provozovnu a ohlašovací rok.", "Distinguish a saved form from a submission receipt. Identify the site and reporting year.", "Unterscheiden Sie Entwurf und Eingangsbestätigung. Geben Sie Standort und Berichtsjahr an."), "ispop");
   const work = option(t("Práce lidí a směny", "Work tasks and shifts", "Tätigkeiten und Schichten"),
@@ -25,7 +25,7 @@ export function nextQuestions(locale: Locale, id: string, path: string[] = []): 
   const project = option(t("Projekt nebo rozšíření areálu", "Project or site expansion", "Projekt oder Standorterweiterung"),
     t("Vyznačte v mapě současný a plánovaný stav, dopravu a nejbližší obytné domy.", "Mark existing and planned operations, traffic and nearby homes on a map.", "Markieren Sie Bestand, Planung, Verkehr und die nächsten Wohnhäuser auf einer Karte."), "dopady");
   const noise = option(t("Hluk v okolí provozu", "Noise near the site", "Lärm in der Umgebung"),
-    t("Poznamenejte si čas a místo, kde je hluk slyšet, a které stroje v tu chvíli pracují.", "Note when and where the noise occurs and which machines run at that time.", "Notieren Sie Ort und Zeit des Geräuschs und welche Maschinen dann laufen."), "hluk");
+    t("Zapište, kdy a kde je hluk slyšet a které stroje běží. Měříme například před oknem domu v době, kdy je zařízení v provozu.", "Note where and when noise occurs and which machines run. We measure, for example, outside a window during operation.", "Notieren Sie Ort, Zeit und laufende Maschinen. Wir messen etwa vor dem Fenster während des Betriebs."), "hluk");
   if (id === "zadani") {
     const group = (options: Choice[]) => [{
       title: t("Která slova poznáváte ve výzvě?", "Which terms appear in the request?", "Welche Begriffe stehen im Schreiben?"), options
@@ -33,12 +33,12 @@ export function nextQuestions(locale: Locale, id: string, path: string[] = []): 
     const study = option(t("Hluková studie nebo výpočet", "Noise study or prediction", "Schallprognose oder Berechnung"),
       t("U plánovaného provozu označte zdroje, jejich souběh a nejbližší obytné domy. Výpočet může porovnat varianty ještě před instalací.", "For a planned site, mark sources, simultaneous operation and nearby homes. Modelling can compare designs before installation.", "Kennzeichnen Sie Quellen, gleichzeitigen Betrieb und Wohnhäuser. Die Prognose kann Varianten vor dem Einbau vergleichen."), "studie");
     const workplaceNoise = option(t("Hluk na pracovišti", "Workplace noise", "Arbeitsplatzlärm"),
-      t("Uveďte profesi a dobu u jednotlivých strojů. Hluk u sousedních domů se hodnotí pro jiné místo a účel.", "List the job and time at each machine. Noise near homes is a separate assessment.", "Nennen Sie Beruf und Zeiten je Maschine. Lärm bei Wohnhäusern wird getrennt beurteilt."), "hluk");
+      t("Uveďte profesi a dobu u každého stroje. Při běžné práci změříme hluk poblíž ucha pracovníka.", "List the job and time at each machine. We measure noise near the worker’s ear during normal tasks.", "Nennen Sie Beruf und Zeiten je Maschine. Wir messen den Schall nahe am Ohr bei der üblichen Arbeit."), "hluk");
     if (path.includes("vyzvaHluk")) return group([noise, study, workplaceNoise]);
     if (path.includes("vyzvaPrace")) return group([work, workplaceNoise,
       option(t("Prach nebo chemické látky", "Dust or chemicals", "Staub oder Chemikalien"),
-        t("Spojte názvy materiálů s konkrétní činností a dobou expozice. Přidejte údaje o odsávání.", "Match materials to tasks, exposure durations and extraction.", "Ordnen Sie Stoffe, Tätigkeiten, Expositionszeiten und Absaugung zu."), "prace"),
-      option(t("Vibrace", "Vibration", "Vibrationen"), t("Rozlište práci s nářadím a přenos vibrací přes sedadlo nebo podlahu.", "Distinguish hand tools from vibration via a seat or floor.", "Trennen Sie Handwerkzeuge von Vibrationen über Sitz oder Boden."), "vibrace")]);
+        t("Sepište materiály, délku práce a způsob odsávání. Při osobním odběru vzorkujeme vzduch v blízkosti obličeje pracovníka.", "List materials, task times and extraction. For personal sampling we collect air near the worker’s face.", "Notieren Sie Stoffe, Tätigkeitsdauer und Absaugung. Bei personenbezogenen Messungen nehmen wir Luftproben in Gesichtsnähe."), "prace"),
+      option(t("Vibrace", "Vibration", "Vibrationen"), t("Uveďte nástroj nebo stroj a dobu práce. Vibrace měříme snímačem u rukojeti, na sedadle nebo pod nohama obsluhy.", "List tools or machines and hours of use. We measure vibration at the handle, on the seat or underfoot.", "Nennen Sie Geräte und Einsatzzeiten. Wir messen Schwingungen am Griff, am Sitz oder auf der Standfläche."), "vibrace")]);
     if (path.includes("vyzvaOvzdusi") || path.includes("hlaseni")) return group([records,emissions,permit]);
     if (path.includes("vyzvaProjekt")) return group([study,
       option(t("Rozptylová studie", "Dispersion study", "Ausbreitungsrechnung"),

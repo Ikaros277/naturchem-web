@@ -8,6 +8,8 @@ import { useGuideProgress } from "./guide-progress";
 import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import { delivery } from "./customer-outcomes";
+import { measurementPlan } from "./measurement-plan";
 import { resolveGuide } from "./period";
 import { customerGuidance, decisionBasis, resultLabels } from "./customer-guidance";
 import { customerScreen } from "./customer-menu";
@@ -20,6 +22,8 @@ import { getService, sourceHref, sources, workplaceExtra, type Guidance } from "
 import { WorkplaceChoice } from "./WorkplaceChoice";
 import { GuideChoices, nextQuestions, withPicks, draftHref, type Picks } from "./GuideChoices";
 import { GuideEvidence } from "./GuideEvidence";
+import { JobImpact } from "./JobImpact";
+import { MeasurementSteps } from "./MeasurementSteps";
 import styles from "./guide.module.css";
 
 const requests = {
@@ -56,6 +60,8 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
 }) {
   const service = result.service && getService(result.service);
   const showContact = Boolean(service || result.enquiry);
+  const plan = refine ? measurementPlan("cs", path, result) : undefined;
+  const timing = refine && delivery("cs", path, result);
   const headings = resultLabels("cs", showContact);
   const [checking, setChecking] = useState(false);
   const canCheck = year2027 && path.includes("zdrojRok") && ["limitVyduchu", "terminZdroje", "provozniPodminky"].includes(path.at(-1) ?? "");
@@ -123,6 +129,12 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
   return (
     <>
     {children}
+    {timing && <div className={styles.schedule}>
+      <strong>Termín zakázky</strong><p>{timing}</p>
+    </div>}
+    {timing && (!plan || plan.priority) && <div className={styles.firstStep}>
+      <strong>Co udělat jako první</strong><p>{result.action}</p>
+    </div>}
     <GuideChoices groups={groups} picks={picks} change={setPicks} locale="cs" />
     {canCheck && <section className={styles.checkEntry}>
       <div><h2>Máte kód z povolení?</h2>
@@ -131,18 +143,21 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
     </section>}
     <div className={styles.summary}>
       <article className={styles.nextStep}>
-        {result.rule!==result.action && <section className={styles.requirement}>
-          <h2>{headings.rule}</h2>
-          <p>{result.rule}</p>
-        </section>}
-        {result.duties && (
-          <section className={styles.duties}>
-            <h2>{result.dutiesTitle ?? headings.duties}</h2>
-            <dl>{result.duties.map(([label, text]) => (
-              <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
-            ))}</dl>
-          </section>
-        )}
+        <MeasurementSteps key={id} locale="cs" plan={plan} docs={result.action}>
+          {result.rule!==result.action && <section className={styles.requirement}>
+            <h2>{headings.rule}</h2>
+            <p>{result.rule}</p>
+          </section>}
+          {result.duties && (
+            <section className={styles.duties}>
+              <h2>{result.dutiesTitle ?? headings.duties}</h2>
+              <dl>{result.duties.map(([label, text]) => (
+                <div key={label}><dt>{label}</dt><dd>{text}</dd></div>
+              ))}</dl>
+            </section>
+          )}
+        </MeasurementSteps>
+        {refine && <JobImpact locale="cs" path={path} />}
         <div className={styles.practical}>
             {["vysvetleniPrace", "vysvetleniHluk", "mereni-vysledky", "protokolPrace"].includes(path.at(-1) ?? "") &&
               <Link prefetch={false} className={styles.deep} href="/nastroje/jak-cist-merici-protokol/">Jak číst měřicí protokol <Arrow /></Link>}
@@ -154,11 +169,15 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
       </article>
       <aside className={showContact ? styles.offer : styles.tip}>
         <h2 ref={offerHeading} tabIndex={-1}>{headings.offer}</h2>
-        <p>{result.offer}</p>
+        <p>{timing ? result.docs : result.offer}</p>
+        {timing && <p>Stačí i část podkladů. Osobní údaje a přístupové kódy vynechte.</p>}
         {showContact && <>
           {option && <WorkplaceChoice checked={combined} onChange={setCombined}>
             {option === "hluk" ? "Přidat do poptávky měření hluku na pracovišti" : "Přidat do poptávky měření vibrací na pracovišti"}
           </WorkplaceChoice>}
+          {extra && <p aria-live="polite">{extra === "hluk"
+            ? "Uveďte i dobu u hlučných strojů. Při práci změříme hluk poblíž ucha pracovníka."
+            : "Uveďte nářadí nebo stroj a dobu práce. Vibrace měříme u rukojeti, na sedadle nebo pod nohama obsluhy."}</p>}
           <Request draft={draft} primary label={picks.some(p => p.service) ? "Probrat vybrané oblasti" : extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
             result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} />
           {section && <button className={styles.customize} type="button" onClick={() => {
@@ -173,13 +192,13 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
         {service && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
       </aside>
       <div className={styles.documents}>
-        <section className={styles.advice}>
+        {!timing && <section className={styles.advice}>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <path d="M8 5H4v16h16V5h-4M8 3h8v4H8zM8 12h8M8 16h6" />
           </svg>
           <div><h2>{headings.docs}</h2><p>{result.docs}</p>{showContact && <p>Stačí i část podkladů. Osobní údaje z dokumentů a přístupové kódy vynechte.</p>}</div>
-        </section>
-          {showContact && <GuideEvidence locale="cs" path={path} service={result.service} />}
+        </section>}
+        {showContact && <GuideEvidence locale="cs" path={path} service={result.service} />}
         {result.sources.length > 0 && (
           <details className={styles.sources}>
             <summary>Předpisy a další zdroje</summary>
@@ -368,7 +387,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
                     <p className={styles.kicker}>{result.title===result.answer?"Výsledek průvodce":result.title}</p>
                     {basis && <p className={styles.basis}><strong>Vycházíme z Vaší volby</strong> · {basis}</p>}
                     <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
-                    <p className={styles.rule}>{result.action}</p>
+                    <p className={styles.rule}>{!preparationOnly && (result.service || result.enquiry) ? result.offer : result.action}</p>
                   </div>
                   <span className={styles.figure}>
                     <ServiceDrawing slug={drawing[0]} index={drawing[1]} />

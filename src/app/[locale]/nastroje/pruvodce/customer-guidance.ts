@@ -1,3 +1,4 @@
+import { clientOutcome } from "./customer-outcomes";
 import type { Locale } from "@/lib/i18n/locales";
 import type { Guidance } from "./results";
 
@@ -53,7 +54,7 @@ const headlines = byKey([
   ["hlukNejasny", ["Než objednáte měření, zaznamenejte, kdy se zvuk opakuje","Note when the sound recurs before booking measurements","Notieren Sie vor einer Messung, wann das Geräusch wiederkehrt"]],
   ["kategorieSoubeh", ["U každé činnosti rozlište, které vlivy působí současně","Identify simultaneous exposures for each task","Ermitteln Sie für jede Tätigkeit die gleichzeitigen Belastungen"]],
   ["kontrolaCizp", ["Rozsah kontroly určete podle dokladů uvedených ve výzvě","Start with the records listed in the inspection request","Gehen Sie von den im Schreiben geforderten Unterlagen aus"]],
-  ["prach", ["Přiřaďte zdroj prachu ke konkrétní práci a materiálu","Match the dust source to a task and material","Ordnen Sie die Staubquelle der Tätigkeit und dem Material zu"]],
+  ["prach", ["Při které práci vzniká prach?","Match the dust source to a task and material","Ordnen Sie die Staubquelle der Tätigkeit und dem Material zu"]],
   ["poplatek-neznamy", ["Bez výpočtu za celou provozovnu nelze vyloučit povinnost podat přiznání","The site-wide calculation is needed to rule out a fee return","Ohne Berechnung für den gesamten Standort bleibt die Erklärungspflicht offen"]],
   ["hlukPlan", ["U plánovaného provozu začněte výpočtem hluku","Start with a noise prediction for the proposed operation","Beginnen Sie beim geplanten Betrieb mit einer Schallprognose"]],
   ["ippcZmena", ["Popište dopad změny na celé povolené zařízení","Compare the changes with the scope of the integrated permit","Gleichen Sie die Änderung mit der integrierten Genehmigung ab"]],
@@ -62,6 +63,26 @@ const headlines = byKey([
   ["protokolPrace", ["Rozlište, co úřad žádá a co už měření pokrývá","Compare the authority’s request with the scope already measured","Gleichen Sie die Anforderung mit dem bisherigen Messumfang ab"]],
 ]);
 
+const practical = byKey([
+  ["prach", ["Napište, kdy se práší a jak dlouho práce trvá. Uveďte materiál a jeho povrchovou úpravu. Doplňte, kdy pracujete s odsáváním.",
+    "Note when dusty work happens and how long it takes. Include the material, surface finish and tasks that normally use extraction.",
+    "Notieren Sie, wann und wie lange Staub entsteht. Nennen Sie Material, Oberflächenbehandlung und Arbeiten mit Absaugung."]],
+  ["iso", ["Napište, s čím pracujete, jak směs nanášíte a kolik času zabere každý krok. Popište i odsávání.",
+    "List the products, application method, time for each task and extraction in use.",
+    "Notieren Sie Produkte, Art des Auftrags, Dauer der einzelnen Schritte und eingesetzte Absaugung."]],
+  ["hlukPrace", ["Poznamenejte si, kolik času lidé tráví u každého stroje. Zahrňte i krátké hlučné práce a nárazy.",
+    "Note time at each machine. Include short noisy tasks and impacts.",
+    "Notieren Sie die Zeiten an jeder Maschine. Berücksichtigen Sie auch kurze laute Arbeiten und Schläge."]],
+  ["teploVenku", ["Zapište, jak dlouho lidé pracují na slunci a ve stínu a jak namáhavá je jejich práce.",
+    "Record how long people work in the sun and shade and how strenuous the work is.",
+    "Notieren Sie Arbeitszeiten in Sonne und Schatten sowie die körperliche Anstrengung."]],
+  ["svetlo", ["Na plánku ukažte, kde lidé pracují a na co potřebují vidět. Uveďte, zda potřebujete posoudit světlo ze svítidel, nebo denní světlo.",
+    "Mark where people work and what they need to see. Specify whether the question concerns electric lighting or daylight.",
+    "Markieren Sie, wo gearbeitet wird und was dort zu erkennen sein muss. Geben Sie an, ob es um Kunstlicht oder Tageslicht geht."]],
+  ["kolaudaceHluk", ["Pošlete nám přesné znění podmínky úřadu. Zjistěte, kdy může zařízení běžet tak, jak úřad požaduje, případně i v noci.",
+    "Share the exact condition and find out when equipment can run as requested, including at night if required.",
+    "Senden Sie uns den Wortlaut der Auflage. Klären Sie, wann die Anlage wie gefordert laufen kann, gegebenenfalls auch nachts."]]
+]);
 const phase = byKey([
   ["nova", ["Popište jednu typickou směnu od začátku do konce.", "Describe a representative shift from start to finish.", "Beschreiben Sie eine typische Schicht vom Anfang bis zum Ende."]],
   ["zmena", ["Uveďte zvlášť stav před změnou a po ní.", "Describe conditions before and after the change separately.", "Beschreiben Sie die Situation vor und nach der Änderung getrennt."]],
@@ -100,8 +121,13 @@ export function customerGuidance(locale:Locale,path:string[],result:Guidance):Gu
     "U nového záměru kategorie II se při splnění podmínek o dalším posuzování běžně rozhoduje ve zjišťovacím řízení. Přímé předložení dokumentace místo oznámení podle § 6 odst. 3 nelze využít u přeshraničního posuzování podle § 11 ani při možném významném vlivu na lokality Natura 2000 podle stanoviska orgánu ochrany přírody.",
     "For qualifying new category II projects, screening normally determines whether further assessment is required. Direct submission under Section 6(3) is excluded for transboundary assessment under Section 11 or where the nature authority identifies potential significant effects on Natura 2000 sites.",
     "Bei neuen Vorhaben der Kategorie II entscheidet in der Regel die Vorprüfung über die weitere Prüfung. Die direkte Vorlage nach § 6 Abs. 3 ist bei grenzüberschreitender Prüfung nach § 11 sowie bei laut Naturschutzbehörde möglichen erheblichen Auswirkungen auf Natura-2000-Gebiete ausgeschlossen.");
-  const step = scenario.get(id)?.[i] ?? result.action;
   const phaseHint = phase.get(stage)?.[i];
+  if (base === "teploVenku" && phaseHint) rule += " " + t(
+    "Při hodnocení tepelné zátěže podle § 3b odst. 5 se zde proudění vzduchu ani relativní vlhkost nezohledňují.",
+    "Under Section 3b(5), this assessment of outdoor heat stress does not take account of air movement or relative humidity.",
+    "Bei dieser Beurteilung der Wärmebelastung nach § 3b Abs. 5 bleiben Luftbewegung und relative Luftfeuchtigkeit unberücksichtigt."
+  );
+  const step = scenario.get(id)?.[i] ?? practical.get(phaseHint ? base : id)?.[i] ?? result.action;
   const action = phaseHint ? phaseHint + " " + step : step;
   const docs=result.docs;
   let offer=result.offer;
@@ -115,7 +141,7 @@ export function customerGuidance(locale:Locale,path:string[],result:Guidance):Gu
     : headline?.[i] ?? (stage === "protokol" || id === "teploProtokol-kontrola"
     ? t("Které části dnešní směny měření zachytilo?", "Which parts of the current shift were measured?", "Welche Teile der heutigen Schicht wurden erfasst?")
     : result.answer);
-  return {...result,answer,action,rule,offer,docs,context};
+  return clientOutcome(locale, id, {...result,answer,action,rule,offer,docs,context});
 }
 
 export function resultLabels(locale: Locale, hasContact: boolean) {
@@ -123,7 +149,7 @@ export function resultLabels(locale: Locale, hasContact: boolean) {
   return {
     rule: ["Co pro Vás platí", "What applies to you", "Was für Sie gilt"][i],
     duties: ["Vaše povinnosti", "Your obligations", "Ihre Pflichten"][i],
-    offer: (hasContact ? ["S čím Vám pomůžeme", "How we can help", "So unterstützen wir Sie"] :
+    offer: (hasContact ? ["Co nám stačí pro začátek", "What to send us", "Was wir zuerst brauchen"] :
       ["Naše doporučení", "Our recommendation", "Unsere Empfehlung"])[i],
     docs: (hasContact ? ["Co pomůže při přípravě nabídky","Useful information for a quote","Hilfreiche Angaben für ein Angebot"] : ["Užitečné podklady","Useful information","Nützliche Hinweise"])[i]
   };

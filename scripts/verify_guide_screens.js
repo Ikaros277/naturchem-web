@@ -198,6 +198,73 @@ console.log("PASS customer scenarios:",scenarios.length);
 const previousWindow = global.window;
 try {
   global.window = { history: { state: {} } };
+  // A field visit must reflect the selected job, including jobs that share a service.
+  const measurements = [
+    ["prace/ovzdusi/prach/prach-nova", /odsávání/i, /přes filtr/],
+    ["prace/ovzdusi/vypary/vypary-zmena", /ředidel/, /odebíráme vzduch/],
+    ["prace/ovzdusi/iso/iso-nova", /tužidla/, /diisokyanáty/],
+    ["hluk/hlukPrace/hlukPrace-nova", /přesuny/, /ucha pracovníka/],
+    ["prace/vibrace/ruce/ruce-nova", /nástavce/, /u rukojeti/],
+    ["prace/vibrace/telo/telo-nova", /trasu/, /na sedadle/],
+    ["prace/vibrace/stanoviste/stanoviste-nova", /rychlosti/, /pracovník stojí/],
+    ["prace/vibrace/oboji/oboji-nova", /nářadí/, /pod nohy/],
+    ["prace/teplo/horko/uvnitr/teploBez/teploBez-nova", /ochladit/, /sálavé teplo/],
+    ["prace/teplo/horko/venku/teploVenku/teploVenku-nova", /stínu/, /kulový teploměr/],
+    ["prace/teplo/chlad/chlad-zmena", /zahřát/, /pobyt v chladu/],
+    ["prace/teplo/klima", /průvan/, /proudění vzduchu/],
+    ["prace/svetlo", /ovládání/, /pultu/],
+    ["prace/svetloVenku", /za tmy/, /přístřešku/],
+    ["stavba/kolaudace/kolaudaceHluk", /soukromém/, /před oknem/],
+    ["stavba/kolaudace/kolaudacePrace", /přesuny/, /ucha pracovníka/],
+    ["soubeh/kategorieSoubeh/kategorieSoubeh-nova", /stroje/, /současně/],
+    ["emise/mereni/mereniDruh/kotel", /bezpečný přístup/, /spalinách/]
+  ];
+  for (const [hash, preparation, method] of measurements) {
+    const page = render("2027-01-02", hash);
+    const steps = page.match(/<ol[^>]*><li><h2>Co si připravit.*?<\/ol>/s)?.[0];
+    assert.ok(steps, hash);
+    assert.match(steps.split("<details")[0], preparation, hash);
+    assert.match(steps.split("Jak měření probíhá")[1].split("Co udělat s výsledkem")[0], method, hash);
+    if (hash.endsWith("-nova") || hash.endsWith("-zmena")) {
+      assert.match(steps, /30 kalendářních dnů/, hash);
+      assert.ok(page.indexOf("Podrobnosti ke kategorizaci práce") > page.indexOf(steps), hash);
+    }
+  }
+  const { intlStep } = load(path.join(folder, "intl-step.ts"));
+  for (const [locale, method, deadline] of [
+    ["en", /through a filter/, /30 calendar days/],
+    ["de", /durch einen Filter/, /30 Kalendertage/]
+  ]) {
+    const { plan } = intlStep(locale, "prace/ovzdusi/prach/prach-nova", "2027-01-02");
+    assert.ok(plan.detail && !plan.priority);
+    assert.match(plan.method, method);
+    assert.match(plan.next, deadline);
+  }
+  assert.match(render("2027-01-02", "prace/vibrace/telo/telo-protokol"), /vozidlo, trasa, zatížení/);
+  const hands = render("2027-01-02", "prace/vibrace/ruce/ruce-nova");
+  assert.match(hands, /Změříme vibrace přenášené na ruce/);
+  assert.match(hands, /všemi stroji a nástroji/);
+  assert.match(hands, /jedné směny.*15 pracovních dnů.*Kratší i delší/s);
+  assert.match(hands, /118,0 až 127,9 dB.*128 až 134 dB.*nad 134 dB/s);
+  assert.match(hands, /třetí kategorie pro konkrétní faktor.*Samotná čtvrtá kategorie.*4 %.*1 600 Kč/s);
+  assert.doesNotMatch(hands, /104,0 až 113,9 dB/);
+  const fixed = render("2027-01-02", "prace/vibrace/stanoviste/stanoviste-kontrola");
+  assert.match(fixed, /104,0 až 113,9 dB/);
+  assert.doesNotMatch(fixed, /Rozlište dobu u běžícího stroje|128 až 134 dB/);
+  for (const hash of ["prace/ovzdusi/prach/prach-nova","hluk/hlukPrace/hlukPrace-nova","prace/vibrace/ruce/ruce-stavba"])
+    assert.doesNotMatch(render("2027-01-02", hash), /324\/2025/);
+  const eia = render("2027-01-02", "projekt/eia/zamer/novyEia/eiaDva");
+  assert.match(eia, /Termín našich podkladů k EIA/);
+  assert.doesNotMatch(eia, /15 pracovních dnů/);
+  assert.match(render("2027-01-02", "hluk/technika/hlukPlan"), /15 pracovních dnů od dodání všech podkladů/);
+  assert.doesNotMatch(render("2027-01-02", "hluk/byt/hlasy"), /Termín zakázky/);
+  const report = render("2027-01-02", "prace/ovzdusi/prach/prach-protokol");
+  assert.match(report, /Rozsah měření.*Jak by doměření probíhalo.*přes filtr/s);
+  for (const hash of ["hluk/technika/hlukPlan","hluk/byt/hlasy","prace/svetloNavrh","emise/mereni/mereni-protokol",
+    "prace/kategorie/kategorieVic/kategorieDva/kategorieDva-bezny"]) {
+    assert.doesNotMatch(render("2027-01-02", hash), /Jak měření probíhá|Jak by doměření probíhalo|Podrobnosti ke kategorizaci práce/);
+  }
+  console.log("PASS measurement steps:", measurements.length, "visits, existing report and 5 exclusions");
   assert.match(render("2026-12-31", ""), /checked=""[^>]*value="2026"/);
   assert.match(render("2026-12-31", "2027"), /checked=""[^>]*value="2027"/);
   assert.match(render("2026-12-31", "2027/emise"), /Znám kód zdroje z platného povolení/);

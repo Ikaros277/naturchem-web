@@ -4,7 +4,7 @@ import { guideText, localizeGuideMenu } from "@/lib/i18n/duty-guide/menu";
 import { sourceGuidePath } from "@/lib/stationary-source-guide";
 import { choiceMenu } from "./choices";
 import { resolveGuide } from "./period";
-import { customerGuidance, resultLabels } from "./customer-guidance";
+import { customerGuidance, decisionBasis, resultLabels } from "./customer-guidance";
 import { routing, sources, sourceHref, workplaceExtra } from "./results";
 import { helpFor } from "./journey";
 
@@ -21,6 +21,8 @@ export function intlStep(locale: "en" | "de", hash: string, date: string) {
   const extra = outcome && !state.origin ? workplaceExtra(path, outcome) : undefined;
   return {
     active, path, canPlan, planning, annualResult, year2027, outcome, showContact,
+    basis: outcome && decisionBasis(path, path.map((key, index) =>
+      tx(state.graph[path[index - 1] ?? "start"]?.options.find(o => o.next === key)?.label)), locale),
     sourceGuide: "/" + locale + sourceGuidePath,
     requestService: outcome?.service ? routing[outcome.service][1] : "Jiný požadavek" as const,
     additionalService: extra && routing[extra][1],

@@ -24,12 +24,13 @@ function Offer({ locale, state }: { locale: "en" | "de"; state: ReturnType<typeo
   const both = combined && combinedPath;
   const id = state.path.at(-1) ?? "";
   const [picks, setPicks] = useState<Picks>([]);
-  const groups = id === "zadani" && outcome?.service ? [] : nextQuestions(locale, id);
+  const groups = id === "zadani" && outcome?.service ? [] : nextQuestions(locale, id, state.path);
   const services: GuideDraft["services"] = [state.requestService];
   if (both && state.additionalService) services.push(state.additionalService);
   const message = [
     t("Please advise on the next steps for", "Bitte beraten Sie uns zum weiteren Vorgehen für") + " " + outcome?.title,
     state.annualResult ? t("Reporting year 2026", "Berichtsjahr 2026") : state.year2027 ? "2027" : "2026",
+    state.basis,
     both && t("Please include both noise and vibration measurements.", "Bitte Lärm- und Vibrationsmessungen einbeziehen.")
   ].filter(Boolean).join("\n");
   const draft = withPicks({ services, message }, picks, locale, id);
@@ -44,9 +45,9 @@ function Offer({ locale, state }: { locale: "en" | "de"; state: ReturnType<typeo
     <div className={styles.actions}>
       <Link href={href} prefetch={false} onNavigate={event => openGuideInquiry(event, href, draft)} className={styles.primary}>
         {both ? t("Request noise and vibration measurements", "Lärm- und Vibrationsmessung anfragen") :
-          outcome?.contactLabel || t("Contact us", "Kontakt aufnehmen")}
+          picks.some(p => p.service) ? t("Discuss selected topics", "Auswahl besprechen") : outcome?.contactLabel || t("Contact us", "Kontakt aufnehmen")}
       </Link>
-      {servicePath && !(id === "kontrolaCizp" && picks.length) && <Link href={localizeHref(servicePath, locale)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
+      {servicePath && <Link href={localizeHref(servicePath, locale)} prefetch={false}>{t("Our service","Unsere Leistung")}</Link>}
       {outcome?.airGuide && <Link href={sourceGuide} prefetch={false}>{t("Check classification","Einstufung prüfen")}</Link>}
     </div>
     <details><summary>{t("Preview your editable enquiry", "Anfrage vorab ansehen und im Formular bearbeiten")}</summary>
@@ -112,6 +113,7 @@ export function DutyGuideIntl({ locale, initialDate, first }: {
           })}</div>
         </>}
         {outcome && <>
+          {state.basis && <p><strong>{t("Based on your selection","Ihre Auswahl")}</strong> · {state.basis}</p>}
           <div className={styles.notice}><h3>{outcome.title===outcome.answer?labels.rule:outcome.answer}</h3>
             <p>{outcome.action}</p></div>
           {outcome.rule!==outcome.action && <><h3>{labels.rule}</h3><p>{outcome.rule}</p></>}

@@ -194,6 +194,7 @@
   background: radial-gradient(var(--tone) .85px, transparent 1px) 0 0/14px 14px;
   opacity: .21; mask-image: linear-gradient(90deg, transparent 59%, black);
 }
+.verdict .basis { font-size: 1rem; line-height: 1.45; color: var(--muted); margin: 0 0 .85rem; }
 .verdict .kicker { color: var(--tone); margin-bottom: .65rem; }
 .verdict h1 { font-size: clamp(1.95rem, 2.95vw, 2.6rem); line-height: 1.09; }
 .verdict .rule { font-size: clamp(1.065rem, 1.5vw, 1.18rem); line-height: 1.47; margin-top: .85rem; max-width: 72ch; }

@@ -9,13 +9,19 @@ export function GuideEvidence({ locale, path, service }: {
 }) {
   const t = (cs: string, en: string, de: string) => locale === "cs" ? cs : locale === "en" ? en : de;
   const id = path.at(-1);
-  const dust = path.includes("prach") || id === "kolaudaceVzduch";
+  const dust = path.includes("prach");
   const code = id === "neznamKod" || id === "kotel";
   const link = (url: string, label: string) => <a href={localizeHref(url,locale)}>{label} →</a>;
   function example() {
     if (path.includes("prach")) return ["pracovni-prostredi",t("Osobními odběry jsme přiřadili prašnost k jednotlivým výrobním úkonům.", "We used personal sampling to relate dust exposure to individual production tasks.", "Durch personenbezogene Probenahmen ordneten wir die Staubbelastung einzelnen Arbeitsschritten zu.")];
     if (path.includes("ruce")) return ["pracovni-prostredi",t("U svářeče jsme odlišili vrtání a broušení od přípravy. Při vrtání jsme měřili vibrace na každé ruce zvlášť.", "We separated a welder’s drilling and grinding time from preparation and measured vibration on each hand while drilling.", "Bei einem Schweißer trennten wir Bohren und Schleifen von der Vorbereitung und maßen beim Bohren die Vibrationen an jeder Hand.")];
     if (id === "kontrolaCizp" || id === "pristupIspop") return;
+    // Examples describe a particular process. A boiler or a filing deadline
+    // should not lead to an unrelated paint-shop or generator case.
+    if (service === "emise" && id !== "lakovna") return;
+    if ((service === "povoleni" || service === "posudek") && !path.includes("agregat")) return;
+    if (service === "svetlo" && id === "svetloVenku") return;
+    if (service === "ispop" && !["spe","spe26","nejasnaEvidence"].includes(id ?? "")) return;
     switch (service) {
       case "iso": return ["pracovni-prostredi",t("V lakovně s dvousložkovými nátěry jsme odebírali vzorky pro stanovení diisokyanátů i organických látek.", "In a paint shop using two-component coatings we sampled for diisocyanates and organic compounds.", "In einer Lackiererei mit Zweikomponentenlacken nahmen wir Proben auf Diisocyanate und organische Stoffe.")];
       case "svetlo": return ["osvetleni",t("V nové hale jsme před instalací strojů vymezili místa měření podle plánku budoucích pracovišť.", "Before machinery arrived in a new hall, we located measurement points using the planned workstation layout.", "In einer neuen Halle legten wir die Messpunkte vor der Maschinenmontage anhand des Arbeitsplatzplans fest.")];

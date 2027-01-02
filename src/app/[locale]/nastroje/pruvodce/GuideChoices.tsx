@@ -11,7 +11,7 @@ type Service = NonNullable<Guidance["service"]>;
 type Choice = { label: string; tip: string; service?: Service };
 type Group = { title: string; options: Choice[] };
 
-export function nextQuestions(locale: Locale, id: string): Group[] {
+export function nextQuestions(locale: Locale, id: string, path: string[] = []): Group[] {
   const t = (cs: string, en: string, de: string) => locale === "cs" ? cs : locale === "en" ? en : de;
   const option = (label: string, tip: string, service?: Service) => ({ label, tip, service });
   const permit = option(t("Povolení provozu", "Operating permit", "Betriebsgenehmigung"),
@@ -26,6 +26,25 @@ export function nextQuestions(locale: Locale, id: string): Group[] {
     t("Vyznačte v mapě současný a plánovaný stav, dopravu a nejbližší obytné domy.", "Mark existing and planned operations, traffic and nearby homes on a map.", "Markieren Sie Bestand, Planung, Verkehr und die nächsten Wohnhäuser auf einer Karte."), "dopady");
   const noise = option(t("Hluk v okolí provozu", "Noise near the site", "Lärm in der Umgebung"),
     t("Poznamenejte si čas a místo, kde je hluk slyšet, a které stroje v tu chvíli pracují.", "Note when and where the noise occurs and which machines run at that time.", "Notieren Sie Ort und Zeit des Geräuschs und welche Maschinen dann laufen."), "hluk");
+  if (id === "zadani") {
+    const group = (options: Choice[]) => [{
+      title: t("Která slova poznáváte ve výzvě?", "Which terms appear in the request?", "Welche Begriffe stehen im Schreiben?"), options
+    }];
+    const study = option(t("Hluková studie nebo výpočet", "Noise study or prediction", "Schallprognose oder Berechnung"),
+      t("U plánovaného provozu označte zdroje, jejich souběh a nejbližší obytné domy. Výpočet může porovnat varianty ještě před instalací.", "For a planned site, mark sources, simultaneous operation and nearby homes. Modelling can compare designs before installation.", "Kennzeichnen Sie Quellen, gleichzeitigen Betrieb und Wohnhäuser. Die Prognose kann Varianten vor dem Einbau vergleichen."), "studie");
+    const workplaceNoise = option(t("Hluk na pracovišti", "Workplace noise", "Arbeitsplatzlärm"),
+      t("Uveďte profesi a dobu u jednotlivých strojů. Hluk u sousedních domů se hodnotí pro jiné místo a účel.", "List the job and time at each machine. Noise near homes is a separate assessment.", "Nennen Sie Beruf und Zeiten je Maschine. Lärm bei Wohnhäusern wird getrennt beurteilt."), "hluk");
+    if (path.includes("vyzvaHluk")) return group([noise, study, workplaceNoise]);
+    if (path.includes("vyzvaPrace")) return group([work, workplaceNoise,
+      option(t("Prach nebo chemické látky", "Dust or chemicals", "Staub oder Chemikalien"),
+        t("Spojte názvy materiálů s konkrétní činností a dobou expozice. Přidejte údaje o odsávání.", "Match materials to tasks, exposure durations and extraction.", "Ordnen Sie Stoffe, Tätigkeiten, Expositionszeiten und Absaugung zu."), "prace"),
+      option(t("Vibrace", "Vibration", "Vibrationen"), t("Rozlište práci s nářadím a přenos vibrací přes sedadlo nebo podlahu.", "Distinguish hand tools from vibration via a seat or floor.", "Trennen Sie Handwerkzeuge von Vibrationen über Sitz oder Boden."), "vibrace")]);
+    if (path.includes("vyzvaOvzdusi") || path.includes("hlaseni")) return group([records,emissions,permit]);
+    if (path.includes("vyzvaProjekt")) return group([study,
+      option(t("Rozptylová studie", "Dispersion study", "Ausbreitungsrechnung"),
+        t("Připravte umístění výduchů a rozlište stávající a nové zdroje.", "Locate outlets and separate existing and new sources.", "Markieren Sie Austritte und trennen Sie vorhandene und geplante Quellen."), "rozptyl"),
+      option(t("EIA nebo oznámení záměru", "EIA or project notification", "UVP oder Vorhabenanzeige"), project.tip, "eia")]);
+  }
   if (id === "kontrolaCizp") return [{
     title: t("Který doklad inspekce požaduje?", "Which records did the inspector request?", "Welche Nachweise fordert die Inspektion?"),
     options: [records, emissions, permit, option(t("Provozní řád", "Operating rules", "Betriebsordnung"),
@@ -33,7 +52,8 @@ export function nextQuestions(locale: Locale, id: string): Group[] {
   }];
   if (id === "prestavba") return [{
     title: t("Co se ve výrobě změní?", "What will change in production?", "Was ändert sich in der Produktion?"),
-    options: [work, option(t("Nové stroje nebo odsávání", "New equipment or extraction", "Neue Maschinen oder Absaugung"), permit.tip, "povoleni"),
+    options: [work, option(t("Nové stroje nebo odsávání", "New equipment or extraction", "Neue Maschinen oder Absaugung"),
+      t("Zakreslete nové stroje, odtahy a jejich napojení na stávající výduchy. Uveďte, které původní stroje zůstanou v provozu.", "Mark new equipment and extraction connections to existing outlets. List old machines remaining in operation.", "Zeichnen Sie neue Maschinen und Anschlüsse an vorhandene Abluftleitungen ein. Nennen Sie weiterbetriebene Maschinen."), "povoleni"),
       option(t("Noční provoz nebo doprava", "Night operation or traffic", "Nachtbetrieb oder Verkehr"),
         t("Uveďte počet jízd a souběh zařízení zvlášť ve dne a v noci. Dopady lze porovnat před instalací.", "List trips and simultaneous equipment use separately for day and night. Compare scenarios before installation.", "Erfassen Sie Fahrten und gleichzeitigen Betrieb getrennt für Tag und Nacht. Vergleichen Sie Varianten vor dem Einbau."), "studie"),project]
   }];

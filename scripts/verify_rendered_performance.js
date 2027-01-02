@@ -36,7 +36,7 @@ for (const locale of ["cs", "en", "de"]) {
   assert.ok(initial.size > 0, "Guide must load the interactive shell");
   let transfer = 0;
   for (const url of initial) {
-    const script = fs.readFileSync(path.join(root, ".next", url.slice("/_next/".length)));
+    const script = fs.readFileSync(path.join(root, ".next", url.slice("/_next/".length).replace(/%5Blocale%5D/gi, "[locale]")));
     transfer += gzipSync(script).length;
   }
   assert.ok(transfer < 215000, locale + " guide: check for eagerly bundled rules (" + transfer + " B)");

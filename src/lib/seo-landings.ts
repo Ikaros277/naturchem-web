@@ -483,12 +483,12 @@ export const seoLandings: SeoLanding[] = [
   },
   {
     slug: "mereni-hluku-tepelneho-cerpadla-vzt",
-    title: "Měření hluku tepelného čerpadla – cena a protokol",
+    title: "Měření hluku tepelného čerpadla a VZT pro KHS",
     metaDescription:
-      "Měření hluku tepelného čerpadla, VZT a chlazení. Protokol pro kolaudaci, stavební řízení nebo řešení stížností okolí.",
+      "Potřebujete protokol ke kolaudaci nebo kvůli stížnosti na hluk? Pro cenu měření nám pošlete umístění zařízení, provozní režim a účel protokolu.",
     h1: "Měření hluku tepelného čerpadla a VZT",
     intro:
-      "Ověříme hluk instalovaného tepelného čerpadla, VZT nebo chlazení. Výsledek použijete pro kolaudaci, stavební řízení nebo řešení stížnosti.",
+      "U instalovaného tepelného čerpadla, vzduchotechniky nebo chlazení změříme hluk v místě, kde působí na okolí. Pro kolaudaci nebo řešení stížnosti připravíme protokol. Pokud jednotku teprve vybíráte, můžeme porovnat její umístění výpočtem v hlukové studii.",
     sections: [
       {
         heading: "Kdy potřebujete měření",
@@ -1601,9 +1601,9 @@ export const seoLandings: SeoLanding[] = [
   },
   {
     slug: "mereni-hluku-ke-kolaudaci",
-    title: "Měření hluku ke kolaudaci pro stavební úřad a KHS",
+    title: "Měření hluku ke kolaudaci | Protokol pro KHS",
     metaDescription:
-      "Měření hluku ke kolaudaci technologií, VZT a tepelných čerpadel. Poradíme, zda stačí hluková studie, nebo je nutné měření. Pošlete požadavek stavebního úřadu či KHS.",
+      "Žádá hygiena měření hluku, nebo hlukovou studii? Pošlete znění požadavku. Určíme rozsah a připravíme protokol z měření nebo výpočet.",
     h1: "Měření hluku ke kolaudaci",
     intro:
       "Pro kolaudaci měříme hluk vzduchotechniky, tepelných čerpadel a dalších zařízení v příslušném chráněném prostoru. Máte-li požadavek stavebního úřadu nebo krajské hygienické stanice, pomůžeme Vám rozlišit, zda žádá měření, nebo hlukovou studii.",

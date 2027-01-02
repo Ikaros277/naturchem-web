@@ -82,7 +82,7 @@ const solutions: Record<string, Guidance> = {
     rule: "Rozsah kontroly vymezuje požadavek inspekce. Může se týkat jen některých zařízení a konkrétního období.",
     action: "Označte období a výduchy, kterých se kontrola týká. Porovnejte skutečnou technologii s povolením, pokud bylo vydáno. Připojte příslušnou evidenci, dostupné protokoly a potvrzení o hlášeních. Pokud doklad chybí, popište inspekci skutečný stav a ověřte způsob doplnění.",
     docs: "Požadavek ČIŽP, seznam zdrojů, dostupná rozhodnutí, záznamy o provozu a změnách.",
-    service: "ispop", contactLabel: "Probrat podklady pro ČIŽP",
+    enquiry: "Kontrola zdroje znečišťování ovzduší", contactLabel: "Probrat podklady pro ČIŽP",
     offer: "Porovnáme evidenci s požadavkem inspekce a upřesníme, které doklady nebo měření potřebujete doplnit.",
     sources: ["operator", "spe", "measurement"]
   },

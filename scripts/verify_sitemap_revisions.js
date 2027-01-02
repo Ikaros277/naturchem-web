@@ -81,6 +81,10 @@ const casePages = [
 ];
 const revisions = new Map(expected);
 for (const path of casePages) revisions.set(path, "2026-12-31T00:00:00.000Z");
+for (const route of ["/kontakt/", "/mereni-hluku-ke-kolaudaci/", "/mereni-hluku-tepelneho-cerpadla-vzt/",
+  "/sluzby/hlukove-studie/", ...prefixes.map(prefix => prefix + "/nastroje/pruvodce/")]) {
+  revisions.set(route, "2027-01-02T00:00:00.000Z");
+}
 for (const [route, lastmod] of revisions) {
   const location = "https://www.naturchem.cz" + route;
   assert.equal(entries.get(location), lastmod, route + " must report its verified semantic revision");

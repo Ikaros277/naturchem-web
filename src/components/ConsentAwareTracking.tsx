@@ -5,7 +5,7 @@ import Script from "next/script";
 
 import { useCookieConsentState } from "@/components/CookieConsentBanner";
 import { applyGoogleConsentMode } from "@/lib/google-consent-mode";
-import { configureGoogleTag } from "@/lib/gtag";
+import { configureGoogleTag, sendGtagEvent } from "@/lib/gtag";
 import { getClarityPilotId, mountClarityPilot } from "@/lib/clarity-pilot";
 
 const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
@@ -86,7 +86,8 @@ export function ConsentAwareTracking() {
 
   useEffect(() => {
     const id = getClarityPilotId();
-    if (id) return mountClarityPilot(id, window, document);
+    if (id) return mountClarityPilot(id, window, document, undefined,
+      status => sendGtagEvent("nc_clarity_" + status));
   }, []);
 
   useEffect(() => {

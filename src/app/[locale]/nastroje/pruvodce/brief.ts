@@ -156,6 +156,7 @@ export function sectionsFor(path: string[], result: Guidance): Section[] {
   const id = path.at(-1)!;
   const s = result.service;
   if (id === "prevzeti" && result.enquiry) return [handover];
+  if (id === "kontrolaCizp") return [air];
   if (!s) return [];
   if (["kolaudaceMereni","kolaudaceNevim","zkusebni"].includes(id)) return [hall, building];
   if (["hala","otevreni"].includes(id))
@@ -164,7 +165,6 @@ export function sectionsFor(path: string[], result: Guidance): Section[] {
   if (id === "hlukNejasny") return [unidentifiedNoise];
   if (id === "ippcKontrola") return [permitReview];
   if (id === "pristupIspop") return [reportingAccess];
-  if (id === "kontrolaCizp") return [air];
   if (id === "diisoKurz-ano") return [];
   if (s === "svetlo" && id !== "svetloVenku") return [lighting];
   if (s === "klima") return [climate];

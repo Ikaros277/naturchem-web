@@ -1,17 +1,23 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site";
 
-/** AI and search crawlers — explicit allow for generative engine optimization. */
+/** Named agents inherit the same public routes as the wildcard. Google-Extended is a product token. */
 const aiCrawlers = [
   "GPTBot",
   "ChatGPT-User",
   "OAI-SearchBot",
   "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
   "Claude-Web",
   "anthropic-ai",
   "Google-Extended",
   "GoogleOther",
   "PerplexityBot",
+  "Perplexity-User",
+  "Googlebot",
+  "bingbot",
+  "Applebot",
   "Applebot-Extended",
   "cohere-ai",
   "Bytespider",
@@ -29,7 +35,7 @@ const aiCrawlers = [
   "xAI-Grok"
 ] as const;
 
-/** GEO discovery files — listed explicitly so AI crawlers treat them as first-class. */
+/** Supplementary indexes for readers and tools. Public HTML is the primary source. */
 const llmDiscoveryPaths = [
   "/llms.txt",
   "/llms-en.txt",

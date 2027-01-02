@@ -71,7 +71,8 @@ try {
 
   const f = fixture();
   global.window = f.win;
-  const cleanup = mountClarityPilot(syntheticId, f.win, f.doc);
+  const diagnostics = [];
+  const cleanup = mountClarityPilot(syntheticId, f.win, f.doc, undefined, result => diagnostics.push(result));
   f.run();
   f.choice(true, undefined, undefined, "old"); f.run();
   f.choice(undefined); f.run(); // Older statistics/marketing acceptance is not Clarity consent.
@@ -86,10 +87,14 @@ try {
   assert.equal(f.tags[0].src, "https://www.clarity.ms/tag/" + syntheticId);
   assert.equal(f.tags[0].referrerPolicy, "no-referrer");
   assert.deepEqual(f.win.clarity.q, [["consentv2", { ad_Storage: "denied", analytics_Storage: "granted" }]]);
+  f.tags[0].dispatchEvent(new Event("load"));
+  assert.deepEqual(diagnostics, ["loaded"]);
   const originalQueue = f.win.clarity;
   const externalChange = new Event("storage");
   Object.defineProperty(externalChange, "key", { value: COOKIE_CONSENT_KEY });
   f.choice(false, undefined, externalChange);
+  f.tags[0].dispatchEvent(new Event("error"));
+  assert.deepEqual(diagnostics, ["loaded"], "No late diagnostics after withdrawal");
   assert.equal(f.tags[0].removed, true);
   assert.deepEqual(originalQueue.q.at(-1), ["stop"]);
   assert.deepEqual(f.win.clarity.q, [], "Discard the in-flight vendor queue after withdrawal");

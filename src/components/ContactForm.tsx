@@ -95,6 +95,12 @@ export function ContactForm({
   const attachmentBytes = attachments.reduce((sum, file) => sum + file.size, 0);
   const [turnstileResetKey, setTurnstileResetKey] = useState(0);
   const submitting = useRef(false);
+  const measured = useRef(new Set<string>());
+  function measureOnce(stage: "focus" | "edit") {
+    if (measured.current.has(stage) || !["pending", "loaded"].includes(leadMeasurementState())) return;
+    measured.current.add(stage);
+    sendGtagEvent("inquiry_form_" + stage, { form_id: "poptavkovy-formular" });
+  }
   // The initial selection arrives after hydration. An explicit empty list
   // means the visitor cleared the selection and must not be prefilled again.
   const [serviceEdits, setSelectedServices] = useState<ContactServiceOption[] | null>(null);
@@ -335,7 +341,16 @@ export function ContactForm({
       }}
       onDrop={handleDrop}
       onPaste={handlePaste}
-      onInput={event => setEdited(hasTextEdits(event.currentTarget))}
+      onFocusCapture={event => {
+        if (event.isTrusted && event.target.matches("input:not([type=hidden]):not([name=website]), textarea, select")) measureOnce("focus");
+      }}
+      onSubmitCapture={event => {
+        if (event.isTrusted && !submitting.current) sendGtagEvent("inquiry_attempt", { form_id: "poptavkovy-formular" });
+      }}
+      onInput={event => {
+        if (event.isTrusted && (event.target as Element).matches("input:not([type=hidden]):not([name=website]), textarea, select")) measureOnce("edit");
+        setEdited(hasTextEdits(event.currentTarget));
+      }}
     >
       {hasDraft && <DraftGuard message={t.leaveDraft} />}
       {draggingFiles && <div className="contact-file-drop-hint">{t.dropFiles}</div>}
@@ -348,7 +363,7 @@ export function ContactForm({
             </span>
           </> : t.formTitle}
         </h2>
-        <p className="contact-form-lead">{locale === "cs" ? "Na Vaše zadání odpovíme do 24 hodin." : locale === "en" ? "We will respond to your inquiry within 24 hours." : t.formLead}</p>
+        <p className="contact-form-lead">{locale === "cs" ? "Popište krátce zadání, uveďte jméno a e-mail nebo telefon. Podklady můžete dodat později. Odpovíme do 24 hodin." : locale === "en" ? "We will respond to your inquiry within 24 hours." : t.formLead}</p>
       </header>
       {turnstileSiteKey && (
         <noscript>

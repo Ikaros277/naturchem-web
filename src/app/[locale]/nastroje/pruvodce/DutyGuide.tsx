@@ -9,7 +9,7 @@ import { prepareDraft, sectionsFor, type Detail } from "./brief";
 import { ServiceDrawing } from "@/components/ServiceDrawing";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { resolveGuide } from "./period";
-import { customerGuidance, resultLabels } from "./customer-guidance";
+import { customerGuidance, decisionBasis, resultLabels } from "./customer-guidance";
 import { customerScreen } from "./customer-menu";
 import { subscribe, getLocation, navigateGuide } from "./guide-location";
 import { art, Arrow, GuideOpening } from "./GuideOpening";
@@ -97,7 +97,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
   const extra = combined ? option : undefined;
   const id = path.at(-1) ?? "";
   const [picks, setPicks] = useState<Picks>([]);
-  const groups = showContact && refine && id !== "prevzeti" && !(id === "zadani" && result.service) ? nextQuestions("cs", id) : [];
+  const groups = showContact && refine && id !== "prevzeti" && !(id === "zadani" && result.service) ? nextQuestions("cs", id, path) : [];
   const draft = withPicks(prepareDraft(result, labels, selected, year2027, origin, id, extra), picks, "cs", id);
   // The detailed check can invalidate the original assumption about a permit.
   // Replace the entire preliminary advice, including its heading and print trail.
@@ -159,7 +159,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
           {option && <WorkplaceChoice checked={combined} onChange={setCombined}>
             {option === "hluk" ? "Přidat do poptávky měření hluku na pracovišti" : "Přidat do poptávky měření vibrací na pracovišti"}
           </WorkplaceChoice>}
-          <Request draft={draft} primary label={picks.length ? "Poptat vybrané oblasti" : extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
+          <Request draft={draft} primary label={picks.some(p => p.service) ? "Probrat vybrané oblasti" : extra ? "Poptat měření hluku a vibrací" : draft.services.length > 1 ? "Poptat společný rozsah" :
             result.contactLabel ?? (result.service ? requests[result.service] : "Popsat situaci technikovi")} />
           {section && <button className={styles.customize} type="button" onClick={() => {
             if (extras.current) extras.current.open = true;
@@ -170,7 +170,7 @@ function Summary({ result, preview2027, path, labels, year2027, origin, refine, 
             <p>{draft.message}</p><small>Ve formuláři můžete text upravit. Nic se neodešle automaticky.</small>
           </details>
         </>}
-        {service && !(id === "kontrolaCizp" && picks.length) && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
+        {service && <Link prefetch={false} className={styles.detail} href={service.href + "/"}>{service.title}</Link>}
       </aside>
       <div className={styles.documents}>
         <section className={styles.advice}>
@@ -294,6 +294,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
     .filter(({id, i}) => !(id === "kategorieVic" && path[i - 1] === "kategorie"));
   const labels = invalid || preparationOnly ? [] : answers.flatMap(a => a.label ? [a.label] : []);
   if (profile) labels.splice(1, 0, profile);
+  const basis = result && !preparationOnly && decisionBasis(path, labels, "cs");
   if (start && !invalid && !origin) {
     return <GuideOpening first={{ screen, canPlan, planning, limited, year2027 }} heading={title} />;
   }
@@ -365,6 +366,7 @@ export function DutyGuide({ initialDate }: { initialDate: string }) {
                 <header className={styles.verdict}>
                   <div>
                     <p className={styles.kicker}>{result.title===result.answer?"Výsledek průvodce":result.title}</p>
+                    {basis && <p className={styles.basis}><strong>Vycházíme z Vaší volby</strong> · {basis}</p>}
                     <h1 ref={title} tabIndex={-1}>{result.answer}</h1>
                     <p className={styles.rule}>{result.action}</p>
                   </div>

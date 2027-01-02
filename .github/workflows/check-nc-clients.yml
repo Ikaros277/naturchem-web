@@ -1,0 +1,34 @@
+name: Check NATURCHEM customer guide
+on:
+  push:
+    branches: ['codex/check-nc-clients']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: codex/nc-client-270102
+          persist-credentials: false
+      - name: Confirm the exact source tree reviewed offline
+        run: |
+          git rev-parse HEAD^{tree}
+          test "$(git rev-parse HEAD^{tree})" = 94932a83a796fe5bf3642ae5af489ec42e651393
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run verify
+      - name: Test routes and links against local production build
+        run: |
+          node node_modules/next/dist/bin/next start -H 127.0.0.1 -p 39755 > /tmp/next.log 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 8 --retry-connrefused --retry-delay 2 -fsS http://127.0.0.1:39755/ -o /dev/null
+          python3 scripts/smoke_test_routing.py http://127.0.0.1:39755
+          python3 scripts/smoke_test_urls.py http://127.0.0.1:39755

@@ -11,7 +11,7 @@ assert.match(nextConfigSource, /inlineCss\s*:\s*false\b/, "Shared CSS must remai
 const robotsSource = fs.readFileSync(path.join(appRoot, "robots.ts"), "utf8");
 assert.match(robotsSource, /userAgent:\s*"Meta-ExternalAgent",\s*disallow:\s*"\/"/, "Mirror the targeted quota-protection WAF rule");
 assert.doesNotMatch(robotsSource.split("] as const;")[0], /"Meta-ExternalAgent"/);
-for (const crawler of ["OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot"]) {
+for (const crawler of ["OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-User", "Claude-SearchBot", "Perplexity-User", "Googlebot", "Google-Extended", "bingbot"]) {
   assert.ok(robotsSource.split("] as const;")[0].includes(`"${crawler}"`), `Preserve discovery by ${crawler}`);
 }
 

@@ -108,6 +108,13 @@ async function main() {
   process.env.CONTACT_TO_EMAILS = "office@example.invalid";
   const { contactSource } = load(path.join(root, "src/lib/lead-sources.ts"));
   assert.equal(contactSource("https://example.invalid/", "https://gemini.google.com/foo"), "gemini");
+  for (const [host, source] of Object.entries({
+    "claude.ai": "claude", "grok.com": "grok", "gemini.google.com": "gemini",
+    "copilot.microsoft.com": "copilot", "www.perplexity.ai": "perplexity", "chat.deepseek.com": "deepseek",
+    "chat.mistral.ai": "mistral", "chatgpt.com": "chatgpt", "x.com": "unknown", "notgrok.com": "unknown",
+    "claude.ai.invalid": "unknown", "bing.com": "bing"
+  })) assert.equal(contactSource("https://example.invalid/", "https://" + host + "/private"), source);
+  assert.equal(contactSource("https://example.invalid/?utm_source=claude.ai", ""), "claude");
   assert.equal(contactSource("https://example.invalid/?utm_source=private", "https://fakegoogle.com/"), "unknown");
   const { verifyTicket, sourceTicket } = load(path.join(root, "src/lib/lead-ticket.ts"));
   const id = "00000000-0000-4000-8000-000000000000";

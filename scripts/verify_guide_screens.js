@@ -25,7 +25,7 @@ const load = require("./lib/load-typescript.js")({
 });
 const { DutyGuide } = load(path.join(folder, "DutyGuide.tsx"));
 const { resolveGuide } = load(path.join(folder, "period.ts"));
-const { customerGuidance } = load(path.join(folder, "customer-guidance.ts"));
+const { customerGuidance, decisionBasis } = load(path.join(folder, "customer-guidance.ts"));
 const { customerScreen } = load(path.join(folder, "customer-menu.ts"));
 const { getService, routing } = load(path.join(folder, "results.ts"));
 const { withPicks, nextQuestions, draftHref } = load(path.join(folder, "GuideChoices.tsx"));
@@ -98,6 +98,9 @@ function visit(date, hash = "") {
   assert.deepEqual(result.duties, view.result.duties, hash);
   assert.doesNotMatch(html, /data-guide-download|Stáhnout výsledek v PDF/);
   if ((result.service || result.enquiry) && !view.preparationOnly) {
+    assert.notEqual(result.action, result.rule, hash + " lacks a concrete step");
+    if (view.result.context) for (const [, tip] of view.result.context)
+      assert.ok(result.context.some(([, shown]) => shown === tip), hash + " lost context");
     const advice = [result.answer,result.action,result.rule,result.offer,result.docs,...(result.context??[]).flat()].join(" ");
     assert.doesNotMatch(advice, /(?:stanovte|zjistěte|určete|zadejte) (?:počet )?variant|(?:vyhledejte|najděte|porovnejte|ověřte|zkontrolujte)[^.!?]{0,60}(?:rozhodnutí|povolení|protokol)/iu,hash);
   }
@@ -125,6 +128,73 @@ function visit(date, hash = "") {
   if (view.path.includes("ovzdusi") && view.path.includes("posouzeni"))
     assert.match(html, /Výběr látek pro měření/, hash);
 }
+// Client scenarios: distinguish an identified duty from an open question.
+// Check the visible guidance, not only the underlying legal records.
+const scenarios = [
+  ["rocni/podani/poplatek/poplatek-nizky","ispop",/před.*snížením/,/přiznání podávat nemusíte/],
+  ["rocni/podani/poplatek/poplatek-vysoky","ispop",/50 000/,/podejte řádné/i],
+  ["rocni/podani/poplatek/poplatek-neznamy","ispop",/nelze vyloučit/,/rozpis/],
+  ["rocni/chov",null,/kotelnu/,/samotn/i],
+  ["emise/zdrojRok/neznamKod","povoleni",/tepelný příkon/,/rozpouštědel/],
+  ["emise/zdrojRok/terminZdroje","emise",/datum protokolu/,/skutečná data/],
+  ["emise/zdrojRok/limitVyduchu","emise",/jednotku/,/kyslíku/],
+  ["emise/zdrojRok/bezPovoleni","povoleni",/bez odkladu/,/integrované/],
+  ["emise/mereni/mereniDruh/lakovna","emise",/čištění/,/odsávání/],
+  ["emise/mereni/mereniDruh/kotel","emise",/komín/,/současně/],
+  ["emise/mereni/mereni-protokol","emise",/autorizovaná osoba/,/60 dn/],
+  ["emise/mereni/mereni-porucha","emise",/poruše/,/České inspekce/],
+  ["emise/povoleni/ippc/ippcZmena","ippc",/kapacita/,/životní prostředí/],
+  ["emise/povoleni/rad/rad-potreba","rad",/sloupce C/,/výjimky/],
+  ["emise/hlaseni/overeniEts",null,/akreditovan/,/neposkytujeme/],
+  ["projekt/ghg/ghg-vyrobek","ghg",/expedicí/,/jednotku/],
+  ["soubeh/kategorieSoubeh/kategorieSoubeh-nova","prace",/překrývat/,/broušení/],
+  ["prace/ovzdusi/prach/prach-nova","prace",/povrchovou úpravu/,/odsáváním/],
+  ["prace/vibrace/ruce/ruce-protokol","vibrace",/protokolu/,/běžícím nářadím/],
+  ["prace/teplo/chlad/chlad-zmena","teplo",/pásmy/,/před změnou/],
+  ["prace/teplo/horko/uvnitr/teploBez/teploBez-overit","teplo",/zkoušení stroje/,/užívání stavby/],
+  ["prace/teplo/horko/uvnitr/teploBez/teploBez-stavba","teplo",/jeden rok/,/ochranná opatření/],
+  ["prace/kategorie/kategorieVic/kategorieTri/kategorieTri-chybi","prace",/chybějící výsledky/,/30 kalendářních/],
+  ["prace/svetloNavrh","svetloNavrh",/výkres/,/světlo/],
+  ["prace/teplo/klima","klima",/pracovní místa/,/podmínky/],
+  ["hluk/technika/hlukPlan","studie",/v noci/,/akustického výkonu/],
+  ["hluk/hlukNejasny","hluk",/zvuk/,/ustává/],
+  ["hluk/byt/hlasy",null,/neobjednávejte/,/soused/],
+  ["projekt/eia/zamer/eiaZmena","eia",/kapacitu před změnou/,/dopravních tras/],
+  ["projekt/eia/zamer/novyEia/eiaNovy","eia",/kapacity/,/jednotkách/],
+  ["projekt/eia/zamer/novyEia/eiaDva","zjisteni",/§ 6 odst. 3/,/přeshraniční/],
+  ["projekt/eia/zamer/novyEia/podlimit/uzemi/uzemiAno","zjisteni",/alespoň 25 %/,/ochranném pásmu/],
+  ["projekt/eia/zamer/novyEia/podlimit/jineVlivy/podPrahem",null,/z tohoto bodu/i,/další položky/],
+  ["emise/rozptyl/rozptylZakon","rozptyl",/druh řízení/,/výjimkách/],
+  ["stavba/kolaudace/kolaudaceNevim","kolaudace",/projektanta/,/provozní režim/],
+  ["vyzva/kolaudace/kolaudacePrace","hluk",/profesím/,/lhůt|termín/],
+  ["chemie/diisoKurz/diisoKurz-neznam","chemie",/dodavatele/,/tužidla/],
+  ["chemie/diisoKurz/diisoKurz-ne",null,/v součtu/,/ostatní výrobky/],
+  ["chemie/list/list-prijem","list",/dodavateli/,/etikety/],
+  ["chemie/list/list-etiketa","chemie",/oddílem 2/,/symboly/],
+  ["vyzva/zadani","consult",/lhůt/,/dokument/],
+  ["emise/kontrolaCizp","consult",/inspekce/,/období/],
+  ["soubeh/prestavba","consult",/směn/,/dopravy/],
+  ["soubeh/prevzeti","consult",/provozovatele/,/předání/],
+  ["pomoc/konzultace","consult",/doklad/,/příčinu/]
+];
+for (const [hash, service, ...checks] of scenarios) {
+  const view = resolveGuide(hash, "2027-01-01");
+  assert.ok(view.result && !view.invalid && !view.preparationOnly, hash);
+  const r = customerGuidance("cs", view.path, view.result);
+  assert.equal(r.service ?? (r.enquiry ? "consult" : null), service, hash);
+  const labels = view.path.map((key,i) => view.graph[view.path[i-1] ?? "start"].options.find(o => o.next === key).label);
+  const text = [decisionBasis(view.path,labels,"cs"),r.answer,r.action,r.rule,r.offer,...(r.context??[]).flat(),...(r.duties??[]).flat()].join(" ");
+  for (const pattern of checks) assert.match(text,pattern,hash + " " + pattern);
+  if (hash.endsWith("mereni-protokol")) assert.doesNotMatch(text,/směn/);
+}
+for (const locale of ["cs","en","de"]) {
+  const topics = section => nextQuestions(locale,"zadani",["vyzva",section,"zadani"])[0].options.map(x=>x.service);
+  assert.deepEqual(topics("vyzvaHluk"), ["hluk","studie","hluk"]);
+  assert.deepEqual(topics("vyzvaOvzdusi"), ["ispop","emise","povoleni"]);
+  assert.ok(topics("vyzvaProjekt").includes("eia"));
+  assert.ok(topics("vyzvaPrace").includes("vibrace"));
+}
+console.log("PASS customer scenarios:",scenarios.length);
 const previousWindow = global.window;
 try {
   global.window = { history: { state: {} } };

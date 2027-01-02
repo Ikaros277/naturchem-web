@@ -5,7 +5,7 @@ export { getClarityPilotId } from "@/lib/clarity-config";
 import paths from "./clarity-paths.json";
 const publicPaths = new Set(paths);
 const publicHosts = new Set(["www.naturchem.cz", "naturchem.cz"]);
-const delayMs = 2500;
+const delayMs = 1200;
 
 export function isClarityPilotPage(address: string, referrer: string) {
   try {
@@ -32,7 +32,8 @@ function hasClarityChoice() {
   return choice?.clarity === true && Number.isFinite(Date.parse(choice.updatedAt));
 }
 
-export function mountClarityPilot(projectId: string, win: PilotWindow, doc: Document, canRecord = hasClarityChoice) {
+export function mountClarityPilot(projectId: string, win: PilotWindow, doc: Document, canRecord = hasClarityChoice,
+  diagnostic?: (status: "loaded" | "error") => void) {
   if (!getClarityPilotId(projectId) || win.top !== win || !win.navigation?.addEventListener
       || !isClarityPilotPage(win.location.href, doc.referrer) || win.clarity) return () => {};
   const navigation = win.navigation;
@@ -68,7 +69,13 @@ export function mountClarityPilot(projectId: string, win: PilotWindow, doc: Docu
     tag.async = true;
     tag.referrerPolicy = "no-referrer";
     tag.src = "https://www.clarity.ms/tag/" + projectId;
-    tag.addEventListener("error", finish, { once: true });
+    function report(status: "loaded" | "error") {
+      if (!ended && canRecord() && isClarityPilotPage(win.location.href, doc.referrer)) diagnostic?.(status);
+    }
+    tag.addEventListener("load", () => report("loaded"), { once: true });
+    tag.addEventListener("error", () => {
+      try { report("error"); } finally { finish(); }
+    }, { once: true });
     doc.head.append(tag);
   }
 

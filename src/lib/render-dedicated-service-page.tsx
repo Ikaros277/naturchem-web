@@ -13,7 +13,7 @@ export async function dedicatedServiceMetadata(slug: string, locale: Locale): Pr
   return pageMetadata({
     locale,
     path: `/${service.slug}`,
-    title: locale === "cs" && service.slug === "sluzby/hlukove-studie" ? "Hluková studie pro KHS a stavební úřad – cena" : service.title,
+    title: locale === "cs" && service.slug === "sluzby/hlukove-studie" ? "Hluková studie pro KHS | Cena a podklady" : service.title,
     description: service.description
   });
 }

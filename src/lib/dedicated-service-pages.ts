@@ -25,9 +25,9 @@ export const dedicatedServicePages: Record<string, DedicatedServicePage> = {
     slug: "sluzby/hlukove-studie",
     title: "Hluková studie pro KHS a stavební úřad",
     description:
-      "Zpracujeme hlukovou studii pro výrobní areál, vzduchotechniku nebo tepelné čerpadlo. Porovnáme varianty a připravíme podklad pro KHS či stavební úřad.",
+      "Spočítáme hluk z výroby, VZT i dopravy u okolních domů. Pro cenovou nabídku pošlete situaci stavby, zdroje hluku a provozní dobu.",
     intro:
-      "Před stavbou nebo změnou provozu spočítáme, jaký hluk se dostane k okolním domům. Zahrneme technologie i dopravu a porovnáme možnosti umístění hlučných zařízení.",
+      "Hluková studie výpočtem ukáže, jak plánovaná stavba nebo změna provozu ovlivní okolní domy. Pro KHS nebo stavební úřad v ní posoudíme technologie i dopravu. Můžeme porovnat například dvě polohy vzduchotechniky a navrhnout tišší variantu.",
     scopeHeading: "Co hluková studie vyřeší",
     contactService: "Hlukové studie",
     faqCategoryId: "hluk",

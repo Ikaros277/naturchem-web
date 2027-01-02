@@ -158,9 +158,9 @@ export const questions: Record<string, Question> = {
   vibrace: {
     title: "Jakým způsobem se vibrace přenášejí?",
     options: [
-      option("ruce", "Na ruce při práci s nářadím"),
+      option("ruce", "Do rukou přes nářadí, rukojeť stroje nebo držený díl"),
       option("telo", "Přes sedadlo nebo podlahu vozidla", "Také při střídání jízdy a práce u stroje"),
-      option("stanoviste", "Přes podlahu, plošinu nebo sedadlo u pevného stroje"),
+      option("stanoviste", "Na celé tělo přes podlahu, plošinu nebo sedadlo u pevného stroje"),
       option("oboji", "Na ruce i celé tělo, nebo si nejsme jistí")
     ]
   },

@@ -441,3 +441,45 @@
 .guideChoices input { flex: none; width: 1.2rem; height: 1.2rem; margin-top: .15rem; accent-color: #136653; }
 .guideChoices small { display: block; font-size: .96rem; margin-top: .25rem; }
 .guideChoices a, .guideEvidence a { color: #136653; font-weight: 600; text-decoration: underline; text-underline-offset: .18em; }
+
+/* Keep the practical steps connected in print as well as on narrow screens. */
+.visit { list-style: none; padding: 0; margin: 0; counter-reset: step; }
+.visit > li { position: relative; counter-increment: step; padding: 18px 16px 18px 60px; break-inside: avoid; }
+.visit > li + li, .categories { border-top: 1px solid #d5e0e4; }
+.visit > li::before {
+  content: counter(step); position: absolute; top: 17px; left: 16px;
+  background: var(--wash, #e6f4ee); color: var(--tone, #176f5d);
+  width: 30px; text-align: center; line-height: 30px; font-weight: 750;
+}
+.visit > li :is(h2,h3) { font-size: 1.25rem; line-height: 1.25; margin: 0 0 .4rem; }
+.visit > li p { margin: 0; line-height: 1.52; }
+.visit summary, .categories > summary { cursor: pointer; color: var(--tone, #176f5d); font-weight: 650; }
+.visit summary { padding: .65rem 0 .25rem; }
+.visit details p + p { margin-top: .5rem; }
+.categories > summary { padding: 16px; }
+@media (max-width: 520px) {
+  .visit > li { padding: 16px; }
+  .visit > li::before { left: 16px; top: 14px; }
+  .visit > li :is(h2,h3) { padding-left: 42px; min-height: 30px; }
+}
+@media print {
+  .visit details::details-content, .categories::details-content { content-visibility: visible; display: block; }
+}
+.schedule, .firstStep { display: grid; grid-template-columns: minmax(9rem, 19%) 1fr; gap: 12px; padding: 16px 21px; background: white; border: 1px solid #d5e0e4; }
+.schedule strong, .firstStep strong { color: var(--tone); }
+.schedule + .firstStep { border-top: 0; }
+.schedule p, .firstStep p { max-width: 81ch; }
+.impact { padding: clamp(16px,2vw,24px); border-top: 1px solid #d5e0e4; background: white; }
+.impact dl { margin: 0; }
+.impact dt { margin-top: .9rem; color: var(--tone, #176f5d); font-weight: 750; }
+.impact dd { margin: .2rem 0 0; }
+.impact p, .impact summary { margin-top: .75rem; }
+.impact summary, .impact a { color: var(--tone, #176f5d); cursor: pointer; font-weight: 650; }
+.impact details + :is(h2,h3) { border-top: 1px solid #d5e0e4; padding-top: 19px; margin-top: 19px; }
+@media (max-width: 640px) {
+  .schedule, .firstStep { display: block; padding: 13px 16px; }
+  .schedule strong, .firstStep strong { display: block; margin-bottom: .28rem; }
+}
+@media print {
+  .impact details::details-content { content-visibility: visible; display: block; }
+}

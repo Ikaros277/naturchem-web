@@ -208,6 +208,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...staticSitemapEntries(staticPaths, listingDates),
     ...locales.map(locale => ({
       url: localizedCanonical(dutyGuidePath, locale),
+      lastModified: getPageContentRevision(dutyGuidePath, locale),
       changeFrequency: "monthly" as const,
       priority: 0.8,
       alternates: { languages: buildLocaleAlternatesLanguages(dutyGuidePath, locales) }
